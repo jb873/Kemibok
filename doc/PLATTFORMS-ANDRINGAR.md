@@ -66,6 +66,9 @@
 
 | Datum | Beslut | Påverkar | Status |
 |---|---|---|---|
+| 2026-12-07 | Bokskalet får kroken `Bok.typsattning(fn)`: motorn mäter om efter MathJax. Inga `<sub>`-formler. | Alla böcker i bokformatet; Kemi först (Materia D1 text B) | Beställd: `doc/leveranser/materia-energi/bestallning-delat-bibliotek.md` del A |
+| 2026-12-07 | Figurtypen `bild` (bildfil som figur, maxhöjd 0,45 som `bildpilar`) läggs i det delade biblioteket, inte i ett ämne | Alla böcker i bokformatet | Beställd: samma dokument, del B |
+| 2026-12-07 | Omvandlaren och strömformatets beskrivning lyfts till det delade biblioteket (kopia + md5 som bok.js). Inget ämne får en egen variant av formatet | Fysik (blir konsument), Kemi, Matematik | Förslag i samma dokument, del C, väntar Joachims godkännande innan fysikens filer rörs |
 | 2026-06-15 | Begreppsbank: 15→8 ord, inga nyckelord, dynamisk upplåsning | Demografi-pilot, alla framtida ämnen | Arbetsorder skickad till Code |
 | 2026-06-14 | Föreläsning blir egen flik bredvid Läs | Geologi, alla framtida avsnitt | Väntar tills Geologi-innehåll klart |
 | 2026-06-14 | Historia byter till plattformens fonter (Marcellus SC + EB Garamond) | Historiabok Projekt 4 (50 filer) | Väntar tills Medeltiden är klar som ny mall |
