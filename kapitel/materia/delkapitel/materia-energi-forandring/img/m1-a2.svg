@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 206" width="440" height="206" role="img" aria-labelledby="t">
+  <title id="t">En ficklampa i genomskärning i tre numrerade steg. 1: batteriet med kemisk energi. 2: en gul pil längs ledningen, elektrisk energi. 3: lampan sänder ut raka strålar av ljus och vågiga linjer av värme.</title>
+  <rect x="20" y="100" width="286" height="64" rx="10" fill="none" stroke="#2d4a35" stroke-width="2" data-del="ror"/>
+  <polygon points="306,100 346,80 346,184 306,164" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="huvud"/>
+  <g data-steg="1" data-del="batteri">
+  <rect x="36" y="112" width="130" height="40" rx="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5"/>
+  <rect x="166" y="124" width="8" height="16" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-steg="2" data-del="ledning">
+  <line x1="174" y1="132" x2="306" y2="132" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="186,113.5 281.4,113.5 281.4,109 294,118 281.4,127 281.4,122.5 186,122.5" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  <path d="M36 140H28V158H312V142" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="aterledning"/>
+  </g>
+  <g data-steg="3" data-del="lampa">
+  <rect x="306" y="122" width="12" height="20" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  <circle cx="330" cy="132" r="12" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" />
+  </g>
+  <path d="M353.75 121.42L415.87 93.77" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M353.75 121.42L415.87 93.77" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M355.75 128.38L423.09 118.92" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M355.75 128.38L423.09 118.92" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M355.75 135.62L423.09 145.08" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M355.75 135.62L423.09 145.08" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M353.75 142.58L415.87 170.23" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M353.75 142.58L415.87 170.23" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus" data-steg="3"/>
+  <path d="M318 72L321.03 70L321.03 68L318 66L314.97 64L314.97 62L318 60L321.03 58L321.03 56L318 54L314.97 52L314.97 50L318 48L321.03 46L321.03 44L318 42L314.97 40L314.97 38L318 36L321.03 34L321.03 32" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <path d="M318 72L321.03 70L321.03 68L318 66L314.97 64L314.97 62L318 60L321.03 58L321.03 56L318 54L314.97 52L314.97 50L318 48L321.03 46L321.03 44L318 42L314.97 40L314.97 38L318 36L321.03 34L321.03 32" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <path d="M334 72L337.03 70L337.03 68L334 66L330.97 64L330.97 62L334 60L337.03 58L337.03 56L334 54L330.97 52L330.97 50L334 48L337.03 46L337.03 44L334 42L330.97 40L330.97 38L334 36L337.03 34L337.03 32" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <path d="M334 72L337.03 70L337.03 68L334 66L330.97 64L330.97 62L334 60L337.03 58L337.03 56L334 54L330.97 52L330.97 50L334 48L337.03 46L337.03 44L334 42L330.97 40L330.97 38L334 36L337.03 34L337.03 32" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <path d="M350 72L353.03 70L353.03 68L350 66L346.97 64L346.97 62L350 60L353.03 58L353.03 56L350 54L346.97 52L346.97 50L350 48L353.03 46L353.03 44L350 42L346.97 40L346.97 38L350 36L353.03 34L353.03 32" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <path d="M350 72L353.03 70L353.03 68L350 66L346.97 64L346.97 62L350 60L353.03 58L353.03 56L350 54L346.97 52L346.97 50L350 48L353.03 46L353.03 44L350 42L346.97 40L346.97 38L350 36L353.03 34L353.03 32" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="varme" data-steg="3"/>
+  <text x="412" y="192" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">ljus</text>
+  <text x="304" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">värme</text>
+  <text x="20" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-steg-etikett="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> Batteriet: kemisk energi</text>
+  <text x="240" y="192" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-steg-etikett="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> Ledningen: elektrisk energi</text>
+  <text x="430" y="20" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-steg-etikett="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> Lampan: ljus och värme</text>
+</svg>

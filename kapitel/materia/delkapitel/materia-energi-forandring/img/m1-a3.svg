@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Två rutor. Före: en bit ved med kol-, väte- och syreatomer och tre askkorn, samt två par av syreatomer från luften. Efter: två grupper koldioxid, två grupper vatten och tre askkorn. En pil märkt förbränning med gula linjer för ljus och värme går mellan rutorna. Under båda rutorna står samma antal: kol 2, väte 4, syre 6, askkorn 3.</title>
+  <rect x="4" y="4" width="166" height="194" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="fore"/>
+  <rect x="270" y="4" width="166" height="194" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="efter"/>
+  <text x="14" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-steg-etikett="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> Före</text>
+  <text x="280" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-steg-etikett="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> Efter</text>
+  <polygon points="16,52 58,44 98,50 104,90 98,130 52,136 14,128 10,88" fill="none" stroke="#b08a5c" stroke-width="2.5" stroke-linejoin="round" data-del="ved"/>
+  <circle cx="20" cy="149" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="forklaring"/>
+  <text x="30" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">ämnen som blir aska</text>
+  <text x="87" y="172" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">en liten bit av veden</text>
+  <text x="87" y="188" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(förenklad)</text>
+  <text x="136" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">syre från</text>
+  <text x="136" y="42" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">luften</text>
+  <text x="312" y="120" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">koldioxid</text>
+  <text x="398" y="120" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vattenånga</text>
+  <text x="346" y="156" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">aska</text>
+  <g data-ruta="fore" data-grupp="ved-1">
+  <circle cx="38.89" cy="87.59" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="33.51" cy="67.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="42" cy="76" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  <circle cx="55.52" cy="72.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="fore" data-grupp="ved-2">
+  <circle cx="68.08" cy="96.18" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="75.19" cy="115.71" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="66" cy="108" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  <circle cx="52.84" cy="112.79" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="fore" data-grupp="aska-1">
+  <circle cx="80" cy="64" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <g data-ruta="fore" data-grupp="aska-2">
+  <circle cx="26" cy="112" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <g data-ruta="fore" data-grupp="aska-3">
+  <circle cx="88" cy="96" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <g data-ruta="fore" data-grupp="syre-1">
+  <circle cx="142" cy="68" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="126" cy="68" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="fore" data-grupp="syre-2">
+  <circle cx="145.25" cy="105.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="130.75" cy="98.62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="efter" data-grupp="co2-1">
+  <circle cx="293" cy="62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="323" cy="62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="308" cy="62" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-ruta="efter" data-grupp="co2-2">
+  <circle cx="301" cy="94" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="331" cy="94" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="316" cy="94" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-ruta="efter" data-grupp="h2o-1">
+  <circle cx="386.94" cy="50.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="403.29" cy="53.11" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="394" cy="58" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="efter" data-grupp="h2o-2">
+  <circle cx="394" cy="88.8" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="409.6" cy="83.12" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="404" cy="92" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-ruta="efter" data-grupp="aska-1">
+  <circle cx="320" cy="148" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <g data-ruta="efter" data-grupp="aska-2">
+  <circle cx="334" cy="144" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <g data-ruta="efter" data-grupp="aska-3">
+  <circle cx="327" cy="158" r="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-atom="aska" />
+  </g>
+  <line x1="178" y1="112" x2="252" y2="112" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="pil"/>
+  <polygon points="262,112 252,117 252,107" fill="#2d4a35" data-del="pil"/>
+  <text x="220" y="134" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">förbränning</text>
+  <path d="M208 100L202 74" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus"/>
+  <path d="M208 100L202 74" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus"/>
+  <path d="M218 100L218 72" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus"/>
+  <path d="M218 100L218 72" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="ljus"/>
+  <path d="M230 100L232.85 98L231.76 96L228.24 94L227.15 92L230 90L232.85 88L231.76 86L228.24 84L227.15 82L230 80L232.85 78L231.76 76L228.24 74L227.15 72" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="varme"/>
+  <path d="M230 100L232.85 98L231.76 96L228.24 94L227.15 92L230 90L232.85 88L231.76 86L228.24 84L227.15 82L230 80L232.85 78L231.76 76L228.24 74L227.15 72" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="varme"/>
+  <path d="M241 100L244.03 98.56L243.66 96.61L240.7 94.25L239.18 92.12L241.33 90.55L244.84 89.18L245.72 87.42L243.23 85.13L240.81 82.86L241.81 81.11L245.35 79.76L247.39 78.17L245.76 76.02L242.83 73.67" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-energi="varme"/>
+  <path d="M241 100L244.03 98.56L243.66 96.61L240.7 94.25L239.18 92.12L241.33 90.55L244.84 89.18L245.72 87.42L243.23 85.13L240.81 82.86L241.81 81.11L245.35 79.76L247.39 78.17L245.76 76.02L242.83 73.67" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-energi="varme"/>
+  <text x="220" y="60" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">ljus och värme</text>
+  <text x="87" y="220" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-rakning="fore">Kol: 2 · Väte: 4</text>
+  <text x="87" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-rakning="fore">Syre: 6 · Askkorn: 3</text>
+  <text x="353" y="220" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-rakning="efter">Kol: 2 · Väte: 4</text>
+  <text x="353" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-rakning="efter">Syre: 6 · Askkorn: 3</text>
+</svg>
