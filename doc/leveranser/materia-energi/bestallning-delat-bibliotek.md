@@ -1,6 +1,7 @@
 # Beställning till det delade bokbiblioteket (bokskalet) — från Kemi, Materia D1
 
-**Datum:** 2026-12-07 · **Från:** Kemiboken, arbetsordern Kap1-D1-A · **Beslut:** Joachim 2026-12-07 (svar på rapporten, punkt 2, 5, 6)
+**Datum:** 2026-12-07 · **Från:** Kemiboken, arbetsordern Kap1-D1-A · **Beslut:** Joachim 2026-12-07 (svar på rapporten, punkt 2, 5, 6; svar på beställningen: C godkänd, norm, kopia,
+delkapitelsidan med Podd; svar på flikraden: Podd sist, tom nivå)
 
 Det delade biblioteket är i dag Fysikbokens `bokskal/` (motorn fryst 2026-10-31, commit `0c26430`). Matematiken har en
 byte-identisk kopia (`js/bok/`, md5 i `KALLA.md`), och Kemi får samma sorts kopia (punkt 1). Ändringarna nedan görs därför
@@ -8,9 +9,9 @@ byte-identisk kopia (`js/bok/`, md5 i `KALLA.md`), och Kemi får samma sorts kop
 
 | Del | Vad | Status |
 |---|---|---|
-| A | Kroken: mäta om efter typsättning (MathJax) | Beslutad, beställs |
-| B | Figurtypen `bild` (bildfil som figur), maxhöjd 0,45 | Beslutad, beställs |
-| C | Omvandlaren och formatbeskrivningen lyfts till biblioteket | **Förslag – godkänns innan fysikens filer rörs** |
+| A | Kroken: mäta om efter typsättning (MathJax), med formelskyddet i `inline()` | Beslutad, byggs i källan |
+| B | Figurtypen `bild` (bildfil som figur), maxhöjd 0,45 | Beslutad, byggs i källan |
+| C | Omvandlaren och formatbeskrivningen lyfts till biblioteket | Godkänd (Joachim 2026-12-07), byggs i källan |
 
 Gemensamt mottagningskrav för A–C: **Fysikens böcker ändras inte.** Före och efter körs `verktyg/brytning-jamfor.js` (alla
 böcker, Chromebookens två mått och mobilen) och `verktyg/bok-grind.js`. Sidindelningen ska vara identisk och grinden grön,
@@ -39,7 +40,9 @@ Bok.typsattning(fn)   // fn(element) → Promise | undefined
 
 **Konsumenten (Kemi, utanför kopian, `js/bok-kemi/`).** En liten fil registrerar
 `Bok.typsattning(el => /\\\(|\\\[/.test(el.textContent) ? MathJax.typesetPromise([el]) : undefined)`. MathJax laddas
-självhostat som i dag (`js/mathjax/`, `js/mathjax-config.js`).
+självhostat som i dag (`js/mathjax/`, `js/mathjax-config.js`). Konsumenten måste vänta på `MathJax.startup.promise` innan
+den typsätter. `KemiFormler.typeset` svarar klart direkt om MathJax inte har laddats än, och då skulle motorn mäta
+blocken före typsättningen.
 
 **Att verifiera i headless Chromium (V1, V12) innan kroken räknas som klar:**
 
@@ -50,6 +53,11 @@ självhostat som i dag (`js/mathjax/`, `js/mathjax-config.js`).
 4. Motorns textbehandling (`inline()`) skadar inte TeX: understrecksregeln (`F_N` → index), hårda mellanslag mellan tal och
    enhet (`bindTal`) och begreppsmarkeringen `*…*`. Prov med `\(\ce{2 H2O}\)` och `\(1 \cdot 10^{-7}\) mol/dm³`.
 5. Negativt prov: avregistrerad krok → formlerna står råa och kontrolläget rapporterar överfulla sidor.
+
+**Formelskyddet ingår i A (Joachim 2026-12-07).** Provet i punkt 4 visade att `inline()` skadar TeX:
+`\(c_1 V_1\)` blev `<sub>`-taggar och fick ett hårt mellanslag före enheten, så att MathJax inte kunde sätta formeln.
+`inline()` och `symboler` lämnar därför allt mellan `\(…\)` och `\[…\]` orört och behandlar bara texten utanför. Ingen
+fysiktext innehåller `\(` eller `\[`, så fysikens böcker påverkas inte.
 
 ---
 
@@ -96,31 +104,39 @@ grundform vid stor bokstav) och kommentarhuvudena i de skrivna filerna.
      posts `figurer` får vara en funktion av nivån (`niva => [...]`). Kemin behöver det, eftersom bildtexten skiljer
      mellan Standard och Enkel för samma figur. Fysikens tabeller (listor) fungerar som förut.
    - `skriv(avsnitt, huvud)` ger `Bok.niva(...)`-filens text, tecken för tecken som i dag.
-   - Tilläggen ("Så bläddrar du", länkblocken, Vill du gå vidare, index, grundform) blir **val** som konsumenten slår på.
-     Modulen innehåller mekanismen, konsumenten bestämmer innehållet.
+   - **Bokens norm, i alla böcker (Joachim 2026-12-07):** rutan "Så bläddrar du" sist i Inledningen och länkblocken
+     (Öva, Självskattning, Elevboken) läggs alltid till av modulen. De är inget val per bok.
+   - Fysikens egna tillägg ("Vill du gå vidare?", index `E_p`/`E_k`, grundform vid stor bokstav) är val som
+     konsumenten slår på. Modulen innehåller mekanismen, konsumenten bestämmer innehållet.
+   - **En nivå får saknas (Joachim 2026-12-07, kemitillägget §3).** En nivå som inte finns i källan blir en tom fil,
+     `Bok.niva('fordjupning', { avsnitt: [] });`, och boken visar den som "kommer", som bokformatet redan gör.
 2. **`bokskal/FORMAT.md`** blir strömformatets beskrivning, flyttad ur kommentarhuvudet, med vad varje märkning blir för
    block. Det är den beskrivning texterna skrivs efter, i alla böcker.
 3. **Fysikens `verktyg/kap3-omvandlare.js`** blir en tunn konsument: tabellen över texter, `vidare-rutor.js`,
    kommentarhuvudena och anropen till modulen.
 4. **Kemi** får ingen egen omvandlare. Kemi har bara en konsument på samma sätt: en tabell över texterna, kemins
    figurtabeller med `bild` och vilka tillägg kemi använder.
-5. **Kopian:** `omvandlare.js` och `FORMAT.md` följer med i bokskalets kopia, med md5 i samma `KALLA.md` och samma grind.
-   De ligger i `js/bok/` bredvid bok.js. De serveras men används inte av sidan. En kopia och en grind är enklare att hålla
-   samman än två.
+5. **Kopian (Joachim 2026-12-07):** `omvandlare.js` och `FORMAT.md` ligger i `js/bok/` bredvid bok.js, med md5 i samma
+   `KALLA.md` och samma grind. En KALLA och en grind. De serveras men används inte av sidan.
 
 **Mottagningskrav för C.** Fysiken har ett utmapp-läge (`node verktyg/kap3-omvandlare.js --text X <utmapp>`). Alla texter
-i tabellen (30 texter, kapitel 2 och 3) skrivs med den gamla och den nya omvandlaren till var sin tom mapp och ska
-bli **byte-identiska**. `verktyg/ordagrant.js` ska vara grön.
+i tabellen (28 texter, källorna i kapitel 2 och 3) skrivs med den gamla och den nya omvandlaren till var sin tom mapp och
+ska bli **byte-identiska**. `verktyg/ordagrant.js` ska vara grön. (Den första versionen av beställningen sa 30 texter. Det
+var en felräkning: tabellen har 28.)
 
 **Utanför förslaget:** `kap1-omvandlare.js`, `nasta-steg-omvandlare.js` och `iv-dd-omvandlare.js`. Det är fysikens äldre
 omvandlare för innehåll som redan är skrivet. De lämnas orörda.
 
-**Frågor till Joachim (C):**
+**Joachims beslut (C), 2026-12-07:**
 
-1. Är "Så bläddrar du" och länkblocken (Öva, Självskattning, Elevboken) **bokens norm**, alltså på som standard i alla
-   böcker, eller fysikens val? Förslaget ovan gör dem till val som varje bok slår på.
-2. Ska `omvandlare.js` ligga i `js/bok/` med resten av kopian (förslaget), eller i en egen mapp `verktyg/bok/` med en egen
-   KALLA?
+1. "Så bläddrar du" och länkblocken (Öva, Självskattning, Elevboken) är **bokens norm** i alla böcker, inte ett val per
+   bok.
+2. `omvandlare.js` ligger i `js/bok/` med resten av kopian. En KALLA och en grind.
+3. En nivå som saknas i källan blir en tom fil och visas som "kommer". Kemin har inte alltid tre nivåer.
+
+**Delkapitelsidan (Joachim 2026-12-07).** Den fungerar som fysikens i alla böcker: flikarna Föreläsning · Läs · Öva ·
+Elevboken · Musikvideo, texterna A–D och nivåerna. En flik för **Podd** läggs till sist, efter Musikvideo. Den är tonad och
+"kommer" så länge den saknar adress. I mobilen får flikraden brytas på två rader, eftersom mobilen inte styr layouten.
 
 ---
 
