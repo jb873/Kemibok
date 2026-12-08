@@ -59,6 +59,14 @@ blocken före typsättningen.
 `inline()` och `symboler` lämnar därför allt mellan `\(…\)` och `\[…\]` orört och behandlar bara texten utanför. Ingen
 fysiktext innehåller `\(` eller `\[`, så fysikens böcker påverkas inte.
 
+**Formler på egen rad ingår också i formelskyddet (Joachim 2026-12-08).** MathJax ger en formel på egen rad (`\[…\]`)
+`margin: 1em 0`. Marginalen läckte ut genom blocket: brytningen mätte inte den, men en riktig sida gjorde det.
+Kontrolläget sa därför att elevens brytning skilde sig från den provade, och en sida kunde börja med ett tomrum.
+Avståndet behålls (1em ovanför och under). När typsättningen av ett block är klar märker motorn en formel som står först
+eller sist i blocket, och då blir marginalen blockets egen. Sidans första och sista block har ingen marginal, så ingen
+sida börjar med ett tomrum. Provboken har samma uppslag i boken och i kontrolläget och inga problem i kontrolläget på
+1366×633, 1366×768 och 390×664.
+
 ---
 
 ## B — Figurtypen `bild`
