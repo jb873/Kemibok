@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img" aria-labelledby="t">
+  <title id="t">Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.</title>
+  <text x="81" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" data-term="kol">kol</text>
+  <text x="118" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" data-term="+">+</text>
+  <text x="172" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" data-term="syrgas">syrgas</text>
+  <path d="M222.4 88.2H253.6M246.16 82.48Q250.74 87.06 253.6 88.2Q250.74 89.34 246.16 93.92" fill="none" stroke="#2d4a35" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round" data-term="pil"/>
+  <text x="322" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" data-term="koldioxid">koldioxid</text>
+  <text x="118" y="40"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#5a9668" data-etikett="och">och</text>
+  <line x1="118" y1="46" x2="118" y2="72" stroke="#5a9668" stroke-width="1" stroke-linecap="round" data-etikett="och"/>
+  <text x="238" y="40"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#5a9668" data-etikett="pil">reagerar och bildar</text>
+  <line x1="238" y1="46" x2="238" y2="80" stroke="#5a9668" stroke-width="1" stroke-linecap="round" data-etikett="pil"/>
+  <path d="M61 106Q61 112 67 112H129.5Q135.5 112 135.5 118Q135.5 112 141.5 112H204Q210 112 210 106" fill="none" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" data-klammer="utgangsamnen"/>
+  <text x="135.5" y="138"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" data-klammer="utgangsamnen">utgångsämnen</text>
+  <path d="M266 106Q266 112 272 112H316Q322 112 322 118Q322 112 328 112H372Q378 112 378 106" fill="none" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" data-klammer="produkt"/>
+  <text x="322" y="138"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" data-klammer="produkt">produkt</text>
+</svg>

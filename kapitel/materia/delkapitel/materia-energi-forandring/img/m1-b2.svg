@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 244" width="440" height="244" role="img" aria-labelledby="t">
+  <title id="t">Två fält. Vänster: tre grupper av en syreatom och två väteatomer, först tätt ihop som vatten, sedan långt isär som vattenånga. Höger: två kolatomer och två par syreatomer blir två grupper med en kolatom mellan två syreatomer, koldioxid.</title>
+  <rect x="4" y="4" width="212" height="236" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-falt="vanster"/>
+  <text x="110" y="24" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-rubrik="1">Fysikalisk förändring:</text>
+  <text x="110" y="41" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-rubrik="1">vatten kokar</text>
+  <text x="110" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vatten</text>
+  <line x1="110" y1="122" x2="110" y2="136" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="pil"/>
+  <polygon points="110,146 105,136 115,136" fill="#2d4a35" data-del="pil"/>
+  <text x="110" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vattenånga</text>
+  <text x="110" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">Samma grupper,</text>
+  <text x="110" y="234" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">bara längre isär</text>
+  <rect x="224" y="4" width="212" height="236" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-falt="hoger"/>
+  <text x="330" y="24" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-rubrik="1">Kemisk reaktion:</text>
+  <text x="330" y="41" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-rubrik="1">kol brinner</text>
+  <text x="330" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">kol och syre</text>
+  <line x1="330" y1="122" x2="330" y2="136" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="pil"/>
+  <polygon points="330,146 325,136 335,136" fill="#2d4a35" data-del="pil"/>
+  <text x="330" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">koldioxid</text>
+  <text x="330" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">Atomerna sätts ihop</text>
+  <text x="330" y="234" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">på nya sätt</text>
+  <g data-falt="vanster" data-rad="ovre" data-grupp="vatten-1">
+  <circle cx="76.71" cy="79.11" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="93.06" cy="76.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="86" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="vanster" data-rad="ovre" data-grupp="vatten-2">
+  <circle cx="108.59" cy="67.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="119.26" cy="80.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="109" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="vanster" data-rad="ovre" data-grupp="vatten-3">
+  <circle cx="123.74" cy="92.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="134.41" cy="79.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="134" cy="90" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="vanster" data-rad="nedre" data-grupp="vatten-1">
+  <circle cx="31.7" cy="161.57" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="48.3" cy="161.57" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="40" cy="168" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="vanster" data-rad="nedre" data-grupp="vatten-2">
+  <circle cx="113.2" cy="152" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="118.88" cy="167.6" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="110" cy="162" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="vanster" data-rad="nedre" data-grupp="vatten-3">
+  <circle cx="170.28" cy="173.98" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="178.58" cy="159.6" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="180" cy="170" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="hoger" data-rad="ovre" data-grupp="kol-1">
+  <circle cx="258" cy="84" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-falt="hoger" data-rad="ovre" data-grupp="kol-2">
+  <circle cx="286" cy="92" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-falt="hoger" data-rad="ovre" data-grupp="syrgas-1">
+  <circle cx="353.73" cy="82.07" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="338.27" cy="77.93" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="hoger" data-rad="ovre" data-grupp="syrgas-2">
+  <circle cx="399.25" cy="88.62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="384.75" cy="95.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-falt="hoger" data-rad="nedre" data-grupp="koldioxid-1">
+  <circle cx="281" cy="166" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="311" cy="166" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="296" cy="166" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-falt="hoger" data-rad="nedre" data-grupp="koldioxid-2">
+  <circle cx="351" cy="166" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="381" cy="166" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="366" cy="166" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+</svg>

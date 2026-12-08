@@ -1,11 +1,18 @@
 // bilder-svg-materia.js – SVG-bilderna till kapitel 1 Materia, delkapitel 1 "Materia, energi och förändring",
-// text A "Materia och energi" (arbetsordern Kap1-D1-A, 2026-12-07). Kör: node verktyg/bilder-svg-materia.js
+// text A "Materia och energi" (arbetsordern Kap1-D1-A, 2026-12-07), text B "Fysikalisk eller kemisk" och text C
+// "Reaktionsformler i ord" (arbetsordern Kap1-D1-B-C, 2026-12-08). Kör: node verktyg/bilder-svg-materia.js
 //
 //   m1-a1  Vattendroppen förstorad (struktur)                    Standard + Enkel, avsnittet materia
 //   m1-a2  Ficklampans energiomvandling (förlopp, steg 1–3)       Standard + Enkel, avsnittet energi
 //   m1-a3  Atomerna före och efter förbränningen (förlopp, 1–2)   Standard + Enkel, avsnittet bevaras
+//   m1-b1  Sockret löses i vatten (förlopp, steg 1–3)              Standard + Enkel, avsnittet fysikalisk
+//   m1-b2  Fysikalisk förändring och kemisk reaktion (struktur)   Standard + Enkel, avsnittet kemisk
+//   m1-c1  Så läses en reaktionsformel (struktur)                 Standard + Enkel, avsnittet formeln
+//   m1-c3  Samma atomslag före och efter pilen (struktur)          Standard + Enkel, avsnittet materiaprincipen
+//   (m1-b3 är en AI-bild: nyckla-gron.js. m1-c2 är Kolatomens grundfigur k1-a10 utan utpil: bilder-svg-kolatomen.js.)
 //
-// Filnamn: m1-a{n} = Materia, delkapitel 1, figurserie A (källfilens A1–A3). k1-… är upptaget av Organisk kemi.
+// Filnamn: m1-a{n} = Materia, delkapitel 1, figurserie A (källfilens A1–A3), m1-b{n} och m1-c{n} serie B och C.
+// k1-… är upptaget av Organisk kemi. Ordet "molekyl" står inte i bilderna (det införs i delkapitel 3, ordern B–C).
 // Prefixet och sökvägen godkända av Joachim 2026-12-07: kapitel/materia/delkapitel/materia-energi-forandring/img/.
 //
 // Mått: ritade för bokskalets textspalt, 440 enheter breda (Fysikbokens figurer.js: "ungefär i textspaltens bredd").
@@ -23,7 +30,7 @@ const path = require('path');
 const { INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, GUL, r2, txt, linje, cirkel, pil, skrivare } = require('./lib-svg-bokstav.js');
 const VED = '#b08a5c';
 const UT = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'materia-energi-forandring', 'img');
-const FIL = n => `m1-a${n}.svg`;
+const FIL = n => `m1-a${n}.svg`, FILX = id => `m1-${id}.svg`;
 const S = skrivare(UT);
 const W = 440, MINTEXT = 14;
 const rad = g => g * Math.PI / 180;
@@ -187,21 +194,208 @@ const A1 = (() => {
   S.skriv(FIL(3), W, HH, 'Två rutor. Före: en bit ved med kol-, väte- och syreatomer och tre askkorn, samt två par av syreatomer från luften. Efter: två grupper koldioxid, två grupper vatten och tre askkorn. En pil märkt förbränning med gula linjer för ljus och värme går mellan rutorna. Under båda rutorna står samma antal: kol 2, väte 4, syre 6, askkorn 3.', ut);
 }
 
+// ---------- Text B och C (arbetsordern Kap1-D1-B-C, 2026-12-08) ----------
+// samma atomstorlekar som A3 (kol 9, syre 8,5, väte 5,5) och samma grupper: vatten (O–H 10,5, 104,5°), syrgas (O–O 16),
+// koldioxid (C i mitten, O ±15)
+const rC = 9, rO = 8.5, rH = 5.5;
+const RADIE = { C: rC, O: rO, H: rH };
+const vattenGrupp = (x, y, v) => [{ typ: 'O', x, y }, ...[v - 52.25, v + 52.25].map(a => ({ typ: 'H', x: x + 10.5 * Math.cos(rad(a)), y: y + 10.5 * Math.sin(rad(a)) }))];
+const syrgasGrupp = (x, y, v) => [1, -1].map(s => ({ typ: 'O', x: x + s * 8 * Math.cos(rad(v)), y: y + s * 8 * Math.sin(rad(v)) }));
+const koldioxidGrupp = (x, y) => [{ typ: 'O', x: x - 15, y }, { typ: 'O', x: x + 15, y }, { typ: 'C', x, y }];   // kolet ovanpå syret
+// en grupp atomer som <g>: väte under, kol och syre ovanpå (som A3); attribut på gruppen
+const ritaGrupp = (at, gtag) => `  <g ${gtag}>\n` + at.slice().sort((a, b) => (a.typ !== 'H') - (b.typ !== 'H')).map(a => atom(a.x, a.y, RADIE[a.typ], a.typ, '')).join('') + '  </g>\n';
+// ingen atom får överlappa en atom i en annan grupp (tätt ihop är kant i kant)
+const ingenOverlapp = (namn, grupper) => { for (let i = 0; i < grupper.length; i++) for (let j = i + 1; j < grupper.length; j++) for (const a of grupper[i]) for (const b of grupper[j]) {
+  const d = Math.hypot(a.x - b.x, a.y - b.y); if (d < RADIE[a.typ] + RADIE[b.typ] + 0.5) throw new Error(`${namn}: atomerna överlappar (${r2(d)} < ${RADIE[a.typ] + RADIE[b.typ]})`); } };
+// best candidate (som A1): varje ny punkt väljs bland 8 slumpade lägen som ryms, den som ligger längst från de andra
+function placera(rnd, n, omr, ryms, avstand, namn) {
+  const ut = [];
+  for (let i = 0; i < n; i++) {
+    const kand = [];
+    for (let f = 0; kand.length < 8 && f < 50000; f++) { const x = omr[0] + (omr[2] - omr[0]) * rnd(), y = omr[1] + (omr[3] - omr[1]) * rnd(); if (ryms(x, y, ut)) kand.push({ x, y, d: avstand(x, y, ut) }); }
+    if (!kand.length) throw new Error(`${namn}: punkt ${i + 1} ryms inte`);
+    kand.sort((a, b) => b.d - a.d); ut.push(kand[0]);
+  }
+  return ut;
+}
+
+// ---------- B1. Sockret löses i vatten (förlopp, steg 1–3) ----------
+// Tre lika stora rutor, samma utsnitt av vattnet i ett glas. Partiklarna är symboler, inte atomer (ordern): socker en vit
+// sexhörning, vatten en liten ljusblå cirkel, båda med kontur. Lika många sockerpartiklar och lika många vattenpartiklar i
+// alla tre rutorna (kontrollen räknar ur filen). 1: sockret i en kloss längst ned. 2: fyra partiklar har lossnat från
+// klossens kant och ligger bland vattnet. 3: alla utspridda, ingen kloss.
+{
+  const HH = 232, BW = 138, Y0 = 46, Y1 = 196, XS = [4, 151, 298], NS = 12, NV = 28, rS = 7, rV = 5.5, M = 4;
+  const rnd = slump(20261208);
+  const sexhorning = (x, y, r, tag) => `  <polygon points="${[0, 1, 2, 3, 4, 5].map(k => { const a = rad(60 * k - 90); return r2(x + r * Math.cos(a)) + ',' + r2(y + r * Math.sin(a)); }).join(' ')}" fill="${VATE}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round" ${tag}/>\n`;
+  const droppe = (x, y, tag) => cirkel(x, y, rV, VATSKA, INK, 1, tag);
+  // klossen: tre rader med fyra, kant i kant (bikakemönster), längst ned i rutan och i mitten
+  const DXS = rS * Math.sqrt(3);
+  const kloss = cx => { const ut = []; for (let rr = 0; rr < 3; rr++) for (let k = 0; k < 4; k++) ut.push({ x: cx + (k - 1.5) * DXS + (rr % 2 ? DXS / 2 : 0) - DXS / 4, y: Y1 - M - rS - rr * 1.5 * rS, rad: rr }); return ut; };
+  const iRutan = (x, y, r, x0) => x - r >= x0 + M && x + r <= x0 + BW - M && y - r >= Y0 + M && y + r <= Y1 - M;
+  const kant = (x, y, x0) => Math.min(x - x0, x0 + BW - x, y - Y0, Y1 - y);
+  const rutor = XS.map((x0, i) => {
+    const cx = x0 + BW / 2;
+    let socker;
+    if (i === 0) socker = kloss(cx);
+    else if (i === 1) {
+      // den övre raden (fyra) har lossnat och ligger bland vattnet nära klossen
+      const kvar = kloss(cx).filter(s => s.rad < 2);
+      const lossa = placera(rnd, NS - kvar.length, [cx - 58, Y1 - 78, cx + 58, Y1 - M - rS],
+        (x, y, ut) => iRutan(x, y, rS, x0) && [...kvar, ...ut].every(s => Math.hypot(s.x - x, s.y - y) >= 2 * rS + 6),
+        (x, y, ut) => Math.min(...[...kvar, ...ut].map(s => Math.hypot(s.x - x, s.y - y))), 'B1 ruta 2');
+      socker = [...kvar, ...lossa];
+    } else {
+      socker = placera(rnd, NS, [x0, Y0, x0 + BW, Y1], (x, y, ut) => iRutan(x, y, rS, x0) && ut.every(s => Math.hypot(s.x - x, s.y - y) >= 2 * rS + 6),
+        (x, y, ut) => Math.min(2 * kant(x, y, x0), ...ut.map(s => Math.hypot(s.x - x, s.y - y))), 'B1 ruta 3');
+    }
+    const vatten = placera(rnd, NV, [x0, Y0, x0 + BW, Y1],
+      (x, y, ut) => iRutan(x, y, rV, x0) && socker.every(s => Math.hypot(s.x - x, s.y - y) >= rS + rV + 2.5) && ut.every(v => Math.hypot(v.x - x, v.y - y) >= 2 * rV + 2.5),
+      (x, y, ut) => Math.min(2 * kant(x, y, x0), ...socker.map(s => Math.hypot(s.x - x, s.y - y) - rS + rV), ...ut.map(v => Math.hypot(v.x - x, v.y - y))), `B1 ruta ${i + 1}`);
+    return { x0, cx, socker, vatten };
+  });
+  let ut = '';
+  const ETIKETT = [['Sockerbiten', 'läggs i'], ['Partiklarna', 'lossnar'], ['Sockret är', 'utspritt']];
+  rutor.forEach((r, i) => {
+    ut += `  <rect x="${r.x0}" y="${Y0}" width="${BW}" height="${Y1 - Y0}" rx="6" fill="none" stroke="${INK}" stroke-width="1.5" data-ruta="${i + 1}"/>\n`;
+    ut += steg(r.cx, 20, i + 1, ETIKETT[i][0], 'middle') + txt(r.cx, 38, ETIKETT[i][1], 'font-size="15"');
+    ut += `  <g data-ruta="${i + 1}">\n` + r.vatten.map(v => droppe(v.x, v.y, 'data-partikel="vatten"')).join('') + r.socker.map(s => sexhorning(s.x, s.y, rS, 'data-partikel="socker"')).join('') + '  </g>\n';
+  });
+  // förklaringen under rutorna (ingen partikel: inget data-partikel)
+  ut += sexhorning(152, 215, rS, 'data-del="forklaring"') + txt(164, 220, 'socker', 'font-size="14" text-anchor="start"');
+  ut += droppe(244, 215, 'data-del="forklaring"') + txt(255, 220, 'vatten', 'font-size="14" text-anchor="start"');
+  S.skriv(FILX('b1'), W, HH, 'Tre rutor i numrerad ordning. 1: vita sexhörningar för socker ligger tätt ihop som en bit bland ljusblå cirklar för vatten. 2: några sexhörningar har lossnat. 3: alla sexhörningar ligger utspridda bland cirklarna.', ut);
+}
+
+// ---------- B2. Fysikalisk förändring och kemisk reaktion (struktur) ----------
+// Två fält med rubrik överst, en övre och en nedre rad och en nedåtpil emellan. Vänster: tre vattengrupper tätt ihop och
+// samma tre långt isär. Höger: två fria kolatomer och två par syreatomer, sedan två grupper koldioxid. Ingen energi.
+{
+  const HH = 244, Y0 = 4, Y1 = 240, FALT = { vanster: [4, 216], hoger: [224, 436] };
+  const G = [
+    ['vanster', 'ovre', 'vatten-1', vattenGrupp(86, 84, -100)], ['vanster', 'ovre', 'vatten-2', vattenGrupp(109, 78, -40)], ['vanster', 'ovre', 'vatten-3', vattenGrupp(134, 90, -140)],
+    ['vanster', 'nedre', 'vatten-1', vattenGrupp(40, 168, -90)], ['vanster', 'nedre', 'vatten-2', vattenGrupp(110, 162, -20)], ['vanster', 'nedre', 'vatten-3', vattenGrupp(180, 170, -150)],
+    ['hoger', 'ovre', 'kol-1', [{ typ: 'C', x: 258, y: 84 }]], ['hoger', 'ovre', 'kol-2', [{ typ: 'C', x: 286, y: 92 }]],
+    ['hoger', 'ovre', 'syrgas-1', syrgasGrupp(346, 80, 15)], ['hoger', 'ovre', 'syrgas-2', syrgasGrupp(392, 92, -25)],
+    ['hoger', 'nedre', 'koldioxid-1', koldioxidGrupp(296, 166)], ['hoger', 'nedre', 'koldioxid-2', koldioxidGrupp(366, 166)]];
+  for (const f of ['vanster', 'hoger']) for (const rd of ['ovre', 'nedre']) ingenOverlapp(`B2 ${f} ${rd}`, G.filter(g => g[0] === f && g[1] === rd).map(g => g[3]));
+  let ut = '';
+  const RUBRIK = { vanster: ['Fysikalisk förändring:', 'vatten kokar'], hoger: ['Kemisk reaktion:', 'kol brinner'] };
+  const RAD = { vanster: ['vatten', 'vattenånga'], hoger: ['kol och syre', 'koldioxid'] };
+  const UNDER = { vanster: ['Samma grupper,', 'bara längre isär'], hoger: ['Atomerna sätts ihop', 'på nya sätt'] };
+  for (const [f, [x1, x2]] of Object.entries(FALT)) {
+    const cx = (x1 + x2) / 2;
+    ut += `  <rect x="${x1}" y="${Y0}" width="${x2 - x1}" height="${Y1 - Y0}" rx="6" fill="none" stroke="${INK}" stroke-width="1.5" data-falt="${f}"/>\n`;
+    ut += txt(cx, 24, RUBRIK[f][0], 'font-size="15" font-weight="bold" data-rubrik="1"') + txt(cx, 41, RUBRIK[f][1], 'font-size="15" data-rubrik="1"');
+    ut += txt(cx, 116, RAD[f][0], 'font-size="14"') + pil(cx, 122, cx, 146, INK, 2.5, 'data-del="pil"') + txt(cx, 198, RAD[f][1], 'font-size="14"');
+    ut += txt(cx, 218, UNDER[f][0], 'font-size="14"') + txt(cx, 234, UNDER[f][1], 'font-size="14"');
+  }
+  for (const [f, rd, g, at] of G) ut += ritaGrupp(at, `data-falt="${f}" data-rad="${rd}" data-grupp="${g}"`);
+  S.skriv(FILX('b2'), W, HH, 'Två fält. Vänster: tre grupper av en syreatom och två väteatomer, först tätt ihop som vatten, sedan långt isär som vattenånga. Höger: två kolatomer och två par syreatomer blir två grupper med en kolatom mellan två syreatomer, koldioxid.', ut);
+}
+
+// ---------- C1 och C3: reaktionsformeln i ord ----------
+// Formeln i bokens brödtextsnitt (Georgia-fallbacken, som all text i bilderna), orden centrerade på sina x; pilen ritad
+// som i texten (\rightarrow: tunt skaft, öppen böjd spets). Bredderna räknas inte i node: kontrollen i Chromium
+// (rapporten) mäter att klamrarna täcker orden.
+const textpil = (x1, x2, y, fs, tag) => { const h = fs * 0.22;
+  return `  <path d="M${r2(x1)} ${r2(y)}H${r2(x2)}M${r2(x2 - h * 1.3)} ${r2(y - h)}Q${r2(x2 - h * 0.5)} ${r2(y - h * 0.2)} ${r2(x2)} ${r2(y)}Q${r2(x2 - h * 0.5)} ${r2(y + h * 0.2)} ${r2(x2 - h * 1.3)} ${r2(y + h)}" fill="none" stroke="${INK}" stroke-width="${r2(fs * 0.065)}" stroke-linecap="round" stroke-linejoin="round" ${tag}/>\n`; };
+// pos: [[ord, x], …]; pilen '→' ritas mellan x ± 0,6 em på x-höjdens mitt
+const formelRad = (y, fs, pos) => pos.map(([t, x]) => t === '→' ? textpil(x - fs * 0.6, x + fs * 0.6, y - fs * 0.3, fs, 'data-term="pil"')
+  : txt(x, y, t, `font-size="${fs}" data-term="${t}"`)).join('');
+// klammer under orden, spetsen nedåt (i signaturfärg, som etiketterna)
+const klammer = (x1, x2, y, h, tag) => { const m = (x1 + x2) / 2, q = h / 2;
+  return `  <path d="M${r2(x1)} ${r2(y)}Q${r2(x1)} ${r2(y + q)} ${r2(x1 + q)} ${r2(y + q)}H${r2(m - q)}Q${r2(m)} ${r2(y + q)} ${r2(m)} ${r2(y + h)}Q${r2(m)} ${r2(y + q)} ${r2(m + q)} ${r2(y + q)}H${r2(x2 - q)}Q${r2(x2)} ${r2(y + q)} ${r2(x2)} ${r2(y)}" fill="none" stroke="${SIGN}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ${tag}/>\n`; };
+
+// ---------- C1. Så läses en reaktionsformel (struktur) ----------
+{
+  const HH = 148, FS = 26, Y = 96;
+  const POS = [['kol', 81], ['+', 118], ['syrgas', 172], ['→', 238], ['koldioxid', 322]];
+  let ut = formelRad(Y, FS, POS);
+  // etiketterna ovanför: "och" över plustecknet, "reagerar och bildar" över pilen, med en tunn linje ned till tecknet
+  ut += txt(118, 40, 'och', `font-size="14" fill="${SIGN}" data-etikett="och"`) + linje(118, 46, 118, 72, SIGN, 1, 'data-etikett="och"');
+  ut += txt(238, 40, 'reagerar och bildar', `font-size="14" fill="${SIGN}" data-etikett="pil"`) + linje(238, 46, 238, 80, SIGN, 1, 'data-etikett="pil"');
+  // klamrarna under: utgångsämnena (kol + syrgas) och produkten (koldioxid)
+  ut += klammer(61, 210, 106, 12, 'data-klammer="utgangsamnen"') + txt(135.5, 138, 'utgångsämnen', `font-size="15" fill="${SIGN}" data-klammer="utgangsamnen"`);
+  ut += klammer(266, 378, 106, 12, 'data-klammer="produkt"') + txt(322, 138, 'produkt', `font-size="15" fill="${SIGN}" data-klammer="produkt"`);
+  S.skriv(FILX('c1'), W, HH, 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', ut);
+}
+
+// ---------- C3. Samma atomslag före och efter pilen (struktur) ----------
+// Formeln överst som i C1 men mindre, och under varje ämne dess atomer: kol två kolatomer kant i kant (fast kol), syrgas två
+// par syreatomer, koldioxid två grupper. Inga tal i bilden (att räkna atomer kommer i delkapitel 3); kontrollen räknar.
+{
+  const HH = 128, FS = 20, Y = 36, YA = 78;
+  const POS = [['kol', 69], ['+', 108], ['syrgas', 164], ['→', 238], ['koldioxid', 344]];
+  const G = [['vanster', 'kol', [{ typ: 'C', x: 60, y: YA }, { typ: 'C', x: 78.5, y: YA }]],
+    ['vanster', 'syrgas-1', syrgasGrupp(146, YA, 0)], ['vanster', 'syrgas-2', syrgasGrupp(182, YA, 0)],
+    ['hoger', 'koldioxid-1', koldioxidGrupp(316, YA)], ['hoger', 'koldioxid-2', koldioxidGrupp(372, YA)]];
+  for (const s of ['vanster', 'hoger']) ingenOverlapp(`C3 ${s}`, G.filter(g => g[0] === s).map(g => g[2]));
+  let ut = formelRad(Y, FS, POS);
+  for (const [s, g, at] of G) ut += ritaGrupp(at, `data-sida="${s}" data-grupp="${g}"`);
+  ut += txt(124, 118, 'atomslag: kol, syre', `font-size="15" fill="${SIGN}" data-atomslag="vanster"`);
+  ut += txt(344, 118, 'atomslag: kol, syre', `font-size="15" fill="${SIGN}" data-atomslag="hoger"`);
+  S.skriv(FILX('c3'), W, HH, 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol två svarta kolatomer, under syrgas två par röda syreatomer, under koldioxid två grupper med en svart kolatom mellan två röda syreatomer. Under båda sidorna står atomslag: kol, syre.', ut);
+}
+
 // ---------- Kontroll: räknat ur de skrivna filerna ----------
 const kontroll = [];
 const kolla = (namn, ok, info) => kontroll.push({ namn, ok: !!ok, info });
 const attr = (el, n) => { const m = el.match(new RegExp(`\\s${n}="([^"]*)"`)); return m ? m[1] : null; };
 const TILLATNA = new Set([INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, GUL, VED, 'none'].map(s => s.toLowerCase()));
-for (const n of [1, 2, 3]) {
-  const s = S.las(FIL(n));
+const ALLA = [['A1', FIL(1)], ['A2', FIL(2)], ['A3', FIL(3)], ['B1', FILX('b1')], ['B2', FILX('b2')], ['C1', FILX('c1')], ['C3', FILX('c3')]];
+for (const [namn, fil] of ALLA) {
+  const s = S.las(fil);
   const vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
-  kolla(`A${n} mått`, +vb[1] === W && +vb[2] <= 260, `${vb[1]} × ${vb[2]}`);
+  kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 260, `${vb[1]} × ${vb[2]}`);
   const storlekar = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
-  kolla(`A${n} minsta text`, Math.min(...storlekar) >= MINTEXT, `${Math.min(...storlekar)} enheter (${r2(Math.min(...storlekar) * 477 / 440)} px på Chromebook)`);
+  kolla(`${namn} minsta text`, Math.min(...storlekar) >= MINTEXT, `${Math.min(...storlekar)} enheter (${r2(Math.min(...storlekar) * 477 / 440)} px på Chromebook)`);
   const farger = [...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()), utanfor = [...new Set(farger.filter(f => !TILLATNA.has(f)))];
-  kolla(`A${n} palett`, utanfor.length === 0, utanfor.length ? `utanför: ${utanfor.join(', ')}` : `${new Set(farger).size} färger, alla i paletten (+ vedens ${VED} i A3)`);
-  kolla(`A${n} platt`, !/<(linearGradient|radialGradient|filter|pattern)\b|opacity=/.test(s), 'inga gradienter, filter eller genomskinlighet');
-  kolla(`A${n} transparent`, !/<rect[^>]*width="440"[^>]*fill="(?!none)/.test(s), 'ingen bakgrundsyta');
+  kolla(`${namn} palett`, utanfor.length === 0, utanfor.length ? `utanför: ${utanfor.join(', ')}` : `${new Set(farger).size} färger, alla i paletten${namn === 'A3' ? ` (+ vedens ${VED})` : ''}`);
+  kolla(`${namn} platt`, !/<(linearGradient|radialGradient|filter|pattern)\b|opacity=/.test(s), 'inga gradienter, filter eller genomskinlighet');
+  kolla(`${namn} transparent`, !/<rect[^>]*width="440"[^>]*fill="(?!none)/.test(s), 'ingen bakgrundsyta');
+  if (/^[BC]/.test(namn)) kolla(`${namn} inte ordet molekyl`, !/molekyl/i.test(s), 'ordet införs i delkapitel 3');
+}
+// B1: lika många sockerpartiklar och lika många vattenpartiklar i alla tre rutorna (ordern: 12 och 28 är bildens val)
+{
+  const s = S.las(FILX('b1'));
+  const n = [1, 2, 3].map(r => { const m = s.match(new RegExp(`<g data-ruta="${r}">([\\s\\S]*?)<\\/g>`))[1]; return { socker: (m.match(/data-partikel="socker"/g) || []).length, vatten: (m.match(/data-partikel="vatten"/g) || []).length }; });
+  kolla('B1 socker lika i rutorna', n.every(x => x.socker === n[0].socker), n.map((x, i) => `ruta ${i + 1}: ${x.socker}`).join(', '));
+  kolla('B1 vatten lika i rutorna', n.every(x => x.vatten === n[0].vatten), n.map((x, i) => `ruta ${i + 1}: ${x.vatten}`).join(', '));
+  kolla('B1 inga partiklar utanför rutorna', (s.match(/data-partikel=/g) || []).length === n.reduce((a, x) => a + x.socker + x.vatten, 0), `${(s.match(/data-partikel=/g) || []).length} partiklar i filen`);
+  const et = [...s.matchAll(/data-steg-etikett="(\d)"[^>]*><tspan[^>]*>(\d)<\/tspan> ([^<]+)<\/text>\n\s*<text[^>]*>([^<]+)</g)].map(m => `${m[2]} ${m[3]} ${m[4]}`);
+  kolla('B1 etiketterna', et.join(' · ') === '1 Sockerbiten läggs i · 2 Partiklarna lossnar · 3 Sockret är utspritt', et.join(' · '));
+}
+// B2: vänster 3 syre och 6 väte i båda raderna, höger 2 kol och 4 syre i båda raderna
+{
+  const s = S.las(FILX('b2'));
+  const rakna = (f, rd) => { const n = { C: 0, H: 0, O: 0 }; for (const m of s.matchAll(new RegExp(`<g data-falt="${f}" data-rad="${rd}"[^>]*>([\\s\\S]*?)<\\/g>`, 'g'))) for (const a of m[1].matchAll(/data-atom="(\w)"/g)) n[a[1]]++; return n; };
+  const t = n => `C${n.C} H${n.H} O${n.O}`;
+  const vo = rakna('vanster', 'ovre'), vn = rakna('vanster', 'nedre'), ho = rakna('hoger', 'ovre'), hn = rakna('hoger', 'nedre');
+  kolla('B2 vänster: 3 syre och 6 väte i båda raderna', [vo, vn].every(n => n.O === 3 && n.H === 6 && n.C === 0), `övre ${t(vo)} · nedre ${t(vn)}`);
+  kolla('B2 höger: 2 kol och 4 syre i båda raderna', [ho, hn].every(n => n.C === 2 && n.O === 4 && n.H === 0), `övre ${t(ho)} · nedre ${t(hn)}`);
+  kolla('B2 inga atomer utanför raderna', (s.match(/data-atom=/g) || []).length === [vo, vn, ho, hn].reduce((a, n) => a + n.C + n.H + n.O, 0), `${(s.match(/data-atom=/g) || []).length} atomer i filen`);
+  kolla('B2 ingen energi', !/data-energi|#e8c547/i.test(s), 'inget gult, inga energilinjer');
+}
+// C1: formeln i ordning, etiketterna i signaturfärg, formeln i #2d4a35, inga atomer
+{
+  const s = S.las(FILX('c1'));
+  const termer = [...s.matchAll(/data-term="([^"]+)"/g)].map(m => m[1]).join(' ');
+  kolla('C1 formeln', termer === 'kol + syrgas pil koldioxid', termer);
+  const formelFarg = [...s.matchAll(/<(?:text|path)[^>]*data-term="[^"]+"[^>]*>/g)].map(m => (m[0].match(/(?:fill|stroke)="(#[0-9a-fA-F]+)"/) || [])[1]);
+  const etikettFarg = [...s.matchAll(/<(?:text|line|path)[^>]*data-(?:etikett|klammer)="[^"]+"[^>]*>/g)].map(m => (m[0].match(/(?:fill|stroke)="(#[0-9a-fA-F]+)"/) || [])[1]);
+  kolla('C1 färgerna', formelFarg.every(f => f === INK) && etikettFarg.every(f => f === SIGN), `formeln ${[...new Set(formelFarg)]}, etiketterna ${[...new Set(etikettFarg)]}`);
+  kolla('C1 etiketterna', ['och', 'reagerar och bildar', 'utgångsämnen', 'produkt'].every(e => s.includes(`>${e}</text>`)), 'och · reagerar och bildar · utgångsämnen · produkt');
+  kolla('C1 inga atomer', !/data-atom=/.test(s), 'struktur utan atomer');
+}
+// C3: lika många kol- och syreatomer på båda sidor om pilen, och inga tal i bilden
+{
+  const s = S.las(FILX('c3'));
+  const rakna = sida => { const n = { C: 0, H: 0, O: 0 }; for (const m of s.matchAll(new RegExp(`<g data-sida="${sida}"[^>]*>([\\s\\S]*?)<\\/g>`, 'g'))) for (const a of m[1].matchAll(/data-atom="(\w)"/g)) n[a[1]]++; return n; };
+  const v = rakna('vanster'), h = rakna('hoger');
+  kolla('C3 samma antal på båda sidor', v.C === h.C && v.O === h.O && v.H === 0 && h.H === 0, `vänster C${v.C} O${v.O} · höger C${h.C} O${h.O}`);
+  kolla('C3 inga tal i bilden', ![...s.matchAll(/>([^<]*)<\/text>/g)].some(m => /\d/.test(m[1])), 'inga siffror i texterna');
+  kolla('C3 atomslag-raderna', (s.match(/>atomslag: kol, syre<\/text>/g) || []).length === 2, 'atomslag: kol, syre under båda sidorna');
 }
 // A1: varje grupp exakt ett syre och två väte; inget mönster
 {

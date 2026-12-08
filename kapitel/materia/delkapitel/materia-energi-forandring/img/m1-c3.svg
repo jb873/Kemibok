@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 128" width="440" height="128" role="img" aria-labelledby="t">
+  <title id="t">Reaktionsformeln kol plus syrgas pil koldioxid. Under kol två svarta kolatomer, under syrgas två par röda syreatomer, under koldioxid två grupper med en svart kolatom mellan två röda syreatomer. Under båda sidorna står atomslag: kol, syre.</title>
+  <text x="69" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-term="kol">kol</text>
+  <text x="108" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-term="+">+</text>
+  <text x="164" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-term="syrgas">syrgas</text>
+  <path d="M226 30H250M244.28 25.6Q247.8 29.12 250 30Q247.8 30.88 244.28 34.4" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-term="pil"/>
+  <text x="344" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-term="koldioxid">koldioxid</text>
+  <g data-sida="vanster" data-grupp="kol">
+  <circle cx="60" cy="78" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  <circle cx="78.5" cy="78" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-sida="vanster" data-grupp="syrgas-1">
+  <circle cx="154" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="138" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-sida="vanster" data-grupp="syrgas-2">
+  <circle cx="190" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="174" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-sida="hoger" data-grupp="koldioxid-1">
+  <circle cx="301" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="331" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="316" cy="78" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <g data-sida="hoger" data-grupp="koldioxid-2">
+  <circle cx="357" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="387" cy="78" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  <circle cx="372" cy="78" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C" />
+  </g>
+  <text x="124" y="118"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" data-atomslag="vanster">atomslag: kol, syre</text>
+  <text x="344" y="118"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" data-atomslag="hoger">atomslag: kol, syre</text>
+</svg>
