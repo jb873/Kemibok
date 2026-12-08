@@ -338,6 +338,88 @@ const klammer = (x1, x2, y, h, tag) => { const m = (x1 + x2) / 2, q = h / 2;
   S.skriv(FILX('c3'), W, HH, 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol två svarta kolatomer, under syrgas två par röda syreatomer, under koldioxid två grupper med en svart kolatom mellan två röda syreatomer. Under båda sidorna står atomslag: kol, syre.', ut);
 }
 
+// ==================== Delkapitel 2 Atomen (arbetsordern Kap1-D2, 2026-12-08) ====================
+// m2-b2  Syreatomen och natriumatomen (struktur) – SVG-versionen i jämförelsen med Fysikbokens skalmodell (ordern avsnitt 2)
+// m2-d2  Halveringstiden för kol-14 (struktur, stapeldiagram)
+// m2-d3  Kol-14-metoden (förlopp, steg 1–4)
+// Sökvägen är Codes förslag (ordern: "till exempel kapitel/materia/delkapitel/atomen/"), inte beslutad.
+// Atomerna ritas med kemins atombibliotek verktyg/atommodeller.js (Joachims spec 2026-09-12, som Repetitionens
+// skalbilder): proton #C64B3A med vitt +, neutron #8A8A8A, elektron #3D6BA8 med vitt −, skal #2d4a35 3 px.
+// D3:s trädkrona som växten i Kolatomens k1-a10 (signaturfärgen tonad 35 %, kontur i signaturfärgen); plankan i vedens färg.
+const UT2 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'atomen', 'img');
+const S2 = skrivare(UT2), F2 = id => `m2-${id}.svg`;
+const AM = require('./atommodeller.js');
+const tal = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');   // 11400 → "11 400" (mellanslag som tusentalsavgränsare)
+
+// ---------- B2. Syreatomen och natriumatomen (struktur) ----------
+// Skalen inifrån och ut på samma radier i båda atomerna; kärnans partiklar packade tätt (protoner som i A1, neutronerna
+// för den vanligaste isotopen: syre-16, natrium-23). Under atomen namnet med fördelningen och antalet protoner.
+const B2_ATOMER = [{ namn: 'Syre', p: 8, n: 8, skal: [2, 6], cx: 108 }, { namn: 'Natrium', p: 11, n: 12, skal: [2, 8, 1], cx: 326 }];
+{
+  const R = [40, 62, 84], rK = 5.2, rE = 6.5, CY = 99, HH = 238;
+  let ut = '';
+  for (const a of B2_ATOMER) {
+    ut += AM.modell({ cx: a.cx, cy: CY, p: a.p, n: a.n, rK, rE, skal: a.skal.map((e, k) => ({ R: R[k], e, start: e === 8 ? -67.5 : -90 })) },
+      `${a.namn.toLowerCase()}atom`).replace('<g ', `<g data-atomslag="${a.namn}" data-skal="${a.skal.join(',')}" `);
+    const yt = CY + R[2] + rE + 24;
+    ut += txt(a.cx, yt, `<tspan font-weight="bold">${a.namn}</tspan> ${a.skal.join(', ')}`, `font-size="16" data-under="${a.namn}"`);
+    ut += txt(a.cx, yt + 19, `${a.p} protoner`, `font-size="14" data-under="${a.namn}"`);
+  }
+  S2.skriv(F2('b2'), W, HH, 'Två atomer i skalmodellen. Syre med åtta protoner, två elektroner i det inre skalet och sex i det yttre, märkt 2, 6. Natrium med elva protoner, två, åtta och en elektron i tre skal, märkt 2, 8, 1.', ut);
+}
+
+// ---------- D2. Halveringstiden för kol-14 (stapeldiagram) ----------
+// Staplarnas höjd proportionell mot talen (1 000 ↔ HMAX); kontrollen räknar om förhållandet ur filen.
+const D2_DATA = [[0, 1000], [5700, 500], [11400, 250], [17100, 125]];
+{
+  const HH = 222, X0 = 30, Y0 = 186, HMAX = 140, BW = 56, XS = [92, 182, 272, 362];
+  let ut = '';
+  ut += txt(X0, 18, 'kol-14-atomer kvar', 'font-size="15" text-anchor="start" data-axel="y"');
+  ut += linje(X0, 28, X0, Y0, INK, 1.5, 'data-axel="y"') + linje(X0, Y0, 412, Y0, INK, 1.5, 'data-axel="x"');
+  ut += txt(418, Y0 + 5, 'tid', 'font-size="15" text-anchor="start" data-axel="x"');
+  D2_DATA.forEach(([ar, v], i) => {
+    const h = HMAX * v / 1000;
+    ut += `  <rect x="${r2(XS[i] - BW / 2)}" y="${r2(Y0 - h)}" width="${BW}" height="${r2(h)}" fill="${SIGN}" data-stapel="${v}"/>\n`;
+    ut += txt(XS[i], Y0 - h - 7, tal(v), `font-size="15" data-varde="${v}"`);
+    ut += txt(XS[i], Y0 + 20, `${tal(ar)} år`, `font-size="14" data-tid="${ar}"`);
+  });
+  S2.skriv(F2('d2'), W, HH, 'Stapeldiagram över kol-14-atomer kvar. Vid 0 år 1 000, vid 5 700 år 500, vid 11 400 år 250 och vid 17 100 år 125.', ut);
+}
+
+// ---------- D3. Kol-14-metoden (förlopp, steg 1–4) ----------
+// Fyra rutor; i varje en enkel teckning och under den en liggande stapel "andel kol-14" (ramen hel bredd, fyllningen andelen).
+const D3_STEG = [['Trädet', 'lever', 1], ['Trädet', 'dör', 1], ['Efter', '5 700 år', 0.5], ['Efter', '11 400 år', 0.25]];
+{
+  const HH = 212, BW = 99, GAP = 12, Y0 = 46, Y1 = 206, MARK = 136, SB = 79;
+  const KRONA = `fill="${SIGN}" fill-opacity="0.35" stroke="${SIGN}" stroke-width="2"`;
+  let ut = '';
+  D3_STEG.forEach(([l1, l2, andel], i) => {
+    const bx = 4 + i * (BW + GAP), c = bx + BW / 2;
+    ut += steg(c, 18, i + 1, l1, 'middle') + txt(c, 36, l2, 'font-size="15"');
+    ut += `  <rect x="${bx}" y="${Y0}" width="${BW}" height="${Y1 - Y0}" rx="6" fill="none" stroke="${INK}" stroke-width="1.5" data-ruta="${i + 1}"/>\n`;
+    ut += linje(bx + 10, MARK, bx + BW - 10, MARK, INK, 1.2, `data-del="mark"`);
+    if (i === 0) {
+      // levande träd (stam och krona) och koldioxiden som pil in från luften
+      // etiketten överst i rutan, kronan under den (ingen överlappning), pilen snett ned in i kronans vänstra sida
+      const tx = c + 14, ky = 94, kr = 20;
+      ut += `  <g data-del="trad">\n  <rect x="${r2(tx - 5)}" y="${ky + kr - 4}" width="10" height="${MARK - ky - kr + 4}" fill="${VED}" stroke="${INK}" stroke-width="1.2"/>\n  <circle cx="${r2(tx)}" cy="${ky}" r="${kr}" ${KRONA}/>\n  </g>\n`;
+      ut += txt(bx + 10, 64, 'koldioxid', 'font-size="14" text-anchor="start" data-del="koldioxid"');
+      ut += pil(bx + 16, 71, tx - kr * 0.75, ky - kr * 0.55, INK, 2, 'data-del="koldioxid"');
+    } else {
+      // plankan på marken, två ådringslinjer (ingen text på träet)
+      const x1 = c - 34, y1 = MARK - 15;
+      ut += `  <g data-del="planka">\n  <rect x="${r2(x1)}" y="${y1}" width="68" height="14" rx="2" fill="${VED}" stroke="${INK}" stroke-width="1.2"/>\n` +
+        linje(x1 + 8, y1 + 5, x1 + 40, y1 + 5, INK, 0.8) + linje(x1 + 26, y1 + 10, x1 + 60, y1 + 10, INK, 0.8) + '  </g>\n';
+    }
+    const sx = c - SB / 2, sy = 150;
+    ut += `  <rect x="${r2(sx)}" y="${sy}" width="${r2(SB * andel)}" height="12" fill="${SIGN}" data-andel="${andel}"/>\n`;
+    ut += `  <rect x="${r2(sx)}" y="${sy}" width="${SB}" height="12" fill="none" stroke="${INK}" stroke-width="1.2" data-stapelram="${i + 1}"/>\n`;
+    ut += txt(c, 180, 'andel kol-14', 'font-size="14"');
+    if (i === 0) ut += txt(c, 197, 'som i luften', 'font-size="14"');
+  });
+  S2.skriv(F2('d3'), W, HH, 'Fyra steg. 1: ett levande träd tar upp koldioxid, andelen kol-14 är full. 2: trädet har dött och blivit en planka, andelen är fortfarande full. 3: efter 5 700 år är andelen halv. 4: efter 11 400 år är andelen en fjärdedel.', ut);
+}
+
 // ---------- Kontroll: räknat ur de skrivna filerna ----------
 const kontroll = [];
 const kolla = (namn, ok, info) => kontroll.push({ namn, ok: !!ok, info });
@@ -447,7 +529,44 @@ for (const [namn, fil] of ALLA) {
   const g = [...s.matchAll(/<g data-ruta="\w+" data-grupp="([\w-]+)">([\s\S]*?)<\/g>/g)].map(m => `${m[1]}:` + ['C', 'H', 'O'].map(t => (m[2].match(new RegExp(`data-atom="${t}"`, 'g')) || []).length + t).join(''));
   kolla('A3 grupperna', true, g.filter(x => !/aska/.test(x)).join(' '));
 }
+// ---------- Kontroll, delkapitel 2 ----------
+{
+  const TILL2 = new Set([INK, SIGN, VED, AM.F.proton, AM.F.neutron, AM.F.elektron, AM.F.bana, '#fff', 'none'].map(s => s.toLowerCase()));
+  for (const [namn, fil] of [['m2-B2', F2('b2')], ['m2-D2', F2('d2')], ['m2-D3', F2('d3')]]) {
+    const s = S2.las(fil), vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
+    kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 260, `${vb[1]} × ${vb[2]}`);
+    const st = Math.min(...[...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]));
+    kolla(`${namn} minsta text`, st >= MINTEXT, `${st} enheter (${r2(st * 477 / 440)} px på Chromebook)`);
+    const utanfor = [...new Set([...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()).filter(f => !TILL2.has(f)))];
+    kolla(`${namn} palett`, !utanfor.length, utanfor.length ? `utanför: ${utanfor.join(', ')}` : 'alla i paletten (atomfärgerna ur atommodeller.js)');
+    kolla(`${namn} platt`, !/<(linearGradient|radialGradient|filter|pattern)\b/.test(s) && (s.match(/opacity=/g) || []).length === (namn === 'm2-D3' ? 1 : 0), 'inga gradienter eller filter; tonad fyllning bara i D3:s trädkrona (som k1-a10)');
+    kolla(`${namn} inte ordet molekyl eller jon`, !/molekyl|\bjon/i.test(s), 'molekyl införs i delkapitel 3, jon i delkapitel 5');
+  }
+  // B2: protoner, neutroner och elektroner per atom och skal, räknade ur filen och jämförda med texten under atomen
+  const s = S2.las(F2('b2'));
+  for (const a of B2_ATOMER) {
+    const g = s.match(new RegExp(`<g data-atomslag="${a.namn}"[^>]*>([\\s\\S]*?)<\\/g>`))[1];
+    const p = (g.match(/class="proton"/g) || []).length, n = (g.match(/class="neutron"/g) || []).length;
+    const perSkal = [...new Set([...g.matchAll(/data-bana="(\d+)"/g)].map(m => +m[1]))].sort((x, y) => x - y).map(R => (g.match(new RegExp(`class="elektron" data-bana="${R}"`, 'g')) || []).length);
+    const under = [...s.matchAll(new RegExp(`data-under="${a.namn}"[^>]*>([\\s\\S]*?)</text>`, 'g'))].map(m => m[1].replace(/<[^>]+>/g, '')).join(' · ');
+    const tUnder = under.match(/(\d+(?:, \d+)*) · (\d+) protoner/);
+    kolla(`m2-B2 ${a.namn}`, p === a.p && perSkal.join(', ') === a.skal.join(', ') && tUnder && tUnder[1] === perSkal.join(', ') && +tUnder[2] === p && (s.match(/class="bana"/g) || []).length === 5,
+      `${p} protoner, ${n} neutroner, elektroner ${perSkal.join(', ')} (summa ${perSkal.reduce((x, y) => x + y, 0)}) · under: "${under}"`);
+  }
+  // D2: staplarnas höjd i förhållandet 1 000 : 500 : 250 : 125, värdena ovanför stämmer med staplarna
+  const d2 = S2.las(F2('d2'));
+  const st = [...d2.matchAll(/<rect[^>]*height="([\d.]+)"[^>]*data-stapel="(\d+)"/g)].map(m => ({ h: +m[1], v: +m[2] }));
+  kolla('m2-D2 staplarna proportionella', st.length === 4 && st.every(x => Math.abs(x.h / st[0].h - x.v / 1000) < 1e-9), st.map(x => `${x.v}: ${x.h}`).join(' · '));
+  const varden = [...d2.matchAll(/data-varde="\d+"[^>]*>([^<]+)</g)].map(m => m[1]).join(' · '), tider = [...d2.matchAll(/data-tid="\d+"[^>]*>([^<]+)</g)].map(m => m[1]).join(' · ');
+  kolla('m2-D2 värden och tider', varden === '1 000 · 500 · 250 · 125' && tider === '0 år · 5 700 år · 11 400 år · 17 100 år', `${varden} | ${tider}`);
+  // D3: fyllningen full, full, halv, en fjärdedel av ramen
+  const d3 = S2.las(F2('d3'));
+  const fyll = [...d3.matchAll(/width="([\d.]+)"[^>]*data-andel=/g)].map(m => +m[1]), ram = [...d3.matchAll(/width="([\d.]+)"[^>]*data-stapelram=/g)].map(m => +m[1]);
+  kolla('m2-D3 staplarna full, full, halv, fjärdedel', fyll.length === 4 && fyll.every((f, i) => Math.abs(f / ram[i] - [1, 1, 0.5, 0.25][i]) < 1e-9), fyll.map((f, i) => `${f}/${ram[i]}`).join(' · '));
+  const et = [...d3.matchAll(/data-steg-etikett="(\d)"[^>]*><tspan[^>]*>(\d)<\/tspan> ([^<]+)<\/text>\n\s*<text[^>]*>([^<]+)</g)].map(m => `${m[2]} ${m[3]} ${m[4]}`);
+  kolla('m2-D3 etiketterna', et.join(' · ') === '1 Trädet lever · 2 Trädet dör · 3 Efter 5 700 år · 4 Efter 11 400 år', et.join(' · '));
+}
 const fel = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'OK ' : 'FEL'} ${k.namn}: ${k.info}`));
-console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
+console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
 process.exitCode = fel.length ? 1 : 0;

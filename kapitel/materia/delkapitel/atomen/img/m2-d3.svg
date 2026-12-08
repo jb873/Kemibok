@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" width="440" height="212" role="img" aria-labelledby="t">
+  <title id="t">Fyra steg. 1: ett levande träd tar upp koldioxid, andelen kol-14 är full. 2: trädet har dött och blivit en planka, andelen är fortfarande full. 3: efter 5 700 år är andelen halv. 4: efter 11 400 år är andelen en fjärdedel.</title>
+  <text x="53.5" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-steg-etikett="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> Trädet</text>
+  <text x="53.5" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">lever</text>
+  <rect x="4" y="46" width="99" height="160" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="1"/>
+  <line x1="14" y1="136" x2="93" y2="136" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="mark"/>
+  <g data-del="trad">
+  <rect x="62.5" y="110" width="10" height="26" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2"/>
+  <circle cx="67.5" cy="94" r="20" fill="#5a9668" fill-opacity="0.35" stroke="#5a9668" stroke-width="2"/>
+  </g>
+  <text x="14" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-del="koldioxid">koldioxid</text>
+  <line x1="20" y1="71" x2="45" y2="80.23" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-del="koldioxid"/>
+  <polygon points="52.5,83 43.61,83.98 46.38,76.48" fill="#2d4a35" data-del="koldioxid"/>
+  <rect x="14" y="150" width="79" height="12" fill="#5a9668" data-andel="1"/>
+  <rect x="14" y="150" width="79" height="12" fill="none" stroke="#2d4a35" stroke-width="1.2" data-stapelram="1"/>
+  <text x="53.5" y="180" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">andel kol-14</text>
+  <text x="53.5" y="197" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">som i luften</text>
+  <text x="164.5" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-steg-etikett="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> Trädet</text>
+  <text x="164.5" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">dör</text>
+  <rect x="115" y="46" width="99" height="160" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="2"/>
+  <line x1="125" y1="136" x2="204" y2="136" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="mark"/>
+  <g data-del="planka">
+  <rect x="130.5" y="121" width="68" height="14" rx="2" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="138.5" y1="126" x2="170.5" y2="126" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <line x1="156.5" y1="131" x2="190.5" y2="131" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  </g>
+  <rect x="125" y="150" width="79" height="12" fill="#5a9668" data-andel="1"/>
+  <rect x="125" y="150" width="79" height="12" fill="none" stroke="#2d4a35" stroke-width="1.2" data-stapelram="2"/>
+  <text x="164.5" y="180" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">andel kol-14</text>
+  <text x="275.5" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-steg-etikett="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> Efter</text>
+  <text x="275.5" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">5 700 år</text>
+  <rect x="226" y="46" width="99" height="160" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="3"/>
+  <line x1="236" y1="136" x2="315" y2="136" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="mark"/>
+  <g data-del="planka">
+  <rect x="241.5" y="121" width="68" height="14" rx="2" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="249.5" y1="126" x2="281.5" y2="126" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <line x1="267.5" y1="131" x2="301.5" y2="131" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  </g>
+  <rect x="236" y="150" width="39.5" height="12" fill="#5a9668" data-andel="0.5"/>
+  <rect x="236" y="150" width="79" height="12" fill="none" stroke="#2d4a35" stroke-width="1.2" data-stapelram="3"/>
+  <text x="275.5" y="180" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">andel kol-14</text>
+  <text x="386.5" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-steg-etikett="4"><tspan font-weight="bold" fill="#5a9668">4</tspan> Efter</text>
+  <text x="386.5" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">11 400 år</text>
+  <rect x="337" y="46" width="99" height="160" rx="6" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ruta="4"/>
+  <line x1="347" y1="136" x2="426" y2="136" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="mark"/>
+  <g data-del="planka">
+  <rect x="352.5" y="121" width="68" height="14" rx="2" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="360.5" y1="126" x2="392.5" y2="126" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <line x1="378.5" y1="131" x2="412.5" y2="131" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  </g>
+  <rect x="347" y="150" width="19.75" height="12" fill="#5a9668" data-andel="0.25"/>
+  <rect x="347" y="150" width="79" height="12" fill="none" stroke="#2d4a35" stroke-width="1.2" data-stapelram="4"/>
+  <text x="386.5" y="180" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">andel kol-14</text>
+</svg>
