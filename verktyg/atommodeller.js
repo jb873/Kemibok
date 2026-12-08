@@ -27,30 +27,40 @@ function packning(antal, r) {
   return pts.slice(0, antal);
 }
 
-function karna(cx, cy, protoner, neutroner, r) {
+// Valfritt (o, tillagt 2026-12-08 för kemibokens delkapitel 2; utan o blir utdata byte för byte som förut):
+//   o.typer    ['p'|'n', …] i packningsordning (inifrån och ut) – samma lägen i flera steg, bara en partikel byter typ
+//   o.markera  { index: färg } – en fylld cirkel bakom partikeln (som den gula markeringen i KOMPONENTER 9.5)
+//   o.tecken   tjockleken på + och − (standard 2); o.kant kantens tjocklek (standard 1.5)
+function karna(cx, cy, protoner, neutroner, r, o = {}) {
   // typ tilldelas i närhetsordning (blandad klump), men ritas UTIFRÅN OCH IN så att
   // inre partiklar ligger överst och inget tecken täcks av en granne
   const pos = packning(protoner + neutroner, r);
   let p = protoner, n = neutroner, ut = '';
-  const typer = pos.map((q, i) => { let typ; if (p && n) { typ = (i % 2 === 0) ? 'p' : 'n'; } else { typ = p ? 'p' : 'n'; } if (typ === 'p') { p--; } else { n--; } return typ; });
-  pos.map((q, i) => ({ q, typ: typer[i] })).reverse().forEach(({ q, typ }) => {
+  const typer = o.typer || pos.map((q, i) => { let typ; if (p && n) { typ = (i % 2 === 0) ? 'p' : 'n'; } else { typ = p ? 'p' : 'n'; } if (typ === 'p') { p--; } else { n--; } return typ; });
+  const markera = o.markera || {}, tecken = o.tecken || 2, kant = o.kant || 1.5;
+  pos.map((q, i) => ({ q, i, typ: typer[i] })).reverse().forEach(({ q, i, typ }) => {
     const x = r2(cx + q.x), y = r2(cy + q.y);
-    ut += `    <circle class="${typ === 'p' ? 'proton' : 'neutron'}" cx="${x}" cy="${y}" r="${r}" fill="${typ === 'p' ? F.proton : F.neutron}" stroke="#fff" stroke-width="1.5"/>\n`;
+    if (markera[i]) ut += `    <circle class="markering" data-markerad="${typ === 'p' ? 'proton' : 'neutron'}" cx="${x}" cy="${y}" r="${r2(r + 3.2)}" fill="${markera[i]}"/>\n`;
+    ut += `    <circle class="${typ === 'p' ? 'proton' : 'neutron'}" cx="${x}" cy="${y}" r="${r}" fill="${typ === 'p' ? F.proton : F.neutron}" stroke="#fff" stroke-width="${kant}"${markera[i] ? ' data-markerad="1"' : ''}/>\n`;
     if (typ === 'p') {
       const a = r * 0.5;
-      ut += `    <path d="M${r2(x - a)} ${y}H${r2(x + a)}M${x} ${r2(y - a)}V${r2(y + a)}" stroke="#fff" stroke-width="2" stroke-linecap="round"/>\n`;
+      ut += `    <path d="M${r2(x - a)} ${y}H${r2(x + a)}M${x} ${r2(y - a)}V${r2(y + a)}" stroke="#fff" stroke-width="${tecken}" stroke-linecap="round"/>\n`;
     }
   });
   return ut;
 }
 
-function elektroner(cx, cy, R, antal, r, startGrader) {
+// o.markera { index: färg } och o.tecken/o.kant som i karna; o.lagen [[x, y], …] ritar elektronerna på givna lägen
+// (utan skal) i stället för jämnt på cirkeln med radien R
+function elektroner(cx, cy, R, antal, r, startGrader, o = {}) {
   let ut = '';
+  const markera = o.markera || {}, tecken = o.tecken || 2, kant = o.kant || 1.5;
   for (let i = 0; i < antal; i++) {
     const v = ((startGrader + (360 / antal) * i) * Math.PI) / 180;
-    const x = r2(cx + R * Math.cos(v)), y = r2(cy + R * Math.sin(v)), a = r * 0.5;
-    ut += `    <circle class="elektron" data-bana="${R}" cx="${x}" cy="${y}" r="${r}" fill="${F.elektron}" stroke="#fff" stroke-width="1.5"/>\n`;
-    ut += `    <path d="M${r2(x - a)} ${y}H${r2(x + a)}" stroke="#fff" stroke-width="2" stroke-linecap="round"/>\n`;
+    const x = r2(o.lagen ? o.lagen[i][0] : cx + R * Math.cos(v)), y = r2(o.lagen ? o.lagen[i][1] : cy + R * Math.sin(v)), a = r * 0.5;
+    if (markera[i]) ut += `    <circle class="markering" data-markerad="elektron" cx="${x}" cy="${y}" r="${r2(r + 3.2)}" fill="${markera[i]}"/>\n`;
+    ut += `    <circle class="elektron" data-bana="${R}" cx="${x}" cy="${y}" r="${r}" fill="${F.elektron}" stroke="#fff" stroke-width="${kant}"${markera[i] ? ' data-markerad="1"' : ''}/>\n`;
+    ut += `    <path d="M${r2(x - a)} ${y}H${r2(x + a)}" stroke="#fff" stroke-width="${tecken}" stroke-linecap="round"/>\n`;
   }
   return ut;
 }
@@ -66,7 +76,44 @@ function modell(m, titel) {
     m.skal.map(s => elektroner(m.cx, m.cy, s.R, s.e, m.rE, s.start)).join('') + `  </g>\n`;
 }
 
-module.exports = { packning, karna, elektroner, banor, modell, F, r2 };
+// ---------- Molekyler som pinn-kul- och kalottmodell (tillagt 2026-12-08 för kemibokens kapitel 1, delkapitel 3) ----------
+// Färgerna är bokens dämpade CPK-färger (KOMPONENTER 9.1): väte, kol, syre och kväve som i strukturformlerna (9.5),
+// natrium #9b7cc4 och klor #6a9e4f som jonerna i Neutralisation och Salter (Joachim 2026-09-13), svavel #d4c04a som i
+// Salter. Järn ur tabellen i 9.1 (#E06633, ordern för delkapitel 3).
+// Pinn-kul som Repetitionens kulpinnmodell (bilder-svg.js): grå pinne mellan kulorna, en pinne per bindning, kulorna
+// med kontur #2d4a35. Kalott: kulorna går in i varandra, ingen pinne; mittatomen ritas först, de yttre ovanpå.
+const ATOMFARG = { H: '#f5f0e4', C: '#3a3a3a', N: '#3D6BA8', O: '#C0392B', S: '#d4c04a', Cl: '#6a9e4f', Fe: '#E06633', Na: '#9b7cc4' };
+const ATOMRADIE = { H: 0.62, C: 1, N: 0.95, O: 0.93, S: 1.15, Cl: 1.15, Fe: 1.05, Na: 1.2 };   // i kolatomens radie
+const PINNE = 0.6, KALOTT = 0.65, PINNFARG = '#8A8A8A', KONTUR = '#2d4a35';
+// Geometri: mittatomen (index 0) i origo, de bundna atomerna i riktningarna nedan (grader, 0 = höger, 90 = nedåt).
+const GEOMETRI = {
+  H2: ['H', [['H', 0]]], O2: ['O', [['O', 0]]], N2: ['N', [['N', 0]]], CO: ['C', [['O', 0]]],
+  H2O: ['O', [['H', 90 + 52.25], ['H', 90 - 52.25]]],            // 104,5° mellan bindningarna, väteatomerna nedåt
+  CO2: ['C', [['O', 180], ['O', 0]]], SO3: ['S', [['O', -90], ['O', 150], ['O', 30]]],
+  CCl4: ['C', [['Cl', -90], ['Cl', 180], ['Cl', 0], ['Cl', 90]]],  // som strukturformeln: kors (plant)
+};
+// atomerna med absoluta lägen: o.skala (enheter per kolradie), o.vrid (grader), o.kalott
+function molekylAtomer(formel, cx, cy, o = {}) {
+  const s = o.skala || 10, [mitt, yttre] = GEOMETRI[formel], vr = (o.vrid || 0) * Math.PI / 180;
+  const rm = ATOMRADIE[mitt] * s, at = [{ t: mitt, x: 0, y: 0, r: rm }];
+  yttre.forEach(([t, g]) => { const r = ATOMRADIE[t] * s, d = o.kalott ? KALOTT * (rm + r) : rm + r + PINNE * s, v = g * Math.PI / 180;
+    at.push({ t, x: d * Math.cos(v), y: d * Math.sin(v), r }); });
+  // tvåatomiga molekyler centreras mitt emellan atomerna
+  const fx = at.length === 2 ? at[1].x / 2 : 0, fy = at.length === 2 ? at[1].y / 2 : 0;
+  return at.map(a => { const x = a.x - fx, y = a.y - fy;
+    return { t: a.t, r: r2(a.r), x: r2(cx + x * Math.cos(vr) - y * Math.sin(vr)), y: r2(cy + x * Math.sin(vr) + y * Math.cos(vr)) }; });
+}
+const atomKula = (x, y, t, r, extra = '') => `    <circle class="atom" data-atom="${t}" cx="${r2(x)}" cy="${r2(y)}" r="${r2(r)}" fill="${ATOMFARG[t]}" stroke="${KONTUR}" stroke-width="1.2"${extra ? ' ' + extra : ''}/>\n`;
+// en molekyl som <g data-molekyl="H2O">; bindningarna går från mittatomen till var och en av de andra
+function molekyl(cx, cy, formel, o = {}) {
+  const at = molekylAtomer(formel, cx, cy, o), s = o.skala || 10;
+  let ut = `  <g data-molekyl="${formel}"${o.extra ? ' ' + o.extra : ''}>\n`;
+  if (!o.kalott) at.slice(1).forEach(a => { ut += `    <line class="pinne" x1="${at[0].x}" y1="${at[0].y}" x2="${a.x}" y2="${a.y}" stroke="${PINNFARG}" stroke-width="${r2(0.3 * s)}" stroke-linecap="round"/>\n`; });
+  at.forEach(a => { ut += atomKula(a.x, a.y, a.t, a.r); });
+  return ut + '  </g>\n';
+}
+
+module.exports = { packning, karna, elektroner, banor, modell, F, r2, ATOMFARG, ATOMRADIE, molekylAtomer, molekyl, atomKula };
 
 if (require.main === module) {
 // ---------- Kol ----------
