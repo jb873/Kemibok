@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" width="440" height="172" role="img" aria-labelledby="t">
+  <title id="t">Till vänster en syremolekyl, två lika stora röda syreatomer sammanbundna. Till höger en vattenmolekyl, en röd syreatom med två mindre vita väteatomer i en vinkel.</title>
+  <g data-molekyl="O2" data-sida="vanster">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="80.19" y1="66.72" x2="139.81" y2="66.72" stroke="#8A8A8A" stroke-width="5.28" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="80.19" y1="77.28" x2="139.81" y2="77.28" stroke="#8A8A8A" stroke-width="5.28" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="80.19" cy="72" r="20.46" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="139.81" cy="72" r="20.46" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-sida="hoger">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="330" y1="58" x2="288.25" y2="90.33" stroke="#8A8A8A" stroke-width="6.6" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="330" y1="58" x2="371.75" y2="90.33" stroke="#8A8A8A" stroke-width="6.6" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="330" cy="58" r="20.46" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="288.25" cy="90.33" r="13.64" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="371.75" cy="90.33" r="13.64" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="110" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="vanster">grundämne:</text>
+  <text x="110" y="159" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-etikett="vanster">ett atomslag</text>
+  <text x="330" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="hoger">kemisk förening:</text>
+  <text x="330" y="159" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-etikett="hoger">två atomslag</text>
+</svg>

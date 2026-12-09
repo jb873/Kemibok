@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160" role="img" aria-labelledby="t">
+  <title id="t">Tre väteatomer, var och en med en elektron i det inre skalet. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil.</title>
+  <g data-figurdel="väte-1" data-p="1" data-n="0" data-e="1">
+    <circle class="bana" cx="75" cy="50" r="32" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="proton" cx="75" cy="50" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M71 50H79M75 46V54" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="75" cy="18" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M71.75 18H78.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="75" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-1"><tspan font-weight="bold">Vanligt väte</tspan>, väte-1</text>
+  <text x="75" y="134" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-1">1 proton, 0 neutroner</text>
+  <text x="75" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-1">stabil</text>
+  <g data-figurdel="väte-2" data-p="1" data-n="1" data-e="1">
+    <circle class="bana" cx="220" cy="50" r="32" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="234.4" cy="50" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="220" cy="50" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216 50H224M220 46V54" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="220" cy="18" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216.75 18H223.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-2"><tspan font-weight="bold">Deuterium</tspan>, väte-2</text>
+  <text x="220" y="134" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-2">1 proton, 1 neutron</text>
+  <text x="220" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-2">stabil</text>
+  <g data-figurdel="väte-3" data-p="1" data-n="2" data-e="1">
+    <circle class="bana" cx="365" cy="50" r="32" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="350.6" cy="50" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="neutron" cx="379.4" cy="50" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="365" cy="50" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M361 50H369M365 46V54" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="365" cy="18" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M361.75 18H368.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="365" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-3"><tspan font-weight="bold">Tritium</tspan>, väte-3</text>
+  <text x="365" y="134" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-3">1 proton, 2 neutroner</text>
+  <text x="365" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="väte-3">instabil</text>
+</svg>

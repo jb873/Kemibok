@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
+  <title id="t">Formlerna H₂O och CO₂ med molekylerna under. Linjer visar att H₂ är två väteatomer och O en syreatom i vatten, och att C är en kolatom och O₂ två syreatomer i koldioxid.</title>
+  <path class="pekare" data-del="H₂" data-till="1" d="M97.96 55L97.96 80.36" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <path class="pekare" data-del="H₂" data-till="2" d="M81.41 55L81.41 132.85" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <path class="pekare" data-del="O" data-till="0" d="M121.11 55L112.46 108.71" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <g data-molekyl="H2O" data-kolumn="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="110" y1="124" x2="97.96" y2="91.35" stroke="#8A8A8A" stroke-width="4.35" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="110" y1="124" x2="81.41" y2="143.84" stroke="#8A8A8A" stroke-width="4.35" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="110" cy="124" r="13.49" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="97.96" cy="91.35" r="8.99" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="81.41" cy="143.84" r="8.99" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <path class="pekare" data-del="C" data-till="0" d="M308.38 55L308.09 58.61L307.82 62.13L307.58 65.56L307.35 68.91L307.15 72.17L306.97 75.35L306.81 78.44L306.67 81.44L306.55 84.36L306.45 87.19L306.38 89.93L306.32 92.59L306.29 95.16L306.28 97.65L306.29 100.05L306.32 102.36L306.37 104.59L306.45 106.73L306.54 108.78L306.66 110.75L306.8 112.63L306.96 114.43L307.14 116.14L307.34 117.76L307.57 119.3L307.81 120.75L308.08 122.11L308.37 123.39L308.68 124.58L309.01 125.69L309.36 126.71L309.74 127.64L310.13 128.49L310.55 129.25L310.99 129.92L311.45 130.51L311.93 131.01L312.43 131.43L312.95 131.76L313.5 132" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <path class="pekare" data-del="O₂" data-till="1" d="M330 55L330 76.2" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <path class="pekare" data-del="O₂" data-till="2" d="M356.31 55L357.38 60.3L358.37 65.49L359.3 70.55L360.16 75.49L360.95 80.31L361.68 85L362.33 89.58L362.92 94.03L363.43 98.36L363.88 102.57L364.26 106.66L364.58 110.63L364.82 114.47L364.99 118.2L365.1 121.8L365.14 125.28L365.11 128.64L365.01 131.87L364.84 134.99L364.61 137.98L364.3 140.85L363.93 143.6L363.49 146.23L362.97 148.74L362.4 151.13L361.75 153.39L361.03 155.53L360.25 157.55L359.4 159.45L358.47 161.23L357.48 162.88L356.43 164.42L355.3 165.83L354.1 167.12L352.84 168.29L351.51 169.34L350.1 170.26L348.63 171.07L347.1 171.75L345.49 172.31" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round"/>
+  <g data-molekyl="CO2" data-kolumn="CO2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="326.52" y1="132" x2="326.52" y2="91.69" stroke="#8A8A8A" stroke-width="3.48" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="333.48" y1="132" x2="333.48" y2="91.69" stroke="#8A8A8A" stroke-width="3.48" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="2" x1="333.48" y1="132" x2="333.48" y2="172.31" stroke="#8A8A8A" stroke-width="3.48" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="2" x1="326.52" y1="132" x2="326.52" y2="172.31" stroke="#8A8A8A" stroke-width="3.48" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="330" cy="132" r="14.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="330" cy="91.69" r="13.49" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="330" cy="172.31" r="13.49" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="117.11" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="36" text-anchor="end" data-formeldel="H₂">H<tspan font-size="0.7em" dy="7.92">2</tspan></text>
+  <text x="117.11" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="36" text-anchor="start" data-formeldel="O">O</text>
+  <text x="321.45" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="36" text-anchor="end" data-formeldel="C">C</text>
+  <text x="321.45" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="36" text-anchor="start" data-formeldel="O₂">O<tspan font-size="0.7em" dy="7.92">2</tspan></text>
+  <text x="110" y="204" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-rakning="H2O">2 väte + 1 syre</text>
+  <text x="330" y="204" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-rakning="CO2">1 kol + 2 syre</text>
+</svg>

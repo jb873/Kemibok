@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
+  <title id="t">Tre rader. 1: H₂ plus O₂ ger H₂O, syret stämmer inte. 2: två H₂O, nu stämmer syret men inte vätet. 3: två H₂ plus O₂ ger två H₂O, fyra väteatomer och två syreatomer på båda sidor.</title>
+  <text x="14" y="26"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-steg-etikett="1">1</text>
+  <text x="62" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="1" data-term="H2">H<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <text x="104" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="1">+</text>
+  <text x="136" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="1" data-term="O2">O<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <path d="M159 20.6H181M175.85 16.64Q179.02 19.81 181 20.6Q179.02 21.39 175.85 24.56" fill="none" stroke="#2d4a35" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round" data-rad="1"/>
+  <text x="222" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="1" data-term="H2O">H<tspan font-size="0.7em" dy="3.96">2</tspan><tspan dy="-3.96">O</tspan></text>
+  <g data-rad="1" data-molekyler="H2" data-sida="fore">
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="53.64" y1="52" x2="70.36" y2="52" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="53.64" cy="52" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="70.36" cy="52" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="1" data-molekyler="O2" data-sida="fore">
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="50.08" x2="146.84" y2="50.08" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="53.92" x2="146.84" y2="53.92" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="125.16" cy="52" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="146.84" cy="52" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="1" data-molekyler="H2O" data-sida="efter">
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="222" y1="48" x2="206.82" y2="59.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="222" y1="48" x2="237.18" y2="59.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="222" cy="48" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="206.82" cy="59.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="237.18" cy="59.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="276" y="30" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-rad="1" data-rakning="väte">väte 2 = 2</text>
+  <rect x="270" y="37" width="92" height="21" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="0.8" data-markerad="syre"/>
+  <text x="276" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rad="1" data-rakning="syre">syre 2 ≠ 1</text>
+  <text x="14" y="92"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-steg-etikett="2">2</text>
+  <text x="62" y="92" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="2" data-term="H2">H<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <text x="104" y="92" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="2">+</text>
+  <text x="136" y="92" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="2" data-term="O2">O<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <path d="M159 86.6H181M175.85 82.64Q179.02 85.81 181 86.6Q179.02 87.39 175.85 90.56" fill="none" stroke="#2d4a35" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round" data-rad="2"/>
+  <text x="222" y="92" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="2" data-term="H2O"><tspan fill="#5a9668" font-weight="bold" data-markerad="1">2</tspan> H<tspan font-size="0.7em" dy="3.96">2</tspan><tspan dy="-3.96">O</tspan></text>
+  <g data-rad="2" data-molekyler="H2" data-sida="fore">
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="53.64" y1="118" x2="70.36" y2="118" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="53.64" cy="118" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="70.36" cy="118" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="2" data-molekyler="O2" data-sida="fore">
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="116.08" x2="146.84" y2="116.08" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="119.92" x2="146.84" y2="119.92" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="125.16" cy="118" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="146.84" cy="118" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="2" data-molekyler="H2O" data-sida="efter">
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="200" y1="114" x2="184.82" y2="125.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="200" y1="114" x2="215.18" y2="125.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="200" cy="114" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="184.82" cy="125.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="215.18" cy="125.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="244" y1="114" x2="228.82" y2="125.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="244" y1="114" x2="259.18" y2="125.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="244" cy="114" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="228.82" cy="125.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="259.18" cy="125.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="276" y="96" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-rad="2" data-rakning="syre">syre 2 = 2</text>
+  <rect x="270" y="103" width="92" height="21" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="0.8" data-markerad="väte"/>
+  <text x="276" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rad="2" data-rakning="väte">väte 2 ≠ 4</text>
+  <text x="14" y="158"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-steg-etikett="3">3</text>
+  <text x="62" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="3" data-term="H2"><tspan fill="#5a9668" font-weight="bold" data-markerad="1">2</tspan> H<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <text x="104" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="3">+</text>
+  <text x="136" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="3" data-term="O2">O<tspan font-size="0.7em" dy="3.96">2</tspan></text>
+  <path d="M159 152.6H181M175.85 148.64Q179.02 151.81 181 152.6Q179.02 153.39 175.85 156.56" fill="none" stroke="#2d4a35" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round" data-rad="3"/>
+  <text x="222" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-rad="3" data-term="H2O">2 H<tspan font-size="0.7em" dy="3.96">2</tspan><tspan dy="-3.96">O</tspan></text>
+  <g data-rad="3" data-molekyler="H2" data-sida="fore">
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="36.64" y1="184" x2="53.36" y2="184" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="36.64" cy="184" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="53.36" cy="184" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="70.64" y1="184" x2="87.36" y2="184" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="70.64" cy="184" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="87.36" cy="184" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="3" data-molekyler="O2" data-sida="fore">
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="182.08" x2="146.84" y2="182.08" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="125.16" y1="185.92" x2="146.84" y2="185.92" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="125.16" cy="184" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="146.84" cy="184" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-rad="3" data-molekyler="H2O" data-sida="efter">
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="200" y1="180" x2="184.82" y2="191.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="200" y1="180" x2="215.18" y2="191.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="200" cy="180" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="184.82" cy="191.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="215.18" cy="191.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="244" y1="180" x2="228.82" y2="191.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="244" y1="180" x2="259.18" y2="191.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="244" cy="180" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="228.82" cy="191.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="259.18" cy="191.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="276" y="162" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-rad="3" data-rakning="väte">väte 4 = 4</text>
+  <text x="276" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-rad="3" data-rakning="syre">syre 2 = 2</text>
+</svg>

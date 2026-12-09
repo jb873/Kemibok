@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 186" width="440" height="186" role="img" aria-labelledby="t">
+  <title id="t">Fyra rutor. Syre som molekyler av två syreatomer, väte som två väteatomer, kväve som två kväveatomer och järn som tätt packade järnatomer. Alla innehåller bara ett atomslag.</title>
+  <g data-ruta="syre">
+  <rect x="10" y="6" width="96" height="96" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.2" data-ram="1"/>
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="29.28" y1="26.8" x2="52.2" y2="35.14" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="27.8" y1="30.86" x2="50.72" y2="39.2" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="28.54" cy="28.83" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="51.46" cy="37.17" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="65.77" y1="61.22" x2="85.75" y2="47.24" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="68.25" y1="64.76" x2="88.23" y2="50.78" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="67.01" cy="62.99" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="86.99" cy="49.01" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="40.86" y1="67.8" x2="49.2" y2="90.72" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="36.8" y1="69.28" x2="45.14" y2="92.2" stroke="#8A8A8A" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="38.83" cy="68.54" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="47.17" cy="91.46" r="8.37" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="58" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="syre">syre</text>
+  <text x="58" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-formel="syre">O<tspan font-size="0.7em" dy="3.52">2</tspan></text>
+  <g data-ruta="väte">
+  <rect x="118" y="6" width="96" height="96" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.2" data-ram="1"/>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="139.16" y1="29.78" x2="156.84" y2="36.22" stroke="#8A8A8A" stroke-width="2.7" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="139.16" cy="29.78" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="156.84" cy="36.22" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="177.3" y1="61.39" x2="192.7" y2="50.61" stroke="#8A8A8A" stroke-width="2.7" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="177.3" cy="61.39" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="192.7" cy="50.61" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="147.78" y1="71.16" x2="154.22" y2="88.84" stroke="#8A8A8A" stroke-width="2.7" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="147.78" cy="71.16" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="154.22" cy="88.84" r="5.58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="166" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="väte">väte</text>
+  <text x="166" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-formel="väte">H<tspan font-size="0.7em" dy="3.52">2</tspan></text>
+  <g data-ruta="kväve">
+  <rect x="226" y="6" width="96" height="96" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.2" data-ram="1"/>
+  <g data-molekyl="N2">
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="245.6" y1="25.39" x2="268.86" y2="33.85" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="244.37" y1="28.77" x2="267.63" y2="37.23" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="243.14" y1="32.15" x2="266.4" y2="40.61" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle class="atom" data-atom="N" cx="244.37" cy="28.77" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="N" cx="267.63" cy="37.23" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="N2">
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="280.8" y1="60.15" x2="301.08" y2="45.95" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="282.86" y1="63.1" x2="303.14" y2="48.9" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="284.92" y1="66.05" x2="305.2" y2="51.85" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle class="atom" data-atom="N" cx="282.86" cy="63.1" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="N" cx="303.14" cy="48.9" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="N2">
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="258.15" y1="67.14" x2="266.61" y2="90.4" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="254.77" y1="68.37" x2="263.23" y2="91.63" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="3" x1="251.39" y1="69.6" x2="259.85" y2="92.86" stroke="#8A8A8A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle class="atom" data-atom="N" cx="254.77" cy="68.37" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="N" cx="263.23" cy="91.63" r="8.55" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="274" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="kväve">kväve</text>
+  <text x="274" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-formel="kväve">N<tspan font-size="0.7em" dy="3.52">2</tspan></text>
+  <g data-ruta="järn">
+  <rect x="334" y="6" width="96" height="96" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.2" data-ram="1"/>
+    <circle class="atom" data-atom="Fe" cx="351.45" cy="21.45" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="370.35" cy="21.45" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="389.25" cy="21.45" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="408.15" cy="21.45" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="360.9" cy="37.82" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="379.8" cy="37.82" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="398.7" cy="37.82" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="417.6" cy="37.82" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="351.45" cy="54.19" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="370.35" cy="54.19" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="389.25" cy="54.19" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="408.15" cy="54.19" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="360.9" cy="70.55" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="379.8" cy="70.55" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="398.7" cy="70.55" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="417.6" cy="70.55" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="351.45" cy="86.92" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="370.35" cy="86.92" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="389.25" cy="86.92" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Fe" cx="408.15" cy="86.92" r="9.45" fill="#E06633" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="382" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="järn">järn</text>
+  <text x="382" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-formel="järn">Fe</text>
+  <text x="220" y="172" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-gemensam="1">ett atomslag i varje</text>
+</svg>

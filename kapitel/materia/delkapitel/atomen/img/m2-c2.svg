@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 228" width="440" height="228" role="img" aria-labelledby="t">
+  <title id="t">Två kolatomer i skalmodellen, båda med två elektroner i det inre skalet och fyra i det yttre. Båda har 6 protoner och 6 elektroner. Kol-12 har 6 neutroner och masstalet 12. Kol-14 har 8 neutroner och masstalet 14. Skillnaden är markerad.</title>
+  <text x="204" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="Kol-12">Kol-12</text>
+  <g data-figurdel="Kol-12" data-p="6" data-n="6" data-e="6">
+    <circle class="bana" cx="204" cy="86" r="32" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="204" cy="86" r="52" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="204" cy="103.15" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="218.85" cy="94.57" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216.1 94.57H221.6M218.85 91.82V97.32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="218.85" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="204" cy="68.85" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M201.25 68.85H206.75M204 66.1V71.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="189.15" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="194.1" cy="86" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M191.35 86H196.85M194.1 83.25V88.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="199.05" cy="94.57" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="208.95" cy="94.57" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M206.2 94.57H211.7M208.95 91.82V97.32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="213.9" cy="86" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="208.95" cy="77.43" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M206.2 77.43H211.7M208.95 74.68V80.18" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="199.05" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="204" cy="86" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M201.25 86H206.75M204 83.25V88.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="204" cy="54" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M200.75 54H207.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="204" cy="118" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M200.75 118H207.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="204" cy="34" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M200.75 34H207.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="256" cy="86" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M252.75 86H259.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="204" cy="138" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M200.75 138H207.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="152" cy="86" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M148.75 86H155.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="340" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="Kol-14">Kol-14</text>
+  <g data-figurdel="Kol-14" data-p="6" data-n="8" data-e="6">
+    <circle class="bana" cx="340" cy="86" r="32" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="340" cy="86" r="52" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="markering" data-markerad="neutron" cx="330.1" cy="68.85" r="8.7" fill="#5a9668"/>
+    <circle class="neutron" cx="330.1" cy="68.85" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5" data-markerad="1"/>
+    <circle class="markering" data-markerad="neutron" cx="325.15" cy="94.57" r="8.7" fill="#5a9668"/>
+    <circle class="neutron" cx="325.15" cy="94.57" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5" data-markerad="1"/>
+    <circle class="neutron" cx="340" cy="103.15" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="354.85" cy="94.57" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M352.1 94.57H357.6M354.85 91.82V97.32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="354.85" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="340" cy="68.85" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M337.25 68.85H342.75M340 66.1V71.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="325.15" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="330.1" cy="86" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M327.35 86H332.85M330.1 83.25V88.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="335.05" cy="94.57" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="344.95" cy="94.57" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M342.2 94.57H347.7M344.95 91.82V97.32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="349.9" cy="86" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="344.95" cy="77.43" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M342.2 77.43H347.7M344.95 74.68V80.18" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="335.05" cy="77.43" r="5.5" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="340" cy="86" r="5.5" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M337.25 86H342.75M340 83.25V88.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="340" cy="54" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M336.75 54H343.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="32" cx="340" cy="118" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M336.75 118H343.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="340" cy="34" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M336.75 34H343.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="392" cy="86" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M388.75 86H395.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="340" cy="138" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M336.75 138H343.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="52" cx="288" cy="86" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M284.75 86H291.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <line x1="40" y1="152" x2="400" y2="152" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="tabell"/>
+  <text x="44" y="172" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-tabellrad="protoner">protoner</text>
+  <text x="204" y="172" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-12|protoner">6</text>
+  <text x="340" y="172" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-14|protoner">6</text>
+  <text x="44" y="190" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-tabellrad="elektroner">elektroner</text>
+  <text x="204" y="190" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-12|elektroner">6</text>
+  <text x="340" y="190" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-14|elektroner">6</text>
+  <text x="44" y="208" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-tabellrad="neutroner">neutroner</text>
+  <text x="204" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-12|neutroner">6</text>
+  <text x="340" y="208"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" font-weight="bold" data-tabell="Kol-14|neutroner">8</text>
+  <text x="44" y="226" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-tabellrad="masstal">masstal</text>
+  <text x="204" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-tabell="Kol-12|masstal">12</text>
+  <text x="340" y="226"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5a9668" font-weight="bold" data-tabell="Kol-14|masstal">14</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-labelledby="t">
+  <title id="t">En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u.</title>
+  <rect x="182" y="180" width="76" height="8" rx="2" fill="#2d4a35" data-del="fot"/>
+  <line x1="220" y1="42" x2="220" y2="181" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-del="pelare"/>
+  <line x1="88" y1="42" x2="352" y2="42" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-balk="1"/>
+  <circle cx="220" cy="42" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-del="led"/>
+  <line x1="100" y1="42" x2="40" y2="122" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="trad"/>
+  <line x1="100" y1="42" x2="160" y2="122" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="trad"/>
+  <path d="M36 122H164Q150 138 100 138Q50 138 36 122Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-skal="vanster"/>
+  <line x1="340" y1="42" x2="280" y2="122" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="trad"/>
+  <line x1="340" y1="42" x2="400" y2="122" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="trad"/>
+  <path d="M276 122H404Q390 138 340 138Q290 138 276 122Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-skal="hoger"/>
+  <g data-skalinnehall="vanster">
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="89.16" y1="90.08" x2="110.84" y2="90.08" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="89.16" y1="93.92" x2="110.84" y2="93.92" stroke="#8A8A8A" stroke-width="1.92" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="89.16" cy="92" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="110.84" cy="92" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="67.64" y1="109" x2="84.36" y2="109" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="67.64" cy="109" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="84.36" cy="109" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="115.64" y1="109" x2="132.36" y2="109" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="H" cx="115.64" cy="109" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="132.36" cy="109" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-skalinnehall="hoger">
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="316" y1="100" x2="300.82" y2="111.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="316" y1="100" x2="331.18" y2="111.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="316" cy="100" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="300.82" cy="111.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="331.18" cy="111.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="364" y1="100" x2="348.82" y2="111.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="364" y1="100" x2="379.18" y2="111.75" stroke="#8A8A8A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="364" cy="100" r="7.44" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="348.82" cy="111.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="379.18" cy="111.75" r="4.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <text x="100" y="160" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-massa="vanster">2 · 2 u + 32 u = 36 u</text>
+  <text x="340" y="160" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-massa="hoger">2 · 18 u = 36 u</text>
+</svg>

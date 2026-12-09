@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160" role="img" aria-labelledby="t">
+  <title id="t">Tre atomkärnor. Kol-12 med 6 protoner och 6 neutroner. Syre-16 med 8 protoner och 8 neutroner. Väte-1 med en proton och ingen neutron.</title>
+  <g data-figurdel="Kol-12" data-p="6" data-n="6" data-e="0">
+    <circle class="neutron" cx="80" cy="72.94" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="101.6" cy="60.47" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M97.6 60.47H105.6M101.6 56.47V64.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="101.6" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="80" cy="23.06" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M76 23.06H84M80 19.06V27.06" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="58.4" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="72.8" cy="60.47" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M68.8 60.47H76.8M72.8 56.47V64.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="87.2" cy="60.47" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="87.2" cy="35.53" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M83.2 35.53H91.2M87.2 31.53V39.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="72.8" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="65.6" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M61.6 48H69.6M65.6 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="94.4" cy="48" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="80" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M76 48H84M80 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="80" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Kol-12">Kol-12</text>
+  <text x="80" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Kol-12">6 protoner +</text>
+  <text x="80" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Kol-12">6 neutroner = 12</text>
+  <g data-figurdel="Syre-16" data-p="8" data-n="8" data-e="0">
+    <circle class="neutron" cx="205.6" cy="23.06" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="191.2" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M187.2 48H195.2M191.2 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="248.8" cy="48" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="198.4" cy="60.47" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M194.4 60.47H202.4M198.4 56.47V64.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="220" cy="72.94" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="241.6" cy="60.47" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M237.6 60.47H245.6M241.6 56.47V64.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="241.6" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="220" cy="23.06" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216 23.06H224M220 19.06V27.06" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="198.4" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="212.8" cy="60.47" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M208.8 60.47H216.8M212.8 56.47V64.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="227.2" cy="60.47" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="227.2" cy="35.53" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M223.2 35.53H231.2M227.2 31.53V39.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="212.8" cy="35.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="205.6" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M201.6 48H209.6M205.6 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="234.4" cy="48" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="220" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216 48H224M220 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Syre-16">Syre-16</text>
+  <text x="220" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Syre-16">8 protoner +</text>
+  <text x="220" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Syre-16">8 neutroner = 16</text>
+  <g data-figurdel="Väte-1" data-p="1" data-n="0" data-e="0">
+    <circle class="proton" cx="360" cy="48" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M356 48H364M360 44V52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="360" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Väte-1">Väte-1</text>
+  <text x="360" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Väte-1">1 proton +</text>
+  <text x="360" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="Väte-1">0 neutroner = 1</text>
+</svg>

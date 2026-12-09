@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 154" width="440" height="154" role="img" aria-labelledby="t">
+  <title id="t">Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.</title>
+  <g data-molekyl="CO" data-kalott="1" data-namn="kolmonoxid">
+    <circle class="atom" data-atom="O" cx="63.15" cy="54" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="46.85" cy="54" r="13" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="55" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="CO">kol<tspan fill="#5a9668" font-weight="bold" data-raknord="mono">mono</tspan>xid</text>
+  <text x="55" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-formel="CO">CO</text>
+  <g data-molekyl="CO2" data-kalott="1" data-namn="koldioxid">
+    <circle class="atom" data-atom="O" cx="148.69" cy="54" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="181.31" cy="54" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="165" cy="54" r="13" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="165" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="CO2">kol<tspan fill="#5a9668" font-weight="bold" data-raknord="di">di</tspan>oxid</text>
+  <text x="165" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-formel="CO2">CO<tspan font-size="0.7em" dy="3.74">2</tspan></text>
+  <g data-molekyl="SO3" data-kalott="1" data-namn="svaveltrioxid">
+    <circle class="atom" data-atom="O" cx="275" cy="36.42" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="259.78" cy="62.79" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="290.22" cy="62.79" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="S" cx="275" cy="54" r="14.95" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="275" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="SO3">svavel<tspan fill="#5a9668" font-weight="bold" data-raknord="tri">tri</tspan>oxid</text>
+  <text x="275" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-formel="SO3">SO<tspan font-size="0.7em" dy="3.74">3</tspan></text>
+  <g data-molekyl="CCl4" data-kalott="1" data-namn="koltetraklorid">
+    <circle class="atom" data-atom="Cl" cx="385" cy="35.83" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Cl" cx="366.83" cy="54" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Cl" cx="403.17" cy="54" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="Cl" cx="385" cy="72.17" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="385" cy="54" r="13" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="385" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="CCl4">kol<tspan fill="#5a9668" font-weight="bold" data-raknord="tetra">tetra</tspan>klorid</text>
+  <text x="385" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-formel="CCl4">CCl<tspan font-size="0.7em" dy="3.74">4</tspan></text>
+</svg>

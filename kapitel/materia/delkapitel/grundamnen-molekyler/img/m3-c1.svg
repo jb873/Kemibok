@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 134" width="440" height="134" role="img" aria-labelledby="t">
+  <title id="t">Två modeller av en vattenmolekyl. Till vänster en röd syrekula med två vita vätekulor fästa med pinnar. Till höger samma molekyl där kulorna går in i varandra.</title>
+  <g data-molekyl="H2O" data-modell="pinn-kul">
+    <line class="pinne" data-bindning="1" data-ordning="1" x1="110" y1="38" x2="70.15" y2="68.86" stroke="#8A8A8A" stroke-width="6.3" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="2" data-ordning="1" x1="110" y1="38" x2="149.85" y2="68.86" stroke="#8A8A8A" stroke-width="6.3" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="110" cy="38" r="19.53" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="70.15" cy="68.86" r="13.02" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="149.85" cy="68.86" r="13.02" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1" data-modell="kalott">
+    <circle class="atom" data-atom="O" cx="330" cy="48" r="19.53" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="313.27" cy="60.95" r="13.02" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="346.73" cy="60.95" r="13.02" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="110" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-under="pinn-kul">pinn-kul-modell</text>
+  <text x="330" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-under="kalott">kalottmodell</text>
+</svg>
