@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-09 (v1.7)
-**Version:** 1.7 (Kemi)
+**Senast uppdaterad:** 2026-12-09 (v1.8)
+**Version:** 1.8 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -175,6 +175,15 @@ kapitel enligt tabellen:
 - Ett nytt kapitel tar sin begynnelsebokstav om den är ledig, annars en annan ledig bokstav, och skrivs in i tabellen.
 - Numreringen följer delkapitlen i kapitlet, inte en indelning i "delar": kapitelmodellen har ingen sådan nivå.
 - Syror och baser är äldre och har beskrivande filnamn utan prefix. De byts inte.
+
+### Kapitelsidor (v1.8)
+
+Kapitelsidor har ingen kapitel-intro och inga delkapitel-beskrivningar.
+Kapitelsidan = rubrik + delkapitel-lista (romersk siffra + titel + pil).
+Lägg inte till beskrivande brödtext.
+
+- Gäller `kapitel/{kapitel}/index.html`: ingen `<section class="kapitel-intro">` och ingen `<p class="kap-beskrivning">`,
+  inte heller som bortkommenterad platshållare. Klasserna får stå kvar oanvända i CSS.
 
 ### Brödsmulor
 
@@ -1387,6 +1396,8 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.8 (2026-12-09):** DEL 0 – kapitelsidor: ingen kapitel-intro och inga delkapitel-beskrivningar, bara rubrik och
+  delkapitel-lista (Joachim 2026-12-09). Borttagna på alla fyra kapitelsidor.
 - **v1.7 (2026-12-09):** DEL 0 – bildfilernas prefix: kapitelbokstav plus delkapitelnummer (`m1`–`m3`, `k1`–`k6`,
   `h1`), skriven som regel efter praxis (Joachim 2026-12-09, arbetsorder Kap4-D1-A-C Hållbar utveckling).
 - **v1.5 (2026-09-15/16):** DEL 10 – `[formel]`-märkningen är informativ (byggaren upptäcker formler själv); allmänna formler
