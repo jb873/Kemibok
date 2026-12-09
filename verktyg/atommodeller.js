@@ -80,36 +80,44 @@ function modell(m, titel) {
 // Färgerna är bokens dämpade CPK-färger (KOMPONENTER 9.1): väte, kol, syre och kväve som i strukturformlerna (9.5),
 // natrium #9b7cc4 och klor #6a9e4f som jonerna i Neutralisation och Salter (Joachim 2026-09-13), svavel #d4c04a som i
 // Salter. Järn ur tabellen i 9.1 (#E06633, ordern för delkapitel 3).
-// Pinn-kul som Repetitionens kulpinnmodell (bilder-svg.js): grå pinne mellan kulorna, en pinne per bindning, kulorna
-// med kontur #2d4a35. Kalott: kulorna går in i varandra, ingen pinne; mittatomen ritas först, de yttre ovanpå.
+// Pinn-kul som Repetitionens kulpinnmodell (bilder-svg.js): grå pinnar mellan kulorna, kulorna med kontur #2d4a35.
+// Bindningarna ritas som de är (Joachim 2026-12-09): dubbelpinne i O₂ och mellan C och O i CO₂, trippelpinne i N₂, så
+// att bilderna stämmer med strukturformlerna (syre två streck, kol fyra). Flera pinnar är parallella och smalare.
+// Kalott: kulorna går in i varandra, ingen pinne; mittatomen ritas först, de yttre ovanpå.
 const ATOMFARG = { H: '#f5f0e4', C: '#3a3a3a', N: '#3D6BA8', O: '#C0392B', S: '#d4c04a', Cl: '#6a9e4f', Fe: '#E06633', Na: '#9b7cc4' };
 const ATOMRADIE = { H: 0.62, C: 1, N: 0.95, O: 0.93, S: 1.15, Cl: 1.15, Fe: 1.05, Na: 1.2 };   // i kolatomens radie
-const PINNE = 0.6, KALOTT = 0.65, PINNFARG = '#8A8A8A', KONTUR = '#2d4a35';
-// Geometri: mittatomen (index 0) i origo, de bundna atomerna i riktningarna nedan (grader, 0 = höger, 90 = nedåt).
+const PINNE = 0.85, KALOTT = 0.65, PINNFARG = '#8A8A8A', KONTUR = '#2d4a35';
+// Geometri: mittatomen (index 0) i origo, de bundna atomerna i riktningarna nedan (grader, 0 = höger, 90 = nedåt) och
+// bindningens ordning (1 om den saknas). CO och SO₃ ritas bara som kalottmodeller (C3) och har ingen ordning angiven.
 const GEOMETRI = {
-  H2: ['H', [['H', 0]]], O2: ['O', [['O', 0]]], N2: ['N', [['N', 0]]], CO: ['C', [['O', 0]]],
+  H2: ['H', [['H', 0]]], O2: ['O', [['O', 0, 2]]], N2: ['N', [['N', 0, 3]]], CO: ['C', [['O', 0]]],
   H2O: ['O', [['H', 90 + 52.25], ['H', 90 - 52.25]]],            // 104,5° mellan bindningarna, väteatomerna nedåt
-  CO2: ['C', [['O', 180], ['O', 0]]], SO3: ['S', [['O', -90], ['O', 150], ['O', 30]]],
+  CO2: ['C', [['O', 180, 2], ['O', 0, 2]]], SO3: ['S', [['O', -90], ['O', 150], ['O', 30]]],
   CCl4: ['C', [['Cl', -90], ['Cl', 180], ['Cl', 0], ['Cl', 90]]],  // som strukturformeln: kors (plant)
 };
 // atomerna med absoluta lägen: o.skala (enheter per kolradie), o.vrid (grader), o.kalott
 function molekylAtomer(formel, cx, cy, o = {}) {
   const s = o.skala || 10, [mitt, yttre] = GEOMETRI[formel], vr = (o.vrid || 0) * Math.PI / 180;
   const rm = ATOMRADIE[mitt] * s, at = [{ t: mitt, x: 0, y: 0, r: rm }];
-  yttre.forEach(([t, g]) => { const r = ATOMRADIE[t] * s, d = o.kalott ? KALOTT * (rm + r) : rm + r + PINNE * s, v = g * Math.PI / 180;
-    at.push({ t, x: d * Math.cos(v), y: d * Math.sin(v), r }); });
+  yttre.forEach(([t, g, n = 1]) => { const r = ATOMRADIE[t] * s, d = o.kalott ? KALOTT * (rm + r) : rm + r + PINNE * s, v = g * Math.PI / 180;
+    at.push({ t, x: d * Math.cos(v), y: d * Math.sin(v), r, n }); });
   // tvåatomiga molekyler centreras mitt emellan atomerna
   const fx = at.length === 2 ? at[1].x / 2 : 0, fy = at.length === 2 ? at[1].y / 2 : 0;
   return at.map(a => { const x = a.x - fx, y = a.y - fy;
-    return { t: a.t, r: r2(a.r), x: r2(cx + x * Math.cos(vr) - y * Math.sin(vr)), y: r2(cy + x * Math.sin(vr) + y * Math.cos(vr)) }; });
+    return { t: a.t, r: r2(a.r), n: a.n, x: r2(cx + x * Math.cos(vr) - y * Math.sin(vr)), y: r2(cy + x * Math.sin(vr) + y * Math.cos(vr)) }; });
 }
 const atomKula = (x, y, t, r, extra = '') => `    <circle class="atom" data-atom="${t}" cx="${r2(x)}" cy="${r2(y)}" r="${r2(r)}" fill="${ATOMFARG[t]}" stroke="${KONTUR}" stroke-width="1.2"${extra ? ' ' + extra : ''}/>\n`;
-// en molekyl som <g data-molekyl="H2O">; bindningarna går från mittatomen till var och en av de andra
+// en molekyl som <g data-molekyl="H2O"> (kalott: data-kalott="1"); bindningarna går från mittatomen till var och en av
+// de andra, varje pinne med data-bindning (vilken atom) och data-ordning (1, 2 eller 3)
 function molekyl(cx, cy, formel, o = {}) {
   const at = molekylAtomer(formel, cx, cy, o), s = o.skala || 10;
-  let ut = `  <g data-molekyl="${formel}"${o.extra ? ' ' + o.extra : ''}>\n`;
-  if (!o.kalott) at.slice(1).forEach(a => { ut += `    <line class="pinne" x1="${at[0].x}" y1="${at[0].y}" x2="${a.x}" y2="${a.y}" stroke="${PINNFARG}" stroke-width="${r2(0.3 * s)}" stroke-linecap="round"/>\n`; });
-  at.forEach(a => { ut += atomKula(a.x, a.y, a.t, a.r); });
+  let ut = `  <g data-molekyl="${formel}"${o.kalott ? ' data-kalott="1"' : ''}${o.extra ? ' ' + o.extra : ''}>\n`;
+  if (!o.kalott) at.slice(1).forEach((a, k) => {
+    const n = a.n || 1, w = s * [0.3, 0.24, 0.2][n - 1], dx = a.x - at[0].x, dy = a.y - at[0].y, l = Math.hypot(dx, dy), px = -dy / l, py = dx / l;
+    for (let j = 0; j < n; j++) { const f = (j - (n - 1) / 2) * 2 * w;
+      ut += `    <line class="pinne" data-bindning="${k + 1}" data-ordning="${n}" x1="${r2(at[0].x + px * f)}" y1="${r2(at[0].y + py * f)}" x2="${r2(a.x + px * f)}" y2="${r2(a.y + py * f)}" stroke="${PINNFARG}" stroke-width="${r2(w)}" stroke-linecap="round"/>\n`; } });
+  // o.mittOverst (kalott): mittatomen ritas sist, så att den syns och går att räkna (C3)
+  (o.mittOverst ? [...at.slice(1), at[0]] : at).forEach(a => { ut += atomKula(a.x, a.y, a.t, a.r); });
   return ut + '  </g>\n';
 }
 

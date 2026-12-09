@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-labelledby="t">
+  <title id="t">Tre strömkretsar. Med svavel lyser lampan inte. Med kisel lyser den svagt. Med grafit lyser den.</title>
+  <g data-krets="svavel" data-ljus="0">
+  <path d="M70.42 62H18V112H28.44M63.16 112H76.02M120.64 112H134V62H81.58" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="28.44" y="105.8" width="31" height="12.4" rx="1.86" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <rect x="59.44" y="108.9" width="3.72" height="6.2" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <polygon points="76.02,108.28 84.7,110.45 84.7,113.55 76.02,115.72" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="120.64,108.28 111.96,110.45 111.96,113.55 120.64,115.72" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="84.7,108.09 89.61,106.42 96.97,107.26 103.78,106.42 110.6,108.65 111.96,112.56 107.87,116.19 99.69,117.58 92.88,116.46 86.06,117.58 84.7,113.67" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="prov"/>
+  <rect x="70.42" y="55.8" width="11.16" height="8.68" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="76" cy="47.74" r="8.06" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  </g>
+  <text x="76" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="svavel">svavel</text>
+  <text x="76" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="svavel">(icke-metall)</text>
+  <g data-krets="kisel" data-ljus="1">
+  <path d="M214.42 62H162V112H172.44M207.16 112H220.02M264.64 112H278V62H225.58" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="172.44" y="105.8" width="31" height="12.4" rx="1.86" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <rect x="203.44" y="108.9" width="3.72" height="6.2" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <polygon points="220.02,108.28 228.7,110.45 228.7,113.55 220.02,115.72" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="264.64,108.28 255.96,110.45 255.96,113.55 264.64,115.72" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="228.7,108.09 233.61,106.42 240.97,107.26 247.78,106.42 254.6,108.65 255.96,112.56 251.87,116.19 243.69,117.58 236.88,116.46 230.06,117.58 228.7,113.67" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="prov"/>
+  <rect x="214.42" y="55.8" width="11.16" height="8.68" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="220" cy="47.74" r="8.06" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  <path d="M213.6 38.6L211.11 35.04" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  <path d="M213.6 38.6L211.11 35.04" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  <path d="M220 36.58L220 32.24" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  <path d="M220 36.58L220 32.24" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  <path d="M226.4 38.6L228.89 35.04" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  <path d="M226.4 38.6L228.89 35.04" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="4.34"/>
+  </g>
+  <text x="220" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="kisel">kisel</text>
+  <text x="220" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="kisel">(halvmetall)</text>
+  <g data-krets="grafit" data-ljus="2">
+  <path d="M358.42 62H306V112H316.44M351.16 112H364.02M408.64 112H422V62H369.58" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="316.44" y="105.8" width="31" height="12.4" rx="1.86" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <rect x="347.44" y="108.9" width="3.72" height="6.2" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <polygon points="364.02,108.28 372.7,110.45 372.7,113.55 364.02,115.72" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="408.64,108.28 399.96,110.45 399.96,113.55 408.64,115.72" fill="#2d4a35" data-del="klamma"/>
+  <rect x="372.7" y="109.21" width="27.26" height="5.58" rx="1.24" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-del="prov"/>
+  <rect x="358.42" y="55.8" width="11.16" height="8.68" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="364" cy="47.74" r="8.06" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  <path d="M353.51 43.92L342.44 39.89" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M353.51 43.92L342.44 39.89" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M357.6 38.6L350.84 28.95" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M357.6 38.6L350.84 28.95" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M364 36.58L364 24.8" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M364 36.58L364 24.8" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M370.4 38.6L377.16 28.95" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M370.4 38.6L377.16 28.95" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M374.49 43.92L385.56 39.89" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  <path d="M374.49 43.92L385.56 39.89" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="11.78"/>
+  </g>
+  <text x="364" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="grafit">grafit</text>
+  <text x="364" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="grafit">(kol, icke-metall)</text>
+</svg>

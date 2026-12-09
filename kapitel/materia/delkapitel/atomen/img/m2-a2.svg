@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" width="440" height="120" role="img" aria-labelledby="t">
+  <title id="t">Två halvor. Till vänster två positiva laddningar långt ifrån varandra, med pilar som pekar bort från varandra. Till höger en positiv och en negativ laddning tätt intill varandra, med pilar som pekar mot varandra.</title>
+  <line x1="220" y1="8" x2="220" y2="112" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-del="delare"/>
+  <g data-figurdel="lika" data-p="2" data-n="0" data-e="0">
+    <circle class="proton" cx="62" cy="60" r="20" fill="#C64B3A" stroke="#fff" stroke-width="2"/>
+    <path d="M52 60H72M62 50V70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <circle class="proton" cx="152" cy="60" r="20" fill="#C64B3A" stroke="#fff" stroke-width="2"/>
+    <path d="M142 60H162M152 50V70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <line x1="40" y1="60" x2="24" y2="60" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-pil="bort"/>
+  <polygon points="8,60 24,52 24,68" fill="#2d4a35" data-pil="bort"/>
+  <line x1="174" y1="60" x2="192" y2="60" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-pil="bort"/>
+  <polygon points="208,60 192,68 192,52" fill="#2d4a35" data-pil="bort"/>
+  <g data-figurdel="olika" data-p="1" data-n="0" data-e="1">
+    <circle class="proton" cx="282" cy="60" r="20" fill="#C64B3A" stroke="#fff" stroke-width="2"/>
+    <path d="M272 60H292M282 50V70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="372" cy="60" r="20" fill="#3D6BA8" stroke="#fff" stroke-width="2"/>
+    <path d="M362 60H382" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <line x1="304" y1="60" x2="309" y2="60" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-pil="mot"/>
+  <polygon points="325,60 309,68 309,52" fill="#2d4a35" data-pil="mot"/>
+  <line x1="350" y1="60" x2="345" y2="60" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" data-pil="mot"/>
+  <polygon points="329,60 345,52 345,68" fill="#2d4a35" data-pil="mot"/>
+</svg>

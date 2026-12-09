@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-labelledby="t">
+  <title id="t">En strömkrets med batteri och lampa. Mellan två klämmor sitter en koppartråd. Lampan lyser.</title>
+  <g data-krets="koppar" data-ljus="2">
+  <path d="M211 74H90V146H113.4M169.4 146H225.5M314.6 146H350V74H229" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="113.4" y="136" width="50" height="20" rx="3" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <rect x="163.4" y="141" width="6" height="10" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="batteri"/>
+  <polygon points="225.5,140 239.5,143.5 239.5,148.5 225.5,152" fill="#2d4a35" data-del="klamma"/>
+  <polygon points="314.6,140 300.6,143.5 300.6,148.5 314.6,152" fill="#2d4a35" data-del="klamma"/>
+  <path d="M239.5 146H300.6" stroke="#2d4a35" stroke-width="6" stroke-linecap="butt" data-del="prov"/>
+  <path d="M239.5 146H300.6" stroke="#C88033" stroke-width="3.6" stroke-linecap="butt" data-del="prov"/>
+  <rect x="211" y="64" width="18" height="14" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="220" cy="51" r="13" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  <path d="M203.09 44.84L185.23 38.35" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M203.09 44.84L185.23 38.35" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M209.68 36.26L198.78 20.69" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M209.68 36.26L198.78 20.69" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M220 33L220 14" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M220 33L220 14" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M230.32 36.26L241.22 20.69" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M230.32 36.26L241.22 20.69" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M236.91 44.84L254.77 38.35" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  <path d="M236.91 44.84L254.77 38.35" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="19"/>
+  </g>
+  <text x="220" y="184" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-under="koppar">koppar: lampan lyser</text>
+</svg>

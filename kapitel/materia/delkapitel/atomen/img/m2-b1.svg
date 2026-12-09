@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">En kärna med fyra ringar runt sig. Den innersta, K, rymmer högst 2 elektroner. Nästa, L, högst 8. M får 8 hos de 20 första atomslagen och rymmer högst 18. Ytterst N.</title>
+    <circle class="karna" cx="110" cy="110" r="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  <path d="M131.52 120.62A24 24 0 1 1 131.52 99.38" fill="none" stroke="#2d4a35" stroke-width="1.6" data-skal="K"/>
+  <text x="134" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skalnamn="K">K</text>
+  <path d="M156.75 120.9A48 48 0 1 1 156.75 99.1" fill="none" stroke="#2d4a35" stroke-width="1.6" data-skal="L"/>
+  <text x="158" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skalnamn="L">L</text>
+  <path d="M181.16 120.96A72 72 0 1 1 181.16 99.04" fill="none" stroke="#2d4a35" stroke-width="1.6" data-skal="M"/>
+  <text x="182" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skalnamn="M">M</text>
+  <path d="M205.37 120.98A96 96 0 1 1 205.37 99.02" fill="none" stroke="#2d4a35" stroke-width="1.6" data-skal="N"/>
+  <text x="206" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skalnamn="N">N</text>
+  <text x="228" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-lista="1"><tspan font-weight="bold">K:</tspan> högst 2</text>
+  <text x="228" y="92" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-lista="1"><tspan font-weight="bold">L:</tspan> högst 8</text>
+  <text x="228" y="120" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-lista="1"><tspan font-weight="bold">M:</tspan> 8 hos de 20 första</text>
+  <text x="228" y="137" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-lista="1">atomslagen (högst 18)</text>
+  <text x="228" y="165" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-lista="1"><tspan font-weight="bold">N</tspan></text>
+</svg>

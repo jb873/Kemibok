@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" width="440" height="212" role="img" aria-labelledby="t">
+  <title id="t">Modell av en litiumatom. I mitten en liten kärna med tre röda protoner märkta med plus och fyra grå neutroner utan tecken. Runt kärnan två banor med blå elektroner märkta med minus — två på den inre banan och en på den yttre. Kärnan är mycket liten jämfört med atomen som helhet.</title>
+  <g data-figurdel="litium" data-p="3" data-n="4" data-e="3">
+    <circle class="bana" cx="220" cy="106" r="48" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="220" cy="106" r="94" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="212.8" cy="118.47" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="neutron" cx="227.2" cy="118.47" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="227.2" cy="93.53" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M223.2 93.53H231.2M227.2 89.53V97.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="212.8" cy="93.53" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="205.6" cy="106" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M201.6 106H209.6M205.6 102V110" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="234.4" cy="106" r="8" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="220" cy="106" r="8" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M216 106H224M220 102V110" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="48" cx="172" cy="106" r="9" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M167.5 106H176.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="48" cx="268" cy="106" r="9" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M263.5 106H272.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="94" cx="220" cy="12" r="9" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M215.5 12H224.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

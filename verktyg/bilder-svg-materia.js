@@ -356,7 +356,7 @@ const klammer = (x1, x2, y, h, tag) => { const m = (x1 + x2) / 2, q = h / 2;
 // Repetitionens skalbilder): proton #C64B3A med vitt +, neutron #8A8A8A, elektron #3D6BA8 med vitt −, skal #2d4a35.
 // Markeringar: det som flyttar (elektroner i B3, partikeln i D1) har en gul fylld cirkel bakom sig, som den gula
 // markeringen i KOMPONENTER 9.5; det som skiljer (de två extra neutronerna i C2) en i signaturfärgen. Valensskalet i B3
-// ritas i signaturfärgen. Elektroner utan skal (C3) ligger utspridda i ett ljust område (#f5f0e4, väte/rutor).
+// ritas i signaturfärgen. Alla atomer med elektroner ritas med skal (A3 och C2 Joachim 2026-12-08, C3 2026-12-09).
 // D3:s trädkrona som växten i Kolatomens k1-a10 (signaturfärgen tonad 35 %, kontur i signaturfärgen); plankan i vedens färg.
 const UT2 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'atomen', 'img');
 const S2 = skrivare(UT2), F2 = id => `m2-${id}.svg`;
@@ -437,7 +437,6 @@ const D3_STEG = [['Trädet', 'lever', 1], ['Trädet', 'dör', 1], ['Efter', '5 7
 // räknar om protonerna, neutronerna och elektronerna ur filen och jämför dem med texten i bilden.
 const ELR = 6.5;                                                     // elektronens radie (som B2)
 const grupp = (namn, inneh, extra = '') => `  <g data-figurdel="${namn}" ${extra}>\n${inneh}  </g>\n`;
-const ljust = (cx, cy, r) => `    <circle class="omrade" cx="${r2(cx)}" cy="${r2(cy)}" r="${r}" fill="${VATE}"/>\n`;
 const ring = (cx, cy, R, farg = INK, bredd = 3, extra = '') => `    <circle class="bana" cx="${r2(cx)}" cy="${r2(cy)}" r="${R}" fill="none" stroke="${farg}" stroke-width="${bredd}" ${extra}/>\n`;
 const karnskiva = (cx, cy, r) => `    <circle class="karna" cx="${r2(cx)}" cy="${r2(cy)}" r="${r}" fill="${GRA}" stroke="${INK}" stroke-width="1.2"/>\n`;
 const elFria = (lagen, r = ELR, o = {}) => AM.elektroner(0, 0, 0, lagen.length, r, 0, Object.assign({ lagen }, o));
@@ -564,15 +563,15 @@ const C1_KARNOR = [{ namn: 'Kol-12', p: 6, n: 6, x: 80 }, { namn: 'Syre-16', p: 
 // ---------- C3. Vätets tre isotoper (struktur) ----------
 const C3_ATOMER = [{ namn: 'Vanligt väte', iso: 'väte-1', n: 0, stab: 'stabil', x: 75 }, { namn: 'Deuterium', iso: 'väte-2', n: 1, stab: 'stabil', x: 220 }, { namn: 'Tritium', iso: 'väte-3', n: 2, stab: 'instabil', x: 365 }];
 {
-  const HH = 160, cy = 50, RO = 44;
+  const HH = 160, cy = 50;
   let ut = '';
   for (const a of C3_ATOMER) {
-    const v = rad(-40);
-    ut += grupp(a.iso, ljust(a.x, cy, RO) + AM.karna(a.x, cy, 1, a.n, 8) + elFria([[a.x + 33 * Math.cos(v), cy + 33 * Math.sin(v)]]), `data-p="1" data-n="${a.n}" data-e="1"`);
+    // K-skalet med sin enda elektron överst, på samma radie som K-skalet i A3 och C2
+    ut += grupp(a.iso, AM.banor(a.x, cy, [SKALR[0]]) + AM.karna(a.x, cy, 1, a.n, 8) + AM.elektroner(a.x, cy, SKALR[0], 1, ELR, -90), `data-p="1" data-n="${a.n}" data-e="1"`);
     ut += txt(a.x, 116, `<tspan font-weight="bold">${a.namn}</tspan>, ${a.iso}`, `font-size="14" data-under="${a.iso}"`) +
       txt(a.x, 134, `1 proton, ${st(a.n, 'neutron', 'neutroner')}`, `font-size="14" data-under="${a.iso}"`) + txt(a.x, 152, a.stab, `font-size="14" data-under="${a.iso}"`);
   }
-  S2.skriv(F2('c3'), W, HH, 'Tre väteatomer, var och en med en elektron. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil.', ut);
+  S2.skriv(F2('c3'), W, HH, 'Tre väteatomer, var och en med en elektron i det inre skalet. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil.', ut);
 }
 
 // ---------- D1. Kol-14 blir kväve-14 (förlopp, steg 1–3) ----------
@@ -790,7 +789,7 @@ for (const [namn, fil] of ALLA) {
   }
   for (const g of grupper('c3')) {
     const un = texter('c3', `data-under="${g.namn}"`);
-    kolla(`m2-C3 ${g.namn}`, pnOk(g) && g.p === 1 && g.e === 1 && un[1] === `1 proton, ${st(g.n, 'neutron', 'neutroner')}` && un[0].endsWith(g.namn) && +g.namn.split('-')[1] === 1 + g.n,
+    kolla(`m2-C3 ${g.namn}`, pnOk(g) && g.p === 1 && g.e === 1 && g.fria === 0 && g.perBana.join() === '1' && un[1] === `1 proton, ${st(g.n, 'neutron', 'neutroner')}` && un[0].endsWith(g.namn) && +g.namn.split('-')[1] === 1 + g.n,
       `${tx(g)} · under: ${un.join(' / ')}`);
   }
   {
@@ -1030,10 +1029,10 @@ const B3_RUTOR = [['H', 'väte'], ['C', 'kol'], ['N', 'kväve'], ['O', 'syre'], 
 const C3_MOL = [{ m: 'CO', f: 'CO', fore: 'kol', ord: 'mono', efter: 'xid', antal: 1, v: 0 }, { m: 'CO2', f: 'CO₂', fore: 'kol', ord: 'di', efter: 'oxid', antal: 2, v: 0 },
   { m: 'SO3', f: 'SO₃', fore: 'svavel', ord: 'tri', efter: 'oxid', antal: 3, v: 0 }, { m: 'CCl4', f: 'CCl₄', fore: 'kol', ord: 'tetra', efter: 'klorid', antal: 4, v: 0 }];
 {
-  const HH = 154, SK = 10, X = [55, 165, 275, 385];
+  const HH = 154, SK = 13, X = [55, 165, 275, 385];
   let ut = '';
   C3_MOL.forEach((c, i) => {
-    ut += AM.molekyl(X[i], 54, c.m, { skala: SK, vrid: c.v, extra: `data-namn="${c.fore + c.ord + c.efter}"` });
+    ut += AM.molekyl(X[i], 54, c.m, { skala: SK, vrid: c.v, kalott: true, mittOverst: true, extra: `data-namn="${c.fore + c.ord + c.efter}"` });
     ut += txt(X[i], 118, `${c.fore}<tspan fill="${SIGN}" font-weight="bold" data-raknord="${c.ord}">${c.ord}</tspan>${c.efter}`, `font-size="15" data-under="${c.m}"`) + ftxt(X[i], 140, c.f, 17, `data-formel="${c.m}"`);
   });
   S3.skriv(F3('c3'), W, HH, 'Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.', ut);
@@ -1116,14 +1115,22 @@ const D2_RADER = [{ k: [1, 1, 1], ny: null, ordning: ['väte', 'syre'] }, { k: [
     kolla(`${namn} platt`, !/<(linearGradient|radialGradient|filter|pattern|clipPath)\b|opacity=/.test(s), 'inga gradienter, filter, urklipp eller genomskinlighet');
   }
   // molekylerna i en fil: varje <g data-molekyl> med sina atomer och pinnar
-  const molekyler = s => [...s.matchAll(/<g data-molekyl="(\w+)"([^>]*)>([\s\S]*?)\n  <\/g>/g)].map(m => ({ m: m[1], attr: m[2], atomer: [...m[3].matchAll(/data-atom="(\w+)" cx="([\d.-]+)" cy="([\d.-]+)" r="([\d.]+)"/g)].map(a => ({ t: a[1], x: +a[2], y: +a[3], r: +a[4] })), pinnar: (m[3].match(/class="pinne"/g) || []).length }));
+  // bindningarna: varje pinne bär data-bindning (vilken yttre atom) och data-ordning; en dubbelbindning är två pinnar
+  const molekyler = s => [...s.matchAll(/<g data-molekyl="(\w+)"([^>]*)>([\s\S]*?)\n  <\/g>/g)].map(m => { const p = [...m[3].matchAll(/data-bindning="(\d)" data-ordning="(\d)"/g)];
+    const bind = [...new Set(p.map(x => x[1]))].map(b => ({ ordning: +p.find(x => x[1] === b)[2], pinnar: p.filter(x => x[1] === b).length }));
+    return { m: m[1], attr: m[2], kalott: m[2].includes('data-kalott="1"'), atomer: [...m[3].matchAll(/data-atom="(\w+)" cx="([\d.-]+)" cy="([\d.-]+)" r="([\d.]+)"/g)].map(a => ({ t: a[1], x: +a[2], y: +a[3], r: +a[4] })),
+      pinnar: bind.length, bind, streck: (m[3].match(/class="pinne"/g) || []).length }; });
+  // bindningarnas ordning per molekyl (Joachim 2026-12-09: dubbel i O₂ och CO₂, trippel i N₂)
+  const ORDNING = { H2: [1], O2: [2], N2: [3], H2O: [1, 1], CO2: [2, 2] };
   const ATOMER = { H2: 'HH', O2: 'OO', N2: 'NN', CO: 'CO', H2O: 'OHH', CO2: 'COO', SO3: 'SOOO', CCl4: 'CClClClCl' };
   const sammans = at => at.map(a => a.t).sort().join('');
-  const ratt = m => sammans(m.atomer) === [...ATOMER[m.m].matchAll(/[A-Z][a-z]?/g)].map(x => x[0]).sort().join('') && m.pinnar === m.atomer.length - 1;
+  const ratt = m => sammans(m.atomer) === [...ATOMER[m.m].matchAll(/[A-Z][a-z]?/g)].map(x => x[0]).sort().join('') &&
+    (m.kalott ? m.streck === 0 : m.pinnar === m.atomer.length - 1 && m.bind.every((b, k) => b.pinnar === b.ordning && b.ordning === ORDNING[m.m][k]));
+  const bindTxt = m => m.kalott ? 'kalott' : m.bind.map(b => ['', 'enkel', 'dubbel', 'trippel'][b.ordning]).join('+');
   const alla = id => molekyler(las3(id));
   for (const id of ['a1', 'a2', 'a4', 'c1', 'c3', 'd1', 'd2', 'd3']) {
-    const ms = alla(id), fel = ms.filter(m => !(ratt(m) || (m.attr.includes('kalott') && sammans(m.atomer) === sammans(ATOMER[m.m].match(/[A-Z][a-z]?/g).map(t => ({ t }))) && m.pinnar === 0)));
-    kolla(`m3-${id.toUpperCase()} atomer per molekyl`, ms.length && !fel.length, `${ms.length} molekyler: ${[...new Set(ms.map(m => m.m))].map(f => `${f} ${ms.filter(m => m.m === f).length} st (${sammans(ms.find(m => m.m === f).atomer)})`).join(', ')}`);
+    const ms = alla(id), fel = ms.filter(m => !ratt(m));
+    kolla(`m3-${id.toUpperCase()} atomer per molekyl`, ms.length && !fel.length, `${ms.length} molekyler: ${[...new Set(ms.map(m => m.m))].map(f => `${f} ${ms.filter(m => m.m === f).length} st (${sammans(ms.find(m => m.m === f).atomer)}, ${bindTxt(ms.find(m => m.m === f))})`).join(', ')}`);
     // ingen atom överlappar en atom i en annan molekyl
     let min = 1e9; ms.forEach((a, i) => ms.forEach((b, j) => { if (j > i) a.atomer.forEach(p => b.atomer.forEach(q => { min = Math.min(min, Math.hypot(p.x - q.x, p.y - q.y) - p.r - q.r); })); }));
     if (ms.length > 1) kolla(`m3-${id.toUpperCase()} molekylerna överlappar inte`, min >= 1.5, `minsta glipa ${r2(min)} enheter`);
@@ -1180,9 +1187,9 @@ const D2_RADER = [{ k: [1, 1, 1], ny: null, ordning: ['väte', 'syre'] }, { k: [
   // C3: atomerna i varje molekyl stämmer med formeln och räkneordet
   {
     const s = las3('c3'), ms = molekyler(s), TAL = { mono: 1, di: 2, tri: 3, tetra: 4 };
-    const rader = C3_MOL.map((c, i) => { const m = ms[i], yttre = m.atomer.slice(1), f = [...s.matchAll(new RegExp(`data-formel="${c.m}"[^>]*>([\\s\\S]*?)</text>`, 'g'))][0][1].replace(/<[^>]+>/g, '');
+    const rader = C3_MOL.map((c, i) => { const m = ms[i], mt = c.m.match(/^[A-Z][a-z]?/)[0], mi = m.atomer.findIndex(a => a.t === mt), mitt = m.atomer[mi], yttre = m.atomer.filter((_, k) => k !== mi), f = [...s.matchAll(new RegExp(`data-formel="${c.m}"[^>]*>([\\s\\S]*?)</text>`, 'g'))][0][1].replace(/<[^>]+>/g, '');
       const ord = [...s.matchAll(new RegExp(`data-under="${c.m}"[^>]*>([\\s\\S]*?)</text>`, 'g'))][0][1], raknord = ord.match(/data-raknord="(\w+)"/)[1];
-      return { ok: m.m === c.m && ratt(m) && yttre.length === TAL[raknord] && f === c.f.replace(/[₀-₉]/g, x => SUBT[x]), t: `${ord.replace(/<[^>]+>/g, '')} ${f}: ${m.atomer[0].t} + ${yttre.length} ${yttre[0].t} (${raknord} = ${TAL[raknord]})` }; });
+      return { ok: m.m === c.m && ratt(m) && yttre.length === TAL[raknord] && f === c.f.replace(/[₀-₉]/g, x => SUBT[x]), t: `${ord.replace(/<[^>]+>/g, '')} ${f}: ${mitt.t} + ${yttre.length} ${yttre[0].t} (${raknord} = ${TAL[raknord]})` }; });
     kolla('m3-C3 molekylerna stämmer med formeln och räkneordet', rader.every(r => r.ok), rader.map(r => r.t).join(' · '));
   }
   // D1: kolumnerna och antalen
