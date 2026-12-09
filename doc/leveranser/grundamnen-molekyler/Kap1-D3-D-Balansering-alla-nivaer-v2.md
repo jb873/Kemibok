@@ -1,4 +1,6 @@
-# Kapitel 1 Materia · Delkapitel 3 Grundämnen, molekyler och kemiska föreningar · Text D Balansering · alla nivåer · v1 · 2026-12-08
+# Kapitel 1 Materia · Delkapitel 3 Grundämnen, molekyler och kemiska föreningar · Text D Balansering · alla nivåer · v2 · 2026-12-09
+# v2: reaktionsformler som stod mitt i löptexten (Sammanfattning i Standard och Enkel, ett stycke i Enkel) är
+# omskrivna, eftersom lib-notation bara gör en hel \ce{} av formler på egen rad. Inget annat ändrat.
 # v1: Standard skriven av ChatGPT efter Claudes prompt, faktakollad och bearbetad av Claude (bokformatets struktur,
 # inga ändringar i sak). Enkel och Fördjupning skrivna av Claude.
 # Enligt "Projekt 1 Materia – plan för kapitel 1" (projektet Kemi åk 7-9). Strömformat som Fysikboken.
@@ -95,9 +97,9 @@ Det är materiaprincipen uttryckt i siffror. När formeln är balanserad finns s
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
-- En reaktionsformel kan skrivas med kemiska formler: C + O₂ → CO₂.
+- En reaktionsformel kan skrivas med kemiska formler i stället för med ord. Varje ämne byts mot sin formel.
 - En balanserad formel har lika många atomer av varje atomslag på båda sidor om pilen. Man balanserar med koefficienter framför formlerna, aldrig genom att ändra de små siffrorna.
-- Väte och syre: 2 H₂ + O₂ → 2 H₂O. Metan brinner: CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+- När väte och syre bildar vatten behövs koefficienten 2 framför både vätgasen och vattnet. När metan brinner behövs 2 framför både syrgasen och vattnet.
 - Formelmassan är summan av atommassorna: H₂O är 18 u. När formeln är balanserad är massan lika stor före och efter.
 
 ==========================================================================================
@@ -177,7 +179,11 @@ Om det inte står någon siffra framför en formel betyder det en molekyl.
 Vatten, H₂O, har två väteatomer och en syreatom: 1 + 1 + 16 = 18 u. Koldioxid, CO₂, har en kolatom och två syreatomer: 12 + 16 + 16 = 44 u. Syrgas, O₂, har två syreatomer: 16 + 16 = 32 u.
 
 ### Väg före och efter
-Ta formeln 2 H₂ + O₂ → 2 H₂O. Före pilen finns två vätgasmolekyler, som väger 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.
+Ta formeln för vatten igen:
+
+2 H₂ + O₂ → 2 H₂O
+
+Före pilen finns två vätgasmolekyler, som väger 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.
 
 [BILD D3: massan före och efter är lika, struktur]
 
@@ -187,9 +193,9 @@ Massan blir lika stor eftersom det är samma atomer före och efter. De har bara
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
-- En reaktionsformel kan skrivas med formler: C + O₂ → CO₂.
+- En reaktionsformel kan skrivas med formler i stället för ord. Varje ord byts mot sin formel.
 - En balanserad formel har lika många atomer av varje sort på båda sidor. Skriv stora siffror framför, ändra aldrig de små.
-- 2 H₂ + O₂ → 2 H₂O och CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+- Vid väte och syre sätter man 2 framför vätgasen och vattnet. När metan brinner sätter man 2 framför syrgasen och vattnet.
 - Formelmassan är atomernas massor tillsammans. Vatten väger 18 u. Massan är lika stor före och efter.
 
 ==========================================================================================
