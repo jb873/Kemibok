@@ -1231,7 +1231,369 @@ const D2_RADER = [{ k: [1, 1, 1], ny: null, ordning: ['väte', 'syre'] }, { k: [
   }
 }
 
+// =====================================================================================================================
+// Kapitel 4 Hållbar utveckling och kretslopp, delkapitel 1 "Hållbar utveckling", text A "Hållbar utveckling",
+// B "Globala målen" och C "Försiktighetsprincipen" (arbetsordern Kap4-D1-A-C, 2026-12-09). Alla på Standard och Enkel.
+//
+//   h1-a1  Grundvattnet räcker eller tar slut (struktur, jämförelse)
+//   h1-a2  Hållbar utvecklings tre dimensioner (struktur, Venndiagram efter Joachims förlaga)
+//   h1-a3  Mobiltelefonen i de tre dimensionerna (struktur)
+//   h1-b1  Tre mål i de tre dimensionerna (struktur, samma Venndiagram, mindre)
+//   h1-b2  Sex mål och kemin (struktur, lista utan radnummer)
+//   h1-b3  Mobiltelefonen och de globala målen (struktur)
+//   h1-c1  Att vänta på bevis eller agera i tid (förlopp, steg 1–3 i två rader)
+//   h1-c2  DDT i en näringskedja (förlopp, steg 1–4)
+//   h1-c3  Hur PFAS sprids (förlopp, steg 1–4)
+//
+// Prefix h1- (kapitel 4, delkapitel 1) som m1–m3 och k1–k6; KOMPONENTER har ingen skriven prefixregel.
+// De tre dimensionerna har samma ordning (ekologisk, ekonomisk, social) och samma tonplattor i A2, A3 och B1: de ljusa
+// grupptonerna ur periodiska systemet (bilder-svg.js, GRUPPFARG) – grön #c8d8b3, sand #e8d6a6, blå #bfd2dc, samma
+// färgfamiljer som i förlagans Venndiagram. Bilderna är platta utan genomskinlighet, så överlappen fylls med den ljusa
+// papperstonen #f5f0e4 (väte/VATE) i stället för en blandfärg. FN:s målikoner och målfärger används inte: målen står som
+// nummer (signaturfärg) och namn (textfärg). Biblioteket har inga organismkonturer, så C2 har bara namnen (ordern).
+// Mobilkonturen (A3, B3) och ägget (C2) är ordnade i arbetsordern; B3:s mobil är tecken för tecken densamma som A3:s.
+const UT4 = path.join(__dirname, '..', 'kapitel', 'hallbar-utveckling', 'delkapitel', 'hallbar-utveckling', 'img');
+const S4 = skrivare(UT4), F4 = id => `h1-${id}.svg`;
+const DIM = ['ekologisk', 'ekonomisk', 'social'];
+const TON = { ekologisk: '#c8d8b3', ekonomisk: '#e8d6a6', social: '#bfd2dc' };
+// flera rader text under varandra
+const flera = (x, y, rader, fs, lh, extra = '') => rader.map((t, i) => txt(x, y + i * lh, t, `font-size="${fs}" ${extra}`)).join('');
+// stegnummer på egen rad (förlopp): signaturfärg, fetstil
+const nummer = (x, y, n, extra = '') => txt(x, y, n, `font-size="16" font-weight="bold" fill="${SIGN}" data-steg="${n}" ${extra}`);
+// enkel kontur av en mobiltelefon: skal, skärm, högtalare, knapp
+const telefon = (cx, top, h) => { const w = r2(h * 0.54);
+  return `  <g data-del="telefon">\n` + rekt(cx - w / 2, top, w, h, 'none', `rx="${r2(h * 0.1)}" stroke="${INK}" stroke-width="2"`) +
+    rekt(cx - w / 2 + 3.5, top + h * 0.14, w - 7, h * 0.7, 'none', `rx="1.5" stroke="${INK}" stroke-width="1.2"`) +
+    linje(cx - w * 0.15, top + h * 0.07, cx + w * 0.15, top + h * 0.07, INK, 1.5) + cirkel(cx, top + h * 0.925, r2(h * 0.035), 'none', INK, 1.2) + '  </g>\n'; };
+const TELEFON = [220, 4, 54];   // samma mobil i A3 och B3
+
+// Venndiagram med förlagans placering: ekologisk uppe till vänster, social uppe till höger, ekonomisk nere i mitten.
+// k1: avståndet mellan de övre mittpunkterna, k2: hur långt under dem den nedre ligger (båda i radier).
+const VK1 = 1.2, VK2 = 0.78;
+const vennMitt = (cx, cy, r) => ({ ekologisk: [cx - VK1 * r / 2, cy - VK2 * r / 2], social: [cx + VK1 * r / 2, cy - VK2 * r / 2], ekonomisk: [cx, cy + VK2 * r / 2] });
+const PAR = [['ekologisk', 'ekonomisk'], ['ekologisk', 'social'], ['ekonomisk', 'social']];
+function venn(cx, cy, r) {
+  const C = vennMitt(cx, cy, r);
+  let ut = '';
+  for (const d of DIM) ut += cirkel(C[d][0], C[d][1], r, TON[d], 'none', 0, `data-dimension="${d}"`);
+  for (const [a, b] of PAR) {   // överlappet mellan två cirklar: två bågar mellan skärningspunkterna
+    const [x1, y1] = C[a], [x2, y2] = C[b], dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), h = Math.sqrt(r * r - d * d / 4);
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, nx = -dy / d, ny = dx / d, P = [mx + nx * h, my + ny * h], Q = [mx - nx * h, my - ny * h];
+    ut += `  <path d="M${r2(P[0])} ${r2(P[1])}A${r} ${r} 0 0 1 ${r2(Q[0])} ${r2(Q[1])}A${r} ${r} 0 0 1 ${r2(P[0])} ${r2(P[1])}Z" fill="${VATE}" data-overlapp="${a}+${b}"/>\n`;
+  }
+  for (const d of DIM) ut += cirkel(C[d][0], C[d][1], r, 'none', INK, 1.5, `data-kontur="${d}"`);
+  return { ut, C };
+}
+const H1 = {};   // lägen som kontrollerna behöver
+
+// ---------- A1. Grundvattnet räcker eller tar slut (struktur, jämförelse) ----------
+// Två genomskärningar med samma brunn och samma regn. Vänster: en grundvattenyta, ovanför brunnens botten.
+// Höger: ytan "i dag" (streckad, samma höjd som till vänster) och "om många år" (heldragen, under brunnens botten);
+// det blå lagret ritas i det senare läget, så att brunnen står torr – det bildtexten under säger.
+{
+  const HH = 236, PW = 204, X = [8, 228], YS = 62, YB = 204, BX = 62, BT = 48, BB = 158, WT = 112, WT2 = 182;
+  const PANEL = [{ titel: 'uttag = påfyllning', under: 'vattnet räcker', yta: [WT] }, { titel: 'uttag &gt; påfyllning', under: 'brunnen sinar', yta: [WT, WT2] }];
+  let ut = '';
+  PANEL.forEach((p, i) => {
+    const x0 = X[i], vy = p.yta[p.yta.length - 1];
+    ut += `  <g data-panel="${i + 1}">\n`;
+    ut += txt(x0 + PW / 2, 16, p.titel, 'font-size="15" font-weight="bold"');
+    [[18, 27], [40, 39], [96, 25], [124, 40], [154, 28], [184, 41]].forEach(([dx, y]) => {
+      ut += `  <path d="M${x0 + dx} ${y}q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="${VATSKA}" stroke="${INK}" stroke-width="0.9" data-regn="1"/>\n`; });
+    ut += rekt(x0, vy, PW, YB - vy, VATSKA, 'data-del="grundvatten"');
+    // brunnen: schaktet, vatten i schaktet upp till ytan om ytan ligger över botten
+    ut += rekt(x0 + BX - 8, BT, 16, BB - BT, VATE, 'data-del="schakt"');
+    if (vy < BB) ut += rekt(x0 + BX - 8, vy, 16, BB - vy, VATSKA, 'data-del="vatten-i-brunnen"');
+    ut += rekt(x0 + BX - 8, BT, 16, BB - BT, 'none', `stroke="${INK}" stroke-width="1.5" data-brunn="${BB}"`);
+    ut += rekt(x0, YS, PW, YB - YS, 'none', `stroke="${INK}" stroke-width="1.5" data-del="mark"`) + linje(x0, YS, x0 + PW, YS, INK, 2.5, 'data-del="markyta"');
+    if (p.yta.length === 1) ut += linje(x0, WT, x0 + PW, WT, INK, 2, `data-yta="${WT}"`);
+    else {
+      ut += linje(x0, WT, x0 + PW, WT, INK, 1.5, `stroke-dasharray="6 4" data-yta="${WT}" data-lage="i dag"`) + txt(x0 + PW - 6, WT - 6, 'i dag', 'font-size="14" text-anchor="end"');
+      ut += linje(x0, WT2, x0 + PW, WT2, INK, 2, `data-yta="${WT2}" data-lage="om många år"`) + txt(x0 + PW - 6, WT2 - 6, 'om många år', 'font-size="14" text-anchor="end"');
+    }
+    ut += txt(x0 + PW / 2, 226, p.under, 'font-size="15"') + '  </g>\n';
+  });
+  H1.a1 = { BB, WT, WT2 };
+  S4.skriv(F4('a1'), W, HH, 'Två genomskärningar av mark med en brunn. Till vänster ligger grundvattnet kvar på samma nivå. Till höger sjunker grundvattnet med tiden till under brunnens botten.', ut);
+}
+
+// ---------- A2. Hållbar utvecklings tre dimensioner (struktur, Venn) ----------
+// Förlagan: samma placering av cirklarna. Förlagans extra text ("hållbarhet" under varje namn, "Miljö och natur",
+// "Människor", "Resurser och ekonomi") tas inte med (ordern) utan rapporteras.
+{
+  const R = 86, CX = 220, CY = 4 + R + VK2 * R / 2, HH = Math.ceil(CY + VK2 * R / 2 + R + 4);
+  const { ut: v, C } = venn(CX, CY, R);
+  let ut = v;
+  const NAMN = { ekologisk: [C.ekologisk[0] - 0.36 * R, C.ekologisk[1] - 0.22 * R], social: [C.social[0] + 0.36 * R, C.social[1] - 0.22 * R], ekonomisk: [C.ekonomisk[0], C.ekonomisk[1] + 0.5 * R] };
+  for (const d of DIM) ut += txt(NAMN[d][0], NAMN[d][1], d, `font-size="17" font-weight="bold" data-namn="${d}"`);
+  const my = (2 * C.ekologisk[1] + C.ekonomisk[1]) / 3 + 2;
+  // texten går över två cirkelkanter (som i förlagan): en smal kant i papperstonen runt bokstäverna håller linjerna borta
+  ut += flera(CX, my - 3, ['hållbar', 'utveckling'], 15, 17, `font-weight="bold" stroke="${VATE}" stroke-width="4" stroke-linejoin="round" paint-order="stroke" data-mitt="1"`);
+  H1.a2 = { R, C, mitt: [CX, my + 3] };
+  S4.skriv(F4('a2'), W, HH, 'Tre cirklar som går in i varandra: ekologisk, ekonomisk och social. Där alla tre möts står hållbar utveckling.', ut);
+}
+
+// ---------- A3. Mobiltelefonen i de tre dimensionerna (struktur) ----------
+{
+  const HH = 246, CW = 142, G = 7, Y0 = 66, Y1 = 244, LH = 16.5;
+  const PUNKTER = {
+    ekologisk: [['metaller ur gruvor'], ['energi i gruvor', 'och fabriker'], ['gifter kan spridas'], ['metaller kan', 'återvinnas']],
+    ekonomisk: [['kostnader för', 'material, energi', 'och löner'], ['arbetstillfällen'], ['en telefon som', 'håller länge är', 'billigare']],
+    social: [['lön att leva på'], ['arbetstid'], ['skydd mot damm', 'och olyckor']],
+  };
+  let ut = telefon(...TELEFON);
+  DIM.forEach((d, i) => {
+    const x = i * (CW + G);
+    ut += `  <g data-kolumn="${d}">\n` + rekt(x, Y0, CW, Y1 - Y0, TON[d], `rx="6" data-dimension="${d}"`);
+    ut += txt(x + CW / 2, Y0 + 23, d, 'font-size="17" font-weight="bold" data-rubrik="1"');
+    let y = Y0 + 50;
+    for (const p of PUNKTER[d]) { ut += txt(x + 9, y, '•', 'font-size="14" text-anchor="start" data-punkt="1"') + flera(x + 19, y, p, 14, LH, 'text-anchor="start"'); y += p.length * LH + 6; }
+    ut += '  </g>\n';
+  });
+  H1.a3 = { PUNKTER };
+  S4.skriv(F4('a3'), W, HH, 'En mobiltelefon och tre kolumner. Ekologisk: metaller, energi, gifter, återvinning. Ekonomisk: kostnader, jobb, en telefon som håller länge. Social: lön, arbetstid, skydd på jobbet.', ut);
+}
+
+// ---------- B1. Tre mål i de tre dimensionerna (struktur) ----------
+// Samma Venndiagram som A2, mindre och utan mitttexten. Målnumren står i sina delar (signaturfärg). Namnen ryms inte i
+// delarna: de står utanför cirklarna med en tunn linje till numret, mål 14 till vänster, mål 1 och 8 till höger.
+// Mål 1 och 8 ligger längs överlappets mittlinje, bort från mitten där alla tre möts; 8 under 1.
+{
+  const R = 68, CX = 178, CY = 6 + R + VK2 * R / 2, HH = Math.ceil(CY + VK2 * R / 2 + R + 6), XR = 300;
+  const { ut: v, C } = venn(CX, CY, R);
+  let ut = v;
+  const NAMN = { ekologisk: [C.ekologisk[0] - 0.3 * R, C.ekologisk[1] - 0.42 * R], social: [C.social[0] + 0.3 * R, C.social[1] - 0.42 * R], ekonomisk: [C.ekonomisk[0], C.ekonomisk[1] + 0.68 * R] };
+  for (const d of DIM) ut += txt(NAMN[d][0], NAMN[d][1], d, `font-size="15" font-weight="bold" data-namn="${d}"`);
+  // överlappet ekonomisk–social: mittpunkt och riktning bort från den ekologiska cirkeln
+  const [ex, ey] = C.ekonomisk, [sx, sy] = C.social, dl = Math.hypot(sx - ex, sy - ey), M = [(ex + sx) / 2, (ey + sy) / 2];
+  let ax = -(sy - ey) / dl, ay = (sx - ex) / dl;
+  if ((M[0] - C.ekologisk[0]) * ax + (M[1] - C.ekologisk[1]) * ay < 0) { ax = -ax; ay = -ay; }
+  const langs = t => [M[0] + ax * t * R, M[1] + ay * t * R];
+  // målen: [nummer, numrets mitt, namnrader, namnets första baslinje, ankare]
+  const p14 = [C.ekologisk[0] - 0.45 * R, C.ekologisk[1] + 0.2 * R], p1 = langs(0.26), p8 = langs(0.6);
+  const MAL = [
+    ['14', p14, ['Hav och', 'marina', 'resurser'], [2, p14[1] - 10], 'start'],
+    ['1', p1, ['Ingen fattigdom'], [XR, p1[1] - 2], 'start'],
+    ['8', p8, ['Anständiga', 'arbetsvillkor och', 'ekonomisk tillväxt'], [XR, p1[1] + 26], 'start'],
+  ];
+  H1.b1 = { R, C, mal: [] };
+  for (const [n, [nx, ny], rader, [tx, ty], sida] of MAL) {
+    const nb = n.length * 5 + 4, hoger = tx > nx;
+    ut += `  <g data-mal="${n}">\n` + txt(nx, ny + 6, n, `font-size="17" font-weight="bold" fill="${SIGN}" data-malnummer="${n}"`);
+    // linjen: från numrets kant till namnets första rad
+    ut += linje(hoger ? nx + nb : nx - nb, ny, hoger ? tx - 6 : tx + 64, ty - 5, INK, 0.9, 'data-ledare="1"');
+    ut += flera(tx, ty, rader, 14, 16, `text-anchor="${sida}" data-malnamn="${n}"`) + '  </g>\n';
+    H1.b1.mal.push({ n, x: nx, y: ny });
+  }
+  S4.skriv(F4('b1'), W, HH, 'Tre cirklar för ekologisk, ekonomisk och social hållbarhet. Mål 14 Hav och marina resurser står i den ekologiska cirkeln. Mål 1 Ingen fattigdom och mål 8 Anständiga arbetsvillkor och ekonomisk tillväxt står där den ekonomiska och den sociala cirkeln överlappar.', ut);
+}
+
+// ---------- B2. Sex mål och kemin (struktur, lista) ----------
+// Två kolumner: målnummer (signaturfärg) och namn | vad kemin gör. Radnumren 1–6 skrivs inte ut.
+{
+  const RH = 39, Y0 = 4, XN = 26, XT = 33, XK = 254, LH = 16.5;
+  const RADER = [
+    ['3', ['God hälsa och', 'välbefinnande'], ['mäta gifter, ta fram', 'läkemedel']],
+    ['6', ['Rent vatten och', 'sanitet för alla'], ['rena vatten']],
+    ['7', ['Hållbar energi för alla'], ['batterier som', 'lagrar energi']],
+    ['12', ['Hållbar konsumtion', 'och produktion'], ['återvinna metaller']],
+    ['13', ['Bekämpa klimatförändringarna'], ['förstå och mäta', 'växthusgaser']],
+    ['14', ['Hav och marina resurser'], ['mäta näringsämnen', 'och miljögifter']],
+  ];
+  const HH = Y0 + RADER.length * RH + 4;
+  let ut = '';
+  RADER.forEach(([n, namn, kemi], i) => {
+    const y = Y0 + i * RH, mitt = y + RH / 2, y1 = n2 => mitt - (n2 - 1) * LH / 2 + 5;
+    ut += `  <g data-rad="${i + 1}">\n`;
+    if (i) ut += linje(4, y, W - 4, y, INK, 0.7, 'data-skiljelinje="1"');
+    ut += txt(XN, y1(namn.length), n, `font-size="16" font-weight="bold" fill="${SIGN}" text-anchor="end" data-malnummer="${n}"`);
+    ut += flera(XT, y1(namn.length), namn, 15, LH, 'text-anchor="start" data-kolumn="mal"') + flera(XK, y1(kemi.length), kemi, 15, LH, 'text-anchor="start" data-kolumn="kemi"') + '  </g>\n';
+  });
+  H1.b2 = RADER.map(r => r[0]);
+  S4.skriv(F4('b2'), W, HH, 'Lista med sex globala mål: 3 hälsa, 6 rent vatten, 7 energi, 12 konsumtion, 13 klimat och 14 hav, och vad kemin gör för varje mål.', ut);
+}
+
+// ---------- B3. Mobiltelefonen och de globala målen (struktur) ----------
+// Samma mobil som A3. Fyra rader: delen till vänster, en kort pil, målnumren (signaturfärg) med namnet i mindre text.
+{
+  const Y0 = 82, RG = 12, LH = 16.5, XD = 168, P1 = 176, P2 = 204, XN = 232, XT = 238;
+  const RADER = [
+    [['metallerna'], [['12', ['Hållbar konsumtion', 'och produktion']]]],
+    [['energin i gruvor', 'och fabriker'], [['7', ['Hållbar energi för alla']], ['13', ['Bekämpa klimatförändringarna']]]],
+    [['gifter i vattendrag'], [['3', ['God hälsa och välbefinnande']], ['6', ['Rent vatten och sanitet för alla']]]],
+    [['löner, arbetstider', 'och säkerhet'], [['8', ['Anständiga arbetsvillkor och', 'ekonomisk tillväxt']]]],
+  ];
+  let ut = telefon(...TELEFON), y = Y0;
+  RADER.forEach(([del, mal], i) => {
+    const nMal = mal.reduce((a, m) => a + m[1].length, 0), n = Math.max(del.length, nMal);
+    ut += `  <g data-rad="${i + 1}" data-mal="${mal.map(m => m[0]).join(',')}">\n` + flera(XD, y, del, 15, LH, 'text-anchor="end" data-del-text="1"');
+    ut += pil(P1, y - 5, P2, y - 5, INK, 1.8, 'data-pil="1"');
+    let yy = y;
+    for (const [nr, namn] of mal) { ut += txt(XN, yy, nr, `font-size="16" font-weight="bold" fill="${SIGN}" text-anchor="end" data-malnummer="${nr}"`) + flera(XT, yy, namn, 14, LH, 'text-anchor="start"'); yy += namn.length * LH; }
+    ut += '  </g>\n';
+    y += n * LH + RG;
+  });
+  const HH = Math.ceil(y - RG - LH + 8);
+  H1.b3 = RADER.map(r => r[1].map(m => m[0]).join(','));
+  S4.skriv(F4('b3'), W, HH, 'En mobiltelefon och fyra rader. Metallerna hör till mål 12. Energin till mål 7 och 13. Gifter i vattendrag till mål 3 och 6. Löner och säkerhet till mål 8.', ut);
+}
+
+// ---------- C1. Att vänta på bevis eller agera i tid (förlopp, steg 1–3 i två rader) ----------
+// Två tidslinjer, lika långa, tiden åt höger. Misstanken (steg 1) står på samma tidpunkt i båda raderna. Undre radens
+// steg 2 ligger direkt efter, före övre radens steg 2 – alltså tidigt; i signaturfärg.
+{
+  const HH = 212, XA = 16, XB = 428, YL = [52, 158];
+  const RADER = [
+    { titel: 'utan försiktighet', steg: [[30, ['misstanke', 'om risk']], [170, ['ämnet används', 'och sprids']], [410, ['skadan bevisas,', 'förbud'], 'end']] },
+    { titel: 'med försiktighet', steg: [[30, ['misstanke', 'om risk']], [118, ['försiktighetsåtgärd:', 'mindre utsläpp'], 'start', true], [318, ['forskningen', 'fortsätter']]] },
+  ];
+  let ut = '';
+  RADER.forEach((r, i) => {
+    const y = YL[i];
+    ut += `  <g data-tidslinje="${i + 1}">\n` + txt(XA, y - 24, r.titel, 'font-size="15" font-weight="bold" font-style="italic" text-anchor="start" data-rubrik="1"');
+    ut += pil(XA, y, XB, y, INK, 2, 'data-tid="1"');
+    r.steg.forEach(([x, rader, anchor = 'start', mark], k) => {
+      const f = mark ? SIGN : INK, tx = anchor === 'start' ? x - 8 : x + 8;
+      ut += cirkel(x, y, 5, f, f, 1, `data-punkt="${k + 1}" data-x="${x}"`);
+      ut += txt(tx, y + 24, `<tspan font-weight="bold" fill="${SIGN}">${k + 1}</tspan> ${rader[0]}`, `font-size="15" text-anchor="${anchor}" fill="${f}" data-steg="${k + 1}"${mark ? ' data-markerad="1"' : ''}`);
+      ut += txt(anchor === 'start' ? tx + 12 : tx, y + 41, rader[1], `font-size="15" text-anchor="${anchor}" fill="${f}"`);
+    });
+    if (i === 0) {   // "många år" mellan steg 2 och 3
+      const a = r.steg[1][0] + 10, b = r.steg[2][0] - 10, yy = y - 12;
+      ut += linje(a, yy, b, yy, INK, 1, 'data-langt="1"') + linje(a, yy - 4, a, yy + 4, INK, 1) + linje(b, yy - 4, b, yy + 4, INK, 1);
+      ut += txt((a + b) / 2, yy - 6, 'många år', 'font-size="14" font-style="italic"');
+    }
+    ut += '  </g>\n';
+  });
+  H1.c1 = RADER.map(r => r.steg.map(s => s[0]));
+  S4.skriv(F4('c1'), W, HH, 'Två tidslinjer. Utan försiktighet: misstanke, ämnet används och sprids i många år, sedan bevis och förbud. Med försiktighet: misstanke, försiktighetsåtgärd direkt, forskningen fortsätter.', ut);
+}
+
+// ---------- C2. DDT i en näringskedja (förlopp, steg 1–4) ----------
+// Fyra rutor, pilar i ätriktningen. Prickar i signaturfärg för DDT, dubbelt så många för varje steg, inga siffror.
+// Under ruta 4 ett ägg med tunt, sprucket skal.
+{
+  const HH = 226, BW = 92, G = 24, Y0 = 6, Y1 = 150, LH = 17;
+  const RUTOR = [['insekter och', 'plankton'], ['små fiskar'], ['större', 'fiskar'], ['rovfågel']], PRICKAR = [2, 4, 8, 16];
+  let ut = '';
+  RUTOR.forEach((namn, i) => {
+    const x = i * (BW + G), cx = x + BW / 2;
+    ut += `  <g data-ruta="${i + 1}" data-prickar="${PRICKAR[i]}">\n` + rekt(x + 1, Y0, BW - 2, Y1 - Y0, 'none', `rx="6" stroke="${INK}" stroke-width="1.5"`);
+    ut += nummer(cx, Y0 + 22, i + 1) + flera(cx, Y0 + 42, namn, 15, LH);
+    const n = PRICKAR[i], kol = 4, rad = Math.ceil(n / kol), sp = 13, yp = Y0 + 102 - (rad - 1) * sp / 2;
+    for (let k = 0; k < n; k++) { const r = Math.floor(k / kol), iRad = Math.min(kol, n - r * kol), c = k % kol;
+      ut += cirkel(cx + (c - (iRad - 1) / 2) * sp, yp + r * sp, 3.6, SIGN, 'none', 0, 'data-ddt="1"'); }
+    ut += '  </g>\n';
+    if (i < 3) ut += pil(x + BW + 3, (Y0 + Y1) / 2, x + BW + G - 3, (Y0 + Y1) / 2, INK, 2, 'data-pil="1"');
+  });
+  // ägget under ruta 4: tunt skal (smal kontur) med en spricka
+  const ex = 3 * (BW + G) + BW / 2, ey = 188;
+  ut += `  <g data-del="agg">\n  <path d="M${ex} ${ey - 26}C${ex + 15} ${ey - 26} ${ex + 20} ${ey - 4} ${ex + 20} ${ey + 6}C${ex + 20} ${ey + 20} ${ex + 11} ${ey + 28} ${ex} ${ey + 28}C${ex - 11} ${ey + 28} ${ex - 20} ${ey + 20} ${ex - 20} ${ey + 6}C${ex - 20} ${ey - 4} ${ex - 15} ${ey - 26} ${ex} ${ey - 26}Z" fill="${VATE}" stroke="${INK}" stroke-width="1"/>\n`;
+  ut += `  <path d="M${ex - 19} ${ey}l7 -5l5 7l6 -8l5 6l6 -5l9 4" fill="none" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round" data-spricka="1"/>\n  </g>\n`;
+  ut += txt(ex - 30, ey + 6, 'tunna äggskal', 'font-size="15" text-anchor="end"');
+  H1.c2 = { PRICKAR, ex, BW, G };
+  S4.skriv(F4('c2'), W, HH, 'En näringskedja i fyra steg: insekter och plankton, små fiskar, större fiskar, rovfågel. Prickar visar att mängden DDT ökar för varje steg. Under rovfågeln ett ägg med tunt sprucket skal.', ut);
+}
+
+// ---------- C3. Hur PFAS sprids (förlopp, steg 1–4) ----------
+// Fyra rutor i rad med pilar; produkterna under varandra i ruta 1. Under hela raden en tunn linje: "bryts nästan inte ner".
+{
+  const HH = 186, BW = [100, 88, 90, 100], G = (W - 2 - BW.reduce((a, b) => a + b, 0)) / 3, Y0 = 6, Y1 = 140, LH = 17;
+  const STEG = [['produkter'], ['jord och', 'vatten'], ['dricksvatten'], ['människors', 'blod']];
+  const PRODUKTER = ['regnjacka', 'stekpanna', 'pizzakartong', 'brandskum'];
+  let ut = '', x = 1;
+  STEG.forEach((namn, i) => {
+    const cx = x + BW[i] / 2;
+    ut += `  <g data-ruta="${i + 1}">\n` + rekt(x, Y0, BW[i], Y1 - Y0, 'none', `rx="6" stroke="${INK}" stroke-width="1.5"`);
+    ut += nummer(cx, Y0 + 22, i + 1) + flera(cx, Y0 + 42, namn, 15, LH);
+    if (i === 0) ut += flera(cx, Y0 + 66, PRODUKTER, 14, 16.5, 'data-produkt="1"');
+    ut += '  </g>\n';
+    if (i < 3) ut += pil(x + BW[i] + 3, (Y0 + Y1) / 2, x + BW[i] + G - 3, (Y0 + Y1) / 2, INK, 2, 'data-pil="1"');
+    x += BW[i] + G;
+  });
+  ut += linje(1, 156, W - 1, 156, INK, 1, 'data-tunn-linje="1"') + txt(W / 2, 176, 'bryts nästan inte ner', 'font-size="15" font-style="italic"');
+  S4.skriv(F4('c3'), W, HH, 'Fyra steg: produkter som regnjacka, stekpanna, pizzakartong och brandskum, sedan jord och vatten, dricksvatten och människors blod. PFAS bryts nästan inte ner.', ut);
+}
+
+// ---------- Kontroll av delkapitel h1, räknat ur de skrivna filerna ----------
+{
+  const las4 = id => S4.las(F4(id));
+  const TILL4 = new Set([INK, SIGN, VATE, VATSKA, ...Object.values(TON), 'none'].map(s => s.toLowerCase()));
+  const ID4 = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3'];
+  for (const id of ID4) {
+    const s = las4(id), namn = 'h1-' + id.toUpperCase();
+    const vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
+    kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 260, `${vb[1]} × ${vb[2]}`);
+    const fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
+    kolla(`${namn} minsta text`, Math.min(...fs) >= MINTEXT, `${Math.min(...fs)} enheter`);
+    const farg = [...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()), utanfor = [...new Set(farg.filter(f => !TILL4.has(f)))];
+    kolla(`${namn} palett`, !utanfor.length, utanfor.length ? 'utanför: ' + utanfor.join(', ') : `${new Set(farg).size} färger, alla i paletten`);
+    kolla(`${namn} platt`, !/<(linearGradient|radialGradient|filter|pattern|clipPath|image)\b|opacity=/.test(s), 'inga gradienter, filter, urklipp, inbäddade bilder eller genomskinlighet');
+    kolla(`${namn} transparent`, !/<rect[^>]*width="440"[^>]*fill="(?!none)/.test(s), 'ingen bakgrundsyta');
+    kolla(`${namn} inga FN-färger`, !/#(e5243b|dda63a|4c9f38|c5192d|ff3a21|26bde2|fcc30b|a21942|fd6925|dd1367|fd9d24|bf8b2e|3f7e44|0a97d9|56c02b|00689d|19486a)/i.test(s), 'ingen av de sjutton målfärgerna');
+  }
+  // tonplattorna: samma ordning och samma toner i A2, A3 och B1
+  const dims = s => [...s.matchAll(/<(?:circle|rect)[^>]*fill="([^"]+)"[^>]*data-dimension="(\w+)"/g)].map(m => `${m[2]}:${m[1]}`);
+  const vantat = DIM.map(d => `${d}:${TON[d]}`).join(' ');
+  for (const id of ['a2', 'a3', 'b1']) kolla(`h1-${id.toUpperCase()} tonplattor`, dims(las4(id)).join(' ') === vantat, dims(las4(id)).join(' '));
+  // Venn: läget räknat mot cirklarna
+  const inne = (C, R, x, y) => DIM.filter(d => Math.hypot(x - C[d][0], y - C[d][1]) < R);
+  {
+    const { R, C, mitt } = H1.a2, s = las4('a2');
+    kolla('h1-A2 mitten', inne(C, R, ...mitt).length === 3 && /data-mitt="1">hållbar</.test(s) && /data-mitt="1">utveckling</.test(s), `"hållbar utveckling" där alla tre möts (${inne(C, R, ...mitt).join(', ')})`);
+    kolla('h1-A2 förlagans placering', C.ekologisk[0] < C.ekonomisk[0] && C.ekonomisk[0] < C.social[0] && C.ekonomisk[1] > C.ekologisk[1] && C.ekologisk[1] === C.social[1], 'ekologisk uppe till vänster, social uppe till höger, ekonomisk nere i mitten');
+    const namnOk = DIM.every(d => { const m = s.match(new RegExp(`<text x="([\\d.]+)" y="([\\d.]+)"[^>]*data-namn="${d}"`)); const i = inne(C, R, +m[1], +m[2] - 5); return i.length === 1 && i[0] === d; });
+    kolla('h1-A2 namnen i sina egna delar', namnOk, 'varje namn står i den del av sin cirkel som inte överlappar');
+  }
+  {
+    const { R, C, mal } = H1.b1, s = las4('b1'), d = n => inne(C, R, mal.find(m => m.n === n).x, mal.find(m => m.n === n).y).join('+');
+    kolla('h1-B1 målens lägen', d('14') === 'ekologisk' && d('1') === 'ekonomisk+social' && d('8') === 'ekonomisk+social' && mal[1].y < mal[2].y,
+      `14 i ${d('14')}, 1 i ${d('1')}, 8 i ${d('8')} under 1`);
+    kolla('h1-B1 utan mitttext', !/hållbar|utveckling/.test(s.replace(/<title[^]*?<\/title>/, '')), 'ingen text "hållbar utveckling"');
+    const nr = [...s.matchAll(/fill="([^"]+)"[^>]*data-malnummer="(\d+)"/g)].map(m => `${m[2]}:${m[1]}`), nm = [...s.matchAll(/<text [^>]*fill="([^"]+)"[^>]*data-malnamn/g)].map(m => m[1]);
+    kolla('h1-B1 nummer och namn', nr.every(x => x.endsWith(SIGN)) && nm.every(f => f === INK) && nr.length === 3, `nummer i signaturfärg (${nr.map(x => x.split(':')[0]).join(', ')}), namn i textfärg`);
+  }
+  {
+    const s = las4('a1'), { BB, WT, WT2 } = H1.a1, p = i => s.split('<g data-panel=')[i];
+    kolla('h1-A1 vänster', WT < BB && (p(1).match(/data-yta=/g) || []).length === 1 && /vattnet räcker/.test(p(1)), `en grundvattenyta (y ${WT}) över brunnens botten (y ${BB})`);
+    kolla('h1-A1 höger', WT < BB && WT2 > BB && /data-lage="i dag"/.test(p(2)) && /data-lage="om många år"/.test(p(2)) && /brunnen sinar/.test(p(2)), `i dag y ${WT}, om många år y ${WT2}, under brunnens botten y ${BB}`);
+    kolla('h1-A1 samma brunn och regn', p(1).match(/data-brunn="[^"]+"/g).join() === p(2).match(/data-brunn="[^"]+"/g).join() && p(1).match(/data-regn/g).length === p(2).match(/data-regn/g).length, 'samma brunn, lika mycket regn');
+  }
+  {
+    const s = las4('a3'), k = d => (s.split(`data-kolumn="${d}"`)[1].split('</g>')[0].match(/data-punkt/g) || []).length;
+    kolla('h1-A3 punkterna', DIM.map(k).join('/') === '4/3/3' && !/<polygon/.test(s), `${DIM.map(k).join('/')} punkter, inga pilar`);
+  }
+  {
+    const s = las4('b2'), nr = [...s.matchAll(/data-malnummer="(\d+)"/g)].map(m => m[1]), sign = (s.match(new RegExp(`fill="${SIGN}"`, 'g')) || []).length;
+    kolla('h1-B2 listan', nr.join(',') === '3,6,7,12,13,14' && sign === 6 && !/data-steg/.test(s), `målen ${nr.join(', ')} i signaturfärg, inga radnummer`);
+  }
+  {
+    const tel = id => las4(id).match(/<g data-del="telefon">[\s\S]*?<\/g>/)[0];
+    kolla('h1-B3 samma mobil som A3', tel('a3') === tel('b3'), 'mobilkonturen tecken för tecken lika');
+    kolla('h1-B3 raderna', H1.b3.join(' | ') === '12 | 7,13 | 3,6 | 8' && (las4('b3').match(/<polygon/g) || []).length === 4, `mål per rad: ${H1.b3.join(' | ')}; fyra korta pilar`);
+  }
+  {
+    const [o, u] = H1.c1, s = las4('c1');
+    kolla('h1-C1 tidslinjerna', o[0] === u[0] && u[1] < o[1] && o[2] === Math.max(...o, ...u) && /data-markerad="1"/.test(s) && /många år/.test(s),
+      `steg 1 samma tidpunkt (x ${o[0]}); undre steg 2 vid x ${u[1]}, före övre steg 2 (x ${o[1]}); övre steg 3 längst till höger (x ${o[2]})`);
+    const l = [...s.matchAll(/<line x1="([\d.]+)"[^>]*x2="([\d.]+)"[^>]*data-tid/g)].map(m => +m[2] - +m[1]);
+    kolla('h1-C1 lika långa', l.length === 2 && l[0] === l[1], `${l.join(' = ')} enheter`);
+  }
+  {
+    const s = las4('c2'), p = [1, 2, 3, 4].map(i => (s.split(`data-ruta="${i}"`)[1].split('</g>')[0].match(/data-ddt/g) || []).length);
+    const ok = p.every((n, i) => !i || n > p[i - 1]);
+    kolla('h1-C2 DDT ökar', ok && !/\d+ ?(mg|µg|ppm)/.test(s), `prickar ${p.join(' < ')}, inga siffror för halten`);
+    const { ex, BW, G } = H1.c2;
+    kolla('h1-C2 ägget under ruta 4', ex > 3 * (BW + G) && ex < 3 * (BW + G) + BW && /data-spricka/.test(s) && /tunna äggskal/.test(s), 'ägg med spricka och texten "tunna äggskal"');
+  }
+  {
+    const s = las4('c3');
+    kolla('h1-C3 stegen', (s.match(/data-steg="\d"/g) || []).length === 4 && (s.match(/<polygon/g) || []).length === 3 && (s.match(/data-produkt/g) || []).length === 4 && /bryts nästan inte ner/.test(s),
+      'fyra steg, tre pilar, fyra produkter, linjen under raden');
+  }
+}
+
 const fel = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'OK ' : 'FEL'} ${k.namn}: ${k.info}`));
-console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
+console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
 process.exitCode = fel.length ? 1 : 0;
