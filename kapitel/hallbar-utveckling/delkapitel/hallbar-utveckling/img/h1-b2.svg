@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 242" width="440" height="242" role="img" aria-labelledby="t">
+  <title id="t">Lista med sex globala mål: 3 hälsa, 6 rent vatten, 7 energi, 12 konsumtion, 13 klimat och 14 hav, och vad kemin gör för varje mål.</title>
+  <g data-rad="1">
+  <text x="26" y="20.25"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="3">3</text>
+  <text x="33" y="20.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">God hälsa och</text>
+  <text x="33" y="36.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">välbefinnande</text>
+  <text x="254" y="20.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">mäta gifter, ta fram</text>
+  <text x="254" y="36.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">läkemedel</text>
+  </g>
+  <g data-rad="2">
+  <line x1="4" y1="43" x2="436" y2="43" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="26" y="59.25"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="6">6</text>
+  <text x="33" y="59.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">Rent vatten och</text>
+  <text x="33" y="75.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">sanitet för alla</text>
+  <text x="254" y="67.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">rena vatten</text>
+  </g>
+  <g data-rad="3">
+  <line x1="4" y1="82" x2="436" y2="82" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="26" y="106.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="7">7</text>
+  <text x="33" y="106.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">Hållbar energi för alla</text>
+  <text x="254" y="98.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">batterier som</text>
+  <text x="254" y="114.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">lagrar energi</text>
+  </g>
+  <g data-rad="4">
+  <line x1="4" y1="121" x2="436" y2="121" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="26" y="137.25"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="12">12</text>
+  <text x="33" y="137.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">Hållbar konsumtion</text>
+  <text x="33" y="153.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">och produktion</text>
+  <text x="254" y="145.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">återvinna metaller</text>
+  </g>
+  <g data-rad="5">
+  <line x1="4" y1="160" x2="436" y2="160" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="26" y="184.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="13">13</text>
+  <text x="33" y="184.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">Bekämpa klimatförändringarna</text>
+  <text x="254" y="176.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">förstå och mäta</text>
+  <text x="254" y="192.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">växthusgaser</text>
+  </g>
+  <g data-rad="6">
+  <line x1="4" y1="199" x2="436" y2="199" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="26" y="223.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="end" data-malnummer="14">14</text>
+  <text x="33" y="223.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="mal">Hav och marina resurser</text>
+  <text x="254" y="215.25" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">mäta näringsämnen</text>
+  <text x="254" y="231.75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-kolumn="kemi">och miljögifter</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-labelledby="t">
+  <title id="t">En näringskedja i fyra steg: insekter och plankton, små fiskar, större fiskar, rovfågel. Prickar visar att mängden DDT ökar för varje steg. Under rovfågeln ett ägg med tunt sprucket skal.</title>
+  <g data-ruta="1" data-prickar="2">
+  <rect x="1" y="6" width="90" height="144" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="46" y="28"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" data-steg="1" >1</text>
+  <text x="46" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >insekter och</text>
+  <text x="46" y="65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >plankton</text>
+  <circle cx="39.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="52.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  </g>
+  <line x1="95" y1="78" x2="105" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="113,78 105,82 105,74" fill="#2d4a35" data-pil="1"/>
+  <g data-ruta="2" data-prickar="4">
+  <rect x="117" y="6" width="90" height="144" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="162" y="28"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" data-steg="2" >2</text>
+  <text x="162" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >små fiskar</text>
+  <circle cx="142.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="155.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="168.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="181.5" cy="108" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  </g>
+  <line x1="211" y1="78" x2="221" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="229,78 221,82 221,74" fill="#2d4a35" data-pil="1"/>
+  <g data-ruta="3" data-prickar="8">
+  <rect x="233" y="6" width="90" height="144" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="278" y="28"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" data-steg="3" >3</text>
+  <text x="278" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >större</text>
+  <text x="278" y="65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >fiskar</text>
+  <circle cx="258.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="271.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="284.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="297.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="258.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="271.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="284.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="297.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  </g>
+  <line x1="327" y1="78" x2="337" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="345,78 337,82 337,74" fill="#2d4a35" data-pil="1"/>
+  <g data-ruta="4" data-prickar="16">
+  <rect x="349" y="6" width="90" height="144" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="394" y="28"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" data-steg="4" >4</text>
+  <text x="394" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" >rovfågel</text>
+  <circle cx="374.5" cy="88.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="387.5" cy="88.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="400.5" cy="88.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="413.5" cy="88.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="374.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="387.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="400.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="413.5" cy="101.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="374.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="387.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="400.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="413.5" cy="114.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="374.5" cy="127.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="387.5" cy="127.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="400.5" cy="127.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  <circle cx="413.5" cy="127.5" r="3.6" fill="#5a9668" stroke="none" stroke-width="0" data-ddt="1"/>
+  </g>
+  <g data-del="agg">
+  <path d="M394 162C409 162 414 184 414 194C414 208 405 216 394 216C383 216 374 208 374 194C374 184 379 162 394 162Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1"/>
+  <path d="M375 188l7 -5l5 7l6 -8l5 6l6 -5l9 4" fill="none" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-spricka="1"/>
+  </g>
+  <text x="364" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end">tunna äggskal</text>
+</svg>

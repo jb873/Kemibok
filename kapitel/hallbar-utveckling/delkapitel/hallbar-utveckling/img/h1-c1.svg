@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" width="440" height="212" role="img" aria-labelledby="t">
+  <title id="t">Två tidslinjer. Utan försiktighet: misstanke, ämnet används och sprids i många år, sedan bevis och förbud. Med försiktighet: misstanke, försiktighetsåtgärd direkt, forskningen fortsätter.</title>
+  <g data-tidslinje="1">
+  <text x="16" y="28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" font-style="italic" text-anchor="start" data-rubrik="1">utan försiktighet</text>
+  <line x1="16" y1="52" x2="420" y2="52" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tid="1"/>
+  <polygon points="428,52 420,56 420,48" fill="#2d4a35" data-tid="1"/>
+  <circle cx="30" cy="52" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-punkt="1" data-x="30"/>
+  <text x="22" y="76"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35" data-steg="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> misstanke</text>
+  <text x="34" y="93"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35">om risk</text>
+  <circle cx="170" cy="52" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-punkt="2" data-x="170"/>
+  <text x="162" y="76"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35" data-steg="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> ämnet används</text>
+  <text x="174" y="93"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35">och sprids</text>
+  <circle cx="410" cy="52" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-punkt="3" data-x="410"/>
+  <text x="418" y="76"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" fill="#2d4a35" data-steg="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> skadan bevisas,</text>
+  <text x="418" y="93"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" fill="#2d4a35">förbud</text>
+  <line x1="180" y1="40" x2="400" y2="40" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-langt="1"/>
+  <line x1="180" y1="36" x2="180" y2="44" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="400" y1="36" x2="400" y2="44" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <text x="290" y="34" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">många år</text>
+  </g>
+  <g data-tidslinje="2">
+  <text x="16" y="134" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" font-style="italic" text-anchor="start" data-rubrik="1">med försiktighet</text>
+  <line x1="16" y1="158" x2="420" y2="158" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tid="1"/>
+  <polygon points="428,158 420,162 420,154" fill="#2d4a35" data-tid="1"/>
+  <circle cx="30" cy="158" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-punkt="1" data-x="30"/>
+  <text x="22" y="182"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35" data-steg="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> misstanke</text>
+  <text x="34" y="199"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35">om risk</text>
+  <circle cx="118" cy="158" r="5" fill="#5a9668" stroke="#5a9668" stroke-width="1" data-punkt="2" data-x="118"/>
+  <text x="110" y="182"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#5a9668" data-steg="2" data-markerad="1"><tspan font-weight="bold" fill="#5a9668">2</tspan> försiktighetsåtgärd:</text>
+  <text x="122" y="199"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#5a9668">mindre utsläpp</text>
+  <circle cx="318" cy="158" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-punkt="3" data-x="318"/>
+  <text x="310" y="182"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35" data-steg="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> forskningen</text>
+  <text x="322" y="199"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#2d4a35">fortsätter</text>
+  </g>
+</svg>

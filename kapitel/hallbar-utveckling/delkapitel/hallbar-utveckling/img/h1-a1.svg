@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236" role="img" aria-labelledby="t">
+  <title id="t">Två genomskärningar av mark med en brunn. Till vänster ligger grundvattnet kvar på samma nivå. Till höger sjunker grundvattnet med tiden till under brunnens botten.</title>
+  <g data-panel="1">
+  <text x="110" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">uttag = påfyllning</text>
+  <path d="M26 27q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M48 39q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M104 25q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M132 40q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M162 28q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M192 41q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <rect x="8" y="112" width="204" height="92" fill="#a8c4d8" data-del="grundvatten"/>
+  <rect x="62" y="48" width="16" height="110" fill="#f5f0e4" data-del="schakt"/>
+  <rect x="62" y="112" width="16" height="46" fill="#a8c4d8" data-del="vatten-i-brunnen"/>
+  <rect x="62" y="48" width="16" height="110" fill="none" stroke="#2d4a35" stroke-width="1.5" data-brunn="158"/>
+  <rect x="8" y="62" width="204" height="142" fill="none" stroke="#2d4a35" stroke-width="1.5" data-del="mark"/>
+  <line x1="8" y1="62" x2="212" y2="62" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="markyta"/>
+  <line x1="8" y1="112" x2="212" y2="112" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-yta="112"/>
+  <text x="110" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">vattnet räcker</text>
+  </g>
+  <g data-panel="2">
+  <text x="330" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">uttag &gt; påfyllning</text>
+  <path d="M246 27q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M268 39q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M324 25q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M352 40q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M382 28q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M412 41q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <rect x="228" y="182" width="204" height="22" fill="#a8c4d8" data-del="grundvatten"/>
+  <rect x="282" y="48" width="16" height="110" fill="#f5f0e4" data-del="schakt"/>
+  <rect x="282" y="48" width="16" height="110" fill="none" stroke="#2d4a35" stroke-width="1.5" data-brunn="158"/>
+  <rect x="228" y="62" width="204" height="142" fill="none" stroke="#2d4a35" stroke-width="1.5" data-del="mark"/>
+  <line x1="228" y1="62" x2="432" y2="62" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="markyta"/>
+  <line x1="228" y1="112" x2="432" y2="112" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4" data-yta="112" data-lage="i dag"/>
+  <text x="426" y="106" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">i dag</text>
+  <line x1="228" y1="182" x2="432" y2="182" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-yta="182" data-lage="om många år"/>
+  <text x="426" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">om många år</text>
+  <text x="330" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">brunnen sinar</text>
+  </g>
+</svg>

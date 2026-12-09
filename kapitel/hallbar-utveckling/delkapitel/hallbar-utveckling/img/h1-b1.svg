@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 202" width="440" height="202" role="img" aria-labelledby="t">
+  <title id="t">Tre cirklar för ekologisk, ekonomisk och social hållbarhet. Mål 14 Hav och marina resurser står i den ekologiska cirkeln. Mål 1 Ingen fattigdom och mål 8 Anständiga arbetsvillkor och ekonomisk tillväxt står där den ekonomiska och den sociala cirkeln överlappar.</title>
+  <circle cx="137.2" cy="74" r="68" fill="#c8d8b3" stroke="none" stroke-width="0" data-dimension="ekologisk"/>
+  <circle cx="178" cy="127.04" r="68" fill="#e8d6a6" stroke="none" stroke-width="0" data-dimension="ekonomisk"/>
+  <circle cx="218.8" cy="74" r="68" fill="#bfd2dc" stroke="none" stroke-width="0" data-dimension="social"/>
+  <path d="M110.68 136.61A68 68 0 0 1 204.52 64.43A68 68 0 0 1 110.68 136.61Z" fill="#f5f0e4" data-overlapp="ekologisk+ekonomisk"/>
+  <path d="M178 128.4A68 68 0 0 1 178 19.6A68 68 0 0 1 178 128.4Z" fill="#f5f0e4" data-overlapp="ekologisk+social"/>
+  <path d="M245.32 136.61A68 68 0 0 1 151.48 64.43A68 68 0 0 1 245.32 136.61Z" fill="#f5f0e4" data-overlapp="ekonomisk+social"/>
+  <circle cx="137.2" cy="74" r="68" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="ekologisk"/>
+  <circle cx="178" cy="127.04" r="68" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="ekonomisk"/>
+  <circle cx="218.8" cy="74" r="68" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="social"/>
+  <text x="116.8" y="45.44" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="ekologisk">ekologisk</text>
+  <text x="178" y="173.28" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="ekonomisk">ekonomisk</text>
+  <text x="239.2" y="45.44" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="social">social</text>
+  <g data-mal="14">
+  <text x="106.6" y="93.6"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-malnummer="14">14</text>
+  <line x1="92.6" y1="87.6" x2="66" y2="72.6" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="2" y="77.6" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="14">Hav och</text>
+  <text x="2" y="93.6" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="14">marina</text>
+  <text x="2" y="109.6" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="14">resurser</text>
+  </g>
+  <g data-mal="1">
+  <text x="212.41" y="117.3"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-malnummer="1">1</text>
+  <line x1="221.41" y1="111.3" x2="294" y2="104.3" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="300" y="109.3" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="1">Ingen fattigdom</text>
+  </g>
+  <g data-mal="8">
+  <text x="230.74" y="131.4"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-malnummer="8">8</text>
+  <line x1="239.74" y1="125.4" x2="294" y2="132.3" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="300" y="137.3" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="8">Anständiga</text>
+  <text x="300" y="153.3" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="8">arbetsvillkor och</text>
+  <text x="300" y="169.3" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-malnamn="8">ekonomisk tillväxt</text>
+  </g>
+</svg>

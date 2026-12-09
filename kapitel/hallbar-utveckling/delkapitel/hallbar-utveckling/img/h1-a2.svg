@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Tre cirklar som går in i varandra: ekologisk, ekonomisk och social. Där alla tre möts står hållbar utveckling.</title>
+  <circle cx="168.4" cy="90" r="86" fill="#c8d8b3" stroke="none" stroke-width="0" data-dimension="ekologisk"/>
+  <circle cx="220" cy="157.08" r="86" fill="#e8d6a6" stroke="none" stroke-width="0" data-dimension="ekonomisk"/>
+  <circle cx="271.6" cy="90" r="86" fill="#bfd2dc" stroke="none" stroke-width="0" data-dimension="social"/>
+  <path d="M134.86 169.19A86 86 0 0 1 253.54 77.89A86 86 0 0 1 134.86 169.19Z" fill="#f5f0e4" data-overlapp="ekologisk+ekonomisk"/>
+  <path d="M220 158.8A86 86 0 0 1 220 21.2A86 86 0 0 1 220 158.8Z" fill="#f5f0e4" data-overlapp="ekologisk+social"/>
+  <path d="M305.14 169.19A86 86 0 0 1 186.46 77.89A86 86 0 0 1 305.14 169.19Z" fill="#f5f0e4" data-overlapp="ekonomisk+social"/>
+  <circle cx="168.4" cy="90" r="86" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="ekologisk"/>
+  <circle cx="220" cy="157.08" r="86" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="ekonomisk"/>
+  <circle cx="271.6" cy="90" r="86" fill="none" stroke="#2d4a35" stroke-width="1.5" data-kontur="social"/>
+  <text x="137.44" y="71.08" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-namn="ekologisk">ekologisk</text>
+  <text x="220" y="200.08" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-namn="ekonomisk">ekonomisk</text>
+  <text x="302.56" y="71.08" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-namn="social">social</text>
+  <text x="220" y="111.36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" stroke="#f5f0e4" stroke-width="4" stroke-linejoin="round" paint-order="stroke" data-mitt="1">hållbar</text>
+  <text x="220" y="128.36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" stroke="#f5f0e4" stroke-width="4" stroke-linejoin="round" paint-order="stroke" data-mitt="1">utveckling</text>
+</svg>

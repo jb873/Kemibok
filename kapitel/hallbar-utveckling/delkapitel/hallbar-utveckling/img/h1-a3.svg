@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="440" height="246" role="img" aria-labelledby="t">
+  <title id="t">En mobiltelefon och tre kolumner. Ekologisk: metaller, energi, gifter, återvinning. Ekonomisk: kostnader, jobb, en telefon som håller länge. Social: lön, arbetstid, skydd på jobbet.</title>
+  <g data-del="telefon">
+  <rect x="205.42" y="4" width="29.16" height="54" fill="none" rx="5.4" stroke="#2d4a35" stroke-width="2"/>
+  <rect x="208.92" y="11.56" width="22.16" height="37.8" fill="none" rx="1.5" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="215.63" y1="7.78" x2="224.37" y2="7.78" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round" />
+  <circle cx="220" cy="53.95" r="1.89" fill="none" stroke="#2d4a35" stroke-width="1.2" />
+  </g>
+  <g data-kolumn="ekologisk">
+  <rect x="0" y="66" width="142" height="178" fill="#c8d8b3" rx="6" data-dimension="ekologisk"/>
+  <text x="71" y="89" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-rubrik="1">ekologisk</text>
+  <text x="9" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="19" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">metaller ur gruvor</text>
+  <text x="9" y="138.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="19" y="138.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">energi i gruvor</text>
+  <text x="19" y="155" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">och fabriker</text>
+  <text x="9" y="177.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="19" y="177.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">gifter kan spridas</text>
+  <text x="9" y="200" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="19" y="200" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">metaller kan</text>
+  <text x="19" y="216.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">återvinnas</text>
+  </g>
+  <g data-kolumn="ekonomisk">
+  <rect x="149" y="66" width="142" height="178" fill="#e8d6a6" rx="6" data-dimension="ekonomisk"/>
+  <text x="220" y="89" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-rubrik="1">ekonomisk</text>
+  <text x="158" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="168" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">kostnader för</text>
+  <text x="168" y="132.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">material, energi</text>
+  <text x="168" y="149" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">och löner</text>
+  <text x="158" y="171.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="168" y="171.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">arbetstillfällen</text>
+  <text x="158" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="168" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">en telefon som</text>
+  <text x="168" y="210.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">håller länge är</text>
+  <text x="168" y="227" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">billigare</text>
+  </g>
+  <g data-kolumn="social">
+  <rect x="298" y="66" width="142" height="178" fill="#bfd2dc" rx="6" data-dimension="social"/>
+  <text x="369" y="89" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-rubrik="1">social</text>
+  <text x="307" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="317" y="116" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">lön att leva på</text>
+  <text x="307" y="138.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="317" y="138.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">arbetstid</text>
+  <text x="307" y="161" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-punkt="1">•</text>
+  <text x="317" y="161" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">skydd mot damm</text>
+  <text x="317" y="177.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">och olyckor</text>
+  </g>
+</svg>
