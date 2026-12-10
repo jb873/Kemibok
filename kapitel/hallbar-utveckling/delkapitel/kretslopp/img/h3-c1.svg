@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">En klöverväxt med knölar på rötterna. I en förstorad knöl finns bakterier. Kvävgas från luften går in i knölen, kväve går till växten och socker går till bakterierna.</title>
+  <line x1="4" y1="96" x2="436" y2="96" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="markyta"/>
+  <line x1="110" y1="96" x2="110" y2="52" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="98" cy="46" r="10" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <circle cx="122" cy="46" r="10" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <circle cx="110" cy="32" r="10" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <path d="M110 96C106 126 80 146 64 186M110 96C112 136 118 166 114 206M110 116C130 136 150 146 166 180" fill="none" stroke="#2d4a35" stroke-width="1.6" data-del="rotter"/>
+  <circle cx="84" cy="148" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <circle cx="70" cy="172" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <circle cx="115" cy="158" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <circle cx="114" cy="190" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <circle cx="144" cy="150" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <circle cx="160" cy="170" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-knol="1"/>
+  <line x1="164" y1="165" x2="306.4" y2="124.8" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <line x1="164" y1="175" x2="306.4" y2="187.2" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <circle cx="348" cy="156" r="52" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-del="forstoring"/>
+  <circle cx="324" cy="132" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="343" cy="132" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="356" cy="132" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="375" cy="132" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="324" cy="148" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="343" cy="148" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="356" cy="148" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="375" cy="148" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="324" cy="164" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="343" cy="164" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="356" cy="164" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="375" cy="164" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="324" cy="180" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <circle cx="343" cy="180" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-bakterie="1"/>
+  <text x="348" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">bakterier</text>
+  <text x="348" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">kvävgas i luften</text>
+  <line x1="348" y1="30" x2="348" y2="93.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-kvavgas="1"/>
+  <polygon points="348,101 344.4,93.8 351.6,93.8" fill="#2d4a35" data-pil="1" data-kvavgas="1"/>
+  <line x1="76" y1="142" x2="97.46" y2="115.59" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-utbyte="kvave"/>
+  <polygon points="102,110 100.25,117.86 94.67,113.32" fill="#2d4a35" data-pil="1" data-utbyte="kvave"/>
+  <text x="72" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">kväve till</text>
+  <text x="72" y="134" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">växten</text>
+  <line x1="118" y1="112" x2="135.74" y2="136.19" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-utbyte="socker"/>
+  <polygon points="140,142 132.84,138.32 138.65,134.06" fill="#2d4a35" data-pil="1" data-utbyte="socker"/>
+  <text x="176" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">socker till</text>
+  <text x="176" y="134" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">bakterierna</text>
+</svg>

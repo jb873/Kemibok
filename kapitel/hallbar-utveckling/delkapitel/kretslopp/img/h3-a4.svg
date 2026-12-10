@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 204" width="440" height="204" role="img" aria-labelledby="t">
+  <title id="t">Till vänster vattenmolekyler tätt och oordnat i flytande vatten. Till höger vattenmolekyler i ett sexkantigt mönster med hålrum i is.</title>
+  <g data-ruta="flytande">
+  <text x="110" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">flytande vatten</text>
+  <rect x="10" y="26" width="200" height="166" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="33.12" cy="108.46" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="37.2" cy="103.47" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="27.26" cy="105.76" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="165.26" cy="62.2" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="168.66" cy="67.68" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="169.72" cy="57.54" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="187.54" cy="173.67" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="181.83" cy="176.67" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="191.87" cy="178.44" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="105.4" cy="158.81" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="98.97" cy="158.44" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="106.66" cy="165.13" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="87.28" cy="48.49" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="93.61" cy="47.28" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="84.53" cy="42.65" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="115.98" cy="99.94" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="120.27" cy="104.75" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="119.56" cy="94.58" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="30.25" cy="48.17" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="32.22" cy="54.31" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="35.71" cy="44.73" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="44.49" cy="172.47" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="44.86" cy="166.04" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="38.17" cy="173.73" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="173.68" cy="120.82" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="168.32" cy="124.4" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="178.49" cy="125.11" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="144.44" cy="170.72" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="147.44" cy="176.43" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="149.22" cy="166.39" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="73.97" cy="123.39" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="71.58" cy="117.4" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="68.77" cy="127.2" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="127.41" cy="51.35" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="123.88" cy="56.74" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="133.52" cy="53.42" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="57.32" cy="75.52" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="59.45" cy="69.43" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="50.9" cy="74.98" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="141.05" cy="142.11" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="144.29" cy="136.54" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="134.84" cy="140.36" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="152.83" cy="101.96" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="147.38" cy="98.52" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="150.86" cy="108.1" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="187.24" cy="87.05" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="181.12" cy="85.03" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="186.82" cy="93.48" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="50.88" cy="142.16" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="48.49" cy="136.17" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="45.68" cy="145.97" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="78.75" cy="157.02" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="76.46" cy="150.99" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="73.48" cy="160.75" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="93.61" cy="83.32" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="87.83" cy="80.47" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="92.3" cy="89.63" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="134.56" cy="84.43" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="139.99" cy="80.94" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="129.83" cy="80.05" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="175.02" cy="151.62" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="168.97" cy="149.39" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="174.37" cy="158.04" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="97.03" cy="136.42" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="90.59" cy="136.16" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="98.4" cy="142.72" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="120.44" cy="124.41" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="114.16" cy="122.94" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="120.58" cy="130.86" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="57.16" cy="46.32" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="62.68" cy="49.66" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="59.02" cy="40.14" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g data-ruta="is">
+  <text x="330" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">is</text>
+  <rect x="230" y="26" width="200" height="166" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <line x1="304.02" y1="116.5" x2="330" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="278.04" y1="101.5" x2="304.02" y2="116.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="278.04" y1="71.5" x2="278.04" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="278.04" y1="71.5" x2="304.02" y2="56.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="304.02" y1="56.5" x2="330" y2="71.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="330" y1="71.5" x2="330" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="355.98" y1="116.5" x2="381.96" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="330" y1="101.5" x2="355.98" y2="116.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="330" y1="71.5" x2="355.98" y2="56.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="355.98" y1="56.5" x2="381.96" y2="71.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="381.96" y1="71.5" x2="381.96" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="278.04" y1="161.5" x2="304.02" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="252.06" y1="146.5" x2="278.04" y2="161.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="252.06" y1="116.5" x2="252.06" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="252.06" y1="116.5" x2="278.04" y2="101.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="304.02" y1="116.5" x2="304.02" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="330" y1="161.5" x2="355.98" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="304.02" y1="146.5" x2="330" y2="161.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="355.98" y1="116.5" x2="355.98" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="381.96" y1="161.5" x2="407.94" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="355.98" y1="146.5" x2="381.96" y2="161.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="381.96" y1="101.5" x2="407.94" y2="116.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <line x1="407.94" y1="116.5" x2="407.94" y2="146.5" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>
+  <g data-ring="5"></g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="330" cy="101.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="324.9" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="335.1" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="304.02" cy="116.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="309.12" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="298.92" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="278.04" cy="101.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="272.94" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="283.14" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="278.04" cy="71.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="283.14" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="272.94" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="304.02" cy="56.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="298.92" cy="60.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="309.12" cy="60.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="330" cy="71.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="335.1" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="324.9" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="381.96" cy="101.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="376.86" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="387.06" cy="105.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="355.98" cy="116.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="361.08" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="350.88" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="355.98" cy="56.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="350.88" cy="60.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="361.08" cy="60.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="381.96" cy="71.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="387.06" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="376.86" cy="67.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="304.02" cy="146.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="298.92" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="309.12" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="278.04" cy="161.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="283.14" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="272.94" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="252.06" cy="146.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="246.96" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="257.16" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="252.06" cy="116.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="257.16" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="246.96" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="355.98" cy="146.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="350.88" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="361.08" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="330" cy="161.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="335.1" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="324.9" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="407.94" cy="146.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="402.84" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="413.04" cy="150.45" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="381.96" cy="161.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="387.06" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="376.86" cy="157.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1">
+    <circle class="atom" data-atom="O" cx="407.94" cy="116.5" r="5.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="413.04" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="402.84" cy="112.55" r="3.97" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  </g>
+</svg>

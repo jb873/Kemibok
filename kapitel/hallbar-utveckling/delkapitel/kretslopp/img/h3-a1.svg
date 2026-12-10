@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Vattnets kretslopp i sex steg: avdunstning från hav, sjö och träd, kondensation till moln, nederbörd över land, ytvatten i å och sjö, grundvatten i marken och vatten som rinner tillbaka till havet.</title>
+  <g data-genomskarning="land">
+  <path d="M0 118H226L252 130L278.93 156H0Z" fill="#b08a5c" data-del="jord"/>
+  <path d="M0 156H278.93L310 186H440V232H0Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-del="berggrund"/>
+  <path d="M0 118H226L252 130L310 186" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="markyta"/>
+  <path d="M104 118Q130 138 156 118Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-del="sjo"/>
+  <path d="M156 116.5H226L243.33 124.5V127.5L226 120.5H156Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="a"/>
+  </g>
+  <g data-genomskarning="hav">
+  <path d="M243.33 126H440V186H310Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="hav"/>
+  </g>
+  <path d="M0 138H260.29L278.93 156H0Z" fill="#a8c4d8" data-del="grundvatten"/>
+  <circle cx="24" cy="24" r="12" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" data-del="sol"/>
+  <path d="M40 24L46 24" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M40 24L46 24" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M35.31 35.31L39.56 39.56" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M35.31 35.31L39.56 39.56" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M24 40L24 46" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M24 40L24 46" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M12.69 35.31L8.44 39.56" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M12.69 35.31L8.44 39.56" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M8 24L2 24" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M8 24L2 24" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M12.69 12.69L8.44 8.44" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M12.69 12.69L8.44 8.44" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M24 8L24 2" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M24 8L24 2" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M35.31 12.69L39.56 8.44" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <path d="M35.31 12.69L39.56 8.44" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="solstrale"/>
+  <g data-del="trad">
+  <rect x="43" y="92" width="6" height="26" fill="none" stroke="#2d4a35" stroke-width="1.3"/>
+  <circle cx="46" cy="78" r="17" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" />
+  </g>
+  <path d="M150 52a18 18 0 0 1 22 -26a24 24 0 0 1 44 -4a18 18 0 0 1 18 30Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-del="moln"/>
+  <g data-steg-grupp="1">
+  <line x1="330" y1="120" x2="330" y2="89.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="330,82 333.6,89.2 326.4,89.2" fill="#2d4a35" data-pil="1" />
+  <line x1="384" y1="120" x2="384" y2="89.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="384,82 387.6,89.2 380.4,89.2" fill="#2d4a35" data-pil="1" />
+  <line x1="130" y1="116" x2="130" y2="91.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="130,84 133.6,91.2 126.4,91.2" fill="#2d4a35" data-pil="1" />
+  <line x1="58" y1="64" x2="67.64" y2="65.38" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-pil="1" data-tunn="1"/>
+  <polygon points="72,66 67.33,67.56 67.96,63.2" fill="#2d4a35" data-pil="1" data-tunn="1"/>
+  <text x="357" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> avdunstning</text>
+  </g>
+  <text x="244" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> kondensation: moln</text>
+  <g data-steg-grupp="3">
+  <path d="M162 58q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M180 70q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M198 58q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M216 70q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M171 84q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M207 84q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <text x="228" y="84" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> nederbörd</text>
+  </g>
+  <text x="190" y="110" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> ytvatten</text>
+  <line x1="206" y1="124" x2="241" y2="132.33" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-steg-pil="6"/>
+  <polygon points="248,134 240.16,135.83 241.83,128.83" fill="#2d4a35" data-pil="1" data-steg-pil="6"/>
+  <text x="360" y="152" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="6" ><tspan font-weight="bold" fill="#5a9668">6</tspan> tillbaka</text>
+  <text x="360" y="168" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">till havet</text>
+  <line x1="70" y1="122" x2="70" y2="136.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-steg-pil="5"/>
+  <polygon points="70,144 66.4,136.8 73.6,136.8" fill="#2d4a35" data-pil="1" data-steg-pil="5"/>
+  <line x1="96" y1="147" x2="232.8" y2="147" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-steg-pil="5"/>
+  <polygon points="240,147 232.8,150.6 232.8,143.4" fill="#2d4a35" data-pil="1" data-steg-pil="5"/>
+  <text x="8" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="5" ><tspan font-weight="bold" fill="#5a9668">5</tspan> grundvatten</text>
+</svg>

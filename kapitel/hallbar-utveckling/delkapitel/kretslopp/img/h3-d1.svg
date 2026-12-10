@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.</title>
+  <g data-genomskarning="land">
+  <path d="M0 118H226L252 130L278.93 156H0Z" fill="#b08a5c" data-del="jord"/>
+  <path d="M0 156H278.93L310 186H440V232H0Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-del="berggrund"/>
+  <path d="M0 118H226L252 130L310 186" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="markyta"/>
+  <path d="M104 118Q130 138 156 118Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-del="sjo"/>
+  <path d="M156 116.5H226L243.33 124.5V127.5L226 120.5H156Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="a"/>
+  </g>
+  <path d="M8 118L22 88L44 80L62 96L72 118Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-del="klippa"/>
+  <line x1="60" y1="110" x2="86.91" y2="136.91" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="92,142 84.36,139.45 89.45,134.36" fill="#2d4a35" data-pil="1" />
+  <text x="8" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> berget vittrar: fosfat</text>
+  <g data-del="vaxt">
+  <line x1="140" y1="118" x2="140" y2="88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="131" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  <circle cx="149" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  <circle cx="140" cy="80" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  </g>
+  <line x1="120" y1="138" x2="130.91" y2="127.09" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-steg-pil="2"/>
+  <polygon points="136,122 133.45,129.64 128.36,124.55" fill="#2d4a35" data-pil="1" data-steg-pil="2"/>
+  <text x="130" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> växter tar upp fosfat</text>
+  <rect x="236" y="83" width="52" height="26" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.3" data-del="djur"/>
+  <text x="262" y="101" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">djur</text>
+  <line x1="156" y1="84" x2="226.86" y2="93.08" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="234,94 226.4,96.66 227.32,89.51" fill="#2d4a35" data-pil="1" />
+  <text x="262" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> djur äter växter</text>
+  <line x1="262" y1="110" x2="233.72" y2="131.63" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="228,136 231.53,128.77 235.91,134.49" fill="#2d4a35" data-pil="1" />
+  <text x="300" y="200" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> nedbrytare frigör fosfat</text>
+  <line x1="272" y1="188" x2="234" y2="142" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <line x1="206" y1="142" x2="156.85" y2="126.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-steg-pil="5"/>
+  <polygon points="150,124 157.96,122.78 155.75,129.63" fill="#2d4a35" data-pil="1" data-steg-pil="5"/>
+  <text x="8" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="5" ><tspan font-weight="bold" fill="#5a9668">5</tspan> nya växter tar upp fosfat</text>
+  <line x1="178" y1="165" x2="178" y2="138" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+</svg>

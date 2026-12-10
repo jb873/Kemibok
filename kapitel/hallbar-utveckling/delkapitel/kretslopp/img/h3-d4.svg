@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 142" width="440" height="142" role="img" aria-labelledby="t">
+  <title id="t">Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin.</title>
+  <g data-steg="1">
+  <text x="36" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">1</text>
+  <text x="36" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >gruva:</text>
+  <text x="36" y="74" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >fosfatmalm</text>
+  </g>
+  <line x1="48" y1="29" x2="96.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="104,29 96.8,32.6 96.8,25.4" fill="#2d4a35" data-pil="1" />
+  <g data-steg="2">
+  <text x="116" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">2</text>
+  <text x="116" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >konstgödsel</text>
+  </g>
+  <line x1="128" y1="29" x2="164.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="172,29 164.8,32.6 164.8,25.4" fill="#2d4a35" data-pil="1" />
+  <g data-steg="3">
+  <text x="184" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">3</text>
+  <text x="184" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >åker</text>
+  </g>
+  <line x1="196" y1="29" x2="216.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="224,29 216.8,32.6 216.8,25.4" fill="#2d4a35" data-pil="1" />
+  <g data-steg="4">
+  <text x="236" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">4</text>
+  <text x="236" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >mat</text>
+  </g>
+  <line x1="248" y1="29" x2="276.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="284,29 276.8,32.6 276.8,25.4" fill="#2d4a35" data-pil="1" />
+  <g data-steg="5">
+  <text x="296" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">5</text>
+  <text x="296" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >avlopp</text>
+  </g>
+  <line x1="308" y1="29" x2="366.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="374,29 366.8,32.6 366.8,25.4" fill="#2d4a35" data-pil="1" />
+  <g data-steg="6">
+  <text x="386" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">6</text>
+  <text x="386" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >sjöar och</text>
+  <text x="386" y="74" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >hav</text>
+  </g>
+  <text x="436" y="96" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="end">förlorad som resurs</text>
+  <path d="M296 66C296 118 184 118 184 74" fill="none" stroke="#5a9668" stroke-width="3" data-tillbaka="1"/>
+  <line x1="184" y1="82" x2="184" y2="78" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-tillbaka="1"/>
+  <polygon points="184,66 190,78 178,78" fill="#5a9668" data-tillbaka="1"/>
+  <text x="240" y="132"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#5a9668">slam och urin tillbaka till åkern</text>
+</svg>

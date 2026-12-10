@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 242" width="440" height="242" role="img" aria-labelledby="t">
+  <title id="t">Två grupper av kollager. Det korta kretsloppet: luften, haven, det levande och marken. Det långa kretsloppet: kalksten och fossila bränslen.</title>
+  <g data-grupp="1">
+  <text x="8" y="20" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start" data-rubrik="1">det korta kretsloppet</text>
+  <text x="8" y="37" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="start">år och årtionden</text>
+  <text x="14" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">luften (koldioxid)</text>
+  <text x="14" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">haven (löst koldioxid)</text>
+  <text x="14" y="102" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="102" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">det levande</text>
+  <text x="14" y="122" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="122" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">marken (döda växtdelar, humus)</text>
+  </g>
+  <line x1="4" y1="146" x2="436" y2="146" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-skiljelinje="1"/>
+  <g data-grupp="2">
+  <text x="8" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start" data-rubrik="1">det långa kretsloppet</text>
+  <text x="8" y="183" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="start">miljontals år</text>
+  <text x="14" y="208" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="208" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">kalksten</text>
+  <text x="14" y="228" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="28" y="228" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">kol, olja och naturgas</text>
+  </g>
+</svg>

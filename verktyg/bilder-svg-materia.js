@@ -1977,7 +1977,7 @@ const rutnat = (n, kol, cx, cy, dx, dy) => { const rad = Math.ceil(n / kol), ut 
 // i ämnets färg från h2. Inga organismkonturer i biblioteket: djuren står som namn, växterna som enkla former.
 const UT6 = path.join(__dirname, '..', 'kapitel', 'hallbar-utveckling', 'delkapitel', 'kretslopp', 'img');
 const S6 = skrivare(UT6), F6 = id => `h3-${id}.svg`;
-const BERG = KALK, VAXT = '#c8d8b3';
+const BERG = KALK, VAXT = '#c8d8b3', JORD = VED;
 const H3 = {};
 // stegetikett: numret i signaturfärg, fetstil, sedan texten (som steg() i m1, storlek 14)
 const steg6 = (x, y, nr, text, anchor = 'middle', extra = '') => txt(x, y, `<tspan font-weight="bold" fill="${SIGN}">${nr}</tspan> ${text}`, `font-size="14" text-anchor="${anchor}" data-steg="${nr}" ${extra}`);
@@ -1985,6 +1985,7 @@ const pil6 = (x1, y1, x2, y2, tag = '', bredd = 1.8) => pil(x1, y1, x2, y2, INK,
 const moln6 = (x0, yb, tag = '') => `  <path d="M${x0} ${yb}a18 18 0 0 1 22 -26a24 24 0 0 1 44 -4a18 18 0 0 1 18 30Z" fill="${VATE}" stroke="${INK}" stroke-width="1.5" ${tag}/>\n`;
 const vaxt6 = (x, yb, h = 26) => `  <g data-del="vaxt">\n` + linje(x, yb, x, yb - h, INK, 1.6) +
   [[-9, -h + 2], [9, -h + 2], [0, -h - 8]].map(([dx, dy]) => cirkel(x + dx, yb + dy, 7, VAXT, INK, 1.1)).join('') + '  </g>\n';
+const ledare6 = (x1, y1, x2, y2) => linje(x1, y1, x2, y2, INK, 0.9, 'data-ledare="1"');
 const namnRuta6 = (cx, cy, t, tag = '') => rekt(cx - 26, cy - 13, 52, 26, 'none', `rx="5" stroke="${INK}" stroke-width="1.3" ${tag}`) + txt(cx, cy + 5, t, 'font-size="14"');
 
 // ---------- Genomskärningen ----------
@@ -1994,6 +1995,8 @@ const kustX = y => { const { LY, HB, KX } = G6; return y <= LY + 12 ? KX + (y - 
 function genomskarning(medHav = true) {
   const { LY, BY, SY, HB, HH, KX } = G6, bx = kustX(BY), sx = kustX(SY);
   let land = '  <g data-genomskarning="land">\n';
+  // jordlagret: från markytan ner till berggrunden, ut till kusten (Joachim: ett tunt jordlager ovanpå berggrunden)
+  land += `  <path d="M0 ${LY}H${KX}L${KX + 26} ${LY + 12}L${r2(bx)} ${BY}H0Z" fill="${JORD}" data-del="jord"/>\n`;
   // berggrunden: under marken och under havsbotten
   land += `  <path d="M0 ${BY}H${r2(bx)}L${KX + 84} ${HB}H${W}V${HH}H0Z" fill="${BERG}" stroke="${INK}" stroke-width="1" data-del="berggrund"/>\n`;
   // markytan och kusten
@@ -2091,7 +2094,7 @@ const sediment6 = () => `  <path d="M${G6.KX + 70} ${G6.HB - 8}H${W}V${G6.HB}H${
   let ut = '';
   // flytande: best candidate inom rutan
   const rnd = slump(20261209), flyt = [];
-  while (flyt.length < 22) {
+  while (flyt.length < 24) {
     let bast = null;
     for (let f = 0; f < 40; f++) { const x = 20 + rnd() * (BW - 40), y = 18 + rnd() * (BH - 36), d = Math.min(...flyt.map(p => Math.hypot(p[0] - x, p[1] - y)), 99);
       if (!bast || d > bast[3]) bast = [x, y, Math.floor(rnd() * 360), d]; }
@@ -2101,15 +2104,26 @@ const sediment6 = () => `  <path d="M${G6.KX + 70} ${G6.HB - 8}H${W}V${G6.HB}H${
   flyt.forEach(([x, y, v]) => { ut += AM.molekyl(X[0] + x, Y0 + y, 'H2O', { kalott: true, skala: SK, vrid: v }); });
   ut += '  </g>\n';
   // is: sexkanter (spetsen uppåt), syret i hörnen, vätet mot grannen
-  const s = 34, hx = s * Math.sqrt(3), C0 = [X[1] + BW / 2, Y0 + BH / 2], horn = new Map();
-  for (const [cx, cy] of [[-hx / 2, -s * 0.75], [hx / 2, -s * 0.75], [0, s * 0.75]])
+  // Spetsen uppåt; två rader, två sexkanter över tre, grannarna delar hörn. Syret i hörnen. Hörnen tillhör två delgitter:
+  // de med bindningarna snett nedåt har väteatomerna nedåt (vrid 0), de andra uppåt (vrid 180) – samma mönster överallt.
+  const s = 30, hx = s * Math.sqrt(3), C0 = [X[1] + BW / 2, Y0 + BH / 2], horn = [];
+  const RINGAR = [[-hx / 2, -s * 0.75], [hx / 2, -s * 0.75], [-hx, s * 0.75], [0, s * 0.75], [hx, s * 0.75]];
+  for (const [cx, cy] of RINGAR)
     for (let k = 0; k < 6; k++) { const a = rad(30 + 60 * k), x = C0[0] + cx + s * Math.cos(a), y = C0[1] + cy + s * Math.sin(a);
-      if (![...horn.values()].some(([hx2, hy2]) => Math.hypot(hx2 - x, hy2 - y) < 3)) horn.set(horn.size, [x, y, (90 + 60 * k) % 360]); }
-  const is = [...horn.values()].filter(([x, y]) => x > X[1] + 12 && x < X[1] + BW - 12 && y > Y0 + 12 && y < Y0 + BH - 12);
+      if (!horn.some(([x2, y2]) => Math.hypot(x2 - x, y2 - y) < 3)) horn.push([x, y, k % 2 ? 180 : 0]); }
+  const is = horn;
   ut += '  <g data-ruta="is">\n' + txt(X[1] + BW / 2, 18, 'is', 'font-size="15" font-weight="bold"') + ram5(X[1], Y0, BW, BH);
+  // ringarna: tunna streckade sexkanter bakom molekylerna, så att ringarna och hålrummen syns (utan text om vätebindningar)
+  // varje kant en gång (grannringarna delar kanter, annars flyter strecken ihop)
+  const kanter = new Set();
+  RINGAR.forEach(([cx, cy]) => { for (let k = 0; k < 6; k++) {
+    const p = j => [r2(C0[0] + cx + s * Math.cos(rad(30 + 60 * j))), r2(C0[1] + cy + s * Math.sin(rad(30 + 60 * j)))], [a, b] = [p(k), p((k + 1) % 6)].sort((u, w) => u[0] - w[0] || u[1] - w[1]);
+    const nyckel = [a, b].map(q => q.map(Math.round).join(',')).join(' ');
+    if (!kanter.has(nyckel)) { kanter.add(nyckel); ut += `  <line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${GRA}" stroke-width="1" stroke-dasharray="3 3" data-kant="1"/>\n`; } } });
+  ut += '  <g data-ring="5"></g>\n';
   is.forEach(([x, y, v]) => { ut += AM.molekyl(x, y, 'H2O', { kalott: true, skala: SK, vrid: v }); });
   ut += '  </g>\n';
-  H3.a4 = { flytande: flyt.length, is: is.length };
+  H3.a4 = { flytande: flyt.length, is: is.length, ringar: RINGAR.length };
   S6.skriv(F6('a4'), W, HH, 'Till vänster vattenmolekyler tätt och oordnat i flytande vatten. Till höger vattenmolekyler i ett sexkantigt mönster med hålrum i is.', ut);
 }
 
@@ -2129,6 +2143,35 @@ const sediment6 = () => `  <path d="M${G6.KX + 70} ${G6.HB - 8}H${W}V${G6.HB}H${
   S6.skriv(F6('b1'), W, Math.ceil(y - 22), 'Två grupper av kollager. Det korta kretsloppet: luften, haven, det levande och marken. Det långa kretsloppet: kalksten och fossila bränslen.', ut);
 }
 
+// ---------- B2. Kolets snabba kretslopp (anpassad kopia av k1-a10) ----------
+// Joachim: en egen kopia av Kolatomens k1-a10 (bilder-svg-kolatomen.js), med text som går att läsa i bokens bredd och
+// utan den streckade pilen nere till höger; k1-a10 lämnas orörd. Samma delar och samma uppställning: atmosfären överst,
+// växten till vänster, djuret till höger, nedbrytarna i marken nederst, pilarna i signaturfärg. Ritad i 440 enheters
+// bredd i stället för 800 (texten 14–15 i stället för 13–18 nerskalat till 0,55). Platt: bladen i växttonen från h1 och
+// marken i den grå tonen från h2 i stället för genomskinliga fält. Växten och djuret är k1-a10:s former, skalade.
+{
+  const HH = 254, SK = 0.55, P = (x1, y1, x2, y2) => pil(x1, y1, x2, y2, SIGN, 2.2, 'data-pil="1"');
+  const kursiv = (x, y, t, a = 'middle') => txt(x, y, t, `font-size="14" font-style="italic" text-anchor="${a}"`);
+  let ut = `  <g data-del="atmosfar">\n` + rekt(110, 6, 220, 42, VATSKA, `rx="8" stroke="${INK}" stroke-width="1.5"`) + txt(220, 25, 'atmosfären', 'font-size="15" font-weight="bold"') + kursiv(220, 42, 'koldioxid') + '  </g>\n';
+  ut += `  <g data-del="vaxt">\n  <g transform="translate(-8.5 -5.5) scale(${SK})">\n  <path d="M150 330 V230" stroke="${SIGN}" stroke-width="6" stroke-linecap="round" fill="none"/>\n` +
+    `  <path d="M150 280 C110 270 95 240 100 215 C130 220 150 245 150 280Z" fill="${VAXT}" stroke="${SIGN}" stroke-width="2.5"/>\n  <path d="M150 255 C190 245 205 215 200 190 C170 195 150 220 150 255Z" fill="${VAXT}" stroke="${SIGN}" stroke-width="2.5"/>\n  </g>\n` +
+    txt(74, 196, 'växt', 'font-size="15" font-weight="bold"') + '  </g>\n';
+  ut += `  <g data-del="djur">\n  <g transform="translate(13 -5.5) scale(${SK})">\n  <ellipse cx="640" cy="270" rx="58" ry="30" fill="${INK}"/>\n  <circle cx="700" cy="245" r="18" fill="${INK}"/>\n` +
+    `  <path d="M598 292 V330 M626 296 V330 M654 296 V330 M682 292 V330" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>\n  <path d="M582 262 C560 255 555 275 575 285" stroke="${INK}" stroke-width="4" fill="none" stroke-linecap="round"/>\n  </g>\n` +
+    txt(365, 196, 'djur', 'font-size="15" font-weight="bold"') + '  </g>\n';
+  ut += `  <g data-del="mark">\n` + rekt(110, 206, 220, 46, KALK, `rx="6" stroke="${GRA}" stroke-width="1"`) + rekt(150, 210, 140, 38, VATE, `rx="5" stroke="${INK}" stroke-width="1.5"`) +
+    txt(220, 226, 'nedbrytare', 'font-size="15" font-weight="bold"') + kursiv(220, 243, 'svamp och bakterier') + '  </g>\n';
+  ut += '  <g data-del="pilar">\n';
+  ut += P(140, 48, 86, 104) + kursiv(100, 70, 'fotosyntes', 'end');
+  ut += P(112, 160, 314, 160) + kursiv(126, 152, 'näringskedja', 'start');
+  ut += P(104, 120, 170, 50) + kursiv(144, 96, 'cellandning', 'start');
+  ut += P(350, 124, 296, 50) + kursiv(330, 86, 'cellandning', 'start');
+  ut += P(96, 182, 158, 208) + P(345, 182, 284, 208);
+  ut += P(220, 206, 220, 50) + kursiv(228, 190, 'nedbrytning', 'start');
+  ut += '  </g>\n';
+  S6.skriv(F6('b2'), W, HH, 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.', ut);
+}
+
 // ---------- B3. Det långa kretsloppet och genvägen (förlopp, steg 1–4) ----------
 {
   const { LY, BY, SY, HB, HH, KX } = G6, g = genomskarning();
@@ -2137,17 +2180,21 @@ const sediment6 = () => `  <path d="M${G6.KX + 70} ${G6.HB - 8}H${W}V${G6.HB}H${
   ut += `  <path d="M114 ${LY + 4}Q130 ${LY + 13} 146 ${LY + 4}" fill="none" stroke="${GRA}" stroke-width="3" data-del="sediment-sjo"/>\n`;
   // fossila bränslen (kolets färg) och kalksten (papperstonen) som lager i berggrunden
   ut += `  <ellipse cx="96" cy="${BY + 30}" rx="62" ry="8" fill="${KOL}" stroke="${INK}" stroke-width="1" data-del="fossila"/>\n`;
-  ut += rekt(KX + 110, HB + 14, W - KX - 114, 10, VATE, `stroke="${INK}" stroke-width="1" data-del="kalksten"`);
+  // kalksten som ett eget lager på havsbottnen, med namnet i lagret
+  ut += `  <path d="M${KX + 84} ${HB}H${W}V${HB + 18}H${r2(KX + 84 + 18 * 0.5)}Z" fill="${VATE}" stroke="${INK}" stroke-width="1" data-del="kalksten"/>\n` + txt((KX + 84 + W) / 2 + 4, HB + 14, 'kalksten', 'font-size="14" data-kalksten="1"');
   ut += steg6(358, SY + 28, 1, 'döda rester', 'middle') + txt(358, SY + 44, 'begravs', 'font-size="14"');
   ut += steg6(8, HH - 8, 2, 'fossila bränslen och kalksten bildas', 'start') + txt(W - 6, HH - 8, 'miljontals år', 'font-size="14" font-style="italic" text-anchor="end"');
   // 3 vulkan och vittring
   ut += `  <path d="M8 ${LY}L34 ${LY - 34}H44L70 ${LY}Z" fill="${GRA}" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round" data-del="vulkan"/>\n` + pil6(39, LY - 38, 39, LY - 68);
-  ut += rekt(164, LY - 10, 20, 10, VATE, `stroke="${INK}" stroke-width="1" data-del="kalksten-vittrar"`) + pil6(188, LY - 4, KX + 18, SY - 8);
+  // vittrad kalksten: en kalkstenskulle vid ån, med pil till havet
+  ut += `  <path d="M162 ${LY - 2}L172 ${LY - 18}L190 ${LY - 22}L204 ${LY - 2}Z" fill="${VATE}" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round" data-del="kalksten-vittrar"/>\n`;
+  ut += txt(183, LY - 30, 'vittrad kalksten', 'font-size="14"') + pil6(204, LY - 8, KX + 20, SY - 6, 'data-vittring="1"');
   ut += steg6(8, 26, 3, 'vulkaner och vittring', 'start');
   // 4 förbränning: skorstenen och den tjocka genvägen i signaturfärg
-  ut += rekt(110, LY - 34, 12, 34, 'none', `stroke="${INK}" stroke-width="1.5" data-del="skorsten"`);
-  ut += blockPil(104, BY + 22, 132, 36, 9, 'data-genvag="1"', SIGN);
-  ut += steg6(146, 44, 4, 'förbränning', 'start') + txt(146, 61, 'några årtionden', 'font-size="14" font-style="italic" text-anchor="start"');
+  // genvägen går upp genom skorstenen: pilen ritas först, skorstenen ovanpå
+  ut += blockPil(87, BY + 22, 87, 40, 9, 'data-genvag="1"', SIGN);
+  ut += rekt(79, LY - 46, 16, 46, GRA, `stroke="${INK}" stroke-width="1.5" data-del="skorsten"`) + rekt(77, LY - 50, 20, 6, KOL, `stroke="${INK}" stroke-width="1" data-del="skorsten"`);
+  ut += steg6(104, 52, 4, 'förbränning', 'start') + txt(104, 69, 'några årtionden', 'font-size="14" font-style="italic" text-anchor="start"');
   S6.skriv(F6('b3'), W, HH, 'Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden.', ut);
 }
 
@@ -2196,16 +2243,16 @@ tillOchFran('b4', 'koldioxid i luften', [['cellandning'], ['nedbrytning'], ['fö
   ut += txt(196, 20, 'kvävgas i luften', 'font-size="15" font-style="italic"');
   // 1 kvävefixering: ner till bakterierna i marken, och en blixt med tunnare pil
   ut += pil6(22, 30, 22, LY + 14) + `  <path d="M56 14L46 36H54L44 58" fill="none" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>\n  <path d="M56 14L46 36H54L44 58" fill="none" stroke="${GUL}" stroke-width="2.5" stroke-linejoin="round" data-del="blixt"/>\n` + pil(44, 62, 40, LY - 4, INK, 1.1, 'data-pil="1" data-tunn="1"');
-  ut += steg6(8, BY - 8, 1, 'kvävefixering', 'start');
+  ut += steg6(8, BY + 22, 1, 'kvävefixering', 'start') + ledare6(26, BY + 9, 26, LY + 22);
   // 2 växten tar upp ammonium och nitrat
   ut += vaxt6(108, LY, 30) + pil6(108, BY - 20, 108, LY + 4) + steg6(126, 40, 2, 'växter tar upp', 'middle') + txt(126, 56, 'ammonium och nitrat', 'font-size="14"');
   // 3 djur äter växter
   ut += namnRuta6(180, LY - 22, 'djur', 'data-del="djur"') + pil6(124, LY - 30, 152, LY - 24) + steg6(176, LY - 42, 3, 'djur äter växter');
   // 4 nedbrytare: ammonium; 5 nitrifikation: nitrat
-  ut += pil6(180, LY - 8, 180, BY - 22) + steg6(180, BY + 22, 4, 'nedbrytare: ammonium', 'middle');
+  ut += pil6(180, LY - 8, 180, BY - 22) + steg6(150, BY + 22, 4, 'nedbrytare:', 'start') + txt(164, BY + 38, 'ammonium', 'font-size="14" text-anchor="start"') + ledare6(180, BY + 9, 180, BY - 16);
   // 6 denitrifikation: från blöt mark vid ån upp till luften
   ut += pil6(KX - 4, LY - 2, 286, 34) + steg6(292, 46, 6, 'denitrifikation:', 'start') + txt(306, 62, 'kvävgas', 'font-size="14" text-anchor="start"');
-  ut += steg6(8, BY + 44, 5, 'nitrifikation: nitrat', 'start');
+  ut += steg6(8, BY + 58, 5, 'nitrifikation: nitrat', 'start') + ledare6(130, BY + 46, 130, BY - 14);
   // nitrat sköljs ut: streckad pil mot ån och havet
   ut += `  <line x1="196" y1="${BY - 12}" x2="${KX + 20}" y2="${SY + 18}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="5 4" data-utskoljning="1"/>\n` + pil(KX + 18, SY + 16, KX + 30, SY + 24, INK, 1.6, 'data-utskoljning="1"');
   ut += txt(W - 8, SY + 40, 'nitrat sköljs ut', 'font-size="14" text-anchor="end" font-style="italic"');
@@ -2229,9 +2276,9 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   // 3 djur äter växter
   ut += namnRuta6(262, LY - 22, 'djur', 'data-del="djur"') + pil6(156, LY - 34, 234, LY - 24) + steg6(262, LY - 42, 3, 'djur äter växter', 'middle');
   // 4 nedbrytare frigör fosfat
-  ut += pil6(262, LY - 8, 228, BY - 20) + steg6(278, BY + 22, 4, 'nedbrytare frigör fosfat', 'end');
+  ut += pil6(262, LY - 8, 228, BY - 20) + steg6(300, BY + 44, 4, 'nedbrytare frigör fosfat', 'end') + ledare6(272, BY + 32, 234, BY - 14);
   // 5 nya växter tar upp fosfat: pilen sluter cirkeln till steg 2
-  ut += pil6(206, BY - 14, 150, LY + 6, 'data-steg-pil="5"') + steg6(8, BY + 44, 5, 'nya växter tar upp fosfat', 'start');
+  ut += pil6(206, BY - 14, 150, LY + 6, 'data-steg-pil="5"') + steg6(8, BY + 22, 5, 'nya växter tar upp fosfat', 'start') + ledare6(178, BY + 9, 178, BY - 18);
   S6.skriv(F6('d1'), W, HH, 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', ut);
 }
 
@@ -2299,8 +2346,8 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
 // ---------- Kontroll av delkapitel h3, räknat ur de skrivna filerna ----------
 {
   const las6 = id => S6.las(F6(id));
-  const TILL6 = new Set([INK, SIGN, VATE, VATSKA, GUL, GRA, KOL, BERG, VAXT, ...Object.values(AM.ATOMFARG), '#8a8a8a', 'none'].map(s => s.toLowerCase()));
-  const ID6 = ['a1', 'a2', 'a3', 'a4', 'b1', 'b3', 'b4', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4'];
+  const TILL6 = new Set([INK, SIGN, VATE, VATSKA, GUL, GRA, KOL, BERG, VAXT, JORD, ...Object.values(AM.ATOMFARG), '#8a8a8a', 'none'].map(s => s.toLowerCase()));
+  const ID6 = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4'];
   for (const id of ID6) {
     const s = las6(id), namn = 'h3-' + id.toUpperCase();
     const vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
@@ -2333,6 +2380,7 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   {
     const s = las6('a4'), v = antal(s.split('data-ruta="is"')[0], /data-molekyl=/g), i = antal(s.split('data-ruta="is"')[1], /data-molekyl=/g);
     kolla('h3-A4 färre i isen', i < v && !/vätebind/.test(s), `${v} molekyler i vattnet, ${i} i isen`);
+    kolla('h3-A4 sexringarna', H3.a4.ringar === 5 && i === 19 && /data-ring="5"/.test(s) && antal(s, /data-kant="1"/g) === 23, `${H3.a4.ringar} sexringar med gemensamma hörn, ${i} molekyler, väteatomerna i två riktningar`);
   }
   {
     const s = las6('a2');
@@ -2342,6 +2390,19 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   for (const id of ['b4', 'c3']) {
     const s = las6(id), bin = +s.match(/data-bredd="([\d.]+)" data-pil="in"/)[1], but = +s.match(/data-bredd="([\d.]+)" data-pil="ut"/)[1];
     kolla(`h3-${id.toUpperCase()} pilbredderna`, bin > but && antal(s, new RegExp(`fill="${SIGN}" font-weight="bold"`, 'g')) === 1, `tillförsel ${bin} > bortförsel ${but}; en punkt i signaturfärg`);
+  }
+  {
+    const s = las6('b2'), del = ['atmosfar', 'vaxt', 'djur', 'mark', 'pilar'].filter(d => s.includes(`data-del="${d}"`));
+    kolla('h3-B2 som k1-a10', del.length === 5 && antal(s, /<line[^>]*data-pil="1"/g) === 7 && !/dasharray|utpil/.test(s), `${del.join(', ')}; 7 pilar, ingen streckad pil`);
+  }
+  {
+    const s = las6('b3');
+    kolla('h3-B3 lagren och skorstenen', /data-del="kalksten"/.test(s) && /data-kalksten/.test(s) && /data-del="kalksten-vittrar"/.test(s) && /data-vittring/.test(s) && antal(s, /data-del="skorsten"/g) === 2,
+      'kalkstenslager med namnet på havsbottnen, vittrad kalksten med pil till havet, skorstenen');
+  }
+  {
+    const jord = ['a1', 'b3', 'c2', 'd1', 'd3'].filter(id => /data-del="jord"/.test(grupp(las6(id), 'land')));
+    kolla('h3 jordlagret', jord.length === 5, 'jordlagret i genomskärningen i ' + jord.map(x => x.toUpperCase()).join(', '));
   }
   {
     const s = las6('b3');

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 208" width="440" height="208" role="img" aria-labelledby="t">
+  <title id="t">Tillförsel och bortförsel av kväve i en åker. Tillförsel: kvävefixering, konstgödsel, gödsel och nederbörd. Bortförsel: skörd, denitrifikation och läckage. Tillförseln är större, och överskottet läcker ut.</title>
+  <text x="96" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">tillförsel</text>
+  <polygon points="86,28 86,54 80,54 96,74 112,54 106,54 106,28" fill="#2d4a35" data-bredd="20" data-pil="in"/>
+  <rect x="14" y="78" width="164" height="36" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="amne"/>
+  <text x="96" y="101" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">kväve i åkern</text>
+  <polygon points="92.5,118 92.5,146.5 86.5,146.5 96,160 105.5,146.5 99.5,146.5 99.5,118" fill="#2d4a35" data-bredd="7" data-pil="ut"/>
+  <text x="96" y="178" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">bortförsel</text>
+  <text x="96" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">överskottet läcker ut</text>
+  <text x="204" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-till="1">kvävefixering</text>
+  <text x="204" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="44"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-till="1" fill="#5a9668" font-weight="bold">konstgödsel</text>
+  <text x="204" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-till="1">gödsel</text>
+  <text x="204" y="80" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="80" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-till="1">nederbörd</text>
+  <text x="204" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-bort="1">skörd</text>
+  <text x="204" y="164" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="164" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-bort="1">denitrifikation</text>
+  <text x="204" y="182" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">•</text>
+  <text x="218" y="182" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-bort="1">läckage till vatten</text>
+</svg>
