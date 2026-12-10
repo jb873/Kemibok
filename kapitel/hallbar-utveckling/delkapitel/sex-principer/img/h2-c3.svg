@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" role="img" aria-labelledby="t">
+  <title id="t">Två genomskärningar av mark med regn. Till vänster finns kalk som neutraliserar sura ämnen, och pH i vattendraget är oförändrat. Till höger är kalken förbrukad och pH sjunker.</title>
+  <g data-panel="1">
+  <text x="107" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">kalk finns</text>
+  <path d="M20 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M50 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M84 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M116 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M150 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M184 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <rect x="4" y="52" width="206" height="88" fill="none" stroke="#2d4a35" stroke-width="1.5" data-del="mark"/>
+  <line x1="4" y1="52" x2="154" y2="52" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M154 52Q182 92 210 52Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.5" data-del="vattendrag"/>
+  <circle cx="26" cy="74" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="58" cy="92" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="94" cy="70" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="34" cy="118" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="78" cy="126" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="116" cy="104" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="144" cy="128" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="134" cy="80" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="52" cy="66" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <circle cx="104" cy="132" r="5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.8" data-kalk="1"/>
+  <text x="8" y="162" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">sura ämnen</text>
+  <text x="8" y="179" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">neutraliseras</text>
+  <text x="208" y="162" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-ph="1">pH oförändrat</text>
+  </g>
+  <g data-panel="2">
+  <text x="333" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">kalken förbrukad</text>
+  <path d="M246 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M276 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M310 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M342 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M376 26q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <path d="M410 34q-4.5 8 0 11.5q4.5 -3.5 0 -11.5Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-regn="1"/>
+  <rect x="230" y="52" width="206" height="88" fill="none" stroke="#2d4a35" stroke-width="1.5" data-del="mark"/>
+  <line x1="230" y1="52" x2="380" y2="52" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M380 52Q408 92 436 52Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.5" data-del="vattendrag"/>
+  <text x="434" y="162" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-ph="1">pH sjunker</text>
+  </g>
+</svg>

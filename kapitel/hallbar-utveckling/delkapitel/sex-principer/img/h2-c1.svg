@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230" role="img" aria-labelledby="t">
+  <title id="t">Tre rutor. Balans: lika stor tillförsel och bortförsel ger oförändrad mängd. Ökning: större tillförsel ger ökande mängd. Minskning: större bortförsel ger minskande mängd.</title>
+  <g data-ruta="balans" data-in="12" data-ut="12">
+  <rect x="1" y="2" width="138" height="224" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <text x="70" y="28" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">balans</text>
+  <text x="70" y="52" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">tillförsel</text>
+  <polygon points="64,60 64,82 58,82 70,98 82,82 76,82 76,60" fill="#2d4a35" data-bredd="12" data-pil="in"/>
+  <rect x="24" y="102" width="92" height="34" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="amne"/>
+  <text x="70" y="125" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">ämne</text>
+  <polygon points="64,140 64,162 58,162 70,178 82,162 76,162 76,140" fill="#2d4a35" data-bredd="12" data-pil="ut"/>
+  <text x="70" y="196" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">bortförsel</text>
+  <text x="70" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">oförändrad mängd</text>
+  </g>
+  <g data-ruta="ökning" data-in="20" data-ut="7">
+  <rect x="151" y="2" width="138" height="224" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <text x="220" y="28" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">ökning</text>
+  <text x="220" y="52" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">tillförsel</text>
+  <polygon points="210,60 210,79 204,79 220,98 236,79 230,79 230,60" fill="#2d4a35" data-bredd="20" data-pil="in"/>
+  <rect x="174" y="102" width="92" height="34" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="amne"/>
+  <text x="220" y="125" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">ämne</text>
+  <polygon points="216.5,140 216.5,164.5 210.5,164.5 220,178 229.5,164.5 223.5,164.5 223.5,140" fill="#2d4a35" data-bredd="7" data-pil="ut"/>
+  <text x="220" y="196" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">bortförsel</text>
+  <text x="220" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">ökande mängd</text>
+  </g>
+  <g data-ruta="minskning" data-in="7" data-ut="20">
+  <rect x="301" y="2" width="138" height="224" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <text x="370" y="28" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">minskning</text>
+  <text x="370" y="52" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">tillförsel</text>
+  <polygon points="366.5,60 366.5,84.5 360.5,84.5 370,98 379.5,84.5 373.5,84.5 373.5,60" fill="#2d4a35" data-bredd="7" data-pil="in"/>
+  <rect x="324" y="102" width="92" height="34" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="amne"/>
+  <text x="370" y="125" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">ämne</text>
+  <polygon points="360,140 360,159 354,159 370,178 386,159 380,159 380,140" fill="#2d4a35" data-bredd="20" data-pil="ut"/>
+  <text x="370" y="196" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">bortförsel</text>
+  <text x="370" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">minskande mängd</text>
+  </g>
+</svg>

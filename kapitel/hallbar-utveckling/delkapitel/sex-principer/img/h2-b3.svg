@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" role="img" aria-labelledby="t">
+  <title id="t">En fisk i vatten. I vattnet finns få prickar, i fisken många. En bred pil in, upptag, och en smal pil ut, utsöndring.</title>
+  <rect x="4" y="4" width="432" height="172" fill="#a8c4d8" rx="6" stroke="#2d4a35" stroke-width="1.5" data-del="vatten"/>
+  <g data-del="i-vattnet">
+  <circle cx="34" cy="120" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="70" cy="156" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="150" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="300" cy="28" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="392" cy="48" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="410" cy="112" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  </g>
+  <g data-del="fisk">
+  <path d="M140 96Q214 16 288 96Q214 176 140 96Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M284 96L322 70L322 122Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="162" cy="90" r="3" fill="#2d4a35" stroke="none" stroke-width="0" data-del="oga"/>
+  <circle cx="184" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="196" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="208" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="220" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="232" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="244" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="178" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="190" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="202" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="214" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="226" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="238" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="250" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="262" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="172" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="184" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="196" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="208" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="220" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="232" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="244" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="256" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="268" cy="96" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="178" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="190" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="202" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="214" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="226" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="238" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="250" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="262" cy="107" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="184" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="196" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="208" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="220" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="232" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  <circle cx="244" cy="118" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="fisk"/>
+  </g>
+  <polygon points="39.05,47.44 128.32,82.81 126.11,88.38 148,82 136.42,62.35 134.21,67.93 44.95,32.56" fill="#2d4a35" data-bredd="16" data-pil="upptag"/>
+  <text x="16" y="30" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">upptag</text>
+  <polygon points="253.42,130.43 317.26,145.55 315.88,151.39 330,146 319.8,134.85 318.41,140.69 254.58,125.57" fill="#2d4a35" data-bredd="5" data-pil="utsondring"/>
+  <text x="338" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">utsöndring</text>
+  <text x="220" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">upptag större än utsöndring</text>
+</svg>

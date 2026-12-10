@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 186" width="440" height="186" role="img" aria-labelledby="t">
+  <title id="t">Två kolumner. Förnybara: skog, vatten och biomassa, som fylls på inom en människas livstid. Ändliga: kol, olja, naturgas och metallmalmer, som inte fylls på i den takt vi använder dem.</title>
+  <line x1="220" y1="6" x2="220" y2="180" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-skiljelinje="1"/>
+  <g data-kolumn="förnybara">
+  <text x="8" y="22"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" text-anchor="start" data-rubrik="1">förnybara</text>
+  <text x="12" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="26" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">skog</text>
+  <text x="12" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="26" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">vatten</text>
+  <text x="12" y="100" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="26" y="100" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">biomassa</text>
+  <text x="8" y="152" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" font-style="italic" data-under="1">fylls på inom en</text>
+  <text x="8" y="169" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" font-style="italic" data-under="1">människas livstid</text>
+  </g>
+  <g data-kolumn="ändliga">
+  <text x="232" y="22"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#2d4a35" text-anchor="start" data-rubrik="1">ändliga</text>
+  <text x="236" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="250" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">kol</text>
+  <text x="236" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="250" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">olja</text>
+  <text x="236" y="100" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="250" y="100" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">naturgas</text>
+  <text x="236" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-punkt="1">•</text>
+  <text x="250" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">metallmalmer</text>
+  <text x="232" y="152" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" font-style="italic" data-under="1">fylls inte på i den takt</text>
+  <text x="232" y="169" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" font-style="italic" data-under="1">vi använder dem</text>
+  </g>
+</svg>

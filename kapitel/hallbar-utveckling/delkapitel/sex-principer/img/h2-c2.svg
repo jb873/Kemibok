@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 186" width="440" height="186" role="img" aria-labelledby="t">
+  <title id="t">Tre bilder av luft över hav. 1: lika mycket koldioxid löser sig som går upp. 2: mer koldioxid i luften, mer löser sig än går upp. 3: ny jämvikt med mer koldioxid i både luft och vatten.</title>
+  <g data-steg-ruta="1" data-ned="6" data-upp="6">
+  <text x="70" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> jämvikt</text>
+  <rect x="1" y="100" width="138" height="80" fill="#a8c4d8" data-del="hav"/>
+  <line x1="1" y1="100" x2="139" y2="100" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-del="havsyta"/>
+  <rect x="1" y="28" width="138" height="152" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="40" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="60" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="80" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="100" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="40" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="60" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="80" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="100" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <polygon points="43,76 43,111 37,111 46,124 55,111 49,111 49,76" fill="#2d4a35" data-bredd="6" data-pil="ned"/>
+  <text x="46" y="72" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">löser sig</text>
+  <polygon points="99,124 99,89 105,89 96,76 87,89 93,89 93,124" fill="#2d4a35" data-bredd="6" data-pil="upp"/>
+  <text x="96" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">går upp</text>
+  </g>
+  <g data-steg-ruta="2" data-ned="12" data-upp="6">
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> mer CO<tspan font-size="0.7em" dy="0.3em">2</tspan> i luften</text>
+  <rect x="151" y="100" width="138" height="80" fill="#a8c4d8" data-del="hav"/>
+  <line x1="151" y1="100" x2="289" y2="100" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-del="havsyta"/>
+  <rect x="151" y="28" width="138" height="152" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="170" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="190" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="210" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="230" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="250" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="270" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="210" cy="54" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="230" cy="54" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="190" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="210" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="230" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="250" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <polygon points="190,76 190,108 184,108 196,124 208,108 202,108 202,76" fill="#2d4a35" data-bredd="12" data-pil="ned"/>
+  <text x="196" y="72" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">löser sig</text>
+  <polygon points="249,124 249,89 255,89 246,76 237,89 243,89 243,124" fill="#2d4a35" data-bredd="6" data-pil="upp"/>
+  <text x="246" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">går upp</text>
+  </g>
+  <g data-steg-ruta="3" data-ned="9" data-upp="9">
+  <text x="370" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> ny jämvikt</text>
+  <rect x="301" y="100" width="138" height="80" fill="#a8c4d8" data-del="hav"/>
+  <line x1="301" y1="100" x2="439" y2="100" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-del="havsyta"/>
+  <rect x="301" y="28" width="138" height="152" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="320" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="340" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="360" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="380" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="400" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="420" cy="40" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="luft"/>
+  <circle cx="320" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="340" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="360" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="380" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="400" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <circle cx="420" cy="160" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1" data-plats="vatten"/>
+  <polygon points="341.5,76 341.5,109.5 335.5,109.5 346,124 356.5,109.5 350.5,109.5 350.5,76" fill="#2d4a35" data-bredd="9" data-pil="ned"/>
+  <text x="346" y="72" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">löser sig</text>
+  <polygon points="400.5,124 400.5,90.5 406.5,90.5 396,76 385.5,90.5 391.5,90.5 391.5,124" fill="#2d4a35" data-bredd="9" data-pil="upp"/>
+  <text x="396" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">går upp</text>
+  </g>
+</svg>

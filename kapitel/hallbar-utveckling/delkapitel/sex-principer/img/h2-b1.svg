@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 174" width="440" height="174" role="img" aria-labelledby="t">
+  <title id="t">Lista över enheter för halt: procent är 1 av 100, promille 1 av 1 000, ppm 1 av 1 000 000, och mg/l är milligram i en liter vatten. Koldioxid i luften är drygt 400 ppm.</title>
+  <g data-rad="1">
+  <text x="8" y="26"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-enhet="1">procent</text>
+  <text x="104" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">hundradelar</text>
+  <text x="286" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">1 av 100</text>
+  </g>
+  <g data-rad="2">
+  <line x1="4" y1="38" x2="436" y2="38" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="60"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-enhet="1">promille</text>
+  <text x="104" y="60" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">tusendelar</text>
+  <text x="286" y="60" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">1 av 1&#160;000</text>
+  </g>
+  <g data-rad="3">
+  <line x1="4" y1="72" x2="436" y2="72" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="94"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-enhet="1">ppm</text>
+  <text x="104" y="94" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">miljondelar</text>
+  <text x="286" y="94" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">1 av 1&#160;000&#160;000</text>
+  </g>
+  <g data-rad="4">
+  <line x1="4" y1="106" x2="436" y2="106" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="128"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-enhet="1">mg/l</text>
+  <text x="104" y="128" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">milligram per liter</text>
+  <text x="286" y="128" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">i en liter vatten</text>
+  </g>
+  <line x1="4" y1="140" x2="436" y2="140" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start">koldioxid i luften: drygt 400 ppm</text>
+</svg>

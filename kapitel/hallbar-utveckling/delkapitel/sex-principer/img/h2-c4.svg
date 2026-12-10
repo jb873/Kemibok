@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
+  <title id="t">Lista med fyra egenskaper: vattenlösliga ämnen följer med vatten, fettlösliga lagras i fett, flyktiga sprids med luften och mycket små partiklar svävar länge och kan andas in. PCB är fettlösligt och svårnedbrytbart.</title>
+  <g data-rad="1">
+  <text x="6" y="29"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-egenskap="1">vattenlöslig</text>
+  <text x="168" y="20.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">följer med vatten, till vattendrag</text>
+  <text x="168" y="37.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">och grundvatten</text>
+  </g>
+  <g data-rad="2">
+  <line x1="4" y1="44" x2="436" y2="44" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="69"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-egenskap="1">fettlöslig</text>
+  <text x="168" y="69" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">lagras i fett, bioackumulation</text>
+  </g>
+  <g data-rad="3">
+  <line x1="4" y1="84" x2="436" y2="84" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="109"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-egenskap="1">flyktig</text>
+  <text x="168" y="109" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">avdunstar och sprids med luften</text>
+  </g>
+  <g data-rad="4">
+  <line x1="4" y1="124" x2="436" y2="124" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="140.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-egenskap="1">mycket små</text>
+  <text x="6" y="157.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-egenskap="1">partiklar</text>
+  <text x="168" y="149" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start">svävar länge, kan andas in djupt</text>
+  </g>
+  <line x1="4" y1="164" x2="436" y2="164" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="188" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start">PCB: fettlösligt och svårnedbrytbart, finns kvar</text>
+  <text x="6" y="206" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start">i fisk, sälar och människor</text>
+</svg>

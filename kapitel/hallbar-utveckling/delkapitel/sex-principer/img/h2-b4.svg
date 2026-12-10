@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 164" width="440" height="164" role="img" aria-labelledby="t">
+  <title id="t">Två diagram. Det vänstra visar ett utsläpp och en skada som märks långt senare. Det högra visar en sjö som länge är klar när tillförseln ökar, och som plötsligt blir grumlig vid en gräns.</title>
+  <g data-diagram="fordrojd">
+  <text x="102" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">fördröjd effekt</text>
+  <line x1="10" y1="118" x2="188" y2="118" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-axel="tid"/>
+  <polygon points="196,118 188,122 188,114" fill="#2d4a35" data-axel="tid"/>
+  <text x="196" y="138" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">tid</text>
+  <circle cx="34" cy="118" r="5" fill="#2d4a35" stroke="#2d4a35" stroke-width="1" data-markering="utslapp" data-x="34"/>
+  <text x="34" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">utsläpp</text>
+  <circle cx="170" cy="118" r="5" fill="#5a9668" stroke="#5a9668" stroke-width="1" data-markering="skada" data-x="170"/>
+  <text x="186" y="104" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end">skadan märks</text>
+  <line x1="46" y1="84" x2="158" y2="84" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4" data-strack="1"/>
+  </g>
+  <g data-diagram="troskel">
+  <text x="352" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">tröskeleffekt</text>
+  <line x1="270" y1="118" x2="424" y2="118" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-axel="tillforsel"/>
+  <polygon points="432,118 424,122 424,114" fill="#2d4a35" data-axel="tillforsel"/>
+  <line x1="270" y1="118" x2="270" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-axel="tillstand"/>
+  <polygon points="270,42 274,50 266,50" fill="#2d4a35" data-axel="tillstand"/>
+  <text x="432" y="156" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">tillförsel</text>
+  <text x="276" y="36" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">sjöns tillstånd</text>
+  <text x="264" y="114" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">klar</text>
+  <text x="264" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">grumlig</text>
+  <line x1="368" y1="118" x2="368" y2="50" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4" data-grans="1"/>
+  <text x="368" y="138" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">gräns</text>
+  <path d="M276 108C310 107 328 105 362 100C368 78 370 68 378 62C392 58 402 57 424 56" fill="none" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-kurva="1"/>
+  </g>
+</svg>

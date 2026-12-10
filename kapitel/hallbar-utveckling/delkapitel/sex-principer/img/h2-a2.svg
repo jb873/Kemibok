@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-labelledby="t">
+  <title id="t">Till vänster en kabel med tolv kopparatomer samlade i ledaren. Till höger sex små produkter med två kopparatomer i varje. Båda innehåller lika mycket koppar.</title>
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">lika mycket koppar</text>
+  <g data-ruta="samlad">
+  <rect x="6" y="30" width="208" height="166" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="110" cy="106" r="58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" data-del="isolering"/>
+  <circle cx="110" cy="106" r="24" fill="none" stroke="#2d4a35" stroke-width="1.5" data-del="ledare"/>
+  <circle cx="110" cy="106" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="105.5" cy="98.21" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="114.5" cy="98.21" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="119" cy="106" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="114.5" cy="113.79" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="105.5" cy="113.79" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="101" cy="106" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="96.5" cy="98.21" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="110" cy="90.41" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="123.5" cy="98.21" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="123.5" cy="113.79" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="110" cy="121.59" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <text x="110" y="184" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">kabel</text>
+  </g>
+  <g data-ruta="utspridd">
+  <rect x="226" y="30" width="208" height="166" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <rect x="238" y="40" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="mobil"/>
+  <text x="282" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">mobil</text>
+  <circle cx="275" cy="73" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="289" cy="73" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <rect x="334" y="40" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="laddare"/>
+  <text x="378" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">laddare</text>
+  <circle cx="371" cy="73" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="385" cy="73" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <rect x="238" y="94" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="hörlurar"/>
+  <text x="282" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">hörlurar</text>
+  <circle cx="275" cy="127" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="289" cy="127" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <rect x="334" y="94" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="dator"/>
+  <text x="378" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">dator</text>
+  <circle cx="371" cy="127" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="385" cy="127" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <rect x="238" y="148" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="surfplatta"/>
+  <text x="282" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">surfplatta</text>
+  <circle cx="275" cy="181" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="289" cy="181" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <rect x="334" y="148" width="88" height="46" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.2" data-produkt="klocka"/>
+  <text x="378" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">klocka</text>
+  <circle cx="371" cy="181" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  <circle cx="385" cy="181" r="4.2" fill="#C88033" stroke="none" stroke-width="0" data-koppar="1"/>
+  </g>
+  <text x="110" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">samlad: lätt att återvinna</text>
+  <text x="330" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">utspridd: svårt att återvinna</text>
+</svg>

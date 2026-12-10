@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" width="440" height="172" role="img" aria-labelledby="t">
+  <title id="t">Två rutor. I den vänstra ligger 24 prickar tätt ihop i ett hörn. I den högra är samma 24 prickar jämnt utspridda.</title>
+  <g data-ruta="samlad">
+  <rect x="4" y="4" width="172" height="132" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="22" cy="22" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="22" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="22" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="22" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="22" cy="35" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="35" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="35" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="35" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="22" cy="48" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="48" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="48" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="48" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="22" cy="61" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="61" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="61" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="61" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="22" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="74" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="22" cy="87" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="35" cy="87" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="48" cy="87" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="61" cy="87" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  </g>
+  <line x1="190" y1="70" x2="242" y2="70" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="250,70 242,74 242,66" fill="#2d4a35" data-pil="1"/>
+  <g data-ruta="spridd">
+  <rect x="264" y="4" width="172" height="132" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" />
+  <circle cx="282.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="309.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="336.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="363.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="390.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="417.5" cy="25" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="282.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="309.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="336.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="363.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="390.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="417.5" cy="55" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="282.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="309.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="336.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="363.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="390.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="417.5" cy="85" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="282.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="309.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="336.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="363.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="390.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  <circle cx="417.5" cy="115" r="4.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.7" data-amne="1"/>
+  </g>
+  <text x="90" y="162" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">samlad förorening</text>
+  <text x="350" y="162" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">spridd förorening</text>
+</svg>
