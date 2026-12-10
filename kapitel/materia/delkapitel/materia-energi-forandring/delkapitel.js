@@ -1,0 +1,32 @@
+/* Delkapitlets sida: Materia, energi och förändring (Kapitel 1 Materia, delkapitel 1), med texterna A Materia och energi, B Fysikalisk eller kemisk, C Reaktionsformler i ord.
+ * En bok per text och nivå i innehall/<text-id>/<nivå>.js, omvandlade av verktyg/bygg-bok.js ur doc/leveranser/materia-energi/.
+ * Bara data; motorn är js/bok/ (Fysikbokens bokskal, se js/bok/KALLA.md) och det kemi-egna js/bok-kemi/. */
+Bok.delkapitel({
+  id: 'kemi-materia-energi-forandring',          // nyckeln för det eleven sparat (sida, nivå) – byt det aldrig
+  amne: 'Kemi',
+  smulor: [{ text: 'Kemi', href: '../../../../index.html' },          // startsidan
+           { text: 'Materia', href: '../../index.html' }],  // kapitlets startsida
+  // Inget nummer: motorn skriver det som "Avsnitt I" i bannern, och kemin har delkapitel, inte avsnitt.
+  // Ingen undertitel och inget upphov: kemins delkapitelsidor har varken rad under titeln eller ©-rad.
+  titel: 'Materia, energi och förändring',
+  overrad: 'Kemi · Materia',             // över titeln på bokens första sida
+
+  // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.
+  // Motorn skriver bokstaven (A, B …) framför titeln.
+  texter: [
+    { id: 'materia-och-energi', titel: 'Materia och energi' },
+    { id: 'fysikalisk-eller-kemisk', titel: 'Fysikalisk eller kemisk' },
+    { id: 'reaktionsformler', titel: 'Reaktionsformler i ord' }
+  ],
+  // Nivåerna är plattformens (📗 Enkel · 📘 Standard · 📕 Fördjupning).
+  nivaer: [
+    { id: 'enkel', namn: 'Enkel', ikon: '📗' }, { id: 'standard', namn: 'Standard', ikon: '📘' },
+    { id: 'fordjupning', namn: 'Fördjupning', ikon: '📕' }
+  ],
+  // Hjälpmedlen: ingen adress än, så flikarna och länkarna är tonade och "kommer". Öva, Självskattning och Elevboken
+  // får adress när sidorna och datan finns (Joachim 2026-12-09).
+  hjalpmedel: {
+    forelasning: { href: null }, ova: { href: null }, sjalvskattning: { href: null }, begreppslista: { href: null },
+    elevbok: { href: null }, musikvideo: { href: null }, podd: { href: null }
+  }
+});

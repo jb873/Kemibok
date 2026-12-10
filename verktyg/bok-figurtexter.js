@@ -1,0 +1,362 @@
+/* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
+ * (prefixet är delkapitlet: m1–m3 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
+ * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. Fördjupningen har inga figurer. */
+'use strict';
+module.exports = {
+  'm1-a1': {
+    "standard": "Även en liten vattendroppe består av ett enormt antal atomer. Här är en liten del av droppen förstorad så att atomerna syns.",
+    "enkel": "Droppen ser jämn ut, men den är byggd av atomer. De är alldeles för små för att du ska kunna se dem.",
+    "alt": "En vattendroppe till vänster. En liten del av den är förstorad i en stor cirkel till höger. I cirkeln ligger många grupper av en röd syreatom och två vita väteatomer tätt men oordnat."
+  },
+  'm1-a2': {
+    "standard": "I en ficklampa omvandlas kemisk energi i batteriet till elektrisk energi, som i lampan omvandlas till ljus och värme.",
+    "enkel": "Energin byter form två gånger: från kemisk energi i batteriet till elektrisk energi i ledningen, och sedan till ljus och värme i lampan.",
+    "alt": "En ficklampa i genomskärning i tre numrerade steg. 1: batteriet med kemisk energi. 2: en gul pil längs ledningen, elektrisk energi. 3: lampan sänder ut raka strålar av ljus och vågiga linjer av värme."
+  },
+  'm1-a3': {
+    "standard": "Vid förbränningen sätts atomerna ihop på nya sätt. Det finns lika många atomer av varje slag före som efter, så massan är densamma.",
+    "enkel": "Räkna atomerna. Det finns lika många före som efter förbränningen. De har bara bytt plats.",
+    "alt": "Två rutor. Före: en bit ved med kol-, väte- och syreatomer och tre askkorn, samt två par av syreatomer från luften. Efter: två grupper koldioxid, två grupper vatten och tre askkorn. En pil märkt förbränning med gula linjer för ljus och värme går mellan rutorna. Under båda rutorna står samma antal: kol 2, väte 4, syre 6, askkorn 3."
+  },
+  'm1-b1': {
+    "standard": "När sockret löses lossnar sockrets partiklar och sprids bland vattnets. Partiklarna är desamma före och efter, så det är fortfarande socker.",
+    "enkel": "Sockret försvinner inte. Dess små partiklar sprids bara ut i vattnet. Räkna dem, så ser du att alla finns kvar.",
+    "alt": "Tre rutor i numrerad ordning. 1: vita sexhörningar för socker ligger tätt ihop som en bit bland ljusblå cirklar för vatten. 2: några sexhörningar har lossnat. 3: alla sexhörningar ligger utspridda bland cirklarna."
+  },
+  'm1-b2': {
+    "standard": "Vid en fysikalisk förändring sitter atomerna ihop som förut, och bara avståndet ändras. Vid en kemisk reaktion sätts atomerna ihop på nya sätt, och ett nytt ämne bildas.",
+    "enkel": "Till vänster är det vatten både före och efter. Till höger har kol och syre blivit ett nytt ämne, koldioxid. Atomerna är desamma i båda fallen.",
+    "alt": "Två fält. Vänster: tre grupper av en syreatom och två väteatomer, först tätt ihop som vatten, sedan långt isär som vattenånga. Höger: två kolatomer och två par syreatomer blir två grupper med en kolatom mellan två syreatomer, koldioxid."
+  },
+  'm1-b3': {
+    "standard": "Fyra tecken på kemisk reaktion, från vänster: ny färg (rost), gas (bubblor av koldioxid), fast ämne i en vätska (klumpar i mjölk) och värme och ljus (förbränning).",
+    "enkel": "Fyra tecken på att ett nytt ämne har bildats: ny färg, bubblor av gas, klumpar i en vätska och värme och ljus.",
+    "alt": "Fyra bilder i rad. En järnspik med rödbrun rost. Ett glas där vätskan bubblar kraftigt. Ett glas mjölk med vita klumpar. Vedträn som brinner med lågor."
+  },
+  'm1-c1': {
+    "standard": "Utgångsämnena står före pilen och produkten efter. Plus betyder \"och\", och pilen betyder \"reagerar och bildar\".",
+    "enkel": "Läs formeln från vänster: kol och syrgas reagerar och bildar koldioxid.",
+    "alt": "Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar."
+  },
+  'm1-c2': {
+    "standard": "Kolatomerna går runt mellan luften och det levande. Fotosyntesen tar koldioxid ur luften, och cellandningen lämnar tillbaka den.",
+    "enkel": "Följ pilarna. Kolet går från luften till växten, vidare till djuret och tillbaka till luften.",
+    "alt": "Kolets kretslopp. Överst ett moln med koldioxid. Pilar går från molnet till en buske, från busken till ett rådjur, från busken och rådjuret upp till molnet, från busken och rådjuret ned till ett jordlager med svampar och löv, och från jordlagret upp till molnet.",
+    "beslut": "Joachim 2026-12-08: ny beskrivning (alt), bildtexterna enligt ordern"
+  },
+  'm1-c3': {
+    "standard": "Kol och syre finns både före och efter pilen. Formeln stämmer med materiaprincipen.",
+    "enkel": "Titta efter sorterna av atomer. Svarta kolatomer och röda syreatomer finns på båda sidor om pilen.",
+    "alt": "Reaktionsformeln kol plus syrgas pil koldioxid. Under kol två svarta kolatomer, under syrgas två par röda syreatomer, under koldioxid två grupper med en svart kolatom mellan två röda syreatomer. Under båda sidorna står atomslag: kol, syre."
+  },
+  'm2-a1': {
+    "standard": "Litiumatomen har tre protoner och fyra neutroner i kärnan, och tre elektroner runt den. Lägg märke till hur liten kärnan är — nästan hela atomen är tom.",
+    "enkel": "En litiumatom. Kärnan i mitten innehåller protoner och neutroner. Elektronerna finns runt omkring.",
+    "alt": "Modell av en litiumatom. I mitten en liten kärna med tre röda protoner märkta med plus och fyra grå neutroner utan tecken. Runt kärnan två banor med blå elektroner märkta med minus — två på den inre banan och en på den yttre. Kärnan är mycket liten jämfört med atomen som helhet.",
+    "beslut": "ordern: texterna som i Repetition (doc/leveranser/repetition/avsnitt-1.md, atommodell-litium.webp); Joachim 2026-12-08: ritad om som SVG"
+  },
+  'm2-a2': {
+    "standard": "Två laddningar med samma tecken repellerar varandra. Två med olika tecken attraherar varandra. Regeln gäller lika för protoner och elektroner.",
+    "enkel": "Lika laddningar stöter bort varandra. Olika laddningar dras ihop.",
+    "alt": "Två halvor. Till vänster två positiva laddningar långt ifrån varandra, med pilar som pekar bort från varandra. Till höger en positiv och en negativ laddning tätt intill varandra, med pilar som pekar mot varandra.",
+    "beslut": "ordern: texterna som i Repetition (attrahera-repellera.webp); Joachim 2026-12-08: \"och joner\" struket i bildtext Standard, ritad om som SVG"
+  },
+  'm2-a3': {
+    "standard": "Atomnumret är antalet protoner i kärnan. En hel atom har lika många elektroner som protoner.",
+    "enkel": "Räkna protonerna i texten och elektronerna runt kärnan. Det är lika många, och det talet är atomnumret.",
+    "alt": "Tre atomer. Väte med en proton i kärnan och en elektron, atomnummer 1, H. Kol med sex protoner och sex elektroner, atomnummer 6, C. Syre med åtta protoner och åtta elektroner, atomnummer 8, O."
+  },
+  'm2-b1': {
+    "standard": "Skalen fylls inifrån och ut. K rymmer högst 2 elektroner och L högst 8. Hos de 20 första atomslagen får M 8 innan N börjar fyllas.",
+    "enkel": "Fyra skal runt kärnan, från K längst in till N längst ut. Elektronerna fyller det innersta skalet först.",
+    "alt": "En kärna med fyra ringar runt sig. Den innersta, K, rymmer högst 2 elektroner. Nästa, L, högst 8. M får 8 hos de 20 första atomslagen och rymmer högst 18. Ytterst N."
+  },
+  'm2-b2': {
+    "standard": "Syre har 2 elektroner i K-skalet och 6 i L-skalet. Natrium har 2, 8 och 1. Natriums sista elektron hamnar ensam i ett nytt skal.",
+    "enkel": "Räkna elektronerna i varje skal och jämför med talen under atomerna.",
+    "alt": "Två atomer i skalmodellen. Syre med åtta protoner, två elektroner i det inre skalet och sex i det yttre, märkt 2, 6. Natrium med elva protoner, två, åtta och en elektron i tre skal, märkt 2, 8, 1."
+  },
+  'm2-b3': {
+    "standard": "Natrium lämnar sin enda valenselektron, och syre tar upp två elektroner. Då får båda ett fullt yttersta skal, som neon.",
+    "enkel": "Följ de gula elektronerna. Natrium blir av med en, syre får två. Efteråt har båda 8 elektroner ytterst, precis som neon.",
+    "alt": "Två rader. Natrium med fördelningen 2, 8, 1 lämnar sin yttersta elektron och får 2, 8. Syre med 2, 6 tar upp två elektroner och får 2, 8. Till höger en neonatom med 2, 8 som jämförelse."
+  },
+  'm2-c1': {
+    "standard": "Masstalet är antalet protoner plus antalet neutroner i kärnan. Det ger också atomens massa i u, ungefär.",
+    "enkel": "Räkna partiklarna i varje kärna. Summan är masstalet, som står efter namnet.",
+    "alt": "Tre atomkärnor. Kol-12 med 6 protoner och 6 neutroner. Syre-16 med 8 protoner och 8 neutroner. Väte-1 med en proton och ingen neutron."
+  },
+  'm2-c2': {
+    "standard": "Kol-12 och kol-14 har lika många protoner och elektroner. Kol-14 har två neutroner mer och därför masstalet 14.",
+    "enkel": "Samma antal protoner och elektroner, alltså samma atomslag. Bara neutronerna skiljer.",
+    "alt": "Två kolatomer. Båda har 6 protoner och 6 elektroner. Kol-12 har 6 neutroner och masstalet 12. Kol-14 har 8 neutroner och masstalet 14. Skillnaden är markerad."
+  },
+  'm2-c3': {
+    "standard": "Alla tre har en proton och en elektron och är därför väte. De skiljer sig bara i antalet neutroner. Tritium är instabilt.",
+    "enkel": "Tre sorters väte. Alla har en proton och en elektron. Neutronerna är 0, 1 och 2.",
+    "alt": "Tre väteatomer, var och en med en elektron. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil."
+  },
+  'm2-d1': {
+    "standard": "En neutron i kol-14:s kärna blir en proton, och en elektron skickas ut. Med 7 protoner är kärnan kväve. Masstalet är fortfarande 14.",
+    "enkel": "Följ den gula partikeln. Den börjar som en neutron och blir en proton. Då har kärnan 7 protoner, och kolet har blivit kväve.",
+    "alt": "Tre steg. 1: en kol-14-kärna med 6 protoner och 8 neutroner, en neutron markerad. 2: den markerade neutronen blir en proton och en elektron lämnar kärnan. 3: en kväve-14-kärna med 7 protoner och 7 neutroner."
+  },
+  'm2-d2': {
+    "standard": "Under varje halveringstid sönderfaller hälften av de kol-14-kärnor som finns kvar. Mängden halveras, och halveras igen.",
+    "enkel": "Varje stapel är hälften så hög som den förra. Det tar 5 700 år mellan varje stapel.",
+    "alt": "Stapeldiagram över kol-14-atomer kvar. Vid 0 år 1 000, vid 5 700 år 500, vid 11 400 år 250 och vid 17 100 år 125."
+  },
+  'm2-d3': {
+    "standard": "Så länge trädet lever har det samma andel kol-14 som luften. När det dör tar det inte upp nytt kol, och andelen halveras var 5 700:e år.",
+    "enkel": "När trädet dör börjar klockan gå. Ju mindre kol-14 som är kvar, desto längre sedan dog det.",
+    "alt": "Fyra steg. 1: ett levande träd tar upp koldioxid, andelen kol-14 är full. 2: trädet har dött och blivit en planka, andelen är fortfarande full. 3: efter 5 700 år är andelen halv. 4: efter 11 400 år är andelen en fjärdedel."
+  },
+  'm3-a1': {
+    "standard": "Den lilla siffran gäller atomslaget precis framför. Utan siffra är det en atom.",
+    "enkel": "Följ linjerna från formeln till atomerna. H₂ betyder två väteatomer, och O utan siffra betyder en syreatom.",
+    "alt": "Formlerna H₂O och CO₂ med molekylerna under. Linjer visar att H₂ är två väteatomer och O en syreatom i vatten, och att C är en kolatom och O₂ två syreatomer i koldioxid."
+  },
+  'm3-a2': {
+    "standard": "Syre, väte och kväve består av molekyler med två atomer. Järn består av tätt packade atomer. Alla fyra är grundämnen, eftersom de bara har ett atomslag.",
+    "enkel": "Fyra grundämnen. Titta på färgerna: i varje ruta finns bara en sorts atomer.",
+    "alt": "Fyra rutor. Syre som molekyler av två syreatomer, väte som två väteatomer, kväve som två kväveatomer och järn som tätt packade järnatomer. Alla innehåller bara ett atomslag."
+  },
+  'm3-a3': {
+    "standard": "Natrium är en mjuk metall och klor en giftig gas. Föreningen natriumklorid, koksalt, har helt andra egenskaper än båda.",
+    "enkel": "En metall och en giftig gas blir till salt som du kan äta.",
+    "alt": "Tre bilder i rad. En blank bit natriummetall, plus, en glaskolv med blekt gulgrön klorgas, pil, en liten hög vitt koksalt."
+  },
+  'm3-a4': {
+    "standard": "Syremolekylen består av två atomer av samma slag och är därför ett grundämne. Vattenmolekylen innehåller två olika atomslag och är en kemisk förening. Det är antalet olika atomslag som avgör, inte antalet atomer.",
+    "enkel": "Till vänster O₂: två atomer, men bara en sort. Till höger H₂O: tre atomer och två olika sorter.",
+    "alt": "Till vänster en syremolekyl, två lika stora röda syreatomer sammanbundna. Till höger en vattenmolekyl, en röd syreatom med två mindre vita väteatomer i en vinkel."
+  },
+  'm3-b1': {
+    "standard": "Kopparn sluter kretsen och leder strömmen, så lampan lyser. Metaller leder elektrisk ström bra.",
+    "enkel": "Lampan lyser, eftersom strömmen går genom kopparn.",
+    "alt": "En strömkrets med batteri och lampa. Mellan två klämmor sitter en koppartråd. Lampan lyser."
+  },
+  'm3-b2': {
+    "standard": "Svavel leder inte ström, kisel leder lite och grafit leder trots att kol är en icke-metall.",
+    "enkel": "Svavel: lampan lyser inte. Kisel: lampan lyser lite. Grafit: lampan lyser, fast kol är en icke-metall.",
+    "alt": "Tre strömkretsar. Med svavel lyser lampan inte. Med kisel lyser den svagt. Med grafit lyser den."
+  },
+  'm3-b3': {
+    "standard": "Varje grundämne har en beteckning med en stor bokstav och ibland en liten. Fe, Cu och Au kommer från de latinska namnen.",
+    "enkel": "Den stora bokstaven först, den lilla sedan. Fe är järn, efter latinets ferrum.",
+    "alt": "Åtta rutor med kemiska beteckningar och namn: H väte, C kol, N kväve, O syre, Na natrium, Fe järn från ferrum, Cu koppar från cuprum, Au guld från aurum."
+  },
+  'm3-c1': {
+    "standard": "Samma vattenmolekyl i två modeller. Pinn-kul-modellen visar bindningarna, kalottmodellen visar molekylens form.",
+    "enkel": "Till vänster syns pinnarna mellan atomerna. Till höger går kulorna ihop, och då syns formen bättre.",
+    "alt": "Två modeller av en vattenmolekyl. Till vänster en röd syrekula med två vita vätekulor fästa med pinnar. Till höger samma molekyl där kulorna går in i varandra."
+  },
+  'm3-c2': {
+    "standard": "I strukturformeln är varje streck en bindning. Väte har ett streck, syre två, kväve tre och kol fyra.",
+    "enkel": "Räkna strecken från varje atom: H har ett, O två, N tre och C fyra.",
+    "alt": "Tre strukturformler. Vatten: H, O, H med ett streck mellan varje väte och syret. Metan: C i mitten med fyra streck till fyra H. Ammoniak: N i mitten med tre streck till tre H."
+  },
+  'm3-c3': {
+    "standard": "Räkneordet i namnet och den lilla siffran i formeln visar samma sak.",
+    "enkel": "Mono är ett, di är två, tri är tre och tetra är fyra. Räkna atomerna och jämför.",
+    "alt": "Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer."
+  },
+  'm3-d1': {
+    "standard": "Samma reaktion med ord, med formler och med atomer. Lika många atomer av varje slag finns före och efter pilen.",
+    "enkel": "Varje ord byts mot sin formel. Räkna atomerna: en kol och två syre på båda sidor.",
+    "alt": "Reaktionen kol plus syrgas ger koldioxid, skriven med ord, med formlerna C plus O₂ ger CO₂, och som atomer. Före och efter finns en kolatom och två syreatomer."
+  },
+  'm3-d2': {
+    "standard": "Koefficienterna läggs till en i taget tills varje atomslag har lika många atomer på båda sidor. De små siffrorna ändras aldrig.",
+    "enkel": "Först stämmer inte syret. Sedan stämmer inte vätet. I sista raden stämmer båda.",
+    "alt": "Tre rader. 1: H₂ plus O₂ ger H₂O, syret stämmer inte. 2: två H₂O, nu stämmer syret men inte vätet. 3: två H₂ plus O₂ ger två H₂O, fyra väteatomer och två syreatomer på båda sidor."
+  },
+  'm3-d3': {
+    "standard": "Massan före och efter reaktionen är lika stor, eftersom det är samma atomer. Det är materiaprincipen uttryckt i siffror.",
+    "enkel": "Vågen väger jämnt. 36 u före och 36 u efter.",
+    "alt": "En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u."
+  },
+  'h1-a1': {
+    "standard": "Om vi pumpar upp lika mycket som regnet fyller på räcker vattnet. Pumpar vi upp mer sjunker grundvattnet, och till slut når brunnen inte ner till vattnet.",
+    "enkel": "Till vänster tas lika mycket vatten som regnet ger. Till höger tas mer, och efter många år är brunnen tom.",
+    "alt": "Två genomskärningar av mark med en brunn. Till vänster ligger grundvattnet kvar på samma nivå. Till höger sjunker grundvattnet med tiden till under brunnens botten."
+  },
+  'h1-a2': {
+    "standard": "En lösning är hållbar först när den fungerar ekologiskt, ekonomiskt och socialt samtidigt.",
+    "enkel": "Hållbar utveckling finns i mitten, där naturen, ekonomin och människorna möts.",
+    "alt": "Tre cirklar som går in i varandra: ekologisk, ekonomisk och social. Där alla tre möts står hållbar utveckling."
+  },
+  'h1-a3': {
+    "standard": "Samma telefon påverkar miljön, ekonomin och människorna som tillverkar den.",
+    "enkel": "Mobilen berör naturen, pengarna och människorna.",
+    "alt": "En mobiltelefon och tre kolumner. Ekologisk: metaller, energi, gifter, återvinning. Ekonomisk: kostnader, jobb, en telefon som håller länge. Social: lön, arbetstid, skydd på jobbet."
+  },
+  'h1-b1': {
+    "standard": "Ett mål kan höra till en dimension eller till flera. Mål 1 och mål 8 handlar både om ekonomi och om människors villkor.",
+    "enkel": "Havsmålet handlar om naturen. Målen om fattigdom och arbete handlar både om pengar och om människor.",
+    "alt": "Tre cirklar för ekologisk, ekonomisk och social hållbarhet. Mål 14 Hav och marina resurser står i den ekologiska cirkeln. Mål 1 Ingen fattigdom och mål 8 Anständiga arbetsvillkor och ekonomisk tillväxt står där den ekonomiska och den sociala cirkeln överlappar."
+  },
+  'h1-b2': {
+    "standard": "Kemin bidrar till alla sex målen, med analyser, vattenrening, batterier, återvinning och mätningar.",
+    "enkel": "Sex mål och vad kemin gör för vart och ett.",
+    "alt": "Lista med sex globala mål: 3 hälsa, 6 rent vatten, 7 energi, 12 konsumtion, 13 klimat och 14 hav, och vad kemin gör för varje mål."
+  },
+  'h1-b3': {
+    "standard": "Varje del av telefonens tillverkning berör ett eller flera av de globala målen.",
+    "enkel": "Metaller, energi, gifter och arbete: varje del hör till olika mål.",
+    "alt": "En mobiltelefon och fyra rader. Metallerna hör till mål 12. Energin till mål 7 och 13. Gifter i vattendrag till mål 3 och 6. Löner och säkerhet till mål 8."
+  },
+  'h1-c1': {
+    "standard": "Utan försiktighet hinner ämnet spridas medan bevisen samlas. Med försiktighet minskar man risken direkt och forskar vidare.",
+    "enkel": "Överst väntar man på bevis, och under tiden sprids ämnet. Underst är man försiktig direkt.",
+    "alt": "Två tidslinjer. Utan försiktighet: misstanke, ämnet används och sprids i många år, sedan bevis och förbud. Med försiktighet: misstanke, försiktighetsåtgärd direkt, forskningen fortsätter."
+  },
+  'h1-c2': {
+    "standard": "DDT bryts ner långsamt och förs vidare när djur äter andra djur. Rovfågeln högst upp får i sig mest.",
+    "enkel": "Varje djur äter många av djuren före. Därför blir det mer och mer DDT, och mest i rovfågeln.",
+    "alt": "En näringskedja i fyra steg: insekter och plankton, små fiskar, större fiskar, rovfågel. Prickar visar att mängden DDT ökar för varje steg. Under rovfågeln ett ägg med tunt sprucket skal."
+  },
+  'h1-c3': {
+    "standard": "PFAS från produkter når jord och vatten och därifrån dricksvatten och människor. Eftersom ämnena nästan inte bryts ner finns de kvar länge.",
+    "enkel": "PFAS går från sakerna vi använder ut i naturen, in i dricksvattnet och vidare till oss.",
+    "alt": "Fyra steg: produkter som regnjacka, stekpanna, pizzakartong och brandskum, sedan jord och vatten, dricksvatten och människors blod. PFAS bryts nästan inte ner."
+  },
+  'h2-a1': {
+    "standard": "Förnybara resurser fylls på i naturen, men kan ändå överutnyttjas. Ändliga resurser fylls inte på i den takt vi använder dem.",
+    "enkel": "Till vänster det som växer upp eller fylls på igen. Till höger det som tar slut.",
+    "alt": "Två kolumner. Förnybara: skog, vatten och biomassa, som fylls på inom en människas livstid. Ändliga: kol, olja, naturgas och metallmalmer, som inte fylls på i den takt vi använder dem."
+  },
+  'h2-a2': {
+    "standard": "Lika mycket koppar i båda rutorna. När den sitter samlad i en kabel är den lätt att få tillbaka, utspridd i många produkter blir det svårt och dyrt.",
+    "enkel": "Lika mycket koppar. Till vänster samlad, till höger utspridd i många saker.",
+    "alt": "Till vänster en kabel med tolv kopparatomer samlade i ledaren. Till höger sex små produkter med två kopparatomer i varje. Båda innehåller lika mycket koppar."
+  },
+  'h2-a3': {
+    "standard": "Från utsläppskällan kan ett ämne föras vidare med luft, vatten, mark och levande organismer.",
+    "enkel": "Fyra vägar som ett ämne kan ta från platsen där det släpptes ut.",
+    "alt": "En utsläppskälla med fyra pilar: luft med vindar, vatten med regn, vattendrag och havsströmmar, mark ner till grundvattnet, och organismer i näringskedjor."
+  },
+  'h2-a4': {
+    "standard": "Partiklarna rör sig hela tiden, och därför sprids ämnet från hög till låg koncentration. Antalet partiklar är detsamma.",
+    "enkel": "Först är alla prickarna samlade. Sedan har de spridit sig. Det är lika många prickar.",
+    "alt": "Två rutor. I den vänstra ligger 24 prickar tätt ihop i ett hörn. I den högra är samma 24 prickar jämnt utspridda."
+  },
+  'h2-b1': {
+    "standard": "Ju mindre andelen är, desto mindre enhet används. Koldioxiden i luften anges i ppm.",
+    "enkel": "Procent är hundradelar, promille tusendelar och ppm miljondelar.",
+    "alt": "Lista över enheter för halt: procent är 1 av 100, promille 1 av 1 000, ppm 1 av 1 000 000, och mg/l är milligram i en liter vatten. Koldioxid i luften är drygt 400 ppm."
+  },
+  'h2-b2': {
+    "standard": "Halten blir lägre när mer vatten tillsätts, men mängden av ämnet är densamma.",
+    "enkel": "Lika många prickar i båda bägarna. Till höger finns det mer vatten, så halten är lägre.",
+    "alt": "Två bägare. Den vänstra har lite vatten och tolv prickar tätt ihop, högre halt. Den högra har mer vatten och samma tolv prickar glesare, lägre halt."
+  },
+  'h2-b3': {
+    "standard": "När fisken tar upp ämnet snabbare än den gör sig av med det blir halten i fisken högre än i vattnet.",
+    "enkel": "Det kommer in mer än det går ut. Därför samlas ämnet i fisken.",
+    "alt": "En fisk i vatten. I vattnet finns få prickar, i fisken många. En bred pil in, upptag, och en smal pil ut, utsöndring."
+  },
+  'h2-b4': {
+    "standard": "Vid en fördröjd effekt dröjer skadan länge. Vid en tröskeleffekt ger en liten ökning förbi en gräns en stor och plötslig förändring.",
+    "enkel": "Till vänster kommer skadan sent. Till höger händer något stort och plötsligt vid gränsen.",
+    "alt": "Två diagram. Det vänstra visar ett utsläpp och en skada som märks långt senare. Det högra visar en sjö som länge är klar när tillförseln ökar, och som plötsligt blir grumlig vid en gräns."
+  },
+  'h2-c1': {
+    "standard": "Mängden ändras inte om tillförsel och bortförsel är lika stora. Annars ökar eller minskar den.",
+    "enkel": "Lika mycket in som ut: samma mängd. Mer in: mer. Mer ut: mindre.",
+    "alt": "Tre rutor. Balans: lika stor tillförsel och bortförsel ger oförändrad mängd. Ökning: större tillförsel ger ökande mängd. Minskning: större bortförsel ger minskande mängd."
+  },
+  'h2-c2': {
+    "standard": "Koldioxid går hela tiden åt båda hållen. När halten i luften ökar löser sig mer, tills lika mycket åter går åt båda hållen.",
+    "enkel": "I steg 1 och 3 går lika mycket ner som upp. I steg 2 går mer ner i havet.",
+    "alt": "Tre bilder av luft över hav. 1: lika mycket koldioxid löser sig som går upp. 2: mer koldioxid i luften, mer löser sig än går upp. 3: ny jämvikt med mer koldioxid i både luft och vatten."
+  },
+  'h2-c3': {
+    "standard": "Så länge det finns kalk i marken neutraliseras de sura ämnena. När kalken är förbrukad blir vattnet surare.",
+    "enkel": "Till vänster skyddar kalken. Till höger är kalken slut, och vattnet blir surt.",
+    "alt": "Två genomskärningar av mark med regn. Till vänster finns kalk som neutraliserar sura ämnen, och pH i vattendraget är oförändrat. Till höger är kalken förbrukad och pH sjunker."
+  },
+  'h2-c4': {
+    "standard": "Ett ämnes egenskaper avgör hur det sprids och var det hamnar. PCB är både fettlösligt och svårnedbrytbart.",
+    "enkel": "Fyra egenskaper och vad de gör med ämnet i naturen.",
+    "alt": "Lista med fyra egenskaper: vattenlösliga ämnen följer med vatten, fettlösliga lagras i fett, flyktiga sprids med luften och mycket små partiklar svävar länge och kan andas in. PCB är fettlösligt och svårnedbrytbart."
+  },
+  'h3-a1': {
+    "standard": "Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.",
+    "enkel": "Följ siffrorna. Vattnet går från havet upp i luften, ner som regn och tillbaka till havet.",
+    "alt": "Vattnets kretslopp i sex steg: avdunstning från hav, sjö och träd, kondensation till moln, nederbörd över land, ytvatten i å och sjö, grundvatten i marken och vatten som rinner tillbaka till havet."
+  },
+  'h3-a2': {
+    "standard": "Molekylerna har olika fart. En molekyl i ytan som får en tillräckligt hård knuff slits loss och blir gas.",
+    "enkel": "Den snabba molekylen har fått en knuff och flyger ut i luften.",
+    "alt": "Vattenmolekyler i en vätska med olika långa fartlinjer. En molekyl i ytan har fått en knuff och lämnar vätskan. Ovanför finns några glesa molekyler som gas."
+  },
+  'h3-a3': {
+    "standard": "Lika många molekyler i samma volym. När lätta vattenmolekyler ersätter kväve och syre blir luften lättare.",
+    "enkel": "Lika många molekyler i båda. Vattenmolekylerna väger minst, så den fuktiga luften är lättare.",
+    "alt": "Två rutor med tio molekyler var. Torr luft har kväve- och syremolekyler. Fuktig luft har två vattenmolekyler i stället för en kvävemolekyl och en syremolekyl. Vatten väger 18 u, kväve 28 u och syre 32 u."
+  },
+  'h3-a4': {
+    "standard": "I is ordnar sig molekylerna i ett mönster med hålrum. Samma mängd vatten tar därför större plats som is.",
+    "enkel": "Isen har mer tomrum mellan molekylerna. Därför är is lättare än vatten.",
+    "alt": "Till vänster vattenmolekyler tätt och oordnat i flytande vatten. Till höger vattenmolekyler i ett sexkantigt mönster med hålrum i is."
+  },
+  'h3-b1': {
+    "standard": "Kolet finns i kollager. Mellan de övre lagren flyttar kolet på år och årtionden, till och från berggrunden på miljontals år.",
+    "enkel": "Här finns kolet. Överst det som flyttar fort, underst det som ligger stilla länge.",
+    "alt": "Två grupper av kollager. Det korta kretsloppet: luften, haven, det levande och marken. Det långa kretsloppet: kalksten och fossila bränslen."
+  },
+  'h3-b2': {
+    "standard": "I det korta kretsloppet går kolet mellan luften och det levande genom fotosyntes, cellandning och nedbrytning.",
+    "enkel": "Växterna tar upp kolet. Djur och nedbrytare släpper ut det igen.",
+    "alt": "En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.",
+    "beslut": "ordern: beskrivningen som i k1-a10; Joachim 2026-12-10: en anpassad kopia av k1-a10 (h3-b2.svg) utan den streckade pilen, så beskrivningen utan meningen om den"
+  },
+  'h3-b3': {
+    "standard": "På naturlig väg flyttar kolet till och från berggrunden på miljontals år. Förbränningen tar en genväg på några årtionden.",
+    "enkel": "Steg 1–3 tar miljontals år. Steg 4, när vi eldar fossila bränslen, går på några årtionden.",
+    "alt": "Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden."
+  },
+  'h3-b4': {
+    "standard": "Förbränningen av fossila bränslen ger ett tillskott som växter och hav inte hinner ta upp. Därför ökar halten.",
+    "enkel": "Det kommer in mer koldioxid än det går ut. Därför blir det mer och mer.",
+    "alt": "Tillförsel och bortförsel av koldioxid i luften. Tillförseln är cellandning, nedbrytning, förbränning av biomassa och förbränning av fossila bränslen. Bortförseln är fotosyntes och upptag i haven. Tillförseln är större, så mängden ökar."
+  },
+  'h3-c1': {
+    "standard": "Bakterierna i rotknölarna omvandlar luftens kvävgas till ammonium som växten kan använda. Växten ger bakterierna socker.",
+    "enkel": "Bakterierna ger växten kväve, och växten ger bakterierna socker. De hjälper varandra.",
+    "alt": "En klöverväxt med knölar på rötterna. I en förstorad knöl finns bakterier. Kvävgas från luften går in i knölen, kväve går till växten och socker går till bakterierna."
+  },
+  'h3-c2': {
+    "standard": "Bakterier står för de viktigaste stegen: kvävefixering, nitrifikation och denitrifikation. Nitrat kan också sköljas ut med vattnet.",
+    "enkel": "Följ siffrorna. Kvävet går från luften via bakterierna till växter och djur, och tillbaka till luften.",
+    "alt": "Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En streckad pil visar nitrat som sköljs ut till vattnet."
+  },
+  'h3-c3': {
+    "standard": "När mer kväve tillförs än skörden och denitrifikationen för bort, läcker överskottet ut med vattnet.",
+    "enkel": "Det kommer in mer kväve än det går ut. Resten läcker ut i vattnet.",
+    "alt": "Tillförsel och bortförsel av kväve i en åker. Tillförsel: kvävefixering, konstgödsel, gödsel och nederbörd. Bortförsel: skörd, denitrifikation och läckage. Tillförseln är större, och överskottet läcker ut."
+  },
+  'h3-d1': {
+    "standard": "Fosfat från berget kan gå många varv mellan marken och det levande.",
+    "enkel": "Följ siffrorna. Fosforn går från berget till växter och djur och tillbaka till marken.",
+    "alt": "Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen."
+  },
+  'h3-d2': {
+    "standard": "Nitrat sköljs lätt ut med vattnet. Fosfat binds till jordpartiklar och flyttar mest när själva jorden spolas bort.",
+    "enkel": "Nitratet åker med vattnet ner. Fosfaten sitter fast på jorden.",
+    "alt": "Två genomskärningar av mark. Till vänster följer nitrat med regnvattnet ner genom marken. Till höger sitter fosfat fast på lerpartiklar och följer bara med när jorden spolas bort."
+  },
+  'h3-d3': {
+    "standard": "Fosfor som når havet kan bli sediment och berg. Det tar miljontals år innan den kommer upp och vittrar igen.",
+    "enkel": "Steg 2 till 4 tar miljontals år. Fosforn kan inte ta vägen genom luften.",
+    "alt": "Fosforns långa väg i fyra steg: fosfor når havet, sjunker till botten som sediment, sedimenten blir berg under miljontals år och berget lyfts upp och vittrar. Ingen pil går genom luften."
+  },
+  'h3-d4': {
+    "standard": "Människan har gjort fosforns kretslopp till en enkelriktad väg. Slam och urin kan föra en del av fosforn tillbaka till åkrarna.",
+    "enkel": "Siffrorna visar vägen till havet. Den gröna pilen visar vägen tillbaka.",
+    "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin."
+  }
+};

@@ -1,0 +1,176 @@
+// bygg-bok.js – kemins konsument av bokskalets omvandlare (js/bok/omvandlare.js, formatet i js/bok/FORMAT.md).
+// Källfilerna i strömformatet (doc/leveranser/…/Kap*-alla-nivaer-v*.md) → en innehållsfil per text och nivå,
+// kapitel/<kapitel>/delkapitel/<delkapitel>/innehall/<text>/{standard,enkel,fordjupning}.js, och delkapitlets index.html
+// (kemins mall nedan, samma i alla delkapitel). delkapitel.js skrivs för hand: det är data (titel, texter, hjälpmedel).
+//
+//   node verktyg/bygg-bok.js              alla texter i tabellen
+//   node verktyg/bygg-bok.js --koll       skriver ingenting: jämför det som skulle skrivas med filerna (slutkod 1 om något skiljer)
+//
+// Det kemi-egna (beställningen till det delade biblioteket, doc/leveranser/materia-energi/bestallning-delat-bibliotek.md):
+//  - Formlerna: källorna skriver formler med Unicode (H₂O, C + O₂ → CO₂). lib-notation.js gör dem till \ce{} som i kemins
+//    tidigare sidor: ett stycke som är en hel reaktion blir en formel på egen rad, \[\ce{…}\]; en hel reaktion som en rad
+//    i rader eller en punkt blir \(\ce{…}\); i övrig text blir varje formel \(\ce{…}\) (lib-notation.formler). Bokens
+//    MathJax typsätter dem genom motorns krok Bok.typsattning (js/bok-kemi/bok-kemi.js).
+//  - Figurerna: bildfilerna i delkapitlets img/ med figurtypen bild. Måtten läses ur filen (SVG: viewBox, webp: huvudet).
+//    Bildtexterna och beskrivningen (alt) står i verktyg/bok-figurtexter.js. Standard och Enkel har olika bildtexter;
+//    bildtexten får \ce{}, beskrivningen (aria-label) står kvar med Unicode. Fördjupningen har inga figurer.
+//  - Ingen ruta efter Fördjupningens Sammanfattning (fysikens "Vill du gå vidare?"), inga fysiktillägg (E_p, grundform).
+'use strict';
+const fs = require('fs'), path = require('path');
+const ROT = path.join(__dirname, '..');
+const O = require('../js/bok/omvandlare.js');
+const N = require('./lib-notation.js');
+const FIG = require('./bok-figurtexter.js');
+const KOLL = process.argv.includes('--koll');
+
+const MATERIA = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel';
+const DK = {
+  m1: { mapp: `${MATERIA}/materia-energi-forandring`, leverans: 'doc/leveranser/materia-energi' },
+  m2: { mapp: `${MATERIA}/atomen`, leverans: 'doc/leveranser/atomen' },
+  m3: { mapp: `${MATERIA}/grundamnen-molekyler`, leverans: 'doc/leveranser/grundamnen-molekyler' },
+  h1: { mapp: `${HU}/hallbar-utveckling`, leverans: 'doc/leveranser/hallbar-utveckling' },
+  h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
+  h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
+};
+// [delkapitel, serie, text-id (ordern), källfil]
+const TEXTER = [
+  ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v1.md'],
+  ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v1.md'],
+  ['m1', 'c', 'reaktionsformler', 'Kap1-D1-C-Reaktionsformler-alla-nivaer-v1.md'],
+  ['m2', 'a', 'atomens-byggstenar', 'Kap1-D2-A-Atomens-byggstenar-alla-nivaer-v1.md'],
+  ['m2', 'b', 'elektronskal', 'Kap1-D2-B-Elektronskal-alla-nivaer-v1.md'],
+  ['m2', 'c', 'isotoper', 'Kap1-D2-C-Isotoper-alla-nivaer-v1.md'],
+  ['m2', 'd', 'radioaktivitet', 'Kap1-D2-D-Radioaktivitet-alla-nivaer-v1.md'],
+  ['m3', 'a', 'grundamnen-och-foreningar', 'Kap1-D3-A-Grundamnen-molekyler-foreningar-alla-nivaer-v1.md'],
+  ['m3', 'b', 'metaller', 'Kap1-D3-B-Metaller-icke-metaller-alla-nivaer-v1.md'],
+  ['m3', 'c', 'modeller-och-formler', 'Kap1-D3-C-Modeller-och-formler-alla-nivaer-v1.md'],
+  ['m3', 'd', 'balansering', 'Kap1-D3-D-Balansering-alla-nivaer-v2.md'],
+  ['h1', 'a', 'hallbar-utveckling', 'Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md'],
+  ['h1', 'b', 'globala-malen', 'Kap4-D1-B-Globala-malen-alla-nivaer-v1.md'],
+  ['h1', 'c', 'forsiktighetsprincipen', 'Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v1.md'],
+  ['h2', 'a', 'resurser-och-spridning', 'Kap4-D2-A-Resurser-och-spridning-alla-nivaer-v1.md'],
+  ['h2', 'b', 'halt-och-tid', 'Kap4-D2-B-Halt-och-tid-alla-nivaer-v1.md'],
+  ['h2', 'c', 'jamvikt-och-egenskaper', 'Kap4-D2-C-Jamvikt-och-egenskaper-alla-nivaer-v1.md'],
+  ['h3', 'a', 'vattnets-kretslopp', 'Kap4-D3-A-Vattnets-kretslopp-alla-nivaer-v1.md'],
+  ['h3', 'b', 'kolets-kretslopp', 'Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md'],
+  ['h3', 'c', 'kvavets-kretslopp', 'Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md'],
+  ['h3', 'd', 'fosforns-kretslopp', 'Kap4-D3-D-Fosforns-kretslopp-alla-nivaer-v1.md'],
+];
+
+// Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
+// djupt och med kemins MathJax). Ordningen: bokskalets css, kemins patina, MathJax (konfigurationen före, skriptet async),
+// motorn, kroken och sist delkapitlets data.
+const MALL = `<!DOCTYPE html>
+<html lang="sv">
+<!-- Delkapitlets sida. KEMINS MALL ORDAGRANT (skriven av verktyg/bygg-bok.js) – ändra ingenting här.
+     Allt som skiljer delkapitlen åt är data: delkapitel.js och innehall/<text>/<nivå>.js. Motorn är js/bok/ (en kopia av
+     Fysikbokens bokskal/, se js/bok/KALLA.md); det kemi-egna är js/bok-kemi/ (patinan och MathJax-kroken). -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kemi</title>
+<link rel="stylesheet" href="../../../../js/bok/bok.css">
+<link rel="stylesheet" href="../../../../js/bok-kemi/bok-kemi.css">
+<script src="../../../../js/mathjax-config.js"></script>
+<script src="../../../../js/mathjax/tex-mml-chtml.js" id="MathJax-script" async></script>
+<script src="../../../../js/bok/bok.js"></script>
+<script src="../../../../js/bok-kemi/bok-kemi.js"></script>
+</head>
+<body>
+<script src="delkapitel.js"></script>
+<script src="../../../../js/elevfeedback.js" defer></script>
+</body>
+</html>
+`;
+
+// ---------- formlerna ----------
+const UNI = /[₀-₉⁺⁻→⇌]/;
+const ren = s => s.replace(/\*\*/g, '').trim();
+// en sträng i löptext: fet reaktion → ett \ce, annars varje formel för sig (som bygg-avsnitt.js)
+function lop(s) {
+  if (!UNI.test(s) && !/10[⁰-⁹]/.test(s)) return s;
+  if (N.arReaktion(ren(s), { energi: true })) return `\\(\\ce{${N.ceify(ren(s))}}\\)`;
+  const t = s.replace(/\*\*([^*]+)\*\*/g, (m, x) => N.arReaktion(x) ? `§§${N.ceify(x)}§§` : m);
+  return t.split('§§').map((d, k) => k % 2 ? `\\(\\ce{${d}}\\)` : N.formler(d)).join('');
+}
+// omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
+const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
+function formler(bocker) {
+  for (const avs of Object.values(bocker)) for (const a of avs) {
+    if (UNI.test(a.titel)) throw new Error(`avsnittets titel har en formel (sidhuvudet typsätts inte): ${a.titel}`);
+    a.block = a.block.map(b => {
+      if (b.kommentar || arNormrutan(b)) return b;
+      // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
+      if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
+      const f = v => typeof v === 'string' ? lop(v) : Array.isArray(v) ? v.map(f) : v;
+      const ut = Object.assign({}, b);
+      for (const k of ['text', 'rader', 'punkter', 'stycken', 'rubrik']) if (ut[k]) ut[k] = f(ut[k]);
+      return ut;
+    });
+  }
+}
+
+// ---------- figurerna ----------
+function matt(fil) {
+  const buf = fs.readFileSync(fil);
+  if (fil.endsWith('.svg')) { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(buf.toString('utf8')); return [+m[1], +m[2]]; }
+  // webp: RIFF....WEBP och VP8X / VP8 / VP8L
+  const typ = buf.toString('ascii', 12, 16);
+  if (typ === 'VP8X') return [1 + buf.readUIntLE(24, 3), 1 + buf.readUIntLE(27, 3)];
+  if (typ === 'VP8 ') return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
+  if (typ === 'VP8L') { const b = buf.readUInt32LE(21); return [1 + (b & 0x3fff), 1 + ((b >> 14) & 0x3fff)]; }
+  throw new Error('okänt webp-huvud: ' + fil);
+}
+function figurtabell(dk, serie, fel) {
+  const img = path.join(ROT, DK[dk].mapp, 'img');
+  const filer = fs.readdirSync(img).filter(f => f.startsWith(`${dk}-${serie}`));
+  return filer.map(f => {
+    const nyck = f.replace(/\.(svg|webp)$/, ''), id = nyck.slice(dk.length + 1).toUpperCase(), t = FIG[nyck];
+    if (!t) { fel.push(`${f}: saknas i verktyg/bok-figurtexter.js`); return null; }
+    const [bredd, hojd] = matt(path.join(img, f));
+    return { borjar: `[BILD ${id}:`, fil: f, figurer: niva => niva === 'fordjupning' ? [] :
+      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: lop(niva === 'enkel' ? t.enkel : t.standard) }] };
+  }).filter(Boolean);
+}
+
+// ---------- bygget ----------
+let skillnader = 0, skrivna = 0;
+const alla = [];
+const skrivFil = (fil, text) => {
+  const ful = path.join(ROT, fil), finns = fs.existsSync(ful) ? fs.readFileSync(ful, 'utf8') : null;
+  if (KOLL) { if (finns !== text) { skillnader++; console.log('SKILJER  ' + fil); } return; }
+  if (finns !== text) { fs.mkdirSync(path.dirname(ful), { recursive: true }); fs.writeFileSync(ful, text); skrivna++; }
+};
+for (const dk of Object.keys(DK)) skrivFil(`${DK[dk].mapp}/index.html`, MALL);
+let felTotalt = 0;
+for (const [dk, serie, id, kalla] of TEXTER) {
+  const fel = [], kallfil = `${DK[dk].leverans}/${kalla}`;
+  const bocker = O.lasAlla(O.delar(fs.readFileSync(path.join(ROT, kallfil), 'utf8')), { fel, vidare: () => false });
+  formler(bocker);
+  const tab = figurtabell(dk, serie, fel);
+  // varje bildmarkering har en figur och varje figur en markering, på Standard och Enkel
+  for (const n of ['standard', 'enkel']) {
+    const mark = bocker[n].flatMap(a => a.block).map(b => b.kommentar && /^\[BILD ([A-Z]\d+):/.exec(b.kommentar)).filter(Boolean).map(m => m[1]);
+    const ids = tab.map(t => /BILD (\w+):/.exec(t.borjar)[1]);
+    mark.filter(m => !ids.includes(m)).forEach(m => fel.push(`${n}: [BILD ${m}] har ingen bildfil i img/`));
+    ids.filter(m => !mark.includes(m)).forEach(m => fel.push(`${n}: bildfilen för ${m} har ingen markering`));
+  }
+  O.figurer(bocker, tab);
+  // rester: formeltecken utanför \( \) och \[ \]
+  for (const [n, avs] of Object.entries(bocker)) for (const a of avs) for (const b of a.block) {
+    if (b.kommentar || b.typ === 'figur' || arNormrutan(b)) continue;
+    const rest = JSON.stringify(b).replace(/\\\\\(.*?\\\\\)|\\\\\[.*?\\\\\]/g, '');
+    if (UNI.test(rest)) fel.push(`${n}, ”${a.titel}”: formeltecken utanför \\ce: ${JSON.stringify(b).slice(0, 120)}`);
+  }
+  if (fel.length) { felTotalt += fel.length; console.error(`FEL ${kalla}:\n  ` + fel.join('\n  ')); continue; }
+  for (const [kod, n] of O.NIVAER) {
+    const huvud = [`/* ${kod === 'STANDARD' ? '📘' : kod === 'ENKEL' ? '📗' : '📕'} ${kod} – ur ${kallfil},`,
+      ` * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */`];
+    skrivFil(`${DK[dk].mapp}/innehall/${id}/${n}.js`, O.skriv(n, bocker[n], { huvud }));
+    alla.push(`${dk}/${id}/${n}: ${bocker[n].length ? O.summering(bocker[n]) : 'tom'}`);
+  }
+}
+alla.forEach(x => console.log('  ' + x));
+if (felTotalt) { console.error(`${felTotalt} fel – inget skrivet för texterna med fel`); process.exitCode = 1; }
+else if (KOLL) { console.log(skillnader ? `${skillnader} filer skiljer` : 'alla filer som bygget skulle skriva dem'); process.exitCode = skillnader ? 1 : 0; }
+else console.log(`${TEXTER.length} texter, ${skrivna} filer skrivna`);
