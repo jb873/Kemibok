@@ -1783,7 +1783,9 @@
       const har = harInnehall(n.id);
       return h('button', { type: 'button', class: 'niva-knapp' + (n.id === nivaId ? ' aktiv' : ''), 'data-niva': n.id,
         'aria-pressed': String(n.id === nivaId), 'aria-disabled': har ? null : 'true', title: har ? null : `${n.namn} – kommer`,
-        onclick: () => { if (har && n.id !== nivaId) { satsNiva(n.id); ritaHubb(); } } },
+        // Prövas vid klicket, inte när hubben ritades: texten kan ha bytts sedan (ett kort eller en länk öppnar en fristående
+        // bok, som bara har sin egen nivå). Medan boken är öppen ligger hubben bakom den och gör ingenting (2026-12-10).
+        onclick: () => { if (!oppen && n.id !== nivaId && harInnehall(n.id)) { satsNiva(n.id); ritaHubb(); } } },
         n.ikon ? `${n.ikon} ${n.namn}` : n.namn);
     }));
     ui.texter.hidden = !nivaId;
@@ -1924,9 +1926,12 @@
   }
 
   // ✕ Stäng och Esc går samma väg som webbläsarens bakåt: boken tas bort ur historiken.
+  // Ett andra Stäng innan bakåt har hunnit verka (popstate) gör ingenting: annars backar webbläsaren två steg och lämnar
+  // delkapitlet (2026-12-10).
+  let bakVantar = false;
   function stangBok() {
-    if (!oppen) return;
-    if (history.state && history.state.bok) history.back();     // → popstate → stangBokNu
+    if (!oppen || bakVantar) return;
+    if (history.state && history.state.bok) { bakVantar = true; history.back(); }    // → popstate → stangBokNu
     else { stangBokNu(); history.replaceState(null, '', utanHash()); }
   }
   function stangBokNu() {
@@ -2082,6 +2087,7 @@
       requestAnimationFrame(() => { vantar = false; if (oppen) { layout(); rita(null); } });
     });
     window.addEventListener('popstate', () => {
+      bakVantar = false;
       const mal = platsIAdressen();
       // (framåt: läsplatsen ur historiken, så att boken kommer tillbaka på samma sida – adressen pekar bara på rubriken)
       if (mal && !oppen) oppnaAdress(mal, { historik: true, plats: history.state && history.state.plats });
@@ -2118,7 +2124,8 @@
       const har = harInnehall(n.id);
       return h('button', { type: 'button', role: 'menuitemradio', 'aria-checked': String(n.id === nivaId),
         'aria-disabled': har ? null : 'true',
-        onclick: () => { if (!har) return; visaNivaLista(false); ui.nivaKnapp.focus(); if (n.id !== nivaId) bytNiva(n.id); } },
+        // (prövas vid klicket, som i hubben: boken kan ha bytts sedan listan ritades)
+        onclick: () => { if (!harInnehall(n.id)) return; visaNivaLista(false); ui.nivaKnapp.focus(); if (n.id !== nivaId) bytNiva(n.id); } },
         n.namn, !har && h('span', { class: 'kommer-chip' }, 'kommer'));
     }));
   }
