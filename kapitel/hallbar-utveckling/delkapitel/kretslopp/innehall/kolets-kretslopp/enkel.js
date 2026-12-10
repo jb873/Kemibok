@@ -43,11 +43,11 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Växterna tar upp kolet' },
         { typ: 'text', text: 'Växterna tar koldioxid från luften. I fotosyntesen blir koldioxiden och vattnet till druvsocker och syrgas. Det behövs ljus för att det ska ske.' },
-        { typ: 'text', text: 'koldioxid + vatten + ljusenergi \\(\\rightarrow\\) druvsocker + syrgas' },
+        { typ: 'text', text: '\\[\\text{koldioxid} + \\text{vatten} + \\text{ljusenergi} \\rightarrow \\text{druvsocker} + \\text{syrgas}\\]' },
         { typ: 'text', text: 'Kolet sitter nu i druvsockret. Växten använder sedan kolet till att bygga blad, stam och rötter.' },
         { typ: 'rubrik', text: 'Kolet kommer tillbaka till luften' },
         { typ: 'text', text: 'När ett djur äter en växt får djuret i sig kolet. I djurets celler sker cellandning. Då blir druvsockret till koldioxid igen, och djuret andas ut den. Växter har också cellandning.' },
-        { typ: 'text', text: 'druvsocker + syrgas \\(\\rightarrow\\) koldioxid + vatten + energi' },
+        { typ: 'text', text: '\\[\\text{druvsocker} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{vatten} + \\text{energi}\\]' },
         { typ: 'text', text: 'När växter och djur dör tar *nedbrytare|nedbrytare* hand om dem. Det är till exempel bakterier och svampar. De bryter ner det döda, och då bildas också koldioxid. När du eldar ved kommer kolet i veden tillbaka till luften som koldioxid. Trädet tog upp det kolet för inte så länge sedan. Därför hör också det till det korta kretsloppet.' },
         // [BILD B2: kolets snabba kretslopp, återanvänd k1-a10]
         { typ: 'figur', namn: 'bild', bild: 'img/h3-b2.svg', bredd: 440, hojd: 254, beskrivning: 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.', bildtext: 'Växterna tar upp kolet. Djur och nedbrytare släpper ut det igen.' },

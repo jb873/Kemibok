@@ -1,0 +1,75 @@
+// bok-grind-kemi.js – Fysikbokens grind (verktyg/bok-grind.js) körd på kemins läs-sidor (Joachim 2026-12-10, sätt b).
+//
+//   node verktyg/bok-grind-kemi.js              alla läs-sidor (kapitel/*/delkapitel/* med Bok.delkapitel) i fyra lägen
+//   node verktyg/bok-grind-kemi.js --bara=kretslopp   bara de delkapitel vars namn innehåller texten
+//   node verktyg/bok-grind-kemi.js --negativ    negativ verifiering: felen läggs in med flit och grinden ska bli röd
+//   (övriga flaggor, t.ex. --bilder och --visa, går vidare till Fysikens grind)
+//
+// Grinden kopieras inte hit. Skriptet läser Fysikbokens grind från disken vid varje körning, byter ett fåtal rader och
+// kör resultatet, så att kemin alltid prövas med samma grind som Fysikboken. Varje byte är märkt // KEMI i den
+// genererade filen, och skriptet stannar med ett fel om en rad inte finns exakt en gång (då har Fysikens grind
+// ändrats, och bytet här måste ses över).
+//
+// Fysikboken söks i ../../Fysik (bredvid GitHub-mappen) eller där miljövariabeln FYSIK pekar.
+//
+// Bytena:
+//   1. roten är Kemiboken
+//   2. mallen är kemins index.html (skriven av verktyg/bygg-bok.js, lika i alla läs-sidor)
+//   3. delkapitlen: kapitel/<kapitel>/delkapitel/<delkapitel>/ med Bok.delkapitel( i delkapitel.js; inga provböcker
+//   4. strömformatet och texterna ordagrant: Fysikens texter och källor – hoppas över
+//   5. Kraft och rörelses ordning: Fysikens kapitel – hoppas över
+//   6. startsidan och kapitelindexet: Fysikens startsida – hoppas över
+//   7. elevboken: kemins läs-sidor har ingen elevbok än – hoppas över
+//   8. --negativ: bara felen som inte kräver ett visst Fysikdelkapitel (provboken m.fl., dk i grindens FEL)
+// Allt som prövar läs-sidorna är oförändrat: navigeringsscenariot (hubben med hero-bannern, flikarna, texterna och
+// nivåerna, öppna, bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), tomma sidor, bladvändningen, brytningens
+// tider och kontrolläget.
+'use strict';
+const fs = require('fs'), path = require('path'), os = require('os'), crypto = require('crypto');
+const { spawnSync } = require('child_process');
+
+const ROT = path.resolve(__dirname, '..');
+const FYSIK = process.env.FYSIK || path.resolve(ROT, '..', '..', 'Fysik');
+const KALLA = path.join(FYSIK, 'verktyg', 'bok-grind.js');
+if (!fs.existsSync(KALLA)) { console.error(`Fysikbokens grind finns inte: ${KALLA} (sätt FYSIK till Fysikbokens mapp)`); process.exit(2); }
+
+let k = fs.readFileSync(KALLA, 'utf8');
+const md5 = crypto.createHash('md5').update(k.replace(/\r\n/g, '\n')).digest('hex');
+const git = spawnSync('git', ['-C', FYSIK, 'log', '-1', '--format=%h %s', '--', 'verktyg/bok-grind.js'], { encoding: 'utf8' });
+const andrad = spawnSync('git', ['-C', FYSIK, 'status', '--porcelain', '--', 'verktyg/bok-grind.js'], { encoding: 'utf8' });
+
+const byt = (fran, till) => {
+  if (k.split(fran).length !== 2) { console.error(`Fysikens grind har ändrats: raden finns inte exakt en gång:\n  ${fran.split('\n')[0]}`); process.exit(2); }
+  k = k.replace(fran, () => till);
+};
+// 1–2
+byt("const ROT = path.resolve(__dirname, '..');", `const ROT = ${JSON.stringify(ROT)}; // KEMI 1`);
+byt("const MALL = path.join(ROT, 'mall', 'delkapitel', 'index.html');",
+  "const MALL = path.join(ROT, 'kapitel', 'materia', 'delkapitel', 'materia-energi-forandring', 'index.html'); // KEMI 2: bygg-bok.js skriver mallen");
+// 3
+byt("function delkapitel() {\n  const ut = [];",
+  "function delkapitel() {\n  const ut = [];\n  // KEMI 3: kapitel/<kapitel>/delkapitel/<delkapitel>/ med Bok.delkapitel (inte de äldre sidorna), inga provböcker\n" +
+  "  for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) { const dm = path.join(ROT, 'kapitel', kap, 'delkapitel'); if (!fs.existsSync(dm)) continue;\n" +
+  "    for (const d of fs.readdirSync(dm)) { const mapp = path.join(dm, d), f = path.join(mapp, 'delkapitel.js');\n" +
+  "      if (fs.existsSync(f) && fs.readFileSync(f, 'utf8').includes('Bok.delkapitel(')) ut.push({ namn: `${kap}/${d}`, mapp, prov: false }); } }\n" +
+  "  return BARA ? ut.filter(d => d.namn.includes(BARA)) : ut;");
+// 4–7
+byt("if (!BARA || STROM_MAPPAR.some(m => m.includes(BARA))) {", "if (false) { // KEMI 4: strömformatet och ordagrant är Fysikens");
+byt("if (!BARA || ['kraft_och_rorelse', 'atomen_repetition',", "if (false && ['kraft_och_rorelse', 'atomen_repetition', // KEMI 5\n");
+byt("for (const lage of [LAGEN[0], LAGEN[3]]) {\n      const r = await medOmkorning(() => provaSidorna(lage)",
+  "for (const lage of []) { // KEMI 6: Fysikens startsida och kapitelindex\n      const r = await medOmkorning(() => provaSidorna(lage)");
+byt("const medElevbok = lista.filter(d => !d.prov && elevbokSida(d));", "const medElevbok = []; // KEMI 7: ingen elevbok än");
+// 8
+byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
+  "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* KEMI 8 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");
+
+// Den genererade grinden läggs i en egen mapp (verktyg/ där, så att __dirname-vägarna inte pekar in i Kemiboken)
+const mapp = path.join(os.tmpdir(), 'kemi-bok-grind', 'verktyg');
+fs.mkdirSync(mapp, { recursive: true });
+const ut = path.join(mapp, 'bok-grind.js');
+fs.writeFileSync(ut, k);
+console.log(`Fysikbokens grind: ${KALLA}`);
+console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
+console.log(`  körs med 8 byten för kemin (// KEMI i ${ut})\n`);
+const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });
+process.exit(r.status === null ? 2 : r.status);

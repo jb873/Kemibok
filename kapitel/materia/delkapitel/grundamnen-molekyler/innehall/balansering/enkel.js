@@ -25,7 +25,7 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Byt orden mot formler' },
         { typ: 'text', text: 'Du har redan skrivit reaktionsformler med ord. När kol brinner skrev vi:' },
-        { typ: 'text', text: 'kol + syrgas \\(\\rightarrow\\) koldioxid' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
         { typ: 'text', text: 'Nu byter vi varje ord mot sin formel. Kol skrivs C. Syrgas skrivs \\(\\ce{O2}\\). Koldioxid skrivs \\(\\ce{CO2}\\). Då blir formeln:' },
         { typ: 'text', text: '\\[\\ce{C + O2 -> CO2}\\]' },
         { typ: 'text', text: 'Plus betyder fortfarande "och", och pilen betyder fortfarande "reagerar och bildar".' },

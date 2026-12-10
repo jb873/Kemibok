@@ -35,7 +35,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Förbränningen beror på hur mycket syrgas som finns' },
         { typ: 'text', text: 'Formeln kol + syrgas \\(\\rightarrow\\) koldioxid gäller när det finns gott om syrgas. Om det finns för lite, till exempel i en eldstad där spjället har stängts för tidigt eller i en grill som tagits in i ett tält, bildas i stället *kolmonoxid*. Kolmonoxid innehåller mindre syre än koldioxid:' },
-        { typ: 'text', text: 'kol + syrgas \\(\\rightarrow\\) kolmonoxid' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{kolmonoxid}\\]' },
         { typ: 'rubrik', text: 'Kolmonoxid är giftig' },
         { typ: 'text', text: 'Kolmonoxid är en gas utan färg och lukt, så den märks inte. Den fastnar i blodet på de platser där syret annars skulle sitta, och den fastnar mycket hårdare än syre. Då kan blodet inte längre föra ut syre till kroppen. Den som har andats in kolmonoxid behandlas med ren syrgas, eftersom mycket syrgas får kolmonoxiden att släppa från blodet snabbare. Därför ska man aldrig grilla eller elda inomhus eller i ett tält, och därför finns det kolmonoxidvarnare.' }
       ]

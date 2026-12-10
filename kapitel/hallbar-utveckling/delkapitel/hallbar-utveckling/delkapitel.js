@@ -6,9 +6,11 @@ Bok.delkapitel({
   amne: 'Kemi',
   smulor: [{ text: 'Kemi', href: '../../../../index.html' },          // startsidan
            { text: 'Hållbar utveckling och kretslopp', href: '../../index.html' }],  // kapitlets startsida
-  // Inget nummer: motorn skriver det som "Avsnitt I" i bannern, och kemin har delkapitel, inte avsnitt.
-  // Ingen undertitel och inget upphov: kemins delkapitelsidor har varken rad under titeln eller ©-rad.
+  // Numret skrivs "Avsnitt I" i bannern och "1. " i brödsmulan: "Avsnitt" är plattformens ord för nivån, som i
+  // Fysikboken och Kolatomen (Joachim 2026-12-10). Undertiteln är Joachims. Inget upphov: ingen ©-rad.
+  nummer: 1,
   titel: 'Hållbar utveckling',
+  undertitel: 'att möta dagens behov utan att ta från framtiden',
   overrad: 'Kemi · Hållbar utveckling och kretslopp',             // över titeln på bokens första sida
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.

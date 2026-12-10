@@ -27,7 +27,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Utgångsämnena står före pilen och produkterna efter' },
         { typ: 'text', text: 'En *reaktionsformel* är ett kort sätt att visa vilka ämnen som deltar i en kemisk reaktion och vilka ämnen som bildas. När formeln skrivs med ord använder vi ämnenas namn. En pil skiljer det som reagerar från det som bildas.' },
         { typ: 'text', text: 'De ämnen som reagerar kallas *utgångsämnen|utgångsämne*. De står till vänster om pilen. De nya ämnen som bildas kallas *produkter|produkt* och står till höger. Plustecknet betyder ”och”. Pilen betyder ”reagerar och bildar”. När kol brinner kan reaktionen skrivas så här.' },
-        { typ: 'text', text: 'kol + syrgas \\(\\rightarrow\\) koldioxid' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
         { typ: 'text', text: 'Formeln läses högt som ”kol och syrgas reagerar och bildar koldioxid”. Kol och syrgas är alltså utgångsämnena. Koldioxid är produkten. *Syrgas* är den gasform av grundämnet syre som finns i luften. När kol brinner kommer syrgasen från luften omkring kolet.' },
         // [BILD C1: så läses en reaktionsformel, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-c1.svg', bredd: 440, hojd: 148, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', bildtext: 'Utgångsämnena står före pilen och produkten efter. Plus betyder "och", och pilen betyder "reagerar och bildar".' }
@@ -38,13 +38,13 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Vid förbränning avges energi' },
         { typ: 'text', text: 'När kol brinner sker en *förbränning*. Kolet reagerar med syrgas och bildar koldioxid. Samtidigt avges energi i form av värme och ljus. Det märks till exempel när grillkol glöder och värmer luften ovanför grillen.' },
-        { typ: 'text', text: 'kol + syrgas \\(\\rightarrow\\) koldioxid + energi' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{energi}\\]' },
         { typ: 'rubrik', text: 'Vid fotosyntesen tar växten upp energi från solljuset' },
         { typ: 'text', text: 'I växternas blad sker *fotosyntes*. Växten tar upp koldioxid från luften och använder vatten som den har tagit upp genom rötterna. Med energi från solljuset kan växten bilda druvsocker och syrgas. En del av syrgasen lämnar bladet och kommer ut i luften. Druvsockret kan växten bland annat använda för att bygga upp nya delar, som blad och rötter.' },
-        { typ: 'text', text: 'koldioxid + vatten + ljusenergi \\(\\rightarrow\\) druvsocker + syrgas' },
+        { typ: 'text', text: '\\[\\text{koldioxid} + \\text{vatten} + \\text{ljusenergi} \\rightarrow \\text{druvsocker} + \\text{syrgas}\\]' },
         { typ: 'rubrik', text: 'Vid cellandningen frigörs energi ur maten' },
         { typ: 'text', text: 'Vid *cellandning* reagerar druvsocker med syrgas. Då bildas koldioxid och vatten, och energi frigörs. Det är så människor och djur får användbar energi ur maten. När du cyklar använder dina muskler energi som frigörs vid cellandningen. Växter har också cellandning. De kan använda druvsocker som de själva har bildat vid fotosyntesen.' },
-        { typ: 'text', text: 'druvsocker + syrgas \\(\\rightarrow\\) koldioxid + vatten + energi' },
+        { typ: 'text', text: '\\[\\text{druvsocker} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{vatten} + \\text{energi}\\]' },
         { typ: 'rubrik', text: 'Förbränning, fotosyntes och cellandning hänger ihop' },
         { typ: 'text', text: 'Druvsocker och syrgas är produkter i fotosyntesen och utgångsämnen i cellandningen. Koldioxid och vatten går åt vid fotosyntesen och bildas vid cellandningen. Följer vi en kolatom kan den först finnas i koldioxid i luften. Vid fotosyntesen kan den hamna i druvsocker i en växt. Om ett djur äter växten kan kolatomen senare återvända till luften som en del av koldioxiden i djurets utandningsluft. Att kolatomer cirkulerar på det här sättet mellan luften och det levande är en del av *kolets kretslopp*.' },
         // [BILD C2: kolets snabba kretslopp, återanvänd k1-a10]

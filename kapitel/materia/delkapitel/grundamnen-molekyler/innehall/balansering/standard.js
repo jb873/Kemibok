@@ -25,7 +25,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Samma reaktion kan skrivas med ord och formler' },
         { typ: 'text', text: 'När kol brinner i syrgas kan reaktionen skrivas med ord.' },
-        { typ: 'text', text: 'kol + syrgas \\(\\rightarrow\\) koldioxid' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
         { typ: 'text', text: 'Samma reaktion kan skrivas med kemiska beteckningar och formler. Vi ersätter kol med C, syrgas med \\(\\ce{O2}\\) och koldioxid med \\(\\ce{CO2}\\).' },
         { typ: 'text', text: '\\[\\ce{C + O2 -> CO2}\\]' },
         { typ: 'text', text: 'Plustecknet betyder fortfarande ”och”, och pilen betyder ”reagerar och bildar”. Utgångsämnena står till vänster om pilen och produkten står till höger.' },

@@ -6,9 +6,11 @@ Bok.delkapitel({
   amne: 'Kemi',
   smulor: [{ text: 'Kemi', href: '../../../../index.html' },          // startsidan
            { text: 'Materia', href: '../../index.html' }],  // kapitlets startsida
-  // Inget nummer: motorn skriver det som "Avsnitt I" i bannern, och kemin har delkapitel, inte avsnitt.
-  // Ingen undertitel och inget upphov: kemins delkapitelsidor har varken rad under titeln eller ©-rad.
+  // Numret skrivs "Avsnitt II" i bannern och "2. " i brödsmulan: "Avsnitt" är plattformens ord för nivån, som i
+  // Fysikboken och Kolatomen (Joachim 2026-12-10). Undertiteln är Joachims. Inget upphov: ingen ©-rad.
+  nummer: 2,
   titel: 'Atomen',
+  undertitel: 'de minsta byggstenarna och hur de hänger ihop',
   overrad: 'Kemi · Materia',             // över titeln på bokens första sida
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.

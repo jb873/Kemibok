@@ -11,6 +11,9 @@
 //    tidigare sidor: ett stycke som är en hel reaktion blir en formel på egen rad, \[\ce{…}\]; en hel reaktion som en rad
 //    i rader eller en punkt blir \(\ce{…}\); i övrig text blir varje formel \(\ce{…}\) (lib-notation.formler). Bokens
 //    MathJax typsätter dem genom motorns krok Bok.typsattning (js/bok-kemi/bok-kemi.js).
+//    Ett stycke som är en hel ordformel ("kol + syrgas → koldioxid") är också en formel på egen rad: orden i \text{},
+//    pilen \rightarrow, \[\text{kol} + \text{syrgas} \rightarrow \text{koldioxid}\] (KOMPONENTER DEL 8.3, Joachim
+//    2026-12-10). En ordformel i löptext, i rader eller i en punkt får bara pilen \(\rightarrow\), som förut.
 //  - Figurerna: bildfilerna i delkapitlets img/ med figurtypen bild. Måtten läses ur filen (SVG: viewBox, webp: huvudet).
 //    Bildtexterna och beskrivningen (alt) står i verktyg/bok-figurtexter.js. Standard och Enkel har olika bildtexter;
 //    bildtexten får \ce{}, beskrivningen (aria-label) står kvar med Unicode. Fördjupningen har inga figurer.
@@ -93,6 +96,10 @@ function lop(s) {
   const t = s.replace(/\*\*([^*]+)\*\*/g, (m, x) => N.arReaktion(x) ? `§§${N.ceify(x)}§§` : m);
   return t.split('§§').map((d, k) => k % 2 ? `\\(\\ce{${d}}\\)` : N.formler(d)).join('');
 }
+// en hel ordformel: ord med små bokstäver, + mellan ämnena och en pil – "koldioxid + vatten + ljusenergi → druvsocker + syrgas"
+const ORD = /^[a-zåäö]+(?: [a-zåäö]+)*$/;
+const arOrdformel = s => { const d = s.split(' → '); return d.length === 2 && d.every(x => x.split(' + ').every(t => ORD.test(t))); };
+const ordTex = s => s.split(' → ').map(x => x.split(' + ').map(t => `\\text{${t}}`).join(' + ')).join(' \\rightarrow ');
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {
@@ -100,6 +107,8 @@ function formler(bocker) {
     if (UNI.test(a.titel)) throw new Error(`avsnittets titel har en formel (sidhuvudet typsätts inte): ${a.titel}`);
     a.block = a.block.map(b => {
       if (b.kommentar || arNormrutan(b)) return b;
+      // ett stycke som är en hel ordformel: en formel på egen rad med pilen \rightarrow (KOMPONENTER DEL 8.3)
+      if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
       const f = v => typeof v === 'string' ? lop(v) : Array.isArray(v) ? v.map(f) : v;

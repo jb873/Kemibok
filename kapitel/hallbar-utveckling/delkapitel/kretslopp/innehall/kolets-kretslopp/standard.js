@@ -35,9 +35,9 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Fotosyntes och cellandning för kolet fram och tillbaka' },
         { typ: 'text', text: 'Vid fotosyntesen tar växter upp koldioxid. Kolet hamnar först i druvsocker och kan sedan ingå i andra ämnen som bygger upp växten.' },
-        { typ: 'text', text: 'koldioxid + vatten + ljusenergi \\(\\rightarrow\\) druvsocker + syrgas' },
+        { typ: 'text', text: '\\[\\text{koldioxid} + \\text{vatten} + \\text{ljusenergi} \\rightarrow \\text{druvsocker} + \\text{syrgas}\\]' },
         { typ: 'text', text: 'När ett djur äter en växt förs en del av kolet vidare till djuret. Vid cellandningen bildas koldioxid som kan komma tillbaka till luften när djuret andas ut. Även växter har cellandning och avger koldioxid.' },
-        { typ: 'text', text: 'druvsocker + syrgas \\(\\rightarrow\\) koldioxid + vatten + energi' },
+        { typ: 'text', text: '\\[\\text{druvsocker} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{vatten} + \\text{energi}\\]' },
         { typ: 'text', text: '*Nedbrytare|nedbrytare*, till exempel bakterier och svampar, bryter ner döda växter och djur. När de använder ämnen från det döda materialet i sin cellandning bildas också koldioxid. När ved eller annan biomassa brinner kommer kol tillbaka till luften som koldioxid. Växterna tog upp det kolet relativt nyligen, så även den förflyttningen hör till det korta kretsloppet.' },
         // [BILD B2: kolets snabba kretslopp, återanvänd k1-a10]
         { typ: 'figur', namn: 'bild', bild: 'img/h3-b2.svg', bredd: 440, hojd: 254, beskrivning: 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.', bildtext: 'I det korta kretsloppet går kolet mellan luften och det levande genom fotosyntes, cellandning och nedbrytning.' },

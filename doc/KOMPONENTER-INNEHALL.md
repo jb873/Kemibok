@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-09 (v1.8)
-**Version:** 1.8 (Kemi)
+**Senast uppdaterad:** 2026-12-10 (v1.9)
+**Version:** 1.9 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -999,6 +999,18 @@ Fristående formel (display):
 <div class="formel">\[\ce{H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O}\]</div>
 ```
 
+**Ordformel på egen rad = formel på egen rad** (v1.9, Joachim 2026-12-10). En reaktionsformel i ord som står som ett
+eget stycke (`kol + syrgas → koldioxid`) sätts som en fristående formel, centrerad som de kemiska formlerna, med
+orden i `\text{}` och pilen `\rightarrow`:
+
+```html
+<div class="formel">\[\text{kol} + \text{syrgas} \rightarrow \text{koldioxid}\]</div>
+```
+
+En ordformel inne i en mening, i en uppställning (rader) eller i en punkt står kvar i texten; bara pilen blir
+`\(\rightarrow\)`. I läs-sidorna (bokformatet) gör `verktyg/bygg-bok.js` omvandlingen; formeln står där som ett eget
+stycke, `\[…\]`, enligt `js/bok/FORMAT.md`.
+
 ### 8.4 Strukturformler = BILDER, inte rendering
 
 Kolkedjor, ringar och bindningar i organisk kemi **renderas inte**. De skapas som bilder via
@@ -1396,6 +1408,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.9 (2026-12-10):** DEL 8.3 – en ordformel på egen rad är en formel på egen rad: centrerad, orden i `\text{}`
+  och pilen `\rightarrow` (Joachim 2026-12-10). Gäller läs-sidorna från och med nu; Kolatomens äldre avsnittssidor är
+  inte ändrade.
 - **v1.8 (2026-12-09):** DEL 0 – kapitelsidor: ingen kapitel-intro och inga delkapitel-beskrivningar, bara rubrik och
   delkapitel-lista (Joachim 2026-12-09). Borttagna på alla fyra kapitelsidor.
 - **v1.7 (2026-12-09):** DEL 0 – bildfilernas prefix: kapitelbokstav plus delkapitelnummer (`m1`–`m3`, `k1`–`k6`,
