@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-09-13 (v1.3)
+**Senast uppdaterad:** 2026-12-11 (v1.4)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -15,7 +15,7 @@
 Leveransguiden är **gemensam för alla böcker**. Ändras den för kemis skull driver böckerna
 isär, vilket är precis vad plattformsdokumentationen finns för att hindra.
 
-Kemi avviker på åtta punkter. De ligger här, samlade, så att huvuddokumentet förblir orört
+Kemi avviker på nio punkter. De ligger här, samlade, så att huvuddokumentet förblir orört
 och skillnaderna är synliga på ett ställe.
 
 ---
@@ -371,6 +371,29 @@ Det levereras som en JSON-fil per avsnitt:
 
 ---
 
+## 9 — Citattecken: svenska ”…”, aldrig raka "…"
+
+Joachim 2026-12-11. **Alla källtexter använder svenska citattecken ”…”** – samma tecken före och efter, som i
+svensk typografi. Raka citattecken "…" används aldrig, varken i löptext, rubriker, punkter, rader eller bildtexter.
+
+```
+Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.
+```
+
+Regeln gäller det eleven läser. Huvudets metadatarader (`# …` överst i källfilen) och kommentarer
+(`[BILD …]`) räknas inte.
+
+### Kontroll före varje leverans till Code
+
+Sök igenom texten efter **"**. Varje träff i elevtexten ska bli ”.
+
+**Vad vaktar den:** `verktyg/bygg-bok.js` varnar för varje block med raka citattecken i det eleven läser, också
+bildtexterna ur `verktyg/bok-figurtexter.js` (en varning per block och en summa sist; bygget skriver ändå, och
+`--koll` ändrar inte slutkod för det). Grinden (`verktyg/bok-grind-kemi.js`) har ingen egen kontroll: den kör
+Fysikbokens grind, och tecknet är en kemiregel. Se också `KOMPONENTER-INNEHALL.md` DEL 2.5.
+
+---
+
 ## Öppna punkter — Code inventerar och rapporterar
 
 Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
@@ -389,6 +412,9 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 
 ## Revisionshistorik
 
+- **v1.4 (2026-12-11):** §9 tillagt – svenska citattecken ”…” i alla källtexter, aldrig raka "…" (Joachim
+  2026-12-11). `verktyg/bygg-bok.js` varnar för raka citattecken. 164 raka citattecken i tolv av läs-sidornas
+  källfiler och en bildtext ersatta samma dag.
 - **v1.3 (2026-09-13):** §5 gränsen mellan fördjupning (sannare modell, *hur*) och djupdykning
   (berättelse och konsekvenser, *vad det betyder*). §7.1 formregeln gäller Enkel brödtext, inte
   djupdykningar; kontrollen rapporterar enmeningsstycken där utan att flagga dem som fel.

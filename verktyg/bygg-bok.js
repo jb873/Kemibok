@@ -17,6 +17,9 @@
 //  - Figurerna: bildfilerna i delkapitlets img/ med figurtypen bild. Måtten läses ur filen (SVG: viewBox, webp: huvudet).
 //    Bildtexterna och beskrivningen (alt) står i verktyg/bok-figurtexter.js. Standard och Enkel har olika bildtexter;
 //    bildtexten får \ce{}, beskrivningen (aria-label) står kvar med Unicode. Fördjupningen har inga figurer.
+//  - Citattecken: källtexterna använder svenska ”…”, aldrig raka "…" (LEVERANSGUIDE-KEMI-TILLAGG §9, KOMPONENTER DEL 2.5,
+//    Joachim 2026-12-11). Bygget varnar för varje block med raka citattecken (också bildtexterna ur bok-figurtexter.js)
+//    men skriver ändå; kommentarer i källan (bildmarkeringar o.d.) och huvudets metadatarader räknas inte.
 //  - Ingen ruta efter Fördjupningens Sammanfattning (fysikens "Vill du gå vidare?"), inga fysiktillägg (E_p, grundform).
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -143,7 +146,7 @@ function figurtabell(dk, serie, fel) {
 }
 
 // ---------- bygget ----------
-let skillnader = 0, skrivna = 0;
+let skillnader = 0, skrivna = 0, raka = 0;
 const alla = [];
 const skrivFil = (fil, text) => {
   const ful = path.join(ROT, fil), finns = fs.existsSync(ful) ? fs.readFileSync(ful, 'utf8') : null;
@@ -171,6 +174,12 @@ for (const [dk, serie, id, kalla] of TEXTER) {
     const rest = JSON.stringify(b).replace(/\\\\\(.*?\\\\\)|\\\\\[.*?\\\\\]/g, '');
     if (UNI.test(rest)) fel.push(`${n}, ”${a.titel}”: formeltecken utanför \\ce: ${JSON.stringify(b).slice(0, 120)}`);
   }
+  // raka citattecken i det eleven läser (varning, inte fel)
+  for (const [n, avs] of Object.entries(bocker)) for (const a of avs) for (const b of a.block) {
+    if (b.kommentar) continue;
+    const j = JSON.stringify(b);
+    if (j.includes('\\"')) { raka++; console.warn(`VARNING ${kalla}, ${n}, ”${a.titel}”: raka citattecken – skriv ”…”: ${j.slice(0, 120)}`); }
+  }
   if (fel.length) { felTotalt += fel.length; console.error(`FEL ${kalla}:\n  ` + fel.join('\n  ')); continue; }
   for (const [kod, n] of O.NIVAER) {
     const huvud = [`/* ${kod === 'STANDARD' ? '📘' : kod === 'ENKEL' ? '📗' : '📕'} ${kod} – ur ${kallfil},`,
@@ -180,6 +189,7 @@ for (const [dk, serie, id, kalla] of TEXTER) {
   }
 }
 alla.forEach(x => console.log('  ' + x));
+if (raka) console.warn(`VARNING: ${raka} block med raka citattecken (se ovan) – källtexterna ska ha svenska ”…”`);
 if (felTotalt) { console.error(`${felTotalt} fel – inget skrivet för texterna med fel`); process.exitCode = 1; }
 else if (KOLL) { console.log(skillnader ? `${skillnader} filer skiljer` : 'alla filer som bygget skulle skriva dem'); process.exitCode = skillnader ? 1 : 0; }
 else console.log(`${TEXTER.length} texter, ${skrivna} filer skrivna`);

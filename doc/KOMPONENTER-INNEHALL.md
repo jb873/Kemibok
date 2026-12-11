@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-10 (v1.9)
-**Version:** 1.9 (Kemi)
+**Senast uppdaterad:** 2026-12-11 (v1.10)
+**Version:** 1.10 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -75,6 +75,7 @@ känner igen *ämnet*).
 | DEL 1 — Scaffold: flikrad och nedåt | 🔗 DELAD |
 | DEL 2 — Brödtext-principer per nivå | 🔗 DELAD |
 | DEL 2.4 — Kemins fördjupningsnivå | 🎨 ÄMNESEGET |
+| DEL 2.5 — Citattecken i källtexterna | 🎨 ÄMNESEGET |
 | DEL 3 — Bildstöd: Enkel + Standard | 🔗 DELAD |
 | DEL 3.4 — Bildstöd: Fördjupning | 🎨 ÄMNESEGET |
 | DEL 4.1–4.4 — fordj-kort, brodtext-bild, karnpunkter, bildguide | 🔗 DELAD |
@@ -545,6 +546,26 @@ en bit, och **föreslår**: *här borde vi ta upp detta för de starka eleverna.
 De två ingångarna ger olika texter. En **beställd** fördjupning svarar på en fråga som redan
 ställts i klassrummet. En **föreslagen** måste själv motivera varför den finns — den ska
 kunna läsas av en stark elev som ingen skickat dit.
+
+---
+
+## DEL 2.5 — Citattecken i källtexterna
+**🎨 ÄMNESEGET**
+
+**Alla källtexter använder svenska citattecken ”…”, aldrig raka "…"** (v1.10, Joachim 2026-12-11). Samma tecken
+före och efter, som i svensk typografi. Det gäller allt eleven läser på alla nivåer: löptext, rubriker, punkter,
+rader, rutor och bildtexter.
+
+```
+Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.
+```
+
+Huvudets metadatarader och kommentarer i källfilen (`[BILD …]`) räknas inte. Kontrollen före leverans står i
+`LEVERANSGUIDE-KEMI-TILLAGG.md` §9.
+
+**Vad vaktar den:** `verktyg/bygg-bok.js` – en varning för varje block med raka citattecken i det eleven läser
+(också bildtexterna ur `verktyg/bok-figurtexter.js`) och en summa sist. Bygget skriver ändå; det är en varning,
+inte ett fel. Grinden har ingen egen kontroll (den kör Fysikbokens grind, och tecknet är en kemiregel).
 
 ---
 
@@ -1408,6 +1429,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.10 (2026-12-11):** DEL 2.5 – svenska citattecken ”…” i alla källtexter, aldrig raka "…" (Joachim
+  2026-12-11); `verktyg/bygg-bok.js` varnar för raka citattecken. Läs-sidornas källor rättade samma dag (164 tecken
+  i tolv källfiler och bildtexten till m1-c1). Kolatomens äldre avsnittssidor är inte ändrade.
 - **v1.9 (2026-12-10):** DEL 8.3 – en ordformel på egen rad är en formel på egen rad: centrerad, orden i `\text{}`
   och pilen `\rightarrow` (Joachim 2026-12-10). Gäller läs-sidorna från och med nu; Kolatomens äldre avsnittssidor är
   inte ändrade.
