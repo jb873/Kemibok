@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/materia-energi/Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/materia-energi/Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -25,7 +25,7 @@ Bok.niva('enkel', {
       id: 'fysikalisk', titel: 'Vid en fysikalisk förändring är ämnet detsamma',
       block: [
         { typ: 'rubrik', text: 'Vad är en fysikalisk förändring?' },
-        { typ: 'text', text: 'Ibland ändrar ett ämne form eller utseende, men det är fortfarande samma ämne. Det kallas en *fysikalisk förändring*. Atomerna i ämnet sitter ihop på samma sätt som förut. Det enda som ändras är hur partiklarna rör sig, eller hur nära varandra de är.' },
+        { typ: 'text', text: 'Ibland ändrar ett ämne form eller utseende, men det är fortfarande samma ämne. Det kallas en *fysikalisk förändring*. Ett ämne består av små partiklar. I vatten är varje partikel tre atomer som sitter ihop. Vid en fysikalisk förändring sitter atomerna i partiklarna ihop på samma sätt som förut. Det enda som ändras är hur partiklarna rör sig, eller hur nära varandra de är.' },
         { typ: 'rubrik', text: 'Vatten är vatten, vad det än gör' },
         { typ: 'text', text: 'När is smälter blir den flytande vatten. När vatten kokar blir det vattenånga. Is, vatten och ånga ser helt olika ut, men allt är samma ämne: vatten. Därför är både smältning och kokning fysikaliska förändringar.' },
         { typ: 'rubrik', text: 'Vart tar sockret vägen i teet?' },
@@ -33,7 +33,7 @@ Bok.niva('enkel', {
         // [BILD B1: sockret löses i vatten, numrerade steg]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-b1.svg', bredd: 440, hojd: 232, beskrivning: 'Tre rutor i numrerad ordning. 1: vita sexhörningar för socker ligger tätt ihop som en bit bland ljusblå cirklar för vatten. 2: några sexhörningar har lossnat. 3: alla sexhörningar ligger utspridda bland cirklarna.', bildtext: 'Sockret försvinner inte. Dess små partiklar sprids bara ut i vattnet. Räkna dem, så ser du att alla finns kvar.' },
         { typ: 'rubrik', text: 'Fler exempel' },
-        { typ: 'text', text: 'Riv sönder ett papper. Då får du flera små bitar, men allihop är fortfarande papper. Tänd en glödlampa. Då blir den tunna metalltråden inuti så varm att den lyser. Men tråden består av samma metall som förut. Både pappret och lampan har alltså genomgått en fysikalisk förändring.' },
+        { typ: 'text', text: 'Riv sönder ett papper. Då får du flera små bitar, men allihop är fortfarande papper. Slå på en spisplatta på högsta värmen. Efter en stund kan den bli så varm att den glöder röd. Men plattan är av samma material som förut. Både pappret och spisplattan har alltså genomgått en fysikalisk förändring.' },
         { typ: 'rubrik', text: 'Ofta går det att göra om' },
         { typ: 'text', text: 'Många fysikaliska förändringar går att göra om. Vattenånga som kyls ner blir vatten igen. Det ser du när det bildas droppar under locket på en kastrull. Om du låter en skål med saltvatten stå framme *avdunstar|avdunsta* vattnet. Det betyder att vattnet sakta blir vattenånga från ytan. Till slut är allt vatten borta, och i skålen ligger saltet kvar.' }
       ]
@@ -50,6 +50,8 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: vid en kemisk reaktion bildas nya ämnen, men atomerna är desamma.' },
         // [BILD B2: fysikalisk förändring och kemisk reaktion bredvid varandra, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-b2.svg', bredd: 440, hojd: 244, beskrivning: 'Två fält. Vänster: tre grupper av en syreatom och två väteatomer, först tätt ihop som vatten, sedan långt isär som vattenånga. Höger: två kolatomer och två par syreatomer blir två grupper med en kolatom mellan två syreatomer, koldioxid.', bildtext: 'Till vänster är det vatten både före och efter. Till höger har kol och syre blivit ett nytt ämne, koldioxid. Atomerna är desamma i båda fallen.' },
+        { typ: 'rubrik', text: 'Järn och svavel blir något nytt' },
+        { typ: 'text', text: 'Blanda järnpulver och svavelpulver. Håll en magnet ovanför, så hoppar järnet upp till magneten. Det är fortfarande järn och svavel. Värm sedan blandningen. Då reagerar järnet och svavlet, och det bildas ett nytt ämne: järnsulfid. Håll magneten ovanför igen. Nu händer ingenting. Det nya ämnet har nya egenskaper.' },
         { typ: 'rubrik', text: 'Kemiska reaktioner finns överallt' },
         { typ: 'text', text: 'En järnspik som ligger ute i fuktig luft rostar. Järnet reagerar med syre och vatten, och det bildas rost. När mjölk står framme för länge surnar den. Det beror på att bakterier gör om ett ämne i mjölken till mjölksyra, som smakar surt. Kemiska reaktioner sker också när en kaka jäser och gräddas i ugnen, och när maten bryts ner i din kropp.' },
         { typ: 'rubrik', text: 'Ett stekt ägg blir aldrig rått igen' },
@@ -67,7 +69,7 @@ Bok.niva('enkel', {
         // [BILD B3: fyra tecken på kemisk reaktion, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-b3.webp', bredd: 2172, hojd: 724, beskrivning: 'Fyra bilder i rad. En järnspik med rödbrun rost. Ett glas där vätskan bubblar kraftigt. Ett glas mjölk med vita klumpar. Vedträn som brinner med lågor.', bildtext: 'Fyra tecken på att ett nytt ämne har bildats: ny färg, bubblor av gas, klumpar i en vätska och värme och ljus.' },
         { typ: 'rubrik', text: 'Men ett tecken är inget bevis' },
-        { typ: 'text', text: 'Var försiktig, för tecknen kan lura dig. Vatten som kokar bubblar, men bubblorna är bara vattenånga. Det är fortfarande vatten, alltså inget nytt ämne. En glödlampa lyser och blir varm, men tråden är samma metall hela tiden. Och om du häller saft i vatten ändras färgen, men det beror bara på att färgen från saften sprids ut i vattnet.' },
+        { typ: 'text', text: 'Var försiktig, för tecknen kan lura dig. Vatten som kokar bubblar, men bubblorna är bara vattenånga. Det är fortfarande vatten, alltså inget nytt ämne. En spisplatta som glöder är varm och lyser, men den är av samma material hela tiden. Och om du häller saft i vatten ändras färgen, men det beror bara på att färgen från saften sprids ut i vattnet.' },
         { typ: 'text', text: 'Därför måste du alltid ställa en fråga: har det bildats ett nytt ämne? Om svaret är ja är det en kemisk reaktion. Om svaret är nej är det en fysikalisk förändring.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]

@@ -37,9 +37,9 @@ const DK = {
 };
 // [delkapitel, serie, text-id (ordern), källfil]
 const TEXTER = [
-  ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v1.md'],
-  ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v1.md'],
-  ['m1', 'c', 'reaktionsformler', 'Kap1-D1-C-Reaktionsformler-alla-nivaer-v1.md'],
+  ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
+  ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
+  ['m1', 'c', 'reaktionsformler', 'Kap1-D1-C-Reaktionsformler-alla-nivaer-v2.md'],
   ['m2', 'a', 'atomens-byggstenar', 'Kap1-D2-A-Atomens-byggstenar-alla-nivaer-v1.md'],
   ['m2', 'b', 'elektronskal', 'Kap1-D2-B-Elektronskal-alla-nivaer-v1.md'],
   ['m2', 'c', 'isotoper', 'Kap1-D2-C-Isotoper-alla-nivaer-v1.md'],

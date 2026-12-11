@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
  * (prefixet är delkapitlet: m1–m3 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. Fördjupningen har inga figurer. */
 'use strict';
@@ -11,9 +11,9 @@ module.exports = {
     "alt": "En vattendroppe till vänster. En liten del av den är förstorad i en stor cirkel till höger. I cirkeln ligger många grupper av en röd syreatom och två vita väteatomer tätt men oordnat."
   },
   'm1-a2': {
-    "standard": "I en ficklampa omvandlas kemisk energi i batteriet till elektrisk energi, som i lampan omvandlas till ljus och värme.",
-    "enkel": "Energin byter form två gånger: från kemisk energi i batteriet till elektrisk energi i ledningen, och sedan till ljus och värme i lampan.",
-    "alt": "En ficklampa i genomskärning i tre numrerade steg. 1: batteriet med kemisk energi. 2: en gul pil längs ledningen, elektrisk energi. 3: lampan sänder ut raka strålar av ljus och vågiga linjer av värme."
+    "standard": "I brasan omvandlas kemisk energi i veden och syret till värme och ljus, som sprids ut i rummet.",
+    "enkel": "Veden har kemisk energi. När den brinner blir energin värme och ljus.",
+    "alt": "Tre steg: ved och syre med kemisk energi, förbränning i en låga, och värme och ljus som sprids ut."
   },
   'm1-a3': {
     "standard": "Vid förbränningen sätts atomerna ihop på nya sätt. Det finns lika många atomer av varje slag före som efter, så massan är densamma.",

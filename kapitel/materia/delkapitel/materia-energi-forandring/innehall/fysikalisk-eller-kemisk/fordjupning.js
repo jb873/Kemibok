@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/materia-energi/Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/materia-energi/Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -26,9 +26,10 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Atomerna hålls ihop av bindningar' },
         { typ: 'text', text: 'Atomerna i ett ämne hålls ihop av starka krafter som kallas *kemiska bindningar|kemisk bindning*. Mellan ämnets partiklar finns också krafter, men de är mycket svagare. Det är skillnaden mellan de två sorternas krafter som skiljer fysikaliska förändringar från kemiska reaktioner.' },
-        { typ: 'text', text: 'Vid en fysikalisk förändring påverkas bara de svaga krafterna mellan partiklarna. När vatten kokar dras partiklarna isär, men inuti varje partikel sitter syreatomen och de två väteatomerna kvar som förut. Vid en kemisk reaktion bryts de starka bindningarna inuti partiklarna, och nya bindningar bildas. Det är det som gör att ett nytt ämne uppstår.' },
+        { typ: 'text', text: 'För ämnen som består av molekyler, alltså grupper av atomer som sitter ihop, gäller en tydlig regel. Vid en fysikalisk förändring påverkas bara de svaga krafterna mellan partiklarna. När vatten kokar dras partiklarna isär, men inuti varje partikel sitter syreatomen och de två väteatomerna kvar som förut. Vid en kemisk reaktion bryts de starka bindningarna inuti partiklarna, och nya bindningar bildas. Det är det som gör att ett nytt ämne uppstår.' },
+        { typ: 'text', text: 'Regeln gäller inte salter och metaller. De består inte av molekyler, utan av atomer eller laddade atomer som alla hålls ihop med starka bindningar. När salt eller järn smälter bryts en del av de starka bindningarna. Ändå är smältningen en fysikalisk förändring, eftersom det fortfarande är samma ämne och inget nytt ämne har bildats.' },
         { typ: 'rubrik', text: 'Ibland är gränsen svår att dra' },
-        { typ: 'text', text: 'När koksalt löses i vatten delas saltet upp i laddade delar som sprids ut i vattnet. Delarna har släppt från varandra, och vattnet drar i dem. Ändå kommer saltet tillbaka när vattnet avdunstar. Kemister räknar det oftast som en fysikalisk förändring, men exemplet visar att indelningen är en modell. Naturen har ingen skarp gräns, bara bindningar som är olika starka.' }
+        { typ: 'text', text: 'När koksalt löses i vatten delas saltet upp i laddade delar, atomer som har fått en elektrisk laddning, och de sprids ut i vattnet. Delarna har släppt från varandra, och vattnet drar i dem. Ändå kommer saltet tillbaka när vattnet avdunstar. Kemister räknar det oftast som en fysikalisk förändring, men exemplet visar att indelningen är en modell. Naturen har ingen skarp gräns, bara bindningar som är olika starka.' }
       ]
     },
     {
@@ -55,7 +56,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Vid en kemisk reaktion bryts de starka bindningarna inuti ämnets partiklar och nya bildas. Vid en fysikalisk förändring påverkas bara de svaga krafterna mellan partiklarna.',
+          'Vid en kemisk reaktion bryts starka bindningar och nya bildas, så att ett nytt ämne uppstår. För ämnen av molekyler påverkas bara de svaga krafterna mellan partiklarna vid en fysikalisk förändring. Salter och metaller är undantag.',
           'Gränsen är inte alltid skarp. När salt löses i vatten släpper saltets delar från varandra, men det räknas oftast som en fysikalisk förändring.',
           'Exoterma reaktioner avger energi. Endoterma reaktioner tar upp energi, till exempel fotosyntesen.',
           'Många kemiska reaktioner går att vända om man tillför energi, som när ett batteri laddas.'

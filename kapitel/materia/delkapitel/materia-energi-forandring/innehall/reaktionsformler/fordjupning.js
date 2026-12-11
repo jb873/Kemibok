@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/materia-energi/Kap1-D1-C-Reaktionsformler-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/materia-energi/Kap1-D1-C-Reaktionsformler-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -34,7 +34,7 @@ Bok.niva('fordjupning', {
       id: 'kolmonoxid', titel: 'Med för lite syrgas bildas kolmonoxid',
       block: [
         { typ: 'rubrik', text: 'Förbränningen beror på hur mycket syrgas som finns' },
-        { typ: 'text', text: 'Formeln kol + syrgas \\(\\rightarrow\\) koldioxid gäller när det finns gott om syrgas. Om det finns för lite, till exempel i en eldstad där spjället har stängts för tidigt eller i en grill som tagits in i ett tält, bildas i stället *kolmonoxid*. Kolmonoxid innehåller mindre syre än koldioxid:' },
+        { typ: 'text', text: 'Formeln för förbränning av kol, där det bildas koldioxid, gäller när det finns gott om syrgas. Om det finns för lite, till exempel i en eldstad där spjället har stängts för tidigt eller i en grill som tagits in i ett tält, bildas i stället *kolmonoxid*. Kolmonoxid innehåller mindre syre än koldioxid:' },
         { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{kolmonoxid}\\]' },
         { typ: 'rubrik', text: 'Kolmonoxid är giftig' },
         { typ: 'text', text: 'Kolmonoxid är en gas utan färg och lukt, så den märks inte. Den fastnar i blodet på de platser där syret annars skulle sitta, och den fastnar mycket hårdare än syre. Då kan blodet inte längre föra ut syre till kroppen. Den som har andats in kolmonoxid behandlas med ren syrgas, eftersom mycket syrgas får kolmonoxiden att släppa från blodet snabbare. Därför ska man aldrig grilla eller elda inomhus eller i ett tält, och därför finns det kolmonoxidvarnare.' }

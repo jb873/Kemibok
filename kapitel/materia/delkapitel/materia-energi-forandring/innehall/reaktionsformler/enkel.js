@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/materia-energi/Kap1-D1-C-Reaktionsformler-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/materia-energi/Kap1-D1-C-Reaktionsformler-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -35,7 +35,7 @@ Bok.niva('enkel', {
         // [BILD C1: så läses en reaktionsformel, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-c1.svg', bredd: 440, hojd: 148, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', bildtext: 'Läs formeln från vänster: kol och syrgas reagerar och bildar koldioxid.' },
         { typ: 'rubrik', text: 'Vad är syrgas?' },
-        { typ: 'text', text: '*Syrgas* är grundämnet syre när det är en gas. Det är den syrgas som finns i luften omkring oss, och som du andas in. När kol brinner kommer syrgasen från luften runt kolet.' }
+        { typ: 'text', text: '*Syrgas* är syre när det är en gas. Det är den syrgas som finns i luften omkring oss, och som du andas in. När kol brinner kommer syrgasen från luften runt kolet.' }
       ]
     },
     {
@@ -65,10 +65,14 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Kommer du ihåg materiaprincipen? Den säger att inga atomer försvinner och att inga nya atomer kommer till när ämnen reagerar. Därför måste en reaktionsformel stämma: samma sorters atomer ska finnas på båda sidor om pilen. Sorterna av atomer kallas *atomslag*.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: samma atomslag finns alltid både före och efter pilen.' },
         { typ: 'rubrik', text: 'Så kontrollerar du en formel' },
-        { typ: 'text', text: 'Ta formeln kol + syrgas \\(\\rightarrow\\) koldioxid. Till vänster finns kol, som består av kolatomer, och syrgas, som består av syreatomer. Till höger finns koldioxid. Den består av både kolatomer och syreatomer. Kol och syre finns alltså på båda sidor. Formeln stämmer.' },
+        { typ: 'text', text: 'Ta den här formeln:' },
+        { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
+        { typ: 'text', text: 'Till vänster finns kol, som består av kolatomer, och syrgas, som består av syreatomer. Till höger finns koldioxid. Den består av både kolatomer och syreatomer. Kol och syre finns alltså på båda sidor. Formeln stämmer.' },
         // [BILD C3: samma atomslag före och efter pilen, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-c3.svg', bredd: 440, hojd: 128, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol två svarta kolatomer, under syrgas två par röda syreatomer, under koldioxid två grupper med en svart kolatom mellan två röda syreatomer. Under båda sidorna står atomslag: kol, syre.', bildtext: 'Titta efter sorterna av atomer. Svarta kolatomer och röda syreatomer finns på båda sidor om pilen.' },
         { typ: 'text', text: 'Gör samma sak med fotosyntesen. Till vänster finns koldioxid, som har kol och syre, och vatten, som har väte och syre. Till höger finns druvsocker, som har kol, väte och syre, och syrgas, som har syre. På båda sidor finns kol, väte och syre. Den formeln stämmer också.' },
+        { typ: 'rubrik', text: 'Därför går det inte att göra guld' },
+        { typ: 'text', text: 'För länge sedan försökte *alkemister|alkemist* göra guld av koppar och silver. De blandade, värmde och provade i hundratals år. Det gick aldrig. Nu vet du varför. Vid en kemisk reaktion kommer inga nya atomslag till. Finns det inga guldatomer från början kan det aldrig bli guld.' },
         { typ: 'rubrik', text: 'Energi är inget ämne' },
         { typ: 'text', text: 'I vissa formler står ordet energi. Det visar att energi tas upp eller avges. I fotosyntesen står ljusenergin till vänster, eftersom växten tar upp energi från solen. I förbränningen står energin till höger, eftersom den avges som värme och ljus. Men energi är inte materia, och den består inte av atomer. När du kontrollerar en formel räknar du därför bara med ämnena, inte med energin.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
@@ -80,9 +84,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En reaktionsformel visar en kemisk reaktion på en rad. Till vänster står utgångsämnena och till höger produkterna. Plus betyder "och", och pilen betyder "reagerar och bildar".',
-          'När kol brinner: kol + syrgas \\(\\rightarrow\\) koldioxid + energi.',
+          'När kol brinner reagerar kol och syrgas och bildar koldioxid. Energi avges som värme och ljus.',
           'I fotosyntesen gör växterna druvsocker och syrgas. I cellandningen blir druvsocker och syrgas till koldioxid, vatten och energi. Kolatomerna går runt i kolets kretslopp.',
-          'Samma atomslag måste finnas på båda sidor om pilen. Energi kan stå i formeln, men den är inget ämne.'
+          'Samma atomslag måste finnas på båda sidor om pilen. Därför kunde alkemisterna aldrig göra guld. Energi kan stå i formeln, men den är inget ämne.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]
