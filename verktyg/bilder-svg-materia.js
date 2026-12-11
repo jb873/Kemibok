@@ -3,7 +3,8 @@
 // "Reaktionsformler i ord" (arbetsordern Kap1-D1-B-C, 2026-12-08). Kör: node verktyg/bilder-svg-materia.js
 //
 //   m1-a1  Vattendroppen förstorad (struktur)                    Standard + Enkel, avsnittet materia
-//   m1-a2  Ficklampans energiomvandling (förlopp, steg 1–3)       Standard + Enkel, avsnittet energi
+//   m1-a2  Brasans energiomvandling (förlopp, steg 1–3)           Standard + Enkel, avsnittet energi
+//          (ny i version 2, arbetsordern Kap1-D1-v2 2026-12-11; ersätter ficklampan, som finns i git-historiken)
 //   m1-a3  Atomerna före och efter förbränningen (förlopp, 1–2)   Standard + Enkel, avsnittet bevaras
 //   m1-b1  Sockret löses i vatten (förlopp, steg 1–3)              Standard + Enkel, avsnittet fysikalisk
 //   m1-b2  Fysikalisk förändring och kemisk reaktion (struktur)   Standard + Enkel, avsnittet kemisk
@@ -51,10 +52,10 @@ const vagig = (x1, y1, x2, y2, tag, a = 3.5, L = 12) => {
   for (let i = 0; i <= n; i++) { const s = len * i / n, o = a * Math.sin(2 * Math.PI * s / L); d += `${i ? 'L' : 'M'}${r2(x1 + ux * s + nx * o)} ${r2(y1 + uy * s + ny * o)}`; }
   return gulLinje(d, tag);
 };
-// bred gul pil (energi längs ledningen)
-const gulPil = (x1, y, x2, b, tag) => {
-  const hl = b * 1.4, bx = x2 - hl;   // skaftet b tjockt, spetsen 2b hög
-  const P = [[x1, y - b / 2], [bx, y - b / 2], [bx, y - b], [x2, y], [bx, y + b], [bx, y + b / 2], [x1, y + b / 2]];
+// bred gul pil från (x1,y1) till (x2,y2) (energi som lämnar, A2): skaftet b tjockt, spetsen 2b hög; ritad längs x och vriden
+const gulPil = (x1, y1, x2, y2, b, tag) => {
+  const L = Math.hypot(x2 - x1, y2 - y1), c = (x2 - x1) / L, sn = (y2 - y1) / L, bx = L - b * 1.4;
+  const P = [[0, -b / 2], [bx, -b / 2], [bx, -b], [L, 0], [bx, b], [bx, b / 2], [0, b / 2]].map(([u, v]) => [x1 + u * c - v * sn, y1 + u * sn + v * c]);
   return `  <polygon points="${P.map(p => r2(p[0]) + ',' + r2(p[1])).join(' ')}" fill="${GUL}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round" ${tag}/>\n`;
 };
 const atom = (x, y, r, typ, tag) => cirkel(x, y, r, { O: SYRE, H: VATE, C: KOL, aska: GRA }[typ], INK, typ === 'aska' ? 1 : 1.2, `data-atom="${typ}" ${tag}`);
@@ -110,30 +111,43 @@ const A1 = (() => {
   return { grupper, c2, R };
 })();
 
-// ---------- A2. Ficklampans energiomvandling (förlopp, steg 1–3, vänster till höger) ----------
+// ---------- A2. Brasans energiomvandling (förlopp, steg 1–3, vänster till höger) ----------
+// Arbetsordern Kap1-D1-v2 (2026-12-11), med materiachattens granskning samma dag (Joachim). 1: en vedbit (konturen i
+// vedens färg, som i A3) och till höger om den tre par syreatomer kant i kant, ritade som syret i A3 (samma text visar syre
+// på samma sätt; pinnen visar en bindning, som kommer först i delkapitel 5). Under båda, centrerat: kemisk energi.
+// 2: en enkel låga (lysande föremål: #e8c547 med kontur, KOMPONENTER 9.4). 3: fyra breda gula pilar ut från lågan,
+// under: sprids ut i rummet. Energin har bara färgen #e8c547; inga ikoner. Samma mått som ficklampan (440 × 206), så att
+// läs-sidorna inte ändras när figuren byts.
 {
-  const HH = 206, cy = 132;
+  const HH = 206, rO = 8.5;
+  const LX = 216, LY = 110;   // lågans mitt
   let ut = '';
-  // ficklampan i genomskärning: röret och huvudet
-  ut += `  <rect x="20" y="100" width="286" height="64" rx="10" fill="none" stroke="${INK}" stroke-width="2" data-del="ror"/>\n`;
-  ut += `  <polygon points="306,100 346,80 346,184 306,164" fill="none" stroke="${INK}" stroke-width="2" stroke-linejoin="round" data-del="huvud"/>\n`;
-  // 1 batteriet
-  ut += `  <g data-steg="1" data-del="batteri">\n  <rect x="36" y="112" width="130" height="40" rx="4" fill="${GRA}" stroke="${INK}" stroke-width="1.5"/>\n  <rect x="166" y="124" width="8" height="16" fill="${GRA}" stroke="${INK}" stroke-width="1.2"/>\n  </g>\n`;
-  // 2 ledningen och den gula pilen längs den, och en tunn återledning från batteriets andra ände längs rörets botten
-  // till lampans sockel, så att kretsen syns sluten (Joachim 2026-12-07)
-  ut += `  <g data-steg="2" data-del="ledning">\n` + linje(174, cy, 306, cy, INK, 2.5) + gulPil(186, 118, 294, 9, '') +
-    `  <path d="M36 140H28V158H312V142" fill="none" stroke="${INK}" stroke-width="1.5" stroke-linejoin="round" data-del="aterledning"/>\n` + '  </g>\n';
-  // 3 lampan: sockel, glödande glas, raka strålar (ljus) åt höger och vågiga linjer (värme) uppåt
-  ut += `  <g data-steg="3" data-del="lampa">\n  <rect x="306" y="122" width="12" height="20" fill="${GRA}" stroke="${INK}" stroke-width="1.2"/>\n` + cirkel(330, cy, 12, GUL, INK, 1.5) + '  </g>\n';
-  [-24, -8, 8, 24].forEach(a => { ut += rak(330 + 26 * Math.cos(rad(a)), cy + 26 * Math.sin(rad(a)), 330 + 94 * Math.cos(rad(a)), cy + 94 * Math.sin(rad(a)), 'data-energi="ljus" data-steg="3"'); });
-  [318, 334, 350].forEach(x => { ut += vagig(x, 72, x, 32, 'data-energi="varme" data-steg="3"'); });
-  ut += txt(412, 192, 'ljus', 'font-size="14"');
-  ut += txt(304, 58, 'värme', 'font-size="14" text-anchor="end"');
-  // stegetiketterna
-  ut += steg(20, 88, 1, 'Batteriet: kemisk energi');
-  ut += steg(240, 192, 2, 'Ledningen: elektrisk energi', 'middle');
-  ut += steg(430, 20, 3, 'Lampan: ljus och värme', 'end');
-  S.skriv(FIL(2), W, HH, 'En ficklampa i genomskärning i tre numrerade steg. 1: batteriet med kemisk energi. 2: en gul pil längs ledningen, elektrisk energi. 3: lampan sänder ut raka strålar av ljus och vågiga linjer av värme.', ut);
+  // 1 veden (liggande klabb: gaveln till vänster med årsringar) och syret till höger om den: par som i A3 (O ±8, r 8,5)
+  ut += `  <g data-steg="1" data-del="ved">\n` +
+    `  <path d="M20 96H78A6 16 0 0 1 78 128H20" fill="none" stroke="${VED}" stroke-width="2.5" stroke-linejoin="round"/>\n` +
+    `  <ellipse cx="20" cy="112" rx="6" ry="16" fill="none" stroke="${VED}" stroke-width="2.5"/>\n` +
+    `  <ellipse cx="20" cy="112" rx="2.5" ry="7" fill="none" stroke="${VED}" stroke-width="1.5"/>\n` + '  </g>\n';
+  const SYRE = [[114, 74, 20], [126, 110, -15], [110, 146, 10]];
+  SYRE.forEach(([x, y, v], i) => { ut += `  <g data-steg="1" data-grupp="syre-${i + 1}">\n` +
+    [1, -1].map(k => atom(x + k * 8 * Math.cos(rad(v)), y + k * 8 * Math.sin(rad(v)), rO, 'O', '')).join('') + '  </g>\n'; });
+  ut += pil(150, LY, 178, LY, INK, 2.5, 'data-del="pil"');
+  // 2 lågan: en huvudtunga och en mindre tunga på varje sida, så att den inte läses som en droppe
+  const LAGA = [[0, 164], 'C', [-26, 164], [-36, 146], [-32, 124], 'C', [-30, 112], [-26, 104], [-30, 90], 'C', [-20, 98], [-14, 106], [-12, 114],
+    'C', [-14, 96], [-8, 78], [2, 54], 'C', [8, 74], [18, 88], [16, 108], 'C', [22, 100], [26, 92], [26, 80], 'C', [36, 98], [36, 120], [32, 136],
+    'C', [28, 154], [18, 164], [0, 164]];
+  const lagaD = 'M' + LAGA.map(p => typeof p === 'string' ? p : `${LX + p[0]} ${p[1]}`).join(' ').replace(/ C /g, 'C') + 'Z';
+  ut += `  <g data-steg="2" data-del="laga">\n  <path d="${lagaD}" fill="${GUL}" stroke="${INK}" stroke-width="1.5" stroke-linejoin="round"/>\n  </g>\n`;
+  // 3 värme och ljus: pilarna börjar strax utanför lågan (en ellips runt den) och går ut åt höger
+  ut += `  <g data-steg="3" data-del="pilar">\n` + [-22, -7, 7, 22].map(g => { const x1 = LX + 37 * Math.cos(rad(g)), y1 = LY + 54 * Math.sin(rad(g));
+    return gulPil(x1, y1, x1 + 130 * Math.cos(rad(g)), y1 + 130 * Math.sin(rad(g)), 8, 'data-energi="varme-och-ljus"'); }).join('') + '  </g>\n';
+  // etiketterna: stegen överst, förklaringarna under
+  const MITT1 = (14 + 126 + 8 + rO) / 2;   // veden och syret tillsammans: gaveln x 14 till det högra syrets kant
+  ut += steg(MITT1, 20, 1, 'Ved och syre', 'middle');
+  ut += steg(LX, 20, 2, 'Förbränning', 'middle');
+  ut += steg(340, 20, 3, 'Värme och ljus', 'middle');
+  ut += txt(MITT1, 196, 'kemisk energi', 'font-size="15" data-under="1"');
+  ut += txt(340, 196, 'sprids ut i rummet', 'font-size="15" data-under="3"');
+  S.skriv(FIL(2), W, HH, 'Tre steg: ved och syre med kemisk energi, förbränning i en låga, och värme och ljus som sprids ut.', ut);
 }
 
 // ---------- A3. Atomerna före och efter förbränningen (förlopp, steg 1–2) ----------
@@ -681,18 +695,29 @@ for (const [namn, fil] of ALLA) {
   const psi = k => Math.hypot(...['cos', 'sin'].map(f => par.reduce((s, t) => s + Math[f](k * t), 0) / par.length));
   kolla('A1 inget mönster', psi(6) < 0.5 && psi(4) < 0.5, `ψ6 = ${r2(psi(6))}, ψ4 = ${r2(psi(4))} över ${par.length} grannpar (gitter: 1); avstånd till närmaste grupp ${r2(nn[0])}–${r2(nn[nn.length - 1])}`);
 }
-// A2: stegen 1–3 i ordning från vänster till höger (föremålen och etiketterna)
+// A2: stegen 1–3 i ordning från vänster till höger, etiketterna, tre syremolekyler och gult bara för lågan och energin
 {
   const s = S.las(FIL(2));
-  const xMitt = nr => { const m = s.match(new RegExp(`<g data-steg="${nr}"[^>]*>([\\s\\S]*?)<\\/g>`))[1]; const xs = [];
-    for (const el of m.match(/<(rect|line|circle|polygon)[^>]*>/g)) { if (/^<rect/.test(el)) { xs.push(+attr(el, 'x'), +attr(el, 'x') + +attr(el, 'width')); } else if (/^<line/.test(el)) { xs.push(+attr(el, 'x1'), +attr(el, 'x2')); } else if (/^<circle/.test(el)) { xs.push(+attr(el, 'cx')); } else { attr(el, 'points').split(' ').forEach(p => xs.push(+p.split(',')[0])); } }
+  const xMitt = nr => { const xs = [];
+    for (const m of s.matchAll(new RegExp(`<g [^>]*data-steg="${nr}"[^>]*>([\\s\\S]*?)<\\/g>`, 'g'))) for (const el of m[1].match(/<(circle|ellipse|line|polygon|path)[^>]*>/g)) {
+      if (/^<(circle|ellipse)/.test(el)) xs.push(+attr(el, 'cx')); else if (/^<line/.test(el)) xs.push(+attr(el, 'x1'), +attr(el, 'x2'));
+      else if (/^<polygon/.test(el)) attr(el, 'points').split(' ').forEach(p => xs.push(+p.split(',')[0]));
+      else for (const p of attr(el, 'd').matchAll(/[MLC ]\s*([\d.]+)[ ,]([\d.]+)/g)) xs.push(+p[1]); }
     return (Math.min(...xs) + Math.max(...xs)) / 2; };
   const fx = [1, 2, 3].map(xMitt);
-  const et = [...s.matchAll(/<text x="([\d.]+)"[^>]*text-anchor="(\w+)"[^>]*data-steg-etikett="(\d)"[^>]*><tspan[^>]*>(\d)<\/tspan> ([^<]+)</g)].map(m => ({ nr: +m[3], x: +m[1], a: m[2], t: `${m[4]} ${m[5]}` }));
-  kolla('A2 föremålen 1 → 3 vänster till höger', fx[0] < fx[1] && fx[1] < fx[2], `mitt i x: batteriet ${r2(fx[0])}, ledningen ${r2(fx[1])}, lampan ${r2(fx[2])}`);
-  kolla('A2 etiketterna', et.length === 3 && et.map(e => e.nr).join() === '1,2,3', et.map(e => `"${e.t}"`).join(' · '));
-  kolla('A2 ljus och värme skiljer i form', (s.match(/data-energi="ljus"/g) || []).length === 8 && (s.match(/data-energi="varme"/g) || []).length === 6,
-    `${(s.match(/data-energi="ljus"/g) || []).length / 2} raka strålar, ${(s.match(/data-energi="varme"/g) || []).length / 2} vågiga linjer`);
+  const et = [...s.matchAll(/data-steg-etikett="(\d)"[^>]*><tspan[^>]*>(\d)<\/tspan> ([^<]+)</g)].map(m => `${m[2]} ${m[3]}`);
+  const under = [...s.matchAll(/data-under="(\d)"[^>]*>([^<]+)</g)].map(m => `${m[1]}: ${m[2]}`);
+  kolla('A2 föremålen 1 → 3 vänster till höger', fx[0] < fx[1] && fx[1] < fx[2], `mitt i x: ved och syre ${r2(fx[0])}, lågan ${r2(fx[1])}, pilarna ${r2(fx[2])}`);
+  kolla('A2 etiketterna', et.join(' · ') === '1 Ved och syre · 2 Förbränning · 3 Värme och ljus' && under.join(' · ') === '1: kemisk energi · 3: sprids ut i rummet', [...et, ...under].map(e => `"${e}"`).join(' · '));
+  const par = [...s.matchAll(/<g data-steg="1" data-grupp="(syre-\d)">([\s\S]*?)<\/g>/g)].map(m => { const c = [...m[2].matchAll(/<circle[^>]*data-atom="O"[^>]*>/g)].map(e => e[0]);
+    return { g: m[1], O: c.length, d: c.length === 2 ? Math.hypot(attr(c[0], 'cx') - attr(c[1], 'cx'), attr(c[0], 'cy') - attr(c[1], 'cy')) : 0, r: c.map(e => +attr(e, 'r')) }; });
+  kolla('A2 tre par syreatomer kant i kant som i A3', par.length === 3 && par.every(p => p.O === 2 && Math.abs(p.d - 16) < 0.05 && p.r.every(r => r === 8.5)) && (s.match(/data-atom=/g) || []).length === 6 && !/pinne|data-molekyl/.test(s),
+    par.map(p => `${p.g}: ${p.O} O, avstånd ${r2(p.d)}`).join(' · ') + ' · inga pinnar');
+  const xs1 = [...s.matchAll(/<g [^>]*data-steg="1"[^>]*>([\s\S]*?)<\/g>/g)].flatMap(m => [...m[1].matchAll(/<(circle|ellipse)[^>]*>/g)].flatMap(e => { const cx = +attr(e[0], 'cx'), r = +(attr(e[0], 'r') || attr(e[0], 'rx')); return [cx - r, cx + r]; }));
+  const mitt1 = (Math.min(...xs1) + Math.max(...xs1)) / 2, xu = +(s.match(/<text x="([\d.]+)"[^>]*data-under="1"/) || [])[1];
+  kolla('A2 kemisk energi under både veden och syret', Math.abs(xu - mitt1) < 1, `etiketten x ${xu}, veden och syret ${r2(Math.min(...xs1))}–${r2(Math.max(...xs1))} (mitt ${r2(mitt1)})`);
+  const gula = [...s.matchAll(/<[^>]*#e8c547[^>]*>/gi)].map(m => m[0]), lagaGul = /data-del="laga">\n\s*<path[^>]*#e8c547/i.test(s);
+  kolla('A2 gult bara för lågan och energin', gula.length === 5 && lagaGul && gula.filter(e => /data-energi="varme-och-ljus"/.test(e)).length === 4, `${gula.length} gula element: lågan och ${gula.filter(e => /data-energi/.test(e)).length} pilar`);
 }
 // A3: lika många atomer av varje slag och lika många askkorn i båda rutorna, och räkneraden stämmer med det ritade
 {
@@ -831,7 +856,7 @@ for (const [namn, fil] of ALLA) {
 // Sökvägen kapitel/materia/delkapitel/grundamnen-molekyler/ enligt ordern. Molekylerna ritas med atommodeller.js
 // (molekyl, molekylAtomer, atomKula) som pinn-kul-modeller: en grå pinne per bunden atom, också vid dubbel- och
 // trippelbindning (texten C: "en pinne mellan kulorna"; bindningarnas antal hör till strukturformeln, C2). Kalott bara i C1.
-// Strömkretsen (B1, B2) med batteriet och lampan som i m1-a2 (grått batteri, lampa i #e8c547 med raka gula strålar).
+// Strömkretsen (B1, B2) med batteriet och lampan som i den tidigare m1-a2, ficklampan (git-historiken) (grått batteri, lampa i #e8c547 med raka gula strålar).
 // Provets färger: koppar #C88033 (KOMPONENTER 9.1), svavel #d4c04a (Salter), kisel grått #8A8A8A, grafit som kol #3a3a3a.
 const UT3 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'grundamnen-molekyler', 'img');
 const S3 = skrivare(UT3), F3 = id => `m3-${id}.svg`;
