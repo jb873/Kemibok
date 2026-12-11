@@ -58,11 +58,11 @@ I metanets strukturformel står kolatomen i mitten. Från den går ett streck ti
 ## Namnet på en förening visar hur många atomer den har (numrerad, id: namn)
 
 ### Räkneord talar om antalet
-Många namn på kemiska föreningar innehåller *räkneord* från grekiskan. "Mono" betyder ett, "di" betyder två, "tri" betyder tre, "tetra" betyder fyra och "penta" betyder fem. Räkneordet står framför den del av namnet som det gäller.
+Många namn på kemiska föreningar innehåller *räkneord* från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. Räkneordet står framför den del av namnet som det gäller.
 
-I kolmonoxid, CO, visar "mono" att molekylen innehåller en syreatom. I koldioxid, CO₂, visar "di" att molekylen innehåller två syreatomer. Räkneordet "mono" brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara "kol".
+I kolmonoxid, CO, visar ”mono” att molekylen innehåller en syreatom. I koldioxid, CO₂, visar ”di” att molekylen innehåller två syreatomer. Räkneordet ”mono” brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara ”kol”.
 
-I svaveltrioxid, SO₃, visar "tri" att det finns tre syreatomer. I koltetraklorid, CCl₄, står "tetra" framför "klorid" och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.
+I svaveltrioxid, SO₃, visar ”tri” att det finns tre syreatomer. I koltetraklorid, CCl₄, står ”tetra” framför ”klorid” och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.
 
 [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
 
@@ -106,7 +106,7 @@ I en *kalottmodell* sitter kulorna så tätt att de går in i varandra. Då ser 
 [BILD C1: vattenmolekylen som pinn-kul-modell och kalottmodell]
 
 ### Två modeller för olika saker
-Båda modellerna är förenklingar. Ingen av dem är "rätt". Man väljer den modell som visar det man vill visa: pinn-kul-modellen för att se bindningarna, kalottmodellen för att se formen.
+Båda modellerna är förenklingar. Ingen av dem är ”rätt”. Man väljer den modell som visar det man vill visa: pinn-kul-modellen för att se bindningarna, kalottmodellen för att se formen.
 
 ## Formler beskriver molekyler med bokstäver och siffror (numrerad, id: formler)
 
@@ -129,7 +129,7 @@ Nu kommer det viktigaste i hela texten: summaformeln visar hur många atomer det
 ## Namnet på en förening visar hur många atomer den har (numrerad, id: namn)
 
 ### Räkneord från grekiskan
-Många namn på kemiska föreningar innehåller små räkneord från grekiskan. "Mono" betyder ett, "di" betyder två, "tri" betyder tre, "tetra" betyder fyra och "penta" betyder fem. De kallas *räkneord*.
+Många namn på kemiska föreningar innehåller små räkneord från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. De kallas *räkneord*.
 
 ### Så läser du namnet
 Räkneordet står precis framför det atomslag som det räknar. Kolmonoxid, CO, har en syreatom. Koldioxid, CO₂, har två syreatomer. Svaveltrioxid, SO₃, har tre syreatomer. Koltetraklorid, CCl₄, har fyra kloratomer. Räkneordet säger alltså samma sak som den lilla siffran i formeln.
@@ -137,7 +137,7 @@ Räkneordet står precis framför det atomslag som det räknar. Kolmonoxid, CO, 
 [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
 
 ### Ingen etta först
-Framför det första atomslaget brukar man inte skriva "mono". Det heter koldioxid, inte monokoldioxid, fast det bara finns en kolatom.
+Framför det första atomslaget brukar man inte skriva ”mono”. Det heter koldioxid, inte monokoldioxid, fast det bara finns en kolatom.
 
 ### Några föreningar har egna namn
 Vissa vanliga föreningar har namn som inte följer reglerna: vatten, H₂O, metan, CH₄, och ammoniak, NH₃. Där får du läsa antalet i formeln i stället.

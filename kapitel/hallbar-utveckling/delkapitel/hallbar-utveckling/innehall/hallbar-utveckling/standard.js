@@ -25,7 +25,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Dagens behov får inte ta framtidens möjligheter' },
         { typ: 'text', text: '*Hållbar utveckling* är en utveckling som tillgodoser dagens behov utan att äventyra framtida generationers möjligheter att tillgodose sina behov. Det innebär att människor ska kunna leva ett bra liv i dag samtidigt som de som kommer efter oss får möjlighet att göra detsamma.' },
-        { typ: 'text', text: 'Definitionen kommer från FN-rapporten "Vår gemensamma framtid" från 1987. Den brukar kallas Brundtlandrapporten efter Gro Harlem Brundtland, som ledde arbetet och var Norges statsminister när rapporten kom ut.' },
+        { typ: 'text', text: 'Definitionen kommer från FN-rapporten ”Vår gemensamma framtid” från 1987. Den brukar kallas Brundtlandrapporten efter Gro Harlem Brundtland, som ledde arbetet och var Norges statsminister när rapporten kom ut.' },
         { typ: 'rubrik', text: 'Det vi använder i dag påverkar vad som finns kvar' },
         { typ: 'text', text: 'En brunn kan ge en familj vatten till matlagning och tvätt. Om många hushåll använder samma grundvatten och pumpar upp vatten snabbare än det fylls på, kan tillgången minska. Det kan räcka gott under en tid, men på längre sikt kan både familjerna som bor där i dag och deras barnbarn få svårare att få tag på vatten. Hur mycket vatten som används i dag påverkar alltså vilka möjligheter som finns kvar i framtiden.' },
         // [BILD A1: grundvattnet räcker eller tar slut, struktur]

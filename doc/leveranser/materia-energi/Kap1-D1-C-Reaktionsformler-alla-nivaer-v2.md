@@ -89,7 +89,7 @@ Energi kan skrivas in i formeln för att visa att den tas upp eller avges. I fot
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
-- En reaktionsformel visar en kemisk reaktion på en rad. Utgångsämnena står till vänster om pilen och produkterna till höger. Plus betyder "och", och pilen betyder "reagerar och bildar".
+- En reaktionsformel visar en kemisk reaktion på en rad. Utgångsämnena står till vänster om pilen och produkterna till höger. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.
 - Vid förbränning reagerar kol och syrgas och bildar koldioxid, och energi avges.
 - Vid fotosyntesen bildas druvsocker och syrgas av koldioxid och vatten med hjälp av ljusenergi. Vid cellandningen bildas koldioxid och vatten av druvsocker och syrgas, och energi frigörs. Tillsammans är de en del av kolets kretslopp.
 - Samma atomslag måste finnas på båda sidor om pilen, eftersom inga atomer försvinner. Därför kunde alkemisterna aldrig göra guld. Energi kan skrivas med, men den är inget ämne.
@@ -118,12 +118,12 @@ En *reaktionsformel* visar vad som händer vid en kemisk reaktion. Den talar om 
 ### Vänster sida, pil, höger sida
 En reaktionsformel har tre delar. Till vänster står de ämnen som reagerar. De kallas *utgångsämnen|utgångsämne*, eftersom det är där reaktionen utgår ifrån. I mitten står en pil. Till höger står de nya ämnen som bildas. De kallas *produkter|produkt*.
 
-### Plus betyder "och", pilen betyder "reagerar och bildar"
-Mellan ämnena står plustecken. Ett plustecken i en reaktionsformel betyder "och". Pilen betyder "reagerar och bildar". Så här skrivs det som händer när kol brinner:
+### Plus betyder ”och”, pilen betyder ”reagerar och bildar”
+Mellan ämnena står plustecken. Ett plustecken i en reaktionsformel betyder ”och”. Pilen betyder ”reagerar och bildar”. Så här skrivs det som händer när kol brinner:
 
 kol + syrgas → koldioxid
 
-Läs formeln högt: "kol och syrgas reagerar och bildar koldioxid". Kol och syrgas är utgångsämnena. Koldioxid är produkten.
+Läs formeln högt: ”kol och syrgas reagerar och bildar koldioxid”. Kol och syrgas är utgångsämnena. Koldioxid är produkten.
 
 [BILD C1: så läses en reaktionsformel, struktur]
 
@@ -182,7 +182,7 @@ I vissa formler står ordet energi. Det visar att energi tas upp eller avges. I 
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
-- En reaktionsformel visar en kemisk reaktion på en rad. Till vänster står utgångsämnena och till höger produkterna. Plus betyder "och", och pilen betyder "reagerar och bildar".
+- En reaktionsformel visar en kemisk reaktion på en rad. Till vänster står utgångsämnena och till höger produkterna. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.
 - När kol brinner reagerar kol och syrgas och bildar koldioxid. Energi avges som värme och ljus.
 - I fotosyntesen gör växterna druvsocker och syrgas. I cellandningen blir druvsocker och syrgas till koldioxid, vatten och energi. Kolatomerna går runt i kolets kretslopp.
 - Samma atomslag måste finnas på båda sidor om pilen. Därför kunde alkemisterna aldrig göra guld. Energi kan stå i formeln, men den är inget ämne.

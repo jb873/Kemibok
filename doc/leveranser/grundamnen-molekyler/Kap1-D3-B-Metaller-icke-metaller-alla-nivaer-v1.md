@@ -185,7 +185,7 @@ Tenn är en metall. Men under ungefär 13 grader kan tenn långsamt förvandlas 
 Väte är en gas och en icke-metall. Men forskare tror att väte under mycket högt tryck, som långt inne i planeten Jupiter, blir flytande och leder ström som en metall. Försök att göra samma sak i laboratorium har gett resultat som tyder på det, men forskarna är ännu inte överens.
 
 ### Därför sorterar böcker olika
-Exemplen visar att "metall" egentligen betyder "beter sig som en metall under vanliga förhållanden". Grundämnen nära gränsen, som kisel, arsenik och antimon, har egenskaper från båda sidor. Därför sorterar läroböcker dem olika. Det är inte en av böckerna som har fel, utan gränsen som är en överenskommelse.
+Exemplen visar att ”metall” egentligen betyder ”beter sig som en metall under vanliga förhållanden”. Grundämnen nära gränsen, som kisel, arsenik och antimon, har egenskaper från båda sidor. Därför sorterar läroböcker dem olika. Det är inte en av böckerna som har fel, utan gränsen som är en överenskommelse.
 
 ## Kisel är en halvledare som går att styra (numrerad, id: kisel)
 

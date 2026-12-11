@@ -32,7 +32,7 @@ Det här lär du dig:
 ### Dagens behov får inte ta framtidens möjligheter
 *Hållbar utveckling* är en utveckling som tillgodoser dagens behov utan att äventyra framtida generationers möjligheter att tillgodose sina behov. Det innebär att människor ska kunna leva ett bra liv i dag samtidigt som de som kommer efter oss får möjlighet att göra detsamma.
 
-Definitionen kommer från FN-rapporten "Vår gemensamma framtid" från 1987. Den brukar kallas Brundtlandrapporten efter Gro Harlem Brundtland, som ledde arbetet och var Norges statsminister när rapporten kom ut.
+Definitionen kommer från FN-rapporten ”Vår gemensamma framtid” från 1987. Den brukar kallas Brundtlandrapporten efter Gro Harlem Brundtland, som ledde arbetet och var Norges statsminister när rapporten kom ut.
 
 ### Det vi använder i dag påverkar vad som finns kvar
 En brunn kan ge en familj vatten till matlagning och tvätt. Om många hushåll använder samma grundvatten och pumpar upp vatten snabbare än det fylls på, kan tillgången minska. Det kan räcka gott under en tid, men på längre sikt kan både familjerna som bor där i dag och deras barnbarn få svårare att få tag på vatten. Hur mycket vatten som används i dag påverkar alltså vilka möjligheter som finns kvar i framtiden.
@@ -97,7 +97,7 @@ Det här lär du dig:
 *Hållbar utveckling* betyder att vi ska kunna leva bra i dag, utan att förstöra för dem som kommer efter oss. Våra barn och barnbarn ska också kunna leva bra. Det vi gör i dag får alltså inte ta bort deras möjligheter i framtiden.
 
 ### Var kommer ordet ifrån?
-Uttrycket blev känt genom en rapport från FN år 1987. Rapporten heter "Vår gemensamma framtid", men den kallas ofta Brundtlandrapporten. Det är efter Gro Harlem Brundtland, som ledde arbetet. Hon var då statsminister i Norge.
+Uttrycket blev känt genom en rapport från FN år 1987. Rapporten heter ”Vår gemensamma framtid”, men den kallas ofta Brundtlandrapporten. Det är efter Gro Harlem Brundtland, som ledde arbetet. Hon var då statsminister i Norge.
 
 ### Exemplet med brunnen
 Tänk dig en brunn som ger vatten till många familjer. Vattnet kommer från grundvattnet i marken, och regn fyller långsamt på det. Om familjerna tar upp mer vatten än regnet fyller på, sjunker grundvattnet. Det märks inte direkt, och i början räcker vattnet. Men efter många år kan brunnen bli tom. Då drabbas både familjerna och deras barnbarn. Hur mycket vi använder i dag avgör alltså hur mycket som finns kvar sedan.

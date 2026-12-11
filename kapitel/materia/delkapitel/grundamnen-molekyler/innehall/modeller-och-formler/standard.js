@@ -50,9 +50,9 @@ Bok.niva('standard', {
       id: 'namn', titel: 'Namnet på en förening visar hur många atomer den har',
       block: [
         { typ: 'rubrik', text: 'Räkneord talar om antalet' },
-        { typ: 'text', text: 'Många namn på kemiska föreningar innehåller *räkneord* från grekiskan. "Mono" betyder ett, "di" betyder två, "tri" betyder tre, "tetra" betyder fyra och "penta" betyder fem. Räkneordet står framför den del av namnet som det gäller.' },
-        { typ: 'text', text: 'I kolmonoxid, CO, visar "mono" att molekylen innehåller en syreatom. I koldioxid, \\(\\ce{CO2}\\), visar "di" att molekylen innehåller två syreatomer. Räkneordet "mono" brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara "kol".' },
-        { typ: 'text', text: 'I svaveltrioxid, \\(\\ce{SO3}\\), visar "tri" att det finns tre syreatomer. I koltetraklorid, \\(\\ce{CCl4}\\), står "tetra" framför "klorid" och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.' },
+        { typ: 'text', text: 'Många namn på kemiska föreningar innehåller *räkneord* från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. Räkneordet står framför den del av namnet som det gäller.' },
+        { typ: 'text', text: 'I kolmonoxid, CO, visar ”mono” att molekylen innehåller en syreatom. I koldioxid, \\(\\ce{CO2}\\), visar ”di” att molekylen innehåller två syreatomer. Räkneordet ”mono” brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara ”kol”.' },
+        { typ: 'text', text: 'I svaveltrioxid, \\(\\ce{SO3}\\), visar ”tri” att det finns tre syreatomer. I koltetraklorid, \\(\\ce{CCl4}\\), står ”tetra” framför ”klorid” och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.' },
         // [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-c3.svg', bredd: 440, hojd: 154, beskrivning: 'Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.', bildtext: 'Räkneordet i namnet och den lilla siffran i formeln visar samma sak.' },
         { typ: 'rubrik', text: 'Vissa föreningar har egna namn' },

@@ -185,7 +185,7 @@ Alla kemiska föreningar består inte av molekyler. En del ämnen är byggda av 
 ## Inledning (onumrerad)
 
 ### Ett grundämne är inte alltid ett enda ämne
-Standardtexten säger att ett grundämne består av ett atomslag. Det stämmer, men samma atomslag kan bygga upp flera olika ämnen. Här ser vi också varför läroböcker skriver "ungefär 90 grundämnen" i stället för ett exakt tal.
+Standardtexten säger att ett grundämne består av ett atomslag. Det stämmer, men samma atomslag kan bygga upp flera olika ämnen. Här ser vi också varför läroböcker skriver ”ungefär 90 grundämnen” i stället för ett exakt tal.
 
 Det här lär du dig:
 - att ett grundämne kan finnas i flera former, som syrgas och *ozon*
@@ -204,12 +204,12 @@ Kol är ett annat exempel. Grafit, som finns i blyertspennor, och diamant, värl
 ### Grundämne betyder atomslag, inte ett bestämt ämne
 När standardtexten säger att syre är ett grundämne betyder det att ämnet bara innehåller ett atomslag. Det säger inte hur atomerna sitter ihop. Därför kan ett och samma grundämne finnas som flera olika ämnen. Formen kallas en *modifikation*, och syrgas och ozon är två modifikationer av syre.
 
-## Varför "ungefär 90" grundämnen? (numrerad, id: nittio)
+## Varför ”ungefär 90” grundämnen? (numrerad, id: nittio)
 
 ### Det beror på hur man räknar
 Forskarna känner till 118 grundämnen. Men många av dem har bara gjorts i laboratorier, några få atomer i taget, och de sönderfaller på en bråkdel av en sekund. De finns inte i naturen.
 
-Av grundämnena med atomnummer 1 till 92, alltså från väte till uran, finns nästan alla i naturen. Men två av dem, teknetium och prometium, har bara instabila isotoper och finns nästan inte alls. Några av de tyngsta grundämnena efter uran bildas i mycket små mängder i uranmalm. Beroende på om man räknar med sådana spår eller inte blir svaret mellan ungefär 90 och 94. Därför står det "ungefär 90" i boken.
+Av grundämnena med atomnummer 1 till 92, alltså från väte till uran, finns nästan alla i naturen. Men två av dem, teknetium och prometium, har bara instabila isotoper och finns nästan inte alls. Några av de tyngsta grundämnena efter uran bildas i mycket små mängder i uranmalm. Beroende på om man räknar med sådana spår eller inte blir svaret mellan ungefär 90 och 94. Därför står det ”ungefär 90” i boken.
 
 ### Ett exakt tal behövs inte
 Det viktiga för kemin är att ett litet antal grundämnen, i olika kombinationer, bygger upp alla de miljontals ämnen som finns omkring oss. Om det är 90 eller 94 ändrar ingenting i den tanken.

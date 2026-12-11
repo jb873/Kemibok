@@ -21,7 +21,7 @@ Bok.niva('fordjupning', {
       ]
     },
     {
-      id: 'orbitaler', titel: 'Vad "elektronskal" egentligen döljer',
+      id: 'orbitaler', titel: 'Vad ”elektronskal” egentligen döljer',
       block: [
         { typ: 'rubrik', text: 'Elektronen har ingen bana' },
         { typ: 'text', text: 'Vi har sagt att elektronerna håller sig på olika avstånd från kärnan, och standardtexten har visat hur de fördelas i elektronskal. Bilder i läroböcker visar ofta elektroner som små kulor i cirklar runt kärnan, ungefär som planeter runt solen.' },
@@ -43,7 +43,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: 'Standardtexten säger att M-skalet rymmer 18 elektroner, men att det får 8 innan N-skalet börjar fyllas. Det ser ut som ett brott mot regeln att skalen fylls inifrån. Förklaringen är att regeln egentligen handlar om energi. En elektron hamnar alltid i den orbital där den får lägst energi, och oftast är det en orbital i ett inre skal.' },
         { typ: 'text', text: 'M-skalet består av tre sorters orbitaler. Efter argon, som har 2, 8, 8, är de orbitaler i M-skalet som återstår, d-orbitalerna, så högt upp i energi att en orbital i N-skalet ligger lägre. Därför får kalium fördelningen 2, 8, 8, 1 och kalcium 2, 8, 8, 2. Först från skandium, atomslag nummer 21, börjar elektronerna fylla de lediga platserna i M-skalet.' },
         { typ: 'rubrik', text: 'Den enklare regeln räcker långt' },
-        { typ: 'text', text: '"Inifrån och ut" är en tumregel som stämmer för de 18 första atomslagen och som kan rättas till med "M får 8 först" för de två följande. Den verkliga regeln är "lägsta energi först". Den förklarar också varför metallerna i mitten av det periodiska systemet, övergångsmetallerna, har så likartade egenskaper: de skiljer sig mest i ett inre skal, medan valensskalet är nästan detsamma.' },
+        { typ: 'text', text: '”Inifrån och ut” är en tumregel som stämmer för de 18 första atomslagen och som kan rättas till med ”M får 8 först” för de två följande. Den verkliga regeln är ”lägsta energi först”. Den förklarar också varför metallerna i mitten av det periodiska systemet, övergångsmetallerna, har så likartade egenskaper: de skiljer sig mest i ett inre skal, medan valensskalet är nästan detsamma.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

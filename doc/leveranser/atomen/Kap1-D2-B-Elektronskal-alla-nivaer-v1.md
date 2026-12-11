@@ -167,7 +167,7 @@ Det här lär du dig:
 - att ett elektronskal är en samling orbitaler
 - varför kalium och kalcium får elektroner i N-skalet innan M-skalet är fullt
 
-## Vad "elektronskal" egentligen döljer (numrerad, id: orbitaler)
+## Vad ”elektronskal” egentligen döljer (numrerad, id: orbitaler)
 
 ### Elektronen har ingen bana
 Vi har sagt att elektronerna håller sig på olika avstånd från kärnan, och standardtexten har visat hur de fördelas i elektronskal. Bilder i läroböcker visar ofta elektroner som små kulor i cirklar runt kärnan, ungefär som planeter runt solen.
@@ -196,7 +196,7 @@ Standardtexten säger att M-skalet rymmer 18 elektroner, men att det får 8 inna
 M-skalet består av tre sorters orbitaler. Efter argon, som har 2, 8, 8, är de orbitaler i M-skalet som återstår, d-orbitalerna, så högt upp i energi att en orbital i N-skalet ligger lägre. Därför får kalium fördelningen 2, 8, 8, 1 och kalcium 2, 8, 8, 2. Först från skandium, atomslag nummer 21, börjar elektronerna fylla de lediga platserna i M-skalet.
 
 ### Den enklare regeln räcker långt
-"Inifrån och ut" är en tumregel som stämmer för de 18 första atomslagen och som kan rättas till med "M får 8 först" för de två följande. Den verkliga regeln är "lägsta energi först". Den förklarar också varför metallerna i mitten av det periodiska systemet, övergångsmetallerna, har så likartade egenskaper: de skiljer sig mest i ett inre skal, medan valensskalet är nästan detsamma.
+”Inifrån och ut” är en tumregel som stämmer för de 18 första atomslagen och som kan rättas till med ”M får 8 först” för de två följande. Den verkliga regeln är ”lägsta energi först”. Den förklarar också varför metallerna i mitten av det periodiska systemet, övergångsmetallerna, har så likartade egenskaper: de skiljer sig mest i ett inre skal, medan valensskalet är nästan detsamma.
 
 ## Sammanfattning (onumrerad)
 

@@ -32,7 +32,7 @@ Bok.niva('enkel', {
         // [BILD C1: vattenmolekylen som pinn-kul-modell och kalottmodell]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-c1.svg', bredd: 440, hojd: 134, beskrivning: 'Två modeller av en vattenmolekyl. Till vänster en röd syrekula med två vita vätekulor fästa med pinnar. Till höger samma molekyl där kulorna går in i varandra.', bildtext: 'Till vänster syns pinnarna mellan atomerna. Till höger går kulorna ihop, och då syns formen bättre.' },
         { typ: 'rubrik', text: 'Två modeller för olika saker' },
-        { typ: 'text', text: 'Båda modellerna är förenklingar. Ingen av dem är "rätt". Man väljer den modell som visar det man vill visa: pinn-kul-modellen för att se bindningarna, kalottmodellen för att se formen.' }
+        { typ: 'text', text: 'Båda modellerna är förenklingar. Ingen av dem är ”rätt”. Man väljer den modell som visar det man vill visa: pinn-kul-modellen för att se bindningarna, kalottmodellen för att se formen.' }
       ]
     },
     {
@@ -55,13 +55,13 @@ Bok.niva('enkel', {
       id: 'namn', titel: 'Namnet på en förening visar hur många atomer den har',
       block: [
         { typ: 'rubrik', text: 'Räkneord från grekiskan' },
-        { typ: 'text', text: 'Många namn på kemiska föreningar innehåller små räkneord från grekiskan. "Mono" betyder ett, "di" betyder två, "tri" betyder tre, "tetra" betyder fyra och "penta" betyder fem. De kallas *räkneord*.' },
+        { typ: 'text', text: 'Många namn på kemiska föreningar innehåller små räkneord från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. De kallas *räkneord*.' },
         { typ: 'rubrik', text: 'Så läser du namnet' },
         { typ: 'text', text: 'Räkneordet står precis framför det atomslag som det räknar. Kolmonoxid, CO, har en syreatom. Koldioxid, \\(\\ce{CO2}\\), har två syreatomer. Svaveltrioxid, \\(\\ce{SO3}\\), har tre syreatomer. Koltetraklorid, \\(\\ce{CCl4}\\), har fyra kloratomer. Räkneordet säger alltså samma sak som den lilla siffran i formeln.' },
         // [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-c3.svg', bredd: 440, hojd: 154, beskrivning: 'Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.', bildtext: 'Mono är ett, di är två, tri är tre och tetra är fyra. Räkna atomerna och jämför.' },
         { typ: 'rubrik', text: 'Ingen etta först' },
-        { typ: 'text', text: 'Framför det första atomslaget brukar man inte skriva "mono". Det heter koldioxid, inte monokoldioxid, fast det bara finns en kolatom.' },
+        { typ: 'text', text: 'Framför det första atomslaget brukar man inte skriva ”mono”. Det heter koldioxid, inte monokoldioxid, fast det bara finns en kolatom.' },
         { typ: 'rubrik', text: 'Några föreningar har egna namn' },
         { typ: 'text', text: 'Vissa vanliga föreningar har namn som inte följer reglerna: vatten, \\(\\ce{H2O}\\), metan, \\(\\ce{CH4}\\), och ammoniak, \\(\\ce{NH3}\\). Där får du läsa antalet i formeln i stället.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

@@ -9,7 +9,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: 'Standardtexten beskriver halt och tid med ord. Här ser vi två sätt att göra dem mer exakta: skillnaden mellan två sorters ansamling, och ett mått på hur snabbt ett ämne bryts ner.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'varför "dosen avgör" och skillnaden mellan *bioackumulation* och *biomagnifikation*',
+          'varför ”dosen avgör” och skillnaden mellan *bioackumulation* och *biomagnifikation*',
           'vad *halveringstid* betyder för nedbrytning',
           'varför en sjö kan vara svårare att få tillbaka än den var att förstöra'
         ] },

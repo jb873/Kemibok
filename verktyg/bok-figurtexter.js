@@ -12,7 +12,7 @@ module.exports = {
   },
   'm1-a2': {
     "standard": "I brasan omvandlas kemisk energi i veden och syret till värme och ljus, som sprids ut i rummet.",
-    "enkel": "Veden har kemisk energi. När den brinner blir energin värme och ljus.",
+    "enkel": "Veden och syret har kemisk energi. När de reagerar blir energin värme och ljus.",
     "alt": "Tre steg: ved och syre med kemisk energi, förbränning i en låga, och värme och ljus som sprids ut."
   },
   'm1-a3': {
@@ -36,7 +36,7 @@ module.exports = {
     "alt": "Fyra bilder i rad. En järnspik med rödbrun rost. Ett glas där vätskan bubblar kraftigt. Ett glas mjölk med vita klumpar. Vedträn som brinner med lågor."
   },
   'm1-c1': {
-    "standard": "Utgångsämnena står före pilen och produkten efter. Plus betyder \"och\", och pilen betyder \"reagerar och bildar\".",
+    "standard": "Utgångsämnena står före pilen och produkten efter. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.",
     "enkel": "Läs formeln från vänster: kol och syrgas reagerar och bildar koldioxid.",
     "alt": "Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar."
   },

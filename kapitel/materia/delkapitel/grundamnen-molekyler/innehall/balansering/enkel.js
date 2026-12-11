@@ -28,7 +28,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
         { typ: 'text', text: 'Nu byter vi varje ord mot sin formel. Kol skrivs C. Syrgas skrivs \\(\\ce{O2}\\). Koldioxid skrivs \\(\\ce{CO2}\\). Då blir formeln:' },
         { typ: 'text', text: '\\[\\ce{C + O2 -> CO2}\\]' },
-        { typ: 'text', text: 'Plus betyder fortfarande "och", och pilen betyder fortfarande "reagerar och bildar".' },
+        { typ: 'text', text: 'Plus betyder fortfarande ”och”, och pilen betyder fortfarande ”reagerar och bildar”.' },
         { typ: 'rubrik', text: 'Räkna en sort i taget' },
         { typ: 'text', text: 'Nu kontrollerar vi att formeln stämmer. Börja med kolet. Före pilen finns en kolatom, C. Efter pilen finns en kolatom i \\(\\ce{CO2}\\). Det stämmer. Sedan syret. Före pilen har \\(\\ce{O2}\\) två syreatomer. Efter pilen har \\(\\ce{CO2}\\) också två syreatomer. Det stämmer också. Formeln följer materiaprincipen.' },
         // [BILD D1: från ord till formel, med atomerna under formeln]

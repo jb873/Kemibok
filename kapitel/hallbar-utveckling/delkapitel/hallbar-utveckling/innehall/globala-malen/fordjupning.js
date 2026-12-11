@@ -23,7 +23,7 @@ Bok.niva('fordjupning', {
       id: 'malkonflikter', titel: 'Målen kan krocka med varandra',
       block: [
         { typ: 'rubrik', text: 'Konstgödsel ger mat men kan ge övergödning' },
-        { typ: 'text', text: 'Målet "Ingen hunger" handlar om att alla ska ha mat. Konstgödsel med kväve och fosfor gör att åkrarna ger mycket mer skörd. Men när regnet sköljer ut gödsel som växterna inte har tagit upp, kan kvävet och fosforn hamna i sjöar och hav och ge övergödning. Det försvårar målet "Hav och marina resurser". Det är en *målkonflikt*: två mål som båda är viktiga drar åt olika håll.' },
+        { typ: 'text', text: 'Målet ”Ingen hunger” handlar om att alla ska ha mat. Konstgödsel med kväve och fosfor gör att åkrarna ger mycket mer skörd. Men när regnet sköljer ut gödsel som växterna inte har tagit upp, kan kvävet och fosforn hamna i sjöar och hav och ge övergödning. Det försvårar målet ”Hav och marina resurser”. Det är en *målkonflikt*: två mål som båda är viktiga drar åt olika håll.' },
         { typ: 'rubrik', text: 'Batterier behöver metaller ur gruvor' },
         { typ: 'text', text: 'Elbilar och batterier som lagrar solenergi hjälper målen om energi och klimat. Men batterierna innehåller metaller som litium och kobolt, som måste brytas i gruvor. Gruvbrytningen kan förorena vatten och ge svåra arbetsvillkor, och då försvåras målen om vatten, hälsa och arbetsvillkor.' },
         { typ: 'rubrik', text: 'Kemin kan minska krockarna' },
@@ -34,7 +34,7 @@ Bok.niva('fordjupning', {
       id: 'indikatorer', titel: 'Målen mäts med delmål och indikatorer',
       block: [
         { typ: 'rubrik', text: '17 mål blir 169 delmål' },
-        { typ: 'text', text: 'Ett mål som "Rent vatten och sanitet för alla" är för brett för att mäta direkt. Därför är de 17 målen uppdelade i 169 *delmål*. Ett delmål kan till exempel handla om att minska föroreningarna i vatten eller om att mer avloppsvatten ska renas.' },
+        { typ: 'text', text: 'Ett mål som ”Rent vatten och sanitet för alla” är för brett för att mäta direkt. Därför är de 17 målen uppdelade i 169 *delmål*. Ett delmål kan till exempel handla om att minska föroreningarna i vatten eller om att mer avloppsvatten ska renas.' },
         { typ: 'rubrik', text: 'Indikatorer är det man faktiskt mäter' },
         { typ: 'text', text: 'För varje delmål finns *indikatorer|indikator*, alltså mätbara värden som visar om utvecklingen går åt rätt håll. Det kan vara hur stor andel av avloppsvattnet som renas, eller hur mycket plastskräp som hittas längs kusterna. Många indikatorer bygger på kemiska analyser: halter av ämnen i vatten, luft och mark. Därför behövs kemister för att följa upp målen, inte bara för att nå dem.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

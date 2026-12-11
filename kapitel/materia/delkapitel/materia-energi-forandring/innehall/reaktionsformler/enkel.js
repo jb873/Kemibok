@@ -28,10 +28,10 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En *reaktionsformel* visar vad som händer vid en kemisk reaktion. Den talar om vilka ämnen man börjar med och vilka nya ämnen som bildas. Här skriver vi formlerna med ämnenas namn, alltså med vanliga ord.' },
         { typ: 'rubrik', text: 'Vänster sida, pil, höger sida' },
         { typ: 'text', text: 'En reaktionsformel har tre delar. Till vänster står de ämnen som reagerar. De kallas *utgångsämnen|utgångsämne*, eftersom det är där reaktionen utgår ifrån. I mitten står en pil. Till höger står de nya ämnen som bildas. De kallas *produkter|produkt*.' },
-        { typ: 'rubrik', text: 'Plus betyder "och", pilen betyder "reagerar och bildar"' },
-        { typ: 'text', text: 'Mellan ämnena står plustecken. Ett plustecken i en reaktionsformel betyder "och". Pilen betyder "reagerar och bildar". Så här skrivs det som händer när kol brinner:' },
+        { typ: 'rubrik', text: 'Plus betyder ”och”, pilen betyder ”reagerar och bildar”' },
+        { typ: 'text', text: 'Mellan ämnena står plustecken. Ett plustecken i en reaktionsformel betyder ”och”. Pilen betyder ”reagerar och bildar”. Så här skrivs det som händer när kol brinner:' },
         { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
-        { typ: 'text', text: 'Läs formeln högt: "kol och syrgas reagerar och bildar koldioxid". Kol och syrgas är utgångsämnena. Koldioxid är produkten.' },
+        { typ: 'text', text: 'Läs formeln högt: ”kol och syrgas reagerar och bildar koldioxid”. Kol och syrgas är utgångsämnena. Koldioxid är produkten.' },
         // [BILD C1: så läses en reaktionsformel, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-c1.svg', bredd: 440, hojd: 148, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', bildtext: 'Läs formeln från vänster: kol och syrgas reagerar och bildar koldioxid.' },
         { typ: 'rubrik', text: 'Vad är syrgas?' },
@@ -83,7 +83,7 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'En reaktionsformel visar en kemisk reaktion på en rad. Till vänster står utgångsämnena och till höger produkterna. Plus betyder "och", och pilen betyder "reagerar och bildar".',
+          'En reaktionsformel visar en kemisk reaktion på en rad. Till vänster står utgångsämnena och till höger produkterna. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.',
           'När kol brinner reagerar kol och syrgas och bildar koldioxid. Energi avges som värme och ljus.',
           'I fotosyntesen gör växterna druvsocker och syrgas. I cellandningen blir druvsocker och syrgas till koldioxid, vatten och energi. Kolatomerna går runt i kolets kretslopp.',
           'Samma atomslag måste finnas på båda sidor om pilen. Därför kunde alkemisterna aldrig göra guld. Energi kan stå i formeln, men den är inget ämne.'

@@ -128,7 +128,7 @@ Nu byter vi varje ord mot sin formel. Kol skrivs C. Syrgas skrivs O₂. Koldioxi
 
 C + O₂ → CO₂
 
-Plus betyder fortfarande "och", och pilen betyder fortfarande "reagerar och bildar".
+Plus betyder fortfarande ”och”, och pilen betyder fortfarande ”reagerar och bildar”.
 
 ### Räkna en sort i taget
 Nu kontrollerar vi att formeln stämmer. Börja med kolet. Före pilen finns en kolatom, C. Efter pilen finns en kolatom i CO₂. Det stämmer. Sedan syret. Före pilen har O₂ två syreatomer. Efter pilen har CO₂ också två syreatomer. Det stämmer också. Formeln följer materiaprincipen.

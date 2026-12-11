@@ -28,7 +28,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: '\\[\\ce{N2 + 3 H2 -> 2 NH3}\\]' },
         { typ: 'text', text: 'Formeln är balanserad: två kväveatomer och sex väteatomer före pilen, och lika många efter. För att trippelbindningen ska brytas behövs högt tryck, hög temperatur och en *katalysator|katalysator*, ett ämne som gör att reaktionen går snabbare utan att självt förbrukas. Vätgasen tillverkas oftast av naturgas. Därför kräver tillverkningen av konstgödsel mycket energi och ger stora utsläpp av koldioxid.' },
         { typ: 'rubrik', text: 'Hälften av världens mat' },
-        { typ: 'text', text: 'Ammoniaken görs om till gödselmedel. Forskare har beräknat att ungefär hälften av alla människor i dag får mat som har odlats med hjälp av kväve från Haber–Bosch-metoden. Utan den skulle jorden inte kunna föda lika många människor. Samtidigt är det samma kväve som läcker ut och ger övergödning. Metoden är därför ett tydligt exempel på en målkonflikt mellan "Ingen hunger" och "Hav och marina resurser".' }
+        { typ: 'text', text: 'Ammoniaken görs om till gödselmedel. Forskare har beräknat att ungefär hälften av alla människor i dag får mat som har odlats med hjälp av kväve från Haber–Bosch-metoden. Utan den skulle jorden inte kunna föda lika många människor. Samtidigt är det samma kväve som läcker ut och ger övergödning. Metoden är därför ett tydligt exempel på en målkonflikt mellan ”Ingen hunger” och ”Hav och marina resurser”.' }
       ]
     },
     {

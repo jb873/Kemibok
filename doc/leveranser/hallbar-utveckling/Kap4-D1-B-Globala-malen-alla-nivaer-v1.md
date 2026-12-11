@@ -32,7 +32,7 @@ Det här lär du dig:
 År 2015 enades FN:s medlemsländer om *Agenda 2030*, en gemensam plan för hållbar utveckling. Planen innehåller 17 *globala mål|globalt mål* som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
 
 ### Målen omfattar alla tre dimensionerna
-De globala målen omfattar ekologisk, ekonomisk och social hållbarhet. Målet "Ingen fattigdom" handlar både om människors levnadsvillkor och om deras möjligheter att försörja sig. "Hav och marina resurser" handlar bland annat om att skydda livet i haven, vilket hör till den ekologiska dimensionen. "Anständiga arbetsvillkor och ekonomisk tillväxt" handlar både om hur ekonomin utvecklas och om vilka villkor människor har på jobbet.
+De globala målen omfattar ekologisk, ekonomisk och social hållbarhet. Målet ”Ingen fattigdom” handlar både om människors levnadsvillkor och om deras möjligheter att försörja sig. ”Hav och marina resurser” handlar bland annat om att skydda livet i haven, vilket hör till den ekologiska dimensionen. ”Anständiga arbetsvillkor och ekonomisk tillväxt” handlar både om hur ekonomin utvecklas och om vilka villkor människor har på jobbet.
 
 Arbetet med ett mål kan göra det lättare eller svårare att nå ett annat. När ett avloppsreningsverk tar bort ämnen som bidrar till övergödning förbättras vattenkvaliteten samtidigt som livet i sjöar och hav gynnas. En fabrik kan skapa arbetstillfällen, men om den släpper ut föroreningar kan det bli svårare att skydda vattnet i närheten.
 
@@ -41,25 +41,25 @@ Arbetet med ett mål kan göra det lättare eller svårare att nå ett annat. N�
 ## Många av målen handlar om kemi (numrerad, id: kemin)
 
 ### Kemin bidrar till bättre hälsa, renare vatten och hållbar energi
-Målet "God hälsa och välbefinnande" har en koppling till både giftiga ämnen och läkemedel. Med kemiska analyser går det till exempel att mäta halten av bly i dricksvatten. Resultatet visar om halten behöver sänkas. Kemin används också för att utveckla läkemedel och kontrollera att en tablett innehåller rätt mängd av det verksamma ämnet.
+Målet ”God hälsa och välbefinnande” har en koppling till både giftiga ämnen och läkemedel. Med kemiska analyser går det till exempel att mäta halten av bly i dricksvatten. Resultatet visar om halten behöver sänkas. Kemin används också för att utveckla läkemedel och kontrollera att en tablett innehåller rätt mängd av det verksamma ämnet.
 
-Målet "Rent vatten och sanitet för alla" berör bland annat vattenrening och föroreningar. Små partiklar kan vara svåra att få bort ur vatten. I ett vattenverk kan man tillsätta ämnen som får partiklarna att klumpa ihop sig. Då kan klumparna lättare skiljas från vattnet.
+Målet ”Rent vatten och sanitet för alla” berör bland annat vattenrening och föroreningar. Små partiklar kan vara svåra att få bort ur vatten. I ett vattenverk kan man tillsätta ämnen som får partiklarna att klumpa ihop sig. Då kan klumparna lättare skiljas från vattnet.
 
-Målet "Hållbar energi för alla" berör bränslen, batterier och energikällor. I ett laddningsbart batteri kan kemiska reaktioner lagra energi när batteriet laddas och sedan ge elektrisk energi när det används. Ett batteri kan till exempel lagra energi från solceller under dagen så att en lampa kan lysa efter solnedgången.
+Målet ”Hållbar energi för alla” berör bränslen, batterier och energikällor. I ett laddningsbart batteri kan kemiska reaktioner lagra energi när batteriet laddas och sedan ge elektrisk energi när det används. Ett batteri kan till exempel lagra energi från solceller under dagen så att en lampa kan lysa efter solnedgången.
 
 ### Kemin hjälper till med konsumtion, klimat och hav
-Målet "Hållbar konsumtion och produktion" handlar bland annat om hur vi använder råvaror och kemikalier och hur material kan återvinnas. När en mobiltelefon lämnas som elavfall kan man skilja ut metaller ur vissa delar. Metallerna kan sedan användas i nya produkter, så att behovet av nya råvaror minskar.
+Målet ”Hållbar konsumtion och produktion” handlar bland annat om hur vi använder råvaror och kemikalier och hur material kan återvinnas. När en mobiltelefon lämnas som elavfall kan man skilja ut metaller ur vissa delar. Metallerna kan sedan användas i nya produkter, så att behovet av nya råvaror minskar.
 
-Målet "Bekämpa klimatförändringarna" har en koppling till förbränning och *växthusgaser|växthusgas*, gaser som bidrar till att hålla kvar värme nära jordens yta. När bensin förbränns reagerar kolet i bränslet med syre och bildar bland annat koldioxid. Kemin förklarar hur koldioxiden bildas och gör det möjligt att mäta utsläppen.
+Målet ”Bekämpa klimatförändringarna” har en koppling till förbränning och *växthusgaser|växthusgas*, gaser som bidrar till att hålla kvar värme nära jordens yta. När bensin förbränns reagerar kolet i bränslet med syre och bildar bland annat koldioxid. Kemin förklarar hur koldioxiden bildas och gör det möjligt att mäta utsläppen.
 
-Målet "Hav och marina resurser" berör övergödning, miljögifter och plaster. *Övergödning|övergödning* kan uppstå när för mycket näringsämnen når vattnet och får alger att växa snabbt. Genom att mäta halten av fosfat före och efter reningen i ett avloppsreningsverk går det att kontrollera hur mycket som har tagits bort. Kemiska analyser kan också hjälpa forskare att identifiera miljögifter och små plastpartiklar.
+Målet ”Hav och marina resurser” berör övergödning, miljögifter och plaster. *Övergödning|övergödning* kan uppstå när för mycket näringsämnen når vattnet och får alger att växa snabbt. Genom att mäta halten av fosfat före och efter reningen i ett avloppsreningsverk går det att kontrollera hur mycket som har tagits bort. Kemiska analyser kan också hjälpa forskare att identifiera miljögifter och små plastpartiklar.
 
 [BILD B2: sex globala mål och deras koppling till kemin, struktur]
 
 ## Målen kan användas för att granska vardagen (numrerad, id: vardagen)
 
 ### Mobiltelefonen berör flera mål
-Metallerna i en mobiltelefon kopplar den till "Hållbar konsumtion och produktion". Energin som används i gruvor och fabriker kopplar den till "Hållbar energi för alla" och "Bekämpa klimatförändringarna". Om giftiga ämnen från gruvbrytningen når vattendrag berörs både "God hälsa och välbefinnande" och "Rent vatten och sanitet för alla". Lönerna, arbetstiderna och säkerheten för dem som bryter metallerna och sätter ihop telefonen hör till "Anständiga arbetsvillkor och ekonomisk tillväxt".
+Metallerna i en mobiltelefon kopplar den till ”Hållbar konsumtion och produktion”. Energin som används i gruvor och fabriker kopplar den till ”Hållbar energi för alla” och ”Bekämpa klimatförändringarna”. Om giftiga ämnen från gruvbrytningen når vattendrag berörs både ”God hälsa och välbefinnande” och ”Rent vatten och sanitet för alla”. Lönerna, arbetstiderna och säkerheten för dem som bryter metallerna och sätter ihop telefonen hör till ”Anständiga arbetsvillkor och ekonomisk tillväxt”.
 
 [BILD B3: mobiltelefonen och de globala målen, struktur]
 
@@ -94,7 +94,7 @@ Det här lär du dig:
 År 2015 kom FN:s medlemsländer överens om en plan för hållbar utveckling. Planen heter *Agenda 2030*. Den innehåller 17 *globala mål|globalt mål*, och de ska vara nådda år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
 
 ### Målen gäller naturen, ekonomin och människorna
-Målen handlar om alla tre dimensionerna. Ett mål heter "Ingen fattigdom". Det handlar om människor och om att de ska kunna försörja sig. Ett annat heter "Hav och marina resurser". Det handlar om att skydda livet i haven, alltså om naturen. Ett tredje heter "Anständiga arbetsvillkor och ekonomisk tillväxt". Det handlar både om ekonomin och om hur människor har det på jobbet.
+Målen handlar om alla tre dimensionerna. Ett mål heter ”Ingen fattigdom”. Det handlar om människor och om att de ska kunna försörja sig. Ett annat heter ”Hav och marina resurser”. Det handlar om att skydda livet i haven, alltså om naturen. Ett tredje heter ”Anständiga arbetsvillkor och ekonomisk tillväxt”. Det handlar både om ekonomin och om hur människor har det på jobbet.
 
 ### Målen påverkar varandra
 Om man arbetar med ett mål kan det hjälpa ett annat mål. Ett reningsverk som renar avloppsvattnet gör vattnet renare, och då mår också fiskarna i sjön bättre. Men det kan också bli tvärtom. En ny fabrik ger människor jobb, men om den släpper ut föroreningar blir vattnet sämre.
@@ -104,22 +104,22 @@ Om man arbetar med ett mål kan det hjälpa ett annat mål. Ett reningsverk som 
 ## Många av målen handlar om kemi (numrerad, id: kemin)
 
 ### Hälsa: kemister mäter gifter och gör läkemedel
-Målet "God hälsa och välbefinnande" hänger ihop med kemi. Kemister kan mäta hur mycket bly som finns i dricksvattnet. Om det är för mycket måste det åtgärdas. Kemister gör också läkemedel och kontrollerar att varje tablett innehåller rätt mängd medicin.
+Målet ”God hälsa och välbefinnande” hänger ihop med kemi. Kemister kan mäta hur mycket bly som finns i dricksvattnet. Om det är för mycket måste det åtgärdas. Kemister gör också läkemedel och kontrollerar att varje tablett innehåller rätt mängd medicin.
 
 ### Vatten: kemin hjälper till att rena det
-Målet "Rent vatten och sanitet för alla" handlar om att alla ska ha rent vatten. I ett vattenverk tillsätter man ämnen som får små partiklar i vattnet att klumpa ihop sig. Klumparna är lättare att få bort än de små partiklarna.
+Målet ”Rent vatten och sanitet för alla” handlar om att alla ska ha rent vatten. I ett vattenverk tillsätter man ämnen som får små partiklar i vattnet att klumpa ihop sig. Klumparna är lättare att få bort än de små partiklarna.
 
 ### Energi: batterier lagrar energi
-Målet "Hållbar energi för alla" handlar om bränslen, batterier och energikällor. I ett batteri som går att ladda sker kemiska reaktioner. När du laddar lagras energin, och när du använder batteriet blir den elektrisk energi igen. Ett batteri kan till exempel lagra energi från solceller under dagen, så att lampan kan lysa på kvällen.
+Målet ”Hållbar energi för alla” handlar om bränslen, batterier och energikällor. I ett batteri som går att ladda sker kemiska reaktioner. När du laddar lagras energin, och när du använder batteriet blir den elektrisk energi igen. Ett batteri kan till exempel lagra energi från solceller under dagen, så att lampan kan lysa på kvällen.
 
 ### Konsumtion: metaller kan återvinnas
-Målet "Hållbar konsumtion och produktion" handlar om hur vi använder råvaror och kemikalier. När du lämnar en gammal mobil som elavfall kan metallerna tas ut och användas i nya saker. Då behövs mindre nya råvaror.
+Målet ”Hållbar konsumtion och produktion” handlar om hur vi använder råvaror och kemikalier. När du lämnar en gammal mobil som elavfall kan metallerna tas ut och användas i nya saker. Då behövs mindre nya råvaror.
 
 ### Klimat: förbränning ger koldioxid
-Målet "Bekämpa klimatförändringarna" handlar om *växthusgaser|växthusgas*. Det är gaser som håller kvar värmen nära jordens yta. När bensin brinner reagerar kolet i bensinen med syre, och det bildas koldioxid. Kemin förklarar hur det går till, och kemister kan mäta hur mycket som släpps ut.
+Målet ”Bekämpa klimatförändringarna” handlar om *växthusgaser|växthusgas*. Det är gaser som håller kvar värmen nära jordens yta. När bensin brinner reagerar kolet i bensinen med syre, och det bildas koldioxid. Kemin förklarar hur det går till, och kemister kan mäta hur mycket som släpps ut.
 
 ### Hav: för mycket näring och plast skadar
-Målet "Hav och marina resurser" handlar bland annat om *övergödning*. Det händer när för mycket näringsämnen kommer ut i vattnet, så att alger växer för snabbt. Kemister kan mäta hur mycket fosfat som finns i avloppsvattnet före och efter reningsverket. Då ser man hur mycket som har tagits bort. Kemister kan också hitta miljögifter och små plastbitar i vattnet.
+Målet ”Hav och marina resurser” handlar bland annat om *övergödning*. Det händer när för mycket näringsämnen kommer ut i vattnet, så att alger växer för snabbt. Kemister kan mäta hur mycket fosfat som finns i avloppsvattnet före och efter reningsverket. Då ser man hur mycket som har tagits bort. Kemister kan också hitta miljögifter och små plastbitar i vattnet.
 
 [BILD B2: sex globala mål och deras koppling till kemin, struktur]
 
@@ -128,7 +128,7 @@ Nu kommer det viktigaste i hela texten: kemin hjälper till att nå många av de
 ## Målen kan användas för att granska vardagen (numrerad, id: vardagen)
 
 ### Mobilen berör flera mål
-Tänk på mobiltelefonen igen. Metallerna i den hör till målet "Hållbar konsumtion och produktion". Energin som går åt i gruvor och fabriker hör till "Hållbar energi för alla" och "Bekämpa klimatförändringarna". Om gifter från gruvan kommer ut i en flod berörs "God hälsa och välbefinnande" och "Rent vatten och sanitet för alla". Och lönerna och säkerheten för dem som bygger mobilen hör till "Anständiga arbetsvillkor och ekonomisk tillväxt".
+Tänk på mobiltelefonen igen. Metallerna i den hör till målet ”Hållbar konsumtion och produktion”. Energin som går åt i gruvor och fabriker hör till ”Hållbar energi för alla” och ”Bekämpa klimatförändringarna”. Om gifter från gruvan kommer ut i en flod berörs ”God hälsa och välbefinnande” och ”Rent vatten och sanitet för alla”. Och lönerna och säkerheten för dem som bygger mobilen hör till ”Anständiga arbetsvillkor och ekonomisk tillväxt”.
 
 [BILD B3: mobiltelefonen och de globala målen, struktur]
 
@@ -160,7 +160,7 @@ Det här lär du dig:
 ## Målen kan krocka med varandra (numrerad, id: malkonflikter)
 
 ### Konstgödsel ger mat men kan ge övergödning
-Målet "Ingen hunger" handlar om att alla ska ha mat. Konstgödsel med kväve och fosfor gör att åkrarna ger mycket mer skörd. Men när regnet sköljer ut gödsel som växterna inte har tagit upp, kan kvävet och fosforn hamna i sjöar och hav och ge övergödning. Det försvårar målet "Hav och marina resurser". Det är en *målkonflikt*: två mål som båda är viktiga drar åt olika håll.
+Målet ”Ingen hunger” handlar om att alla ska ha mat. Konstgödsel med kväve och fosfor gör att åkrarna ger mycket mer skörd. Men när regnet sköljer ut gödsel som växterna inte har tagit upp, kan kvävet och fosforn hamna i sjöar och hav och ge övergödning. Det försvårar målet ”Hav och marina resurser”. Det är en *målkonflikt*: två mål som båda är viktiga drar åt olika håll.
 
 ### Batterier behöver metaller ur gruvor
 Elbilar och batterier som lagrar solenergi hjälper målen om energi och klimat. Men batterierna innehåller metaller som litium och kobolt, som måste brytas i gruvor. Gruvbrytningen kan förorena vatten och ge svåra arbetsvillkor, och då försvåras målen om vatten, hälsa och arbetsvillkor.
@@ -171,7 +171,7 @@ Kemister arbetar med att minska konflikterna, till exempel genom att utveckla ba
 ## Målen mäts med delmål och indikatorer (numrerad, id: indikatorer)
 
 ### 17 mål blir 169 delmål
-Ett mål som "Rent vatten och sanitet för alla" är för brett för att mäta direkt. Därför är de 17 målen uppdelade i 169 *delmål*. Ett delmål kan till exempel handla om att minska föroreningarna i vatten eller om att mer avloppsvatten ska renas.
+Ett mål som ”Rent vatten och sanitet för alla” är för brett för att mäta direkt. Därför är de 17 målen uppdelade i 169 *delmål*. Ett delmål kan till exempel handla om att minska föroreningarna i vatten eller om att mer avloppsvatten ska renas.
 
 ### Indikatorer är det man faktiskt mäter
 För varje delmål finns *indikatorer|indikator*, alltså mätbara värden som visar om utvecklingen går åt rätt håll. Det kan vara hur stor andel av avloppsvattnet som renas, eller hur mycket plastskräp som hittas längs kusterna. Många indikatorer bygger på kemiska analyser: halter av ämnen i vatten, luft och mark. Därför behövs kemister för att följa upp målen, inte bara för att nå dem.

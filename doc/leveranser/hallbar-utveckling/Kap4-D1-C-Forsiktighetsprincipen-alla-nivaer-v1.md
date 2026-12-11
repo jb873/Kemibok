@@ -165,7 +165,7 @@ Det här lär du dig:
 Redan i slutet av 1800-talet rapporterade yrkesinspektörer i Storbritannien att arbetare som hanterade asbest blev sjuka i lungorna. Under 1900-talet kom allt fler bevis. Ändå användes asbest i byggnader i Sverige ända tills förbudet i början av 1980-talet. Eftersom sjukdomarna visar sig årtionden senare drabbas människor fortfarande, och asbest finns kvar i många äldre hus.
 
 ### Freoner och DDT: ett tiotal år
-År 1974 varnade två kemister för att freoner kunde bryta ner ozonlagret. Många tvivlade på varningen, men mätningar bekräftade den, och Montrealprotokollet kom 1987. Kemisterna fick senare Nobelpriset i kemi för sin forskning. För DDT blev varningen känd för en bred allmänhet genom boken "Tyst vår" av den amerikanska biologen Rachel Carson, som kom ut 1962. Sverige förbjöd DDT 1970.
+År 1974 varnade två kemister för att freoner kunde bryta ner ozonlagret. Många tvivlade på varningen, men mätningar bekräftade den, och Montrealprotokollet kom 1987. Kemisterna fick senare Nobelpriset i kemi för sin forskning. För DDT blev varningen känd för en bred allmänhet genom boken ”Tyst vår” av den amerikanska biologen Rachel Carson, som kom ut 1962. Sverige förbjöd DDT 1970.
 
 ### Mönstret är detsamma
 I alla tre fallen fanns det skäl att misstänka en risk långt innan förbudet kom. Det var just den tiden försiktighetsprincipen ska korta.

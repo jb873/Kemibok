@@ -54,8 +54,8 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Energi kan byta form' },
         { typ: 'text', text: 'Energi kan gå över från en form till en annan. Det kallas att energin omvandlas. I en brasa blir den kemiska energin i veden till värme och ljus. I din kropp blir den kemiska energin i maten till rörelse och värme. När du springer rör du dig, och efter en stund märker du att du blir varm.' },
         // [BILD A2: brasans energiomvandling, numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/m1-a2.svg', bredd: 440, hojd: 206, beskrivning: 'Tre steg: ved och syre med kemisk energi, förbränning i en låga, och värme och ljus som sprids ut.', bildtext: 'Veden har kemisk energi. När den brinner blir energin värme och ljus.' },
-        { typ: 'rubrik', text: 'Reaktioner ger eller tar energi' },
+        { typ: 'figur', namn: 'bild', bild: 'img/m1-a2.svg', bredd: 440, hojd: 206, beskrivning: 'Tre steg: ved och syre med kemisk energi, förbränning i en låga, och värme och ljus som sprids ut.', bildtext: 'Veden och syret har kemisk energi. När de reagerar blir energin värme och ljus.' },
+        { typ: 'rubrik', text: 'Reaktioner ger eller tar upp energi' },
         { typ: 'text', text: 'En brasa ger ifrån sig energi. Men det finns också reaktioner som tar upp energi. När växter bildar socker behöver de energi från solljuset.' }
       ]
     },

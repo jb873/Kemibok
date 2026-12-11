@@ -35,7 +35,7 @@ När vi bedömer hur skadligt ett ämne kan vara behöver vi veta vilken *halt* 
 Kväve och fosfor är nödvändiga näringsämnen för växter. I en sjö eller ett hav kan höga halter av näringsämnen däremot leda till *övergödning*. Då kan alger växa så mycket att vattnet blir grumligt. Samma näringsämnen som växter behöver kan alltså orsaka problem där tillgången blir för stor.
 
 ### Halter anges med olika enheter
-Halter kan anges i *procent*, som betyder hundradelar, eller i *promille*, som betyder tusendelar. För mycket små andelar används ofta *ppm*. Det är en förkortning av det engelska uttrycket "parts per million" och betyder miljondelar. I vatten anges halter ofta i *milligram per liter*, mg/l. Då anger halten hur många milligram av ett ämne som finns i en liter vatten.
+Halter kan anges i *procent*, som betyder hundradelar, eller i *promille*, som betyder tusendelar. För mycket små andelar används ofta *ppm*. Det är en förkortning av det engelska uttrycket ”parts per million” och betyder miljondelar. I vatten anges halter ofta i *milligram per liter*, mg/l. Då anger halten hur många milligram av ett ämne som finns i en liter vatten.
 
 Halten koldioxid i luften är drygt 400 ppm. Det betyder att drygt 400 av en miljon partiklar i luften är koldioxidmolekyler.
 
@@ -67,7 +67,7 @@ Om ett svårnedbrytbart ämne släpps ut lite i taget kan det ansamlas över tid
 ### Effekter kan komma sent och vara svåra att vända
 En *fördröjd effekt* innebär att en skada märks först långt efter utsläppet eller exponeringen. Den som har andats in asbestfibrer kan till exempel utveckla en lungsjukdom flera årtionden senare.
 
-En *tröskeleffekt*, ibland kallad "tipping point", är något annat. När en förändring passerar en gräns kan även ett litet tillskott ge en stor och plötslig förändring. En sjö som får allt mer näringsämnen kan länge se klar ut. När en gräns passeras kan vattnet snabbt bli grumligt och fullt av alger. Sjön kan sedan vara svår att få tillbaka till sitt tidigare tillstånd. Vid en fördröjd effekt ligger tyngdpunkten på tiden mellan påverkan och skadan. Vid en tröskeleffekt ligger den på vad som händer när en gräns passeras.
+En *tröskeleffekt*, ibland kallad ”tipping point”, är något annat. När en förändring passerar en gräns kan även ett litet tillskott ge en stor och plötslig förändring. En sjö som får allt mer näringsämnen kan länge se klar ut. När en gräns passeras kan vattnet snabbt bli grumligt och fullt av alger. Sjön kan sedan vara svår att få tillbaka till sitt tidigare tillstånd. Vid en fördröjd effekt ligger tyngdpunkten på tiden mellan påverkan och skadan. Vid en tröskeleffekt ligger den på vad som händer när en gräns passeras.
 
 [BILD B4: fördröjd effekt och tröskeleffekt, struktur]
 
@@ -135,7 +135,7 @@ Den andra principen i den här texten handlar om *tid*. Naturen bryter ner mång
 Ibland märks en skada först många år efter att man blev utsatt. Det kallas en *fördröjd effekt*. Den som andades in asbest kan bli sjuk i lungorna trettio eller fyrtio år senare.
 
 ### Plötsligt händer något stort
-En *tröskeleffekt* är något annat. Tänk dig en sjö som får lite mer näring varje år. Länge ser den ut precis som förut, med klart vatten. Men en dag passeras en gräns. Då blir vattnet plötsligt grumligt och fullt av alger, och det är svårt att få sjön klar igen. På engelska kallas det "tipping point". Skillnaden är den här: vid en fördröjd effekt dröjer skadan. Vid en tröskeleffekt händer något stort och plötsligt när en gräns passeras.
+En *tröskeleffekt* är något annat. Tänk dig en sjö som får lite mer näring varje år. Länge ser den ut precis som förut, med klart vatten. Men en dag passeras en gräns. Då blir vattnet plötsligt grumligt och fullt av alger, och det är svårt att få sjön klar igen. På engelska kallas det ”tipping point”. Skillnaden är den här: vid en fördröjd effekt dröjer skadan. Vid en tröskeleffekt händer något stort och plötsligt när en gräns passeras.
 
 [BILD B4: fördröjd effekt och tröskeleffekt, struktur]
 
@@ -161,7 +161,7 @@ En *tröskeleffekt* är något annat. Tänk dig en sjö som får lite mer närin
 Standardtexten beskriver halt och tid med ord. Här ser vi två sätt att göra dem mer exakta: skillnaden mellan två sorters ansamling, och ett mått på hur snabbt ett ämne bryts ner.
 
 Det här lär du dig:
-- varför "dosen avgör" och skillnaden mellan *bioackumulation* och *biomagnifikation*
+- varför ”dosen avgör” och skillnaden mellan *bioackumulation* och *biomagnifikation*
 - vad *halveringstid* betyder för nedbrytning
 - varför en sjö kan vara svårare att få tillbaka än den var att förstöra
 

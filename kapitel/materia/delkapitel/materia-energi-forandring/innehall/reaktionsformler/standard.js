@@ -30,7 +30,7 @@ Bok.niva('standard', {
         { typ: 'text', text: '\\[\\text{kol} + \\text{syrgas} \\rightarrow \\text{koldioxid}\\]' },
         { typ: 'text', text: 'Formeln läses högt som ”kol och syrgas reagerar och bildar koldioxid”. Kol och syrgas är alltså utgångsämnena. Koldioxid är produkten. *Syrgas* är den gasform av syre som finns i luften. När kol brinner kommer syrgasen från luften omkring kolet.' },
         // [BILD C1: så läses en reaktionsformel, struktur]
-        { typ: 'figur', namn: 'bild', bild: 'img/m1-c1.svg', bredd: 440, hojd: 148, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', bildtext: 'Utgångsämnena står före pilen och produkten efter. Plus betyder "och", och pilen betyder "reagerar och bildar".' }
+        { typ: 'figur', namn: 'bild', bild: 'img/m1-c1.svg', bredd: 440, hojd: 148, beskrivning: 'Reaktionsformeln kol plus syrgas pil koldioxid. Under kol och syrgas står utgångsämnen, under koldioxid står produkt. Ovanför plustecknet står och, ovanför pilen står reagerar och bildar.', bildtext: 'Utgångsämnena står före pilen och produkten efter. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.' }
       ]
     },
     {
@@ -71,7 +71,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'En reaktionsformel visar en kemisk reaktion på en rad. Utgångsämnena står till vänster om pilen och produkterna till höger. Plus betyder "och", och pilen betyder "reagerar och bildar".',
+          'En reaktionsformel visar en kemisk reaktion på en rad. Utgångsämnena står till vänster om pilen och produkterna till höger. Plus betyder ”och”, och pilen betyder ”reagerar och bildar”.',
           'Vid förbränning reagerar kol och syrgas och bildar koldioxid, och energi avges.',
           'Vid fotosyntesen bildas druvsocker och syrgas av koldioxid och vatten med hjälp av ljusenergi. Vid cellandningen bildas koldioxid och vatten av druvsocker och syrgas, och energi frigörs. Tillsammans är de en del av kolets kretslopp.',
           'Samma atomslag måste finnas på båda sidor om pilen, eftersom inga atomer försvinner. Därför kunde alkemisterna aldrig göra guld. Energi kan skrivas med, men den är inget ämne.'

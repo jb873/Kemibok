@@ -26,7 +26,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Vad betyder hållbar utveckling?' },
         { typ: 'text', text: '*Hållbar utveckling* betyder att vi ska kunna leva bra i dag, utan att förstöra för dem som kommer efter oss. Våra barn och barnbarn ska också kunna leva bra. Det vi gör i dag får alltså inte ta bort deras möjligheter i framtiden.' },
         { typ: 'rubrik', text: 'Var kommer ordet ifrån?' },
-        { typ: 'text', text: 'Uttrycket blev känt genom en rapport från FN år 1987. Rapporten heter "Vår gemensamma framtid", men den kallas ofta Brundtlandrapporten. Det är efter Gro Harlem Brundtland, som ledde arbetet. Hon var då statsminister i Norge.' },
+        { typ: 'text', text: 'Uttrycket blev känt genom en rapport från FN år 1987. Rapporten heter ”Vår gemensamma framtid”, men den kallas ofta Brundtlandrapporten. Det är efter Gro Harlem Brundtland, som ledde arbetet. Hon var då statsminister i Norge.' },
         { typ: 'rubrik', text: 'Exemplet med brunnen' },
         { typ: 'text', text: 'Tänk dig en brunn som ger vatten till många familjer. Vattnet kommer från grundvattnet i marken, och regn fyller långsamt på det. Om familjerna tar upp mer vatten än regnet fyller på, sjunker grundvattnet. Det märks inte direkt, och i början räcker vattnet. Men efter många år kan brunnen bli tom. Då drabbas både familjerna och deras barnbarn. Hur mycket vi använder i dag avgör alltså hur mycket som finns kvar sedan.' },
         // [BILD A1: grundvattnet räcker eller tar slut, struktur]

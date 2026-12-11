@@ -6,7 +6,7 @@ Bok.niva('fordjupning', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Ett grundämne är inte alltid ett enda ämne' },
-        { typ: 'text', text: 'Standardtexten säger att ett grundämne består av ett atomslag. Det stämmer, men samma atomslag kan bygga upp flera olika ämnen. Här ser vi också varför läroböcker skriver "ungefär 90 grundämnen" i stället för ett exakt tal.' },
+        { typ: 'text', text: 'Standardtexten säger att ett grundämne består av ett atomslag. Det stämmer, men samma atomslag kan bygga upp flera olika ämnen. Här ser vi också varför läroböcker skriver ”ungefär 90 grundämnen” i stället för ett exakt tal.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'att ett grundämne kan finnas i flera former, som syrgas och *ozon*',
@@ -32,11 +32,11 @@ Bok.niva('fordjupning', {
       ]
     },
     {
-      id: 'nittio', titel: 'Varför "ungefär 90" grundämnen?',
+      id: 'nittio', titel: 'Varför ”ungefär 90” grundämnen?',
       block: [
         { typ: 'rubrik', text: 'Det beror på hur man räknar' },
         { typ: 'text', text: 'Forskarna känner till 118 grundämnen. Men många av dem har bara gjorts i laboratorier, några få atomer i taget, och de sönderfaller på en bråkdel av en sekund. De finns inte i naturen.' },
-        { typ: 'text', text: 'Av grundämnena med atomnummer 1 till 92, alltså från väte till uran, finns nästan alla i naturen. Men två av dem, teknetium och prometium, har bara instabila isotoper och finns nästan inte alls. Några av de tyngsta grundämnena efter uran bildas i mycket små mängder i uranmalm. Beroende på om man räknar med sådana spår eller inte blir svaret mellan ungefär 90 och 94. Därför står det "ungefär 90" i boken.' },
+        { typ: 'text', text: 'Av grundämnena med atomnummer 1 till 92, alltså från väte till uran, finns nästan alla i naturen. Men två av dem, teknetium och prometium, har bara instabila isotoper och finns nästan inte alls. Några av de tyngsta grundämnena efter uran bildas i mycket små mängder i uranmalm. Beroende på om man räknar med sådana spår eller inte blir svaret mellan ungefär 90 och 94. Därför står det ”ungefär 90” i boken.' },
         { typ: 'rubrik', text: 'Ett exakt tal behövs inte' },
         { typ: 'text', text: 'Det viktiga för kemin är att ett litet antal grundämnen, i olika kombinationer, bygger upp alla de miljontals ämnen som finns omkring oss. Om det är 90 eller 94 ändrar ingenting i den tanken.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

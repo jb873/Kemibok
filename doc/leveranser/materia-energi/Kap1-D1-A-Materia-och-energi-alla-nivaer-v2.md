@@ -138,7 +138,7 @@ Energi kan gå över från en form till en annan. Det kallas att energin omvandl
 
 [BILD A2: brasans energiomvandling, numrerade steg]
 
-### Reaktioner ger eller tar energi
+### Reaktioner ger eller tar upp energi
 En brasa ger ifrån sig energi. Men det finns också reaktioner som tar upp energi. När växter bildar socker behöver de energi från solljuset.
 
 ## Varken energi eller materia kan förstöras (numrerad, id: bevaras)
@@ -197,7 +197,7 @@ Standardtexten nämner fyra energiformer: rörelseenergi, värmeenergi, strålni
 Värmeenergi är rörelseenergi. Den är summan av all rörelseenergi hos ämnets partiklar, som hela tiden darrar, roterar och far omkring. Det är därför ett ämne blir varmare när partiklarna rör sig snabbare.
 
 ### Kemisk energi är lägesenergi
-Atomerna i ett ämne hålls på plats av krafter som drar dem mot varandra, ungefär som magneter. När atomerna byter plats i en kemisk reaktion hamnar de i nya lägen. Om de nya lägena är "lägre", på samma sätt som när en bok faller från en hylla, frigörs energi.
+Atomerna i ett ämne hålls på plats av krafter som drar dem mot varandra, ungefär som magneter. När atomerna byter plats i en kemisk reaktion hamnar de i nya lägen. Om de nya lägena är ”lägre”, på samma sätt som när en bok faller från en hylla, frigörs energi.
 
 ### Energi frigörs när bindningar bildas, inte när de bryts
 Här finns en vanlig missuppfattning: att energin skulle sitta inne i bindningarna och släppas ut när de bryts. Det är tvärtom. Att bryta en bindning kräver alltid energi. Energi frigörs först när atomerna binds ihop på nytt, i bindningar som är starkare än de gamla.
