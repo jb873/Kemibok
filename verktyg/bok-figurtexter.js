@@ -1,8 +1,9 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m3 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m4 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
- * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. Fördjupningen har inga figurer. */
+ * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. Fördjupningen har inga figurer.
+ * vantar: en AI-bild som inte är gjord än; bygg-bok.js låter markören stå kvar utan figur tills filen finns. */
 'use strict';
 module.exports = {
   'm1-a1': {
@@ -177,6 +178,77 @@ module.exports = {
     "standard": "Massan före och efter reaktionen är lika stor, eftersom det är samma atomer. Det är materiaprincipen uttryckt i siffror.",
     "enkel": "Vågen väger jämnt. 36 u före och 36 u efter.",
     "alt": "En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u."
+  },
+  'm4-a1': {
+    "standard": "Rutan visar atomslagets atomnummer, kemiska tecken, namn och atommassa.",
+    "enkel": "Fyra saker står i varje ruta.",
+    "alt": "Syrets ruta i periodiska systemet med atomnumret 8, det kemiska tecknet O, namnet syre och atommassan 16,00 u, med etiketter för varje del."
+  },
+  'm4-a2': {
+    "standard": "Perioden visar antalet skal med elektroner och gruppen antalet valenselektroner.",
+    "enkel": "Syre står i period 2 och grupp 16, natrium i period 3 och grupp 1. Det syns i skalmodellerna.",
+    "alt": "Periodiska systemet med syre och natrium markerade, och deras skalmodeller. Syre har två skal och sex valenselektroner, natrium tre skal och en valenselektron."
+  },
+  'm4-a3': {
+    "standard": "Metallerna står till vänster och i mitten, icke-metallerna uppe till höger och halvmetallerna längs en trappa mellan dem.",
+    "enkel": "De flesta rutorna är metaller. Fyra familjer har egna namn.",
+    "alt": "Periodiska systemet med metaller, halvmetaller och icke-metaller i olika toner och namnen på alkalimetallerna, de alkaliska jordartsmetallerna, övergångsmetallerna, halogenerna och ädelgaserna."
+  },
+  'm4-b1': {
+    "standard": "Ädelgasernas atomer har fullt yttersta skal: två elektroner i helium, åtta i neon och argon.",
+    "enkel": "Alla tre har ett fullt yttersta skal.",
+    "alt": "Skalmodeller av helium med två elektroner, neon med två och åtta, och argon med två, åtta och åtta."
+  },
+  'm4-b2': {
+    "standard": "Natrium har bara en proton och en elektron mer än neon, men en valenselektron gör att natrium reagerar mycket lätt.",
+    "enkel": "Neon har fullt skal och är lugnt. Natrium har en elektron ytterst och reagerar lätt.",
+    "alt": "Skalmodeller av neon med fullt yttersta skal och natrium med en valenselektron. Neon reagerar nästan aldrig, natrium mycket lätt."
+  },
+  'm4-b3': {
+    "standard": "Ädelgaserna används just för att de inte reagerar med det de kommer i kontakt med.",
+    "enkel": "Fem ädelgaser och vad vi använder dem till.",
+    "alt": "Lista över ädelgaser och användning: helium i ballonger och magnetkameror, neon i skyltar, argon som skyddsgas och i fönster, krypton i fönster och xenon i starka lampor."
+  },
+  'm4-b4': {
+    "standard": "Radon bildas i berggrunden, tar sig upp genom sprickor och jord och kan läcka in i hus genom grunden.",
+    "enkel": "Följ siffrorna. Radonet går från berget in i huset.",
+    "alt": "Genomskärning av ett hus på berggrund i fyra steg: uran sönderfaller till radon i berget, radon tar sig upp genom sprickor och jord, läcker in genom grunden och andas in."
+  },
+  'm4-c1': {
+    "standard": "Alkalimetallernas atomer har olika många skal men en enda valenselektron.",
+    "enkel": "Alla tre har en elektron i det yttersta skalet.",
+    "alt": "Skalmodeller av litium, natrium och kalium med två, tre och fyra skal och en valenselektron var."
+  },
+  'm4-c2': {
+    "vantar": "AI-bild som Joachim gör, m4-c2.png nycklad med nyckla-gron.js",
+    "standard": "Från vänster litium, natrium och kalium i vatten. Reaktionen blir häftigare nedåt i gruppen, och med kalium tar vätgasen eld.",
+    "enkel": "Litium bubblar lugnt, natrium fräser och kalium brinner.",
+    "alt": "Tre glasskålar med vatten. I den vänstra bubblar en bit litium lugnt, i den mittersta fräser en bit natrium kraftigt, och i den högra brinner vätgasen med en violett låga kring en bit kalium."
+  },
+  'm4-c3': {
+    "standard": "Alkalimetallerna används nästan alltid i föreningar: litium i batterier, natrium i koksalt och kalium i konstgödsel.",
+    "enkel": "Tre alkalimetaller och vad de används till.",
+    "alt": "Lista: litium i batterier, natrium i koksalt, kalium i konstgödsel."
+  },
+  'm4-d1': {
+    "standard": "Halogenernas atomer saknar en elektron för att få fullt yttersta skal som ädelgasen bredvid.",
+    "enkel": "Fluor och klor har sju elektroner ytterst. Neon och argon har åtta.",
+    "alt": "Skalmodeller av fluor bredvid neon och klor bredvid argon. Fluor och klor har sju valenselektroner och en tom plats, neon och argon har åtta."
+  },
+  'm4-d2': {
+    "standard": "Vid rumstemperatur är fluor och klor gaser, brom en vätska och jod fast.",
+    "enkel": "Halogenerna ser olika ut: två gaser, en vätska och ett fast ämne.",
+    "alt": "Fyra kolvar: ljusgul fluorgas, gulgrön klorgas, rödbrun flytande brom och gråsvarta jodkristaller."
+  },
+  'm4-d3': {
+    "standard": "Natrium och klor är farliga, men saltet de bildar har helt andra egenskaper.",
+    "enkel": "En farlig metall och en giftig gas blir vanligt koksalt.",
+    "alt": "Natrium, en mjuk reaktiv metall, och klor, en giftig gulgrön gas, bildar natriumklorid, ett vitt ofarligt salt."
+  },
+  'm4-d4': {
+    "standard": "Halogenerna är giftiga som grundämnen, men deras föreningar används för att döda bakterier och skydda tänderna.",
+    "enkel": "Klor, jod och fluor och vad vi använder deras föreningar till.",
+    "alt": "Lista: klor dödar bakterier i bassänger och dricksvatten och används för PVC, jod används vid sårvård och i joderat salt, fluorid finns i tandkräm."
   },
   'h1-a1': {
     "standard": "Om vi pumpar upp lika mycket som regnet fyller på räcker vattnet. Pumpar vi upp mer sjunker grundvattnet, och till slut når brunnen inte ner till vattnet.",

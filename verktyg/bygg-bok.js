@@ -20,6 +20,9 @@
 //  - Citattecken: källtexterna använder svenska ”…”, aldrig raka "…" (LEVERANSGUIDE-KEMI-TILLAGG §9, KOMPONENTER DEL 2.5,
 //    Joachim 2026-12-11). Bygget varnar för varje block med raka citattecken (också bildtexterna ur bok-figurtexter.js)
 //    men skriver ändå; kommentarer i källan (bildmarkeringar o.d.) och huvudets metadatarader räknas inte.
+//  - En AI-bild som Joachim gör senare står i bok-figurtexter.js med vantar (vem som gör den). Tills filen ligger i img/
+//    står markören kvar som kommentar i innehållsfilen, utan figur, och bygget varnar (VÄNTAR) i stället för att stoppa
+//    texten (arbetsordern Kap1-D4-A-D: "Tills bilden finns: lämna markören och rapportera").
 //  - Ingen ruta efter Fördjupningens Sammanfattning (fysikens "Vill du gå vidare?"), inga fysiktillägg (E_p, grundform).
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -34,6 +37,7 @@ const DK = {
   m1: { mapp: `${MATERIA}/materia-energi-forandring`, leverans: 'doc/leveranser/materia-energi' },
   m2: { mapp: `${MATERIA}/atomen`, leverans: 'doc/leveranser/atomen' },
   m3: { mapp: `${MATERIA}/grundamnen-molekyler`, leverans: 'doc/leveranser/grundamnen-molekyler' },
+  m4: { mapp: `${MATERIA}/periodiska-systemet`, leverans: 'doc/leveranser/periodiska-systemet' },
   h1: { mapp: `${HU}/hallbar-utveckling`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
@@ -51,6 +55,10 @@ const TEXTER = [
   ['m3', 'b', 'metaller', 'Kap1-D3-B-Metaller-icke-metaller-alla-nivaer-v1.md'],
   ['m3', 'c', 'modeller-och-formler', 'Kap1-D3-C-Modeller-och-formler-alla-nivaer-v1.md'],
   ['m3', 'd', 'balansering', 'Kap1-D3-D-Balansering-alla-nivaer-v2.md'],
+  ['m4', 'a', 'periodiska-systemet', 'Kap1-D4-A-Periodiska-systemet-alla-nivaer-v1.md'],
+  ['m4', 'b', 'adelgaserna', 'Kap1-D4-B-Adelgaserna-alla-nivaer-v1.md'],
+  ['m4', 'c', 'alkalimetallerna', 'Kap1-D4-C-Alkalimetallerna-alla-nivaer-v1.md'],
+  ['m4', 'd', 'halogenerna', 'Kap1-D4-D-Halogenerna-alla-nivaer-v1.md'],
   ['h1', 'a', 'hallbar-utveckling', 'Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md'],
   ['h1', 'b', 'globala-malen', 'Kap4-D1-B-Globala-malen-alla-nivaer-v1.md'],
   ['h1', 'c', 'forsiktighetsprincipen', 'Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v1.md'],
@@ -146,7 +154,7 @@ function figurtabell(dk, serie, fel) {
 }
 
 // ---------- bygget ----------
-let skillnader = 0, skrivna = 0, raka = 0;
+let skillnader = 0, skrivna = 0, raka = 0, vantar = 0;
 const alla = [];
 const skrivFil = (fil, text) => {
   const ful = path.join(ROT, fil), finns = fs.existsSync(ful) ? fs.readFileSync(ful, 'utf8') : null;
@@ -164,7 +172,10 @@ for (const [dk, serie, id, kalla] of TEXTER) {
   for (const n of ['standard', 'enkel']) {
     const mark = bocker[n].flatMap(a => a.block).map(b => b.kommentar && /^\[BILD ([A-Z]\d+):/.exec(b.kommentar)).filter(Boolean).map(m => m[1]);
     const ids = tab.map(t => /BILD (\w+):/.exec(t.borjar)[1]);
-    mark.filter(m => !ids.includes(m)).forEach(m => fel.push(`${n}: [BILD ${m}] har ingen bildfil i img/`));
+    // en AI-bild som Joachim inte har gjort än (vantar i bok-figurtexter.js): markören står kvar som kommentar, ingen figur
+    mark.filter(m => !ids.includes(m)).forEach(m => { const nyck = `${dk}-${m.toLowerCase()}`;
+      if (FIG[nyck] && FIG[nyck].vantar) { if (n === 'standard') { vantar++; console.warn(`VÄNTAR ${kalla}: ${nyck} (${FIG[nyck].vantar}) finns inte i img/ – markören står kvar, ingen figur`); } }
+      else fel.push(`${n}: [BILD ${m}] har ingen bildfil i img/`); });
     ids.filter(m => !mark.includes(m)).forEach(m => fel.push(`${n}: bildfilen för ${m} har ingen markering`));
   }
   O.figurer(bocker, tab);
@@ -189,6 +200,7 @@ for (const [dk, serie, id, kalla] of TEXTER) {
   }
 }
 alla.forEach(x => console.log('  ' + x));
+if (vantar) console.warn(`VÄNTAR: ${vantar} bild${vantar === 1 ? '' : 'er'} som inte finns än (se ovan) – bygg om när bildfilen ligger i img/`);
 if (raka) console.warn(`VARNING: ${raka} block med raka citattecken (se ovan) – källtexterna ska ha svenska ”…”`);
 if (felTotalt) { console.error(`${felTotalt} fel – inget skrivet för texterna med fel`); process.exitCode = 1; }
 else if (KOLL) { console.log(skillnader ? `${skillnader} filer skiljer` : 'alla filer som bygget skulle skriva dem'); process.exitCode = skillnader ? 1 : 0; }

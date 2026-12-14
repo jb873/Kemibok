@@ -2443,7 +2443,358 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   }
 }
 
+// =====================================================================================================================
+// Kapitel 1 Materia, delkapitel 4 "Periodiska systemet", text A "Periodiska systemets uppbyggnad", B "Ädelgaserna",
+// C "Alkalimetallerna" och D "Halogenerna" (arbetsordern Kap1-D4-A-D, 2026-12-14). Alla på Standard och Enkel.
+//
+//   m4-a1  Syrets ruta (struktur)                                  m4-c1  Skalmodeller av litium, natrium och kalium (struktur)
+//   m4-a2  Syre och natrium i tabellen (struktur)                  (m4-c2 är en AI-bild som Joachim gör: nyckla-gron.js)
+//   m4-a3  Metaller, icke-metaller och familjer (struktur)         m4-c3  Alkalimetallerna och vad de används till (lista)
+//   m4-b1  Skalmodeller av helium, neon och argon (struktur)       m4-d1  Fluor och klor bredvid neon och argon (jämförelse)
+//   m4-b2  Neon och natrium (struktur, jämförelse)                 m4-d2  Halogenerna vid rumstemperatur (struktur)
+//   m4-b3  Ädelgaserna och vad de används till (lista)             m4-d3  Natrium och klor bildar koksalt (struktur)
+//   m4-b4  Hur radon tar sig in i ett hus (förlopp, steg 1–4)      m4-d4  Halogenernas föreningar och användning (lista)
+//
+// Periodiska systemet: kemin hade en figur, inte en komponent – Repetitionens periodiska-systemet-forenklat.svg
+// (bilder-svg.js), med perioderna 1–3 och grupptonerna. Den räcker inte (A3 behöver övergångsmetallerna i period 4–7),
+// så tabellen ritas här i samma uppbyggnad (rutor i 18 grupper, rutorna i varje period i grupperna som finns där) med alla
+// sju perioderna, utan lantanoider och aktinoider (ordern). Samma funktion (tabell4) ritar A2 och A3. Halvmetallerna är
+// trappans sju (bor, kisel, germanium, arsenik, antimon, tellur, astat; underlaget: böckerna skiljer, inget tal i texten);
+// i period 7 följer tenness och oganesson raden ovanför (astat, radon). Tonplattorna i A3 är grupptonerna från h1:
+// metaller sand #e8d6a6, halvmetaller grön #c8d8b3, icke-metaller blå #bfd2dc.
+// Skalmodellerna som m2 (kärnan en grå skiva som i m2-b3, ringarna i textfärg) men med elektronerna i två färger (ordern):
+// valenselektronerna i signaturfärgen, de inre i textfärgen, båda med vitt minustecken. Fullt yttersta skal markeras inte.
+// Samma skalradier i alla modeller (A2 mindre), så att skalen går att jämföra mellan bilderna.
+// Halogenernas färger i D2 (ordern: ljusa toner, ingen genomskinlighet): fluor ljusgul, klor gulgrön, bromångan ljust
+// rödbrun, den flytande bromen rödbrun, jodkristallerna gråsvarta; kolvarnas proppar grå. Radonet i B4 som prickar i
+// signaturfärgen; marken som i h3 (jordlagret i vedens färg, berggrunden i den ljusa grå tonen #d6d2c8), grunden grå.
+// Listorna B3, C3 och D4 som h2-c4: namnet i signaturfärg och fetstil, användningen bredvid, en rad under listan.
+const UT7 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'periodiska-systemet', 'img');
+const S7 = skrivare(UT7), F7 = id => `m4-${id}.svg`;
+const TON4 = { metall: '#e8d6a6', halvmetall: '#c8d8b3', ickemetall: '#bfd2dc' };
+const FARG4 = { fluor: '#f2e9b0', klor: '#d4e09c', bromAnga: '#e3b8a8', brom: '#8e3b2a', jod: '#45434a' };
+
+// ---------- periodiska systemet ----------
+// grupperna som finns i varje period (utan lantanoider och aktinoider)
+const GRUPPER4 = p => p === 1 ? [1, 18] : p <= 3 ? [1, 2, 13, 14, 15, 16, 17, 18] : Array.from({ length: 18 }, (_, i) => i + 1);
+const HALV4 = ['2,13', '3,14', '4,14', '4,15', '5,15', '5,16', '6,17', '7,17'];
+const ICKE4 = ['1,1', '1,18', '2,14', '2,15', '2,16', '2,17', '2,18', '3,15', '3,16', '3,17', '3,18', '4,16', '4,17', '4,18', '5,17', '5,18', '6,18', '7,18'];
+const kat4 = (p, g) => HALV4.includes(`${p},${g}`) ? 'halvmetall' : ICKE4.includes(`${p},${g}`) ? 'ickemetall' : 'metall';
+// o: x0, y0, P (steg mellan rutorna), c (rutans sida), stil(p, g) → { fill, stroke, sw }
+const rutaXY4 = (o, p, g) => [o.x0 + (g - 1) * o.P, o.y0 + (p - 1) * o.P];
+function tabell4(o) {
+  let ut = '  <g data-del="tabell">\n';
+  for (let p = 1; p <= 7; p++) for (const g of GRUPPER4(p)) {
+    const [x, y] = rutaXY4(o, p, g), s = o.stil(p, g);
+    ut += `  <rect class="ruta" data-period="${p}" data-grupp="${g}" data-kat="${kat4(p, g)}" x="${r2(x)}" y="${r2(y)}" width="${o.c}" height="${o.c}" rx="1.5" fill="${s.fill}" stroke="${s.stroke}" stroke-width="${s.sw}"${s.extra ? ' ' + s.extra : ''}/>\n`;
+  }
+  return ut + '  </g>\n';
+}
+
+// ---------- skalmodellerna ----------
+const R4 = [14, 26, 38, 50], ER4 = 4.6, KR4 = 7;
+// en elektron: fylld cirkel med vitt minustecken (som atommodeller.js), i signaturfärg om den är en valenselektron
+const elektron4 = (x, y, r, valens, skal) => `    <circle class="elektron" data-skal="${skal}" data-valens="${valens ? 1 : 0}" cx="${r2(x)}" cy="${r2(y)}" r="${r}" fill="${valens ? SIGN : INK}" stroke="#ffffff" stroke-width="1.2"/>\n` +
+  `    <path d="M${r2(x - r * 0.5)} ${r2(y)}H${r2(x + r * 0.5)}" stroke="#ffffff" stroke-width="${r2(Math.max(1.2, r * 0.36))}" stroke-linecap="round"/>\n`;
+// skal: antalet elektroner inifrån och ut; o.R radierna, o.er elektronens radie, o.kr kärnans radie, o.tom antal tomma platser
+// i det yttersta skalet (streckade ringar). Åtta platser i ett skal med 7 eller 8 (start −67,5° som i m2), annars jämnt från −90°.
+function skal4(namn, cx, cy, skal, o = {}) {
+  const R = o.R || R4, er = o.er || ER4, kr = o.kr || KR4, tom = o.tom || 0, sista = skal.length - 1;
+  let ut = `  <g data-atomslag="${namn}" data-e="${skal.join(',')}"${tom ? ` data-tom="${tom}"` : ''}>\n` + karnskiva(cx, cy, kr);
+  skal.forEach((e, k) => { ut += `    <circle class="bana" data-skal="${k + 1}" cx="${r2(cx)}" cy="${r2(cy)}" r="${R[k]}" fill="none" stroke="${INK}" stroke-width="${o.bana || 2}"/>\n`; });
+  skal.forEach((e, k) => {
+    const platser = k === sista ? e + tom : e, start = platser >= 7 ? -67.5 : -90;
+    for (let i = 0; i < platser; i++) {
+      const v = rad(start + 360 / platser * i), x = cx + R[k] * Math.cos(v), y = cy + R[k] * Math.sin(v);
+      // den tomma platsen överst till höger (första läget), elektronerna på de andra
+      if (k === sista && i < tom) ut += `    <circle class="tom-plats" data-skal="${k + 1}" cx="${r2(x)}" cy="${r2(y)}" r="${er}" fill="${VATE}" stroke="${SIGN}" stroke-width="1.8" stroke-dasharray="2.6 1.6"/>\n`;
+      else ut += elektron4(x, y, er, k === sista, k + 1);
+    }
+  });
+  return ut + '  </g>\n';
+}
+const yttre4 = (skal, o = {}) => (o.R || R4)[skal.length - 1] + (o.er || ER4);
+
+// ---------- A1. Syrets ruta (struktur) ----------
+// En förstorad ruta som i periodiska systemet: atomnumret överst, tecknet stort, namnet och atommassan under. Etiketterna
+// till höger, var och en med en tunn linje till sin del.
+{
+  const HH = 168, X = 64, Y = 8, B = 140, H = 152, cx = X + B / 2, LX = 296;
+  const DELAR = [['atomnummer', '8', 40, 22, 7, 'atomnummer'], ['tecken', 'O', 100, 58, 21, 'kemiskt tecken'], ['namn', 'syre', 128, 19, 18, 'namn'], ['atommassa', '16,00 u', 151, 16, 30, 'atommassa']];
+  let ut = rekt(X, Y, B, H, VATE, `rx="4" stroke="${INK}" stroke-width="2" data-del="ruta"`);
+  for (const [del, t, y, fs, hb, etikett] of DELAR) {
+    const mitt = y - fs * 0.34;
+    ut += txt(cx, y, t, `font-size="${fs}"${del === 'tecken' ? ' font-weight="bold"' : ''} data-del="${del}"`);
+    ut += linje(cx + hb + 6, mitt, LX - 8, mitt, INK, 1, `data-ledare="${del}"`) + cirkel(cx + hb + 6, mitt, 2, INK, 'none', 0, `data-ledare="${del}"`);
+    ut += txt(LX, mitt + 5, etikett, `font-size="15" text-anchor="start" data-etikett="${del}"`);
+  }
+  S7.skriv(F7('a1'), W, HH, 'Syrets ruta i periodiska systemet: överst atomnumret 8, i mitten det kemiska tecknet O, under det namnet syre och nederst atommassan 16,00 u. Etiketter till höger: atomnummer, kemiskt tecken, namn, atommassa.', ut);
+}
+
+// ---------- A2. Syre och natrium i tabellen (struktur) ----------
+// Tabellen med period 2 och 3 i papperstonen och tydliga kanter, de andra perioderna med tunna grå kanter. Syres och
+// natriums rutor i signaturfärg; från rutan en linje rakt ner genom sin grupp till skalmodellen.
+const A2_4 = { x0: 80, y0: 22, P: 16, c: 14 };
+{
+  const HH = 248, o = A2_4, AO = { R: [10, 18, 26], er: 3.6, kr: 5.5 };
+  const MARK = { '2,16': 'syre', '3,1': 'natrium' };
+  o.stil = (p, g) => MARK[`${p},${g}`] ? { fill: SIGN, stroke: INK, sw: 1.2, extra: `data-markerad="${MARK[`${p},${g}`]}"` }
+    : p === 2 || p === 3 ? { fill: VATE, stroke: INK, sw: 1.1 } : { fill: 'none', stroke: GRA, sw: 0.8 };
+  let ut = tabell4(o);
+  const mx = g => o.x0 + (g - 1) * o.P + o.c / 2, my = p => o.y0 + (p - 1) * o.P + o.c / 2;
+  ut += txt(mx(1), 15, 'grupp 1', 'font-size="14" data-grupp-etikett="1"') + txt(mx(16), 15, 'grupp 16', 'font-size="14" data-grupp-etikett="16"');
+  ut += txt(o.x0 - 7, my(2) + 5, 'period 2', 'font-size="14" text-anchor="end" data-period-etikett="2"') + txt(o.x0 - 7, my(3) + 5, 'period 3', 'font-size="14" text-anchor="end" data-period-etikett="3"');
+  const botten = o.y0 + 6 * o.P + o.c, cy = botten + 14 + yttre4([2, 8, 1], AO);
+  const ATOM = [{ namn: 'Natrium', p: 3, g: 1, skal: [2, 8, 1], rader: ['period 3: tre skal', 'grupp 1: en valenselektron'], tx: 94 },
+    { namn: 'Syre', p: 2, g: 16, skal: [2, 6], rader: ['period 2: två skal', 'grupp 16: sex valenselektroner'], tx: mx(16) }];
+  for (const a of ATOM) {
+    const x = mx(a.g), r = yttre4(a.skal, AO);
+    ut += linje(x, my(a.p) + o.c / 2, x, cy - r - 2, SIGN, 2, `data-ledare="${a.namn.toLowerCase()}"`);
+    ut += skal4(a.namn, x, cy, a.skal, AO);
+    ut += txt(x + r + 7, cy + 5, a.namn, `font-size="15" font-weight="bold" text-anchor="start" data-under="${a.namn}"`);
+    ut += flera(a.tx, botten + 14 + 2 * yttre4([2, 8, 1], AO) + 18, a.rader, 14, 16, `data-under="${a.namn}"`);
+  }
+  S7.skriv(F7('a2'), W, HH, 'Periodiska systemet med period 2 och 3 framhävda. Syres ruta i period 2 och grupp 16 och natriums ruta i period 3 och grupp 1 är gröna, med linjer ner till skalmodellerna. Syre: period 2, två skal, grupp 16, sex valenselektroner. Natrium: period 3, tre skal, grupp 1, en valenselektron.', ut);
+}
+
+// ---------- A3. Metaller, icke-metaller och familjer (struktur) ----------
+// Tabellen i tre tonplattor (förklaring under). Familjernas namn ovanför grupp 1, 2, 17 och 18, var och en med ett
+// kort streck ner till sin grupp; namnen för grupp 2 och 17 står i period 1, där de grupperna inte har några rutor.
+// Övergångsmetallerna med en klammer över grupp 3–12.
+const A3_4 = { x0: 23, y0: 30, P: 22, c: 20 };
+{
+  const HH = 220, o = A3_4;
+  o.stil = (p, g) => ({ fill: TON4[kat4(p, g)], stroke: INK, sw: 0.9 });
+  let ut = tabell4(o);
+  const vx = g => o.x0 + (g - 1) * o.P, mx = g => vx(g) + o.c / 2, ty = p => o.y0 + (p - 1) * o.P;
+  // namnet, och ett streck från namnet ner till gruppens översta ruta
+  const fam = (namn, g, p, y, anchor) => txt(anchor === 'start' ? vx(g) : vx(g) + o.c, y, namn, `font-size="14" text-anchor="${anchor}" data-familj="${g}"`) +
+    linje(mx(g), y + 4, mx(g), ty(p) - 1, INK, 1.2, `data-familj-streck="${g}"`);
+  ut += fam('alkalimetaller', 1, 1, 21, 'start') + fam('ädelgaser', 18, 1, 21, 'end');
+  ut += fam('alkaliska jordartsmetaller', 2, 2, ty(1) + 13, 'start') + fam('halogener', 17, 2, ty(1) + 13, 'end');
+  // övergångsmetallerna: namnet över en klammer som spänner över grupp 3–12
+  const ky = ty(4) - 5;
+  ut += `  <path d="M${vx(3)} ${ky}V${ky - 5}H${vx(12) + o.c}V${ky}" fill="none" stroke="${INK}" stroke-width="1.2" data-klammer="3-12"/>\n`;
+  ut += txt((vx(3) + vx(12) + o.c) / 2, ky - 10, 'övergångsmetaller', 'font-size="14" data-familj="3-12"');
+  // förklaringen till tonplattorna
+  const fy = o.y0 + 6 * o.P + o.c + 22, FORKL = [['metall', 'metaller', 92], ['halvmetall', 'halvmetaller', 196], ['ickemetall', 'icke-metaller', 318]];
+  for (const [k, t, x] of FORKL) ut += rekt(x - 20, fy - 11, 14, 14, TON4[k], `rx="1.5" stroke="${INK}" stroke-width="0.9" data-forklaring="${k}"`) + txt(x, fy + 1, t, 'font-size="14" text-anchor="start"');
+  S7.skriv(F7('a3'), W, HH, 'Periodiska systemet i tre toner: metaller till vänster och i mitten, icke-metaller uppe till höger och halvmetaller längs en trappa mellan dem. Väte är en icke-metall. Ovanför grupperna står alkalimetaller (grupp 1), alkaliska jordartsmetaller (grupp 2), övergångsmetaller (grupp 3–12), halogener (grupp 17) och ädelgaser (grupp 18).', ut);
+}
+
+// ---------- B1. Skalmodeller av helium, neon och argon (struktur) ----------
+const B1_4 = [{ namn: 'Helium', skal: [2], x: 80 }, { namn: 'Neon', skal: [2, 8], x: 220 }, { namn: 'Argon', skal: [2, 8, 8], x: 360 }];
+{
+  const cy = 50, ny = cy + yttre4([2, 8, 8]) + 22, HH = Math.ceil(ny + 10);
+  let ut = '';
+  for (const a of B1_4) ut += skal4(a.namn, a.x, cy, a.skal) + txt(a.x, ny, a.namn, `font-size="16" font-weight="bold" data-under="${a.namn}"`);
+  S7.skriv(F7('b1'), W, HH, 'Tre skalmodeller i rad. Helium med två elektroner i ett skal, neon med två och åtta, argon med två, åtta och åtta. Elektronerna i det yttersta skalet är gröna.', ut);
+}
+
+// ---------- B2. Neon och natrium (struktur, jämförelse) ----------
+// Atomnumren står mellan modellerna, var och en med ett streck till sin atom.
+{
+  const cy = 52, NE = 92, NA = 348, rNe = yttre4([2, 8]), rNa = yttre4([2, 8, 1]), ny = cy + rNa + 22, HH = Math.ceil(ny + 42);
+  let ut = skal4('Neon', NE, cy, [2, 8]) + skal4('Natrium', NA, cy, [2, 8, 1]);
+  ut += txt(220, cy - 6, 'atomnummer 10', 'font-size="14" data-atomnummer="10"') + linje(166, cy - 11, NE + rNe + 6, cy - 11, INK, 1, 'data-ledare="neon"');
+  ut += txt(220, cy + 20, 'atomnummer 11', 'font-size="14" data-atomnummer="11"') + linje(274, cy + 15, NA - rNa - 6, cy + 15, INK, 1, 'data-ledare="natrium"');
+  ut += txt(NE, ny, 'Neon', 'font-size="16" font-weight="bold" data-under="Neon"') + flera(NE, ny + 18, ['fullt yttersta skal', 'reagerar nästan aldrig'], 14, 16, 'data-under="Neon"');
+  ut += txt(NA, ny, 'Natrium', 'font-size="16" font-weight="bold" data-under="Natrium"') + flera(NA, ny + 18, ['en valenselektron', 'reagerar mycket lätt'], 14, 16, 'data-under="Natrium"');
+  S7.skriv(F7('b2'), W, HH, 'Två skalmodeller. Neon, atomnummer 10, med två och åtta elektroner: fullt yttersta skal, reagerar nästan aldrig. Natrium, atomnummer 11, med två, åtta och en elektron: en valenselektron, reagerar mycket lätt.', ut);
+}
+
+// ---------- Listorna B3, C3 och D4 (som h2-c4) ----------
+function lista4(id, rader, sist, titel) {
+  const XE = 6, XK = 104, LH = 17, Y0 = 4;
+  let ut = '', y = Y0;
+  rader.forEach(([namn, anv], i) => {
+    const RH = 16 + anv.length * LH, mitt = y + RH / 2, y1 = mitt - (anv.length - 1) * LH / 2 + 5;
+    ut += `  <g data-rad="${i + 1}">\n` + (i ? linje(4, y, W - 4, y, INK, 0.7, 'data-skiljelinje="1"') : '');
+    ut += txt(XE, mitt + 5, namn, `font-size="16" font-weight="bold" fill="${SIGN}" text-anchor="start" data-namn="1"`) + flera(XK, y1, anv, 15, LH, 'text-anchor="start" data-anvandning="1"') + '  </g>\n';
+    y += RH;
+  });
+  ut += linje(4, y, W - 4, y, INK, 1.2, 'data-skiljelinje="1"') + txt(XE, y + 24, sist, 'font-size="15" font-style="italic" text-anchor="start" data-sist="1"');
+  S7.skriv(F7(id), W, Math.ceil(y + 34), titel, ut);
+}
+lista4('b3', [['helium', ['ballonger, kylning i magnetkameror']], ['neon', ['skyltar']], ['argon', ['skyddsgas vid svetsning, isolerfönster']], ['krypton', ['isolerfönster']], ['xenon', ['starka lampor']]],
+  'används för att de inte reagerar', 'Lista över ädelgaser och vad de används till: helium i ballonger och för kylning i magnetkameror, neon i skyltar, argon som skyddsgas vid svetsning och i isolerfönster, krypton i isolerfönster och xenon i starka lampor. Under listan: används för att de inte reagerar.');
+lista4('c3', [['litium', ['batterier i mobiler, datorer och elbilar']], ['natrium', ['koksalt (natriumklorid)']], ['kalium', ['konstgödsel']]],
+  'nästan alltid i föreningar', 'Lista: litium i batterier i mobiler, datorer och elbilar, natrium i koksalt (natriumklorid) och kalium i konstgödsel. Under listan: nästan alltid i föreningar.');
+lista4('d4', [['klor', ['dödar bakterier i bassänger och dricksvatten,', 'plasten PVC']], ['jod', ['sårvård, joderat salt']], ['fluor', ['fluorid i tandkräm']]],
+  'grundämnet giftigt · föreningen nyttig', 'Lista: klor dödar bakterier i bassänger och dricksvatten och används för plasten PVC, jod används vid sårvård och i joderat salt, och fluorid finns i tandkräm. Under listan: grundämnet giftigt, föreningen nyttig.');
+
+// ---------- B4. Hur radon tar sig in i ett hus (förlopp, steg 1–4) ----------
+// Genomskärning: luft, jordlager och berggrund som i h3; ett hus med grund på marken. Radonet som prickar i signaturfärgen:
+// i berget (1), längs en spricka upp genom berget och jorden (2), in genom en springa i grunden (3), i rummets luft (4).
+const B4_4 = { LY: 120, BY: 146, HH: 240, HX1: 244, HX2: 396, GY: 112, SP: 268 };
+{
+  const { LY, BY, HH, HX1, HX2, GY, SP } = B4_4;
+  const prick = (x, y, steg) => cirkel(x, y, 3.2, SIGN, INK, 0.6, `data-radon="${steg}"`);
+  let ut = '  <g data-del="mark">\n';
+  ut += rekt(0, LY, W, BY - LY, VED, 'data-del="jord"');
+  ut += `  <path d="M0 ${BY}H${W}V${HH}H0Z" fill="${KALK}" stroke="${INK}" stroke-width="1" data-del="berggrund"/>\n`;
+  ut += linje(0, LY, W, LY, INK, 2.5, 'data-del="markyta"') + '  </g>\n';
+  // sprickan i berget, från djupet upp till jorden
+  const SPRICKA = [[150, 236], [166, 214], [156, 196], [180, 176], [172, 160], [192, BY]];
+  ut += `  <path d="M${SPRICKA.map(p => p.join(' ')).join('L')}" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round" data-del="spricka"/>\n`;
+  // huset: grunden (grå platta med en springa), väggarna och taket
+  ut += `  <g data-del="hus">\n` + rekt(HX1 - 8, GY, SP - 4 - (HX1 - 8), 14, GRA, `stroke="${INK}" stroke-width="1.2" data-del="grund"`) + rekt(SP + 4, GY, HX2 + 8 - SP - 4, 14, GRA, `stroke="${INK}" stroke-width="1.2" data-del="grund"`) +
+    rekt(HX1, 50, HX2 - HX1, GY - 50, VATE, `stroke="${INK}" stroke-width="1.8" data-del="vagg"`) +
+    `  <path d="M${HX1 - 12} 52L${(HX1 + HX2) / 2} 10L${HX2 + 12} 52Z" fill="${VATE}" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round" data-del="tak"/>\n  </g>\n`;
+  // 1 radonet bildas i berget
+  [[34, 210], [52, 222], [70, 206], [90, 220], [108, 208], [126, 224], [60, 230]].forEach(([x, y]) => { ut += prick(x, y, 1); });
+  ut += steg6(10, 172, 1, 'uran i berggrunden', 'start') + txt(24, 188, 'sönderfaller: radon', 'font-size="14" text-anchor="start" data-steg-rad="1"');
+  // 2 upp genom sprickan och jorden
+  [[160, 222], [168, 188], [184, 166], [210, 134], [236, 128]].forEach(([x, y]) => { ut += prick(x, y, 2); });
+  ut += pil6(196, 196, 206, 166, 'data-steg-pil="2"') + pil6(204, 143, SP - 8, 133, 'data-steg-pil="2"');
+  ut += steg6(218, 182, 2, 'radon tar sig upp genom', 'start') + txt(232, 198, 'sprickor och jord', 'font-size="14" text-anchor="start" data-steg-rad="2"');
+  // 3 in genom springan i grunden
+  ut += prick(SP, 132, 3) + pil6(SP, 136, SP, 92, 'data-steg-pil="3"');
+  ut += steg6(HX1 - 16, 82, 3, 'läcker in', 'end') + txt(HX1 - 16, 98, 'genom grunden', 'font-size="14" text-anchor="end" data-steg-rad="3"');
+  // 4 i rummets luft
+  [[296, 96], [318, 80], [344, 98], [366, 74], [286, 68]].forEach(([x, y]) => { ut += prick(x, y, 4); });
+  ut += steg6(330, 62, 4, 'andas in', 'middle');
+  S7.skriv(F7('b4'), W, HH, 'Genomskärning av ett hus på berggrund i fyra steg. 1: uran i berggrunden sönderfaller och radon bildas, prickar i berget. 2: radonet tar sig upp genom sprickor och jord. 3: det läcker in genom grunden. 4: det andas in i huset.', ut);
+}
+
+// ---------- C1. Skalmodeller av litium, natrium och kalium (struktur) ----------
+const C1_4 = [{ namn: 'Litium', skal: [2, 1], x: 66 }, { namn: 'Natrium', skal: [2, 8, 1], x: 200 }, { namn: 'Kalium', skal: [2, 8, 8, 1], x: 360 }];
+{
+  const cy = 60, ny = cy + yttre4([2, 8, 8, 1]) + 22, HH = Math.ceil(ny + 10);
+  let ut = '';
+  for (const a of C1_4) ut += skal4(a.namn, a.x, cy, a.skal) + txt(a.x, ny, a.namn, `font-size="16" font-weight="bold" data-under="${a.namn}"`);
+  S7.skriv(F7('c1'), W, HH, 'Tre skalmodeller. Litium med två skal, natrium med tre och kalium med fyra. Alla har en enda grön elektron i det yttersta skalet.', ut);
+}
+
+// ---------- D1. Fluor och klor bredvid neon och argon (struktur, jämförelse) ----------
+// Två par, åtskilda av ett tunt streck. Den tomma platsen i halogenernas yttersta skal en streckad ring.
+const D1_4 = [{ namn: 'Fluor', skal: [2, 7], tom: 1, x: 56, rader: ['sju', 'valenselektroner'] }, { namn: 'Neon', skal: [2, 8], x: 164, rader: ['fullt', 'yttersta skal'] },
+  { namn: 'Klor', skal: [2, 8, 7], tom: 1, x: 280, rader: ['sju', 'valenselektroner'] }, { namn: 'Argon', skal: [2, 8, 8], x: 386, rader: ['fullt', 'yttersta skal'] }];
+{
+  const cy = 50, ny = cy + yttre4([2, 8, 8]) + 22, HH = Math.ceil(ny + 42);
+  let ut = linje(222, 8, 222, HH - 8, INK, 1, 'data-del="delare"');
+  for (const a of D1_4) ut += skal4(a.namn, a.x, cy, a.skal, { tom: a.tom }) + txt(a.x, ny, a.namn, `font-size="16" font-weight="bold" data-under="${a.namn}"`) +
+    flera(a.x, ny + 18, a.rader, 14, 16, `data-under="${a.namn}"`);
+  S7.skriv(F7('d1'), W, HH, 'Två par skalmodeller. Fluor med två och sju elektroner och en tom plats bredvid neon med två och åtta. Klor med två, åtta och sju elektroner och en tom plats bredvid argon med två, åtta och åtta.', ut);
+}
+
+// ---------- D2. Halogenerna vid rumstemperatur (struktur) ----------
+// Fyra slutna rundkolvar med propp. Gasen fyller kolven; bromen är en vätska i botten med ånga ovanför; jodens
+// kristaller ligger i botten av en annars tom kolv.
+const D2_4 = [{ namn: 'fluor', form: 'gas', x: 60 }, { namn: 'klor', form: 'gas', x: 167 }, { namn: 'brom', form: 'vätska', x: 274 }, { namn: 'jod', form: 'fast', x: 381 }];
+{
+  const KY = 86, KR = 34, HB = 9, HH = 172;
+  let ut = '';
+  for (const k of D2_4) {
+    const x = k.x, hy = KY - Math.sqrt(KR * KR - HB * HB);
+    const kropp = `M${x - HB} 30V${r2(hy)}A${KR} ${KR} 0 1 0 ${x + HB} ${r2(hy)}V30Z`;
+    const fyll = k.namn === 'fluor' ? FARG4.fluor : k.namn === 'klor' ? FARG4.klor : k.namn === 'brom' ? FARG4.bromAnga : 'none';
+    ut += `  <g data-kolv="${k.namn}" data-form="${k.form}">\n  <path d="${kropp}" fill="${fyll}" data-innehall="${k.namn === 'jod' ? 'luft' : k.namn === 'brom' ? 'anga' : 'gas'}"/>\n`;
+    if (k.namn === 'brom') { const yv = KY + 16, hv = Math.sqrt(KR * KR - 16 * 16);
+      ut += `  <path d="M${r2(x - hv)} ${yv}A${KR} ${KR} 0 0 0 ${r2(x + hv)} ${yv}Z" fill="${FARG4.brom}" data-innehall="vatska"/>\n`; }
+    if (k.namn === 'jod') [[-15, 112, 10], [-4, 114, 8], [8, 111, 11], [19, 113, 8], [2, 105, 8]].forEach(([dx, y, s]) => {
+      ut += `  <path d="M${x + dx - s / 2} ${y}L${x + dx} ${y - s * 0.7}L${x + dx + s / 2} ${y}L${x + dx} ${y + s * 0.4}Z" fill="${FARG4.jod}" stroke="${INK}" stroke-width="0.8" data-innehall="kristall"/>\n`; });
+    ut += `  <path d="${kropp}" fill="none" stroke="${INK}" stroke-width="2" stroke-linejoin="round" data-del="glas"/>\n`;
+    ut += rekt(x - HB - 3, 20, 2 * HB + 6, 14, GRA, `rx="2" stroke="${INK}" stroke-width="1.2" data-del="propp"`) + '  </g>\n';
+    ut += txt(x, 146, k.namn, `font-size="16" font-weight="bold" data-under="${k.namn}"`) + txt(x, 163, k.form, `font-size="14" data-under="${k.namn}"`);
+  }
+  S7.skriv(F7('d2'), W, HH, 'Fyra slutna kolvar. Fluor: ljusgul gas. Klor: gulgrön gas. Brom: rödbrun vätska i botten med rödbrun ånga ovanför. Jod: gråsvarta kristaller i botten, fast.', ut);
+}
+
+// ---------- D3. Natrium och klor bildar koksalt (struktur) ----------
+// Tre rutor med plus och pil som i en reaktionsformel (pilen som i m1-c1). Inga joner, inga elektroner.
+const D3_4 = [{ namn: 'natrium', rader: ['mjuk metall', 'reagerar häftigt'], x: 4, w: 114 }, { namn: 'klor', rader: ['giftig', 'gulgrön gas'], x: 144, w: 114 },
+  { namn: 'natriumklorid', rader: ['vitt salt', 'ofarligt', 'finns i maten'], x: 304, w: 132 }];
+{
+  const BY = 8, BH = 104, HH = 120, cy = BY + BH / 2;
+  let ut = '';
+  for (const r of D3_4) {
+    const BW = r.w;
+    ut += rekt(r.x, BY, BW, BH, 'none', `rx="6" stroke="${INK}" stroke-width="1.6" data-ruta="${r.namn}"`);
+    const y0 = cy - (r.rader.length * 17 + 20) / 2 + 14;
+    ut += txt(r.x + BW / 2, y0, r.namn, `font-size="16" font-weight="bold" data-namn="${r.namn}"`) + flera(r.x + BW / 2, y0 + 22, r.rader, 14, 17, `data-egenskap="${r.namn}"`);
+  }
+  ut += txt(131, cy + 8, '+', 'font-size="24" data-term="plus"') + textpil(268, 294, cy, 24, 'data-term="pil"');
+  S7.skriv(F7('d3'), W, HH, 'Tre rutor som en reaktionsformel: natrium, en mjuk metall som reagerar häftigt, plus klor, en giftig gulgrön gas, ger natriumklorid, ett vitt salt som är ofarligt och finns i maten.', ut);
+}
+
+// ---------- Kontroll av delkapitel m4, räknat ur de skrivna filerna ----------
+{
+  const las7 = id => S7.las(F7(id));
+  const TILL7 = new Set([INK, SIGN, VATE, GRA, VED, KALK, '#ffffff', ...Object.values(TON4), ...Object.values(FARG4), 'none'].map(s => s.toLowerCase()));
+  const ID7 = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'b4', 'c1', 'c3', 'd1', 'd2', 'd3', 'd4'];
+  for (const id of ID7) {
+    const s = las7(id), namn = 'm4-' + id.toUpperCase();
+    const vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
+    kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 250, `${vb[1]} × ${vb[2]}`);
+    const fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
+    kolla(`${namn} minsta text`, Math.min(...fs) >= MINTEXT, `${Math.min(...fs)} enheter`);
+    const farg = [...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()), utanfor = [...new Set(farg.filter(f => !TILL7.has(f)))];
+    kolla(`${namn} palett`, !utanfor.length, utanfor.length ? 'utanför: ' + utanfor.join(', ') : `${new Set(farg).size} färger, alla i paletten`);
+    kolla(`${namn} platt`, !/<(linearGradient|radialGradient|filter|pattern|clipPath|image)\b|opacity=/.test(s), 'inga gradienter, filter, urklipp, inbäddade bilder eller genomskinlighet');
+  }
+  const antal = (t, re) => (t.match(re) || []).length;
+  // skalmodellerna: antalet elektroner i varje skal räknat ur filen, valenselektronerna (bara yttersta skalet) i signaturfärg
+  const VANTAT = { a2: { Natrium: '2,8,1', Syre: '2,6' }, b1: { Helium: '2', Neon: '2,8', Argon: '2,8,8' }, b2: { Neon: '2,8', Natrium: '2,8,1' },
+    c1: { Litium: '2,1', Natrium: '2,8,1', Kalium: '2,8,8,1' }, d1: { Fluor: '2,7', Neon: '2,8', Klor: '2,8,7', Argon: '2,8,8' } };
+  for (const [id, atomer] of Object.entries(VANTAT)) {
+    const s = las7(id), rapport = [];
+    let ok = true;
+    for (const [namn, e] of Object.entries(atomer)) {
+      const g = (s.match(new RegExp(`<g data-atomslag="${namn}"[\\s\\S]*?\\n  </g>`)) || [''])[0], skal = e.split(',').map(Number);
+      const per = skal.map((_, k) => antal(g, new RegExp(`class="elektron" data-skal="${k + 1}"`, 'g')));
+      const valens = [...g.matchAll(/class="elektron" data-skal="(\d)" data-valens="(\d)"[^>]*fill="([^"]+)"/g)].every(m => (+m[1] === skal.length) === (m[2] === '1') && (m[3] === (m[2] === '1' ? SIGN : INK)));
+      const ringar = antal(g, /class="bana"/g), tom = antal(g, /class="tom-plats"/g);
+      const rätt = per.join(',') === e && valens && ringar === skal.length && tom === (skal[skal.length - 1] === 7 ? 1 : 0);
+      ok = ok && rätt; rapport.push(`${namn} ${per.join(', ')}${tom ? ' + tom plats' : ''}`);
+    }
+    kolla(`m4-${id.toUpperCase()} skalmodellerna`, ok, rapport.join('; ') + ' (valenselektronerna gröna, de inre i textfärg)');
+  }
+  // tabellen: 90 rutor (2 + 8 + 8 + 4 × 18), 18 grupper och 7 perioder
+  for (const id of ['a2', 'a3']) {
+    const s = las7(id), rutor = [...s.matchAll(/class="ruta" data-period="(\d)" data-grupp="(\d+)" data-kat="(\w+)"/g)];
+    kolla(`m4-${id.toUpperCase()} tabellen`, rutor.length === 90 && new Set(rutor.map(m => m[2])).size === 18 && new Set(rutor.map(m => m[1])).size === 7,
+      `${rutor.length} rutor, ${new Set(rutor.map(m => m[2])).size} grupper, ${new Set(rutor.map(m => m[1])).size} perioder, inga lantanoider eller aktinoider`);
+  }
+  {
+    const s = las7('a2'), mark = [...s.matchAll(/data-period="(\d)" data-grupp="(\d+)"[^>]*fill="([^"]+)"[^>]*data-markerad="(\w+)"/g)];
+    const tydliga = [...s.matchAll(/data-period="(\d)"[^>]*fill="([^"]+)"/g)].filter(m => m[2] === VATE).every(m => m[1] === '2' || m[1] === '3');
+    kolla('m4-A2 syre och natrium', mark.length === 2 && mark.some(m => m[1] === '2' && m[2] === '16' && m[4] === 'syre') && mark.some(m => m[1] === '3' && m[2] === '1' && m[4] === 'natrium') && mark.every(m => m[3] === SIGN) && tydliga,
+      'syre i period 2 grupp 16 och natrium i period 3 grupp 1 i signaturfärg; bara period 2 och 3 i papperstonen');
+  }
+  {
+    const s = las7('a3'), rutor = [...s.matchAll(/data-period="(\d)" data-grupp="(\d+)" data-kat="(\w+)"[^>]*fill="([^"]+)"/g)];
+    const n = k => rutor.filter(m => m[3] === k).length, vate = rutor.find(m => m[1] === '1' && m[2] === '1');
+    const tonRatt = rutor.every(m => m[4] === TON4[m[3]]);
+    const fam = ['1', '2', '17', '18', '3-12'].every(g => s.includes(`data-familj="${g}"`)) && ['alkalimetaller', 'alkaliska jordartsmetaller', 'övergångsmetaller', 'halogener', 'ädelgaser'].every(t => s.includes(`>${t}</text>`));
+    kolla('m4-A3 tonerna och familjerna', tonRatt && vate[3] === 'ickemetall' && n('halvmetall') === 8 && fam && antal(s, /data-forklaring=/g) === 3,
+      `${n('metall')} metaller, ${n('halvmetall')} halvmetaller, ${n('ickemetall')} icke-metaller (väte icke-metall); fem familjenamn; förklaring med tre toner`);
+  }
+  {
+    const s = las7('a1'), delar = ['atomnummer', 'tecken', 'namn', 'atommassa'].filter(d => s.includes(`data-del="${d}"`) && s.includes(`data-etikett="${d}"`) && s.includes(`data-ledare="${d}"`));
+    kolla('m4-A1 rutans delar', delar.length === 4 && />8</.test(s) && />O</.test(s) && />syre</.test(s) && />16,00 u</.test(s), '8, O, syre och 16,00 u, var och en med etikett och linje');
+  }
+  {
+    const s = las7('b4'), steg = [...new Set([...s.matchAll(/data-steg="(\d)"/g)].map(m => +m[1]))].sort().join(',');
+    const prickar = [1, 2, 3, 4].map(k => antal(s, new RegExp(`data-radon="${k}"`, 'g')));
+    kolla('m4-B4 stegen', steg === '1,2,3,4' && prickar.every(n => n > 0) && /data-del="berggrund"[^>]*/.test(s) && s.includes(`fill="${KALK}"`) && !/\d+ ?Bq/.test(s),
+      `steg ${steg}; radonprickar ${prickar.join(', ')} i steg 1–4; berggrunden i h3:s grå; inga halter`);
+  }
+  {
+    const s = las7('d2'), kolvar = [...s.matchAll(/data-kolv="(\w+)" data-form="([^"]+)"/g)].map(m => `${m[1]} ${m[2]}`).join(', ');
+    kolla('m4-D2 kolvarna', kolvar === 'fluor gas, klor gas, brom vätska, jod fast' && antal(s, /data-innehall="kristall"/g) >= 4 && /data-innehall="vatska"/.test(s), kolvar);
+  }
+  {
+    const s = las7('d3');
+    kolla('m4-D3 inga joner', ['natrium', 'klor', 'natriumklorid'].every(n => s.includes(`data-ruta="${n}"`)) && /data-term="pil"/.test(s) && /data-term="plus"/.test(s) && !/jon|elektron|[⁺⁻]/.test(s), 'tre rutor, plus och pil; inga joner eller elektroner');
+  }
+  for (const [id, n] of [['b3', 5], ['c3', 3], ['d4', 3]]) {
+    const s = las7(id);
+    kolla(`m4-${id.toUpperCase()} listan`, antal(s, /data-rad="/g) === n && antal(s, /data-sist="1"/g) === 1, `${n} rader och en rad under listan`);
+  }
+}
+
 const fel = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'OK ' : 'FEL'} ${k.namn}: ${k.info}`));
-console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
+console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)}, ${S7.antal} till ${path.relative(path.join(__dirname, '..'), UT7)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
 process.exitCode = fel.length ? 1 : 0;
