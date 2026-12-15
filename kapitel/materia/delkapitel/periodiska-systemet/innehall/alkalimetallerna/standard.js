@@ -44,6 +44,7 @@ Bok.niva('standard', {
         { typ: 'text', text: '\\[\\text{natrium} + \\text{vatten} \\rightarrow \\text{natriumhydroxid} + \\text{vätgas}\\]' },
         { typ: 'text', text: 'Reaktionen avger värme. När vätgasen blandas med luften kan värmen få den att börja brinna. Med kalium är reaktionen ofta så häftig att vätgasen tänds direkt. Efter reaktionen är vattnet *basiskt|basisk*. Ordet ”alkalisk” betyder ”basisk”, och det är därifrån familjen har fått sitt namn. Vad det innebär att en lösning är basisk förklaras i kapitlet om syror och baser.' },
         // [BILD C2: litium, natrium och kalium i vatten, struktur]
+        { typ: 'figur', namn: 'bild', bild: 'img/m4-c2.webp', bredd: 2038, hojd: 771, beskrivning: 'Tre glasskålar med vatten. I den vänstra bubblar en bit litium lugnt, i den mittersta fräser en bit natrium kraftigt, och i den högra brinner vätgasen med en violett låga kring en bit kalium.', bildtext: 'Från vänster litium, natrium och kalium i vatten. Reaktionen blir häftigare nedåt i gruppen, och med kalium tar vätgasen eld.' },
         { typ: 'text', text: 'Reaktionen med vatten blir häftigare ju längre ner i gruppen atomslaget står. Litium reagerar förhållandevis lugnt. Natrium reagerar häftigt och kalium mycket häftigt. Rubidium reagerar ännu häftigare.' }
       ]
     },

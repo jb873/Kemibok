@@ -54,6 +54,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: '\\[\\text{natrium} + \\text{vatten} \\rightarrow \\text{natriumhydroxid} + \\text{vätgas}\\]' },
         // [BILD C2: litium, natrium och kalium i vatten, struktur]
+        { typ: 'figur', namn: 'bild', bild: 'img/m4-c2.webp', bredd: 2038, hojd: 771, beskrivning: 'Tre glasskålar med vatten. I den vänstra bubblar en bit litium lugnt, i den mittersta fräser en bit natrium kraftigt, och i den högra brinner vätgasen med en violett låga kring en bit kalium.', bildtext: 'Litium bubblar lugnt, natrium fräser och kalium brinner.' },
         { typ: 'rubrik', text: 'Vattnet blir basiskt' },
         { typ: 'text', text: 'Efter reaktionen har vattnet blivit *basiskt|basisk*. Ett annat ord för basisk är alkalisk. Det är därifrån alkalimetallerna har fått sitt namn. Vad basiskt betyder läser du om i kapitlet om syror och baser.' },
         { typ: 'rubrik', text: 'Häftigare längre ner' },

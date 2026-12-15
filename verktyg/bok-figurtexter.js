@@ -220,7 +220,6 @@ module.exports = {
     "alt": "Skalmodeller av litium, natrium och kalium med två, tre och fyra skal och en valenselektron var."
   },
   'm4-c2': {
-    "vantar": "AI-bild som Joachim gör, m4-c2.png nycklad med nyckla-gron.js",
     "standard": "Från vänster litium, natrium och kalium i vatten. Reaktionen blir häftigare nedåt i gruppen, och med kalium tar vätgasen eld.",
     "enkel": "Litium bubblar lugnt, natrium fräser och kalium brinner.",
     "alt": "Tre glasskålar med vatten. I den vänstra bubblar en bit litium lugnt, i den mittersta fräser en bit natrium kraftigt, och i den högra brinner vätgasen med en violett låga kring en bit kalium."
