@@ -1,8 +1,9 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m4 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m5 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
- * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. Fördjupningen har inga figurer.
+ * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
+ * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
  * vantar: en AI-bild som inte är gjord än; bygg-bok.js låter markören stå kvar utan figur tills filen finns. */
 'use strict';
 module.exports = {
@@ -429,5 +430,101 @@ module.exports = {
     "standard": "Människan har gjort fosforns kretslopp till en enkelriktad väg. Slam och urin kan föra en del av fosforn tillbaka till åkrarna.",
     "enkel": "Siffrorna visar vägen till havet. Den gröna pilen visar vägen tillbaka.",
     "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin."
+  },
+  'm5-a1': {
+    "standard": "Laddningen är antalet protoner minus antalet elektroner. Kärnan är densamma i atomen och jonen.",
+    "enkel": "Natriumjonen har en elektron för lite och kloridjonen en för mycket.",
+    "alt": "Skalmodeller av natriumatom och natriumjon samt kloratom och kloridjon med antal protoner och elektroner. Natriumjonen har laddningen plus ett och kloridjonen minus ett."
+  },
+  'm5-a2': {
+    "standard": "Elektronen som natrium lämnar tas upp av klor. Båda jonerna får ädelgasstruktur samtidigt.",
+    "enkel": "Följ siffrorna. En elektron flyttar från natrium till klor.",
+    "alt": "Tre steg: en natriumatom och en kloratom, natriumatomens valenselektron går över till kloratomen, och kvar blir en natriumjon med samma elektroner som neon och en kloridjon med samma elektroner som argon."
+  },
+  'm5-a3': {
+    "standard": "I huvudgrupperna visar gruppen vilken laddning de vanliga enkla jonerna får.",
+    "enkel": "Läs av laddningen ovanför gruppen.",
+    "alt": "Periodiska systemet med jonladdningarna plus ett i grupp 1, plus två i grupp 2, plus tre i grupp 13, minus två i grupp 16 och minus ett i grupp 17, med natriumjon, magnesiumjon, aluminiumjon, oxidjon och kloridjon som exempel."
+  },
+  'm5-a4': {
+    "fordjupning": "Natriumjonen är mycket mindre än natriumatomen, eftersom det yttersta skalet försvinner. Kloridjonen är större än kloratomen.",
+    "alt": "Natriumatom, natriumjon, kloratom och kloridjon i samma skala. Natriumjonen är mycket mindre än atomen och kloridjonen större än atomen."
+  },
+  'm5-b1': {
+    "standard": "Varje natriumjon omges av sex kloridjoner och tvärtom. Mönstret ger saltkornen raka kanter.",
+    "enkel": "Jonerna sitter i ett mönster. Därför ser saltkornen ut som små kuber.",
+    "alt": "Till vänster en modell av natriumklorid där natriumjoner och kloridjoner sitter om vartannat i en kub och en natriumjon har sex kloridjoner runt sig. Till höger förstorade saltkorn formade som kuber."
+  },
+  'm5-b2': {
+    "standard": "Jonernas laddningar avgör hur många joner av varje sort saltet innehåller.",
+    "enkel": "Plus och minus ska bli noll.",
+    "alt": "En kalciumjon med laddningen plus två och två kloridjoner med minus ett ger kalciumklorid. Två natriumjoner med plus ett och en oxidjon med minus två ger natriumoxid. Summan blir noll."
+  },
+  'm5-b3': {
+    "standard": "När ett lager förskjuts hamnar lika laddade joner bredvid varandra, och kristallen spricker.",
+    "enkel": "Plus bredvid plus stöter bort varandra. Därför spricker saltet.",
+    "alt": "Fyra steg: lager av omväxlande positiva och negativa joner, ett lager förskjuts, joner med samma laddning hamnar bredvid varandra och stöter bort varandra, och kristallen spricker."
+  },
+  'm5-b4': {
+    "standard": "I fast salt sitter jonerna fast. I en saltlösning kan de röra sig, och då leder lösningen ström.",
+    "enkel": "Lösningen leder ström, men det fasta saltet gör det inte.",
+    "alt": "Två kretsar. I den ena sitter jonerna fast i ett fast salt och lampan lyser inte. I den andra rör sig jonerna i en saltlösning mot elektroderna och lampan lyser."
+  },
+  'm5-b5': {
+    "standard": "Vattenmolekylernas laddade sidor drar loss jonerna och omger dem.",
+    "enkel": "Följ siffrorna. Vattnet drar loss en jon i taget.",
+    "alt": "Tre steg: vinklade vattenmolekyler vid saltkristallen med syresidan mot natriumjonerna och vätesidan mot kloridjonerna, en jon dras loss, och jonen omges av vattenmolekyler."
+  },
+  'm5-b6': {
+    "fordjupning": "Cesiumjonen är större än natriumjonen, och därför får åtta kloridjoner plats runt den.",
+    "alt": "Kristallmönstret i natriumklorid med sex grannar och i cesiumklorid med åtta grannar runt varje jon."
+  },
+  'm5-c1': {
+    "standard": "Atomerna delar på ett elektronpar. Räkna elektronerna i varje atoms yttersta skal.",
+    "enkel": "Det gemensamma paret räknas till båda atomerna. Då blir båda skalen fulla.",
+    "alt": "Två väteatomer och två kloratomer bildar molekyler genom att dela på ett elektronpar. I molekylerna har varje väteatom två elektroner och varje kloratom åtta i yttersta skalet. Strukturformlerna H–H och Cl–Cl står bredvid."
+  },
+  'm5-c2': {
+    "standard": "Syreatomen delar ett elektronpar med var och en av väteatomerna. Molekylen är vinklad.",
+    "enkel": "Syret får åtta elektroner och varje väte två.",
+    "alt": "Vinklad skalmodell av en vattenmolekyl där syreatomen har åtta elektroner i yttersta skalet, varav två gemensamma elektronpar med var sin väteatom. Strukturformeln H–O–H står bredvid."
+  },
+  'm5-c3': {
+    "standard": "Syreatomerna delar på två elektronpar, en dubbelbindning.",
+    "enkel": "Två elektronpar ger två streck.",
+    "alt": "Skalmodell av en syrgasmolekyl där atomerna delar på två elektronpar och båda har åtta elektroner i yttersta skalet. Strukturformeln O=O står bredvid."
+  },
+  'm5-c4': {
+    "standard": "Syret drar hårdare i elektronerna, och den vinklade vattenmolekylen får en negativ och en positiv sida.",
+    "enkel": "Vatten har en minussida och en plussida. Vätgas har det inte.",
+    "alt": "En vinklad vattenmolekyl med svagt negativ sida vid syret och svagt positiv sida vid vätena, bredvid en vätgasmolekyl med jämnt fördelade elektroner. Vatten är polärt och vätgas opolär."
+  },
+  'm5-c5': {
+    "fordjupning": "De två fria elektronparen trycker ihop bindningarna. Därför är vattenmolekylen vinklad.",
+    "alt": "Prickformeln för vatten med två bindande och två fria elektronpar runt syreatomen, och den vinklade molekylen med en vinkel på ungefär 105 grader."
+  },
+  'm5-d1': {
+    "standard": "De fria elektronerna rör sig mellan de positiva metalljonerna och håller ihop dem.",
+    "enkel": "Plus i ett mönster, och elektroner som rör sig fritt emellan.",
+    "alt": "Positiva metalljoner i ett regelbundet mönster med fria elektroner utspridda mellan dem."
+  },
+  'm5-d2': {
+    "standard": "När tråden kopplas till en strömkälla rör sig de fria elektronerna åt samma håll. Det är ström i metallen.",
+    "enkel": "Utan batteri åt alla håll, med batteri åt samma håll.",
+    "alt": "Två delar av en metalltråd. Utan strömkälla rör sig de fria elektronerna åt olika håll, med strömkälla åt samma håll medan metalljonerna sitter kvar."
+  },
+  'm5-d3': {
+    "standard": "När lagren glider följer de fria elektronerna med, och metallen håller ihop i sin nya form. Jämför med saltet.",
+    "enkel": "Elektronerna flyttar med. Därför spricker inte metallen.",
+    "alt": "Fyra steg: lager av positiva metalljoner med fria elektroner emellan, ett lager glider åt sidan, elektronerna fördelar sig mellan jonerna igen, och metallen håller ihop."
+  },
+  'm5-d4': {
+    "standard": "Vilka atomslag som möts avgör bindningen, och bindningen avgör ämnets egenskaper.",
+    "enkel": "Tre sorters bindningar och vad de ger.",
+    "alt": "Jämförelse av jonbindning i natriumklorid, kovalent bindning i vatten och metallbindning i koppar, med vilka atomslag som ingår och ämnenas egenskaper."
+  },
+  'm5-d5': {
+    "fordjupning": "Varje kolatom är bunden till tre andra. Den fjärde valenselektronen kan röra sig längs lagret.",
+    "alt": "Lager av kolatomer i sexkanter i grafit, där en elektron per kolatom kan röra sig längs lagret."
   }
 };

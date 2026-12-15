@@ -2498,17 +2498,21 @@ const elektron4 = (x, y, r, valens, skal) => `    <circle class="elektron" data-
   `    <path d="M${r2(x - r * 0.5)} ${r2(y)}H${r2(x + r * 0.5)}" stroke="#ffffff" stroke-width="${r2(Math.max(1.2, r * 0.36))}" stroke-linecap="round"/>\n`;
 // skal: antalet elektroner inifrån och ut; o.R radierna, o.er elektronens radie, o.kr kärnans radie, o.tom antal tomma platser
 // i det yttersta skalet (streckade ringar). Åtta platser i ett skal med 7 eller 8 (start −67,5° som i m2), annars jämnt från −90°.
+// m5 (jonerna): o.utanValens ritar det yttersta skalets elektroner i textfärg (natriumjonen har lämnat sin valenselektron);
+// o.upptagen ringar in de första platserna i det yttersta skalet med en streckad ring (elektronen kloridjonen har tagit upp,
+// på den plats som är tom i kloratomen); o.inre är de inre skalens linjebredd (de inre skalen tunnare).
 function skal4(namn, cx, cy, skal, o = {}) {
-  const R = o.R || R4, er = o.er || ER4, kr = o.kr || KR4, tom = o.tom || 0, sista = skal.length - 1;
+  const R = o.R || R4, er = o.er || ER4, kr = o.kr || KR4, tom = o.tom || 0, upp = o.upptagen || 0, sista = skal.length - 1;
   let ut = `  <g data-atomslag="${namn}" data-e="${skal.join(',')}"${tom ? ` data-tom="${tom}"` : ''}>\n` + karnskiva(cx, cy, kr);
-  skal.forEach((e, k) => { ut += `    <circle class="bana" data-skal="${k + 1}" cx="${r2(cx)}" cy="${r2(cy)}" r="${R[k]}" fill="none" stroke="${INK}" stroke-width="${o.bana || 2}"/>\n`; });
+  skal.forEach((e, k) => { ut += `    <circle class="bana" data-skal="${k + 1}" cx="${r2(cx)}" cy="${r2(cy)}" r="${R[k]}" fill="none" stroke="${INK}" stroke-width="${k < sista && o.inre ? o.inre : o.bana || 2}"/>\n`; });
   skal.forEach((e, k) => {
     const platser = k === sista ? e + tom : e, start = platser >= 7 ? -67.5 : -90;
     for (let i = 0; i < platser; i++) {
       const v = rad(start + 360 / platser * i), x = cx + R[k] * Math.cos(v), y = cy + R[k] * Math.sin(v);
       // den tomma platsen överst till höger (första läget), elektronerna på de andra
       if (k === sista && i < tom) ut += `    <circle class="tom-plats" data-skal="${k + 1}" cx="${r2(x)}" cy="${r2(y)}" r="${er}" fill="${VATE}" stroke="${SIGN}" stroke-width="1.8" stroke-dasharray="2.6 1.6"/>\n`;
-      else ut += elektron4(x, y, er, k === sista, k + 1);
+      else { ut += elektron4(x, y, er, k === sista && !o.utanValens, k + 1);
+        if (k === sista && i < upp) ut += `    <circle class="upptagen" data-skal="${k + 1}" cx="${r2(x)}" cy="${r2(y)}" r="${r2(er + 2.6)}" fill="none" stroke="${SIGN}" stroke-width="1.5" stroke-dasharray="2.6 1.6"/>\n`; }
     }
   });
   return ut + '  </g>\n';
@@ -2806,7 +2810,579 @@ const D3_4 = [{ namn: 'natrium', rader: ['mjuk metall', 'reagerar häftigt'], x:
   }
 }
 
+// ============================================================================================================
+// Materia delkapitel 5 Joner och kemiska bindningar (arbetsordern Kap1-D5-A-D, 2026-12-15), prefix m5-:
+//   m5-a1  Atom och jon (struktur, jämförelse)                   m5-b4  Fast salt och saltlösning (struktur, jämförelse)
+//   m5-a2  Elektronen går från natrium till klor (förlopp, 1–3)  m5-b5  Koksalt löses i vatten (förlopp, 1–3)
+//   m5-a3  Gruppen visar laddningen (struktur)                   m5-b6  Två kristallmönster (Fördjupning)
+//   m5-a4  Atomens och jonens storlek (Fördjupning)              m5-c1  Vätgas och klorgas bildas (förlopp, 1–3)
+//   m5-b1  Jonkristallen i natriumklorid (struktur, SVG + foto)  m5-c2  Vattenmolekylen (struktur)
+//   m5-b2  Laddningarna tar ut varandra (struktur)               m5-c3  Syrgasmolekylen (struktur)
+//   m5-b3  Därför spricker en saltkristall (förlopp, 1–4)        m5-c4  Polär och opolär molekyl (struktur, jämförelse)
+//   m5-c5  Prickformeln för vatten (Fördjupning)                 m5-d1  Metallbindning i koppar (struktur)
+//   m5-d2  Fria elektroner i en metalltråd (jämförelse)          m5-d3  Därför går en metall att böja (förlopp, 1–4)
+//   m5-d4  De tre bindningarna (struktur, jämförelse)            m5-d5  Grafitens lager (Fördjupning)
+// Jonerna: ritsättet från Salter (bilder-svg.js, jongittret: cirklar i schackmönster med laddningen i jonen), med två
+// toner för hela delkapitlet: positiv jon i metallernas ton och negativ jon i icke-metallernas ton från m4-a3 (metaller
+// bildar positiva joner, icke-metaller negativa); laddningen står i jonen i textfärg (+, −, 2+, 2−), så att jonerna går
+// att skilja också utan färg. Den positiva jonen ritas mindre än den negativa (Na⁺ 102 pm, Cl⁻ 181 pm).
+// Skalmodellerna som m4 (skal4): valenselektronerna i signaturfärg, de inre i textfärg. Molekylerna (C1–C4): alla
+// elektroner i varje atoms yttersta skal syns; de gemensamma paren ligger där skalen skär varandra och räknas till båda
+// atomerna; de inre skalen tunnare (Joachim 2026-12-15). Vattenmolekylen alltid vinklad (104,5°), atomerna i m1:s
+// färger (syre #C0392B, väte papperstonen). Fria elektroner: små prickar i signaturfärg. Bildtexterna i bok-figurtexter.js.
+const UT8 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'joner-och-bindningar', 'img');
+const S8 = skrivare(UT8), F8 = id => `m5-${id}.svg`;
+const JP = TON4.metall, JM = TON4.ickemetall, VINKEL = 104.5;
+const FOTO8 = path.join(__dirname, '..', 'doc', 'leveranser', 'joner-och-bindningar', 'm5-b1-foto.webp');
+const M5 = {};   // lägen som kontrollerna behöver
+
+// formel som SVG-text med nedsänkta index och upphöjd laddning (Na⁺, Mg²⁺, CaCl₂), baslinjen återställd efteråt
+const SUP8 = { '⁺': '+', '⁻': '−', '²': '2', '³': '3' };
+function fsvg8(s, F) {
+  const seg = [];
+  for (const c of s) { const typ = SUBT[c] ? 'sub' : SUP8[c] ? 'sup' : 'bas', t = SUBT[c] || SUP8[c] || c, f = seg[seg.length - 1];
+    if (f && f.typ === typ) f.t += t; else seg.push({ typ, t }); }
+  let niva = 0;
+  return seg.map(x => { const mal = x.typ === 'sub' ? F * 0.22 : x.typ === 'sup' ? -F * 0.4 : 0, d = r2(mal - niva); niva = mal; const a = [];
+    if (x.typ !== 'bas') a.push('font-size="0.7em"'); if (d) a.push(`dy="${d}"`);
+    return a.length ? `<tspan ${a.join(' ')}>${x.t}</tspan>` : x.t; }).join('');
+}
+const ftxt8 = (x, y, s, F, extra = '') => txt(x, y, fsvg8(s, F), `font-size="${F}" ${extra}`);
+// en jon: cirkel i jonens ton, laddningen i textfärg (+ och − som streck, 2+ och 2− som text)
+function jon8(x, y, r, ladd, o = {}) {
+  const pos = ladd.includes('+'), fyll = o.fyll || (pos ? JP : JM), tecken = o.tecken || INK, h = r2(Math.min(r * 0.46, 6.5)), b = r2(Math.max(1.7, Math.min(r * 0.17, 2.4)));
+  let ut = `  <g data-jon="${ladd}"${o.tag ? ' ' + o.tag : ''}>\n` + cirkel(x, y, r, fyll, INK, 1.2, 'class="jon"');
+  if (ladd === '+') ut += `  <path d="M${r2(x - h)} ${r2(y)}H${r2(x + h)}M${r2(x)} ${r2(y - h)}V${r2(y + h)}" stroke="${tecken}" stroke-width="${b}" stroke-linecap="round"/>\n`;
+  else if (ladd === '−') ut += `  <path d="M${r2(x - h)} ${r2(y)}H${r2(x + h)}" stroke="${tecken}" stroke-width="${b}" stroke-linecap="round"/>\n`;
+  else ut += txt(x, y + 5, ladd, `font-size="14" font-weight="bold" fill="${tecken}"`);
+  return ut + '  </g>\n';
+}
+const fri8 = (x, y, r = 3.2, tag = '') => cirkel(x, y, r, SIGN, INK, 0.6, `data-fri="1" ${tag}`);
+// böjd pil (kvadratisk kurva) med spets i slutet
+function kurvpil8(p0, k, p1, farg = INK, b = 1.8, tag = '') {
+  const dx = p1[0] - k[0], dy = p1[1] - k[1], L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L, s = b * 4.2, bx = p1[0] - ux * s, by = p1[1] - uy * s;
+  return `  <path d="M${r2(p0[0])} ${r2(p0[1])}Q${r2(k[0])} ${r2(k[1])} ${r2(bx)} ${r2(by)}" fill="none" stroke="${farg}" stroke-width="${b}" stroke-linecap="round" ${tag}/>\n` +
+    `  <polygon points="${r2(p1[0])},${r2(p1[1])} ${r2(bx - uy * s * 0.55)},${r2(by + ux * s * 0.55)} ${r2(bx + uy * s * 0.55)},${r2(by - ux * s * 0.55)}" fill="${farg}" ${tag}/>\n`;
+}
+const dubbelpil8 = (x1, y1, x2, y2, b = 1.5, tag = '') => { const mx = (x1 + x2) / 2, my = (y1 + y2) / 2; return pil(mx, my, x1, y1, INK, b, tag) + pil(mx, my, x2, y2, INK, b, tag); };
+// skärningspunkterna mellan två cirklar
+function snitt8(a, ra, b, rb) {
+  const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy), l = (ra * ra - rb * rb + d * d) / (2 * d), h = Math.sqrt(ra * ra - l * l);
+  const mx = a[0] + dx * l / d, my = a[1] + dy * l / d;
+  return [[mx + h * dy / d, my - h * dx / d], [mx - h * dy / d, my + h * dx / d]];
+}
+const pa = (c, R, g) => [c[0] + R * Math.cos(rad(g)), c[1] + R * Math.sin(rad(g))];
+const par8 = (c, R, g, d = 12) => [pa(c, R, g - d), pa(c, R, g + d)];   // ett elektronpar kring vinkeln g
+// en atom i en molekyl (skalmodell): kärnan, de inre skalen tunna med sina elektroner (textfärg), det yttersta skalet;
+// elektronerna i det yttersta skalet ritas för sig (egna + gemensamma) av molekylen, efter alla skalen
+function matom8(namn, c, R, inre, o = {}) {
+  const er = o.er || 3.4;
+  let ut = `  <g data-atom8="${namn}" data-cx="${r2(c[0])}" data-cy="${r2(c[1])}" data-yttre="${R[R.length - 1]}">\n` + karnskiva(c[0], c[1], o.kr || 5);
+  R.forEach((r, k) => { ut += `    <circle class="bana" data-skal="${k + 1}" cx="${r2(c[0])}" cy="${r2(c[1])}" r="${r}" fill="none" stroke="${INK}" stroke-width="${k < R.length - 1 ? 1 : 2}"/>\n`; });
+  inre.forEach((e, k) => { const start = e >= 7 ? -67.5 : -90; for (let i = 0; i < e; i++) { const [x, y] = pa(c, R[k], start + 360 / e * i); ut += elektron4(x, y, er, false, k + 1); } });
+  return ut + '  </g>\n';
+}
+const yel8 = (pkt, er = 3.4, typ = 'egen') => pkt.map(([x, y]) => elektron4(x, y, er, true, 'y').replace('class="elektron"', `class="elektron" data-typ="${typ}"`)).join('');
+// en vattenmolekyl som kulor (m1: syre 8,5, väte 5,5, O–H 10,5, 104,5°), v = vinkeln mellan syret och vätenas mitt
+const vatten8 = (x, y, v, tag = '') => ritaGrupp(vattenGrupp(x, y, v), `data-vatten="1" data-v="${r2(v)}" ${tag}`);
+
+// ---------- A1. Atom och jon (struktur, jämförelse) ----------
+const AO5 = { R: [10, 19, 28], er: 3.8, kr: 5.5 };
+const A1_5 = [{ namn: 'natriumatom', skal: [2, 8, 1], x: 55, rader: ['11 protoner', '11 elektroner', 'laddning 0'] },
+  { namn: 'natriumjon', skal: [2, 8], x: 165, jon: 'Na⁺', o: { utanValens: true }, rader: ['11 protoner', '10 elektroner', 'laddning +1'] },
+  { namn: 'kloratom', skal: [2, 8, 7], x: 275, o: { tom: 1 }, rader: ['17 protoner', '17 elektroner', 'laddning 0'] },
+  { namn: 'kloridjon', skal: [2, 8, 8], x: 385, jon: 'Cl⁻', o: { upptagen: 1 }, rader: ['17 protoner', '18 elektroner', 'laddning −1'] }];
+{
+  const cy = 52, ny = cy + 28 + AO5.er + 20, HH = Math.ceil(ny + 18 + 2 * 16 + 8);
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  for (const a of A1_5) {
+    ut += skal4(a.namn, a.x, cy, a.skal, Object.assign({}, AO5, a.o || {}));
+    if (a.jon) ut += ftxt8(a.x, 15, a.jon, 17, `data-jontecken="${a.namn}"`);
+    ut += txt(a.x, ny, a.namn, `font-size="14" font-weight="bold" data-under="${a.namn}"`) + flera(a.x, ny + 18, a.rader, 14, 16, `data-under="${a.namn}"`);
+  }
+  S8.skriv(F8('a1'), W, HH, 'Skalmodeller av natriumatom och natriumjon samt kloratom och kloridjon med antal protoner och elektroner. Natriumjonen har laddningen plus ett och kloridjonen minus ett.', ut);
+}
+
+// ---------- A2. Elektronen går från natrium till klor (förlopp, steg 1–3) ----------
+// Två rader: atomerna (steg 1) med en böjd pil från natriums valenselektron till den tomma platsen i klors yttersta skal
+// (steg 2), och jonerna (steg 3). Den överflyttade elektronen har kloridjonens streckade ring.
+{
+  const NA = 110, CL = 330, cy1 = 62, er = AO5.er;
+  const l1 = cy1 + 28 + er + 14, cy2 = l1 + 15 + 10 + 32, l2 = cy2 + 28 + er + 14, HH = Math.ceil(l2 + 15 + 6);
+  let ut = skal4('natriumatom', NA, cy1, [2, 8, 1], AO5) + skal4('kloratom', CL, cy1, [2, 8, 7], Object.assign({ tom: 1 }, AO5));
+  const fran = [NA, cy1 - 28], till = pa([CL, cy1], 28, -67.5);
+  ut += kurvpil8([fran[0] + 3, fran[1] - er - 3], [224, cy1 - 72], [till[0] - 2, till[1] - er - 4], INK, 1.8, 'data-overgang="1"');
+  ut += steg6(NA, l1, 1, 'natriumatom') + txt(NA, l1 + 15, '2, 8, 1', 'font-size="14"') + txt(CL, l1, 'kloratom', 'font-size="14"') + txt(CL, l1 + 15, '2, 8, 7', 'font-size="14"');
+  ut += steg6(220, cy1 + 4, 2, 'elektronen går över');
+  ut += skal4('natriumjon', NA, cy2, [2, 8], Object.assign({ utanValens: true }, AO5)) + skal4('kloridjon', CL, cy2, [2, 8, 8], Object.assign({ upptagen: 1 }, AO5));
+  ut += txt(NA, l2, `<tspan font-weight="bold" fill="${SIGN}">3</tspan> natriumjon ${fsvg8('Na⁺', 14)}`, 'font-size="14" data-steg="3"') + txt(NA, l2 + 15, '2, 8 som neon', 'font-size="14"');
+  ut += txt(CL, l2, `kloridjon ${fsvg8('Cl⁻', 14)}`, 'font-size="14"') + txt(CL, l2 + 15, '2, 8, 8 som argon', 'font-size="14"');
+  S8.skriv(F8('a2'), W, HH, 'Tre steg: en natriumatom och en kloratom, natriumatomens valenselektron går över till kloratomen, och kvar blir en natriumjon med samma elektroner som neon och en kloridjon med samma elektroner som argon.', ut);
+}
+
+// ---------- A3. Gruppen visar laddningen (struktur) ----------
+// Tabellen från m4 (tabell4): huvudgrupperna i papperstonen med tydliga kanter, övergångsmetallerna i ljus grå ton utan
+// text. Laddningen ovanför grupp 1, 2, 13, 16 och 17 i signaturfärg, ett exempel under tabellen; exemplen för grupper
+// som står bredvid varandra (1–2, 16–17) på två rader så att de inte krockar.
+const A3_5 = { x0: 5, y0: 34, P: 24, c: 22 };
+const A3_LADD = [[1, '+1', 'Na⁺', 0], [2, '+2', 'Mg²⁺', 1], [13, '+3', 'Al³⁺', 0], [16, '−2', 'O²⁻', 0], [17, '−1', 'Cl⁻', 1]];
+{
+  const o = A3_5, bot = o.y0 + 6 * o.P + o.c, HH = bot + 46;
+  o.stil = (p, g) => g >= 3 && g <= 12 ? { fill: KALK, stroke: GRA, sw: 0.8 } : { fill: VATE, stroke: INK, sw: 1 };
+  let ut = tabell4(o);
+  const mx = g => o.x0 + (g - 1) * o.P + o.c / 2;
+  for (const [g, l, ex, rad2] of A3_LADD) {
+    ut += txt(mx(g), o.y0 - 8, l, `font-size="16" font-weight="bold" fill="${SIGN}" data-laddning="${g}"`);
+    ut += ftxt8(mx(g), bot + 18 + rad2 * 17, ex, 15, `data-exempel="${g}"`);
+  }
+  S8.skriv(F8('a3'), W, HH, 'Periodiska systemet med jonladdningarna plus ett i grupp 1, plus två i grupp 2, plus tre i grupp 13, minus två i grupp 16 och minus ett i grupp 17, med natriumjon, magnesiumjon, aluminiumjon, oxidjon och kloridjon som exempel.', ut);
+}
+
+// ---------- A4. Atomens och jonens storlek (Fördjupning, struktur) ----------
+// Fyra cirklar i samma skala (radierna i pm: Na 186, Na⁺ 102, Cl 99, Cl⁻ 181; 44 px för 186 pm), atomerna bara som kontur,
+// jonerna i jontonerna med laddningen. Inga siffror.
+const A4_5 = [{ namn: 'natriumatom', pm: 186, x: 56 }, { namn: 'natriumjon', pm: 102, x: 168, ladd: '+' }, { namn: 'kloratom', pm: 99, x: 270 }, { namn: 'kloridjon', pm: 181, x: 376, ladd: '−' }];
+{
+  const k = 44 / 186, cy = 54, ny = cy + 44 + 24, HH = ny + 10;
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  for (const a of A4_5) {
+    const r = r2(a.pm * k);
+    ut += a.ladd ? jon8(a.x, cy, r, a.ladd, { tag: `data-storlek="${a.namn}" data-r="${r}"` }) : cirkel(a.x, cy, r, 'none', INK, 2, `data-storlek="${a.namn}" data-r="${r}"`);
+    ut += txt(a.x, ny, a.namn, `font-size="14" font-weight="bold" data-under="${a.namn}"`);
+  }
+  S8.skriv(F8('a4'), W, HH, 'Natriumatom, natriumjon, kloratom och kloridjon i samma skala. Natriumjonen är mycket mindre än atomen och kloridjonen större än atomen.', ut);
+}
+
+// ---------- B1. Jonkristallen i natriumklorid (struktur, SVG + foto) ----------
+// Vänster: 3 × 3 × 3 joner i sned parallellprojektion, natriumjon där summan av lägena är udda (mitten (1,1,1) är en
+// natriumjon), kloridjon där den är jämn. Kulor och pinnar, så att mittjonen syns; dess sex närmaste kloridjoner och
+// pinnarna till dem i signaturfärg. Höger: Joachims AI-foto (nycklat med nyckla-gron.js efter en avgröning av motivet,
+// nerskalat till 600 px) inbäddat i SVG:n, eftersom en SVG i <img> inte läser andra filer.
+{
+  const S = 50, dx = 24, dy = 18, ox = 30, oy = 190, rNa = 7.5, rCl = 12.5, HH = 246;
+  const P = (i, j, k) => [ox + i * S + k * dx, oy - j * S - k * dy];
+  const lagen = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) for (let k = 0; k < 3; k++) lagen.push([i, j, k]);
+  const na = ([i, j, k]) => (i + j + k) % 2 === 1, mitt = l => l.join() === '1,1,1', granne = l => Math.abs(l[0] - 1) + Math.abs(l[1] - 1) + Math.abs(l[2] - 1) === 1;
+  let ut = '  <g data-del="kristall">\n';
+  for (const a of lagen) for (const b of lagen) { const d = b.map((v, n) => v - a[n]); if (d.filter(v => v).length === 1 && d.some(v => v === 1)) {
+    const [x1, y1] = P(...a), [x2, y2] = P(...b), sign = (mitt(a) && granne(b)) || (mitt(b) && granne(a));
+    ut += linje(x1, y1, x2, y2, sign ? SIGN : INK, sign ? 2.4 : 1, sign ? 'data-pinne="mitt"' : 'data-pinne="1"'); } }
+  // bakifrån och fram: k = 2 längst bak
+  for (const l of lagen.slice().sort((a, b) => b[2] - a[2] || a[1] - b[1])) {
+    const [x, y] = P(...l);
+    ut += jon8(x, y, na(l) ? rNa : rCl, na(l) ? '+' : '−', granne(l) ? { fyll: SIGN, tecken: '#ffffff', tag: 'data-granne="1"' } : { tag: mitt(l) ? 'data-mitt="1"' : '' });
+  }
+  ut += '  </g>\n' + txt(110, 236, 'jonerna i kristallen', 'font-size="15" data-etikett="kristall"');
+  const foto = require('fs').readFileSync(FOTO8).toString('base64'), FW = 196, FH = Math.round(FW * 648 / 600);
+  ut += `  <image x="230" y="4" width="${FW}" height="${FH}" href="data:image/webp;base64,${foto}" data-foto="saltkorn"/>\n`;
+  ut += txt(328, 236, 'saltkorn i förstoring', 'font-size="15" data-etikett="foto"');
+  M5.b1 = { na: lagen.filter(na).length, cl: lagen.filter(l => !na(l)).length };
+  S8.skriv(F8('b1'), W, HH, 'Till vänster en modell av natriumklorid där natriumjoner och kloridjoner sitter om vartannat i en kub och en natriumjon har sex kloridjoner runt sig. Till höger förstorade saltkorn formade som kuber.', ut);
+}
+
+// ---------- B2. Laddningarna tar ut varandra (struktur) ----------
+// Jonerna i skala (Ca²⁺ 100 pm, Cl⁻ 181, Na⁺ 102, O²⁻ 140), summan och formeln under varje grupp.
+const B2_5 = [{ cx: 110, joner: [['−', 26], ['2+', 15], ['−', 26]], summa: '+2 −1 −1 = 0', formel: 'CaCl₂', namn: ['Cl⁻', 'Ca²⁺', 'Cl⁻'] },
+  { cx: 330, joner: [['+', 15], ['2−', 21], ['+', 15]], summa: '+1 +1 −2 = 0', formel: 'Na₂O', namn: ['Na⁺', 'O²⁻', 'Na⁺'] }];
+{
+  const cy = 40, HH = 142;
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  for (const g of B2_5) {
+    const [a, b, c] = g.joner, xs = [g.cx - b[1] - a[1] - 1, g.cx, g.cx + b[1] + c[1] + 1];
+    ut += `  <g data-grupp="${g.formel}">\n` + g.joner.map(([l, r], n) => jon8(xs[n], cy, r, l)).join('') + '  </g>\n';
+    ut += g.namn.map((t, n) => ftxt8(xs[n], cy + 46, t, 14, 'data-jonnamn="1"')).join('');
+    ut += txt(g.cx, cy + 72, g.summa, `font-size="16" data-summa="${g.formel}"`) + ftxt8(g.cx, cy + 92, g.formel, 17, `font-weight="bold" data-formel="${g.formel}"`);
+  }
+  S8.skriv(F8('b2'), W, HH, 'En kalciumjon med laddningen plus två och två kloridjoner med minus ett ger kalciumklorid. Två natriumjoner med plus ett och en oxidjon med minus två ger natriumoxid. Summan blir noll.', ut);
+}
+
+// ---------- B3 och D3. Lager som förskjuts (förlopp, steg 1–4, samma uppställning och storlek) ----------
+// Fyra rutor 2 × 2, var och en med stegets text överst (två rader) och tre lager med fem joner. Steg 2: ett slag (bred pil)
+// mot det översta lagret, som har flyttats ett halvt steg; steg 3: lagret har flyttats ett helt steg. Saltet: lika laddningar
+// hamnar över varandra (korta dubbelpilar), steg 4 kristallen spricker (det översta lagret lossnar längs en spricka).
+// Metallen: de fria elektronerna (prickar) följer med (korta pilar i steg 3), steg 4 metallen håller ihop.
+const LAG8 = { PW: 220, PH: 122, D: 28, RY: 28, X0: 54, Y0: 55 };
+function lagerfigur(id, typ, texter, titel) {
+  const { PW, PH, D, RY, X0, Y0 } = LAG8, HH = 2 * PH;
+  const rnd = slump(typ === 'salt' ? 5 : 8);
+  let ut = linje(PW, 6, PW, HH - 6, INK, 0.8, 'data-del="delare"') + linje(6, PH, W - 6, PH, INK, 0.8, 'data-del="delare"');
+  texter.forEach((rader, s) => {
+    const px = (s % 2) * PW, py = Math.floor(s / 2) * PH, forsk = [0, D / 2, D, D][s], spricka = typ === 'salt' ? [0, 0, 4, 12][s] : 0;
+    ut += `  <g data-steg-ruta="${s + 1}">\n` + steg6(px + 8, py + 18, s + 1, rader[0], 'start') + (rader[1] ? txt(px + 22, py + 34, rader[1], 'font-size="14" text-anchor="start"') : '');
+    const jx = (r, c) => px + X0 + c * D + (r === 0 ? forsk : 0), jy = r => py + Y0 + r * RY - (r === 0 ? spricka : 0);
+    // metallen: fria elektroner mellan jonerna (i luckorna mellan två lager), före jonerna
+    if (typ === 'metall') for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) {
+      const forsk2 = r === 0 ? forsk / 2 : 0, x = px + X0 + c * D + D / 2 + forsk2 + (rnd() - 0.5) * 6, y = py + Y0 + r * RY + RY / 2 + (rnd() - 0.5) * 4;
+      if ((r + c) % 2 === 0 || c === 3) { ut += fri8(x, y); if (s === 2 && r === 0) ut += pil(x + 4, y, x + 13, y, INK, 1.1, 'data-foljer="1"'); }
+    }
+    if (typ === 'salt' && s === 3) {   // sprickan: en sicksack i gapet under det översta lagret
+      const y = py + Y0 + RY / 2 - spricka / 2 + 1; let d = `M${r2(px + X0 - 16)} ${r2(y)}`;
+      for (let n = 1; n <= 12; n++) d += `L${r2(px + X0 - 16 + n * 13.5)} ${r2(y + (n % 2 ? -3 : 3))}`;
+      ut += `  <path d="${d}" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round" data-spricka="1"/>\n`;
+    }
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) {
+      if (typ === 'salt') { const plus = (r + c) % 2 === 0; ut += jon8(jx(r, c), jy(r), plus ? 8 : 11, plus ? '+' : '−', { tag: `data-lager="${r}"` }); }
+      else ut += jon8(jx(r, c), jy(r), 10, '+', { tag: `data-lager="${r}"` });
+    }
+    if (s === 1) ut += blockPil(px + 8, jy(0), px + X0 - 16, jy(0), 7, 'data-slag="1"');
+    // plusjonerna i översta lagret (kolumn 0 och 2) står nu över plusjoner: en kort dubbelpil i glappet
+    if (typ === 'salt' && s === 2) for (const c of [0, 2]) ut += dubbelpil8(jx(0, c), jy(0) + 9.5, jx(0, c), jy(1) - 9.5, 1.3, 'data-stoter="1"');
+    ut += '  </g>\n';
+  });
+  S8.skriv(F8(id), W, HH, titel, ut);
+}
+lagerfigur('b3', 'salt', [['lager av joner'], ['ett slag förskjuter', 'ett lager'], ['lika laddningar bredvid', 'varandra stöter bort varandra'], ['kristallen spricker']],
+  'Fyra steg: lager av omväxlande positiva och negativa joner, ett lager förskjuts, joner med samma laddning hamnar bredvid varandra och stöter bort varandra, och kristallen spricker.');
+lagerfigur('d3', 'metall', [['lager av metalljoner', 'med fria elektroner'], ['ett slag får ett lager', 'att glida'], ['elektronerna flyttar med'], ['metallen håller ihop']],
+  'Fyra steg: lager av positiva metalljoner med fria elektroner emellan, ett lager glider åt sidan, elektronerna fördelar sig mellan jonerna igen, och metallen håller ihop.');
+
+// ---------- B4. Fast salt och saltlösning (struktur, jämförelse) ----------
+// Två bägare, var och en med två elektroder och en krets med batteri och lampa överst (batteriet som i m3-b1: knappen är
+// pluspolen, så den vänstra elektroden är negativ och den högra positiv). Vänster: fast salt mellan elektroderna, lampan
+// släckt. Höger: saltlösning (vätskans ton), positiva joner med kort pil mot den negativa elektroden och negativa mot den
+// positiva, lampan tänd (gula strålar, KOMPONENTER 9.4). Inga vattenmolekyler.
+{
+  const HH = 226;
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  for (const [cx, los] of [[110, false], [330, true]]) {
+    const bx1 = cx - 62, bx2 = cx + 62, by1 = 96, by2 = 196, ex = 40, top = 36, etop = 66, ebot = 186;
+    ut += `  <g data-bagare="${los ? 'losning' : 'fast'}" data-lampa="${los ? 'tand' : 'slackt'}">\n`;
+    if (los) ut += `  <path d="M${bx1 + 1} 118V${by2 - 8}Q${bx1 + 1} ${by2 - 1} ${bx1 + 8} ${by2 - 1}H${bx2 - 8}Q${bx2 - 1} ${by2 - 1} ${bx2 - 1} ${by2 - 8}V118Z" fill="${VATSKA}" data-del="losning"/>\n`;
+    ut += `  <path d="M${bx1} ${by1}V${by2 - 8}Q${bx1} ${by2} ${bx1 + 8} ${by2}H${bx2 - 8}Q${bx2} ${by2} ${bx2} ${by2 - 8}V${by1}" fill="none" stroke="${INK}" stroke-width="2" data-del="bagare"/>\n`;
+    // ledningen: vänster elektrod upp, batteriet, lampan, ner till höger elektrod
+    ut += `  <path d="M${cx - ex} ${etop}V${top}H${cx - 26}M${cx + 4} ${top}H${cx + 12}M${cx + 24} ${top}H${cx + ex}V${etop}" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round" data-del="ledning"/>\n`;
+    ut += rekt(cx - 26, top - 7, 26, 14, GRA, `rx="2" stroke="${INK}" stroke-width="1.4" data-del="batteri"`) + rekt(cx, top - 3.5, 4, 7, GRA, `stroke="${INK}" stroke-width="1.2" data-del="batteri"`);
+    ut += rekt(cx + 12, top - 6, 12, 12, GRA, `stroke="${INK}" stroke-width="1.2" data-del="sockel"`) + cirkel(cx + 18, top - 17, 9, los ? GUL : VATE, INK, 1.5, 'data-del="lampa"');
+    if (los) [-150, -115, -65, -30].forEach(g => { ut += rak(cx + 18 + 13 * Math.cos(rad(g)), top - 17 + 13 * Math.sin(rad(g)), cx + 18 + 22 * Math.cos(rad(g)), top - 17 + 22 * Math.sin(rad(g)), 'data-strale="1"'); });
+    for (const s of [-1, 1]) ut += rekt(cx + s * ex - 4, etop, 8, ebot - etop, GRA, `stroke="${INK}" stroke-width="1.2" data-elektrod="${s < 0 ? 'negativ' : 'positiv'}"`);
+    ut += txt(cx - ex - 12, 90, '−', 'font-size="20" font-weight="bold" data-pol="negativ"') + txt(cx + ex + 12, 90, '+', 'font-size="20" font-weight="bold" data-pol="positiv"');
+    if (!los) { for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) { const plus = (r + c) % 2 === 0; ut += jon8(cx - 22 + c * 22, by2 - 13 - r * 21, plus ? 7.5 : 10, plus ? '+' : '−', { tag: 'data-fast="1"' }); } }
+    else {
+      for (const [x, y, l] of [[cx + 12, 127, '+'], [cx - 20, 147, '−'], [cx + 16, 166, '+'], [cx - 16, 184, '−']]) {
+        const r = l === '+' ? 7.5 : 10, rikt = l === '+' ? -1 : 1;
+        ut += jon8(x, y, r, l, { tag: 'data-rorlig="1"' }) + pil(x + rikt * (r + 2), y, x + rikt * (r + 13), y, INK, 1.3, `data-mot="${l === '+' ? 'negativ' : 'positiv'}"`);
+      }
+    }
+    ut += '  </g>\n' + txt(cx, 218, los ? 'saltlösning' : 'fast salt', `font-size="15" font-weight="bold" data-under="${los ? 'losning' : 'fast'}"`);
+  }
+  S8.skriv(F8('b4'), W, HH, 'Två kretsar. I den ena sitter jonerna fast i ett fast salt och lampan lyser inte. I den andra rör sig jonerna i en saltlösning mot elektroderna och lampan lyser.', ut);
+}
+
+// ---------- B5. Koksalt löses i vatten (förlopp, steg 1–3) ----------
+// Tre rutor bredvid varandra med kristallens yta nederst (två lager). Vattenmolekylerna som i m1 (vinklade, 104,5°):
+// syresidan mot natriumjonerna, en vätesida mot kloridjonerna. Den natriumjon som dras loss är den tredje i översta lagret.
+{
+  const PW = 147, HH = 204, yk = [152, 178], D = 28, rP = 9, rM = 13;
+  let ut = linje(PW, 6, PW, HH - 6, INK, 0.8, 'data-del="delare"') + linje(2 * PW, 6, 2 * PW, HH - 6, INK, 0.8, 'data-del="delare"');
+  const TEXT = [['vattenmolekyler', 'vid kristallen'], ['en jon dras loss'], ['jonen omges av', 'vattenmolekyler']];
+  // syret mot jonen: molekylens syre på avståndet d från jonens mitt i riktningen g, vätena bort från jonen
+  const motPlus = (jx, jy, g, d) => vatten8(jx + d * Math.cos(rad(g)), jy + d * Math.sin(rad(g)), g, 'data-mot="plus"');
+  // ett väte mot jonen: vätet på avståndet d i riktningen g, syret bakom det
+  const motMinus = (jx, jy, g, d) => { const hx = jx + d * Math.cos(rad(g)), hy = jy + d * Math.sin(rad(g)), v = g + 180 + 52.25;
+    return vatten8(hx + 10.5 * Math.cos(rad(g)), hy + 10.5 * Math.sin(rad(g)), v, 'data-mot="minus"'); };
+  for (let s = 0; s < 3; s++) {
+    const px = s * PW, x0 = px + PW / 2 - 1.5 * D, loss = 2;   // kolumn 2 i översta lagret är natriumjonen som dras loss
+    ut += `  <g data-steg-ruta="${s + 1}">\n` + steg6(px + 8, 18, s + 1, TEXT[s][0], 'start') + (TEXT[s][1] ? txt(px + 22, 34, TEXT[s][1], 'font-size="14" text-anchor="start"') : '');
+    for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) {
+      if (s > 0 && r === 0 && c === loss) continue;
+      const plus = (r + c) % 2 === 0; ut += jon8(x0 + c * D, yk[r], plus ? rP : rM, plus ? '+' : '−', { tag: 'data-kristall="1"' });
+    }
+    if (s === 0) { ut += motPlus(x0, yk[0], -90, rP + 11.5) + motMinus(x0 + D, yk[0], -90, rM + 7.5) + motPlus(x0 + 2 * D, yk[0], -90, rP + 11.5) + motMinus(x0 + 3 * D, yk[0], -90, rM + 7.5);
+      ut += vatten8(px + 40, 66, 30) + vatten8(px + 104, 74, 160); }
+    if (s === 1) { const jx = x0 + 2 * D + 4, jy = yk[0] - 40;
+      ut += jon8(jx, jy, rP, '+', { tag: 'data-loss="1"' }) + motPlus(jx, jy, -150, rP + 11.5) + motPlus(jx, jy, -30, rP + 11.5) + motPlus(jx, jy, 90 + 60, rP + 11.5);
+      ut += motMinus(x0 + D, yk[0], -100, rM + 7.5) + vatten8(px + 34, 70, 20); }
+    if (s === 2) { const jx = px + PW / 2, jy = 84;
+      ut += jon8(jx, jy, rP, '+', { tag: 'data-loss="1"' });
+      for (const g of [-90, -30, 30, 90, 150, 210]) ut += motPlus(jx, jy, g, rP + 11.5); }
+    ut += '  </g>\n';
+  }
+  S8.skriv(F8('b5'), W, HH, 'Tre steg: vinklade vattenmolekyler vid saltkristallen med syresidan mot natriumjonerna och vätesidan mot kloridjonerna, en jon dras loss, och jonen omges av vattenmolekyler.', ut);
+}
+
+// ---------- B6. Två kristallmönster (Fördjupning, struktur) ----------
+// Kulor och pinnar i sned parallellprojektion. Natriumklorid: en natriumjon med sex kloridjoner (±x, ±y, ±z);
+// cesiumklorid: en cesiumjon i mitten av en kub med åtta kloridjoner i hörnen (Cs⁺ 167 pm, nästan som Cl⁻ 181 pm).
+{
+  const dx = 24, dy = 18, HH = 206, cy = 92;
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  // natriumklorid
+  { const cx = 110, S = 52, G = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]], P = ([i, j, k]) => [cx + i * S + k * dx, cy - j * S - k * dy];
+    const ordn = G.slice().sort((a, b) => b[2] - a[2]);
+    ut += '  <g data-monster="natriumklorid">\n';
+    for (const g of G) { const [x, y] = P(g); ut += linje(cx, cy, x, y, INK, 1.4, 'data-pinne="1"'); }
+    for (const g of ordn.filter(g => g[2] >= 0)) ut += jon8(...P(g), 15, '−', { tag: 'data-granne="1"' });
+    ut += jon8(cx, cy, 8.5, '+', { tag: 'data-mitt="natrium"' });
+    for (const g of ordn.filter(g => g[2] < 0)) ut += jon8(...P(g), 15, '−', { tag: 'data-granne="1"' });
+    ut += '  </g>\n'; }
+  // cesiumklorid
+  { const cx = 330, S = 66, P = (i, j, k) => [cx + (i - 0.5) * S + (k - 0.5) * dx, cy - (j - 0.5) * S - (k - 0.5) * dy], H = [];
+    for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) for (let k = 0; k < 2; k++) H.push([i, j, k]);
+    ut += '  <g data-monster="cesiumklorid">\n';
+    for (const a of H) for (const b of H) { const d = b.map((v, n) => v - a[n]); if (d.filter(v => v).length === 1 && d.some(v => v === 1)) ut += linje(...P(...a), ...P(...b), GRA, 1, 'data-kant="1"'); }
+    for (const h of H) ut += linje(cx, cy, ...P(...h), INK, 1.4, 'data-pinne="1"');
+    for (const h of H.filter(h => h[2] === 1)) ut += jon8(...P(...h), 15, '−', { tag: 'data-granne="1"' });
+    ut += jon8(cx, cy, 14, '+', { tag: 'data-mitt="cesium"' });
+    for (const h of H.filter(h => h[2] === 0)) ut += jon8(...P(...h), 15, '−', { tag: 'data-granne="1"' });
+    ut += '  </g>\n'; }
+  ut += txt(110, 178, 'natriumklorid', 'font-size="15" font-weight="bold"') + txt(110, 196, '6 grannar', 'font-size="15" data-grannar="6"');
+  ut += txt(330, 178, 'cesiumklorid', 'font-size="15" font-weight="bold"') + txt(330, 196, '8 grannar', 'font-size="15" data-grannar="8"');
+  S8.skriv(F8('b6'), W, HH, 'Kristallmönstret i natriumklorid med sex grannar och i cesiumklorid med åtta grannar runt varje jon.', ut);
+}
+
+// ---------- C1. Vätgas och klorgas bildas (förlopp, steg 1–3, två kolumner) ----------
+// Ordern ställer väte och klor i var sin rad; här står de i var sin kolumn (väte till vänster, klor till höger) och stegen
+// uppifrån och ned, så att klorets tre skal får plats i bokens bredd. Väte: ett skal (16); klor: skalen 8, 16 och 26.
+const C1_5 = { HX: 104, CX: 318, RH: [18], RCl: [9, 18, 30] };
+{
+  const { HX, CX, RH, RCl } = C1_5, er = 3.8, y1 = 78, y2 = 172, HH = 250;
+  let ut = txt(HX, 15, 'väte', 'font-size="15" font-weight="bold"') + txt(CX, 15, 'klor', 'font-size="15" font-weight="bold"');
+  ut += steg6(8, 34, 1, 'två atomer', 'start');
+  // steg 1: fria atomer, valenselektronerna i det yttersta skalet (väte 1, klor 7 som tre par och en ensam mot grannen)
+  const H1 = [[HX - 33, y1], [HX + 33, y1]], R = RCl[2], o8 = { er };
+  ut += `  <g data-steg-del="1" data-molekyl="väte">\n` + H1.map((c, n) => matom8('väte', c, RH, [], o8) + yel8([pa(c, RH[0], n ? 180 : 0)], er)).join('') + '  </g>\n';
+  const C1a = [[CX - 41, y1], [CX + 41, y1]];
+  ut += `  <g data-steg-del="1" data-molekyl="klor">\n` + C1a.map((c, n) => { const m = n ? 180 : 0;
+    return matom8('klor', c, RCl, [2, 8], o8) + yel8([...par8(c, R, m + 90), ...par8(c, R, m + 180), ...par8(c, R, m + 270), pa(c, R, m)], er); }).join('') + '  </g>\n';
+  ut += steg6(8, 132, 2, 'skalen går in i varandra, ett gemensamt elektronpar', 'start');
+  // steg 2: molekylerna, det gemensamma paret där skalen skär varandra
+  const H2 = [[HX - 12.5, y2], [HX + 12.5, y2]], Cl2 = [[CX - 23, y2], [CX + 23, y2]];
+  ut += `  <g data-steg-del="2" data-molekyl="väte">\n` + H2.map(c => matom8('väte', c, RH, [], o8)).join('') + yel8(snitt8(H2[0], RH[0], H2[1], RH[0]), er, 'gemensam') + '  </g>\n';
+  ut += `  <g data-steg-del="2" data-molekyl="klor">\n` + Cl2.map(c => matom8('klor', c, RCl, [2, 8], o8)).join('') +
+    Cl2.map((c, n) => { const m = n ? 180 : 0; return yel8([...par8(c, R, m + 90), ...par8(c, R, m + 180), ...par8(c, R, m + 270)], er); }).join('') + yel8(snitt8(Cl2[0], R, Cl2[1], R), er, 'gemensam') + '  </g>\n';
+  ut += txt(HX, 226, `<tspan font-weight="bold" fill="${SIGN}">3</tspan> fullt yttersta skal: 2`, 'font-size="14" data-steg="3"') + txt(HX, 245, 'H–H', 'font-size="17" font-weight="bold" data-strukturformel="H–H"');
+  ut += txt(CX, 226, '6 egna + 2 gemensamma = 8', 'font-size="14"') + txt(CX, 245, 'Cl–Cl', 'font-size="17" font-weight="bold" data-strukturformel="Cl–Cl"');
+  M5.c1 = { H2, Cl2 };
+  S8.skriv(F8('c1'), W, HH, 'Två väteatomer och två kloratomer bildar molekyler genom att dela på ett elektronpar. I molekylerna har varje väteatom två elektroner och varje kloratom åtta i yttersta skalet. Strukturformlerna H–H och Cl–Cl står bredvid.', ut);
+}
+
+// ---------- C2 och C4. Vattenmolekylen i skalmodell (vinklad, 104,5°) ----------
+// Syret: skalen 12 och 26, vätena: skalet 16, på avståndet 34 från syret. De gemensamma paren där syrets och vätets skal
+// skär varandra; syrets fyra egna elektroner som två par uppåt. forsk: de gemensamma paren flyttade mot syret (C4, polär).
+function vattenskal(cx, cy, o = {}) {
+  const k = o.k || 1, d = 34 * k, RO = [12 * k, 26 * k].map(r2), RH = r2(16 * k), er = r2(3.4 * Math.sqrt(k)), O = [cx, cy], H = [90 + VINKEL / 2, 90 - VINKEL / 2].map(g => pa(O, d, g));
+  let ut = `  <g data-vattenskal="1" data-vinkel="${VINKEL}">\n` + matom8('syre', O, RO, [2], { er }) + H.map(c => matom8('väte', c, [RH], [], { er })).join('');
+  ut += yel8([...par8(O, RO[1], -90 - 42, 11), ...par8(O, RO[1], -90 + 42, 11)], er);
+  for (const c of H) { const p = snitt8(O, RO[1], c, RH), f = o.forsk || 0, ux = (O[0] - c[0]) / d, uy = (O[1] - c[1]) / d;
+    ut += yel8(p.map(([x, y]) => [x + ux * f, y + uy * f]), er, 'gemensam'); }
+  return { ut: ut + '  </g>\n', O, H };
+}
+{
+  const HH = 184, v = vattenskal(150, 68, { k: 1.15 });
+  let ut = v.ut + txt(150, 24, 'syre', 'font-size="14"') + v.H.map(c => txt(c[0] + (c[0] < 150 ? -16 : 16), c[1] + 42, 'väte', 'font-size="14"')).join('');
+  ut += txt(150, 156, 'syre: 4 egna + 4 gemensamma = 8', 'font-size="14"') + txt(150, 174, 'väte: 2', 'font-size="14"');
+  ut += txt(350, 76, 'H–O–H', 'font-size="22" font-weight="bold" data-strukturformel="H–O–H"');
+  M5.c2 = v;
+  S8.skriv(F8('c2'), W, HH, 'Vinklad skalmodell av en vattenmolekyl där syreatomen har åtta elektroner i yttersta skalet, varav två gemensamma elektronpar med var sin väteatom. Strukturformeln H–O–H står bredvid.', ut);
+}
+
+// ---------- C3. Syrgasmolekylen (struktur) ----------
+// Två syreatomer (skalen 12 och 26) på avståndet 36; två gemensamma par (fyra elektroner) i överlappet, två par uppifrån
+// och ned; varje atom har två egna par bort från grannen.
+{
+  const cx = 150, cy = 50, HH = 118, A = [[cx - 18, cy], [cx + 18, cy]];
+  let ut = '  <g data-molekyl="syrgas">\n' + A.map(c => matom8('syre', c, [12, 26], [2])).join('');
+  ut += A.map((c, n) => { const m = n ? 0 : 180; return yel8([...par8(c, 26, m - 58, 11), ...par8(c, 26, m + 58, 11)]); }).join('');
+  ut += yel8([[cx - 4.2, cy - 8], [cx + 4.2, cy - 8], [cx - 4.2, cy + 8], [cx + 4.2, cy + 8]], 3.4, 'gemensam') + '  </g>\n';
+  ut += txt(cx, 104, '4 egna + 4 gemensamma = 8', 'font-size="14"') + txt(350, 58, 'O=O', 'font-size="22" font-weight="bold" data-strukturformel="O=O"');
+  M5.c3 = A;
+  S8.skriv(F8('c3'), W, HH, 'Skalmodell av en syrgasmolekyl där atomerna delar på två elektronpar och båda har åtta elektroner i yttersta skalet. Strukturformeln O=O står bredvid.', ut);
+}
+
+// ---------- C4. Polär och opolär molekyl (struktur, jämförelse) ----------
+{
+  const HH = 176, v = vattenskal(110, 68, { forsk: 5 });
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"') + v.ut;
+  ut += txt(110, 22, 'svagt negativ sida', 'font-size="14" data-sida="negativ"') + txt(110, 132, 'svagt positiv sida', 'font-size="14" data-sida="positiv"');
+  const H = [[319, 68], [341, 68]];
+  ut += '  <g data-molekyl="vätgas">\n' + H.map(c => matom8('väte', c, [16], [])).join('') + yel8(snitt8(H[0], 16, H[1], 16), 3.4, 'gemensam') + '  </g>\n';
+  ut += txt(330, 132, 'jämnt fördelat', 'font-size="14"');
+  ut += txt(110, 160, 'polär', 'font-size="16" font-weight="bold"') + txt(330, 160, 'opolär', 'font-size="16" font-weight="bold"');
+  M5.c4 = v;
+  S8.skriv(F8('c4'), W, HH, 'En vinklad vattenmolekyl med svagt negativ sida vid syret och svagt positiv sida vid vätena, bredvid en vätgasmolekyl med jämnt fördelade elektroner. Vatten är polärt och vätgas opolär.', ut);
+}
+
+// ---------- C5. Prickformeln för vatten (Fördjupning, struktur) ----------
+// Vänster: H, O och H med de bindande paren mellan bokstäverna och de fria paren ovanför och under syret (prickar i
+// signaturfärg). Höger: molekylen som kulor och pinnar (syre r 14, väte r 9, pinnarna 40), vinkelbågen och δ−, δ+.
+{
+  const HH = 164, y = 86, pr = (x, yy) => cirkel(x, yy, 3, SIGN, INK, 0.6, 'data-prick="1"');
+  let ut = linje(212, 8, 212, HH - 8, INK, 1, 'data-del="delare"');
+  ut += txt(40, y + 9, 'H', 'font-size="26" font-weight="bold"') + txt(106, y + 9, 'O', 'font-size="26" font-weight="bold"') + txt(172, y + 9, 'H', 'font-size="26" font-weight="bold"');
+  ut += `  <g data-par="bindande">\n` + pr(73, y - 5) + pr(73, y + 5) + pr(139, y - 5) + pr(139, y + 5) + '  </g>\n';
+  ut += `  <g data-par="fritt">\n` + pr(101, y - 22) + pr(111, y - 22) + pr(101, y + 22) + pr(111, y + 22) + '  </g>\n';
+  ut += linje(106, y - 28, 106, 36, INK, 0.9, 'data-ledare="1"') + txt(106, 30, 'fritt elektronpar', 'font-size="14"');
+  ut += linje(106, y + 28, 106, 128, INK, 0.9, 'data-ledare="1"') + txt(106, 146, 'fritt elektronpar', 'font-size="14"');
+  const O = [326, 60], H = [90 + VINKEL / 2, 90 - VINKEL / 2].map(g => pa(O, 44, g));
+  ut += `  <g data-kulmodell="1" data-vinkel="${VINKEL}">\n` + H.map(h => linje(O[0], O[1], h[0], h[1], GRA, 4)).join('');
+  ut += cirkel(O[0], O[1], 14, SYRE, INK, 1.2, 'data-atom="O"') + H.map(h => cirkel(h[0], h[1], 9, VATE, INK, 1.2, 'data-atom="H"')).join('');
+  const b0 = pa(O, 22, 90 + VINKEL / 2), b1 = pa(O, 22, 90 - VINKEL / 2);
+  ut += `  <path d="M${r2(b0[0])} ${r2(b0[1])}A22 22 0 0 0 ${r2(b1[0])} ${r2(b1[1])}" fill="none" stroke="${INK}" stroke-width="1.2" data-vinkelbage="1"/>\n  </g>\n`;
+  ut += txt(O[0], O[1] + 46, 'ca 105°', 'font-size="14"');
+  ut += txt(O[0], O[1] - 22, 'δ−', 'font-size="16"') + H.map(h => txt(h[0] + (h[0] < O[0] ? -16 : 16), h[1] + 22, 'δ+', 'font-size="16"')).join('');
+  S8.skriv(F8('c5'), W, HH, 'Prickformeln för vatten med två bindande och två fria elektronpar runt syreatomen, och den vinklade molekylen med en vinkel på ungefär 105 grader.', ut);
+}
+
+// ---------- D1. Metallbindning i koppar (struktur) ----------
+// 7 × 4 positiva metalljoner i ett regelbundet mönster, fria elektroner (prickar) i luckorna mellan dem, ungefär en per jon.
+{
+  const D = 38, x0 = 26, y0 = 26, r = 12, HH = 168, rnd = slump(51);
+  let ut = '', fria = [];
+  for (let i = 0; i < 6; i++) for (let j = 0; j < 3; j++) for (const [ax, ay] of [[0.5, 0.5], [0.5, 0], [0, 0.5]]) {
+    if (rnd() < 0.42) fria.push([x0 + (i + ax) * D + (rnd() - 0.5) * 6, y0 + (j + ay) * D + (rnd() - 0.5) * 5 + (ay === 0 ? 0 : 0)]);
+  }
+  fria = fria.filter(([x, y]) => { for (let i = 0; i < 7; i++) for (let j = 0; j < 4; j++) if (Math.hypot(x - x0 - i * D, y - y0 - j * D) < r + 5) return false; return true; });
+  for (let i = 0; i < 7; i++) for (let j = 0; j < 4; j++) ut += jon8(x0 + i * D, y0 + j * D, r, '+', { tag: 'data-metalljon="1"' });
+  ut += fria.map(([x, y]) => fri8(x, y)).join('');
+  const [ex, ey] = fria.filter(([x, y]) => [0, 1, 2, 3].every(j => Math.abs(y - y0 - j * D) > 14)).sort((a, b) => b[0] - a[0])[0];
+  ut += linje(x0 + 6 * D + r + 3, y0, 300, y0, INK, 0.9, 'data-ledare="jon"') + txt(306, y0 + 5, 'positiv metalljon', 'font-size="15" text-anchor="start"');
+  ut += linje(ex + 5, ey, 300, ey, INK, 0.9, 'data-ledare="elektron"') + txt(306, ey + 5, 'fri elektron', 'font-size="15" text-anchor="start"');
+  M5.d1 = { joner: 28, fria: fria.length };
+  S8.skriv(F8('d1'), W, HH, 'Positiva metalljoner i ett regelbundet mönster med fria elektroner utspridda mellan dem.', ut);
+}
+
+// ---------- D2. Fria elektroner i en metalltråd (struktur, jämförelse) ----------
+// Två utsnitt av samma tråd (rundade rutor) med 5 × 3 metalljoner och fria elektroner med korta pilar: åt olika håll
+// utan strömkälla, åt samma håll (åt höger) med strömkälla. Jonerna utan pilar.
+{
+  const HH = 150, D = 34, r = 10, rnd = slump(23);
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  const FRIA = [[0.5, 0.5], [1.5, 1.5], [2.5, 0.5], [3.5, 1.5], [1.5, 0.5], [3.5, 0.5], [0.5, 1.5], [2.5, 1.5], [-0.5, 1.5], [4.5, 0.5]], OLIKA = [0, 90, 180, 270, 180, 90, 0, 270, 90, 180];
+  for (const [cx, ord] of [[110, false], [330, true]]) {
+    const x0 = cx - 2 * D, y0 = 54;
+    ut += `  <g data-trad="${ord ? 'stromkalla' : 'utan'}">\n` + rekt(cx - 100, 28, 200, 100, 'none', `rx="10" stroke="${INK}" stroke-width="1.6" data-del="trad"`);
+    for (let i = 0; i < 5; i++) for (let j = 0; j < 3; j++) ut += jon8(x0 + i * D, y0 + j * D, r, '+', { tag: 'data-metalljon="1"' });
+    FRIA.forEach(([a, b], n) => { const x = x0 + a * D, y = y0 + b * D, g = ord ? 0 : OLIKA[n];
+      ut += fri8(x, y) + pil(x + 4.5 * Math.cos(rad(g)), y + 4.5 * Math.sin(rad(g)), x + 14 * Math.cos(rad(g)), y + 14 * Math.sin(rad(g)), INK, 1.1, `data-riktning="${g}"`); });
+    ut += '  </g>\n' + txt(cx, 18, ord ? 'kopplad till en strömkälla' : 'utan strömkälla', 'font-size="15" font-weight="bold"');
+  }
+  S8.skriv(F8('d2'), W, HH, 'Två delar av en metalltråd. Utan strömkälla rör sig de fria elektronerna åt olika håll, med strömkälla åt samma håll medan metalljonerna sitter kvar.', ut);
+}
+
+// ---------- D4. De tre bindningarna (struktur, jämförelse) ----------
+// Tre kolumner: namnet och atomslagen överst, en liten modell (natriumklorid som jongitter, vattenmolekylen som kulor med
+// strukturformeln, koppar med fria elektroner) och egenskaperna under varandra.
+{
+  const KOL = [{ x: 73, namn: 'jonbindning', slag: ['metall + icke-metall'], eg: ['hög smältpunkt', 'spröd', 'leder ström som', 'smält eller löst'], fort: [3] },
+    { x: 220, namn: 'kovalent bindning', slag: ['icke-metall +', 'icke-metall'], eg: ['ofta gas eller', 'vätska', 'leder inte ström'], fort: [1] },
+    { x: 367, namn: 'metallbindning', slag: ['metall + metall'], eg: ['leder ström', 'glänser', 'går att böja'], fort: [] }];
+  const HH = 216, my = 92;
+  let ut = linje(146.5, 8, 146.5, HH - 8, INK, 1, 'data-del="delare"') + linje(293.5, 8, 293.5, HH - 8, INK, 1, 'data-del="delare"');
+  for (const k of KOL) {
+    ut += txt(k.x, 18, k.namn, 'font-size="15" font-weight="bold" data-bindning="1"') + flera(k.x, 36, k.slag, 14, 16);
+    let y = 154;
+    k.eg.forEach((e, n) => { ut += txt(k.x - 60, y, (k.fort.includes(n) ? '  ' : '• ') + e, 'font-size="14" text-anchor="start" data-egenskap="1"'); y += 17; });
+  }
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const plus = (r + c) % 2 === 0; ut += jon8(73 + (c - 1) * 24, my + (r - 1) * 24, plus ? 7.5 : 10.5, plus ? '+' : '−'); }
+  ut += vatten8(220, my - 8, 90) + txt(220, my + 34, 'H–O–H', 'font-size="16" font-weight="bold" data-strukturformel="H–O–H"');
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) ut += jon8(367 + (c - 1) * 25, my + (r - 1) * 25, 9.5, '+', { tag: 'data-metalljon="1"' });
+  for (const [a, b] of [[-0.5, -0.5], [0.5, 0.5], [0.5, -0.5], [-0.5, 0.5], [0, -0.5]]) ut += fri8(367 + a * 25 + (b > 0 ? 2 : -2), my + b * 25 + (a === 0 ? 0 : 1));
+  S8.skriv(F8('d4'), W, HH, 'Jämförelse av jonbindning i natriumklorid, kovalent bindning i vatten och metallbindning i koppar, med vilka atomslag som ingår och ämnenas egenskaper.', ut);
+}
+
+// ---------- D5. Grafitens lager (Fördjupning, struktur) ----------
+// Två lager av kolatomer i sexkanter (platt över- och undersida) sedda snett ovanifrån: djupet 0,5 och snett åt höger (0,5).
+// Bindningarna mellan grannarna (bindningslängd 20), kolatomerna i kolets färg. De rörliga elektronerna som prickar i
+// signaturfärg mitt i det översta lagrets sexkanter, en dubbelpil längs lagret och etiketten ovanför.
+{
+  const a = 19, sk = 0.5, sned = 0.5, HH = 196, r3 = Math.sqrt(3) * a;
+  // gittret vridet 90°: u = sidled (längs lagret), v = djupet
+  const atomer = []; for (let i = -6; i < 6; i++) for (let j = 0; j < 12; j++) for (const b of [0, 1]) {
+    const v = i * r3 + j * r3 / 2, u = j * 1.5 * a + b * a;
+    if (v >= -0.1 && v <= 2.5 * r3 + 0.1 && u >= -0.1 && u <= 12 * a + 0.1) atomer.push([u, v]); }
+  const bind = []; atomer.forEach((p, n) => atomer.forEach((q, m) => { if (m > n && Math.abs(Math.hypot(p[0] - q[0], p[1] - q[1]) - a) < 0.5) bind.push([n, m]); }));
+  const kvar = atomer.map((_, n) => bind.filter(x => x.includes(n)).length >= 2);
+  const mitt = []; for (let i = -6; i < 6; i++) for (let j = 0; j < 12; j++) { const c = [j * 1.5 * a + a / 2, i * r3 + j * r3 / 2 + r3 / 2];
+    if (atomer.filter((p, n) => kvar[n] && Math.abs(Math.hypot(p[0] - c[0], p[1] - c[1]) - a) < 0.5).length === 6) mitt.push(c); }
+  const lager = (ox, oy, topp) => {
+    const P = ([u, v]) => [ox + u + v * sned, oy + v * sk];
+    let ut = `  <g data-lager="${topp ? 'overst' : 'under'}">\n`;
+    for (const [n, m] of bind) if (kvar[n] && kvar[m]) ut += linje(...P(atomer[n]), ...P(atomer[m]), INK, 1.6, 'data-bindning="1"');
+    if (topp) mitt.forEach(c => { ut += fri8(...P(c), 3.2, 'data-rorlig="1"'); });
+    atomer.forEach((p, n) => { if (kvar[n]) ut += cirkel(...P(p), 4.5, KOL, INK, 0.8, 'data-kol="1"'); });
+    return ut + '  </g>\n';
+  };
+  let ut = lager(92, 136, false) + lager(80, 62, true);
+  ut += dubbelpil8(80, 48, 342, 48, 1.6, 'data-langs="1"') + txt(211, 34, 'elektroner som kan röra sig längs lagret', 'font-size="14"');
+  S8.skriv(F8('d5'), W, HH, 'Lager av kolatomer i sexkanter i grafit, där en elektron per kolatom kan röra sig längs lagret.', ut);
+}
+
+// ---------- Kontroll av delkapitel m5, räknat ur de skrivna filerna ----------
+{
+  const las8 = id => S8.las(F8(id)), antal = (t, re) => (t.match(re) || []).length;
+  const TILL8 = new Set([INK, SIGN, VATE, GRA, KALK, JP, JM, SYRE, KOL, VATSKA, GUL, '#ffffff', 'none'].map(s => s.toLowerCase()));
+  const ID8 = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'd1', 'd2', 'd3', 'd4', 'd5'];
+  for (const id of ID8) {
+    const s = las8(id), namn = 'm5-' + id.toUpperCase(), vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
+    kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 250, `${vb[1]} × ${vb[2]}`);
+    const fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
+    kolla(`${namn} minsta text`, Math.min(...fs) >= MINTEXT, `${Math.min(...fs)} enheter`);
+    const farg = [...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()), utanfor = [...new Set(farg.filter(f => !TILL8.has(f)))];
+    kolla(`${namn} palett`, !utanfor.length, utanfor.length ? 'utanför: ' + utanfor.join(', ') : `${new Set(farg).size} färger, alla i paletten`);
+    const bild = id === 'b1' ? antal(s, /<image /g) === 1 && /href="data:image\/webp;base64,/.test(s) : !/<image\b/.test(s);
+    kolla(`${namn} platt`, bild && !/<(linearGradient|radialGradient|filter|pattern|clipPath)\b|opacity=/.test(s), id === 'b1' ? 'fotot inbäddat (webp), inga gradienter, filter eller genomskinlighet' : 'inga gradienter, filter, urklipp, inbäddade bilder eller genomskinlighet');
+  }
+  // A1 och A2: elektronerna per skal, valenselektronerna, den tomma platsen och den upptagna elektronen
+  const VANTAT8 = { a1: { natriumatom: ['2,8,1', 1, 0, 0], natriumjon: ['2,8', 0, 0, 0], kloratom: ['2,8,7', 7, 1, 0], kloridjon: ['2,8,8', 8, 0, 1] } };
+  VANTAT8.a2 = VANTAT8.a1;
+  for (const [id, atomer] of Object.entries(VANTAT8)) {
+    const s = las8(id), rapport = []; let ok = true;
+    for (const [namn, [e, val, tom, upp]] of Object.entries(atomer)) {
+      const g = (s.match(new RegExp(`<g data-atomslag="${namn}"[\\s\\S]*?\\n  </g>`)) || [''])[0], skal = e.split(',');
+      const per = skal.map((_, k) => antal(g, new RegExp(`class="elektron" data-skal="${k + 1}"`, 'g'))).join(',');
+      const v = antal(g, /data-valens="1"/g), t = antal(g, /class="tom-plats"/g), u = antal(g, /class="upptagen"/g);
+      const r = per === e && v === val && t === tom && u === upp; ok = ok && r; rapport.push(`${namn} ${per} (${v} gröna${t ? ', tom plats' : ''}${u ? ', upptagen' : ''})`);
+    }
+    kolla(`m5-${id.toUpperCase()} atomerna och jonerna`, ok, rapport.join('; '));
+  }
+  { const s = las8('a1'); kolla('m5-A1 texterna', ['11 protoner', '10 elektroner', 'laddning +1', '18 elektroner', 'laddning −1'].every(t => s.includes(`>${t}<`)) && antal(s, /data-jontecken=/g) === 2, 'protoner, elektroner och laddning under varje; Na⁺ och Cl⁻ ovanför jonerna'); }
+  { const s = las8('a2'); kolla('m5-A2 stegen', [1, 2, 3].every(n => new RegExp(`data-steg="${n}"`).test(s)) && /data-overgang="1"/.test(s) && /som neon/.test(s) && /som argon/.test(s), 'steg 1–3, en böjd pil, neon och argon'); }
+  { const s = las8('a3'), l = [...s.matchAll(/data-laddning="(\d+)">([^<]+)</g)].map(m => `${m[1]}:${m[2]}`).join(' '), ex = antal(s, /data-exempel=/g);
+    const ljus = [...s.matchAll(/data-grupp="(\d+)"[^>]*fill="([^"]+)"/g)].every(m => (+m[1] >= 3 && +m[1] <= 12) === (m[2] === KALK));
+    kolla('m5-A3 laddningarna', l === '1:+1 2:+2 13:+3 16:−2 17:−1' && ex === 5 && ljus && antal(s, /class="ruta"/g) === 90, `${l}; ${ex} exempel; övergångsmetallerna i ljus ton`); }
+  { const s = las8('a4'), r = Object.fromEntries([...s.matchAll(/data-storlek="(\w+)" data-r="([\d.]+)"/g)].map(m => [m[1], +m[2]]));
+    kolla('m5-A4 storlekarna', r.natriumjon < r.natriumatom * 0.6 && r.kloridjon > r.kloratom * 1.7 && Math.abs(r.natriumatom - 44) < 0.1 && !/>\d+ ?pm</.test(s), Object.entries(r).map(([k, v]) => `${k} ${v}`).join(', ')); }
+  { const s = las8('b1'), g = antal(s, /data-granne="1"/g), mitt = /data-mitt="1"/.test(s), na = antal(s, /data-jon="\+"/g), cl = antal(s, /data-jon="−"/g);
+    kolla('m5-B1 kristallen', na === 13 && cl === 14 && g === 6 && mitt && antal(s, /data-pinne="mitt"/g) === 6, `${na} natriumjoner, ${cl} kloridjoner, 3 × 3 × 3; mittjonen och dess sex grannar i signaturfärg`); }
+  { const s = las8('b2'), sum = (t) => t.split(' ').filter(x => /^[+−]\d$/.test(x)).reduce((a, x) => a + (x[0] === '+' ? 1 : -1) * +x[1], 0);
+    const rad = [...s.matchAll(/data-summa="[^"]+">([^<]+)</g)].map(m => m[1]);
+    kolla('m5-B2 summorna', rad.length === 2 && rad.every(t => sum(t) === 0 && / = 0$/.test(t)), rad.join(' · ')); }
+  { const b = las8('b3'), d = las8('d3'), vb = t => t.match(/viewBox="[^"]+"/)[0];
+    kolla('m5-B3 och D3 samma uppställning', vb(b) === vb(d) && antal(b, /data-steg="\d"/g) === 4 && antal(d, /data-steg="\d"/g) === 4 && antal(b, /data-stoter="1"/g) >= 2 && /data-spricka/.test(b) && !/data-spricka/.test(d) && antal(d, /data-fri="1"/g) > 10,
+      `${vb(b)}, steg 1–4 i båda; saltet: dubbelpilar och spricka; metallen: fria elektroner, ingen spricka`); }
+  { const s = las8('b4'); kolla('m5-B4 kretsarna', /data-bagare="fast" data-lampa="slackt"/.test(s) && /data-bagare="losning" data-lampa="tand"/.test(s) && antal(s, /<line[^>]*data-mot="negativ"/g) === 2 && antal(s, /<line[^>]*data-mot="positiv"/g) === 2 && !/data-vatten/.test(s),
+    'fast salt: lampan släckt; saltlösning: lampan tänd, positiva joner mot den negativa elektroden och negativa mot den positiva; inga vattenmolekyler'); }
+  // vattenmolekylerna: alltid vinklade (B5, C2, C4, C5, D4)
+  for (const id of ['b5', 'c2', 'c4', 'c5', 'd4']) { const s = las8(id), n = antal(s, /data-vatten="1"/g) + antal(s, /data-vattenskal="1" data-vinkel="104.5"/g) + antal(s, /data-kulmodell="1" data-vinkel="104.5"/g);
+    let ok = n > 0;
+    for (const m of s.matchAll(/<g data-vatten="1"[\s\S]*?\n  <\/g>/g)) { const c = [...m[0].matchAll(/cx="([\d.-]+)" cy="([\d.-]+)" r="([\d.]+)"/g)].map(x => x.slice(1).map(Number)), O = c.find(x => x[2] === 8.5), H = c.filter(x => x[2] === 5.5);
+      const v = Math.abs(Math.atan2(H[0][1] - O[1], H[0][0] - O[0]) - Math.atan2(H[1][1] - O[1], H[1][0] - O[0])) * 180 / Math.PI; if (Math.abs(Math.min(v, 360 - v) - VINKEL) > 0.5) ok = false; }
+    kolla(`m5-${id.toUpperCase()} vattnet vinklat`, ok, `${n} vattenmolekyler, alla med 104,5°`); }
+  { const s = las8('b5'); kolla('m5-B5 stegen', antal(s, /data-steg="\d"/g) === 3 && antal(s, /data-loss="1"/g) === 2 && antal(s, /data-mot="plus"/g) >= 9 && antal(s, /data-mot="minus"/g) >= 2, 'steg 1–3; syret mot natriumjonerna, vätet mot kloridjonerna; jonen lossnar och omges'); }
+  { const s = las8('b6'), [na, cs] = s.split('data-monster="cesiumklorid"'), n = antal(na, /data-granne="1"/g), c = antal(cs, /data-granne="1"/g);
+    kolla('m5-B6 grannarna', n === 6 && c === 8 && />6 grannar</.test(s) && />8 grannar</.test(s), `natriumklorid ${n}, cesiumklorid ${c}`); }
+  // molekylerna: elektronerna i varje atoms yttersta skal (på skalet, inom 0,6), gemensamma räknas till båda
+  // valenselektronerna (data-typ) på eller innanför atomens yttersta skal; de gemensamma ligger i överlappet och räknas till båda
+  const raknaSkal = (s, del) => { const atomer = [...del.matchAll(/data-atom8="(\S+)" data-cx="([\d.]+)" data-cy="([\d.]+)" data-yttre="([\d.]+)"/g)].map(m => ({ namn: m[1], c: [+m[2], +m[3]], R: +m[4] }));
+    const el = [...del.matchAll(/class="elektron" data-typ="(\w+)"[^>]*cx="([\d.]+)" cy="([\d.]+)"/g)].map(m => [+m[2], +m[3]]);
+    return atomer.map(a => `${a.namn} ${el.filter(e => Math.hypot(e[0] - a.c[0], e[1] - a.c[1]) <= a.R + 0.6).length}`); };
+  { const s = las8('c1'), d = s.split('data-steg-del="2"').slice(1);
+    const r = d.map(t => raknaSkal(s, t).join(', ')).join(' · ');
+    kolla('m5-C1 fulla skal', r === 'väte 2, väte 2 · klor 8, klor 8' && antal(s, /data-typ="gemensam"/g) === 4 && /H–H/.test(s) && /Cl–Cl/.test(s), r + '; ett gemensamt par i varje molekyl; H–H och Cl–Cl'); }
+  for (const id of ['c2', 'c3']) { const s = las8(id), r = raknaSkal(s, s).join(', '), vantat = id === 'c2' ? 'syre 8, väte 2, väte 2' : 'syre 8, syre 8';
+    kolla(`m5-${id.toUpperCase()} fulla skal`, r === vantat && antal(s, /data-typ="gemensam"/g) === 4, r + '; två gemensamma par'); }
+  { const s = las8('c4'); kolla('m5-C4 sidorna', /svagt negativ sida/.test(s) && /svagt positiv sida/.test(s) && /jämnt fördelat/.test(s) && />polär</.test(s) && />opolär</.test(s) && !/δ/.test(s), 'svagt negativ och svagt positiv sida, jämnt fördelat, polär och opolär; inga δ'); }
+  { const s = las8('c5'); kolla('m5-C5 paren', antal((s.match(/data-par="bindande"[\s\S]*?<\/g>/) || [''])[0], /data-prick/g) === 4 && antal((s.match(/data-par="fritt"[\s\S]*?<\/g>/) || [''])[0], /data-prick/g) === 4 && /ca 105°/.test(s) && /δ−/.test(s) && antal(s, /δ\+/g) === 2,
+    'två bindande och två fria par, ca 105°, δ− och δ+'); }
+  { const s = las8('d1'); kolla('m5-D1 joner och elektroner', antal(s, /data-metalljon="1"/g) === 28 && antal(s, /data-fri="1"/g) >= 15 && /positiv metalljon/.test(s) && /fri elektron/.test(s), `28 metalljoner, ${antal(s, /data-fri="1"/g)} fria elektroner i signaturfärg, etiketterna`); }
+  { const s = las8('d2'), [d0, d1] = s.split('data-trad="stromkalla"'), del = t => t === 'utan' ? d0 : d1, rikt = t => new Set([...del(t).matchAll(/data-riktning="(\d+)"/g)].map(m => m[1])).size;
+    kolla('m5-D2 riktningarna', rikt('utan') >= 3 && rikt('stromkalla') === 1, `utan strömkälla ${rikt('utan')} riktningar, med strömkälla en riktning; jonerna utan pilar`); }
+  { const s = las8('d4'); kolla('m5-D4 kolumnerna', antal(s, /data-bindning="1"/g) === 3 && /H–O–H/.test(s) && antal(s, /data-egenskap="1"/g) === 10, 'tre bindningar, vattnet med strukturformel, egenskaperna under varandra'); }
+  { const s = las8('d5'), k = antal(s, /data-kol="1"/g), f = antal(s, /data-rorlig="1"/g);
+    kolla('m5-D5 lagren', antal(s, /data-lager=/g) === 2 && f >= 6 && /data-langs="1"/.test(s) && /längs lagret/.test(s), `2 lager, ${k} kolatomer, ${f} rörliga elektroner och en dubbelpil längs det översta lagret`); }
+}
+
 const fel = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'OK ' : 'FEL'} ${k.namn}: ${k.info}`));
-console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)}, ${S7.antal} till ${path.relative(path.join(__dirname, '..'), UT7)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
+console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)}, ${S7.antal} till ${path.relative(path.join(__dirname, '..'), UT7)}, ${S8.antal} till ${path.relative(path.join(__dirname, '..'), UT8)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
 process.exitCode = fel.length ? 1 : 0;

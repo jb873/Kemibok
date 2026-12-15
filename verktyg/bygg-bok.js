@@ -16,7 +16,9 @@
 //    2026-12-10). En ordformel i löptext, i rader eller i en punkt får bara pilen \(\rightarrow\), som förut.
 //  - Figurerna: bildfilerna i delkapitlets img/ med figurtypen bild. Måtten läses ur filen (SVG: viewBox, webp: huvudet).
 //    Bildtexterna och beskrivningen (alt) står i verktyg/bok-figurtexter.js. Standard och Enkel har olika bildtexter;
-//    bildtexten får \ce{}, beskrivningen (aria-label) står kvar med Unicode. Fördjupningen har inga figurer.
+//    bildtexten får \ce{}, beskrivningen (aria-label) står kvar med Unicode. En modellbild i Fördjupningen (KOMPONENTER
+//    DEL 3.4, första gången i Materia D5) har i bok-figurtexter.js bara fordjupning (bildtexten) och alt; den står bara i
+//    Fördjupningen, och figurerna med standard och enkel står bara i de två nivåerna.
 //  - Citattecken: källtexterna använder svenska ”…”, aldrig raka "…" (LEVERANSGUIDE-KEMI-TILLAGG §9, KOMPONENTER DEL 2.5,
 //    Joachim 2026-12-11). Bygget varnar för varje block med raka citattecken (också bildtexterna ur bok-figurtexter.js)
 //    men skriver ändå; kommentarer i källan (bildmarkeringar o.d.) och huvudets metadatarader räknas inte.
@@ -38,6 +40,7 @@ const DK = {
   m2: { mapp: `${MATERIA}/atomen`, leverans: 'doc/leveranser/atomen' },
   m3: { mapp: `${MATERIA}/grundamnen-molekyler`, leverans: 'doc/leveranser/grundamnen-molekyler' },
   m4: { mapp: `${MATERIA}/periodiska-systemet`, leverans: 'doc/leveranser/periodiska-systemet' },
+  m5: { mapp: `${MATERIA}/joner-och-bindningar`, leverans: 'doc/leveranser/joner-och-bindningar' },
   h1: { mapp: `${HU}/hallbar-utveckling`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
@@ -59,6 +62,10 @@ const TEXTER = [
   ['m4', 'b', 'adelgaserna', 'Kap1-D4-B-Adelgaserna-alla-nivaer-v1.md'],
   ['m4', 'c', 'alkalimetallerna', 'Kap1-D4-C-Alkalimetallerna-alla-nivaer-v1.md'],
   ['m4', 'd', 'halogenerna', 'Kap1-D4-D-Halogenerna-alla-nivaer-v1.md'],
+  ['m5', 'a', 'joner', 'Kap1-D5-A-Joner-alla-nivaer-v1.md'],
+  ['m5', 'b', 'jonbindning', 'Kap1-D5-B-Jonbindning-alla-nivaer-v1.md'],
+  ['m5', 'c', 'kovalent-bindning', 'Kap1-D5-C-Kovalent-bindning-alla-nivaer-v1.md'],
+  ['m5', 'd', 'metallbindning', 'Kap1-D5-D-Metallbindning-alla-nivaer-v1.md'],
   ['h1', 'a', 'hallbar-utveckling', 'Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md'],
   ['h1', 'b', 'globala-malen', 'Kap4-D1-B-Globala-malen-alla-nivaer-v1.md'],
   ['h1', 'c', 'forsiktighetsprincipen', 'Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v1.md'],
@@ -148,8 +155,10 @@ function figurtabell(dk, serie, fel) {
     const nyck = f.replace(/\.(svg|webp)$/, ''), id = nyck.slice(dk.length + 1).toUpperCase(), t = FIG[nyck];
     if (!t) { fel.push(`${f}: saknas i verktyg/bok-figurtexter.js`); return null; }
     const [bredd, hojd] = matt(path.join(img, f));
-    return { borjar: `[BILD ${id}:`, fil: f, figurer: niva => niva === 'fordjupning' ? [] :
-      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: lop(niva === 'enkel' ? t.enkel : t.standard) }] };
+    // nivåerna figuren står i: Fördjupningen om den har en fordjupning-bildtext, annars Standard och Enkel
+    const nivaer = t.fordjupning ? ['fordjupning'] : ['standard', 'enkel'];
+    return { borjar: `[BILD ${id}:`, id, fil: f, nivaer, figurer: niva => !nivaer.includes(niva) ? [] :
+      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: lop(t[niva]) }] };
   }).filter(Boolean);
 }
 
@@ -168,10 +177,10 @@ for (const [dk, serie, id, kalla] of TEXTER) {
   const bocker = O.lasAlla(O.delar(fs.readFileSync(path.join(ROT, kallfil), 'utf8')), { fel, vidare: () => false });
   formler(bocker);
   const tab = figurtabell(dk, serie, fel);
-  // varje bildmarkering har en figur och varje figur en markering, på Standard och Enkel
-  for (const n of ['standard', 'enkel']) {
+  // varje bildmarkering har en figur och varje figur en markering, i de nivåer figuren hör till
+  for (const n of ['standard', 'enkel', 'fordjupning']) {
     const mark = bocker[n].flatMap(a => a.block).map(b => b.kommentar && /^\[BILD ([A-Z]\d+):/.exec(b.kommentar)).filter(Boolean).map(m => m[1]);
-    const ids = tab.map(t => /BILD (\w+):/.exec(t.borjar)[1]);
+    const ids = tab.filter(t => t.nivaer.includes(n)).map(t => t.id);
     // en AI-bild som Joachim inte har gjort än (vantar i bok-figurtexter.js): markören står kvar som kommentar, ingen figur
     mark.filter(m => !ids.includes(m)).forEach(m => { const nyck = `${dk}-${m.toLowerCase()}`;
       if (FIG[nyck] && FIG[nyck].vantar) { if (n === 'standard') { vantar++; console.warn(`VÄNTAR ${kalla}: ${nyck} (${FIG[nyck].vantar}) finns inte i img/ – markören står kvar, ingen figur`); } }
