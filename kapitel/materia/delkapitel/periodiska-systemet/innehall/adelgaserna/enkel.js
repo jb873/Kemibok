@@ -35,7 +35,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Fullt skal gör dem stabila' },
         { typ: 'text', text: 'En atom med fullt yttersta skal reagerar nästan aldrig. Därför säger vi att ädelgaserna är *stabila|stabil*. Jämför neon och natrium. De står bredvid varandra i periodiska systemet, men de är helt olika. Natrium har en valenselektron och reagerar mycket lätt. Neon har fullt skal och reagerar nästan inte alls.' },
         // [BILD B2: neon och natrium bredvid varandra, struktur]
-        { typ: 'figur', namn: 'bild', bild: 'img/m4-b2.svg', bredd: 440, hojd: 159, beskrivning: 'Skalmodeller av neon med fullt yttersta skal och natrium med en valenselektron. Neon reagerar nästan aldrig, natrium mycket lätt.', bildtext: 'Neon har fullt skal och är lugnt. Natrium har en elektron ytterst och reagerar lätt.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/m4-b2.svg', bredd: 440, hojd: 182, beskrivning: 'Skalmodeller av neon med fullt yttersta skal och natrium med en valenselektron. Neon reagerar nästan aldrig, natrium mycket lätt.', bildtext: 'Neon har fullt skal och är lugnt. Natrium har en elektron ytterst och reagerar lätt.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: ädelgaserna har fullt yttersta skal, och därför reagerar de nästan aldrig.' },
         { typ: 'rubrik', text: 'Ädelgasstruktur' },
         { typ: 'text', text: 'När andra atomer reagerar kan de också få ett fullt yttersta skal, som ädelgaserna har. Det kallas *ädelgasstruktur*. Hur det går till läser du om i delkapitlet om joner och bindningar.' }

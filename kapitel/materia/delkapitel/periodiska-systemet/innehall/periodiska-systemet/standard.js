@@ -56,7 +56,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Metallerna står till vänster och icke-metallerna till höger' },
         { typ: 'text', text: 'De flesta grundämnen är metaller. Deras atomslag står till vänster och i mitten av det periodiska systemet. De flesta icke-metaller står uppe till höger. Längs gränsen mellan områdena finns några halvmetaller. Deras rutor bildar ett trappstegsmönster.' },
         // [BILD A3: metaller, halvmetaller och icke-metaller och fyra grundämnesfamiljer i periodiska systemet, struktur]
-        { typ: 'figur', namn: 'bild', bild: 'img/m4-a3.svg', bredd: 440, hojd: 220, beskrivning: 'Periodiska systemet med metaller, halvmetaller och icke-metaller i olika toner och namnen på alkalimetallerna, de alkaliska jordartsmetallerna, övergångsmetallerna, halogenerna och ädelgaserna.', bildtext: 'Metallerna står till vänster och i mitten, icke-metallerna uppe till höger och halvmetallerna längs en trappa mellan dem.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/m4-a3.svg', bredd: 440, hojd: 244, beskrivning: 'Periodiska systemet med metaller, halvmetaller och icke-metaller i olika toner och namnen på alkalimetallerna, de alkaliska jordartsmetallerna, övergångsmetallerna, halogenerna och ädelgaserna.', bildtext: 'Metallerna står till vänster och i mitten, icke-metallerna uppe till höger och halvmetallerna längs en trappa mellan dem.' },
         { typ: 'text', text: 'Det periodiska systemet är alltså ett verktyg. Genom att se var ett atomslag står kan vi förutsäga hur atomerna är byggda och få ledtrådar till hur grundämnet beter sig.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
