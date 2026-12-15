@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" width="440" height="120" role="img" aria-labelledby="t">
+  <title id="t">Tre rutor som en reaktionsformel: natrium, en mjuk metall som reagerar häftigt, plus klor, en giftig gulgrön gas, ger natriumklorid, ett vitt salt som är ofarligt och finns i maten.</title>
+  <rect x="4" y="8" width="114" height="104" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="natrium"/>
+  <text x="61" y="47" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-namn="natrium">natrium</text>
+  <text x="61" y="69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="natrium">mjuk metall</text>
+  <text x="61" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="natrium">reagerar häftigt</text>
+  <rect x="144" y="8" width="114" height="104" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="klor"/>
+  <text x="201" y="47" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-namn="klor">klor</text>
+  <text x="201" y="69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="klor">giftig</text>
+  <text x="201" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="klor">gulgrön gas</text>
+  <rect x="304" y="8" width="132" height="104" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="natriumklorid"/>
+  <text x="370" y="38.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-namn="natriumklorid">natriumklorid</text>
+  <text x="370" y="60.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="natriumklorid">vitt salt</text>
+  <text x="370" y="77.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="natriumklorid">ofarligt</text>
+  <text x="370" y="94.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-egenskap="natriumklorid">finns i maten</text>
+  <text x="131" y="68" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" data-term="plus">+</text>
+  <path d="M268 60H294M287.14 54.72Q291.36 58.94 294 60Q291.36 61.06 287.14 65.28" fill="none" stroke="#2d4a35" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round" data-term="pil"/>
+</svg>

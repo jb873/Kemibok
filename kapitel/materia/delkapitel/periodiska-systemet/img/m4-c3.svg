@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 137" width="440" height="137" role="img" aria-labelledby="t">
+  <title id="t">Lista: litium i batterier i mobiler, datorer och elbilar, natrium i koksalt (natriumklorid) och kalium i konstgödsel. Under listan: nästan alltid i föreningar.</title>
+  <g data-rad="1">
+  <text x="6" y="25.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">litium</text>
+  <text x="104" y="25.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">batterier i mobiler, datorer och elbilar</text>
+  </g>
+  <g data-rad="2">
+  <line x1="4" y1="37" x2="436" y2="37" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="58.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">natrium</text>
+  <text x="104" y="58.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">koksalt (natriumklorid)</text>
+  </g>
+  <g data-rad="3">
+  <line x1="4" y1="70" x2="436" y2="70" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="91.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">kalium</text>
+  <text x="104" y="91.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">konstgödsel</text>
+  </g>
+  <line x1="4" y1="103" x2="436" y2="103" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="127" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start" data-sist="1">nästan alltid i föreningar</text>
+</svg>

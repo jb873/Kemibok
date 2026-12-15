@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 244" width="440" height="244" role="img" aria-labelledby="t">
+  <title id="t">Periodiska systemet i tre toner: metaller till vänster och i mitten, icke-metaller uppe till höger och halvmetaller längs en trappa mellan dem. Väte är en icke-metall och står utan familjenamn. En klammer längs grupp 1 från litium till francium: alkalimetaller. Ovanför grupperna står alkaliska jordartsmetaller (grupp 2), övergångsmetaller (grupp 3–12), halogener (grupp 17) och ädelgaser (grupp 18).</title>
+  <g data-del="tabell">
+  <rect class="ruta" data-period="1" data-grupp="1" data-kat="ickemetall" x="23" y="30" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="1" data-grupp="18" data-kat="ickemetall" x="397" y="30" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="1" data-kat="metall" x="23" y="52" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="2" data-kat="metall" x="45" y="52" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="13" data-kat="halvmetall" x="287" y="52" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="14" data-kat="ickemetall" x="309" y="52" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="15" data-kat="ickemetall" x="331" y="52" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="16" data-kat="ickemetall" x="353" y="52" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="17" data-kat="ickemetall" x="375" y="52" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="2" data-grupp="18" data-kat="ickemetall" x="397" y="52" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="1" data-kat="metall" x="23" y="74" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="2" data-kat="metall" x="45" y="74" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="13" data-kat="metall" x="287" y="74" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="14" data-kat="halvmetall" x="309" y="74" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="15" data-kat="ickemetall" x="331" y="74" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="16" data-kat="ickemetall" x="353" y="74" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="17" data-kat="ickemetall" x="375" y="74" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="3" data-grupp="18" data-kat="ickemetall" x="397" y="74" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="1" data-kat="metall" x="23" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="2" data-kat="metall" x="45" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="3" data-kat="metall" x="67" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="4" data-kat="metall" x="89" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="5" data-kat="metall" x="111" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="6" data-kat="metall" x="133" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="7" data-kat="metall" x="155" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="8" data-kat="metall" x="177" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="9" data-kat="metall" x="199" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="10" data-kat="metall" x="221" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="11" data-kat="metall" x="243" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="12" data-kat="metall" x="265" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="13" data-kat="metall" x="287" y="96" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="14" data-kat="halvmetall" x="309" y="96" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="15" data-kat="halvmetall" x="331" y="96" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="16" data-kat="ickemetall" x="353" y="96" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="17" data-kat="ickemetall" x="375" y="96" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="4" data-grupp="18" data-kat="ickemetall" x="397" y="96" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="1" data-kat="metall" x="23" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="2" data-kat="metall" x="45" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="3" data-kat="metall" x="67" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="4" data-kat="metall" x="89" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="5" data-kat="metall" x="111" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="6" data-kat="metall" x="133" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="7" data-kat="metall" x="155" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="8" data-kat="metall" x="177" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="9" data-kat="metall" x="199" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="10" data-kat="metall" x="221" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="11" data-kat="metall" x="243" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="12" data-kat="metall" x="265" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="13" data-kat="metall" x="287" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="14" data-kat="metall" x="309" y="118" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="15" data-kat="halvmetall" x="331" y="118" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="16" data-kat="halvmetall" x="353" y="118" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="17" data-kat="ickemetall" x="375" y="118" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="5" data-grupp="18" data-kat="ickemetall" x="397" y="118" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="1" data-kat="metall" x="23" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="2" data-kat="metall" x="45" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="3" data-kat="metall" x="67" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="4" data-kat="metall" x="89" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="5" data-kat="metall" x="111" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="6" data-kat="metall" x="133" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="7" data-kat="metall" x="155" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="8" data-kat="metall" x="177" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="9" data-kat="metall" x="199" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="10" data-kat="metall" x="221" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="11" data-kat="metall" x="243" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="12" data-kat="metall" x="265" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="13" data-kat="metall" x="287" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="14" data-kat="metall" x="309" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="15" data-kat="metall" x="331" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="16" data-kat="metall" x="353" y="140" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="17" data-kat="halvmetall" x="375" y="140" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="6" data-grupp="18" data-kat="ickemetall" x="397" y="140" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="1" data-kat="metall" x="23" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="2" data-kat="metall" x="45" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="3" data-kat="metall" x="67" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="4" data-kat="metall" x="89" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="5" data-kat="metall" x="111" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="6" data-kat="metall" x="133" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="7" data-kat="metall" x="155" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="8" data-kat="metall" x="177" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="9" data-kat="metall" x="199" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="10" data-kat="metall" x="221" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="11" data-kat="metall" x="243" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="12" data-kat="metall" x="265" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="13" data-kat="metall" x="287" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="14" data-kat="metall" x="309" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="15" data-kat="metall" x="331" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="16" data-kat="metall" x="353" y="162" width="20" height="20" rx="1.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="17" data-kat="halvmetall" x="375" y="162" width="20" height="20" rx="1.5" fill="#c8d8b3" stroke="#2d4a35" stroke-width="0.9"/>
+  <rect class="ruta" data-period="7" data-grupp="18" data-kat="ickemetall" x="397" y="162" width="20" height="20" rx="1.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="0.9"/>
+  </g>
+  <text x="417" y="21" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-familj="18">ädelgaser</text>
+  <line x1="407" y1="25" x2="407" y2="29" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-familj-streck="18"/>
+  <path d="M20 53H14V181H20M14 181V192" fill="none" stroke="#2d4a35" stroke-width="1.2" data-klammer="1" data-fran="2" data-till="7"/>
+  <text x="8" y="204" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-familj="1">alkalimetaller</text>
+  <text x="45" y="43" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-familj="2">alkaliska jordartsmetaller</text>
+  <line x1="55" y1="47" x2="55" y2="51" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-familj-streck="2"/>
+  <text x="395" y="43" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-familj="17">halogener</text>
+  <line x1="385" y1="47" x2="385" y2="51" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-familj-streck="17"/>
+  <path d="M67 91V86H285V91" fill="none" stroke="#2d4a35" stroke-width="1.2" data-klammer="3-12"/>
+  <text x="176" y="81" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-familj="3-12">övergångsmetaller</text>
+  <rect x="72" y="219" width="14" height="14" fill="#e8d6a6" rx="1.5" stroke="#2d4a35" stroke-width="0.9" data-forklaring="metall"/>
+  <text x="92" y="231" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">metaller</text>
+  <rect x="176" y="219" width="14" height="14" fill="#c8d8b3" rx="1.5" stroke="#2d4a35" stroke-width="0.9" data-forklaring="halvmetall"/>
+  <text x="196" y="231" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">halvmetaller</text>
+  <rect x="298" y="219" width="14" height="14" fill="#bfd2dc" rx="1.5" stroke="#2d4a35" stroke-width="0.9" data-forklaring="ickemetall"/>
+  <text x="318" y="231" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">icke-metaller</text>
+</svg>

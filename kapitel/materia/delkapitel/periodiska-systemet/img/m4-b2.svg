@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 182" width="440" height="182" role="img" aria-labelledby="t">
+  <title id="t">Två skalmodeller. Neon, atomnummer 10, med två och åtta elektroner: fullt yttersta skal, reagerar nästan aldrig. Natrium, atomnummer 11, med två, åtta och en elektron: en valenselektron, reagerar mycket lätt.</title>
+  <g data-atomslag="Neon" data-e="2,8">
+    <circle class="karna" cx="92" cy="62" r="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="92" cy="62" r="18" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="92" cy="62" r="34" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="92" cy="44" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M89 44H95" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="92" cy="80" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M89 80H95" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="105.01" cy="30.59" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M102.01 30.59H108.01" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="123.41" cy="48.99" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M120.41 48.99H126.41" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="123.41" cy="75.01" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M120.41 75.01H126.41" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="105.01" cy="93.41" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M102.01 93.41H108.01" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="78.99" cy="93.41" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M75.99 93.41H81.99" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="60.59" cy="75.01" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M57.59 75.01H63.59" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="60.59" cy="48.99" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M57.59 48.99H63.59" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="78.99" cy="30.59" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M75.99 30.59H81.99" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+  </g>
+  <g data-atomslag="Natrium" data-e="2,8,1">
+    <circle class="karna" cx="356" cy="62" r="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="356" cy="62" r="18" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="356" cy="62" r="34" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="3" cx="356" cy="62" r="50" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="356" cy="44" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M353 44H359" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="356" cy="80" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M353 80H359" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="369.01" cy="30.59" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M366.01 30.59H372.01" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="387.41" cy="48.99" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M384.41 48.99H390.41" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="387.41" cy="75.01" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M384.41 75.01H390.41" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="369.01" cy="93.41" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M366.01 93.41H372.01" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="342.99" cy="93.41" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M339.99 93.41H345.99" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="324.59" cy="75.01" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M321.59 75.01H327.59" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="324.59" cy="48.99" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M321.59 48.99H327.59" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="342.99" cy="30.59" r="6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M339.99 30.59H345.99" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="356" cy="12" r="6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M353 12H359" stroke="#ffffff" stroke-width="2.16" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-atomnummer="10">atomnummer 10</text>
+  <line x1="166" y1="51" x2="138" y2="51" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="neon"/>
+  <text x="220" y="82" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-atomnummer="11">atomnummer 11</text>
+  <line x1="274" y1="77" x2="294" y2="77" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="natrium"/>
+  <text x="92" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Neon">Neon</text>
+  <text x="92" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Neon">fullt yttersta skal</text>
+  <text x="92" y="174" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Neon">reagerar nästan aldrig</text>
+  <text x="356" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Natrium">Natrium</text>
+  <text x="356" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Natrium">en valenselektron</text>
+  <text x="356" y="174" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Natrium">reagerar mycket lätt</text>
+</svg>

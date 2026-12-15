@@ -2558,28 +2558,33 @@ const A2_4 = { x0: 80, y0: 22, P: 16, c: 14 };
 }
 
 // ---------- A3. Metaller, icke-metaller och familjer (struktur) ----------
-// Tabellen i tre tonplattor (förklaring under). Familjernas namn ovanför grupp 1, 2, 17 och 18, var och en med ett
+// Tabellen i tre tonplattor (förklaring under). Familjernas namn ovanför grupp 2, 17 och 18, var och en med ett
 // kort streck ner till sin grupp; namnen för grupp 2 och 17 står i period 1, där de grupperna inte har några rutor.
-// Övergångsmetallerna med en klammer över grupp 3–12.
+// Övergångsmetallerna med en klammer över grupp 3–12. Alkalimetallerna med en klammer längs grupp 1 från period 2
+// (litium–francium) och namnet under tabellen, så att väterutan står utan familjenamn (Joachim 2026-12-15).
 const A3_4 = { x0: 23, y0: 30, P: 22, c: 20 };
 {
-  const HH = 220, o = A3_4;
+  const HH = 244, o = A3_4;
   o.stil = (p, g) => ({ fill: TON4[kat4(p, g)], stroke: INK, sw: 0.9 });
   let ut = tabell4(o);
   const vx = g => o.x0 + (g - 1) * o.P, mx = g => vx(g) + o.c / 2, ty = p => o.y0 + (p - 1) * o.P;
   // namnet, och ett streck från namnet ner till gruppens översta ruta
   const fam = (namn, g, p, y, anchor) => txt(anchor === 'start' ? vx(g) : vx(g) + o.c, y, namn, `font-size="14" text-anchor="${anchor}" data-familj="${g}"`) +
     linje(mx(g), y + 4, mx(g), ty(p) - 1, INK, 1.2, `data-familj-streck="${g}"`);
-  ut += fam('alkalimetaller', 1, 1, 21, 'start') + fam('ädelgaser', 18, 1, 21, 'end');
+  ut += fam('ädelgaser', 18, 1, 21, 'end');
+  // alkalimetallerna: klammer till vänster om grupp 1 från litium (period 2) till francium (period 7), stjälken ner till namnet
+  const ay1 = ty(2) + 1, ay2 = ty(7) + o.c - 1, ax = vx(1) - 9, ly = ty(7) + o.c + 22;
+  ut += `  <path d="M${vx(1) - 3} ${ay1}H${ax}V${ay2}H${vx(1) - 3}M${ax} ${ay2}V${ly - 12}" fill="none" stroke="${INK}" stroke-width="1.2" data-klammer="1" data-fran="2" data-till="7"/>\n`;
+  ut += txt(ax - 6, ly, 'alkalimetaller', 'font-size="14" text-anchor="start" data-familj="1"');
   ut += fam('alkaliska jordartsmetaller', 2, 2, ty(1) + 13, 'start') + fam('halogener', 17, 2, ty(1) + 13, 'end');
   // övergångsmetallerna: namnet över en klammer som spänner över grupp 3–12
   const ky = ty(4) - 5;
   ut += `  <path d="M${vx(3)} ${ky}V${ky - 5}H${vx(12) + o.c}V${ky}" fill="none" stroke="${INK}" stroke-width="1.2" data-klammer="3-12"/>\n`;
   ut += txt((vx(3) + vx(12) + o.c) / 2, ky - 10, 'övergångsmetaller', 'font-size="14" data-familj="3-12"');
   // förklaringen till tonplattorna
-  const fy = o.y0 + 6 * o.P + o.c + 22, FORKL = [['metall', 'metaller', 92], ['halvmetall', 'halvmetaller', 196], ['ickemetall', 'icke-metaller', 318]];
+  const fy = ly + 26, FORKL = [['metall', 'metaller', 92], ['halvmetall', 'halvmetaller', 196], ['ickemetall', 'icke-metaller', 318]];
   for (const [k, t, x] of FORKL) ut += rekt(x - 20, fy - 11, 14, 14, TON4[k], `rx="1.5" stroke="${INK}" stroke-width="0.9" data-forklaring="${k}"`) + txt(x, fy + 1, t, 'font-size="14" text-anchor="start"');
-  S7.skriv(F7('a3'), W, HH, 'Periodiska systemet i tre toner: metaller till vänster och i mitten, icke-metaller uppe till höger och halvmetaller längs en trappa mellan dem. Väte är en icke-metall. Ovanför grupperna står alkalimetaller (grupp 1), alkaliska jordartsmetaller (grupp 2), övergångsmetaller (grupp 3–12), halogener (grupp 17) och ädelgaser (grupp 18).', ut);
+  S7.skriv(F7('a3'), W, HH, 'Periodiska systemet i tre toner: metaller till vänster och i mitten, icke-metaller uppe till höger och halvmetaller längs en trappa mellan dem. Väte är en icke-metall och står utan familjenamn. En klammer längs grupp 1 från litium till francium: alkalimetaller. Ovanför grupperna står alkaliska jordartsmetaller (grupp 2), övergångsmetaller (grupp 3–12), halogener (grupp 17) och ädelgaser (grupp 18).', ut);
 }
 
 // ---------- B1. Skalmodeller av helium, neon och argon (struktur) ----------
@@ -2592,10 +2597,12 @@ const B1_4 = [{ namn: 'Helium', skal: [2], x: 80 }, { namn: 'Neon', skal: [2, 8]
 }
 
 // ---------- B2. Neon och natrium (struktur, jämförelse) ----------
-// Atomnumren står mellan modellerna, var och en med ett streck till sin atom.
+// Atomnumren står mellan modellerna, var och en med ett streck till sin atom. Modellerna större än i B1 och C1 (skalen,
+// elektronerna och kärnan × 1,3), så att natriums enda valenselektron syns tydligt också i bokens bredd (Joachim 2026-12-15).
+const B2_4 = { R: [18, 34, 50], er: 6, kr: 9 };
 {
-  const cy = 52, NE = 92, NA = 348, rNe = yttre4([2, 8]), rNa = yttre4([2, 8, 1]), ny = cy + rNa + 22, HH = Math.ceil(ny + 42);
-  let ut = skal4('Neon', NE, cy, [2, 8]) + skal4('Natrium', NA, cy, [2, 8, 1]);
+  const o = B2_4, cy = 62, NE = 92, NA = 356, rNe = yttre4([2, 8], o), rNa = yttre4([2, 8, 1], o), ny = cy + rNa + 22, HH = Math.ceil(ny + 42);
+  let ut = skal4('Neon', NE, cy, [2, 8], o) + skal4('Natrium', NA, cy, [2, 8, 1], o);
   ut += txt(220, cy - 6, 'atomnummer 10', 'font-size="14" data-atomnummer="10"') + linje(166, cy - 11, NE + rNe + 6, cy - 11, INK, 1, 'data-ledare="neon"');
   ut += txt(220, cy + 20, 'atomnummer 11', 'font-size="14" data-atomnummer="11"') + linje(274, cy + 15, NA - rNa - 6, cy + 15, INK, 1, 'data-ledare="natrium"');
   ut += txt(NE, ny, 'Neon', 'font-size="16" font-weight="bold" data-under="Neon"') + flera(NE, ny + 18, ['fullt yttersta skal', 'reagerar nästan aldrig'], 14, 16, 'data-under="Neon"');
@@ -2769,6 +2776,11 @@ const D3_4 = [{ namn: 'natrium', rader: ['mjuk metall', 'reagerar häftigt'], x:
     const fam = ['1', '2', '17', '18', '3-12'].every(g => s.includes(`data-familj="${g}"`)) && ['alkalimetaller', 'alkaliska jordartsmetaller', 'övergångsmetaller', 'halogener', 'ädelgaser'].every(t => s.includes(`>${t}</text>`));
     kolla('m4-A3 tonerna och familjerna', tonRatt && vate[3] === 'ickemetall' && n('halvmetall') === 8 && fam && antal(s, /data-forklaring=/g) === 3,
       `${n('metall')} metaller, ${n('halvmetall')} halvmetaller, ${n('ickemetall')} icke-metaller (väte icke-metall); fem familjenamn; förklaring med tre toner`);
+    // alkalimetallerna: klammern börjar vid litiums ruta (period 2), inget familjenamn eller streck vid väterutan
+    const k = s.match(/<path d="M[\d.]+ ([\d.]+)H[\d.]+V([\d.]+)[^"]*"[^>]*data-klammer="1"/), o = A3_4, ty = p => o.y0 + (p - 1) * o.P;
+    const fy = +(s.match(/data-familj="1"/) && s.match(/<text[^>]*y="([\d.]+)"[^>]*data-familj="1"/)[1]);
+    kolla('m4-A3 alkalimetallerna utan väte', k && +k[1] > ty(1) + o.c && Math.abs(+k[1] - ty(2)) <= 2 && Math.abs(+k[2] - (ty(7) + o.c)) <= 2 && fy > ty(7) + o.c && !/data-familj-streck="1"/.test(s),
+      k ? `klammer y ${k[1]}–${k[2]} (litium–francium), namnet under tabellen (y ${fy}); väterutan utan familjenamn` : 'ingen klammer');
   }
   {
     const s = las7('a1'), delar = ['atomnummer', 'tecken', 'namn', 'atommassa'].filter(d => s.includes(`data-del="${d}"`) && s.includes(`data-etikett="${d}"`) && s.includes(`data-ledare="${d}"`));

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 157" width="440" height="157" role="img" aria-labelledby="t">
+  <title id="t">Två par skalmodeller. Fluor med två och sju elektroner och en tom plats bredvid neon med två och åtta. Klor med två, åtta och sju elektroner och en tom plats bredvid argon med två, åtta och åtta.</title>
+  <line x1="222" y1="8" x2="222" y2="149" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-atomslag="Fluor" data-e="2,7" data-tom="1">
+    <circle class="karna" cx="56" cy="50" r="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="56" cy="50" r="14" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="56" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="56" cy="36" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M53.7 36H58.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="56" cy="64" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M53.7 64H58.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="tom-plats" data-skal="2" cx="65.95" cy="25.98" r="4.6" fill="#f5f0e4" stroke="#5a9668" stroke-width="1.8" stroke-dasharray="2.6 1.6"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="80.02" cy="40.05" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M77.72 40.05H82.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="80.02" cy="59.95" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M77.72 59.95H82.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="65.95" cy="74.02" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M63.65 74.02H68.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="46.05" cy="74.02" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M43.75 74.02H48.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="31.98" cy="59.95" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M29.68 59.95H34.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="31.98" cy="40.05" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M29.68 40.05H34.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="46.05" cy="25.98" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M43.75 25.98H48.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+  </g>
+  <text x="56" y="114.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Fluor">Fluor</text>
+  <text x="56" y="132.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Fluor">sju</text>
+  <text x="56" y="148.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Fluor">valenselektroner</text>
+  <g data-atomslag="Neon" data-e="2,8">
+    <circle class="karna" cx="164" cy="50" r="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="164" cy="50" r="14" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="164" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="164" cy="36" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M161.7 36H166.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="164" cy="64" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M161.7 64H166.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="173.95" cy="25.98" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M171.65 25.98H176.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="188.02" cy="40.05" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M185.72 40.05H190.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="188.02" cy="59.95" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M185.72 59.95H190.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="173.95" cy="74.02" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M171.65 74.02H176.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="154.05" cy="74.02" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M151.75 74.02H156.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="139.98" cy="59.95" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M137.68 59.95H142.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="139.98" cy="40.05" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M137.68 40.05H142.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="1" cx="154.05" cy="25.98" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M151.75 25.98H156.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+  </g>
+  <text x="164" y="114.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Neon">Neon</text>
+  <text x="164" y="132.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Neon">fullt</text>
+  <text x="164" y="148.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Neon">yttersta skal</text>
+  <g data-atomslag="Klor" data-e="2,8,7" data-tom="1">
+    <circle class="karna" cx="280" cy="50" r="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="280" cy="50" r="14" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="280" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="3" cx="280" cy="50" r="38" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="280" cy="36" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M277.7 36H282.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="280" cy="64" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M277.7 64H282.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="289.95" cy="25.98" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M287.65 25.98H292.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="304.02" cy="40.05" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M301.72 40.05H306.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="304.02" cy="59.95" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M301.72 59.95H306.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="289.95" cy="74.02" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M287.65 74.02H292.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="270.05" cy="74.02" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M267.75 74.02H272.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="255.98" cy="59.95" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M253.68 59.95H258.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="255.98" cy="40.05" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M253.68 40.05H258.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="270.05" cy="25.98" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M267.75 25.98H272.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="tom-plats" data-skal="3" cx="294.54" cy="14.89" r="4.6" fill="#f5f0e4" stroke="#5a9668" stroke-width="1.8" stroke-dasharray="2.6 1.6"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="315.11" cy="35.46" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M312.81 35.46H317.41" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="315.11" cy="64.54" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M312.81 64.54H317.41" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="294.54" cy="85.11" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M292.24 85.11H296.84" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="265.46" cy="85.11" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M263.16 85.11H267.76" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="244.89" cy="64.54" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M242.59 64.54H247.19" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="244.89" cy="35.46" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M242.59 35.46H247.19" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="265.46" cy="14.89" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M263.16 14.89H267.76" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+  </g>
+  <text x="280" y="114.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Klor">Klor</text>
+  <text x="280" y="132.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Klor">sju</text>
+  <text x="280" y="148.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Klor">valenselektroner</text>
+  <g data-atomslag="Argon" data-e="2,8,8">
+    <circle class="karna" cx="386" cy="50" r="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="386" cy="50" r="14" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="2" cx="386" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="bana" data-skal="3" cx="386" cy="50" r="38" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="386" cy="36" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M383.7 36H388.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="386" cy="64" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M383.7 64H388.3" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="395.95" cy="25.98" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M393.65 25.98H398.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="410.02" cy="40.05" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M407.72 40.05H412.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="410.02" cy="59.95" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M407.72 59.95H412.32" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="395.95" cy="74.02" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M393.65 74.02H398.25" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="376.05" cy="74.02" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M373.75 74.02H378.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="361.98" cy="59.95" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M359.68 59.95H364.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="361.98" cy="40.05" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M359.68 40.05H364.28" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="2" data-valens="0" cx="376.05" cy="25.98" r="4.6" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M373.75 25.98H378.35" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="400.54" cy="14.89" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M398.24 14.89H402.84" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="421.11" cy="35.46" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M418.81 35.46H423.41" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="421.11" cy="64.54" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M418.81 64.54H423.41" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="400.54" cy="85.11" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M398.24 85.11H402.84" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="371.46" cy="85.11" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M369.16 85.11H373.76" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="350.89" cy="64.54" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M348.59 64.54H353.19" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="350.89" cy="35.46" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M348.59 35.46H353.19" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="3" data-valens="1" cx="371.46" cy="14.89" r="4.6" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M369.16 14.89H373.76" stroke="#ffffff" stroke-width="1.66" stroke-linecap="round"/>
+  </g>
+  <text x="386" y="114.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="Argon">Argon</text>
+  <text x="386" y="132.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Argon">fullt</text>
+  <text x="386" y="148.6" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Argon">yttersta skal</text>
+</svg>

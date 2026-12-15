@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 168" width="440" height="168" role="img" aria-labelledby="t">
+  <title id="t">Syrets ruta i periodiska systemet: överst atomnumret 8, i mitten det kemiska tecknet O, under det namnet syre och nederst atommassan 16,00 u. Etiketter till höger: atomnummer, kemiskt tecken, namn, atommassa.</title>
+  <rect x="64" y="8" width="140" height="152" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="2" data-del="ruta"/>
+  <text x="134" y="40" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-del="atomnummer">8</text>
+  <line x1="147" y1="32.52" x2="288" y2="32.52" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="atomnummer"/>
+  <circle cx="147" cy="32.52" r="2" fill="#2d4a35" stroke="none" stroke-width="0" data-ledare="atomnummer"/>
+  <text x="296" y="37.52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="atomnummer">atomnummer</text>
+  <text x="134" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" data-del="tecken">O</text>
+  <line x1="161" y1="80.28" x2="288" y2="80.28" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="tecken"/>
+  <circle cx="161" cy="80.28" r="2" fill="#2d4a35" stroke="none" stroke-width="0" data-ledare="tecken"/>
+  <text x="296" y="85.28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="tecken">kemiskt tecken</text>
+  <text x="134" y="128" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" data-del="namn">syre</text>
+  <line x1="158" y1="121.54" x2="288" y2="121.54" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="namn"/>
+  <circle cx="158" cy="121.54" r="2" fill="#2d4a35" stroke="none" stroke-width="0" data-ledare="namn"/>
+  <text x="296" y="126.54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="namn">namn</text>
+  <text x="134" y="151" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-del="atommassa">16,00 u</text>
+  <line x1="170" y1="145.56" x2="288" y2="145.56" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="atommassa"/>
+  <circle cx="170" cy="145.56" r="2" fill="#2d4a35" stroke="none" stroke-width="0" data-ledare="atommassa"/>
+  <text x="296" y="150.56" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="atommassa">atommassa</text>
+</svg>

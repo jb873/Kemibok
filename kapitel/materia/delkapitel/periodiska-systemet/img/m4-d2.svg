@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" width="440" height="172" role="img" aria-labelledby="t">
+  <title id="t">Fyra slutna kolvar. Fluor: ljusgul gas. Klor: gulgrön gas. Brom: rödbrun vätska i botten med rödbrun ånga ovanför. Jod: gråsvarta kristaller i botten, fast.</title>
+  <g data-kolv="fluor" data-form="gas">
+  <path d="M51 30V53.21A34 34 0 1 0 69 53.21V30Z" fill="#f2e9b0" data-innehall="gas"/>
+  <path d="M51 30V53.21A34 34 0 1 0 69 53.21V30Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="glas"/>
+  <rect x="48" y="20" width="24" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  </g>
+  <text x="60" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="fluor">fluor</text>
+  <text x="60" y="163" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="fluor">gas</text>
+  <g data-kolv="klor" data-form="gas">
+  <path d="M158 30V53.21A34 34 0 1 0 176 53.21V30Z" fill="#d4e09c" data-innehall="gas"/>
+  <path d="M158 30V53.21A34 34 0 1 0 176 53.21V30Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="glas"/>
+  <rect x="155" y="20" width="24" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  </g>
+  <text x="167" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="klor">klor</text>
+  <text x="167" y="163" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="klor">gas</text>
+  <g data-kolv="brom" data-form="vätska">
+  <path d="M265 30V53.21A34 34 0 1 0 283 53.21V30Z" fill="#e3b8a8" data-innehall="anga"/>
+  <path d="M244 102A34 34 0 0 0 304 102Z" fill="#8e3b2a" data-innehall="vatska"/>
+  <path d="M265 30V53.21A34 34 0 1 0 283 53.21V30Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="glas"/>
+  <rect x="262" y="20" width="24" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  </g>
+  <text x="274" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="brom">brom</text>
+  <text x="274" y="163" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="brom">vätska</text>
+  <g data-kolv="jod" data-form="fast">
+  <path d="M372 30V53.21A34 34 0 1 0 390 53.21V30Z" fill="none" data-innehall="luft"/>
+  <path d="M361 112L366 105L371 112L366 116Z" fill="#45434a" stroke="#2d4a35" stroke-width="0.8" data-innehall="kristall"/>
+  <path d="M373 114L377 108.4L381 114L377 117.2Z" fill="#45434a" stroke="#2d4a35" stroke-width="0.8" data-innehall="kristall"/>
+  <path d="M383.5 111L389 103.3L394.5 111L389 115.4Z" fill="#45434a" stroke="#2d4a35" stroke-width="0.8" data-innehall="kristall"/>
+  <path d="M396 113L400 107.4L404 113L400 116.2Z" fill="#45434a" stroke="#2d4a35" stroke-width="0.8" data-innehall="kristall"/>
+  <path d="M379 105L383 99.4L387 105L383 108.2Z" fill="#45434a" stroke="#2d4a35" stroke-width="0.8" data-innehall="kristall"/>
+  <path d="M372 30V53.21A34 34 0 1 0 390 53.21V30Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="glas"/>
+  <rect x="369" y="20" width="24" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  </g>
+  <text x="381" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="jod">jod</text>
+  <text x="381" y="163" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="jod">fast</text>
+</svg>

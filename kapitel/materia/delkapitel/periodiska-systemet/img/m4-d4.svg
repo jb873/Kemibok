@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 154" width="440" height="154" role="img" aria-labelledby="t">
+  <title id="t">Lista: klor dödar bakterier i bassänger och dricksvatten och används för plasten PVC, jod används vid sårvård och i joderat salt, och fluorid finns i tandkräm. Under listan: grundämnet giftigt, föreningen nyttig.</title>
+  <g data-rad="1">
+  <text x="6" y="34"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">klor</text>
+  <text x="104" y="25.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">dödar bakterier i bassänger och dricksvatten,</text>
+  <text x="104" y="42.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">plasten PVC</text>
+  </g>
+  <g data-rad="2">
+  <line x1="4" y1="54" x2="436" y2="54" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="75.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">jod</text>
+  <text x="104" y="75.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">sårvård, joderat salt</text>
+  </g>
+  <g data-rad="3">
+  <line x1="4" y1="87" x2="436" y2="87" stroke="#2d4a35" stroke-width="0.7" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="108.5"    font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668" text-anchor="start" data-namn="1">fluor</text>
+  <text x="104" y="108.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-anvandning="1">fluorid i tandkräm</text>
+  </g>
+  <line x1="4" y1="120" x2="436" y2="120" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="6" y="144" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start" data-sist="1">grundämnet giftigt · föreningen nyttig</text>
+</svg>
