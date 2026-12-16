@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-11 (v1.10)
-**Version:** 1.10 (Kemi)
+**Senast uppdaterad:** 2026-12-16 (v1.11)
+**Version:** 1.11 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -1032,6 +1032,18 @@ En ordformel inne i en mening, i en uppställning (rader) eller i en punkt står
 `\(\rightarrow\)`. I läs-sidorna (bokformatet) gör `verktyg/bygg-bok.js` omvandlingen; formeln står där som ett eget
 stycke, `\[…\]`, enligt `js/bok/FORMAT.md`.
 
+**Matematisk formel i ord och tal på egen rad = formel på egen rad** (v1.11, Joachim 2026-12-16). Ett stycke som är ett
+helt matematiskt uttryck (`densitet = massa / volym`, `(80 + 82 + 81) / 3 = 81 °C`) sätts som en fristående formel,
+centrerad, med vanlig MathJax (DEL 8.1): orden i `\text{}`, decimalkomma som `{,}`, `·` som `\cdot`, `≈` som
+`\approx` och grader som `^{\circ}` (gradtecknet inne i `\text{}` blir en lös ring):
+
+```html
+<div class="formel">\[\text{grader Fahrenheit} = \text{grader Celsius} \cdot 1{,}8 + 32\]</div>
+<div class="formel">\[37 \cdot 1{,}8 + 32 \approx 99\,^{\circ}\text{F}\]</div>
+```
+
+Enheter i löptext står kvar som Unicode (DEL 8.1). I läs-sidorna gör `verktyg/bygg-bok.js` omvandlingen.
+
 ### 8.4 Strukturformler = BILDER, inte rendering
 
 Kolkedjor, ringar och bindningar i organisk kemi **renderas inte**. De skapas som bilder via
@@ -1429,6 +1441,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.11 (2026-12-16):** DEL 8.3 – en matematisk formel i ord och tal på egen rad är en formel på egen rad: centrerad,
+  vanlig MathJax med orden i `\text{}` och grader som `^{\circ}` (Joachim 2026-12-16, från Materia D6). Standard för
+  kommande delkapitel.
 - **v1.10 (2026-12-11):** DEL 2.5 – svenska citattecken ”…” i alla källtexter, aldrig raka "…" (Joachim
   2026-12-11); `verktyg/bygg-bok.js` varnar för raka citattecken. Läs-sidornas källor rättade samma dag (164 tecken
   i tolv källfiler och bildtexten till m1-c1). Kolatomens äldre avsnittssidor är inte ändrade.

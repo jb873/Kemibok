@@ -3671,38 +3671,37 @@ const C4_6 = { cx: 118, top: 30, bot: 214, w: 170, olja: 84, vatten: 102 };
 }
 
 // ---------- C5. Vattenmolekyler i is och i vatten (struktur, jämförelse) ----------
-// Två lika stora rutor. Is: syreatomerna i hörnen av ett sexkantsnät (kant 27), alla molekyler vinklade och vridna lika
-// inom varje delgitter (den vridning som ger störst mellanrum), tydligt tomrum i sexkanterna. Flytande vatten: fler molekyler, tätare och oordnade (slumpade lägen och vinklar).
-const C5_6 = { y: 8, h: 186, x: [10, 230], w: 200, a: 27 };
+// Två lika stora rutor. Is: fyra sexkantiga ringar med sex vinklade molekyler var och ett tydligt tomt hål i mitten
+// (Joachim 2026-12-16). Flytande vatten: fler molekyler, tätare och oordnade (slumpade lägen och vinklar).
+const C5_6 = { y: 8, h: 186, x: [10, 230], w: 200, a: 28 };
 {
   const HH = 222, { y, h, x, w, a } = C5_6, rnd = slump(66), IN = 15;
   let ut = '';
-  // isen: tre rader med tre hela sexkanter (spetsen uppåt, varannan rad förskjuten), centrerade i rutan; hörnen i två
-  // delgitter (A: kant nedåt, B: kant uppåt). Hörn som delas av två sexkanter räknas en gång.
-  const dx = Math.sqrt(3) * a, bredd = 3.5 * dx, hojd = 5 * a, cx0 = x[0] + (w - bredd) / 2 + dx / 2, cy0 = y + (h - hojd) / 2 + a;
-  const hornAlla = [];
-  for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++) { const hx = cx0 + i * dx + (j % 2) * dx / 2, hy = cy0 + j * 1.5 * a;
-    for (let k = 0; k < 6; k++) { const g = rad(-90 + k * 60), p = { x: hx + a * Math.cos(g), y: hy + a * Math.sin(g), typ: [0, 2, 4].includes(k) ? 'B' : 'A' };
-      if (!hornAlla.some(q => Math.hypot(q.x - p.x, q.y - p.y) < 1)) hornAlla.push(p); } }
-  const horn = hornAlla;
-  // riktningen per delgitter: den som ger störst minsta avstånd mellan atomerna i olika molekyler
-  const atomer = (v) => horn.flatMap((p, i) => vattenGrupp(p.x, p.y, p.typ === 'A' ? v[0] : v[1]).map(at => ({ ...at, i })));
-  let bast = null;
-  const VAL = Array.from({ length: 24 }, (_, i) => i * 15);
-  for (const va of VAL) for (const vb of VAL) {
-    const at = atomer([va, vb]); let min = Infinity;
-    for (let i = 0; i < at.length; i++) for (let j = i + 1; j < at.length; j++) if (at[i].i !== at[j].i) min = Math.min(min, Math.hypot(at[i].x - at[j].x, at[i].y - at[j].y) - RADIE[at[i].typ] - RADIE[at[j].typ]);
-    if (!bast || min > bast.min) bast = { va, vb, min }; }
+  // isen: fyra sexkantiga ringar (två gånger två), var och en med sex syreatomer i hörnen (kant a). I varje molekyl
+  // ligger ett väte längs ringens kant mot nästa syre (motsols runt ringen) och det andra pekar ut från ringen
+  // (104,5° från det första, åt det håll som är längst från ringens mitt). Hålet i mitten är tomt.
+  const RINGAR = [[x[0] + 52, y + 49], [x[0] + 148, y + 49], [x[0] + 52, y + 137], [x[0] + 148, y + 137]];
+  const vinkelTill = (p, q) => Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI;
+  const ringar = RINGAR.map(c => { const O = Array.from({ length: 6 }, (_, k) => pa(c, a, k * 60));
+    return { c, mol: O.map((o, k) => { const e = vinkelTill(o, O[(k + 1) % 6]);
+      const v = [e + VINKEL / 2, e - VINKEL / 2].map(v0 => ({ v: v0, h2: pa(o, 10.5, v0 + (v0 > e ? VINKEL / 2 : -VINKEL / 2)) }))
+        .sort((p, q) => Math.hypot(q.h2[0] - c[0], q.h2[1] - c[1]) - Math.hypot(p.h2[0] - c[0], p.h2[1] - c[1]))[0].v;
+      return { o, v, nasta: O[(k + 1) % 6] }; }) }; });
+  // minsta mellanrum mellan atomer i olika molekyler (kontrollen)
+  const allaAt = ringar.flatMap((r, ri) => r.mol.flatMap((mo, k) => vattenGrupp(mo.o[0], mo.o[1], mo.v).map(at => ({ ...at, i: ri * 6 + k }))));
+  let minGap = Infinity;
+  for (let i = 0; i < allaAt.length; i++) for (let j = i + 1; j < allaAt.length; j++) if (allaAt[i].i !== allaAt[j].i) minGap = Math.min(minGap, Math.hypot(allaAt[i].x - allaAt[j].x, allaAt[i].y - allaAt[j].y) - RADIE[allaAt[i].typ] - RADIE[allaAt[j].typ]);
   ut += rekt(x[0], y, w, h, 'none', `rx="6" stroke="${INK}" stroke-width="1.6" data-ruta="is"`);
-  ut += `  <g data-is="1" data-kant="${a}">\n` + horn.map(p => vatten8(p.x, p.y, p.typ === 'A' ? bast.va : bast.vb, `data-horn="${p.typ}"`)).join('') + '  </g>\n';
+  ut += `  <g data-is="1" data-kant="${a}">\n` + ringar.map((r, ri) => `  <g data-ring="${ri + 1}" data-cx="${r2(r.c[0])}" data-cy="${r2(r.c[1])}">\n` + r.mol.map(mo => vatten8(mo.o[0], mo.o[1], mo.v)).join('') + '  </g>\n').join('') + '  </g>\n';
+  const horn = ringar.flatMap(r => r.mol), bast = { min: minGap };
   // flytande vatten: fler molekyler, tätare, slumpade
-  const n = Math.round(horn.length * 1.3);
+  const n = 39;   // som i den förra versionen (Joachim 2026-12-16: behåll flytande vatten)
   const omr = [x[1] + IN, y + IN, x[1] + w - IN, y + h - IN];
   const pkt = placera(rnd, n, omr, (px, py, ut0) => ut0.every(q => Math.hypot(q.x - px, q.y - py) >= 22), (px, py, ut0) => Math.min(...ut0.map(q => Math.hypot(q.x - px, q.y - py)), 60) * 0.02 + rnd(), 'm6-c5 vatten');
   ut += rekt(x[1], y, w, h, 'none', `rx="6" stroke="${INK}" stroke-width="1.6" data-ruta="vatten"`);
   ut += `  <g data-flytande="1">\n` + pkt.map(p => vatten8(p.x, p.y, Math.floor(rnd() * 360))).join('') + '  </g>\n';
   ut += txt(x[0] + w / 2, y + h + 22, 'is', 'font-size="15" font-weight="bold"') + txt(x[1] + w / 2, y + h + 22, 'flytande vatten', 'font-size="15" font-weight="bold"');
-  M6.c5 = { is: horn.length, vatten: pkt.length, min: bast.min };
+  M6.c5 = { is: horn.length, vatten: pkt.length, min: bast.min, ringar };
   S9.skriv(F9('c5'), W, HH, 'Vattenmolekyler i is i ett öppet sexkantigt mönster med tomrum, bredvid tätare och oordnade vattenmolekyler i flytande vatten.', ut);
 }
 
@@ -3854,7 +3853,12 @@ const D1_6 = { drar: [['järn', FARG9.jarn, 70, 64], ['kobolt', FARG9.kobolt, 15
     const k = f('kork'), is = f('is'), sp = f('spik'), o = C4_6;
     kolla('m6-C4 flyta och sjunka', k.botten < o.vatten && k.topp < o.olja && (o.vatten - is.topp) < (is.botten - o.vatten) && sp.botten > o.bot - 6 && antal(s, /data-densitet=/g) === 5,
       'korken högt i oljeytan, isen med större delen under vattenytan, spiken på botten; fem densiteter'); }
-  { const s = las9('c5'); kolla('m6-C5 is och vatten', M6.c5.vatten > M6.c5.is && M6.c5.min > 2, `is ${M6.c5.is} molekyler i sexkantsnät (kant ${C5_6.a}), flytande ${M6.c5.vatten}; minsta mellanrum ${r2(M6.c5.min)}`); }
+  { const { ringar } = M6.c5, H = (o, v) => [pa(o, 10.5, v - VINKEL / 2), pa(o, 10.5, v + VINKEL / 2)];
+    const ok = ringar.length === 4 && ringar.every(r => r.mol.length === 6 && r.mol.every(mo => { const [h1, h2] = H(mo.o, mo.v), d = p => Math.hypot(p[0] - r.c[0], p[1] - r.c[1]);
+      const mot = [h1, h2].find(hh => Math.abs(Math.atan2(hh[1] - mo.o[1], hh[0] - mo.o[0]) - Math.atan2(mo.nasta[1] - mo.o[1], mo.nasta[0] - mo.o[0])) < 0.01), ut0 = [h1, h2].find(hh => hh !== mot);
+      return mot && d(ut0) > d(mo.o); }));
+    const hal = Math.min(...ringar.flatMap(r => r.mol.flatMap(mo => H(mo.o, mo.v).map(hh => Math.hypot(hh[0] - r.c[0], hh[1] - r.c[1]) - 5.5)).concat(r.mol.map(mo => Math.hypot(mo.o[0] - r.c[0], mo.o[1] - r.c[1]) - 8.5))));
+    kolla('m6-C5 is och vatten', ok && M6.c5.vatten > M6.c5.is && M6.c5.min > 2 && hal > 15, `is: 4 ringar med 6 molekyler, ett väte längs kanten mot nästa syre och ett utåt; tomt hål med radie ${r2(hal)}; flytande ${M6.c5.vatten}; minsta mellanrum ${r2(M6.c5.min)}`); }
   { const s = las9('c6'), { mol, O } = M6.c6;
     const pekar = mol.slice(0, 3).every((m, i) => { const h = m.h[0], g1 = Math.atan2(h[1] - m.o[1], h[0] - m.o[0]), g2 = Math.atan2(O[i + 1][1] - m.o[1], O[i + 1][0] - m.o[0]); return Math.abs(g1 - g2) < 0.01; });
     const vink = mol.every(m => { const a = Math.atan2(m.h[0][1] - m.o[1], m.h[0][0] - m.o[0]) - Math.atan2(m.h[1][1] - m.o[1], m.h[1][0] - m.o[0]), v = Math.abs(a * 180 / Math.PI); return Math.abs(Math.min(v, 360 - v) - VINKEL) < 0.5; });
