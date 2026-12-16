@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Fast, flytande och gas med pilar emellan: smälta och stelna, förångas och kondensera, sublimera från fast till gas och direkt från gas till fast som frost.</title>
+  <rect x="170" y="13" width="100" height="34" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.6" data-ruta="gas"/>
+  <text x="220" y="35.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">gas</text>
+  <rect x="22" y="169" width="100" height="34" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.6" data-ruta="fast"/>
+  <text x="72" y="191.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">fast</text>
+  <rect x="318" y="169" width="100" height="34" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.6" data-ruta="flytande"/>
+  <text x="368" y="191.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">flytande</text>
+  <line x1="126" y1="193" x2="305.2" y2="193" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="upp" data-namn="smälta"/>
+  <polygon points="314,193 305.2,197.4 305.2,188.6" fill="#C0392B" data-overgang="1" data-varme="upp" data-namn="smälta"/>
+  <line x1="314" y1="179" x2="134.8" y2="179" stroke="#3D6BA8" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="av" data-namn="stelna"/>
+  <polygon points="126,179 134.8,174.6 134.8,183.4" fill="#3D6BA8" data-overgang="1" data-varme="av" data-namn="stelna"/>
+  <text x="220" y="214"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" fill="#C0392B" data-pilnamn="smälta">smälta</text>
+  <text x="220" y="170"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" fill="#3D6BA8" data-pilnamn="stelna">stelna</text>
+  <line x1="101.95" y1="164.47" x2="167.52" y2="52.07" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="upp" data-namn="sublimera"/>
+  <polygon points="171.95,44.47 171.32,54.29 163.72,49.86" fill="#C0392B" data-overgang="1" data-varme="upp" data-namn="sublimera"/>
+  <line x1="184.05" y1="51.53" x2="118.48" y2="163.93" stroke="#3D6BA8" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="av" data-namn="utan namn"/>
+  <polygon points="114.05,171.53 114.68,161.71 122.28,166.14" fill="#3D6BA8" data-overgang="1" data-varme="av" data-namn="utan namn"/>
+  <text x="119" y="104"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" fill="#C0392B" data-pilnamn="sublimera">sublimera</text>
+  <text x="146.4" y="141.6"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#3D6BA8" data-pilnamn="frost">(frost)</text>
+  <line x1="338.05" y1="164.47" x2="272.48" y2="52.07" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="upp" data-namn="förångas"/>
+  <polygon points="268.05,44.47 276.28,49.86 268.68,54.29" fill="#C0392B" data-overgang="1" data-varme="upp" data-namn="förångas"/>
+  <line x1="255.95" y1="51.53" x2="321.52" y2="163.93" stroke="#3D6BA8" stroke-width="2.2" stroke-linecap="round" data-overgang="1" data-varme="av" data-namn="kondensera"/>
+  <polygon points="325.95,171.53 317.72,166.14 325.32,161.71" fill="#3D6BA8" data-overgang="1" data-varme="av" data-namn="kondensera"/>
+  <text x="321" y="104"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" fill="#C0392B" data-pilnamn="förångas">förångas</text>
+  <text x="293.6" y="141.6"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" fill="#3D6BA8" data-pilnamn="kondensera">kondensera</text>
+  <line x1="84" y1="236" x2="107.2" y2="236" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" data-forklaring="upp"/>
+  <polygon points="116,236 107.2,240.4 107.2,231.6" fill="#C0392B" data-forklaring="upp"/>
+  <text x="124" y="241" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">tar upp värme</text>
+  <line x1="256" y1="236" x2="279.2" y2="236" stroke="#3D6BA8" stroke-width="2.2" stroke-linecap="round" data-forklaring="av"/>
+  <polygon points="288,236 279.2,240.4 279.2,231.6" fill="#3D6BA8" data-forklaring="av"/>
+  <text x="296" y="241" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">avger värme</text>
+</svg>

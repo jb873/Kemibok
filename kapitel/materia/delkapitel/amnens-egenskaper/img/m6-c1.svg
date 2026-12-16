@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-labelledby="t">
+  <title id="t">En temperaturskala med smältpunkterna för syre, kvicksilver, vatten, natriumklorid och järn, och vilken sorts ämne varje är.</title>
+  <path d="M134 18A6 6 0 0 1 146 18V216.29A9 9 0 1 1 134 216.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" />
+  <line x1="128" y1="28.46" x2="134" y2="28.46" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" data-tick="1500"/>
+  <text x="124" y="33.46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">1 500 °C</text>
+  <line x1="128" y1="80.79" x2="134" y2="80.79" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" data-tick="1000"/>
+  <text x="124" y="85.79" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">1 000 °C</text>
+  <line x1="128" y1="133.11" x2="134" y2="133.11" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" data-tick="500"/>
+  <text x="124" y="138.11" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">500 °C</text>
+  <line x1="128" y1="214" x2="134" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" data-tick="-273"/>
+  <text x="124" y="219" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">−273 °C</text>
+  <line x1="6" y1="183.34" x2="134" y2="183.34" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" data-rumstemperatur="20"/>
+  <text x="6" y="177.34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">rumstemperatur</text>
+  <circle cx="140" cy="24.49" r="3.4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-smaltpunkt="1538" data-y="24.49"/>
+  <line x1="147" y1="24.49" x2="178" y2="25" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="184" y="30" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-amne="järn">järn 1 538 °C</text>
+  <text x="352" y="30"    font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" fill="#5a9668" data-sort="metall">metall</text>
+  <circle cx="140" cy="101.61" r="3.4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-smaltpunkt="801" data-y="101.61"/>
+  <line x1="147" y1="101.61" x2="178" y2="102" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="184" y="107" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-amne="natriumklorid">natriumklorid 801 °C</text>
+  <text x="352" y="107"    font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" fill="#5a9668" data-sort="salt">salt</text>
+  <circle cx="140" cy="185.43" r="3.4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-smaltpunkt="0" data-y="185.43"/>
+  <line x1="147" y1="185.43" x2="178" y2="171" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="184" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-amne="vatten">vatten 0 °C</text>
+  <text x="352" y="176"    font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" fill="#5a9668" data-sort="molekyler">molekyler</text>
+  <circle cx="140" cy="189.51" r="3.4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-smaltpunkt="-39" data-y="189.51"/>
+  <line x1="147" y1="189.51" x2="178" y2="193" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="184" y="198" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-amne="kvicksilver">kvicksilver −39 °C</text>
+  <text x="352" y="198"    font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" fill="#5a9668" data-sort="metall">metall</text>
+  <circle cx="140" cy="208.24" r="3.4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-smaltpunkt="-218" data-y="208.24"/>
+  <line x1="147" y1="208.24" x2="178" y2="215" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="184" y="220" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-amne="syre">syre −218 °C</text>
+  <text x="352" y="220"    font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" fill="#5a9668" data-sort="molekyler">molekyler</text>
+</svg>

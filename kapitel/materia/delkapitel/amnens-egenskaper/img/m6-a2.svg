@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 198" width="440" height="198" role="img" aria-labelledby="t">
+  <title id="t">Labbrapportens sju delar i ordning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion, med en kort förklaring till varje del.</title>
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="frågeställning" data-ordning="1">frågeställning</text>
+  <text x="152" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vad vill du ta reda på?</text>
+  <circle cx="12" cy="44" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="49" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="hypotes" data-ordning="2">hypotes</text>
+  <text x="152" y="49" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vad tror du, och varför?</text>
+  <circle cx="12" cy="71" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="material" data-ordning="3">material</text>
+  <text x="152" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vad behövs?</text>
+  <circle cx="12" cy="98" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="103" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="genomförande" data-ordning="4">genomförande</text>
+  <text x="152" y="103" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">hur, steg för steg?</text>
+  <circle cx="12" cy="125" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="5"/>
+  <text x="24" y="130" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="resultat" data-ordning="5">resultat</text>
+  <text x="152" y="130" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vad såg och mätte du?</text>
+  <circle cx="12" cy="152" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="6"/>
+  <text x="24" y="157" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="tolkning" data-ordning="6">tolkning</text>
+  <text x="152" y="157" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vad betyder resultatet?</text>
+  <circle cx="12" cy="179" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="7"/>
+  <text x="24" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-del="diskussion" data-ordning="7">diskussion</text>
+  <text x="152" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">stöds hypotesen? felkällor? förbättringar?</text>
+</svg>

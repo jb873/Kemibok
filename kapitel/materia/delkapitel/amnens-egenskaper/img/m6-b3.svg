@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="440" height="246" role="img" aria-labelledby="t">
+  <title id="t">Till vänster lämnar enstaka molekyler en vattenyta. Till höger bildas gasbubblor i hela det kokande vattnet.</title>
+  <line x1="220" y1="8" x2="220" y2="238" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-sida="avdunstning">
+  <path d="M33 130V166Q33 171 38 171H182Q187 171 187 166V130Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M32 112V166Q32 172 38 172H182Q188 172 188 166V112" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <g data-vatten="1" data-v="60" data-lamnar="1">
+  <circle cx="72.4" cy="97.42" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="58.02" cy="105.72" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="62" cy="96" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <line x1="62" y1="82" x2="62" y2="71.6" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-upp="1"/>
+  <polygon points="62,66 64.8,71.6 59.2,71.6" fill="#2d4a35" data-upp="1"/>
+  <g data-vatten="1" data-v="120" data-lamnar="1">
+  <circle cx="121.98" cy="77.72" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="107.6" cy="69.42" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="118" cy="68" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <line x1="118" y1="54" x2="118" y2="43.6" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-upp="1"/>
+  <polygon points="118,38 120.8,43.6 115.2,43.6" fill="#2d4a35" data-upp="1"/>
+  <g data-vatten="1" data-v="250" data-lamnar="1">
+  <circle cx="150" cy="96.8" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="165.6" cy="91.12" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="160" cy="100" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <line x1="160" y1="86" x2="160" y2="75.6" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-upp="1"/>
+  <polygon points="160,70 162.8,75.6 157.2,75.6" fill="#2d4a35" data-upp="1"/>
+  <g data-vatten="1" data-v="100" data-ytan="1">
+  <circle cx="99.06" cy="136.77" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="82.71" cy="133.89" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="92" cy="129" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  </g>
+  <g data-sida="kokning">
+  <path d="M261 96V152Q261 157 266 157H394Q399 157 399 152V96Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M260 84V152Q260 158 266 158H394Q400 158 400 152V84" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <line x1="242" y1="92" x2="260" y2="92" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" />
+  <line x1="400" y1="92" x2="418" y2="92" stroke="#2d4a35" stroke-width="4" stroke-linecap="round" />
+  <circle cx="282" cy="148" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="308" cy="138" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="338" cy="150" r="3.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="366" cy="134" r="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="384" cy="148" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="292" cy="120" r="5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="324" cy="112" r="6.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="354" cy="118" r="4.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="380" cy="108" r="3.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="274" cy="104" r="3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <circle cx="312" cy="100" r="3.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-bubbla="1"/>
+  <path d="M290 180C282.44 180 282.8 170.1 290 162C297.2 170.1 297.56 180 290 180Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <path d="M316 180C308.44 180 308.8 170.1 316 162C323.2 170.1 323.56 180 316 180Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <path d="M342 180C334.44 180 334.8 170.1 342 162C349.2 170.1 349.56 180 342 180Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <path d="M368 180C360.44 180 360.8 170.1 368 162C375.2 170.1 375.56 180 368 180Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="270" y="180" width="120" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="brannare"/>
+  </g>
+  <text x="110" y="210" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">avdunstning</text>
+  <text x="110" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vid alla temperaturer,</text>
+  <text x="110" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">bara från ytan</text>
+  <text x="330" y="210" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">kokning</text>
+  <text x="330" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vid kokpunkten,</text>
+  <text x="330" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">i hela vätskan</text>
+</svg>

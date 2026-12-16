@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-labelledby="t">
+  <title id="t">Fyra vattenmolekyler där väteatomen i en molekyl är bunden med en streckad vätebindning till syreatomen i nästa.</title>
+  <g data-kulmodell="1" data-vinkel="104.5" data-molekyl="1">
+  <line x1="52" y1="132" x2="77.15" y2="119.68" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <line x1="52" y1="132" x2="57.63" y2="159.43" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <circle cx="52" cy="132" r="12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="77.15" cy="119.68" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="1"/>
+  <circle cx="57.63" cy="159.43" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="0"/>
+  </g>
+  <g data-kulmodell="1" data-vinkel="104.5" data-molekyl="2">
+  <line x1="150" y1="84" x2="174.95" y2="96.72" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <line x1="150" y1="84" x2="156.07" y2="56.67" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <circle cx="150" cy="84" r="12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="174.95" cy="96.72" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="1"/>
+  <circle cx="156.07" cy="56.67" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="0"/>
+  </g>
+  <g data-kulmodell="1" data-vinkel="104.5" data-molekyl="3">
+  <line x1="252" y1="136" x2="277.24" y2="123.88" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <line x1="252" y1="136" x2="257.41" y2="163.47" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <circle cx="252" cy="136" r="12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="277.24" cy="123.88" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="1"/>
+  <circle cx="257.41" cy="163.47" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="0"/>
+  </g>
+  <g data-kulmodell="1" data-vinkel="104.5" data-molekyl="4">
+  <line x1="352" y1="88" x2="363.55" y2="62.49" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <line x1="352" y1="88" x2="324.41" y2="83.21" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <circle cx="352" cy="88" r="12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="363.55" cy="62.49" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="0"/>
+  <circle cx="324.41" cy="83.21" r="8" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" data-donator="0"/>
+  </g>
+  <line x1="87.02" y1="114.85" x2="136.53" y2="90.6" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3" data-vatebindning="1"/>
+  <text x="85.06" y="140.85" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="+">δ+</text>
+  <text x="156.08" y="108.76" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="−">δ−</text>
+  <line x1="184.75" y1="101.71" x2="238.64" y2="129.19" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3" data-vatebindning="2"/>
+  <text x="183.12" y="85.68" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="+">δ+</text>
+  <text x="258.43" y="121.4" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="−">δ−</text>
+  <line x1="287.16" y1="119.12" x2="338.48" y2="94.49" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3" data-vatebindning="3"/>
+  <text x="285.03" y="145.11" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="+">δ+</text>
+  <text x="357.91" y="112.83" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-delta="−">δ−</text>
+  <line x1="216.47" y1="122.36" x2="236" y2="176" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="236" y="190" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">vätebindning</text>
+</svg>

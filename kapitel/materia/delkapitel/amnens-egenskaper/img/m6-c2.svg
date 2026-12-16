@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-labelledby="t">
+  <title id="t">Fem kuber på en kubikcentimeter var, av vatten, aluminium, järn, bly och guld, med massorna 1, 2,7, 7,9, 11,3 och 19,3 gram.</title>
+  <text x="46" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">1 cm³</text>
+  <g data-kub="vatten" data-sida="38">
+  <rect x="22" y="34" width="38" height="38" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-sida-fram="1"/>
+  <path d="M22 34l10 -10h38l-10 10Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M60 34l10 -10v38l-10 10Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="9" y="73" width="74" height="26" fill="#d6d2c8" rx="3" stroke="#2d4a35" stroke-width="1.3" data-vag="vatten"/>
+  <rect x="19" y="77" width="54" height="18" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="0.9"/>
+  <text x="46" y="91" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-massa="vatten">1 g</text>
+  <text x="46" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">vatten</text>
+  <text x="133" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">1 cm³</text>
+  <g data-kub="aluminium" data-sida="38">
+  <rect x="109" y="34" width="38" height="38" fill="#d2d5d8" stroke="#2d4a35" stroke-width="1.2" data-sida-fram="1"/>
+  <path d="M109 34l10 -10h38l-10 10Z" fill="#d2d5d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M147 34l10 -10v38l-10 10Z" fill="#d2d5d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="96" y="73" width="74" height="26" fill="#d6d2c8" rx="3" stroke="#2d4a35" stroke-width="1.3" data-vag="aluminium"/>
+  <rect x="106" y="77" width="54" height="18" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="0.9"/>
+  <text x="133" y="91" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-massa="aluminium">2,7 g</text>
+  <text x="133" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">aluminium</text>
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">1 cm³</text>
+  <g data-kub="järn" data-sida="38">
+  <rect x="196" y="34" width="38" height="38" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-sida-fram="1"/>
+  <path d="M196 34l10 -10h38l-10 10Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M234 34l10 -10v38l-10 10Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="183" y="73" width="74" height="26" fill="#d6d2c8" rx="3" stroke="#2d4a35" stroke-width="1.3" data-vag="järn"/>
+  <rect x="193" y="77" width="54" height="18" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="0.9"/>
+  <text x="220" y="91" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-massa="järn">7,9 g</text>
+  <text x="220" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">järn</text>
+  <text x="307" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">1 cm³</text>
+  <g data-kub="bly" data-sida="38">
+  <rect x="283" y="34" width="38" height="38" fill="#6f7580" stroke="#2d4a35" stroke-width="1.2" data-sida-fram="1"/>
+  <path d="M283 34l10 -10h38l-10 10Z" fill="#6f7580" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M321 34l10 -10v38l-10 10Z" fill="#6f7580" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="270" y="73" width="74" height="26" fill="#d6d2c8" rx="3" stroke="#2d4a35" stroke-width="1.3" data-vag="bly"/>
+  <rect x="280" y="77" width="54" height="18" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="0.9"/>
+  <text x="307" y="91" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-massa="bly">11,3 g</text>
+  <text x="307" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">bly</text>
+  <text x="394" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">1 cm³</text>
+  <g data-kub="guld" data-sida="38">
+  <rect x="370" y="34" width="38" height="38" fill="#d4ad3a" stroke="#2d4a35" stroke-width="1.2" data-sida-fram="1"/>
+  <path d="M370 34l10 -10h38l-10 10Z" fill="#d4ad3a" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M408 34l10 -10v38l-10 10Z" fill="#d4ad3a" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="357" y="73" width="74" height="26" fill="#d6d2c8" rx="3" stroke="#2d4a35" stroke-width="1.3" data-vag="guld"/>
+  <rect x="367" y="77" width="54" height="18" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="0.9"/>
+  <text x="394" y="91" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-massa="guld">19,3 g</text>
+  <text x="394" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">guld</text>
+</svg>

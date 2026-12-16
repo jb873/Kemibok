@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-labelledby="t">
+  <title id="t">En magnet med järn, kobolt, nickel och stål som dras till den, och aluminium, koppar, silver och guld som inte gör det.</title>
+  <g data-magnet="1" >
+  <rect x="206" y="30" width="28" height="64" fill="#C0392B" stroke="#2d4a35" stroke-width="1.3"/>
+  <rect x="206" y="94" width="28" height="64" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3"/>
+  <text x="220" y="67"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff">N</text>
+  <text x="220" y="131"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff">S</text>
+  </g>
+  <g data-metall="järn" data-drar="1">
+  <polygon points="53,55.6 59.8,52 70,53.8 79.52,52 87,58 85.3,67.6 80.2,76 70,74.2 60.48,76 53,69.4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  <line x1="36" y1="57" x2="46" y2="57" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="36" y1="64" x2="46" y2="64" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="36" y1="71" x2="46" y2="71" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  </g>
+  <text x="70" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">järn</text>
+  <g data-metall="kobolt" data-drar="1">
+  <polygon points="141,55.6 147.8,52 158,53.8 167.52,52 175,58 173.3,67.6 168.2,76 158,74.2 148.48,76 141,69.4" fill="#8e98a8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  <line x1="124" y1="57" x2="134" y2="57" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="124" y1="64" x2="134" y2="64" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="124" y1="71" x2="134" y2="71" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  </g>
+  <text x="158" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">kobolt</text>
+  <g data-metall="nickel" data-drar="1">
+  <ellipse cx="70" cy="150" rx="17" ry="12" fill="#b8b3a2" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="36" y1="143" x2="46" y2="143" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="36" y1="150" x2="46" y2="150" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="36" y1="157" x2="46" y2="157" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  </g>
+  <text x="70" y="182" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">nickel</text>
+  <g data-metall="stålspik" data-drar="1">
+  <path d="M132 147H176L186 150L176 153H132Z" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.1"/>
+  <rect x="129" y="141" width="4" height="18" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.1"/>
+  <line x1="114" y1="143" x2="122" y2="143" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="114" y1="150" x2="122" y2="150" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  <line x1="114" y1="157" x2="122" y2="157" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-drag="1"/>
+  </g>
+  <text x="158" y="182" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">stålspik</text>
+  <g data-metall="aluminium" data-drar="0">
+  <polygon points="265,55.6 271.8,52 282,53.8 291.52,52 299,58 297.3,67.6 292.2,76 282,74.2 272.48,76 265,69.4" fill="#d2d5d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <text x="282" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">aluminium</text>
+  <g data-metall="koppar" data-drar="0">
+  <polygon points="353,55.6 359.8,52 370,53.8 379.52,52 387,58 385.3,67.6 380.2,76 370,74.2 360.48,76 353,69.4" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <text x="370" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">koppar</text>
+  <g data-metall="silver" data-drar="0">
+  <ellipse cx="282" cy="150" rx="17" ry="12" fill="#e2e2e0" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="282" y="182" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">silver</text>
+  <g data-metall="guld" data-drar="0">
+  <polygon points="353,141.6 359.8,138 370,139.8 379.52,138 387,144 385.3,153.6 380.2,162 370,160.2 360.48,162 353,155.4" fill="#d4ad3a" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <text x="370" y="182" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">guld</text>
+</svg>

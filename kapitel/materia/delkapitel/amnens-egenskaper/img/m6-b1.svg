@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 168" width="440" height="168" role="img" aria-labelledby="t">
+  <title id="t">Tre kärl med partiklar: tätt i ett mönster i fast form, tätt men oordnat i flytande form och långt isär i gasform.</title>
+  <g data-form="fast">
+  <rect x="12" y="8" width="126" height="128" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="fast"/>
+  <circle cx="27" cy="120" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M17.85 124.27A10.1 10.1 0 0 1 17.85 115.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M36.15 115.73A10.1 10.1 0 0 1 36.15 124.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="27" cy="96" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M17.85 100.27A10.1 10.1 0 0 1 17.85 91.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M36.15 91.73A10.1 10.1 0 0 1 36.15 100.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="27" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M17.85 76.27A10.1 10.1 0 0 1 17.85 67.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M36.15 67.73A10.1 10.1 0 0 1 36.15 76.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="27" cy="48" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M17.85 52.27A10.1 10.1 0 0 1 17.85 43.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M36.15 43.73A10.1 10.1 0 0 1 36.15 52.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="51" cy="120" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M41.85 124.27A10.1 10.1 0 0 1 41.85 115.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M60.15 115.73A10.1 10.1 0 0 1 60.15 124.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="51" cy="96" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M41.85 100.27A10.1 10.1 0 0 1 41.85 91.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M60.15 91.73A10.1 10.1 0 0 1 60.15 100.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="51" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M41.85 76.27A10.1 10.1 0 0 1 41.85 67.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M60.15 67.73A10.1 10.1 0 0 1 60.15 76.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="51" cy="48" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M41.85 52.27A10.1 10.1 0 0 1 41.85 43.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M60.15 43.73A10.1 10.1 0 0 1 60.15 52.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="75" cy="120" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M65.85 124.27A10.1 10.1 0 0 1 65.85 115.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M84.15 115.73A10.1 10.1 0 0 1 84.15 124.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="75" cy="96" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M65.85 100.27A10.1 10.1 0 0 1 65.85 91.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M84.15 91.73A10.1 10.1 0 0 1 84.15 100.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="75" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M65.85 76.27A10.1 10.1 0 0 1 65.85 67.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M84.15 67.73A10.1 10.1 0 0 1 84.15 76.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="75" cy="48" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M65.85 52.27A10.1 10.1 0 0 1 65.85 43.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M84.15 43.73A10.1 10.1 0 0 1 84.15 52.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="99" cy="120" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M89.85 124.27A10.1 10.1 0 0 1 89.85 115.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M108.15 115.73A10.1 10.1 0 0 1 108.15 124.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="99" cy="96" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M89.85 100.27A10.1 10.1 0 0 1 89.85 91.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M108.15 91.73A10.1 10.1 0 0 1 108.15 100.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="99" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M89.85 76.27A10.1 10.1 0 0 1 89.85 67.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M108.15 67.73A10.1 10.1 0 0 1 108.15 76.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="99" cy="48" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M89.85 52.27A10.1 10.1 0 0 1 89.85 43.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M108.15 43.73A10.1 10.1 0 0 1 108.15 52.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="123" cy="120" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M113.85 124.27A10.1 10.1 0 0 1 113.85 115.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M132.15 115.73A10.1 10.1 0 0 1 132.15 124.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="123" cy="96" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M113.85 100.27A10.1 10.1 0 0 1 113.85 91.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M132.15 91.73A10.1 10.1 0 0 1 132.15 100.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="123" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M113.85 76.27A10.1 10.1 0 0 1 113.85 67.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M132.15 67.73A10.1 10.1 0 0 1 132.15 76.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <circle cx="123" cy="48" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <path d="M113.85 52.27A10.1 10.1 0 0 1 113.85 43.73" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  <path d="M132.15 43.73A10.1 10.1 0 0 1 132.15 52.27" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vibration="1"/>
+  </g>
+  <g data-form="flytande">
+  <rect x="157" y="8" width="126" height="128" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="flytande"/>
+  <circle cx="218.92" cy="112.88" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="183.63" cy="111.84" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="258.56" cy="124.49" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="170.19" cy="79.66" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="263.77" cy="93.23" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="240.9" cy="106.65" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="226.56" cy="97.74" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="228.53" cy="79.12" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="183.48" cy="91.83" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="259.63" cy="59.18" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="203.56" cy="84.05" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="238.08" cy="123.09" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="203.28" cy="119.49" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="257.57" cy="76.74" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="170.03" cy="123.86" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="206.67" cy="66.62" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="236.77" cy="62.26" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="187.98" cy="63.46" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="272.4" cy="111.17" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="170.56" cy="57.98" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="219.59" cy="47.38" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <line x1="209.99" y1="109.64" x2="206.42" y2="108.34" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="201.53,106.56 207.31,105.89 205.53,110.78" fill="#2d4a35" data-rorelse="9"/>
+  <line x1="272" y1="88.48" x2="275.29" y2="86.58" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="279.79,83.98 276.59,88.83 273.99,84.33" fill="#2d4a35" data-rorelse="9"/>
+  <line x1="264.38" y1="67.41" x2="266.28" y2="70.7" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="268.88,75.2 264.03,72 268.53,69.4" fill="#2d4a35" data-rorelse="9"/>
+  <line x1="249.34" y1="81.49" x2="246.05" y2="83.39" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="241.55,85.99 244.75,81.14 247.35,85.64" fill="#2d4a35" data-rorelse="9"/>
+  <line x1="187.98" y1="53.96" x2="187.98" y2="50.16" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="187.98,44.96 190.58,50.16 185.38,50.16" fill="#2d4a35" data-rorelse="9"/>
+  <line x1="228.52" y1="50.63" x2="232.09" y2="51.93" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="236.97,53.7 231.2,54.37 232.98,49.48" fill="#2d4a35" data-rorelse="9"/>
+  </g>
+  <g data-form="gas">
+  <rect x="302" y="8" width="126" height="128" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="gas"/>
+  <circle cx="330" cy="38" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="398" cy="34" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="362" cy="72" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="328" cy="110" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="402" cy="100" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <circle cx="368" cy="112" r="7.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="1" />
+  <line x1="338.93" y1="41.25" x2="350.96" y2="45.63" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="355.84,47.41 350.07,48.07 351.84,43.18" fill="#2d4a35" data-rorelse="18"/>
+  <line x1="389.77" y1="38.75" x2="378.69" y2="45.15" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="374.18,47.75 377.39,42.9 379.99,47.4" fill="#2d4a35" data-rorelse="18"/>
+  <line x1="366.75" y1="63.77" x2="373.15" y2="52.69" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="375.75,48.18 375.4,53.99 370.9,51.39" fill="#2d4a35" data-rorelse="18"/>
+  <line x1="336.23" y1="105.25" x2="347.31" y2="98.85" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="351.82,96.25 348.61,101.1 346.01,96.6" fill="#2d4a35" data-rorelse="18"/>
+  <line x1="393.77" y1="95.25" x2="382.69" y2="88.85" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="378.18,86.25 383.99,86.6 381.39,91.1" fill="#2d4a35" data-rorelse="18"/>
+  <line x1="376.23" y1="116.75" x2="387.31" y2="123.15" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="18"/>
+  <polygon points="391.82,125.75 386.01,125.4 388.61,120.9" fill="#2d4a35" data-rorelse="18"/>
+  </g>
+  <text x="75" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="0">fast form</text>
+  <text x="220" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="1">flytande form</text>
+  <text x="365" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="2">gasform</text>
+</svg>

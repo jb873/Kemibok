@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: två pulver löses i lika mycket vatten, lösning A får en lampa att lysa men inte lösning B, och när pulvren värms förblir A vitt medan B smälter och blir brunt.</title>
+  <text x="252" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">pulver A</text>
+  <text x="372" y="16" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">pulver B</text>
+  <text x="6" y="42" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> lika mycket pulver i</text>
+  <text x="20" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">lika mycket destillerat</text>
+  <text x="20" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vatten</text>
+  <text x="6" y="126" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> leder lösningen</text>
+  <text x="20" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">ström?</text>
+  <text x="6" y="218" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> värm försiktigt</text>
+  <g data-steg-del="1" data-pulver="A">
+  <path d="M225 56V78Q225 83 230 83H274Q279 83 279 78V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M224 40V78Q224 84 230 84H274Q280 84 280 78V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="246" cy="28" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="255" cy="33" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="251" cy="41" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="259" cy="46" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="244" cy="50" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <path d="M240 83Q252 74 264 83Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-hog="1"/>
+  </g>
+  <g data-steg-del="2" data-pulver="A" data-lampa="tand">
+  <path d="M223 138V166Q223 171 228 171H276Q281 171 281 166V138Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M222 128V166Q222 172 228 172H276Q282 172 282 166V128" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M238 134V116H232M250 116H258M268 116H274V122H266V134" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="232" y="111" width="16" height="10" fill="#8A8A8A" rx="1.5" stroke="#2d4a35" stroke-width="1.2" data-del="batteri"/>
+  <rect x="248" y="113.5" width="2.5" height="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="batteri"/>
+  <rect x="258" y="111" width="10" height="10" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="sockel"/>
+  <circle cx="263" cy="103" r="7" fill="#e8c547" stroke="#2d4a35" stroke-width="1.3" data-del="lampa"/>
+  <path d="M254.34 98L248.28 94.5" fill="none" stroke="#2d4a35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M254.34 98L248.28 94.5" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M258.77 93.94L255.82 87.59" fill="none" stroke="#2d4a35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M258.77 93.94L255.82 87.59" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M267.23 93.94L270.18 87.59" fill="none" stroke="#2d4a35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M267.23 93.94L270.18 87.59" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M271.66 98L277.72 94.5" fill="none" stroke="#2d4a35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M271.66 98L277.72 94.5" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <rect x="235" y="134" width="6" height="32" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-elektrod="1"/>
+  <rect x="263" y="134" width="6" height="32" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-elektrod="1"/>
+  </g>
+  <g data-steg-del="3" data-pulver="A" data-sked="vitt">
+  <line x1="266" y1="205" x2="304" y2="196" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" />
+  <ellipse cx="252" cy="206" rx="17" ry="6.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="sked"/>
+  <path d="M241 205Q252 197 263 205Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-innehall="vitt"/>
+  <path d="M252 240C241.92 240 242.4 226.8 252 216C261.6 226.8 262.08 240 252 240Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="243" y="240" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="brannare"/>
+  </g>
+  <g data-steg-del="1" data-pulver="B">
+  <path d="M345 56V78Q345 83 350 83H394Q399 83 399 78V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M344 40V78Q344 84 350 84H394Q400 84 400 78V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="366" cy="28" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="375" cy="33" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="371" cy="41" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="379" cy="46" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <circle cx="364" cy="50" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.6" data-korn="1"/>
+  <path d="M360 83Q372 74 384 83Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-hog="1"/>
+  </g>
+  <g data-steg-del="2" data-pulver="B" data-lampa="slackt">
+  <path d="M343 138V166Q343 171 348 171H396Q401 171 401 166V138Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M342 128V166Q342 172 348 172H396Q402 172 402 166V128" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M358 134V116H352M370 116H378M388 116H394V122H386V134" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="352" y="111" width="16" height="10" fill="#8A8A8A" rx="1.5" stroke="#2d4a35" stroke-width="1.2" data-del="batteri"/>
+  <rect x="368" y="113.5" width="2.5" height="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="batteri"/>
+  <rect x="378" y="111" width="10" height="10" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="sockel"/>
+  <circle cx="383" cy="103" r="7" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" data-del="lampa"/>
+  <rect x="355" y="134" width="6" height="32" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-elektrod="1"/>
+  <rect x="383" y="134" width="6" height="32" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-elektrod="1"/>
+  </g>
+  <g data-steg-del="3" data-pulver="B" data-sked="brunt">
+  <line x1="386" y1="205" x2="424" y2="196" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" />
+  <ellipse cx="372" cy="206" rx="17" ry="6.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="sked"/>
+  <ellipse cx="372" cy="205.5" rx="12" ry="3.6" fill="#8a5a2b" stroke="#2d4a35" stroke-width="0.8" data-innehall="brunt"/>
+  <path d="M372 240C361.92 240 362.4 226.8 372 216C381.6 226.8 382.08 240 372 240Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="363" y="240" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="brannare"/>
+  </g>
+  <line x1="312" y1="26" x2="312" y2="244" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+</svg>

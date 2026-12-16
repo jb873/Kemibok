@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" width="440" height="238" role="img" aria-labelledby="t">
+  <title id="t">Tre termometrar för Celsius, kelvin och Fahrenheit med vattnets kokpunkt, vattnets fryspunkt och absoluta nollpunkten markerade på alla tre.</title>
+  <text x="218" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skala="Celsius">Celsius</text>
+  <path d="M190 40A6 6 0 0 1 202 40V214.29A9 9 0 1 1 190 214.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" data-skala="Celsius"/>
+  <text x="308" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skala="kelvin">kelvin</text>
+  <path d="M280 40A6 6 0 0 1 292 40V214.29A9 9 0 1 1 280 214.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" data-skala="kelvin"/>
+  <text x="398" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-skala="Fahrenheit">Fahrenheit</text>
+  <path d="M370 40A6 6 0 0 1 382 40V214.29A9 9 0 1 1 370 214.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" data-skala="Fahrenheit"/>
+  <line x1="6" y1="53.07" x2="436" y2="53.07" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" data-rad="vatten kokar"/>
+  <text x="6" y="48.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-radnamn="vatten kokar">vatten kokar</text>
+  <line x1="190" y1="53.07" x2="202" y2="53.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="206" y="48.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="0" data-y="53.07">100 °C</text>
+  <line x1="280" y1="53.07" x2="292" y2="53.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="296" y="48.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="1" data-y="53.07">373 K</text>
+  <line x1="370" y1="53.07" x2="382" y2="53.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="386" y="48.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="2" data-y="53.07">212 °F</text>
+  <line x1="6" y1="94.07" x2="436" y2="94.07" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" data-rad="vatten fryser"/>
+  <text x="6" y="89.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-radnamn="vatten fryser">vatten fryser</text>
+  <line x1="190" y1="94.07" x2="202" y2="94.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="206" y="89.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="0" data-y="94.07">0 °C</text>
+  <line x1="280" y1="94.07" x2="292" y2="94.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="296" y="89.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="1" data-y="94.07">273 K</text>
+  <line x1="370" y1="94.07" x2="382" y2="94.07" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="386" y="89.07" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="2" data-y="94.07">32 °F</text>
+  <line x1="6" y1="206" x2="436" y2="206" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" data-rad="absoluta nollpunkten"/>
+  <text x="6" y="201" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-radnamn="absoluta nollpunkten">absoluta nollpunkten</text>
+  <line x1="190" y1="206" x2="202" y2="206" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="206" y="201" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="0" data-y="206">−273 °C</text>
+  <line x1="280" y1="206" x2="292" y2="206" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="296" y="201" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="1" data-y="206">0 K</text>
+  <line x1="370" y1="206" x2="382" y2="206" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="386" y="201" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-varde="2" data-y="206">−460 °F</text>
+</svg>

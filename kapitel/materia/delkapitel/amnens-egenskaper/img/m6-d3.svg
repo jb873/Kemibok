@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" width="440" height="238" role="img" aria-labelledby="t">
+  <title id="t">Tre provrör: koldioxid gör kalkvatten grumligt, en glödande trästicka flammar upp i syrgas, och vätgas ger en liten smäll när en tändsticka hålls vid mynningen.</title>
+  <g data-gasprov="koldioxid">
+  <path d="M58 116V171A15 15 0 0 0 88 171V116Z" fill="#f5f0e4" data-kalkvatten="grumligt"/>
+  <circle cx="65" cy="130" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="78" cy="138" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="70" cy="150" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="82" cy="158" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="64" cy="164" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="75" cy="172" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="80" cy="124" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <circle cx="68" cy="178" r="1.6" fill="#d6d2c8" stroke="#d6d2c8" stroke-width="0.5" data-grums="1"/>
+  <path d="M56 52V171A15 15 0 0 0 88 171V52" fill="none" stroke="#2d4a35" stroke-width="1.8" />
+  <path d="M53 50H59M85 50H91" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M123 32H77V160" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M123 32H77V160" fill="none" stroke="#f5f0e4" stroke-width="2.4" stroke-linejoin="round" data-del="glasror"/>
+  <circle cx="75" cy="150" r="3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" data-bubbla="1"/>
+  <circle cx="71" cy="136" r="2.6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" data-bubbla="1"/>
+  <circle cx="76" cy="124" r="2.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" data-bubbla="1"/>
+  </g>
+  <g data-gasprov="syrgas">
+  <path d="M203 52V171A15 15 0 0 0 235 171V52" fill="none" stroke="#2d4a35" stroke-width="1.8" />
+  <path d="M200 50H206M232 50H238" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="260" y1="14" x2="218" y2="120" stroke="#b08a5c" stroke-width="4.5" stroke-linecap="round" data-del="sticka"/>
+  <path d="M216 140C203.4 140 204 123.5 216 110C228 123.5 228.6 140 216 140Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" data-flammar="1"/>
+  </g>
+  <g data-gasprov="vatgas">
+  <path d="M349 52V171A15 15 0 0 0 381 171V52" fill="none" stroke="#2d4a35" stroke-width="1.8" />
+  <path d="M346 50H352M378 50H384" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="412" y1="30" x2="382" y2="44" stroke="#b08a5c" stroke-width="3.5" stroke-linecap="round" data-del="tandsticka"/>
+  <path d="M378 46C370.44 46 370.8 36.1 378 28C385.2 36.1 385.56 46 378 46Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <text x="338" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="bold" text-anchor="end" data-poff="1">poff</text>
+  </g>
+  <text x="74" y="14" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-gas="koldioxid">koldioxid</text>
+  <text x="74" y="212" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="koldioxid">kalkvattnet grumlas</text>
+  <text x="220" y="14" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-gas="syrgas">syrgas</text>
+  <text x="220" y="212" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="syrgas">stickan flammar upp</text>
+  <text x="366" y="14" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-gas="vätgas">vätgas</text>
+  <text x="366" y="212" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="vätgas">en liten smäll</text>
+</svg>
