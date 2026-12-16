@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m7 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -658,5 +658,70 @@ module.exports = {
     "standard": "Diskmedlet lossar fettet i små droppar som kan sköljas bort med vatten.",
     "enkel": "Följ siffrorna. Diskmedlet bygger en bro mellan fett och vatten.",
     "alt": "Fyra steg: fett på en tallrik, diskmedlets molekyler fastnar i fettet, fettet lossnar som en droppe omgiven av diskmedel, och droppen sköljs bort."
+  },
+  'm8-a1': {
+    "standard": "Korn som är större än porerna stannar i filtret. Vattnet och det som är löst i det går igenom.",
+    "enkel": "Lerkornen är för stora för porerna.",
+    "alt": "En tratt med filterpapper där lera stannar i filtret och klart filtrat rinner ner i en bägare. En förstorad ruta visar vattenmolekyler och joner som passerar en por och ett lerkorn som stannar."
+  },
+  'm8-a2': {
+    "standard": "Kornen sjunker och bildar ett sediment. Sedan hälls vätskan av försiktigt.",
+    "enkel": "Följ siffrorna. Först sjunker kornen, sedan häller man av.",
+    "alt": "Tre steg: en grumlig suspension, kornen har sjunkit till botten och vattnet är klart, och vattnet hälls försiktigt över i en annan bägare medan sedimentet stannar."
+  },
+  'm8-a3': {
+    "standard": "Det som har högst densitet pressas ut mot provrörets botten. Plasman lägger sig överst.",
+    "enkel": "Efter centrifugeringen ligger blodkropparna i botten.",
+    "alt": "En centrifug sedd ovanifrån med provrör som snurrar, och ett blodprov före och efter centrifugering, med röda blodkroppar i botten och gul plasma överst."
+  },
+  'm8-b1': {
+    "standard": "Vattnet förångas och försvinner. Saltet blir kvar i skålen.",
+    "enkel": "Följ siffrorna. Vattnet går upp i luften, saltet stannar.",
+    "alt": "Tre steg: en skål med saltlösning över en låga, vattnet förångas, och vita saltkristaller ligger kvar i den torra skålen."
+  },
+  'm8-b2': {
+    "standard": "Ångan kondenserar i kylaren och samlas upp som destillat. Saltet blir kvar i kolven.",
+    "enkel": "Följ siffrorna. Vattnet kokar, kyls och blir vatten igen.",
+    "alt": "En destillationsuppställning i fem steg: saltvatten värms i en kolv, ångan stiger förbi en termometer, kondenserar i en kylare med kallt vatten runt, droppar ner i en bägare, och saltet blir kvar i kolven."
+  },
+  'm8-b3': {
+    "standard": "Båda metoderna förångar vätskan. Skillnaden är vad som tas tillvara.",
+    "enkel": "Indunstning: ämnet. Destillation: vätskan.",
+    "alt": "Jämförelse av indunstning, där det lösta ämnet tas tillvara, och destillation, där vätskan tas tillvara."
+  },
+  'm8-c1': {
+    "standard": "Färgämnena följer med vattnet olika långt. Den svarta färgen var en blandning.",
+    "enkel": "Följ siffrorna. Svart blir gult, rött och blått.",
+    "alt": "Tre steg: en svart tuschprick på en pappersremsa i vatten, vattnet sugs upp förbi pricken, och färdiga fläckar i gult, rött och blått på olika höjd."
+  },
+  'm8-c2': {
+    "standard": "Färgämnet löser sig bättre i den opolära vätskan och flyttar dit. Lagren tappas ut var för sig.",
+    "enkel": "Följ siffrorna. Den blå färgen byter vätska.",
+    "alt": "Fyra steg med en separertratt: en färglös opolär vätska över blått vatten, tratten skakas, den opolära vätskan har blivit blå och vattnet nästan färglöst, och vattnet tappas ut genom kranen."
+  },
+  'm8-d1': {
+    "standard": "Vid flockning klumpar små olösta korn ihop sig. Vid fällning bildas ett nytt fast ämne genom en reaktion.",
+    "enkel": "Flockning: korn klumpar ihop sig. Fällning: ett nytt ämne bildas.",
+    "alt": "Till vänster flockning, där små lerkorn klumpar ihop sig till en flock. Till höger fällning, där lösta joner reagerar med ett tillsatt ämne och bildar små fasta korn av ett nytt ämne."
+  },
+  'm8-d2': {
+    "standard": "Vattenverket använder flera separationsmetoder efter varandra och desinficerar sedan vattnet.",
+    "enkel": "Från sjön till kranen i fem steg.",
+    "alt": "Ett vattenverk i fem steg från sjö till kran: galler, flockningsmedel, sedimentationsbassäng, sandfilter och desinfektion."
+  },
+  'm8-d3': {
+    "standard": "Reningsverket renar avloppsvattnet mekaniskt, biologiskt och kemiskt innan det släpps ut.",
+    "enkel": "Från avloppet till sjön i flera steg.",
+    "alt": "Ett reningsverk i fem steg från avlopp till sjö: galler, sedimentation av sand och slam, biologisk rening med bakterier, fällning av fosfat och renat vatten ut."
+  },
+  'm8-d4': {
+    "standard": "Varje separationsmetod bygger på en egenskap som skiljer ämnena åt.",
+    "enkel": "Välj metod efter egenskap.",
+    "alt": "Fem egenskaper och de separationsmetoder som bygger på dem: kornstorlek och filtrering, densitet och sedimentation, dekantering och centrifugering, löslighet och extraktion och kromatografi, kokpunkt och indunstning och destillation, magnetism och magnet."
+  },
+  'm8-d5': {
+    "standard": "Tre egenskaper, tre metoder efter varandra: magnetism, kornstorlek och kokpunkt.",
+    "enkel": "Följ siffrorna. Järnet, sanden och saltet tas ut ett i taget.",
+    "alt": "Tre steg: en magnet drar ut järnfilspånen, en filtrering fångar sanden, och indunstning av filtratet ger saltet."
   }
 };
