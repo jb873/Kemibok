@@ -3901,7 +3901,7 @@ const utsnitt10 = (x, y, tx, ty) => cirkel(x, y, 6, 'none', INK, 1.2, 'data-del=
 const prickar10 = (rnd, n, omr, farg, r, kontur = 'none', tag = '') => Array.from({ length: n }, () => cirkel(omr[0] + (omr[2] - omr[0]) * rnd(), omr[1] + (omr[3] - omr[1]) * rnd(), r, farg, kontur, kontur === 'none' ? 0 : 0.5, `data-prick="1" ${tag}`)).join('');
 // vattenmolekyler i en ruta: varje ny molekyl (läge och vridning) väljs bland tio som inte krockar, den som ligger längst
 // från de andra; hinder är cirklar {x, y, r} (sexkanter, korn, droppar). Mellanrum minst 2 mellan atomer.
-function vattenIRuta10(rnd, n, omr, hinder, namn) {
+function vattenIRuta10(rnd, n, omr, hinder, namn, krock = null) {
   const ut = [], atomer = hinder.map(h => ({ x: h.x, y: h.y, r: h.r }));
   for (let i = 0; i < n; i++) {
     const kand = [];
@@ -3910,6 +3910,7 @@ function vattenIRuta10(rnd, n, omr, hinder, namn) {
       const at = vattenGrupp(x, y, v).map(a => ({ x: a.x, y: a.y, r: RADIE[a.typ] }));
       if (at.some(a => a.x - a.r < omr[0] + 3 || a.x + a.r > omr[2] - 3 || a.y - a.r < omr[1] + 3 || a.y + a.r > omr[3] - 3)) continue;
       if (at.some(a => atomer.some(b => Math.hypot(a.x - b.x, a.y - b.y) < a.r + b.r + 2))) continue;
+      if (krock && at.some(krock)) continue;
       kand.push({ x, y, v, at, d: Math.min(...ut.map(q => Math.hypot(q.x - x, q.y - y)), ...hinder.map(h => Math.hypot(h.x - x, h.y - y) - h.r + 8), 80) });
     }
     if (!kand.length) throw new Error(`${namn}: vattenmolekyl ${i + 1} ryms inte`);
@@ -4148,27 +4149,54 @@ const C1_7 = { X: [66, 202, 338], top: 36, bot: 208, w: 80, ny: 76, sand: 16, le
 
 // ---------- C2. Lösning, suspension och emulsion (struktur, jämförelse) ----------
 // Tre bägare med var sin förstorade ruta. Lösning: klar, sockermolekyler (sexkanter) jämnt bland vattenmolekylerna.
-// Suspension: grumlig av lerprickar, i rutan kantiga lerkorn. Emulsion: grumlig av oljeprickar, i rutan runda oljedroppar.
-const C2_7 = { X: [74, 220, 366], top: 28, bot: 96, w: 76, ny: 40, by: 114, bw: 136, bh: 118, NV: 8 };
+// Suspension: grumlig av lerprickar; i rutan två kantiga lerkorn. Emulsion: grumlig av oljeprickar; i rutan två runda
+// oljedroppar. Kornen och dropparna är mycket större än vattenmolekylerna (diameter minst fem gånger en vattenmolekyls,
+// 5 × 32) och går ut över rutans kant (Joachim 2026-12-16): ett nere till höger och ett i hörnet uppe till vänster, med
+// vattenmolekylerna i bandet emellan. Det som ligger utanför rutan skärs bort geometriskt (inget urklipp).
+const C2_7 = { X: [74, 220, 366], top: 28, bot: 96, w: 76, ny: 40, by: 114, bw: 136, bh: 118, NV: 8, NV2: 6, VD: 32,
+  stora: [{ u: 132, v: 124, r: 86, g: 8 }, { u: -20, v: -24, r: 86, g: 40 }] };
+// Sutherland–Hodgman: en polygon skuren mot en konvex polygon (rutan med rundade hörn, rx 6, medurs)
+function klipp10(pts, klipp) {
+  let ut = pts;
+  klipp.forEach((p, k) => { const q = klipp[(k + 1) % klipp.length], inne = c => (q[0] - p[0]) * (c[1] - p[1]) - (q[1] - p[1]) * (c[0] - p[0]) >= 0;
+    const skar = (c, d) => { const a1 = (q[0] - p[0]) * (c[1] - p[1]) - (q[1] - p[1]) * (c[0] - p[0]), a2 = (q[0] - p[0]) * (d[1] - p[1]) - (q[1] - p[1]) * (d[0] - p[0]), t = a1 / (a1 - a2); return [c[0] + t * (d[0] - c[0]), c[1] + t * (d[1] - c[1])]; };
+    const inn = ut; ut = [];
+    inn.forEach((c, j) => { const d = inn[(j + 1) % inn.length]; if (inne(c)) { ut.push(c); if (!inne(d)) ut.push(skar(c, d)); } else if (inne(d)) ut.push(skar(c, d)); }); });
+  return ut;
+}
+const rundRuta10 = ([x1, y1, x2, y2], R = 6) => [[x2 - R, y1 + R, -90], [x2 - R, y2 - R, 0], [x1 + R, y2 - R, 90], [x1 + R, y1 + R, 180]].flatMap(([cx, cy, g0]) => [0, 1, 2, 3, 4, 5, 6].map(k => pa([cx, cy], R, g0 + k * 15)));
+const inutiPoly10 = (pts, x, y) => { let inn = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [xi, yi] = pts[i], [xj, yj] = pts[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inn = !inn; } return inn; };
+const avstPoly10 = (pts, x, y) => Math.min(...pts.map((p, k) => avstSeg(p, pts[(k + 1) % pts.length], [x, y])));
 {
-  const { X, top, bot, w, ny, by, bw, bh, NV } = C2_7, HH = 238, rnd = slump(74);
+  const { X, top, bot, w, ny, by, bw, bh, NV, NV2, stora } = C2_7, HH = 238, rnd = slump(74);
   let ut = '';
-  const KORN = [[0, -1], [0.75, -0.55], [1, 0.35], [0.35, 1], [-0.65, 0.8], [-1, -0.2]];
-  const korn = (x, y, s, v, tag = '') => `  <polygon points="${KORN.map(([u, q], k) => { const f = s * [1, 0.85, 1, 0.9, 1, 0.8][k], a = rad(v); return r2(x + f * (u * Math.cos(a) - q * Math.sin(a))) + ',' + r2(y + f * (u * Math.sin(a) + q * Math.cos(a))); }).join(' ')}" fill="${LERA10}" stroke="${INK}" stroke-width="1.1" stroke-linejoin="round" ${tag}/>\n`;
+  const KORN = [1.06, 0.95, 1.1, 0.97, 1.05, 0.94, 1.09, 0.96, 1.03, 0.95, 1.1, 0.96];   // ett kantigt korn: tolv hörn
   const TYP = [['lösning', null], ['suspension', LERA10], ['emulsion', OLJA10]];
   M7.c2 = {};
   TYP.forEach(([namn, prick], i) => {
-    const cx = X[i], x0 = cx - bw / 2;
+    const cx = X[i], x0 = cx - bw / 2, omr = [x0, by, x0 + bw, by + bh];
     ut += `  <g data-blandning="${namn}">\n` + txt(cx, 18, namn, 'font-size="15" font-weight="bold"') + bagare9(cx, top, bot, w, ny);
     if (prick) ut += prickar10(rnd, 46, [cx - w / 2 + 4, ny + 4, cx + w / 2 - 4, bot - 4], prick, prick === OLJA10 ? 2 : 1.7, prick === OLJA10 ? INK : 'none', 'data-grumlig="1"');
-    ut += utsnitt10(cx, (ny + bot) / 2 + 2, cx, by) + ruta10(x0, by, bw, bh, `data-ruta="${namn}"`);
-    const n = i === 0 ? 5 : 4, rr = i === 0 ? RSOCKER : i === 1 ? 11 : 11;
-    const LAGE = i === 0 ? [[30, 28], [104, 26], [67, 60], [30, 93], [104, 91]] : [[36, 34], [100, 30], [38, 88], [101, 84]];   // jämnt fördelat
-    const part = LAGE.map(([u, v]) => ({ x: x0 + u + (rnd() - 0.5) * 6, y: by + v + (rnd() - 0.5) * 6 }));
-    const vat = vattenIRuta10(rnd, NV, [x0, by, x0 + bw, by + bh], part.map(p => ({ x: p.x, y: p.y, r: rr + 1 })), `m7-c2 ${namn}`);
-    ut += vat.map(v => vatten8(v.x, v.y, v.v)).join('');
-    ut += part.map((p, k) => i === 0 ? sexkant10(p.x, p.y) : i === 1 ? korn(p.x, p.y, 11, k * 47, 'data-korn="1"') : cirkel(p.x, p.y, 11, OLJA10, INK, 1.1, 'data-droppe="1"')).join('');
-    M7.c2[namn] = { n: part.length, gap: minGap10([...vat.map(vattenAtomer10), ...part.map(p => [{ x: p.x, y: p.y, r: rr + 1 }])]) };
+    ut += utsnitt10(cx, (ny + bot) / 2 + 2, cx, by);
+    if (i === 0) {   // lösningen som förut
+      ut += ruta10(x0, by, bw, bh, `data-ruta="${namn}"`);
+      const LAGE = [[30, 28], [104, 26], [67, 60], [30, 93], [104, 91]];   // jämnt fördelat
+      const part = LAGE.map(([u, v]) => ({ x: x0 + u + (rnd() - 0.5) * 6, y: by + v + (rnd() - 0.5) * 6 }));
+      const vat = vattenIRuta10(rnd, NV, omr, part.map(p => ({ x: p.x, y: p.y, r: RSOCKER + 1 })), `m7-c2 ${namn}`);
+      ut += vat.map(v => vatten8(v.x, v.y, v.v)).join('') + part.map(p => sexkant10(p.x, p.y)).join('');
+      M7.c2[namn] = { n: part.length, gap: minGap10([...vat.map(vattenAtomer10), ...part.map(p => [{ x: p.x, y: p.y, r: RSOCKER + 1 }])]) };
+    } else {
+      // de stora kornen (polygoner med tolv hörn) och dropparna (cirklar som polygoner med 120 hörn), skurna mot rutan
+      const former = stora.map(({ u, v, r, g }) => { const c = [x0 + u, by + v], n = i === 1 ? 12 : 120;
+        const pts = Array.from({ length: n }, (_, k) => pa(c, r * (i === 1 ? KORN[(k + g) % 12] : 1), g * 7 + k * 360 / n));
+        return { c, r, pts, synlig: klipp10(pts, rundRuta10(omr)) }; });
+      const krock = a => former.some(f => inutiPoly10(f.pts, a.x, a.y) || avstPoly10(f.pts, a.x, a.y) < a.r + 2);
+      const vat = vattenIRuta10(rnd, NV2, omr, [], `m7-c2 ${namn}`, krock);
+      ut += former.map(f => `  <polygon points="${f.synlig.map(p => r2(p[0]) + ',' + r2(p[1])).join(' ')}" fill="${prick}" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round" ${i === 1 ? 'data-korn' : 'data-droppe'}="1" data-diameter="${r2(2 * Math.min(...f.pts.map(p => Math.hypot(p[0] - f.c[0], p[1] - f.c[1]))))}"/>\n`).join('');
+      ut += vat.map(v => vatten8(v.x, v.y, v.v)).join('') + ruta10(x0, by, bw, bh, `data-ruta="${namn}"`);
+      const gap = Math.min(minGap10(vat.map(vattenAtomer10)), ...vat.flatMap(vattenAtomer10).map(a => Math.min(...former.map(f => inutiPoly10(f.pts, a.x, a.y) ? -1 : avstPoly10(f.pts, a.x, a.y) - a.r))));
+      M7.c2[namn] = { n: former.length, gap, minD: Math.min(...former.map(f => 2 * Math.min(...f.pts.map(p => Math.hypot(p[0] - f.c[0], p[1] - f.c[1]))))), utanfor: former.every(f => f.pts.some(p => p[0] < omr[0] || p[0] > omr[2] || p[1] < omr[1] || p[1] > omr[3])) };
+    }
     ut += '  </g>\n';
   });
   S10.skriv(F10('c2'), W, HH, 'Tre bägare: en klar lösning med enskilda molekyler, en grumlig suspension med små fasta korn och en grumlig emulsion med små oljedroppar.', ut);
@@ -4272,8 +4300,8 @@ const C4_7 = { PW: 220, PH: 124, vy: 28, ty: 102, tb: 116, R: 22 };
     kolla('m7-C1 stegen', lika && antal(del(1), /data-lera="1"/g) === 70 && antal(del(1), /data-sand="1"/g) === 14 && !/data-lager/.test(del(1)) && antal(del(2), /data-lera="1"/g) === 70 && /data-lager="sand"/.test(del(2)) && !/data-lager="lera"/.test(del(2)) && /data-lager="sand"/.test(del(3)) && /data-lager="lera"/.test(del(3)) && !/data-prick/.test(del(3)),
       'tre likadana flaskor; 1 sand och lera överallt; 2 sanden på botten, leran kvar; 3 lerlager på sanden och klart vatten'); }
   { const s = las10('c2'), b = n => (s.split(`data-blandning="${n}"`)[1] || '').split('data-blandning=')[0], g = n => M7.c2[n].gap;
-    kolla('m7-C2 de tre', !/data-grumlig/.test(b('lösning')) && /data-grumlig/.test(b('suspension')) && /data-grumlig/.test(b('emulsion')) && antal(b('lösning'), /data-socker="1"/g) === 5 && antal(b('suspension'), /data-korn="1"/g) === 4 && antal(b('emulsion'), /data-droppe="1"/g) === 4 && antal(s, /data-del="forstoringslinje"/g) === 3 && ['lösning', 'suspension', 'emulsion'].every(n => g(n) >= 1.9),
-      `lösningen klar med 5 molekyler, suspensionen grumlig med 4 kantiga korn, emulsionen grumlig med 4 droppar; minsta mellanrum ${['lösning', 'suspension', 'emulsion'].map(n => r2(g(n))).join(', ')}`); }
+    kolla('m7-C2 de tre', !/data-grumlig/.test(b('lösning')) && /data-grumlig/.test(b('suspension')) && /data-grumlig/.test(b('emulsion')) && antal(b('lösning'), /data-socker="1"/g) === 5 && antal(b('suspension'), /data-korn="1"/g) === 2 && antal(b('emulsion'), /data-droppe="1"/g) === 2 && ['suspension', 'emulsion'].every(n => M7.c2[n].minD >= 5 * C2_7.VD && M7.c2[n].utanfor) && antal(s, /data-del="forstoringslinje"/g) === 3 && ['lösning', 'suspension', 'emulsion'].every(n => g(n) >= 1.9),
+      `lösningen klar med 5 molekyler; suspensionen grumlig med 2 kantiga korn, emulsionen grumlig med 2 droppar, minsta diameter ${r2(M7.c2.suspension.minD)} och ${r2(M7.c2.emulsion.minD)} (5 × ${C2_7.VD} = ${5 * C2_7.VD}), ut över rutans kant; minsta mellanrum ${['lösning', 'suspension', 'emulsion'].map(n => r2(g(n))).join(', ')}`); }
   // molekylerna: svansen inåt (svansens slut närmare droppens mitt än huvudet), samma mått i C3 och C4
   const molKoll = (s, c) => [...s.matchAll(/data-huvud="([\d.]+),([\d.]+)" data-svansslut="([\d.]+),([\d.]+)"/g)].map(m => m.slice(1).map(Number));
   { const s = las10('c3'), m = molKoll(s), { c, R } = C3_7, inat = m.every(([hx, hy, sx, sy]) => Math.hypot(sx - c[0], sy - c[1]) < R - 8 && Math.abs(Math.hypot(hx - c[0], hy - c[1]) - R - MOL10.rh) < 0.02);
