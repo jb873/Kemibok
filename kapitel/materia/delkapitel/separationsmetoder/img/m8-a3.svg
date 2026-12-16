@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236" role="img" aria-labelledby="t">
+  <title id="t">En centrifug sedd ovanifrån med provrör som snurrar, och ett blodprov före och efter centrifugering, med röda blodkroppar i botten och gul plasma överst.</title>
+  <circle cx="104" cy="120" r="84" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1.8" data-del="rotor"/>
+  <g data-rotorror="45">
+  <polygon points="120.97,148.28 147.13,174.45 148.2,175.34 149.41,176.04 150.72,176.52 152.09,176.76 153.49,176.76 154.86,176.52 156.17,176.04 157.38,175.34 158.45,174.45 159.34,173.38 160.04,172.17 160.52,170.86 160.76,169.49 160.76,168.09 160.52,166.72 160.04,165.41 159.34,164.2 158.45,163.13 132.28,136.97" fill="#9b2c24"  data-blod="1"/>
+  <path d="M114.61 143.33L146.43 175.15L146.43 175.15L148.29 176.58L150.46 177.48L152.79 177.79L155.12 177.48L157.29 176.58L159.15 175.15L160.58 173.29L161.48 171.12L161.79 168.79L161.48 166.46L160.58 164.29L159.15 162.43L127.33 130.61" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g data-rotorror="135">
+  <polygon points="75.72,136.97 49.55,163.13 48.66,164.2 47.96,165.41 47.48,166.72 47.24,168.09 47.24,169.49 47.48,170.86 47.96,172.17 48.66,173.38 49.55,174.45 50.62,175.34 51.83,176.04 53.14,176.52 54.51,176.76 55.91,176.76 57.28,176.52 58.59,176.04 59.8,175.34 60.87,174.45 87.03,148.28" fill="#9b2c24"  data-blod="1"/>
+  <path d="M80.67 130.61L48.85 162.43L48.85 162.43L47.42 164.29L46.52 166.46L46.21 168.79L46.52 171.12L47.42 173.29L48.85 175.15L50.71 176.58L52.88 177.48L55.21 177.79L57.54 177.48L59.71 176.58L61.57 175.15L93.39 143.33" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g data-rotorror="225">
+  <polygon points="87.03,91.72 60.87,65.55 59.8,64.66 58.59,63.96 57.28,63.48 55.91,63.24 54.51,63.24 53.14,63.48 51.83,63.96 50.62,64.66 49.55,65.55 48.66,66.62 47.96,67.83 47.48,69.14 47.24,70.51 47.24,71.91 47.48,73.28 47.96,74.59 48.66,75.8 49.55,76.87 75.72,103.03" fill="#9b2c24"  data-blod="1"/>
+  <path d="M93.39 96.67L61.57 64.85L61.57 64.85L59.71 63.42L57.54 62.52L55.21 62.21L52.88 62.52L50.71 63.42L48.85 64.85L47.42 66.71L46.52 68.88L46.21 71.21L46.52 73.54L47.42 75.71L48.85 77.57L80.67 109.39" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g data-rotorror="315">
+  <polygon points="132.28,103.03 158.45,76.87 159.34,75.8 160.04,74.59 160.52,73.28 160.76,71.91 160.76,70.51 160.52,69.14 160.04,67.83 159.34,66.62 158.45,65.55 157.38,64.66 156.17,63.96 154.86,63.48 153.49,63.24 152.09,63.24 150.72,63.48 149.41,63.96 148.2,64.66 147.13,65.55 120.97,91.72" fill="#9b2c24"  data-blod="1"/>
+  <path d="M127.33 109.39L159.15 77.57L159.15 77.57L160.58 75.71L161.48 73.54L161.79 71.21L161.48 68.88L160.58 66.71L159.15 64.85L157.29 63.42L155.12 62.52L152.79 62.21L150.46 62.52L148.29 63.42L146.43 64.85L114.61 96.67" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <circle cx="104" cy="120" r="12" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.4" data-del="nav"/>
+  <path d="M20.86 72L23.12 68.28L25.55 64.66L28.15 61.16L30.89 57.78L33.79 54.53L36.83 51.41L40.01 48.43L43.33 45.61L46.76 42.93L50.32 40.41L53.98 38.06L57.75 35.87L61.62 33.86L65.57 32.03L69.6 30.38L73.7 28.91L77.86 27.63L82.08 26.54L86.34 25.64L90.64 24.93L94.97 24.43L99.31 24.11L103.66 24L108.02 24.08L112.37 24.37L116.7 24.84L121 25.52L125.27 26.39" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-rotation="1"/>
+  <line x1="121" y1="25.52" x2="132.28" y2="28.77" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-rotation="1"/>
+  <polygon points="139.96,30.99 131.17,32.61 133.39,24.93" fill="#2d4a35" data-rotation="1"/>
+  <text x="104" y="228" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">centrifug</text>
+  <g data-prov="före">
+  <text x="262" y="38" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">före</text>
+  <polygon points="250,76 250,187 250.18,189.08 250.72,191.1 251.61,193 252.81,194.71 254.29,196.19 256,197.39 257.9,198.28 259.92,198.82 262,199 264.08,198.82 266.1,198.28 268,197.39 269.71,196.19 271.19,194.71 272.39,193 273.28,191.1 273.82,189.08 274,187 274,76" fill="#9b2c24"  data-blod="1"/>
+  <path d="M249 54V187A13 13 0 0 0 275 187V54" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M246 52H252M272 52H278" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-prov="efter">
+  <text x="318" y="38" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">efter</text>
+  <polygon points="306,76 306,138 330,138 330,76" fill="#ecd98c"  data-plasma="1"/>
+  <polygon points="306,138 306,187 306.18,189.08 306.72,191.1 307.61,193 308.81,194.71 310.29,196.19 312,197.39 313.9,198.28 315.92,198.82 318,199 320.08,198.82 322.1,198.28 324,197.39 325.71,196.19 327.19,194.71 328.39,193 329.28,191.1 329.82,189.08 330,187 330,138" fill="#9b2c24"  data-blodkroppar="1"/>
+  <line x1="306" y1="138" x2="330" y2="138" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <path d="M305 54V187A13 13 0 0 0 331 187V54" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M302 52H308M328 52H334" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <line x1="328" y1="107" x2="348" y2="107" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1" />
+  <text x="352" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="plasma">blodplasma</text>
+  <line x1="328" y1="169" x2="348" y2="169" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1" />
+  <text x="352" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="blodkroppar">röda</text>
+  <text x="352" y="183" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">blodkroppar</text>
+</svg>

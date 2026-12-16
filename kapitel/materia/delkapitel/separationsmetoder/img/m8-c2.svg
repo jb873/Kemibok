@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Fyra steg med en separertratt: en färglös opolär vätska över blått vatten, tratten skakas, den opolära vätskan har blivit blå och vattnet nästan färglöst, och vattnet tappas ut genom kranen.</title>
+  <g data-steg-del="1">
+  <text x="56" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> två lager</text>
+  <polygon points="34.53,84 32.4,85.56 29.48,88.21 26.91,91.41 24.85,95.34 23.49,100.17 23,106.08 30.43,124 81.57,124 89,106.08 88.51,100.17 87.15,95.34 85.09,91.41 82.52,88.21 79.6,85.56 77.47,84" fill="#f5f0e4"  data-lager="opolart" data-farg="ofargat"/>
+  <polygon points="30.43,124 52,176 60,176 81.57,124" fill="#3D6BA8"  data-lager="vatten" data-farg="blatt"/>
+  <path d="M47 58L47 68L46.51 71.61L45.15 74.57L43.09 77.04L40.52 79.21L37.6 81.23L34.5 83.29L31.4 85.56L28.48 88.21L25.91 91.41L23.85 95.34L22.49 100.17L22 106.08L51 176L61 176L90 106.08L89.51 100.17L88.15 95.34L86.09 91.41L83.52 88.21L80.6 85.56L77.5 83.29L74.4 81.23L71.48 79.21L68.91 77.04L66.85 74.57L65.49 71.61L65 68L65 58" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="separertratt" />
+  <path d="M52 178V208M60 178V208" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="46" y="48" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  <rect x="49" y="186" width="14" height="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kran"/>
+  <rect x="43" y="188.5" width="26" height="4" fill="#2d4a35" data-kran="stangd"/>
+  <path d="M32 214V240Q32 246 38 246H74Q80 246 80 240V214" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-bagare="1"/>
+  </g>
+  <g data-steg-del="2">
+  <text x="164" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> skaka</text>
+  <g transform="rotate(-38 164 116)" data-lutad="1">
+  <polygon points="148.37,80 146.6,81.23 143.5,83.29 140.4,85.56 137.48,88.21 134.91,91.41 132.85,95.34 131.49,100.17 131,106.08 160,176 168,176 197,106.08 196.51,100.17 195.15,95.34 193.09,91.41 190.52,88.21 187.6,85.56 184.5,83.29 181.4,81.23 179.63,80" fill="#f5f0e4"  data-blandat="1"/>
+  <circle cx="177.61" cy="104.75" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="168.82" cy="136.3" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="175.41" cy="115.7" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="144.8" cy="114.06" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="164.44" cy="160.73" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="165.86" cy="124.76" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="177.46" cy="135.73" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="160.5" cy="122.64" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="144.23" cy="127.42" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="155.44" cy="93.79" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="159.44" cy="163.44" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="161.37" cy="107.06" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="156" cy="126.04" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="176.95" cy="108.58" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="152.93" cy="97.9" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="152.91" cy="112.65" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="143.3" cy="94.28" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="180.77" cy="101.03" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="159.17" cy="132.85" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="160.51" cy="124.66" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="160.64" cy="163.14" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="149.29" cy="98.57" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="142.17" cy="112.1" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="156.82" cy="129.27" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="187.03" cy="116.45" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="153.41" cy="132.6" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="178.73" cy="87.69" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="167.36" cy="153.93" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="159.28" cy="161.79" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="157.71" cy="134.58" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="152.4" cy="114.82" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="181.4" cy="93.87" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="141.54" cy="99.07" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="181.79" cy="126.77" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="149.8" cy="139.07" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="164.43" cy="134.47" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="171.56" cy="89.32" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="164.44" cy="162.12" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="163.73" cy="111.32" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="177.38" cy="97.27" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="172.51" cy="110.87" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="153.04" cy="87.12" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="157.25" cy="109.04" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="178.43" cy="136.66" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="169.28" cy="88.17" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <circle cx="147.86" cy="108.02" r="2.2" fill="#3D6BA8" stroke="none" stroke-width="0" data-prick="1" data-bla-prick="1"/>
+  <path d="M155 58L155 68L154.51 71.61L153.15 74.57L151.09 77.04L148.52 79.21L145.6 81.23L142.5 83.29L139.4 85.56L136.48 88.21L133.91 91.41L131.85 95.34L130.49 100.17L130 106.08L159 176L169 176L198 106.08L197.51 100.17L196.15 95.34L194.09 91.41L191.52 88.21L188.6 85.56L185.5 83.29L182.4 81.23L179.48 79.21L176.91 77.04L174.85 74.57L173.49 71.61L173 68L173 58" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="separertratt" />
+  <path d="M160 178V208M168 178V208" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="154" y="48" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  <rect x="157" y="186" width="14" height="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kran"/>
+  <rect x="151" y="188.5" width="26" height="4" fill="#2d4a35" data-kran="stangd"/>
+  </g>
+  <line x1="118" y1="76" x2="106" y2="72" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-rorelse="1"/>
+  <line x1="114" y1="92" x2="100" y2="88" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-rorelse="1"/>
+  <line x1="206" y1="154" x2="218" y2="150" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-rorelse="1"/>
+  <line x1="210" y1="170" x2="224" y2="166" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-rorelse="1"/>
+  <path d="M140 214V240Q140 246 146 246H182Q188 246 188 240V214" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-bagare="1"/>
+  </g>
+  <g data-steg-del="3">
+  <text x="276" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> färgämnet</text>
+  <text x="282" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">har flyttat</text>
+  <polygon points="254.53,84 252.4,85.56 249.48,88.21 246.91,91.41 244.85,95.34 243.49,100.17 243,106.08 250.43,124 301.57,124 309,106.08 308.51,100.17 307.15,95.34 305.09,91.41 302.52,88.21 299.6,85.56 297.47,84" fill="#3D6BA8"  data-lager="opolart" data-farg="blatt"/>
+  <polygon points="250.43,124 272,176 280,176 301.57,124" fill="#a8c4d8"  data-lager="vatten" data-farg="ljust"/>
+  <path d="M267 58L267 68L266.51 71.61L265.15 74.57L263.09 77.04L260.52 79.21L257.6 81.23L254.5 83.29L251.4 85.56L248.48 88.21L245.91 91.41L243.85 95.34L242.49 100.17L242 106.08L271 176L281 176L310 106.08L309.51 100.17L308.15 95.34L306.09 91.41L303.52 88.21L300.6 85.56L297.5 83.29L294.4 81.23L291.48 79.21L288.91 77.04L286.85 74.57L285.49 71.61L285 68L285 58" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="separertratt" />
+  <path d="M272 178V208M280 178V208" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="266" y="48" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  <rect x="269" y="186" width="14" height="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kran"/>
+  <rect x="263" y="188.5" width="26" height="4" fill="#2d4a35" data-kran="stangd"/>
+  <path d="M252 214V240Q252 246 258 246H294Q300 246 300 240V214" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-bagare="1"/>
+  </g>
+  <g data-steg-del="4">
+  <text x="386" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> tappa ut det</text>
+  <text x="392" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">undre lagret</text>
+  <polygon points="371.22,150 382,176 390,176 400.78,150" fill="#3D6BA8"  data-lager="opolart" data-farg="blatt"/>
+  <path d="M377 58L377 68L376.51 71.61L375.15 74.57L373.09 77.04L370.52 79.21L367.6 81.23L364.5 83.29L361.4 85.56L358.48 88.21L355.91 91.41L353.85 95.34L352.49 100.17L352 106.08L381 176L391 176L420 106.08L419.51 100.17L418.15 95.34L416.09 91.41L413.52 88.21L410.6 85.56L407.5 83.29L404.4 81.23L401.48 79.21L398.91 77.04L396.85 74.57L395.49 71.61L395 68L395 58" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="separertratt" />
+  <path d="M382 178V208M390 178V208" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="376" y="48" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  <rect x="379" y="186" width="14" height="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kran"/>
+  <rect x="384" y="179" width="4" height="23" fill="#2d4a35" data-kran="oppen"/>
+  <path d="M363 226V240Q363 245 368 245H404Q409 245 409 240V226Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M362 214V240Q362 246 368 246H404Q410 246 410 240V214" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-bagare="1"/>
+  <path d="M386 209V226" fill="none" stroke="#2d4a35" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" data-tappas="1"/>
+  <path d="M386 209V226" fill="none" stroke="#a8c4d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="strale"/>
+  </g>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="440" height="246" role="img" aria-labelledby="t">
+  <title id="t">Till vänster flockning, där små lerkorn klumpar ihop sig till en flock. Till höger fällning, där lösta joner reagerar med ett tillsatt ämne och bildar små fasta korn av ett nytt ämne.</title>
+  <line x1="220" y1="8" x2="220" y2="238" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-kolumn="flockning">
+  <text x="110" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">flockning</text>
+  <rect x="20" y="34" width="180" height="70" fill="#a8c4d8" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="fore"/>
+  <rect x="20" y="138" width="180" height="70" fill="#a8c4d8" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="efter"/>
+  <circle cx="103.33" cy="72.66" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="57.77" cy="74.2" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="159.09" cy="69.09" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="189.56" cy="81.15" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="33.03" cy="63.31" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="188.33" cy="49.68" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="113.03" cy="50.3" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="145.97" cy="90.7" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="140.01" cy="45.31" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="87.1" cy="52.18" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="36.46" cy="90.44" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="127.5" cy="69.17" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="53.22" cy="48.51" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="85.27" cy="88.6" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="107.07" cy="90.24" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="165.7" cy="50.06" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="76.26" cy="68.9" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="166.75" cy="91.28" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="126.55" cy="90.2" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="58.21" cy="93.71" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="177.46" cy="65.39" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="34.63" cy="44.59" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="fore"/>
+  <circle cx="113.71" cy="173" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="105.26" cy="176.13" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="110.72" cy="167.05" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="115.98" cy="178.61" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="99.03" cy="171.61" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="120.38" cy="168.24" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="106.54" cy="182.31" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="103.36" cy="163.82" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="124.38" cy="176.77" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="95.05" cy="177.46" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="117.19" cy="161.9" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="115.35" cy="185.23" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="93.93" cy="166.32" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="128.83" cy="169.99" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="98.53" cy="184.79" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="107.3" cy="158.25" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="126.34" cy="182.87" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="88.06" cy="173.69" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="125.97" cy="161.5" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="108.99" cy="189.68" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="94.72" cy="159.89" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <circle cx="134.13" cy="175.29" r="3.4" fill="#8f6440" stroke="#2d4a35" stroke-width="0.6" data-lerkorn="flock"/>
+  <line x1="110" y1="108" x2="110" y2="126" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="110,134 106,126 114,126" fill="#2d4a35" data-pil="1"/>
+  <text x="110" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="1">inget nytt ämne bildas</text>
+  </g>
+  <g data-kolumn="fallning">
+  <text x="330" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">fällning</text>
+  <rect x="240" y="34" width="180" height="70" fill="#a8c4d8" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="fore"/>
+  <rect x="240" y="138" width="180" height="70" fill="#a8c4d8" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="efter"/>
+  <g data-jon="−" data-lost="1">
+  <circle cx="260" cy="50" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M256.32 50H263.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="292" cy="76" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M288.32 76H295.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="324" cy="52" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M320.32 52H327.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="356" cy="80" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M352.32 80H359.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="390" cy="56" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M386.32 56H393.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="276" cy="90" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M272.32 90H279.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-lost="1">
+  <circle cx="340" cy="92" r="8" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M336.32 92H343.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-tillsatt="1">
+  <circle cx="382" cy="84" r="6.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M379.01 84H384.99M382 81.01V86.99" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-tillsatt="1">
+  <circle cx="404" cy="74" r="6.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M401.01 74H406.99M404 71.01V76.99" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-tillsatt="1">
+  <circle cx="308" cy="68" r="6.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M305.01 68H310.99M308 65.01V70.99" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="300" y1="108" x2="300" y2="126" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1"/>
+  <polygon points="300,134 296,126 304,126" fill="#2d4a35" data-pil="1"/>
+  <text x="310" y="126" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="tillsatt">+ tillsatt ämne</text>
+  <polygon points="268,159 279,158 281,167 274,171 267,167" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.9" stroke-linejoin="round" data-fast="1"/>
+  <polygon points="315.3,176.67 325.33,181.3 322.56,190.1 314.5,190.06 310.44,183.1" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.9" stroke-linejoin="round" data-fast="1"/>
+  <polygon points="367.33,152.3 373.7,161.33 366.9,167.56 359.94,163.5 359.9,155.44" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.9" stroke-linejoin="round" data-fast="1"/>
+  <polygon points="389.5,183.62 400.38,185.5 399.99,194.71 392.19,196.76 386.46,191.09" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.9" stroke-linejoin="round" data-fast="1"/>
+  <polygon points="269.29,188.22 277.78,195.29 272.83,203.07 265.05,200.95 262.93,193.17" fill="#d6d2c8" stroke="#2d4a35" stroke-width="0.9" stroke-linejoin="round" data-fast="1"/>
+  <text x="330" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="1">kemisk reaktion, nytt ämne</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 222" width="440" height="222" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: en svart tuschprick på en pappersremsa i vatten, vattnet sugs upp förbi pricken, och färdiga fläckar i gult, rött och blått på olika höjd.</title>
+  <g data-steg-del="1">
+  <text x="74" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> prick ovanför</text>
+  <text x="80" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vattenytan</text>
+  <path d="M33 190V208Q33 213 38 213H110Q115 213 115 208V190Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M32 62V208Q32 214 38 214H110Q116 214 116 208V62" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="61" y="56" width="26" height="148" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="remsa"/>
+  <rect x="61.6" y="190" width="24.8" height="13.4" fill="#a8c4d8" data-vat="190"/>
+  <line x1="63" y1="172" x2="85" y2="172" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-startlinje="1"/>
+  <circle cx="74" cy="172" r="4.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.6" data-prick="svart"/>
+  <line x1="24" y1="56" x2="124" y2="56" stroke="#b08a5c" stroke-width="5" stroke-linecap="round" data-del="pinne"/>
+  </g>
+  <g data-steg-del="2">
+  <text x="220" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> vattnet</text>
+  <text x="226" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">sugs upp</text>
+  <path d="M179 190V208Q179 213 184 213H256Q261 213 261 208V190Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M178 62V208Q178 214 184 214H256Q262 214 262 208V62" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="207" y="56" width="26" height="148" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="remsa"/>
+  <rect x="207.6" y="128" width="24.8" height="75.4" fill="#a8c4d8" data-vat="128"/>
+  <line x1="209" y1="172" x2="231" y2="172" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-startlinje="1"/>
+  <ellipse cx="220" cy="150" rx="5" ry="3.6" fill="#e8c547" stroke="#2d4a35" stroke-width="0.5" data-flack="0" data-hojd="150"/>
+  <ellipse cx="220" cy="157" rx="5" ry="3.6" fill="#C0392B" stroke="#2d4a35" stroke-width="0.5" data-flack="1" data-hojd="157"/>
+  <ellipse cx="220" cy="164" rx="5" ry="3.6" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.5" data-flack="2" data-hojd="164"/>
+  <line x1="170" y1="56" x2="270" y2="56" stroke="#b08a5c" stroke-width="5" stroke-linecap="round" data-del="pinne"/>
+  </g>
+  <g data-steg-del="3">
+  <text x="366" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> kromatogram</text>
+  <path d="M325 190V208Q325 213 330 213H402Q407 213 407 208V190Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M324 62V208Q324 214 330 214H402Q408 214 408 208V62" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="353" y="56" width="26" height="148" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="remsa"/>
+  <rect x="353.6" y="74" width="24.8" height="129.4" fill="#a8c4d8" data-vat="74"/>
+  <line x1="355" y1="172" x2="377" y2="172" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-startlinje="1"/>
+  <ellipse cx="366" cy="92" rx="7" ry="5" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="0" data-hojd="92"/>
+  <ellipse cx="366" cy="116" rx="7" ry="5" fill="#C0392B" stroke="#2d4a35" stroke-width="0.6" data-flack="1" data-hojd="116"/>
+  <ellipse cx="366" cy="142" rx="7" ry="5" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="2" data-hojd="142"/>
+  <line x1="316" y1="56" x2="416" y2="56" stroke="#b08a5c" stroke-width="5" stroke-linecap="round" data-del="pinne"/>
+  </g>
+</svg>

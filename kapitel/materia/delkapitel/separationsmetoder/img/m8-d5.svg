@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: en magnet drar ut järnfilspånen, en filtrering fångar sanden, och indunstning av filtratet ger saltet.</title>
+  <g data-steg-del="1">
+  <path d="M33 132V206Q33 211 38 211H110Q115 211 115 206V132Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M32 112V206Q32 212 38 212H110Q116 212 116 206V112" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <polygon points="115,197 115,211 33,211 33,197" fill="#d9bf8c"  data-sand="1"/>
+  <line x1="33" y1="197" x2="115" y2="197" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <g data-magnet="1" data-del="magnet">
+  <rect x="61" y="34" width="26" height="28" fill="#C0392B" stroke="#2d4a35" stroke-width="1.3"/>
+  <rect x="61" y="62" width="26" height="28" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3"/>
+  <text x="74" y="53"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff">N</text>
+  <text x="74" y="81"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff">S</text>
+  </g>
+  <line x1="58.26" y1="92.32" x2="59.92" y2="98.09" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="65.75" y1="91.23" x2="64.11" y2="97" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="69.37" y1="92.36" x2="68.68" y2="98.32" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="72.78" y1="92.02" x2="74.19" y2="97.85" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="75.93" y1="95.72" x2="81.59" y2="97.72" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="80.87" y1="93.92" x2="85.38" y2="97.88" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="90.06" y1="94.31" x2="85.96" y2="98.7" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="59.67" y1="98.73" x2="60.59" y2="104.66" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="62.45" y1="101.78" x2="68.4" y2="102.57" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="68.62" y1="98.38" x2="69.21" y2="104.35" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="71.18" y1="100.4" x2="77.16" y2="100.86" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="80.16" y1="97.26" x2="77.77" y2="102.77" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="79.71" y1="99.45" x2="85.55" y2="100.82" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  <line x1="87.27" y1="98.17" x2="89.83" y2="103.6" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" data-filspan="1"/>
+  </g>
+  <g data-steg-del="2">
+  <path d="M184 184V206Q184 211 189 211H251Q256 211 256 206V184Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M183 150V206Q183 212 189 212H251Q257 212 257 206V150" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M175 66L216 136V176M265 66L224 136V176" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="tratt" />
+  <polygon points="180,63 260,63 220,130" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="filterpapper"/>
+  <polygon points="234.33,106 220,130 205.67,106" fill="#d9bf8c"  data-sand="1"/>
+  <path d="M220 183Q224 189 220 191Q216 189 220 183Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-droppe="1" />
+  </g>
+  <g data-steg-del="3">
+  <rect x="341" y="154" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="351" y="151" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="361" y="149" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="371" y="150" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="381" y="153" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="346" y="146" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="357" y="144" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="367" y="143" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="376" y="146" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <path d="M316 132L316.95 135.89L318.73 139.45L321.28 142.66L324.52 145.54L328.37 148.08L332.75 150.28L337.59 152.14L342.81 153.67L348.34 154.85L354.1 155.7L360.01 156.21L366 156.38L371.99 156.21L377.9 155.7L383.66 154.85L389.19 153.67L394.41 152.14L399.25 150.28L403.63 148.08L407.48 145.54L410.72 142.66L413.27 139.45L415.05 135.89L416 132" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="312" y1="132" x2="318" y2="132" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="414" y1="132" x2="420" y2="132" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <g data-utrustning="trefot">
+  <line x1="313" y1="164" x2="419" y2="164" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="319" y1="164" x2="309" y2="212" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="413" y1="164" x2="423" y2="212" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <g data-utrustning="brannare">
+  <path d="M366 206C355.08 206 355.6 191.7 366 180C376.4 191.7 376.92 206 366 206Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="357" y="206" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  </g>
+  <text x="74" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> magnet</text>
+  <text x="74" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="järn">järn</text>
+  <text x="220" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> filtrering</text>
+  <text x="220" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="sand">sand</text>
+  <text x="366" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> indunstning</text>
+  <text x="366" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="salt">salt</text>
+</svg>

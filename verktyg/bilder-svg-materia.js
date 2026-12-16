@@ -4597,7 +4597,8 @@ const C1_8 = { X: [74, 220, 366], top: 62, bot: 214, w: 84, ny: 190, rt: 56, rb:
     ut += rekt(cx - rw / 2 + 0.6, f, rw - 1.2, rb - f - 0.6, VATSKA, `data-vat="${f}"`);
     ut += linje(cx - rw / 2 + 2, start, cx + rw / 2 - 2, start, GRA, 1, 'data-startlinje="1"');
     if (i === 0) ut += cirkel(cx, start, 4.5, KOL, INK, 0.6, 'data-prick="svart"');
-    if (i === 1) flack.forEach(([farg], k) => { ut += `  <ellipse cx="${cx}" cy="${start - 6 - k * 6}" rx="${5 - k * 0.3}" ry="3.6" fill="${farg}" stroke="${INK}" stroke-width="0.5" data-flack="${k}"/>\n`; });
+    // steg 2: samma ordning som i kromatogrammet (gul överst, sedan röd, sedan blå), tätare och närmare startlinjen
+    if (i === 1) flack.forEach(([farg], k) => { const y = start - 8 - (2 - k) * 7; ut += `  <ellipse cx="${cx}" cy="${y}" rx="5" ry="3.6" fill="${farg}" stroke="${INK}" stroke-width="0.5" data-flack="${k}" data-hojd="${y}"/>\n`; });
     if (i === 2) flack.forEach(([farg, y], k) => { ut += `  <ellipse cx="${cx}" cy="${y}" rx="7" ry="5" fill="${farg}" stroke="${INK}" stroke-width="0.6" data-flack="${k}" data-hojd="${y}"/>\n`; });
     ut += linje(cx - w / 2 - 8, rt, cx + w / 2 + 8, rt, VED, 5, 'data-del="pinne"') + '  </g>\n';
   });
@@ -4805,9 +4806,12 @@ const D5_8 = { X: [74, 220, 366] };
       'kolv, termometer, kylare med kylvatten in nedtill och ut upptill (blå pilar), bägare under'); }
   { const s = las11('b3'), o = [...s.matchAll(/data-rubrik="([^"]+)"/g)].map(m => m[1]).join(', '); kolla('m8-B3 kolumnerna', o === 'indunstning, destillation' && ['det lösta ämnet tas', 'vätskan tas tillvara', 'exempel: havssalt'].every(t => s.includes(`>${t}<`)), o); }
   { const s = las11('c1'), del = n => (s.split(`data-steg-del="${n}"`)[1] || '').split('data-steg-del=')[0];
-    const h = [...del(3).matchAll(/data-hojd="(\d+)"/g)].map(m => +m[1]);
-    kolla('m8-C1 kromatogrammet', /data-prick="svart"/.test(del(1)) && !/data-prick="svart"/.test(del(3)) && h.length === 3 && new Set(h).size === 3 && Math.max(...h) < C1_8.start && Math.min(...h) > C1_8.front[2] && C1_8.start < C1_8.ny,
-      'pricken ovanför vattenytan i steg 1; i steg 3 gul, röd och blå på olika höjd mellan startlinjen och vätskefronten, pricken borta'); }
+    const hojd = n => [...del(n).matchAll(/data-flack="(\d)" data-hojd="(\d+)"/g)].map(m => [+m[1], +m[2]]), h = hojd(3).map(x => x[1]), h2 = hojd(2);
+    const ordning = n => hojd(n).sort((a, b) => a[1] - b[1]).map(x => C1_8.flack[x[0]][0] === GUL ? 'gul' : C1_8.flack[x[0]][0] === SYRE ? 'röd' : 'blå').join(' ');
+    const spann = v => Math.max(...v) - Math.min(...v);
+    kolla('m8-C1 kromatogrammet', /data-prick="svart"/.test(del(1)) && !/data-prick="svart"/.test(del(3)) && h.length === 3 && new Set(h).size === 3 && Math.max(...h) < C1_8.start && Math.min(...h) > C1_8.front[2] && C1_8.start < C1_8.ny
+      && h2.length === 3 && ordning(2) === 'gul röd blå' && ordning(3) === 'gul röd blå' && spann(h2.map(x => x[1])) < spann(h) && Math.min(...h2.map(x => x[1])) > C1_8.front[1] && Math.min(...h2.map(x => x[1])) > Math.min(...h),
+      `pricken ovanför vattenytan i steg 1; uppifrån ${ordning(2)} i steg 2 (tätt, nära startlinjen) och ${ordning(3)} i steg 3, mellan startlinjen och vätskefronten, pricken borta`); }
   { const s = las11('c2'), del = n => (s.split(`data-steg-del="${n}"`)[1] || '').split('data-steg-del=')[0];
     kolla('m8-C2 extraktionen', /data-lager="opolart" data-farg="ofargat"/.test(del(1)) && /data-lager="vatten" data-farg="blatt"/.test(del(1)) && /data-lutad/.test(del(2)) && /data-rorelse/.test(del(2)) && /data-lager="opolart" data-farg="blatt"/.test(del(3)) && /data-lager="vatten" data-farg="ljust"/.test(del(3)) && /data-kran="oppen"/.test(del(4)) && /data-tappas/.test(del(4)) && !/data-lager="vatten"/.test(del(4)),
       '1 färglöst över blått; 2 lutad och skakad; 3 det övre blått, det undre ljust; 4 kranen öppen, vattnet ut, det blå kvar'); }

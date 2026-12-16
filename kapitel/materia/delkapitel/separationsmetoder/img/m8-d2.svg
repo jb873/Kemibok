@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 206" width="440" height="206" role="img" aria-labelledby="t">
+  <title id="t">Ett vattenverk i fem steg från sjö till kran: galler, flockningsmedel, sedimentationsbassäng, sandfilter och desinfektion.</title>
+  <path d="M4 112Q24 104 44 112V142Q24 152 4 142Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.4" data-del="sjo"/>
+  <text x="24" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">sjö</text>
+  <g data-steg-del="1">
+  <rect x="57" y="100" width="50" height="47" fill="#a8c4d8" data-del="vatten"/>
+  <circle cx="79.59" cy="119.4" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="91.99" cy="111.73" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="88.63" cy="119.14" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="76.07" cy="106.16" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="87.96" cy="136.67" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="100.48" cy="133.84" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="92.68" cy="119.14" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="66.9" cy="139.42" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="94.04" cy="136.58" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="88.88" cy="131.71" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="77" cy="125.27" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="77" cy="139.23" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="100.5" cy="139.96" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="84" cy="135.51" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <line x1="71.6" y1="96" x2="71.6" y2="146" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-galler="1"/>
+  <line x1="79.4" y1="96" x2="79.4" y2="146" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-galler="1"/>
+  <line x1="87.2" y1="96" x2="87.2" y2="146" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-galler="1"/>
+  <line x1="95" y1="96" x2="95" y2="146" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-galler="1"/>
+  <rect x="61.32" y="106.8" width="7" height="4" fill="#b08a5c" stroke="#2d4a35" stroke-width="0.6" data-skrap="1"/>
+  <rect x="63.4" y="124.72" width="7" height="4" fill="#b08a5c" stroke="#2d4a35" stroke-width="0.6" data-skrap="1"/>
+  <rect x="59.24" y="134.8" width="7" height="4" fill="#b08a5c" stroke="#2d4a35" stroke-width="0.6" data-skrap="1"/>
+  <rect x="56" y="92" width="52" height="56" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.8" data-bassang="1"/>
+  <text x="82" y="170" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> galler</text>
+  <text x="88" y="187" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(filtrering)</text>
+  </g>
+  <line x1="110" y1="122" x2="114" y2="122" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-vattnets-vag="1"/>
+  <polygon points="122,122 114,126 114,118" fill="#2d4a35" data-vattnets-vag="1"/>
+  <g data-steg-del="2">
+  <rect x="125" y="100" width="50" height="47" fill="#a8c4d8" data-del="vatten"/>
+  <circle cx="159.84" cy="127.05" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="132.49" cy="114.93" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="133.59" cy="108.91" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="147.44" cy="136.64" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="145.88" cy="120.33" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="148.02" cy="110.13" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="134.04" cy="131.33" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="161.14" cy="140.89" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="151.9" cy="112.4" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="132.3" cy="122.6" r="1.6" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-lera="1"/>
+  <circle cx="139.6" cy="117.2" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="137.23" cy="119.37" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="140" cy="112.67" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="142.99" cy="121.62" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="133.27" cy="116.08" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="145.67" cy="113.34" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="137.55" cy="124.8" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="160.4" cy="131.2" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="158.03" cy="133.37" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="160.8" cy="126.67" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="163.79" cy="135.62" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="154.07" cy="130.08" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="166.47" cy="127.34" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <circle cx="158.35" cy="138.8" r="2" fill="#8f6440" stroke="#2d4a35" stroke-width="0.4" data-flock="1"/>
+  <line x1="150" y1="83" x2="150" y2="92.6" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-tillsats="1"/>
+  <polygon points="150,99 146.8,92.6 153.2,92.6" fill="#2d4a35" data-tillsats="1"/>
+  <rect x="124" y="92" width="52" height="56" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.8" data-bassang="2"/>
+  <text x="150" y="61" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> flockningsmedel</text>
+  <text x="156" y="78" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(flockning)</text>
+  </g>
+  <line x1="178" y1="122" x2="182" y2="122" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-vattnets-vag="1"/>
+  <polygon points="190,122 182,126 182,118" fill="#2d4a35" data-vattnets-vag="1"/>
+  <g data-steg-del="3">
+  <rect x="193" y="100" width="50" height="47" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="193" y="139" width="50" height="8" fill="#8f6440" data-sediment="1"/>
+  <rect x="192" y="92" width="52" height="56" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.8" data-bassang="3"/>
+  <text x="218" y="170" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> bassäng</text>
+  <text x="224" y="187" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(sedimentation)</text>
+  </g>
+  <line x1="246" y1="122" x2="250" y2="122" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-vattnets-vag="1"/>
+  <polygon points="258,122 250,126 250,118" fill="#2d4a35" data-vattnets-vag="1"/>
+  <g data-steg-del="4">
+  <rect x="261" y="100" width="50" height="47" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="261" y="122" width="50" height="25" fill="#d9bf8c" data-sand="1"/>
+  <line x1="261" y1="122" x2="311" y2="122" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <rect x="260" y="92" width="52" height="56" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.8" data-bassang="4"/>
+  <text x="286" y="61" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> sandfilter</text>
+  <text x="292" y="78" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(filtrering)</text>
+  </g>
+  <line x1="314" y1="122" x2="318" y2="122" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-vattnets-vag="1"/>
+  <polygon points="326,122 318,126 318,118" fill="#2d4a35" data-vattnets-vag="1"/>
+  <g data-steg-del="5">
+  <rect x="329" y="100" width="50" height="47" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="328" y="92" width="52" height="56" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.8" data-bassang="5"/>
+  <text x="354" y="170" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="5" ><tspan font-weight="bold" fill="#5a9668">5</tspan> desinfektion</text>
+  </g>
+  <line x1="44" y1="122" x2="46" y2="122" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-vattnets-vag="1"/>
+  <polygon points="54,122 46,126 46,118" fill="#2d4a35" data-vattnets-vag="1"/>
+  <path d="M384 122H430V136" fill="none" stroke="#2d4a35" stroke-width="6" stroke-linejoin="round" data-del="kran"/>
+  <path d="M384 122H430V136" fill="none" stroke="#8A8A8A" stroke-width="3" stroke-linejoin="round" data-del="glasror"/>
+  <path d="M430 145Q434 151 430 153Q426 151 430 145Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-droppe="1" />
+  <text x="414" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">kran</text>
+</svg>

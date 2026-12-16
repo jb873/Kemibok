@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 192" width="440" height="192" role="img" aria-labelledby="t">
+  <title id="t">Fem egenskaper och de separationsmetoder som bygger på dem: kornstorlek och filtrering, densitet och sedimentation, dekantering och centrifugering, löslighet och extraktion och kromatografi, kokpunkt och indunstning och destillation, magnetism och magnet.</title>
+  <circle cx="12" cy="19" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="24" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-egenskap="kornstorlek">kornstorlek</text>
+  <text x="150" y="24" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="kornstorlek">filtrering</text>
+  <circle cx="12" cy="50" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="55" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-egenskap="densitet">densitet</text>
+  <text x="150" y="55" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="densitet">sedimentation, dekantering,</text>
+  <text x="150" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="densitet">centrifugering</text>
+  <circle cx="12" cy="100" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="105" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-egenskap="löslighet">löslighet</text>
+  <text x="150" y="105" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="löslighet">extraktion, kromatografi</text>
+  <circle cx="12" cy="131" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="136" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-egenskap="kokpunkt">kokpunkt</text>
+  <text x="150" y="136" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="kokpunkt">indunstning, destillation</text>
+  <circle cx="12" cy="162" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="5"/>
+  <text x="24" y="167" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start" data-egenskap="magnetism">magnetism</text>
+  <text x="150" y="167" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-metod="magnetism">magnet</text>
+</svg>

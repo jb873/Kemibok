@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: en skål med saltlösning över en låga, vattnet förångas, och vita saltkristaller ligger kvar i den torra skålen.</title>
+  <g data-steg-del="1">
+  <text x="74" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> saltlösning</text>
+  <text x="80" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">värms</text>
+  <polygon points="27.17,118 29.28,120.66 32.52,123.54 36.37,126.08 40.75,128.28 45.59,130.14 50.81,131.67 56.34,132.85 62.1,133.7 68.01,134.21 74,134.38 79.99,134.21 85.9,133.7 91.66,132.85 97.19,131.67 102.41,130.14 107.25,128.28 111.63,126.08 115.48,123.54 118.72,120.66 120.83,118" fill="#a8c4d8"  data-losning="118"/>
+  <path d="M24 110L24.95 113.89L26.73 117.45L29.28 120.66L32.52 123.54L36.37 126.08L40.75 128.28L45.59 130.14L50.81 131.67L56.34 132.85L62.1 133.7L68.01 134.21L74 134.38L79.99 134.21L85.9 133.7L91.66 132.85L97.19 131.67L102.41 130.14L107.25 128.28L111.63 126.08L115.48 123.54L118.72 120.66L121.27 117.45L123.05 113.89L124 110" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="20" y1="110" x2="26" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="122" y1="110" x2="128" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <g data-utrustning="trefot">
+  <line x1="21" y1="142" x2="127" y2="142" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="27" y1="142" x2="17" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="121" y1="142" x2="131" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <g data-utrustning="brannare">
+  <path d="M74 200C62.24 200 62.8 184.6 74 172C85.2 184.6 85.76 200 74 200Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="65" y="200" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  </g>
+  <g data-steg-del="2">
+  <text x="220" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> vattnet</text>
+  <text x="226" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">förångas</text>
+  <polygon points="186.19,128 186.75,128.28 191.59,130.14 196.81,131.67 202.34,132.85 208.1,133.7 214.01,134.21 220,134.38 225.99,134.21 231.9,133.7 237.66,132.85 243.19,131.67 248.41,130.14 253.25,128.28 253.81,128" fill="#a8c4d8"  data-losning="128"/>
+  <path d="M196 120L197.15 118.17L198.12 116.33L198.77 114.5L199 112.67L198.77 110.83L198.12 109L197.15 107.17L196 105.33L194.85 103.5L193.88 101.67L193.23 99.83L193 98L193.23 96.17L193.88 94.33L194.85 92.5L196 90.67L197.15 88.83L198.12 87L198.77 85.17L199 83.33L198.77 81.5L198.12 79.67L197.15 77.83L196 76" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1" />
+  <path d="M220 120L221.15 118.17L222.12 116.33L222.77 114.5L223 112.67L222.77 110.83L222.12 109L221.15 107.17L220 105.33L218.85 103.5L217.88 101.67L217.23 99.83L217 98L217.23 96.17L217.88 94.33L218.85 92.5L220 90.67L221.15 88.83L222.12 87L222.77 85.17L223 83.33L222.77 81.5L222.12 79.67L221.15 77.83L220 76" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1" />
+  <path d="M244 120L245.15 118.17L246.12 116.33L246.77 114.5L247 112.67L246.77 110.83L246.12 109L245.15 107.17L244 105.33L242.85 103.5L241.88 101.67L241.23 99.83L241 98L241.23 96.17L241.88 94.33L242.85 92.5L244 90.67L245.15 88.83L246.12 87L246.77 85.17L247 83.33L246.77 81.5L246.12 79.67L245.15 77.83L244 76" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1" />
+  <path d="M170 110L170.95 113.89L172.73 117.45L175.28 120.66L178.52 123.54L182.37 126.08L186.75 128.28L191.59 130.14L196.81 131.67L202.34 132.85L208.1 133.7L214.01 134.21L220 134.38L225.99 134.21L231.9 133.7L237.66 132.85L243.19 131.67L248.41 130.14L253.25 128.28L257.63 126.08L261.48 123.54L264.72 120.66L267.27 117.45L269.05 113.89L270 110" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="166" y1="110" x2="172" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="268" y1="110" x2="274" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <g data-utrustning="trefot">
+  <line x1="167" y1="142" x2="273" y2="142" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="173" y1="142" x2="163" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="267" y1="142" x2="277" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <g data-utrustning="brannare">
+  <path d="M220 200C208.24 200 208.8 184.6 220 172C231.2 184.6 231.76 200 220 200Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="211" y="200" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  </g>
+  <g data-steg-del="3">
+  <text x="366" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> saltet blir</text>
+  <text x="372" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">kvar</text>
+  <rect x="341" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="351" y="129" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="361" y="127" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="371" y="128" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="381" y="131" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="346" y="124" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="357" y="122" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="367" y="121" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="376" y="124" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <rect x="362" y="115" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-kristall="1" />
+  <path d="M316 110L316.95 113.89L318.73 117.45L321.28 120.66L324.52 123.54L328.37 126.08L332.75 128.28L337.59 130.14L342.81 131.67L348.34 132.85L354.1 133.7L360.01 134.21L366 134.38L371.99 134.21L377.9 133.7L383.66 132.85L389.19 131.67L394.41 130.14L399.25 128.28L403.63 126.08L407.48 123.54L410.72 120.66L413.27 117.45L415.05 113.89L416 110" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="312" y1="110" x2="318" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="414" y1="110" x2="420" y2="110" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <g data-utrustning="trefot">
+  <line x1="313" y1="142" x2="419" y2="142" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="319" y1="142" x2="309" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="413" y1="142" x2="423" y2="206" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <g data-utrustning="brannare">
+  <path d="M366 200C354.24 200 354.8 184.6 366 172C377.2 184.6 377.76 200 366 200Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="357" y="200" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  </g>
+</svg>
