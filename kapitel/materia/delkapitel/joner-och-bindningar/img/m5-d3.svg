@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 244" width="440" height="244" role="img" aria-labelledby="t">
+  <title id="t">Fyra steg: lager av positiva metalljoner med fria elektroner emellan, ett lager glider åt sidan, elektronerna fördelar sig mellan jonerna igen, och metallen håller ihop.</title>
+  <line x1="220" y1="6" x2="220" y2="238" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <line x1="6" y1="122" x2="434" y2="122" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-steg-ruta="1">
+  <text x="8" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> lager av metalljoner</text>
+  <text x="22" y="34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">med fria elektroner</text>
+  <circle cx="65.94" cy="69.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="124.51" cy="68.8" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="153.91" cy="67.96" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="96.09" cy="95.29" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="149.96" cy="98.82" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0">
+  <circle cx="54" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M49.4 55H58.6M54 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="82" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 55H86.6M82 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="110" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 55H114.6M110 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="138" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 55H142.6M138 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="166" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 55H170.6M166 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="54" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M49.4 83H58.6M54 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="82" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 83H86.6M82 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="110" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 83H114.6M110 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="138" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 83H142.6M138 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="166" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 83H170.6M166 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="54" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M49.4 111H58.6M54 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="82" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 111H86.6M82 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="110" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 111H114.6M110 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="138" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 111H142.6M138 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="166" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 111H170.6M166 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g data-steg-ruta="2">
+  <text x="228" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> ett slag får ett lager</text>
+  <text x="242" y="34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">att glida</text>
+  <circle cx="296.16" cy="67.36" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="351.34" cy="68.78" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="380.52" cy="70.1" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="315.15" cy="97" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="369.75" cy="98.44" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0">
+  <circle cx="288" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M283.4 55H292.6M288 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="316" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M311.4 55H320.6M316 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="344" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M339.4 55H348.6M344 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="372" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M367.4 55H376.6M372 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="400" cy="55" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M395.4 55H404.6M400 50.4V59.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="274" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M269.4 83H278.6M274 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="302" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M297.4 83H306.6M302 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="330" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 83H334.6M330 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="358" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M353.4 83H362.6M358 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="386" cy="83" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M381.4 83H390.6M386 78.4V87.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="274" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M269.4 111H278.6M274 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="302" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M297.4 111H306.6M302 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="330" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 111H334.6M330 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="358" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M353.4 111H362.6M358 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="386" cy="111" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M381.4 111H390.6M386 106.4V115.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <polygon points="228,58.5 244.5,58.5 244.5,64.5 258,55 244.5,45.5 244.5,51.5 228,51.5" fill="#2d4a35" data-bredd="7" data-slag="1"/>
+  </g>
+  <g data-steg-ruta="3">
+  <text x="8" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> elektronerna flyttar med</text>
+  <circle cx="80.94" cy="191.93" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="84.94" y1="191.93" x2="89.54" y2="191.93" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-foljer="1"/>
+  <polygon points="93.94,191.93 89.54,194.13 89.54,189.73" fill="#2d4a35" data-foljer="1"/>
+  <circle cx="139.11" cy="192.02" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="143.11" y1="192.02" x2="147.71" y2="192.02" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-foljer="1"/>
+  <polygon points="152.11,192.02 147.71,194.22 147.71,189.82" fill="#2d4a35" data-foljer="1"/>
+  <circle cx="166.9" cy="190.23" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="170.9" y1="190.23" x2="175.5" y2="190.23" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-foljer="1"/>
+  <polygon points="179.9,190.23 175.5,192.43 175.5,188.03" fill="#2d4a35" data-foljer="1"/>
+  <circle cx="94.86" cy="221" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="149.29" cy="218.77" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0">
+  <circle cx="82" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 177H86.6M82 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="110" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 177H114.6M110 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="138" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 177H142.6M138 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="166" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 177H170.6M166 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="194" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M189.4 177H198.6M194 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="54" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M49.4 205H58.6M54 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="82" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 205H86.6M82 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="110" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 205H114.6M110 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="138" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 205H142.6M138 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="166" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 205H170.6M166 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="54" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M49.4 233H58.6M54 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="82" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M77.4 233H86.6M82 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="110" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 233H114.6M110 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="138" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M133.4 233H142.6M138 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="166" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.4 233H170.6M166 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g data-steg-ruta="4">
+  <text x="228" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> metallen håller ihop</text>
+  <circle cx="303.74" cy="192.99" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="355.44" cy="191.19" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="386.22" cy="189.71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="313.64" cy="220.98" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="369.14" cy="220.84" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0">
+  <circle cx="302" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M297.4 177H306.6M302 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="330" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 177H334.6M330 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="358" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M353.4 177H362.6M358 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="386" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M381.4 177H390.6M386 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0">
+  <circle cx="414" cy="177" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M409.4 177H418.6M414 172.4V181.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="274" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M269.4 205H278.6M274 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="302" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M297.4 205H306.6M302 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="330" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 205H334.6M330 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="358" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M353.4 205H362.6M358 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1">
+  <circle cx="386" cy="205" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M381.4 205H390.6M386 200.4V209.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="274" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M269.4 233H278.6M274 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="302" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M297.4 233H306.6M302 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="330" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 233H334.6M330 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="358" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M353.4 233H362.6M358 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2">
+  <circle cx="386" cy="233" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M381.4 233H390.6M386 228.4V237.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

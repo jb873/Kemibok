@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">Jämförelse av jonbindning i natriumklorid, kovalent bindning i vatten och metallbindning i koppar, med vilka atomslag som ingår och ämnenas egenskaper.</title>
+  <line x1="146.5" y1="8" x2="146.5" y2="208" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <line x1="293.5" y1="8" x2="293.5" y2="208" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <text x="73" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bindning="1">jonbindning</text>
+  <text x="73" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >metall + icke-metall</text>
+  <text x="13" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• hög smältpunkt</text>
+  <text x="13" y="171" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• spröd</text>
+  <text x="13" y="188" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• leder ström som</text>
+  <text x="13" y="205" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">  smält eller löst</text>
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bindning="1">kovalent bindning</text>
+  <text x="220" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >icke-metall +</text>
+  <text x="220" y="52" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >icke-metall</text>
+  <text x="160" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• ofta gas eller</text>
+  <text x="160" y="171" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">  vätska</text>
+  <text x="160" y="188" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• leder inte ström</text>
+  <text x="367" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bindning="1">metallbindning</text>
+  <text x="367" y="36" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >metall + metall</text>
+  <text x="307" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• leder ström</text>
+  <text x="307" y="171" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• glänser</text>
+  <text x="307" y="188" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-egenskap="1">• går att böja</text>
+  <g data-jon="+">
+  <circle cx="49" cy="68" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M45.55 68H52.45M49 64.55V71.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−">
+  <circle cx="73" cy="68" r="10.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M68.17 68H77.83" stroke="#2d4a35" stroke-width="1.79" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+">
+  <circle cx="97" cy="68" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M93.55 68H100.45M97 64.55V71.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−">
+  <circle cx="49" cy="92" r="10.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M44.17 92H53.83" stroke="#2d4a35" stroke-width="1.79" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+">
+  <circle cx="73" cy="92" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M69.55 92H76.45M73 88.55V95.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−">
+  <circle cx="97" cy="92" r="10.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M92.17 92H101.83" stroke="#2d4a35" stroke-width="1.79" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+">
+  <circle cx="49" cy="116" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M45.55 116H52.45M49 112.55V119.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−">
+  <circle cx="73" cy="116" r="10.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M68.17 116H77.83" stroke="#2d4a35" stroke-width="1.79" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+">
+  <circle cx="97" cy="116" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M93.55 116H100.45M97 112.55V119.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-vatten="1" data-v="90" >
+  <circle cx="228.3" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="211.7" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="220" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <text x="220" y="126" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-strukturformel="H–O–H">H–O–H</text>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="342" cy="67" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M337.63 67H346.37M342 62.63V71.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="367" cy="67" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M362.63 67H371.37M367 62.63V71.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="392" cy="67" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M387.63 67H396.37M392 62.63V71.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="342" cy="92" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M337.63 92H346.37M342 87.63V96.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="367" cy="92" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M362.63 92H371.37M367 87.63V96.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="392" cy="92" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M387.63 92H396.37M392 87.63V96.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="342" cy="117" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M337.63 117H346.37M342 112.63V121.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="367" cy="117" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M362.63 117H371.37M367 112.63V121.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="392" cy="117" r="9.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M387.63 117H396.37M392 112.63V121.37" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <circle cx="352.5" cy="80.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="381.5" cy="105.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="377.5" cy="80.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="356.5" cy="105.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="365" cy="79.5" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+</svg>

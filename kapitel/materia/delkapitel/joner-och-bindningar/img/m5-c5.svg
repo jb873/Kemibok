@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 164" width="440" height="164" role="img" aria-labelledby="t">
+  <title id="t">Prickformeln för vatten med två bindande och två fria elektronpar runt syreatomen, och den vinklade molekylen med en vinkel på ungefär 105 grader.</title>
+  <line x1="212" y1="8" x2="212" y2="156" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <text x="40" y="95" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold">H</text>
+  <text x="106" y="95" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold">O</text>
+  <text x="172" y="95" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold">H</text>
+  <g data-par="bindande">
+  <circle cx="73" cy="81" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="73" cy="91" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="139" cy="81" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="139" cy="91" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  </g>
+  <g data-par="fritt">
+  <circle cx="101" cy="64" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="111" cy="64" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="101" cy="108" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  <circle cx="111" cy="108" r="3" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-prick="1"/>
+  </g>
+  <line x1="106" y1="58" x2="106" y2="36" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="106" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">fritt elektronpar</text>
+  <line x1="106" y1="114" x2="106" y2="128" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="106" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">fritt elektronpar</text>
+  <g data-kulmodell="1" data-vinkel="104.5">
+  <line x1="326" y1="60" x2="291.21" y2="86.94" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <line x1="326" y1="60" x2="360.79" y2="86.94" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" />
+  <circle cx="326" cy="60" r="14" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="291.21" cy="86.94" r="9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="360.79" cy="86.94" r="9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <path d="M308.6 73.47A22 22 0 0 0 343.4 73.47" fill="none" stroke="#2d4a35" stroke-width="1.2" data-vinkelbage="1"/>
+  </g>
+  <text x="326" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">ca 105°</text>
+  <text x="326" y="38" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16">δ−</text>
+  <text x="275.21" y="108.94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16">δ+</text>
+  <text x="376.79" y="108.94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16">δ+</text>
+</svg>

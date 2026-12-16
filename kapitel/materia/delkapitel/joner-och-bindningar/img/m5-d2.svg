@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150" role="img" aria-labelledby="t">
+  <title id="t">Två delar av en metalltråd. Utan strömkälla rör sig de fria elektronerna åt olika håll, med strömkälla åt samma håll medan metalljonerna sitter kvar.</title>
+  <line x1="220" y1="8" x2="220" y2="142" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-trad="utan">
+  <rect x="10" y="28" width="200" height="100" fill="none" rx="10" stroke="#2d4a35" stroke-width="1.6" data-del="trad"/>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="42" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M37.4 54H46.6M42 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="42" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M37.4 88H46.6M42 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="42" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M37.4 122H46.6M42 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="76" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M71.4 54H80.6M76 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="76" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M71.4 88H80.6M76 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="76" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M71.4 122H80.6M76 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="110" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 54H114.6M110 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="110" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 88H114.6M110 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="110" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 122H114.6M110 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="144" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M139.4 54H148.6M144 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="144" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M139.4 88H148.6M144 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="144" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M139.4 122H148.6M144 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="178" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M173.4 54H182.6M178 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="178" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M173.4 88H182.6M178 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="178" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M173.4 122H182.6M178 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <circle cx="59" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="63.5" y1="71" x2="68.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="73,71 68.6,73.2 68.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="93" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="93" y1="109.5" x2="93" y2="114.6" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="90"/>
+  <polygon points="93,119 90.8,114.6 95.2,114.6" fill="#2d4a35" data-riktning="90"/>
+  <circle cx="127" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="122.5" y1="71" x2="117.4" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="180"/>
+  <polygon points="113,71 117.4,68.8 117.4,73.2" fill="#2d4a35" data-riktning="180"/>
+  <circle cx="161" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="161" y1="100.5" x2="161" y2="95.4" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="270"/>
+  <polygon points="161,91 163.2,95.4 158.8,95.4" fill="#2d4a35" data-riktning="270"/>
+  <circle cx="93" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="88.5" y1="71" x2="83.4" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="180"/>
+  <polygon points="79,71 83.4,68.8 83.4,73.2" fill="#2d4a35" data-riktning="180"/>
+  <circle cx="161" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="161" y1="75.5" x2="161" y2="80.6" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="90"/>
+  <polygon points="161,85 158.8,80.6 163.2,80.6" fill="#2d4a35" data-riktning="90"/>
+  <circle cx="59" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="63.5" y1="105" x2="68.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="73,105 68.6,107.2 68.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="127" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="127" y1="100.5" x2="127" y2="95.4" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="270"/>
+  <polygon points="127,91 129.2,95.4 124.8,95.4" fill="#2d4a35" data-riktning="270"/>
+  <circle cx="25" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="25" y1="109.5" x2="25" y2="114.6" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="90"/>
+  <polygon points="25,119 22.8,114.6 27.2,114.6" fill="#2d4a35" data-riktning="90"/>
+  <circle cx="195" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="190.5" y1="71" x2="185.4" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="180"/>
+  <polygon points="181,71 185.4,68.8 185.4,73.2" fill="#2d4a35" data-riktning="180"/>
+  </g>
+  <text x="110" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">utan strömkälla</text>
+  <g data-trad="stromkalla">
+  <rect x="230" y="28" width="200" height="100" fill="none" rx="10" stroke="#2d4a35" stroke-width="1.6" data-del="trad"/>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="262" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M257.4 54H266.6M262 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="262" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M257.4 88H266.6M262 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="262" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M257.4 122H266.6M262 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="296" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M291.4 54H300.6M296 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="296" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M291.4 88H300.6M296 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="296" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M291.4 122H300.6M296 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="330" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 54H334.6M330 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="330" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 88H334.6M330 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="330" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M325.4 122H334.6M330 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="364" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M359.4 54H368.6M364 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="364" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M359.4 88H368.6M364 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="364" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M359.4 122H368.6M364 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="398" cy="54" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M393.4 54H402.6M398 49.4V58.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="398" cy="88" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M393.4 88H402.6M398 83.4V92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-metalljon="1">
+  <circle cx="398" cy="122" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M393.4 122H402.6M398 117.4V126.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <circle cx="279" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="283.5" y1="71" x2="288.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="293,71 288.6,73.2 288.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="313" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="317.5" y1="105" x2="322.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="327,105 322.6,107.2 322.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="347" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="351.5" y1="71" x2="356.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="361,71 356.6,73.2 356.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="381" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="385.5" y1="105" x2="390.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="395,105 390.6,107.2 390.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="313" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="317.5" y1="71" x2="322.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="327,71 322.6,73.2 322.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="381" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="385.5" y1="71" x2="390.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="395,71 390.6,73.2 390.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="279" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="283.5" y1="105" x2="288.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="293,105 288.6,107.2 288.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="347" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="351.5" y1="105" x2="356.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="361,105 356.6,107.2 356.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="245" cy="105" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="249.5" y1="105" x2="254.6" y2="105" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="259,105 254.6,107.2 254.6,102.8" fill="#2d4a35" data-riktning="0"/>
+  <circle cx="415" cy="71" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <line x1="419.5" y1="71" x2="424.6" y2="71" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-riktning="0"/>
+  <polygon points="429,71 424.6,73.2 424.6,68.8" fill="#2d4a35" data-riktning="0"/>
+  </g>
+  <text x="330" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">kopplad till en strömkälla</text>
+</svg>

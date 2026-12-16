@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 142" width="440" height="142" role="img" aria-labelledby="t">
+  <title id="t">En kalciumjon med laddningen plus två och två kloridjoner med minus ett ger kalciumklorid. Två natriumjoner med plus ett och en oxidjon med minus två ger natriumoxid. Summan blir noll.</title>
+  <line x1="220" y1="8" x2="220" y2="134" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-grupp="CaCl₂">
+  <g data-jon="−">
+  <circle cx="68" cy="40" r="26" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M61.5 40H74.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="2+">
+  <circle cx="110" cy="40" r="15" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <text x="110" y="45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#2d4a35">2+</text>
+  </g>
+  <g data-jon="−">
+  <circle cx="152" cy="40" r="26" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M145.5 40H158.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="68" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">Cl<tspan font-size="0.7em" dy="-5.6">−</tspan></text>
+  <text x="110" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">Ca<tspan font-size="0.7em" dy="-5.6">2+</tspan></text>
+  <text x="152" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">Cl<tspan font-size="0.7em" dy="-5.6">−</tspan></text>
+  <text x="110" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-summa="CaCl₂">+2 −1 −1 = 0</text>
+  <text x="110" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-formel="CaCl₂">CaCl<tspan font-size="0.7em" dy="3.74">2</tspan></text>
+  <g data-grupp="Na₂O">
+  <g data-jon="+">
+  <circle cx="293" cy="40" r="15" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M286.5 40H299.5M293 33.5V46.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="2−">
+  <circle cx="330" cy="40" r="21" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <text x="330" y="45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#2d4a35">2−</text>
+  </g>
+  <g data-jon="+">
+  <circle cx="367" cy="40" r="15" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M360.5 40H373.5M367 33.5V46.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="293" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">Na<tspan font-size="0.7em" dy="-5.6">+</tspan></text>
+  <text x="330" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">O<tspan font-size="0.7em" dy="-5.6">2−</tspan></text>
+  <text x="367" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-jonnamn="1">Na<tspan font-size="0.7em" dy="-5.6">+</tspan></text>
+  <text x="330" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-summa="Na₂O">+1 +1 −2 = 0</text>
+  <text x="330" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-formel="Na₂O">Na<tspan font-size="0.7em" dy="3.74">2</tspan><tspan dy="-3.74">O</tspan></text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 118" width="440" height="118" role="img" aria-labelledby="t">
+  <title id="t">Skalmodell av en syrgasmolekyl där atomerna delar på två elektronpar och båda har åtta elektroner i yttersta skalet. Strukturformeln O=O står bredvid.</title>
+  <g data-molekyl="syrgas">
+  <g data-atom8="syre" data-cx="132" data-cy="50" data-yttre="26">
+    <circle class="karna" cx="132" cy="50" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="132" cy="50" r="12" fill="none" stroke="#2d4a35" stroke-width="1"/>
+    <circle class="bana" data-skal="2" cx="132" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="132" cy="38" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M130.3 38H133.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="132" cy="62" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M130.3 62H133.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+  <g data-atom8="syre" data-cx="168" data-cy="50" data-yttre="26">
+    <circle class="karna" cx="168" cy="50" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="168" cy="50" r="12" fill="none" stroke="#2d4a35" stroke-width="1"/>
+    <circle class="bana" data-skal="2" cx="168" cy="50" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="168" cy="38" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M166.3 38H169.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="168" cy="62" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M166.3 62H169.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="122.68" cy="74.27" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M120.98 74.27H124.38" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="114.27" cy="69.02" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M112.57 69.02H115.97" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="114.27" cy="30.98" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M112.57 30.98H115.97" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="122.68" cy="25.73" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M120.98 25.73H124.38" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="177.32" cy="25.73" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M175.62 25.73H179.02" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="185.73" cy="30.98" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M184.03 30.98H187.43" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="185.73" cy="69.02" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M184.03 69.02H187.43" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="177.32" cy="74.27" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M175.62 74.27H179.02" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="145.8" cy="42" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M144.1 42H147.5" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="154.2" cy="42" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M152.5 42H155.9" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="145.8" cy="58" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M144.1 58H147.5" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="154.2" cy="58" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M152.5 58H155.9" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+  <text x="150" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">4 egna + 4 gemensamma = 8</text>
+  <text x="350" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" data-strukturformel="O=O">O=O</text>
+</svg>

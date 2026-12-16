@@ -9,7 +9,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Inne i en elsladd finns koppartrådar. Koppar leder ström, den går att böja och den glänser. Allt det beror på hur kopparatomerna håller ihop. Det handlar, precis som i de andra texterna, om valenselektronerna.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad *fria elektroner* och *metallbindning* är',
+          'vad *fria elektroner|fri elektron* och *metallbindning* är',
           'hur metallbindningen förklarar att metaller leder ström och värme, går att böja och har *metallglans*',
           'hur jonbindning, kovalent bindning och metallbindning skiljer sig åt'
         ] },

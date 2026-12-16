@@ -30,7 +30,7 @@
 En koppartråd leder elektrisk ström, går att böja och glänser när ytan är ren. Alla dessa egenskaper hänger ihop med hur metallatomerna binds till varandra. Förklaringen finns i hur deras valenselektroner rör sig.
 
 Det här lär du dig:
-- vad *fria elektroner* och *metallbindning* är
+- vad *fria elektroner|fri elektron* och *metallbindning* är
 - hur metallbindningen förklarar att metaller leder ström och värme, går att böja och har *metallglans*
 - hur jonbindning, kovalent bindning och metallbindning skiljer sig åt
 
@@ -127,7 +127,7 @@ Metaller leder elektrisk ström även i fast form. De har metallglans och går o
 Inne i en elsladd finns koppartrådar. Koppar leder ström, den går att böja och den glänser. Allt det beror på hur kopparatomerna håller ihop. Det handlar, precis som i de andra texterna, om valenselektronerna.
 
 Det här lär du dig:
-- vad *fria elektroner* och *metallbindning* är
+- vad *fria elektroner|fri elektron* och *metallbindning* är
 - hur metallbindningen förklarar att metaller leder ström och värme, går att böja och har *metallglans*
 - hur jonbindning, kovalent bindning och metallbindning skiljer sig åt
 

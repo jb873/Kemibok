@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-labelledby="t">
+  <title id="t">Två kretsar. I den ena sitter jonerna fast i ett fast salt och lampan lyser inte. I den andra rör sig jonerna i en saltlösning mot elektroderna och lampan lyser.</title>
+  <line x1="220" y1="8" x2="220" y2="218" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-bagare="fast" data-lampa="slackt">
+  <path d="M48 96V188Q48 196 56 196H164Q172 196 172 188V96" fill="none" stroke="#2d4a35" stroke-width="2" data-del="bagare"/>
+  <path d="M70 66V36H84M114 36H122M134 36H150V66" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="84" y="29" width="26" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.4" data-del="batteri"/>
+  <rect x="110" y="32.5" width="4" height="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="batteri"/>
+  <rect x="122" y="30" width="12" height="12" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="128" cy="19" r="9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  <rect x="66" y="66" width="8" height="120" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-elektrod="negativ"/>
+  <rect x="146" y="66" width="8" height="120" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-elektrod="positiv"/>
+  <text x="58" y="90" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-pol="negativ">−</text>
+  <text x="162" y="90" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-pol="positiv">+</text>
+  <g data-jon="+" data-fast="1">
+  <circle cx="88" cy="183" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M84.55 183H91.45M88 179.55V186.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-fast="1">
+  <circle cx="110" cy="183" r="10" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M105.4 183H114.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-fast="1">
+  <circle cx="132" cy="183" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M128.55 183H135.45M132 179.55V186.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-fast="1">
+  <circle cx="88" cy="162" r="10" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M83.4 162H92.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-fast="1">
+  <circle cx="110" cy="162" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M106.55 162H113.45M110 158.55V165.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-fast="1">
+  <circle cx="132" cy="162" r="10" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M127.4 162H136.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="110" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="fast">fast salt</text>
+  <g data-bagare="losning" data-lampa="tand">
+  <path d="M269 118V188Q269 195 276 195H384Q391 195 391 188V118Z" fill="#a8c4d8" data-del="losning"/>
+  <path d="M268 96V188Q268 196 276 196H384Q392 196 392 188V96" fill="none" stroke="#2d4a35" stroke-width="2" data-del="bagare"/>
+  <path d="M290 66V36H304M334 36H342M354 36H370V66" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linejoin="round" data-del="ledning"/>
+  <rect x="304" y="29" width="26" height="14" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.4" data-del="batteri"/>
+  <rect x="330" y="32.5" width="4" height="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="batteri"/>
+  <rect x="342" y="30" width="12" height="12" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="sockel"/>
+  <circle cx="348" cy="19" r="9" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" data-del="lampa"/>
+  <path d="M336.74 12.5L328.95 8" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M336.74 12.5L328.95 8" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M342.51 7.22L338.7 -0.94" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M342.51 7.22L338.7 -0.94" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M353.49 7.22L357.3 -0.94" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M353.49 7.22L357.3 -0.94" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M359.26 12.5L367.05 8" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <path d="M359.26 12.5L367.05 8" fill="none" stroke="#e8c547" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-strale="1"/>
+  <rect x="286" y="66" width="8" height="120" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-elektrod="negativ"/>
+  <rect x="366" y="66" width="8" height="120" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-elektrod="positiv"/>
+  <text x="278" y="90" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-pol="negativ">−</text>
+  <text x="382" y="90" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-pol="positiv">+</text>
+  <g data-jon="+" data-rorlig="1">
+  <circle cx="342" cy="127" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M338.55 127H345.45M342 123.55V130.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="332.5" y1="127" x2="326.7" y2="127" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-mot="negativ"/>
+  <polygon points="321.5,127 326.7,124.4 326.7,129.6" fill="#2d4a35" data-mot="negativ"/>
+  <g data-jon="−" data-rorlig="1">
+  <circle cx="310" cy="147" r="10" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M305.4 147H314.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="322" y1="147" x2="327.8" y2="147" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-mot="positiv"/>
+  <polygon points="333,147 327.8,149.6 327.8,144.4" fill="#2d4a35" data-mot="positiv"/>
+  <g data-jon="+" data-rorlig="1">
+  <circle cx="346" cy="166" r="7.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M342.55 166H349.45M346 162.55V169.45" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="336.5" y1="166" x2="330.7" y2="166" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-mot="negativ"/>
+  <polygon points="325.5,166 330.7,163.4 330.7,168.6" fill="#2d4a35" data-mot="negativ"/>
+  <g data-jon="−" data-rorlig="1">
+  <circle cx="314" cy="184" r="10" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M309.4 184H318.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="326" y1="184" x2="331.8" y2="184" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-mot="positiv"/>
+  <polygon points="337,184 331.8,186.6 331.8,181.4" fill="#2d4a35" data-mot="positiv"/>
+  </g>
+  <text x="330" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-under="losning">saltlösning</text>
+</svg>

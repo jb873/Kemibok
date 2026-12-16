@@ -9,7 +9,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'En koppartråd leder elektrisk ström, går att böja och glänser när ytan är ren. Alla dessa egenskaper hänger ihop med hur metallatomerna binds till varandra. Förklaringen finns i hur deras valenselektroner rör sig.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad *fria elektroner* och *metallbindning* är',
+          'vad *fria elektroner|fri elektron* och *metallbindning* är',
           'hur metallbindningen förklarar att metaller leder ström och värme, går att böja och har *metallglans*',
           'hur jonbindning, kovalent bindning och metallbindning skiljer sig åt'
         ] },

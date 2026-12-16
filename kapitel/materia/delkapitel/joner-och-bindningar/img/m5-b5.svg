@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 204" width="440" height="204" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: vinklade vattenmolekyler vid saltkristallen med syresidan mot natriumjonerna och vätesidan mot kloridjonerna, en jon dras loss, och jonen omges av vattenmolekyler.</title>
+  <line x1="147" y1="6" x2="147" y2="198" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <line x1="294" y1="6" x2="294" y2="198" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-steg-ruta="1">
+  <text x="8" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> vattenmolekyler</text>
+  <text x="22" y="34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vid kristallen</text>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="31.5" cy="152" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M27.36 152H35.64M31.5 147.86V156.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="59.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M53.52 152H65.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="87.5" cy="152" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M83.36 152H91.64M87.5 147.86V156.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="115.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M109.52 152H121.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="31.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M25.52 178H37.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="59.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M55.36 178H63.64M59.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="87.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M81.52 178H93.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="115.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M111.36 178H119.64M115.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-vatten="1" data-v="-90" data-mot="plus">
+  <circle cx="23.2" cy="125.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="39.8" cy="125.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="31.5" cy="131.5" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="142.25" data-mot="minus">
+  <circle cx="59.5" cy="131.5" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="49.33" cy="118.37" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="59.5" cy="121" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="-90" data-mot="plus">
+  <circle cx="79.2" cy="125.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="95.8" cy="125.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="87.5" cy="131.5" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="142.25" data-mot="minus">
+  <circle cx="115.5" cy="131.5" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="105.33" cy="118.37" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="115.5" cy="121" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="30" >
+  <circle cx="49.72" cy="62.02" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="41.42" cy="76.4" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="40" cy="66" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="160" >
+  <circle cx="100.8" cy="84" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="95.12" cy="68.4" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="104" cy="74" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  </g>
+  <g data-steg-ruta="2">
+  <text x="155" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> en jon dras loss</text>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="178.5" cy="152" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M174.36 152H182.64M178.5 147.86V156.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="206.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M200.52 152H212.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="262.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M256.52 152H268.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="178.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M172.52 178H184.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="206.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M202.36 178H210.64M206.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="234.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M228.52 178H240.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="262.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M258.36 178H266.64M262.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-loss="1">
+  <circle cx="238.5" cy="112" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M234.36 112H242.64M238.5 107.86V116.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-vatten="1" data-v="-150" data-mot="plus">
+  <circle cx="211.03" cy="105.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="219.33" cy="91.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="220.75" cy="101.75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="-30" data-mot="plus">
+  <circle cx="257.67" cy="91.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="265.97" cy="105.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="256.25" cy="101.75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="150" data-mot="plus">
+  <circle cx="219.33" cy="132.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="211.03" cy="118.27" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="220.75" cy="122.25" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="132.25" data-mot="minus">
+  <circle cx="202.94" cy="131.81" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="190.65" cy="120.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="201.12" cy="121.47" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="20" >
+  <circle cx="189.88" cy="64.4" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="184.2" cy="80" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="181" cy="70" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  </g>
+  <g data-steg-ruta="3">
+  <text x="302" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> jonen omges av</text>
+  <text x="316" y="34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vattenmolekyler</text>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="325.5" cy="152" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M321.36 152H329.64M325.5 147.86V156.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="353.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M347.52 152H359.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="409.5" cy="152" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M403.52 152H415.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="325.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M319.52 178H331.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="353.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M349.36 178H357.64M353.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-kristall="1">
+  <circle cx="381.5" cy="178" r="13" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M375.52 178H387.48" stroke="#2d4a35" stroke-width="2.21" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-kristall="1">
+  <circle cx="409.5" cy="178" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M405.36 178H413.64M409.5 173.86V182.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-loss="1">
+  <circle cx="367.5" cy="84" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M363.36 84H371.64M367.5 79.86V88.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-vatten="1" data-v="-90" data-mot="plus">
+  <circle cx="359.2" cy="57.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="375.8" cy="57.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="367.5" cy="63.5" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="-30" data-mot="plus">
+  <circle cx="386.67" cy="63.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="394.97" cy="77.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="385.25" cy="73.75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="30" data-mot="plus">
+  <circle cx="394.97" cy="90.27" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="386.67" cy="104.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="385.25" cy="94.25" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="90" data-mot="plus">
+  <circle cx="375.8" cy="110.93" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="359.2" cy="110.93" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="367.5" cy="104.5" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="150" data-mot="plus">
+  <circle cx="348.33" cy="104.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="340.03" cy="90.27" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="349.75" cy="94.25" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="210" data-mot="plus">
+  <circle cx="340.03" cy="77.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="348.33" cy="63.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="349.75" cy="73.75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  </g>
+</svg>

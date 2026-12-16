@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 206" width="440" height="206" role="img" aria-labelledby="t">
+  <title id="t">Kristallmönstret i natriumklorid med sex grannar och i cesiumklorid med åtta grannar runt varje jon.</title>
+  <line x1="220" y1="8" x2="220" y2="198" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-monster="natriumklorid">
+  <line x1="110" y1="92" x2="162" y2="92" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="110" y1="92" x2="58" y2="92" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="110" y1="92" x2="110" y2="40" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="110" y1="92" x2="110" y2="144" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="110" y1="92" x2="134" y2="74" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="110" y1="92" x2="86" y2="110" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <g data-jon="−" data-granne="1">
+  <circle cx="134" cy="74" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M127.5 74H140.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="162" cy="92" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M155.5 92H168.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="58" cy="92" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M51.5 92H64.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="110" cy="40" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M103.5 40H116.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="110" cy="144" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M103.5 144H116.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-mitt="natrium">
+  <circle cx="110" cy="92" r="8.5" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M106.09 92H113.91M110 88.09V95.91" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="86" cy="110" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M79.5 110H92.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g data-monster="cesiumklorid">
+  <line x1="285" y1="134" x2="309" y2="116" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="285" y1="134" x2="285" y2="68" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="285" y1="134" x2="351" y2="134" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="309" y1="116" x2="309" y2="50" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="309" y1="116" x2="375" y2="116" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="285" y1="68" x2="309" y2="50" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="285" y1="68" x2="351" y2="68" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="309" y1="50" x2="375" y2="50" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="351" y1="134" x2="375" y2="116" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="351" y1="134" x2="351" y2="68" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="375" y1="116" x2="375" y2="50" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="351" y1="68" x2="375" y2="50" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-kant="1"/>
+  <line x1="330" y1="92" x2="285" y2="134" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="309" y2="116" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="285" y2="68" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="309" y2="50" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="351" y2="134" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="375" y2="116" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="351" y2="68" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <line x1="330" y1="92" x2="375" y2="50" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-pinne="1"/>
+  <g data-jon="−" data-granne="1">
+  <circle cx="309" cy="116" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M302.5 116H315.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="309" cy="50" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M302.5 50H315.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="375" cy="116" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M368.5 116H381.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="375" cy="50" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M368.5 50H381.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-mitt="cesium">
+  <circle cx="330" cy="92" r="14" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M323.56 92H336.44M330 85.56V98.44" stroke="#2d4a35" stroke-width="2.38" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="285" cy="134" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M278.5 134H291.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="285" cy="68" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M278.5 68H291.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="351" cy="134" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M344.5 134H357.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-granne="1">
+  <circle cx="351" cy="68" r="15" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M344.5 68H357.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="110" y="178" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">natriumklorid</text>
+  <text x="110" y="196" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-grannar="6">6 grannar</text>
+  <text x="330" y="178" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">cesiumklorid</text>
+  <text x="330" y="196" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-grannar="8">8 grannar</text>
+</svg>

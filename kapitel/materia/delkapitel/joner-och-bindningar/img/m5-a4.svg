@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-labelledby="t">
+  <title id="t">Natriumatom, natriumjon, kloratom och kloridjon i samma skala. Natriumjonen är mycket mindre än atomen och kloridjonen större än atomen.</title>
+  <line x1="220" y1="8" x2="220" y2="124" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <circle cx="56" cy="54" r="44" fill="none" stroke="#2d4a35" stroke-width="2" data-storlek="natriumatom" data-r="44"/>
+  <text x="56" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-under="natriumatom">natriumatom</text>
+  <g data-jon="+" data-storlek="natriumjon" data-r="24.13">
+  <circle cx="168" cy="54" r="24.13" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M161.5 54H174.5M168 47.5V60.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="168" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-under="natriumjon">natriumjon</text>
+  <circle cx="270" cy="54" r="23.42" fill="none" stroke="#2d4a35" stroke-width="2" data-storlek="kloratom" data-r="23.42"/>
+  <text x="270" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-under="kloratom">kloratom</text>
+  <g data-jon="−" data-storlek="kloridjon" data-r="42.82">
+  <circle cx="376" cy="54" r="42.82" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M369.5 54H382.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="376" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-under="kloridjon">kloridjon</text>
+</svg>

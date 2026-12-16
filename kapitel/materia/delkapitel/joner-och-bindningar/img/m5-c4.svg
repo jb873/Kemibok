@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-labelledby="t">
+  <title id="t">En vinklad vattenmolekyl med svagt negativ sida vid syret och svagt positiv sida vid vätena, bredvid en vätgasmolekyl med jämnt fördelade elektroner. Vatten är polärt och vätgas opolär.</title>
+  <line x1="220" y1="8" x2="220" y2="168" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-vattenskal="1" data-vinkel="104.5">
+  <g data-atom8="syre" data-cx="110" data-cy="68" data-yttre="26">
+    <circle class="karna" cx="110" cy="68" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="110" cy="68" r="12" fill="none" stroke="#2d4a35" stroke-width="1"/>
+    <circle class="bana" data-skal="2" cx="110" cy="68" r="26" fill="none" stroke="#2d4a35" stroke-width="2"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="110" cy="56" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M108.3 56H111.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-skal="1" data-valens="0" cx="110" cy="80" r="3.4" fill="#2d4a35" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M108.3 80H111.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+  <g data-atom8="väte" data-cx="83.12" data-cy="88.82" data-yttre="16">
+    <circle class="karna" cx="83.12" cy="88.82" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="83.12" cy="88.82" r="16" fill="none" stroke="#2d4a35" stroke-width="2"/>
+  </g>
+  <g data-atom8="väte" data-cx="136.88" data-cy="88.82" data-yttre="16">
+    <circle class="karna" cx="136.88" cy="88.82" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="136.88" cy="88.82" r="16" fill="none" stroke="#2d4a35" stroke-width="2"/>
+  </g>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="89.24" cy="52.35" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M87.54 52.35H90.94" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="96.61" cy="45.71" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M94.91 45.71H98.31" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="123.39" cy="45.71" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M121.69 45.71H125.09" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="egen" data-skal="y" data-valens="1" cx="130.76" cy="52.35" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M129.06 52.35H132.46" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="102.84" cy="88.45" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M101.14 88.45H104.54" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="88.41" cy="69.81" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M86.71 69.81H90.11" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="131.59" cy="69.81" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M129.89 69.81H133.29" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="117.16" cy="88.45" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M115.46 88.45H118.86" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+  <text x="110" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-sida="negativ">svagt negativ sida</text>
+  <text x="110" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-sida="positiv">svagt positiv sida</text>
+  <g data-molekyl="vätgas">
+  <g data-atom8="väte" data-cx="319" data-cy="68" data-yttre="16">
+    <circle class="karna" cx="319" cy="68" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="319" cy="68" r="16" fill="none" stroke="#2d4a35" stroke-width="2"/>
+  </g>
+  <g data-atom8="väte" data-cx="341" data-cy="68" data-yttre="16">
+    <circle class="karna" cx="341" cy="68" r="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="bana" data-skal="1" cx="341" cy="68" r="16" fill="none" stroke="#2d4a35" stroke-width="2"/>
+  </g>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="330" cy="56.38" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M328.3 56.38H331.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+    <circle class="elektron" data-typ="gemensam" data-skal="y" data-valens="1" cx="330" cy="79.62" r="3.4" fill="#5a9668" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M328.3 79.62H331.7" stroke="#ffffff" stroke-width="1.22" stroke-linecap="round"/>
+  </g>
+  <text x="330" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">jämnt fördelat</text>
+  <text x="110" y="160" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">polär</text>
+  <text x="330" y="160" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">opolär</text>
+</svg>
