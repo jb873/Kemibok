@@ -3386,7 +3386,491 @@ function vattenskal(cx, cy, o = {}) {
     kolla('m5-D5 lagren', antal(s, /data-lager=/g) === 2 && f >= 6 && /data-langs="1"/.test(s) && /längs lagret/.test(s), `2 lager, ${k} kolatomer, ${f} rörliga elektroner och en dubbelpil längs det översta lagret`); }
 }
 
+// ===== m6 början =====
+// =====================================================================================================================
+// Kapitel 1 Materia, delkapitel 6 "Ämnens egenskaper" (arbetsordern Kap1-D6-A-D, 2026-12-16): figurerna m6-a1..d3.
+//   m6-a1 undersökningen av två vita pulver (förlopp 1–3) · m6-a2 labbrapportens delar (struktur)
+//   m6-b1 de tre aggregationsformerna · m6-b2 övergångarna · m6-b3 avdunstning och kokning · m6-b4 tre temperaturskalor
+//   m6-b5 uppvärmningskurvan för vatten (Fördjupning) · m6-c1 smältpunkter · m6-c2 lika stora kuber · m6-c3 volymen med
+//   mätglas (förlopp 1–4) · m6-c4 flyta och sjunka · m6-c5 vattenmolekyler i is och i vatten · m6-c6 vätebindningar
+//   (Fördjupning) · m6-d1 metallerna och magneten · m6-d2 järn ur svavel (förlopp 1–3) · m6-d3 de tre gasproven.
+// Ordern: partiklarna i B1 allmänna runda i en ton (inga vattenmolekyler), vattenmolekylen alltid vinklad med D5:s
+// atomfärger, färger som liknar ämnet där färgen bär betydelse, en gemensam stil för termometrar och skalor (B4, B5, C1),
+// ingen genomskinlighet. Färger utöver paletten (rapporteras): metallerna (FARG9), svavel (som m3-b2), matolja,
+// smält socker. Värmepilarna i B2: tar upp värme i syrets röda, avger värme i kvävets blå (lib-svg-bokstav).
+// =====================================================================================================================
+const UT9 = path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'amnens-egenskaper', 'img');
+const S9 = skrivare(UT9), F9 = id => `m6-${id}.svg`;
+const { KVAVE } = require('./lib-svg-bokstav.js');
+const M6 = {};   // lägen som kontrollerna behöver
+const FARG9 = { jarn: GRA, kobolt: '#8e98a8', nickel: '#b8b3a2', stal: '#a2a7ad', aluminium: '#d2d5d8', koppar: KOPPAR,
+  silver: '#e2e2e0', guld: '#d4ad3a', bly: '#6f7580', svavel: '#d4c04a', olja: '#ecd98c', socker: '#8a5a2b' };
+const VARM9 = SYRE, KALL9 = KVAVE, STRECK9 = 'stroke-dasharray="4 3"';
+const PART9 = KALK;   // de allmänna partiklarna i B1 (en ton)
+
+// gemensam stil för termometrar och skalor (B4, B5, C1): röret med kulan, skalstrecken och de streckade nivålinjerna
+function termometer9(x, top, bot, tag = '') {   // röret från top till bot, kulan under (r 9)
+  const k = bot + 7, f = Math.sqrt(81 - 36);
+  return `  <path d="M${r2(x - 6)} ${r2(top + 6)}A6 6 0 0 1 ${r2(x + 6)} ${r2(top + 6)}V${r2(k - f)}A9 9 0 1 1 ${r2(x - 6)} ${r2(k - f)}Z" fill="${VATE}" stroke="${INK}" stroke-width="1.4" data-termometer="1" ${tag}/>\n`;
+}
+const skalstreck9 = (x1, x2, y, tag = '') => linje(x1, y, x2, y, INK, 1.2, `data-skalstreck="1" ${tag}`);
+const niva9 = (x1, x2, y, tag = '') => linje(x1, y, x2, y, INK, 1.1, `${STRECK9} data-niva="1" ${tag}`);
+const flamma9 = (x, yb, h, tag = '') => `  <path d="M${r2(x)} ${r2(yb)}C${r2(x - h * 0.42)} ${r2(yb)} ${r2(x - h * 0.4)} ${r2(yb - h * 0.55)} ${r2(x)} ${r2(yb - h)}C${r2(x + h * 0.4)} ${r2(yb - h * 0.55)} ${r2(x + h * 0.42)} ${r2(yb)} ${r2(x)} ${r2(yb)}Z" fill="${GUL}" stroke="${INK}" stroke-width="1.1" data-flamma="1" ${tag}/>\n`;
+// en bägare utan pip: raka sidor, rundade hörn i botten; vätskan (fyll) från nivå ny till botten
+function bagare9(cx, top, bot, w, ny, fyll = VATSKA, tag = '') {
+  const x1 = cx - w / 2, x2 = cx + w / 2;
+  let ut = '';
+  if (ny != null) ut += `  <path d="M${r2(x1 + 1)} ${r2(ny)}V${r2(bot - 6)}Q${r2(x1 + 1)} ${r2(bot - 1)} ${r2(x1 + 6)} ${r2(bot - 1)}H${r2(x2 - 6)}Q${r2(x2 - 1)} ${r2(bot - 1)} ${r2(x2 - 1)} ${r2(bot - 6)}V${r2(ny)}Z" fill="${fyll}" data-del="vatska"/>\n`;
+  return ut + `  <path d="M${r2(x1)} ${r2(top)}V${r2(bot - 6)}Q${r2(x1)} ${r2(bot)} ${r2(x1 + 6)} ${r2(bot)}H${r2(x2 - 6)}Q${r2(x2)} ${r2(bot)} ${r2(x2)} ${r2(bot - 6)}V${r2(top)}" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" ${tag}/>\n`;
+}
+// en stavmagnet: två halvor (syrets röda och grått), N och S i vitt
+function magnet9(x, y, w, h, staende = true, tag = '') {
+  let ut = `  <g data-magnet="1" ${tag}>\n`;
+  if (staende) ut += rekt(x - w / 2, y, w, h / 2, SYRE, `stroke="${INK}" stroke-width="1.3"`) + rekt(x - w / 2, y + h / 2, w, h / 2, GRA, `stroke="${INK}" stroke-width="1.3"`) +
+    txt(x, y + h / 4 + 5, 'N', 'font-size="14" font-weight="bold" fill="#ffffff"') + txt(x, y + 3 * h / 4 + 5, 'S', 'font-size="14" font-weight="bold" fill="#ffffff"');
+  else ut += rekt(x, y - h / 2, w / 2, h, SYRE, `stroke="${INK}" stroke-width="1.3"`) + rekt(x + w / 2, y - h / 2, w / 2, h, GRA, `stroke="${INK}" stroke-width="1.3"`) +
+    txt(x + w / 4, y + 5, 'N', 'font-size="14" font-weight="bold" fill="#ffffff"') + txt(x + 3 * w / 4, y + 5, 'S', 'font-size="14" font-weight="bold" fill="#ffffff"');
+  return ut + '  </g>\n';
+}
+// en oregelbunden metallbit (klump), bredd w, höjd h
+const KLUMP9 = [[0, -0.7], [0.2, -1], [0.5, -0.85], [0.78, -1], [1, -0.5], [0.95, 0.3], [0.8, 1], [0.5, 0.85], [0.22, 1], [0, 0.45]];
+const klump9 = (x, y, w, h, fyll, tag = '') => `  <polygon points="${KLUMP9.map(([u, v]) => r2(x - w / 2 + u * w) + ',' + r2(y + v * h / 2)).join(' ')}" fill="${fyll}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round" ${tag}/>\n`;
+
+// ---------- A1. Undersökningen av två vita pulver (förlopp, steg 1–3) ----------
+// Stegen i rader uppifrån och ned med texten till vänster; kolumnerna A och B till höger (ordern: två kolumner).
+// 1: bägarna med vatten och pulvret som faller ner. 2: en krets med batteri och lampa i varje bägare (som m5-b4),
+// lampan tänd vid A och släckt vid B. 3: en sked över en låga, A vitt, B brunt (smält socker).
+{
+  const HH = 248, KX = { A: 252, B: 372 };
+  let ut = txt(KX.A, 16, 'pulver A', 'font-size="15" font-weight="bold"') + txt(KX.B, 16, 'pulver B', 'font-size="15" font-weight="bold"');
+  ut += steg6(6, 42, 1, 'lika mycket pulver i', 'start') + txt(20, 58, 'lika mycket destillerat', 'font-size="14" text-anchor="start"') + txt(20, 74, 'vatten', 'font-size="14" text-anchor="start"');
+  ut += steg6(6, 126, 2, 'leder lösningen', 'start') + txt(20, 142, 'ström?', 'font-size="14" text-anchor="start"');
+  ut += steg6(6, 218, 3, 'värm försiktigt', 'start');
+  for (const k of ['A', 'B']) {
+    const cx = KX[k];
+    // steg 1: vatten i bägaren, pulvret faller ner och en liten hög på botten
+    ut += `  <g data-steg-del="1" data-pulver="${k}">\n` + bagare9(cx, 40, 84, 56, 56);
+    for (const [dx, dy] of [[-6, 28], [3, 33], [-1, 41], [7, 46], [-8, 50]]) ut += cirkel(cx + dx, dy, 2.2, VATE, INK, 0.6, 'data-korn="1"');
+    ut += `  <path d="M${cx - 12} 83Q${cx} 74 ${cx + 12} 83Z" fill="${VATE}" stroke="${INK}" stroke-width="0.8" data-hog="1"/>\n  </g>\n`;
+    // steg 2: krets med batteri och lampa, två elektroder i lösningen
+    const tand = k === 'A', top = 116, ex = 14;
+    ut += `  <g data-steg-del="2" data-pulver="${k}" data-lampa="${tand ? 'tand' : 'slackt'}">\n` + bagare9(cx, 128, 172, 60, 138);
+    ut += `  <path d="M${cx - ex} 134V${top}H${cx - 20}M${cx - 2} ${top}H${cx + 6}M${cx + 16} ${top}H${cx + ex + 8}V${top + 6}H${cx + ex}V134" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round" data-del="ledning"/>\n`;
+    ut += rekt(cx - 20, top - 5, 16, 10, GRA, `rx="1.5" stroke="${INK}" stroke-width="1.2" data-del="batteri"`) + rekt(cx - 4, top - 2.5, 2.5, 5, GRA, `stroke="${INK}" stroke-width="1" data-del="batteri"`);
+    ut += rekt(cx + 6, top - 5, 10, 10, GRA, `stroke="${INK}" stroke-width="1.1" data-del="sockel"`) + cirkel(cx + 11, top - 13, 7, tand ? GUL : VATE, INK, 1.3, 'data-del="lampa"');
+    if (tand) [-150, -115, -65, -30].forEach(g => { ut += rak(cx + 11 + 10 * Math.cos(rad(g)), top - 13 + 10 * Math.sin(rad(g)), cx + 11 + 17 * Math.cos(rad(g)), top - 13 + 17 * Math.sin(rad(g)), 'data-strale="1"').replace('stroke-width="5"', 'stroke-width="3.2"'); });
+    for (const s of [-1, 1]) ut += rekt(cx + s * ex - 3, 134, 6, 32, GRA, `stroke="${INK}" stroke-width="1" data-elektrod="1"`);
+    ut += '  </g>\n';
+    // steg 3: skeden över lågan
+    const sy = 206;
+    ut += `  <g data-steg-del="3" data-pulver="${k}" data-sked="${tand ? 'vitt' : 'brunt'}">\n`;
+    ut += linje(cx + 14, sy - 1, cx + 52, sy - 10, INK, 3) + `  <ellipse cx="${cx}" cy="${sy}" rx="17" ry="6.5" fill="${GRA}" stroke="${INK}" stroke-width="1.3" data-del="sked"/>\n`;
+    ut += tand ? `  <path d="M${cx - 11} ${sy - 1}Q${cx} ${sy - 9} ${cx + 11} ${sy - 1}Z" fill="${VATE}" stroke="${INK}" stroke-width="0.8" data-innehall="vitt"/>\n`
+      : `  <ellipse cx="${cx}" cy="${sy - 0.5}" rx="12" ry="3.6" fill="${FARG9.socker}" stroke="${INK}" stroke-width="0.8" data-innehall="brunt"/>\n`;
+    ut += flamma9(cx, 240, 24) + rekt(cx - 9, 240, 18, 6, GRA, `stroke="${INK}" stroke-width="1.1" data-del="brannare"`) + '  </g>\n';
+  }
+  ut += linje(312, 26, 312, HH - 4, INK, 1, 'data-del="delare"');
+  S9.skriv(F9('a1'), W, HH, 'Tre steg: två pulver löses i lika mycket vatten, lösning A får en lampa att lysa men inte lösning B, och när pulvren värms förblir A vitt medan B smälter och blir brunt.', ut);
+}
+
+// ---------- A2. Labbrapportens delar (struktur) ----------
+// Sju rader under varandra: en punkt, namnet i fetstil och en kort rad efter, i en egen kolumn.
+const A2_6 = [['frågeställning', 'vad vill du ta reda på?'], ['hypotes', 'vad tror du, och varför?'], ['material', 'vad behövs?'],
+  ['genomförande', 'hur, steg för steg?'], ['resultat', 'vad såg och mätte du?'], ['tolkning', 'vad betyder resultatet?'],
+  ['diskussion', 'stöds hypotesen? felkällor? förbättringar?']];
+{
+  const LH = 27, Y0 = 22, HH = Y0 + 6 * LH + 14;
+  let ut = '';
+  A2_6.forEach(([namn, rad], i) => { const y = Y0 + i * LH;
+    ut += cirkel(12, y - 5, 4, SIGN, INK, 0.8, `data-punkt="${i + 1}"`) + txt(24, y, namn, `font-size="15" font-weight="bold" text-anchor="start" data-del="${namn}" data-ordning="${i + 1}"`) +
+      txt(152, y, rad, 'font-size="14" text-anchor="start"'); });
+  S9.skriv(F9('a2'), W, HH, 'Labbrapportens sju delar i ordning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion, med en kort förklaring till varje del.', ut);
+}
+
+// ---------- B1. De tre aggregationsformerna (struktur) ----------
+// Tre lika stora slutna kärl. Fast: partiklarna i ett rutmönster, korta vibrationsstreck på vartannat; flytande: tätt
+// men oordnat i den nedre delen, korta pilar; gas: få partiklar långt isär, längre pilar åt olika håll.
+const B1_6 = { w: 126, h: 128, y: 8, x: [12, 157, 302], r: 7.5 };
+{
+  const { w, h, y, x, r } = B1_6, HH = 168, rnd = slump(61);
+  let ut = '';
+  const kar = (x0, form) => rekt(x0, y, w, h, 'none', `rx="8" stroke="${INK}" stroke-width="1.8" data-kar="${form}"`);
+  const part = (px, py, tag = '') => cirkel(px, py, r, PART9, INK, 1, `data-partikel="1" ${tag}`);
+  const vib = (px, py) => [-1, 1].map(s => { const a0 = rad(s < 0 ? 155 : -25), a1 = rad(s < 0 ? 205 : 25), R = r + 2.6;
+    return `  <path d="M${r2(px + R * Math.cos(a0))} ${r2(py + R * Math.sin(a0))}A${R} ${R} 0 0 ${s < 0 ? 1 : 1} ${r2(px + R * Math.cos(a1))} ${r2(py + R * Math.sin(a1))}" fill="none" stroke="${INK}" stroke-width="1.2" data-vibration="1"/>\n`; }).join('');
+  const rorelse = (px, py, g, L) => pil(px + (r + 2) * Math.cos(rad(g)), py + (r + 2) * Math.sin(rad(g)), px + (r + 2 + L) * Math.cos(rad(g)), py + (r + 2 + L) * Math.sin(rad(g)), INK, 1.3, `data-rorelse="${L}"`);
+  // fast form: 5 × 4 i ett rutmönster i den nedre delen, korta vibrationsbågar på båda sidor om varje partikel
+  { const P = 24, x0 = x[0] + w / 2 - 2 * P, yb = y + h - 16; ut += `  <g data-form="fast">\n` + kar(x[0], 'fast');
+    for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) { const px = x0 + i * P, py = yb - j * P; ut += part(px, py) + vib(px, py); }
+    ut += '  </g>\n'; }
+  // flytande form: tätt men oordnat i kärlets nedre tre fjärdedelar, korta pilar
+  { const omr = [x[1] + r + 3, y + 36, x[1] + w - r - 3, y + h - r - 3];
+    const pkt = placera(rnd, 21, omr, (px, py, ut0) => ut0.every(q => Math.hypot(q.x - px, q.y - py) >= 2 * r + 1.6), (px, py, ut0) => -Math.abs(py - omr[3]) * 0.02 + Math.min(...ut0.map(q => Math.hypot(q.x - px, q.y - py)), 40) * 0.01 + rnd() * 0.3, 'm6-b1 flytande');
+    ut += `  <g data-form="flytande">\n` + kar(x[1], 'flytande') + pkt.map(p => part(p.x, p.y)).join('');
+    const pil6r = [[0, 200], [4, 330], [9, 60], [13, 150], [17, 270], [20, 20]];
+    for (const [n, g] of pil6r) ut += rorelse(pkt[n].x, pkt[n].y, g, 9);
+    ut += '  </g>\n'; M6.b1 = { flytande: pkt.length }; }
+  // gasform: sex partiklar långt isär, längre pilar
+  { const G = [[28, 30, 20], [96, 26, 150], [60, 64, 300], [26, 102, 330], [100, 92, 210], [66, 104, 30]];
+    ut += `  <g data-form="gas">\n` + kar(x[2], 'gas') + G.map(([dx, dy]) => part(x[2] + dx, y + dy)).join('') + G.map(([dx, dy, g]) => rorelse(x[2] + dx, y + dy, g, 18)).join('') + '  </g>\n'; }
+  [['fast form', 0], ['flytande form', 1], ['gasform', 2]].forEach(([t, i]) => { ut += txt(x[i] + w / 2, y + h + 22, t, `font-size="15" font-weight="bold" data-under="${i}"`); });
+  S9.skriv(F9('b1'), W, HH, 'Tre kärl med partiklar: tätt i ett mönster i fast form, tätt men oordnat i flytande form och långt isär i gasform.', ut);
+}
+
+// ---------- B2. Övergångarna mellan aggregationsformerna (struktur) ----------
+// Gas överst, fast nere till vänster, flytande nere till höger. Två pilar mellan varje par: den som tar upp värme
+// (smälta, förångas, sublimera) i rött och utanför, den som avger värme (stelna, kondensera, gas → fast) i blått och
+// innanför. Pilen gas → fast har inget namn; ”(frost)” som i källfilens bildmarkör. Förklaringen under.
+const B2_6 = { gas: [220, 30], fast: [72, 186], flytande: [368, 186], bw: 100, bh: 34 };
+{
+  const HH = 248, { bw, bh } = B2_6;
+  let ut = '';
+  for (const namn of ['gas', 'fast', 'flytande']) { const [cx, cy] = B2_6[namn];
+    ut += rekt(cx - bw / 2, cy - bh / 2, bw, bh, VATE, `rx="7" stroke="${INK}" stroke-width="1.6" data-ruta="${namn}"`) + txt(cx, cy + 5.5, namn, 'font-size="16" font-weight="bold"'); }
+  const PIL = (p, q, farg, tag) => pil(p[0], p[1], q[0], q[1], farg, 2.2, `data-overgang="1" ${tag}`);
+  const steg2 = (a, b, n, utNamn, inNamn, utAnk, inAnk, utOff, inOff, t = 0.5) => {
+    const P = (p, k) => [p[0] + k * n[0], p[1] + k * n[1]], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], mi = [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])];
+    return PIL(P(a, 7), P(b, 7), VARM9, `data-varme="upp" data-namn="${utNamn}"`) + PIL(P(b, -7), P(a, -7), KALL9, `data-varme="av" data-namn="${inNamn || 'utan namn'}"`) +
+      txt(m[0] + utOff[0], m[1] + utOff[1], utNamn, `font-size="15" text-anchor="${utAnk}" fill="${VARM9}" data-pilnamn="${utNamn}"`) +
+      txt(mi[0] + inOff[0], mi[1] + inOff[1], inNamn || '(frost)', `font-size="15" text-anchor="${inAnk}" fill="${KALL9}" data-pilnamn="${inNamn || 'frost'}"`); };
+  const nrm = (a, b, ut0) => { const d = [b[0] - a[0], b[1] - a[1]], L = Math.hypot(...d); const n = [d[1] / L, -d[0] / L]; return (n[0] * ut0[0] + n[1] * ut0[1]) > 0 ? n : [-n[0], -n[1]]; };
+  const fa = [108, 168], ga1 = [178, 48], fl = [332, 168], ga2 = [262, 48];
+  ut += steg2([126, 186], [314, 186], [0, 1], 'smälta', 'stelna', 'middle', 'middle', [0, 28], [0, -16]);
+  ut += steg2(fa, ga1, nrm(fa, ga1, [-1, -1]), 'sublimera', null, 'end', 'start', [-24, -4], [16, 12], 0.32);
+  ut += steg2(fl, ga2, nrm(fl, ga2, [1, -1]), 'förångas', 'kondensera', 'start', 'end', [24, -4], [-16, 12], 0.32);
+  // förklaringen
+  ut += pil(84, 236, 116, 236, VARM9, 2.2, 'data-forklaring="upp"') + txt(124, 241, 'tar upp värme', 'font-size="14" text-anchor="start"');
+  ut += pil(256, 236, 288, 236, KALL9, 2.2, 'data-forklaring="av"') + txt(296, 241, 'avger värme', 'font-size="14" text-anchor="start"');
+  S9.skriv(F9('b2'), W, HH, 'Fast, flytande och gas med pilar emellan: smälta och stelna, förångas och kondensera, sublimera från fast till gas och direkt från gas till fast som frost.', ut);
+}
+
+// ---------- B3. Avdunstning och kokning (struktur, jämförelse) ----------
+// Vänster: en skål med vatten, enstaka vinklade vattenmolekyler lämnar ytan (korta pilar uppåt). Höger: en kastrull på
+// en låga med gasbubblor i hela vätskan. Texten under: namnet i fetstil och två rader.
+{
+  const HH = 246;
+  let ut = linje(220, 8, 220, HH - 8, INK, 1, 'data-del="delare"');
+  // vänster: skålen
+  ut += `  <g data-sida="avdunstning">\n` + bagare9(110, 112, 172, 156, 130);
+  for (const [x, y, v] of [[62, 96, 60], [118, 68, 120], [160, 100, 250]]) ut += vatten8(x, y, v, 'data-lamnar="1"') + pil(x, y - 14, x, y - 30, INK, 1.4, 'data-upp="1"');
+  ut += vatten8(92, 129, 100, 'data-ytan="1"') + '  </g>\n';
+  // höger: kastrullen, lågan och bubblorna
+  const kx = 330, top = 84, bot = 158, kw = 140;
+  ut += `  <g data-sida="kokning">\n` + bagare9(kx, top, bot, kw, 96);
+  ut += linje(kx - kw / 2 - 18, top + 8, kx - kw / 2, top + 8, INK, 4) + linje(kx + kw / 2, top + 8, kx + kw / 2 + 18, top + 8, INK, 4);
+  for (const [dx, y, r] of [[-48, 148, 4], [-22, 138, 5.5], [8, 150, 3.5], [36, 134, 6], [54, 148, 4], [-38, 120, 5], [-6, 112, 6.5], [24, 118, 4.5], [50, 108, 3.5], [-56, 104, 3], [-18, 100, 3.5]])
+    ut += cirkel(kx + dx, y, r, VATE, INK, 1, 'data-bubbla="1"');
+  for (const dx of [-40, -14, 12, 38]) ut += flamma9(kx + dx, 180, 18);
+  ut += rekt(kx - 60, 180, 120, 6, GRA, `stroke="${INK}" stroke-width="1.1" data-del="brannare"`) + '  </g>\n';
+  for (const [x, rad1, r2_, r3] of [[110, 'avdunstning', 'vid alla temperaturer,', 'bara från ytan'], [330, 'kokning', 'vid kokpunkten,', 'i hela vätskan']])
+    ut += txt(x, 210, rad1, 'font-size="15" font-weight="bold"') + txt(x, 226, r2_, 'font-size="14"') + txt(x, 242, r3, 'font-size="14"');
+  S9.skriv(F9('b3'), W, HH, 'Till vänster lämnar enstaka molekyler en vattenyta. Till höger bildas gasbubblor i hela det kokande vattnet.', ut);
+}
+
+// ---------- B4. Tre temperaturskalor (struktur) ----------
+// Tre termometrar (Celsius, kelvin, Fahrenheit) och tre streckade linjer genom alla tre; värdena till höger om varje
+// termometer, linjernas namn till vänster. Höjden följer kelvin (lika stora steg i Celsius och kelvin).
+const B4_6 = { X: [196, 286, 376], K0: 206, PER_K: 0.41, rader: [['vatten kokar', ['100 °C', '373 K', '212 °F'], 373], ['vatten fryser', ['0 °C', '273 K', '32 °F'], 273], ['absoluta nollpunkten', ['−273 °C', '0 K', '−460 °F'], 0]] };
+{
+  const HH = 238, { X, K0, PER_K, rader } = B4_6, yK = k => K0 - k * PER_K;
+  let ut = '';
+  ['Celsius', 'kelvin', 'Fahrenheit'].forEach((t, i) => { ut += txt(X[i] + 22, 22, t, `font-size="15" font-weight="bold" data-skala="${t}"`) + termometer9(X[i], 34, 214, `data-skala="${t}"`); });
+  for (const [namn, varden, k] of rader) { const y = yK(k);
+    ut += niva9(6, X[2] + 60, y, `data-rad="${namn}"`) + txt(6, y - 5, namn, `font-size="14" text-anchor="start" data-radnamn="${namn}"`);
+    varden.forEach((v, i) => { ut += skalstreck9(X[i] - 6, X[i] + 6, y) + txt(X[i] + 10, y - 5, v, `font-size="14" text-anchor="start" data-varde="${i}" data-y="${r2(y)}"`); }); }
+  S9.skriv(F9('b4'), W, HH, 'Tre termometrar för Celsius, kelvin och Fahrenheit med vattnets kokpunkt, vattnets fryspunkt och absoluta nollpunkten markerade på alla tre.', ut);
+}
+
+// ---------- B5. Uppvärmningskurvan för vatten (Fördjupning, struktur) ----------
+// Temperaturen (°C) mot tiden: från −20 °C upp till 0 °C, vågrätt medan isen smälter, upp till 100 °C, vågrätt medan
+// vattnet kokar, sedan upp igen. De vågräta sträckorna i signaturfärg. Inga siffror på tidsaxeln.
+const B5_6 = { X0: 62, Y0: 214, yT: t => 172 - t * 1.2 };
+{
+  const HH = 236, { X0, Y0, yT } = B5_6;
+  let ut = pil(X0, Y0 + 2, X0, 14, INK, 1.6, 'data-axel="temperatur"') + pil(X0 - 2, Y0, 424, Y0, INK, 1.6, 'data-axel="tid"');
+  ut += txt(X0 + 8, 20, 'temperatur (°C)', 'font-size="14" text-anchor="start"') + txt(424, Y0 + 20, 'tid', 'font-size="14" text-anchor="end"');
+  for (const t of [-20, 0, 100]) ut += skalstreck9(X0 - 6, X0, yT(t)) + txt(X0 - 10, yT(t) + 5, t < 0 ? '−' + -t : String(t), 'font-size="14" text-anchor="end" data-tick="' + t + '"');
+  const P = [[X0, yT(-20)], [112, yT(0)], [196, yT(0)], [290, yT(100)], [382, yT(100)], [416, yT(124)]];
+  ut += niva9(X0, 112, yT(0)) + niva9(X0, 290, yT(100));
+  ut += `  <path d="M${P.map(p => r2(p[0]) + ' ' + r2(p[1])).join('L')}" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round" data-kurva="1"/>\n`;
+  ut += linje(...P[1], ...P[2], SIGN, 4, 'data-plata="0"') + linje(...P[3], ...P[4], SIGN, 4, 'data-plata="100"');
+  ut += txt((P[1][0] + P[2][0]) / 2, yT(0) - 10, 'is smälter', 'font-size="14"') + txt((P[3][0] + P[4][0]) / 2, yT(100) + 22, 'vatten kokar', 'font-size="14"');
+  S9.skriv(F9('b5'), W, HH, 'Uppvärmningskurva för vatten där temperaturen står still vid 0 °C medan isen smälter och vid 100 °C medan vattnet kokar.', ut);
+}
+
+// ---------- C1. Smältpunkter (struktur) ----------
+// En termometer (B4:s stil) från −273 °C till 1 600 °C i rätt skala. Ämnena till höger med en linje till sin
+// smältpunkt; namnen sprids ut där punkterna ligger tätt. Ämnets sort i en egen kolumn. Rumstemperaturen streckad.
+const C1_6 = { X: 140, TOP: 18, BOT: 214, amnen: [['järn', 1538, 'metall', 30], ['natriumklorid', 801, 'salt', 107], ['vatten', 0, 'molekyler', 176], ['kvicksilver', -39, 'metall', 198], ['syre', -218, 'molekyler', 220]] };
+{
+  const HH = 240, { X, TOP, BOT, amnen } = C1_6, yT = t => BOT - (t + 273) * (BOT - TOP) / 1873;
+  let ut = termometer9(X, TOP - 6, BOT + 2);
+  for (const t of [1500, 1000, 500, -273]) ut += skalstreck9(X - 12, X - 6, yT(t), `data-tick="${t}"`) + txt(X - 16, yT(t) + 5, (t < 0 ? '−' + -t : tal(t)) + ' °C', 'font-size="14" text-anchor="end"');
+  ut += niva9(6, X - 6, yT(20), 'data-rumstemperatur="20"') + txt(6, yT(20) - 6, 'rumstemperatur', 'font-size="14" text-anchor="start"');
+  for (const [namn, t, sort, ly] of amnen) { const y = yT(t);
+    ut += cirkel(X, y, 3.4, SIGN, INK, 0.8, `data-smaltpunkt="${t}" data-y="${r2(y)}"`) + linje(X + 7, y, 178, ly - 5, INK, 0.9, 'data-ledare="1"');
+    ut += txt(184, ly, `${namn} ${t < 0 ? '−' + -t : tal(t)} °C`, `font-size="14" text-anchor="start" data-amne="${namn}"`) + txt(352, ly, sort, `font-size="14" text-anchor="start" fill="${SIGN}" data-sort="${sort}"`); }
+  M6.c1 = { yT };
+  S9.skriv(F9('c1'), W, HH, 'En temperaturskala med smältpunkterna för syre, kvicksilver, vatten, natriumklorid och järn, och vilken sorts ämne varje är.', ut);
+}
+
+// ---------- C2. Lika stora kuber med olika massa (struktur) ----------
+// Fem lika stora kuber (snett framifrån), var och en på en våg med massan i fönstret; ”1 cm³” över varje, namnet under.
+const C2_6 = [['vatten', '1 g', VATSKA], ['aluminium', '2,7 g', FARG9.aluminium], ['järn', '7,9 g', FARG9.jarn], ['bly', '11,3 g', FARG9.bly], ['guld', '19,3 g', FARG9.guld]];
+{
+  const HH = 132, s = 38, d = 10;
+  let ut = '';
+  C2_6.forEach(([namn, massa, farg], i) => { const cx = 46 + i * 87, x0 = cx - s / 2 - d / 2, y0 = 34;
+    ut += txt(cx, 18, '1 cm³', 'font-size="14"');
+    ut += `  <g data-kub="${namn}" data-sida="${s}">\n` + rekt(x0, y0, s, s, farg, `stroke="${INK}" stroke-width="1.2" data-sida-fram="1"`) +
+      `  <path d="M${r2(x0)} ${y0}l${d} ${-d}h${s}l${-d} ${d}Z" fill="${farg}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round"/>\n` +
+      `  <path d="M${r2(x0 + s)} ${y0}l${d} ${-d}v${s}l${-d} ${d}Z" fill="${farg}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round"/>\n` + '  </g>\n';
+    ut += rekt(cx - 37, y0 + s + 1, 74, 26, KALK, `rx="3" stroke="${INK}" stroke-width="1.3" data-vag="${namn}"`) + rekt(cx - 27, y0 + s + 5, 54, 18, VATE, `rx="2" stroke="${INK}" stroke-width="0.9"`);
+    ut += txt(cx, y0 + s + 19, massa, `font-size="14" data-massa="${namn}"`) + txt(cx, y0 + s + 50, namn, 'font-size="15" font-weight="bold"'); });
+  S9.skriv(F9('c2'), W, HH, 'Fem kuber på en kubikcentimeter var, av vatten, aluminium, järn, bly och guld, med massorna 1, 2,7, 7,9, 11,3 och 19,3 gram.', ut);
+}
+
+// ---------- C3. Volymen med mätglas (förlopp, steg 1–4) ----------
+// Tre mätglas och en uträkning. Skalan på mätglaset: 0 vid botten, 10 cm³ per 18 enheter, streck var 10:e (långa) och
+// var 5:e (korta). Metallbiten hänger i en tråd.
+const C3_6 = { X: [56, 168, 280], BOT: 196, PER: 1.8 };
+{
+  const HH = 214, { X, BOT, PER } = C3_6, yV = v => BOT - 6 - v * PER;
+  let ut = '';
+  const glas = (cx, v, steg) => { let s = `  <g data-matglas="${steg}" data-volym="${v}">\n`;
+    s += `  <path d="M${cx - 14} ${r2(yV(v))}V${BOT - 2}H${cx + 14}V${r2(yV(v))}Z" fill="${VATSKA}" data-del="vatska"/>\n`;
+    s += `  <path d="M${cx - 19} 40H${cx - 15}V${BOT}H${cx + 15}V40" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round" data-del="glas"/>\n`;
+    s += rekt(cx - 28, BOT, 56, 7, GRA, `rx="2" stroke="${INK}" stroke-width="1.2" data-del="fot"`);
+    for (let m = 10; m <= 75; m += 5) s += linje(cx - 15, yV(m), cx - 15 + (m % 10 ? 5 : 9), yV(m), INK, 1, 'data-gradering="1"');
+    return s + '  </g>\n'; };
+  const avlas = (cx, v) => linje(cx + 17, yV(v), cx + 24, yV(v), INK, 1.2) + txt(cx + 27, yV(v) + 5, `${v} cm³`, `font-size="14" text-anchor="start" data-avlasning="${v}"`);
+  ut += steg6(X[0], 20, 1, 'läs av') + glas(X[0], 50, 1) + avlas(X[0], 50);
+  ut += steg6(X[1], 20, 2, 'sänk ner biten') + glas(X[1], 50, 2) + linje(X[1], 26, X[1], 60, INK, 1, 'data-trad="1"') + klump9(X[1], 66, 20, 13, GRA, 'data-bit="1"') + pil(X[1] - 26, 52, X[1] - 26, 84, INK, 1.6, 'data-ner="1"');
+  ut += steg6(X[2], 20, 3, 'läs av igen') + glas(X[2], 60, 3) + linje(X[2], 26, X[2], 180, INK, 1, 'data-trad="1"') + klump9(X[2], 186, 20, 13, GRA, 'data-bit="1"') + avlas(X[2], 60);
+  ut += steg6(384, 20, 4, 'volymen =') + txt(384, 104, '60 − 50 =', 'font-size="15"') + txt(384, 126, '10 cm³', 'font-size="16" font-weight="bold" data-svar="10"');
+  S9.skriv(F9('c3'), W, HH, 'Fyra steg: ett mätglas med vatten till 50 kubikcentimeter, en metallbit sänks ner, vattnet står vid 60, och bitens volym är 10 kubikcentimeter.', ut);
+}
+
+// ---------- C4. Flyta och sjunka (struktur) ----------
+// En bägare med vatten och ett tunt lager matolja överst. Korkbiten högt i oljeytan, isbiten med större delen under
+// vattenytan, järnspiken på botten. Densiteten vid varje, med en linje till ämnet, och enheten överst.
+const C4_6 = { cx: 118, top: 30, bot: 214, w: 170, olja: 84, vatten: 102 };
+{
+  const HH = 226, { cx, top, bot, w, olja, vatten } = C4_6, x1 = cx - w / 2, x2 = cx + w / 2;
+  let ut = bagare9(cx, top, bot, w, vatten);
+  ut += rekt(x1 + 1, olja, w - 2, vatten - olja, FARG9.olja, 'data-del="olja"') + linje(x1 + 1, vatten, x2 - 1, vatten, INK, 0.8, 'data-gransyta="1"');
+  ut += rekt(cx - 66, olja - 14, 30, 18, VED, `rx="3" stroke="${INK}" stroke-width="1.2" data-foremal="kork" data-topp="${olja - 14}" data-botten="${olja + 4}"`);
+  ut += rekt(cx + 4, vatten - 8, 32, 32, VATE, `rx="3" stroke="${INK}" stroke-width="1.2" data-foremal="is" data-topp="${vatten - 8}" data-botten="${vatten + 24}"`);
+  ut += `  <path d="M${cx - 30} ${bot - 9}H${cx + 34}L${cx + 44} ${bot - 6.5}L${cx + 34} ${bot - 4}H${cx - 30}Z" fill="${GRA}" stroke="${INK}" stroke-width="1.1" data-foremal="spik" data-botten="${bot - 4}"/>\n` +
+    rekt(cx - 34, bot - 14, 4, 15, GRA, `stroke="${INK}" stroke-width="1.1"`);
+  // densiteterna
+  ut += txt(252, 26, 'densitet (g/cm³)', 'font-size="14" font-weight="bold" text-anchor="start"');
+  const L = [['kork 0,2', [cx - 36, olja - 8], 58], ['olja 0,92', [x2 - 10, (olja + vatten) / 2], 92], ['is 0,92', [cx + 36, vatten + 10], 124], ['vatten 1,0', [x2 - 10, 160], 160], ['järn 7,9', [cx + 44, bot - 6.5], 204]];
+  for (const [t, p, y] of L) ut += linje(p[0] + 2, p[1], 246, y - 5, INK, 0.9, 'data-ledare="1"') + txt(252, y, t, `font-size="14" text-anchor="start" data-densitet="${t}"`);
+  S9.skriv(F9('c4'), W, HH, 'En bägare med vatten och olja överst, där en korkbit och en isbit flyter och en järnspik ligger på botten, med densiteten för varje ämne.', ut);
+}
+
+// ---------- C5. Vattenmolekyler i is och i vatten (struktur, jämförelse) ----------
+// Två lika stora rutor. Is: syreatomerna i hörnen av ett sexkantsnät (kant 27), alla molekyler vinklade och vridna lika
+// inom varje delgitter (den vridning som ger störst mellanrum), tydligt tomrum i sexkanterna. Flytande vatten: fler molekyler, tätare och oordnade (slumpade lägen och vinklar).
+const C5_6 = { y: 8, h: 186, x: [10, 230], w: 200, a: 27 };
+{
+  const HH = 222, { y, h, x, w, a } = C5_6, rnd = slump(66), IN = 15;
+  let ut = '';
+  // isen: tre rader med tre hela sexkanter (spetsen uppåt, varannan rad förskjuten), centrerade i rutan; hörnen i två
+  // delgitter (A: kant nedåt, B: kant uppåt). Hörn som delas av två sexkanter räknas en gång.
+  const dx = Math.sqrt(3) * a, bredd = 3.5 * dx, hojd = 5 * a, cx0 = x[0] + (w - bredd) / 2 + dx / 2, cy0 = y + (h - hojd) / 2 + a;
+  const hornAlla = [];
+  for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++) { const hx = cx0 + i * dx + (j % 2) * dx / 2, hy = cy0 + j * 1.5 * a;
+    for (let k = 0; k < 6; k++) { const g = rad(-90 + k * 60), p = { x: hx + a * Math.cos(g), y: hy + a * Math.sin(g), typ: [0, 2, 4].includes(k) ? 'B' : 'A' };
+      if (!hornAlla.some(q => Math.hypot(q.x - p.x, q.y - p.y) < 1)) hornAlla.push(p); } }
+  const horn = hornAlla;
+  // riktningen per delgitter: den som ger störst minsta avstånd mellan atomerna i olika molekyler
+  const atomer = (v) => horn.flatMap((p, i) => vattenGrupp(p.x, p.y, p.typ === 'A' ? v[0] : v[1]).map(at => ({ ...at, i })));
+  let bast = null;
+  const VAL = Array.from({ length: 24 }, (_, i) => i * 15);
+  for (const va of VAL) for (const vb of VAL) {
+    const at = atomer([va, vb]); let min = Infinity;
+    for (let i = 0; i < at.length; i++) for (let j = i + 1; j < at.length; j++) if (at[i].i !== at[j].i) min = Math.min(min, Math.hypot(at[i].x - at[j].x, at[i].y - at[j].y) - RADIE[at[i].typ] - RADIE[at[j].typ]);
+    if (!bast || min > bast.min) bast = { va, vb, min }; }
+  ut += rekt(x[0], y, w, h, 'none', `rx="6" stroke="${INK}" stroke-width="1.6" data-ruta="is"`);
+  ut += `  <g data-is="1" data-kant="${a}">\n` + horn.map(p => vatten8(p.x, p.y, p.typ === 'A' ? bast.va : bast.vb, `data-horn="${p.typ}"`)).join('') + '  </g>\n';
+  // flytande vatten: fler molekyler, tätare, slumpade
+  const n = Math.round(horn.length * 1.3);
+  const omr = [x[1] + IN, y + IN, x[1] + w - IN, y + h - IN];
+  const pkt = placera(rnd, n, omr, (px, py, ut0) => ut0.every(q => Math.hypot(q.x - px, q.y - py) >= 22), (px, py, ut0) => Math.min(...ut0.map(q => Math.hypot(q.x - px, q.y - py)), 60) * 0.02 + rnd(), 'm6-c5 vatten');
+  ut += rekt(x[1], y, w, h, 'none', `rx="6" stroke="${INK}" stroke-width="1.6" data-ruta="vatten"`);
+  ut += `  <g data-flytande="1">\n` + pkt.map(p => vatten8(p.x, p.y, Math.floor(rnd() * 360))).join('') + '  </g>\n';
+  ut += txt(x[0] + w / 2, y + h + 22, 'is', 'font-size="15" font-weight="bold"') + txt(x[1] + w / 2, y + h + 22, 'flytande vatten', 'font-size="15" font-weight="bold"');
+  M6.c5 = { is: horn.length, vatten: pkt.length, min: bast.min };
+  S9.skriv(F9('c5'), W, HH, 'Vattenmolekyler i is i ett öppet sexkantigt mönster med tomrum, bredvid tätare och oordnade vattenmolekyler i flytande vatten.', ut);
+}
+
+// ---------- C6. Vätebindningar (Fördjupning, struktur) ----------
+// Fyra vattenmolekyler som kulor och pinnar (D5:s färger: syre rött, väte ljust; C5 i m5: vinkeln 104,5°), i en
+// sicksack. En väteatom i varje molekyl pekar mot syreatomen i nästa; vätebindningen streckad. δ+ vid den väteatomen,
+// δ− vid syreatomen den pekar mot. Namnet ”vätebindning” en gång, med en linje till den mittersta.
+const C6_6 = { O: [[52, 132], [150, 84], [252, 136], [352, 88]], rO: 12, rH: 8, L: 28 };
+{
+  const HH = 196, { O, rO, rH, L } = C6_6;
+  let ut = '';
+  const vinkel = (p, q) => Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI;
+  const mol = O.map((o, i) => {
+    // donatorväte mot nästa syre; det andra vätet 104,5° bort, åt det håll som är bort från kedjan (växlar upp/ned)
+    const g = i < O.length - 1 ? vinkel(o, O[i + 1]) : vinkel(O[i - 1], o) - 40;
+    const s = i % 2 ? -1 : 1, g2 = g + s * VINKEL;
+    return { o, h: [pa(o, L, g), pa(o, L, g2)], g }; });
+  mol.forEach((m, i) => { ut += `  <g data-kulmodell="1" data-vinkel="${VINKEL}" data-molekyl="${i + 1}">\n` + m.h.map(h => linje(m.o[0], m.o[1], h[0], h[1], GRA, 4)).join('') +
+    cirkel(m.o[0], m.o[1], rO, SYRE, INK, 1.2, 'data-atom="O"') + m.h.map((h, k) => cirkel(h[0], h[1], rH, VATE, INK, 1.2, `data-atom="H" data-donator="${k === 0 && i < 3 ? 1 : 0}"`)).join('') + '  </g>\n'; });
+  for (let i = 0; i < 3; i++) { const h = mol[i].h[0], o = O[i + 1], g = vinkel(h, o), p = pa(h, rH + 3, g), q = pa(o, rO + 3, g + 180);
+    ut += linje(p[0], p[1], q[0], q[1], INK, 1.6, `${STRECK9} data-vatebindning="${i + 1}"`);
+    // δ+ vid vätet, δ− vid syret: på den sida av bindningen som är bort från molekylernas andra väte
+    const n = [-Math.sin(rad(g)), Math.cos(rad(g))], sd = i % 2 ? -1 : 1;
+    ut += txt(h[0] + sd * n[0] * 18, h[1] + sd * n[1] * 18 + 5, 'δ+', 'font-size="15" data-delta="+"') + txt(o[0] + sd * n[0] * 22 - Math.cos(rad(g)) * 4, o[1] + sd * n[1] * 22 + 5, 'δ−', 'font-size="15" data-delta="−"'); }
+  { const h = mol[1].h[0], o = O[2], m = [(h[0] + o[0]) / 2, (h[1] + o[1]) / 2];
+    ut += linje(m[0] + 3, m[1] + 6, 236, 176, INK, 0.9, 'data-ledare="1"') + txt(236, 190, 'vätebindning', 'font-size="15"'); }
+  M6.c6 = { mol, O };
+  S9.skriv(F9('c6'), W, HH, 'Fyra vattenmolekyler där väteatomen i en molekyl är bunden med en streckad vätebindning till syreatomen i nästa.', ut);
+}
+
+// ---------- D1. Vilka metaller som dras till en magnet (struktur) ----------
+// Stavmagneten stående i mitten. Till vänster järn, kobolt, nickel och en stålspik med korta streck mot magneten; till
+// höger aluminium, koppar, silver och guld som ligger kvar. Namnet under varje bit, färger som liknar metallen.
+const D1_6 = { drar: [['järn', FARG9.jarn, 70, 64], ['kobolt', FARG9.kobolt, 158, 64], ['nickel', FARG9.nickel, 70, 150], ['stålspik', FARG9.stal, 158, 150]],
+  kvar: [['aluminium', FARG9.aluminium, 282, 64], ['koppar', FARG9.koppar, 370, 64], ['silver', FARG9.silver, 282, 150], ['guld', FARG9.guld, 370, 150]] };
+{
+  const HH = 196, MX = 220;
+  let ut = magnet9(MX, 30, 28, 128);
+  const bit = (namn, farg, x, y, drar) => { let s = `  <g data-metall="${namn}" data-drar="${drar ? 1 : 0}">\n`;
+    if (namn === 'stålspik') s += `  <path d="M${x - 26} ${y - 3}H${x + 18}L${x + 28} ${y}L${x + 18} ${y + 3}H${x - 26}Z" fill="${farg}" stroke="${INK}" stroke-width="1.1"/>\n` + rekt(x - 29, y - 9, 4, 18, farg, `stroke="${INK}" stroke-width="1.1"`);
+    else if (namn === 'nickel' || namn === 'silver') s += `  <ellipse cx="${x}" cy="${y}" rx="17" ry="12" fill="${farg}" stroke="${INK}" stroke-width="1.2"/>\n`;
+    else s += klump9(x, y, 34, 24, farg);
+    // dragningen: tre korta streck på bitens sida mot magneten
+    if (drar) for (const dy of [-7, 0, 7]) s += linje(x - (namn === 'stålspik' ? 44 : 34), y + dy, x - (namn === 'stålspik' ? 36 : 24), y + dy, INK, 1.4, 'data-drag="1"');
+    return s + '  </g>\n' + txt(x, y + 32, namn, 'font-size="15"'); };
+  for (const [n, f, x, y] of D1_6.drar) ut += bit(n, f, x, y, true);
+  for (const [n, f, x, y] of D1_6.kvar) ut += bit(n, f, x, y, false);
+  S9.skriv(F9('d1'), W, HH, 'En magnet med järn, kobolt, nickel och stål som dras till den, och aluminium, koppar, silver och guld som inte gör det.', ut);
+}
+
+// ---------- D2. Järn ur svavel (förlopp, steg 1–3) ----------
+// Tre kolumner. 1: ett papper med grå järnfilspån (korta streck) och gult svavelpulver (prickar). 2: magneten (liggande,
+// som i D1) förs över, med en pil. 3: filspånen sitter på magnetens ände, svavlet ligger kvar på papperet.
+{
+  const HH = 172, X = [74, 220, 366], PY = 140, rnd = slump(68);
+  let ut = '';
+  const papper = cx => `  <path d="M${cx - 62} ${PY + 14}L${cx - 48} ${PY - 12}H${cx + 62}L${cx + 48} ${PY + 14}Z" fill="${VATE}" stroke="${INK}" stroke-width="1.3" data-del="papper"/>\n`;
+  const spar = Array.from({ length: 34 }, () => [rnd() * 80 - 40, rnd() * 16 - 8, rnd() * 180]);
+  const sv = Array.from({ length: 38 }, () => [rnd() * 84 - 42, rnd() * 18 - 9]);
+  const filspan = (x, y, g) => linje(x - 3 * Math.cos(rad(g)), y - 3 * Math.sin(rad(g)), x + 3 * Math.cos(rad(g)), y + 3 * Math.sin(rad(g)), KOL, 2, 'data-filspan="1"');
+  const svavel = (x, y) => cirkel(x, y, 2.1, FARG9.svavel, INK, 0.5, 'data-svavel="1"');
+  // 1
+  ut += steg6(X[0], 18, 1, 'blandning') + `  <g data-steg-del="1">\n` + papper(X[0]) + sv.map(([dx, dy]) => svavel(X[0] + dx, PY + dy)).join('') + spar.map(([dx, dy, g]) => filspan(X[0] + dx, PY + dy, g)).join('') + '  </g>\n';
+  // 2
+  ut += steg6(X[1], 18, 2, 'för magneten över') + `  <g data-steg-del="2">\n` + papper(X[1]) + sv.map(([dx, dy]) => svavel(X[1] + dx, PY + dy)).join('') + spar.slice(8).map(([dx, dy, g]) => filspan(X[1] + dx, PY + dy, g)).join('');
+  ut += magnet9(X[1] - 40, 74, 80, 24, false) + spar.slice(0, 8).map(([dx, , g], k) => filspan(X[1] - 30 + dx * 0.7, 96 + (k % 4) * 6, g)).join('') + pil(X[1] - 44, 50, X[1] + 44, 50, INK, 1.8, 'data-rorelse="1"') + '  </g>\n';
+  // 3
+  ut += steg6(X[2], 18, 3, 'järnet fastnar,') + txt(X[2], 36, 'svavlet blir kvar', 'font-size="14"') + `  <g data-steg-del="3">\n` + papper(X[2]) + sv.map(([dx, dy]) => svavel(X[2] + dx, PY + dy)).join('');
+  ut += magnet9(X[2] - 40, 74, 80, 24, false) + spar.map(([dx, dy, g], k) => filspan(X[2] - 38 + (k % 12) * 3.4 + (k % 3), 89 + Math.floor(k / 12) * 4.5 + (k % 2) * 1.5, g)).join('') + '  </g>\n';
+  ut += linje(147, 26, 147, HH - 6, INK, 1, 'data-del="delare"') + linje(293, 26, 293, HH - 6, INK, 1, 'data-del="delare"');
+  S9.skriv(F9('d2'), W, HH, 'Tre steg: en blandning av grå järnfilspån och gult svavelpulver, en magnet förs över, och järnet fastnar på magneten medan svavlet ligger kvar.', ut);
+}
+
+// ---------- D3. De tre gasproven (struktur) ----------
+// Tre provrör bredvid varandra med gasens namn ovanför och vad man ser under. Koldioxid: ett glasrör ner i grumligt
+// kalkvatten (ljust med prickar), bubblor. Syrgas: en trästicka med låga i röret. Vätgas: en brinnande tändsticka vid
+// mynningen och ”poff”.
+{
+  const HH = 238, X = [74, 220, 366], top = 52, bot = 186;
+  let ut = '';
+  const ror = (cx, tag) => `  <path d="M${cx - 17} ${top}V${bot - 15}A15 15 0 0 0 ${cx + 15} ${bot - 15}V${top}" fill="none" stroke="${INK}" stroke-width="1.8" ${tag}/>\n` +
+    `  <path d="M${cx - 20} ${top - 2}H${cx - 14}M${cx + 12} ${top - 2}H${cx + 18}" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>\n`;
+  // koldioxid
+  { const cx = X[0] - 1, ny = 116;
+    ut += `  <g data-gasprov="koldioxid">\n` + `  <path d="M${cx - 15} ${ny}V${bot - 15}A15 15 0 0 0 ${cx + 15} ${bot - 15}V${ny}Z" fill="${VATE}" data-kalkvatten="grumligt"/>\n`;
+    for (const [dx, dy] of [[-8, 130], [5, 138], [-3, 150], [9, 158], [-9, 164], [2, 172], [7, 124], [-5, 178]]) ut += cirkel(cx + dx, dy, 1.6, KALK, KALK, 0.5, 'data-grums="1"');
+    ut += ror(cx, '') + `  <path d="M${cx + 50} 32H${cx + 4}V${bot - 26}" fill="none" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>\n  <path d="M${cx + 50} 32H${cx + 4}V${bot - 26}" fill="none" stroke="${VATE}" stroke-width="2.4" stroke-linejoin="round" data-del="glasror"/>\n`;
+    for (const [dx, y, r] of [[2, 150, 3], [-2, 136, 2.6], [3, 124, 2.2]]) ut += cirkel(cx + dx, y, r, VATE, INK, 0.9, 'data-bubbla="1"');
+    ut += '  </g>\n'; }
+  // syrgas: stickan snett ner i röret, lågan vid änden
+  { const cx = X[1];
+    ut += `  <g data-gasprov="syrgas">\n` + ror(cx, '') + linje(cx + 40, 14, cx - 2, 120, VED, 4.5, 'data-del="sticka"') + flamma9(cx - 4, 140, 30, 'data-flammar="1"') + '  </g>\n'; }
+  // vätgas: tändstickan vid mynningen och ”poff”
+  { const cx = X[2];
+    ut += `  <g data-gasprov="vatgas">\n` + ror(cx, '') + linje(cx + 46, 30, cx + 16, 44, VED, 3.5, 'data-del="tandsticka"') + flamma9(cx + 12, 46, 18) + txt(cx - 28, 52, 'poff', 'font-size="16" font-style="italic" font-weight="bold" text-anchor="end" data-poff="1"') + '  </g>\n'; }
+  [['koldioxid', 'kalkvattnet grumlas'], ['syrgas', 'stickan flammar upp'], ['vätgas', 'en liten smäll']].forEach(([gas, under], i) => {
+    ut += txt(X[i], i === 0 ? 14 : 14, gas, `font-size="15" font-weight="bold" data-gas="${gas}"`) + txt(X[i], bot + 26, under, `font-size="14" data-under="${gas}"`); });
+  S9.skriv(F9('d3'), W, HH, 'Tre provrör: koldioxid gör kalkvatten grumligt, en glödande trästicka flammar upp i syrgas, och vätgas ger en liten smäll när en tändsticka hålls vid mynningen.', ut);
+}
+
+// ---------- Kontroll av delkapitel m6, räknat ur de skrivna filerna ----------
+{
+  const las9 = id => S9.las(F9(id)), antal = (t, re) => (t.match(re) || []).length;
+  const TILL9 = new Set([INK, SIGN, VATE, GRA, KALK, SYRE, KOL, VATSKA, GUL, VED, KVAVE, ...Object.values(FARG9), '#ffffff', 'none'].map(s => s.toLowerCase()));
+  const ID9 = ['a1', 'a2', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3'];
+  for (const id of ID9) {
+    const s = las9(id), namn = 'm6-' + id.toUpperCase(), vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
+    kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 250, `${vb[1]} × ${vb[2]}`);
+    const fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
+    kolla(`${namn} minsta text`, Math.min(...fs) >= MINTEXT, `${Math.min(...fs)} enheter`);
+    const farg = [...s.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map(m => m[1].toLowerCase()), utanfor = [...new Set(farg.filter(f => !TILL9.has(f)))];
+    kolla(`${namn} palett`, !utanfor.length, utanfor.length ? 'utanför: ' + utanfor.join(', ') : `${new Set(farg).size} färger, alla i paletten`);
+    kolla(`${namn} platt`, !/<image\b/.test(s) && !/<(linearGradient|radialGradient|filter|pattern|clipPath)\b|opacity=/.test(s), 'inga gradienter, filter, urklipp, bilder eller genomskinlighet');
+  }
+  { const s = las9('a1'), st = [1, 2, 3].every(n => antal(s, new RegExp(`data-steg-del="${n}" data-pulver="[AB]"`, 'g')) === 2 && new RegExp(`data-steg="${n}"`).test(s));
+    kolla('m6-A1 stegen', st && /data-pulver="A" data-lampa="tand"/.test(s) && /data-pulver="B" data-lampa="slackt"/.test(s) && /data-pulver="A" data-sked="vitt"/.test(s) && /data-pulver="B" data-sked="brunt"/.test(s) && antal(s, /data-strale=/g) > 0 && !/data-strale/.test(s.split('data-lampa="slackt"')[1].split('data-steg-del="3"')[0]),
+      'steg 1–3 i kolumnerna A och B; lampan tänd vid A, släckt vid B; A vitt och B brunt i skeden'); }
+  { const s = las9('a2'), o = [...s.matchAll(/data-del="([^"]+)" data-ordning="(\d)"/g)].map(m => m[1]).join(', ');
+    kolla('m6-A2 delarna', o === A2_6.map(a => a[0]).join(', '), o); }
+  { const s = las9('b1'), del = f => (s.split(`data-form="${f}"`)[1] || '').split('data-form=')[0], n = f => antal(del(f), /data-partikel="1"/g);
+    kolla('m6-B1 formerna', n('fast') === 20 && n('flytande') === 21 && n('gas') === 6 && antal(del('fast'), /data-vibration/g) > 0 && antal(del('flytande'), /<line[^>]*data-rorelse="9"/g) === 6 && antal(del('gas'), /<line[^>]*data-rorelse="18"/g) === 6 && !/data-vatten/.test(s),
+      `fast ${n('fast')} i mönster med vibrationsstreck, flytande ${n('flytande')} med korta pilar, gas ${n('gas')} med längre pilar; inga vattenmolekyler`); }
+  { const s = las9('b2'), upp = [...s.matchAll(/<line[^>]*data-varme="upp" data-namn="([^"]+)"/g)].map(m => m[1]).sort().join(', '), av = [...s.matchAll(/<line[^>]*data-varme="av" data-namn="([^"]+)"/g)].map(m => m[1]).sort().join(', ');
+    const f = t => (s.match(new RegExp(`<line[^>]*data-varme="${t}"[^>]*>`, 'g')) || []).every(l => l.includes(`stroke="${t === 'upp' ? VARM9 : KALL9}"`));
+    kolla('m6-B2 övergångarna', upp === 'förångas, smälta, sublimera' && av === 'kondensera, stelna, utan namn' && f('upp') && f('av') && /tar upp värme/.test(s) && /avger värme/.test(s) && /\(frost\)/.test(s),
+      `tar upp värme (rött): ${upp}; avger värme (blått): ${av}, ”(frost)”; förklaringen under`); }
+  // vattnet vinklat (B3, C5)
+  for (const id of ['b3', 'c5']) { const s = las9(id); let ok = true, n = 0;
+    for (const m of s.matchAll(/<g data-vatten="1"[\s\S]*?\n  <\/g>/g)) { n++; const c = [...m[0].matchAll(/cx="([\d.-]+)" cy="([\d.-]+)" r="([\d.]+)"/g)].map(x => x.slice(1).map(Number)), O = c.find(x => x[2] === 8.5), H = c.filter(x => x[2] === 5.5);
+      const v = Math.abs(Math.atan2(H[0][1] - O[1], H[0][0] - O[0]) - Math.atan2(H[1][1] - O[1], H[1][0] - O[0])) * 180 / Math.PI; if (Math.abs(Math.min(v, 360 - v) - VINKEL) > 0.5) ok = false; }
+    kolla(`m6-${id.toUpperCase()} vattnet vinklat`, ok && n > 0, `${n} vattenmolekyler, alla med 104,5°`); }
+  { const s = las9('b3'), k = s.split('data-sida="kokning"')[1] || '';
+    kolla('m6-B3 avdunstning och kokning', antal(s, /data-lamnar="1"/g) === 3 && antal(k, /data-bubbla="1"/g) >= 8 && /bara från ytan/.test(s) && /i hela vätskan/.test(s), `3 molekyler lämnar ytan; ${antal(k, /data-bubbla="1"/g)} bubblor i hela vätskan`); }
+  { const s = las9('b4'), v = [...s.matchAll(/data-varde="(\d)" data-y="([\d.]+)"/g)].map(m => [+m[1], +m[2]]), rad = [0, 3, 6].map(i => v.slice(i, i + 3));
+    const k = B4_6.rader.map(r => r[2]), steg = (k[0] - k[1]) / (k[1] - k[2]);
+    kolla('m6-B4 skalorna', antal(s, /data-termometer="1"/g) === 3 && rad.every(r => r.length === 3 && new Set(r.map(x => x[1])).size === 1) && /212 °F/.test(s) && /−460 °F/.test(s) && /373 K/.test(s) && Math.abs(steg - 100 / 273) < 0.001,
+      'tre termometrar; varje linje på samma höjd i alla tre; 100/273 °C mellan linjerna som i kelvin'); }
+  { const s = las9('b5'), p = [...s.matchAll(/data-plata="(\d+)"[^>]*/g)], y = t => r2(B5_6.yT(t));
+    kolla('m6-B5 kurvan', p.length === 2 && new RegExp(`y1="${y(0)}" x2="[\\d.]+" y2="${y(0)}" stroke="${SIGN}"`).test(s) && new RegExp(`y1="${y(100)}" x2="[\\d.]+" y2="${y(100)}" stroke="${SIGN}"`).test(s) && /is smälter/.test(s) && /vatten kokar/.test(s) && !/data-tick="[^-01]/.test(s.split('data-axel="tid"')[1] || ''),
+      'vågrätt vid 0 °C (is smälter) och 100 °C (vatten kokar); inga siffror på tidsaxeln'); }
+  { const s = las9('c1'), p = [...s.matchAll(/data-smaltpunkt="(-?\d+)" data-y="([\d.]+)"/g)].map(m => [+m[1], +m[2]]);
+    const ok = p.length === 5 && p.every(([t, y]) => Math.abs(y - M6.c1.yT(t)) < 0.01), sort = [...s.matchAll(/data-sort="([^"]+)"/g)].map(m => m[1]).join(', ');
+    kolla('m6-C1 smältpunkterna', ok && sort === 'metall, salt, molekyler, metall, molekyler' && /data-rumstemperatur/.test(s), `fem punkter i rätt skala (−273 till 1 600 °C); sorterna ${sort}; rumstemperaturen streckad`); }
+  { const s = las9('c2'), m = [...s.matchAll(/data-massa="(\w+|järn)">([^<]+)</g)].map(x => `${x[1]} ${x[2]}`).join(', ');
+    kolla('m6-C2 kuberna', antal(s, /data-kub="[^"]+" data-sida="38"/g) === 5 && antal(s, />1 cm³</g) === 5 && m === 'vatten 1 g, aluminium 2,7 g, järn 7,9 g, bly 11,3 g, guld 19,3 g', `fem lika stora kuber; ${m}`); }
+  { const s = las9('c3'), v = [...s.matchAll(/data-matglas="(\d)" data-volym="(\d+)"/g)].map(m => m[2]).join(',');
+    kolla('m6-C3 stegen', [1, 2, 3, 4].every(n => new RegExp(`data-steg="${n}"`).test(s)) && v === '50,50,60' && /data-avlasning="50"/.test(s) && /data-avlasning="60"/.test(s) && /60 − 50 =/.test(s) && /data-svar="10"/.test(s), `steg 1–4; vattnet ${v} cm³; 60 − 50 = 10 cm³`); }
+  { const s = las9('c4'), f = n => { const m = s.match(new RegExp(`data-foremal="${n}"(?: data-topp="([\\d.]+)")? data-botten="([\\d.]+)"`)); return m && { topp: +m[1], botten: +m[2] }; };
+    const k = f('kork'), is = f('is'), sp = f('spik'), o = C4_6;
+    kolla('m6-C4 flyta och sjunka', k.botten < o.vatten && k.topp < o.olja && (o.vatten - is.topp) < (is.botten - o.vatten) && sp.botten > o.bot - 6 && antal(s, /data-densitet=/g) === 5,
+      'korken högt i oljeytan, isen med större delen under vattenytan, spiken på botten; fem densiteter'); }
+  { const s = las9('c5'); kolla('m6-C5 is och vatten', M6.c5.vatten > M6.c5.is && M6.c5.min > 2, `is ${M6.c5.is} molekyler i sexkantsnät (kant ${C5_6.a}), flytande ${M6.c5.vatten}; minsta mellanrum ${r2(M6.c5.min)}`); }
+  { const s = las9('c6'), { mol, O } = M6.c6;
+    const pekar = mol.slice(0, 3).every((m, i) => { const h = m.h[0], g1 = Math.atan2(h[1] - m.o[1], h[0] - m.o[0]), g2 = Math.atan2(O[i + 1][1] - m.o[1], O[i + 1][0] - m.o[0]); return Math.abs(g1 - g2) < 0.01; });
+    const vink = mol.every(m => { const a = Math.atan2(m.h[0][1] - m.o[1], m.h[0][0] - m.o[0]) - Math.atan2(m.h[1][1] - m.o[1], m.h[1][0] - m.o[0]), v = Math.abs(a * 180 / Math.PI); return Math.abs(Math.min(v, 360 - v) - VINKEL) < 0.5; });
+    kolla('m6-C6 vätebindningarna', pekar && vink && antal(s, /data-vatebindning=/g) === 3 && antal(s, /data-delta="\+"/g) === 3 && antal(s, /data-delta="−"/g) === 3 && /vätebindning</.test(s),
+      'fyra vinklade molekyler; väte pekar mot nästa syre; tre streckade vätebindningar med δ+ och δ−'); }
+  { const s = las9('d1'), d = [...s.matchAll(/data-metall="([^"]+)" data-drar="1"/g)].map(m => m[1]).join(', '), k = [...s.matchAll(/data-metall="([^"]+)" data-drar="0"/g)].map(m => m[1]).join(', ');
+    kolla('m6-D1 metallerna', d === 'järn, kobolt, nickel, stålspik' && k === 'aluminium, koppar, silver, guld' && antal(s, /data-drag="1"/g) === 12, `dras: ${d}; ligger kvar: ${k}`); }
+  { const s = las9('d2'), del = n => (s.split(`data-steg-del="${n}"`)[1] || '').split('data-steg-del=')[0], f = n => antal(del(n), /data-filspan="1"/g), sv = n => antal(del(n), /data-svavel="1"/g);
+    kolla('m6-D2 stegen', [1, 2, 3].every(n => new RegExp(`data-steg="${n}"`).test(s)) && f(1) === f(3) && sv(1) === sv(3) && /data-magnet/.test(del(2)) && /data-magnet/.test(del(3)),
+      `steg 1–3; ${f(1)} filspån och ${sv(1)} svavelkorn; i steg 3 sitter filspånen på magneten och svavlet ligger kvar`); }
+  { const s = las9('d3'); kolla('m6-D3 gasproven', ['koldioxid', 'syrgas', 'vatgas'].every(g => s.includes(`data-gasprov="${g}"`)) && /data-kalkvatten="grumligt"/.test(s) && /data-flammar="1"/.test(s) && /data-poff="1"/.test(s) && ['kalkvattnet grumlas', 'stickan flammar upp', 'en liten smäll'].every(t => s.includes(`>${t}<`)),
+      'koldioxid i grumligt kalkvatten, stickan flammar upp i syrgas, poff vid vätgas; texterna under'); }
+}
+// ===== m6 slut =====
+
 const fel = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'OK ' : 'FEL'} ${k.namn}: ${k.info}`));
-console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)}, ${S7.antal} till ${path.relative(path.join(__dirname, '..'), UT7)}, ${S8.antal} till ${path.relative(path.join(__dirname, '..'), UT8)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
+console.log(`\n${S.antal} filer skrivna till ${path.relative(path.join(__dirname, '..'), UT)}, ${S2.antal} till ${path.relative(path.join(__dirname, '..'), UT2)}, ${S3.antal} till ${path.relative(path.join(__dirname, '..'), UT3)}, ${S4.antal} till ${path.relative(path.join(__dirname, '..'), UT4)}, ${S5.antal} till ${path.relative(path.join(__dirname, '..'), UT5)}, ${S6.antal} till ${path.relative(path.join(__dirname, '..'), UT6)}, ${S7.antal} till ${path.relative(path.join(__dirname, '..'), UT7)}, ${S8.antal} till ${path.relative(path.join(__dirname, '..'), UT8)}, ${S9.antal} till ${path.relative(path.join(__dirname, '..'), UT9)} – ${fel.length ? fel.length + ' FEL' : 'alla kontroller gröna'}`);
 process.exitCode = fel.length ? 1 : 0;

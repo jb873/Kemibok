@@ -41,6 +41,7 @@ const DK = {
   m3: { mapp: `${MATERIA}/grundamnen-molekyler`, leverans: 'doc/leveranser/grundamnen-molekyler' },
   m4: { mapp: `${MATERIA}/periodiska-systemet`, leverans: 'doc/leveranser/periodiska-systemet' },
   m5: { mapp: `${MATERIA}/joner-och-bindningar`, leverans: 'doc/leveranser/joner-och-bindningar' },
+  m6: { mapp: `${MATERIA}/amnens-egenskaper`, leverans: 'doc/leveranser/amnens-egenskaper' },
   h1: { mapp: `${HU}/hallbar-utveckling`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
@@ -66,6 +67,10 @@ const TEXTER = [
   ['m5', 'b', 'jonbindning', 'Kap1-D5-B-Jonbindning-alla-nivaer-v1.md'],
   ['m5', 'c', 'kovalent-bindning', 'Kap1-D5-C-Kovalent-bindning-alla-nivaer-v1.md'],
   ['m5', 'd', 'metallbindning', 'Kap1-D5-D-Metallbindning-alla-nivaer-v1.md'],
+  ['m6', 'a', 'undersoka', 'Kap1-D6-A-Undersoka-egenskaper-alla-nivaer-v1.md'],
+  ['m6', 'b', 'aggregationsformer', 'Kap1-D6-B-Aggregationsformer-alla-nivaer-v1.md'],
+  ['m6', 'c', 'smaltpunkt-densitet', 'Kap1-D6-C-Smaltpunkt-kokpunkt-densitet-alla-nivaer-v1.md'],
+  ['m6', 'd', 'magnetism-analys', 'Kap1-D6-D-Magnetism-och-analys-alla-nivaer-v1.md'],
   ['h1', 'a', 'hallbar-utveckling', 'Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md'],
   ['h1', 'b', 'globala-malen', 'Kap4-D1-B-Globala-malen-alla-nivaer-v1.md'],
   ['h1', 'c', 'forsiktighetsprincipen', 'Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v1.md'],
@@ -118,6 +123,13 @@ function lop(s) {
 const ORD = /^[a-zåäö]+(?: [a-zåäö]+)*$/;
 const arOrdformel = s => { const d = s.split(' → '); return d.length === 2 && d.every(x => x.split(' + ').every(t => ORD.test(t))); };
 const ordTex = s => s.split(' → ').map(x => x.split(' + ').map(t => `\\text{${t}}`).join(' + ')).join(' \\rightarrow ');
+// ett stycke som är ett helt matematiskt uttryck i ord och tal ("densitet = massa / volym", "(80 + 82 + 81) / 3 = 81 °C"):
+// en formel på egen rad som ordformeln (DEL 8.3), med vanlig MathJax (DEL 8.1): orden i \text{}, decimalkomma {,},
+// · → \cdot, ≈ → \approx, enheten °C/°F som ^{\circ}\text{C} (gradtecknet i \text{} blir en lös ring) (från Materia D6, 2026-12-16)
+const MATTE = /^[A-Za-zÅÄÖåäö0-9 ()+\-−·\/=≈,°]+$/;
+const arMatte = s => MATTE.test(s) && /[=≈]/.test(s);
+const matteTex = s => s.replace(/(\d+(?:,\d+)?)|\s*°([CF])|([A-Za-zÅÄÖåäö]+(?: [A-Za-zÅÄÖåäö]+)*)|[·≈−]/g, (m, tal, enhet, ord) =>
+  tal ? tal.replace(',', '{,}') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m]);
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {
@@ -126,6 +138,7 @@ function formler(bocker) {
     a.block = a.block.map(b => {
       if (b.kommentar || arNormrutan(b)) return b;
       // ett stycke som är en hel ordformel: en formel på egen rad med pilen \rightarrow (KOMPONENTER DEL 8.3)
+      if (b.typ === 'text' && arMatte(ren(b.text))) return { typ: 'text', text: `\\[${matteTex(ren(b.text))}\\]` };
       if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };

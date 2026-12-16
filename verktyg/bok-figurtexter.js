@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m5 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m6 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -526,5 +526,83 @@ module.exports = {
   'm5-d5': {
     "fordjupning": "Varje kolatom är bunden till tre andra. Den fjärde valenselektronen kan röra sig längs lagret.",
     "alt": "Lager av kolatomer i sexkanter i grafit, där en elektron per kolatom kan röra sig längs lagret."
+  },
+  'm6-a1': {
+    "standard": "Pulver A:s lösning leder ström och pulvret förändras inte av värmen. Pulver B smälter och blir brunt.",
+    "enkel": "Följ siffrorna. Två test avslöjar vilket pulver som är salt.",
+    "alt": "Tre steg: två pulver löses i lika mycket vatten, lösning A får en lampa att lysa men inte lösning B, och när pulvren värms förblir A vitt medan B smälter och blir brunt."
+  },
+  'm6-a2': {
+    "standard": "Labbrapporten följer samma ordning som undersökningen.",
+    "enkel": "Sju delar, i den här ordningen.",
+    "alt": "Labbrapportens sju delar i ordning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion, med en kort förklaring till varje del."
+  },
+  'm6-b1': {
+    "standard": "I fast form vibrerar partiklarna på sina platser, i flytande form glider de förbi varandra och i gasform rör de sig fritt.",
+    "enkel": "Samma partiklar, tre olika sätt att röra sig.",
+    "alt": "Tre kärl med partiklar: tätt i ett mönster i fast form, tätt men oordnat i flytande form och långt isär i gasform."
+  },
+  'm6-b2': {
+    "standard": "Att smälta och förånga kräver värme. När ämnet stelnar eller kondenserar avges lika mycket värme.",
+    "enkel": "Orden för när ett ämne byter form.",
+    "alt": "Fast, flytande och gas med pilar emellan: smälta och stelna, förångas och kondensera, sublimera från fast till gas och direkt från gas till fast som frost."
+  },
+  'm6-b3': {
+    "standard": "Vid avdunstning lämnar molekyler ytan. Vid kokning bildas gasbubblor i hela vätskan.",
+    "enkel": "Avdunstning från ytan, kokning i hela vätskan.",
+    "alt": "Till vänster lämnar enstaka molekyler en vattenyta. Till höger bildas gasbubblor i hela det kokande vattnet."
+  },
+  'm6-b4': {
+    "standard": "Samma tre temperaturer på de tre skalorna. Kelvinskalan börjar vid absoluta nollpunkten.",
+    "enkel": "Tre skalor, samma temperaturer.",
+    "alt": "Tre termometrar för Celsius, kelvin och Fahrenheit med vattnets kokpunkt, vattnets fryspunkt och absoluta nollpunkten markerade på alla tre."
+  },
+  'm6-b5': {
+    "fordjupning": "Medan isen smälter och vattnet kokar står temperaturen still. Värmen går åt till att flytta isär molekylerna.",
+    "alt": "Uppvärmningskurva för vatten där temperaturen står still vid 0 °C medan isen smälter och vid 100 °C medan vattnet kokar."
+  },
+  'm6-c1': {
+    "standard": "Ämnen av molekyler har ofta låg smältpunkt. Salter och de flesta metaller har hög.",
+    "enkel": "Ju hårdare partiklarna hålls ihop, desto högre smältpunkt.",
+    "alt": "En temperaturskala med smältpunkterna för syre, kvicksilver, vatten, natriumklorid och järn, och vilken sorts ämne varje är."
+  },
+  'm6-c2': {
+    "standard": "Lika stor volym, olika massa. Densiteten är massan för varje kubikcentimeter.",
+    "enkel": "Alla kuberna är lika stora, men guldet har nästan 20 gånger större massa än vattnet.",
+    "alt": "Fem kuber på en kubikcentimeter var, av vatten, aluminium, järn, bly och guld, med massorna 1, 2,7, 7,9, 11,3 och 19,3 gram."
+  },
+  'm6-c3': {
+    "standard": "Vattenytan stiger lika mycket som bitens volym.",
+    "enkel": "Följ siffrorna. Skillnaden är bitens volym.",
+    "alt": "Fyra steg: ett mätglas med vatten till 50 kubikcentimeter, en metallbit sänks ner, vattnet står vid 60, och bitens volym är 10 kubikcentimeter."
+  },
+  'm6-c4': {
+    "standard": "Det som har lägre densitet än vattnet flyter. Det som har högre sjunker.",
+    "enkel": "Kork, olja och is flyter. Järn sjunker.",
+    "alt": "En bägare med vatten och olja överst, där en korkbit och en isbit flyter och en järnspik ligger på botten, med densiteten för varje ämne."
+  },
+  'm6-c5': {
+    "standard": "I is sitter molekylerna i ett glest mönster. Samma massa tar större plats, och isen flyter.",
+    "enkel": "Isen har mer tomrum än vattnet.",
+    "alt": "Vattenmolekyler i is i ett öppet sexkantigt mönster med tomrum, bredvid tätare och oordnade vattenmolekyler i flytande vatten."
+  },
+  'm6-c6': {
+    "fordjupning": "Den svagt positiva väteatomen dras till den svagt negativa syreatomen i nästa molekyl. Det är en vätebindning.",
+    "alt": "Fyra vattenmolekyler där väteatomen i en molekyl är bunden med en streckad vätebindning till syreatomen i nästa."
+  },
+  'm6-d1': {
+    "standard": "Järn, kobolt och nickel dras till en magnet, och stål som mest är järn. De flesta andra metaller gör det inte.",
+    "enkel": "Fyra fastnar, fyra fastnar inte.",
+    "alt": "En magnet med järn, kobolt, nickel och stål som dras till den, och aluminium, koppar, silver och guld som inte gör det."
+  },
+  'm6-d2': {
+    "standard": "Magneten drar ut järnet ur blandningen. Svavlet blir kvar.",
+    "enkel": "Följ siffrorna. Magneten sorterar.",
+    "alt": "Tre steg: en blandning av grå järnfilspån och gult svavelpulver, en magnet förs över, och järnet fastnar på magneten medan svavlet ligger kvar."
+  },
+  'm6-d3': {
+    "standard": "Tre färglösa gaser avslöjas av tre olika prov.",
+    "enkel": "Kalkvatten, glödande sticka och knallgasprov.",
+    "alt": "Tre provrör: koldioxid gör kalkvatten grumligt, en glödande trästicka flammar upp i syrgas, och vätgas ger en liten smäll när en tändsticka hålls vid mynningen."
   }
 };
