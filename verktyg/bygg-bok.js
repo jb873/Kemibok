@@ -34,7 +34,7 @@ const N = require('./lib-notation.js');
 const FIG = require('./bok-figurtexter.js');
 const KOLL = process.argv.includes('--koll');
 
-const MATERIA = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel';
+const MATERIA = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel', ORG = 'kapitel/organisk-kemi/delkapitel';
 const DK = {
   m1: { mapp: `${MATERIA}/materia-energi-forandring`, leverans: 'doc/leveranser/materia-energi' },
   m2: { mapp: `${MATERIA}/atomen`, leverans: 'doc/leveranser/atomen' },
@@ -47,8 +47,13 @@ const DK = {
   h1: { mapp: `${HU}/hallbar-utveckling`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
+  k1: { mapp: `${ORG}/kolatomen`, leverans: 'doc/leveranser/kolatomen' },
 };
-// [delkapitel, serie, text-id (ordern), källfil]
+// [delkapitel, serie, text-id (ordern), källfil, figurerna]
+// Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
+// en serie, k1-a1 … k1-a10, för alla tre texterna: där står textens figurer i listan (arbetsordern Kap2-D1-A-C, 2026-12-16;
+// k1-a10 används inte längre i Kolatomen men ligger kvar i img/: Fossila bränslens k3-e2 ritas ur den, och Materias m1-c2
+// och Hållbar utvecklings h3-b2 är kopior av den).
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -90,6 +95,9 @@ const TEXTER = [
   ['h3', 'b', 'kolets-kretslopp', 'Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'c', 'kvavets-kretslopp', 'Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'd', 'fosforns-kretslopp', 'Kap4-D3-D-Fosforns-kretslopp-alla-nivaer-v1.md'],
+  ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v2.md', ['a1', 'a2', 'a3', 'a4']],
+  ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v2.md', ['a5', 'a6', 'a7']],
+  ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v2.md', ['a8', 'a9']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -170,9 +178,10 @@ function matt(fil) {
   if (typ === 'VP8L') { const b = buf.readUInt32LE(21); return [1 + (b & 0x3fff), 1 + ((b >> 14) & 0x3fff)]; }
   throw new Error('okänt webp-huvud: ' + fil);
 }
-function figurtabell(dk, serie, fel) {
+function figurtabell(dk, serie, fel, lista) {
   const img = path.join(ROT, DK[dk].mapp, 'img');
-  const filer = fs.readdirSync(img).filter(f => f.startsWith(`${dk}-${serie}`));
+  const filer = fs.readdirSync(img).filter(f => lista ? lista.includes(f.slice(dk.length + 1).replace(/\.(svg|webp)$/, '')) : f.startsWith(`${dk}-${serie}`));
+  if (lista && filer.length !== lista.length) fel.push(`figurlistan ${lista.join(', ')}: ${filer.length} bildfiler i img/`);
   return filer.map(f => {
     const nyck = f.replace(/\.(svg|webp)$/, ''), id = nyck.slice(dk.length + 1).toUpperCase(), t = FIG[nyck];
     if (!t) { fel.push(`${f}: saknas i verktyg/bok-figurtexter.js`); return null; }
@@ -194,11 +203,11 @@ const skrivFil = (fil, text) => {
 };
 for (const dk of Object.keys(DK)) skrivFil(`${DK[dk].mapp}/index.html`, MALL);
 let felTotalt = 0;
-for (const [dk, serie, id, kalla] of TEXTER) {
+for (const [dk, serie, id, kalla, lista] of TEXTER) {
   const fel = [], kallfil = `${DK[dk].leverans}/${kalla}`;
   const bocker = O.lasAlla(O.delar(fs.readFileSync(path.join(ROT, kallfil), 'utf8')), { fel, vidare: () => false });
   formler(bocker);
-  const tab = figurtabell(dk, serie, fel);
+  const tab = figurtabell(dk, serie, fel, lista);
   // varje bildmarkering har en figur och varje figur en markering, i de nivåer figuren hör till
   for (const n of ['standard', 'enkel', 'fordjupning']) {
     const mark = bocker[n].flatMap(a => a.block).map(b => b.kommentar && /^\[BILD ([A-Z]\d+):/.exec(b.kommentar)).filter(Boolean).map(m => m[1]);

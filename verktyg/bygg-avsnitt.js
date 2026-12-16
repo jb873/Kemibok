@@ -31,6 +31,8 @@ if (!DKID || !N) { console.error('användning: node verktyg/bygg-avsnitt.js [del
 
 const { DELKAPITEL } = require('./bygg-avsnitt-konfig.js');   // per-avsnitt konfiguration (bildankare m.m.)
 if (!DELKAPITEL[DKID]) { console.error('okänt delkapitel ' + DKID); process.exit(2); }
+// ett delkapitel som flyttats till bokskalet har inga avsnittssidor längre (Kolatomen 2026-12-16)
+if (DELKAPITEL[DKID].lasSida) { console.error(`${DKID} är en läs-sida i bokskalet, inga avsnittssidor: ${DELKAPITEL[DKID].lasSida}`); process.exit(2); }
 const K = DELKAPITEL[DKID].avsnitt[N];
 if (!K) { console.error('ingen konfiguration för avsnitt ' + N); process.exit(2); }
 // kapitel ur konfigurationen (DELKAPITEL[dk].kapitel), standard Syror och baser; leveransmappen kan vara en undermapp

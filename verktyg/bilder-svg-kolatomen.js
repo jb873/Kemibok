@@ -3,7 +3,7 @@
 // Kör: node verktyg/bilder-svg-kolatomen.js
 //
 //   k1-a1  Organiskt och oorganiskt kol          1.1   k1-a5  Diamant och grafit               2.2
-//   k1-a2  Metan skriven på tre sätt             1.2   k1-a7  Fulleren, nanorör och grafen     2.3
+//   k1-a2  Propan skriven på tre sätt            1.2   k1-a7  Fulleren, nanorör och grafen     2.3
 //   k1-a3  Fyra bindningar kan fördelas olika    1.2   k1-a8  Fotosyntesen                     3.1
 //   k1-a4  Kedja, gren och ring                  1.3   k1-a9  Cellandningen                    3.2
 //   (k1-a6 Aktivt kol är en AI-bild: platta-partiklar.js + nyckla-gron.js)   k1-a10 Kolets snabba kretslopp  3.3
@@ -96,17 +96,46 @@ const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil)
   skriv('k1-a1.svg', W, HH, 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', ut);
 }
 
-// ---------- A2. Metan skriven på tre sätt ----------
+// ---------- A2. Propan skriven på tre sätt (ny 2026-12-16, arbetsordern Kap2-D1-A-C) ----------
+// Ersätter "Metan skriven på tre sätt", som upprepade Materia m3-c2. Tre delar bredvid varandra med namnet under varje del:
+// summaformeln C₃H₈, strukturformeln med alla bindningar och alla åtta väteatomer utritade, den kondenserade formeln
+// CH₃CH₂CH₃. Strukturformeln i bokstavsstil som den gamla A2 (C och H som text, strecken som linjer). Ingen genomskinlighet,
+// inga ikoner. Varje atom och streck bär data-attribut; kontrollen nedan räknar ur den skrivna SVG:n.
 {
-  const W = 720, HH = 300, K = W / 3;
-  let ut = '';
-  ut += txt(K / 2, 130, 'CH<tspan font-size="0.55em" dy="0.25em">4</tspan>', 'font-size="64"');
-  { const cx = K * 1.5, cy = 115; [[0, -48], [48, 0], [0, 48], [-48, 0]].forEach(([dx, dy]) => { ut += bind(cx + dx * 0.32, cy + dy * 0.32, cx + dx * 0.72, cy + dy * 0.72) + txt(cx + dx, cy + dy + 7, 'H', 'font-size="22"'); });
-    ut += `  <rect x="${cx - 14}" y="${cy - 14}" width="28" height="28" fill="none"/>\n` + txt(cx, cy + 8, 'C', 'font-size="24" font-weight="bold"'); }
-  { const cx = K * 2.5, cy = 118; [[0, -50], [46, 20], [-46, 20], [0, 42]].forEach(([dx, dy], i) => { if (i < 3) ut += cirkel(cx + dx, cy + dy, 17, VATE, INK, 1.5); }); ut += cirkel(cx, cy, 34, KOL, INK, 1.5); ut += cirkel(cx, cy + 42, 17, VATE, INK, 1.5); }
-  ['Molekylformel', 'Strukturformel', 'Modell'].forEach((t, i) => { ut += txt(K * (i + 0.5), 225, t, 'font-size="17" font-style="italic"'); });
-  ut += linje(30, 245, W - 30, 245, INK, 1) + txt(W / 2, HH - 20, 'Samma molekyl, tre sätt att visa den.', 'font-size="18" font-weight="bold"');
-  skriv('k1-a2.svg', W, HH, 'Metan visad som formeln CH4, som strukturformel med fyra streck från kolatomen till fyra väteatomer, och som modell med en stor mörk kula och fyra små ljusa', ut);
+  const W = 760, HH = 250, K = W / 3, cy = 104, DC = 66, DH = 50, IN = 14;   // DC: kol–kol, DH: kol–väte, IN: strecket börjar så långt från bokstavens mitt
+  let ut = txt(K / 2, cy + 16, formel('C₃H₈'), 'font-size="48" data-del="summaformel"');
+  // strukturformeln: tre kolatomer i rad, väten upp och ner från varje, ett väte ut i var ände
+  { const cx = K * 1.5, X = [cx - DC, cx, cx + DC];
+    const atom = (x, y, t, extra) => txt(x, y + 9, t, `font-size="${t === 'C' ? 28 : 26}"${t === 'C' ? ' font-weight="bold"' : ''} ${extra}`);
+    const streck = (x1, y1, x2, y2, tag) => { const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L; return linje(x1 + ux * IN, y1 + uy * IN, x2 - ux * IN, y2 - uy * IN, INK, 2.5, tag); };
+    for (let i = 0; i < 2; i++) ut += streck(X[i], cy, X[i + 1], cy, `data-bind="C-C" data-c="${i + 1}-${i + 2}"`);
+    X.forEach((x, i) => {
+      const H = [[x, cy - DH], [x, cy + DH]].concat(i === 0 ? [[x - DH, cy]] : i === 2 ? [[x + DH, cy]] : []);
+      H.forEach(([hx, hy]) => { ut += streck(x, cy, hx, hy, `data-bind="C-H" data-c="${i + 1}"`) + atom(hx, hy, 'H', `data-atom="H" data-c="${i + 1}"`); });
+      ut += atom(x, cy, 'C', `data-atom="C" data-c="${i + 1}"`);
+    });
+  }
+  ut += txt(K * 2.5, cy + 13, formel('CH₃CH₂CH₃'), 'font-size="36" data-del="kondenserad"');
+  ['summaformel', 'strukturformel', 'kondenserad formel'].forEach((t, i) => { ut += txt(K * (i + 0.5), HH - 24, t, 'font-size="21" font-style="italic" data-namn="1"'); });
+  skriv('k1-a2.svg', W, HH, 'Propan skriven på tre sätt: summaformeln C₃H₈, en strukturformel där tre kolatomer i rad binder åtta väteatomer, och den kondenserade formeln CH₃CH₂CH₃', ut);
+}
+
+// kontroll av k1-a2.svg (arbetsordern Kap2-D1-A-C): tre delar med namn, 3 C och 8 H, fyra bindningar per kolatom, ingen
+// genomskinlighet, inga ikoner (bara text och linjer)
+{
+  const s = fs.readFileSync(path.join(UT, 'k1-a2.svg'), 'utf8');
+  const el = [...s.matchAll(/<(line|circle|text|rect|path|polygon|ellipse|image)\b([^>]*)>/g)].map(m => { const at = { _tag: m[1] }; for (const a of m[2].matchAll(/([a-z0-9-]+)="([^"]*)"/g)) at[a[1]] = a[2]; return at; });
+  const rader = [], kolla = (ok, t) => { rader.push(`${ok ? 'OK ' : 'FEL'} A2 ${t}`); if (!ok) process.exitCode = 1; };
+  const C = el.filter(e => e['data-atom'] === 'C'), Hn = el.filter(e => e['data-atom'] === 'H').length, cc = el.filter(e => e['data-bind'] === 'C-C').length;
+  kolla(C.length === 3 && Hn === 8 && cc === 2, `strukturformeln: ${C.length} C, ${Hn} H, ${cc} streck mellan kolatomerna`);
+  for (let i = 1; i <= 3; i++) { const ch = el.filter(e => e['data-bind'] === 'C-H' && e['data-c'] === String(i)).length, ccn = el.filter(e => e['data-bind'] === 'C-C' && e['data-c'].split('-').includes(String(i))).length;
+    kolla(ch + ccn === 4, `kolatom ${i}: ${ch} väten + ${ccn} kol = ${ch + ccn} bindningar`); }
+  const namn = el.filter(e => e['data-namn']).length;
+  kolla(namn === 3 && /summaformel<\/text>/.test(s) && /strukturformel<\/text>/.test(s) && /kondenserad formel<\/text>/.test(s), `tre namn: summaformel, strukturformel, kondenserad formel`);
+  kolla(/data-del="summaformel">C<tspan[^>]*>3<\/tspan><tspan[^>]*>H<\/tspan><tspan[^>]*>8<\/tspan>/.test(s), 'summaformeln C₃H₈ med nedsänkta index');
+  kolla(/data-del="kondenserad">CH<tspan[^>]*>3<\/tspan><tspan[^>]*>CH<\/tspan><tspan[^>]*>2<\/tspan><tspan[^>]*>CH<\/tspan><tspan[^>]*>3<\/tspan>/.test(s), 'den kondenserade formeln CH₃CH₂CH₃ med nedsänkta index');
+  kolla(!/opacity/.test(s) && el.every(e => ['line', 'text'].includes(e._tag)), `ingen genomskinlighet, bara text och linjer (${[...new Set(el.map(e => e._tag))].join(', ')})`);
+  console.log(rader.join('\n'));
 }
 
 // ---------- A3. Fyra bindningar kan fördelas olika (omritad efter rättelse 2026-09-15, doc/leveranser/kolatomen/rattelse-a3.md) ----------

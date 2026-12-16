@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -723,5 +723,55 @@ module.exports = {
     "standard": "Tre egenskaper, tre metoder efter varandra: magnetism, kornstorlek och kokpunkt.",
     "enkel": "Följ siffrorna. Järnet, sanden och saltet tas ut ett i taget.",
     "alt": "Tre steg: en magnet drar ut järnfilspånen, en filtrering fångar sanden, och indunstning av filtratet ger saltet."
+  },
+  // Organisk kemi D1 Kolatomen (arbetsordern Kap2-D1-A-C, 2026-12-16): figurerna k1-a1 … k1-a9 med bildtexterna och
+  // beskrivningarna från de gamla avsnittssidorna (2026-09), oförändrade utom A6 Standard (”massan”, inte ”vikten”) och den
+  // nya A2. Ingen ”Titta efter” (Joachim 2026-12-16). k1-a10 används inte längre i Kolatomen.
+  'k1-a1': {
+    "standard": "Gränsen mellan organiskt och oorganiskt följer inte molekylernas byggnad, utan kemins historiska indelning.",
+    "enkel": "Alla ämnena på bilden innehåller kol. Ändå räknas bara de till vänster som organiska.",
+    "alt": "Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol."
+  },
+  'k1-a2': {
+    "standard": "Samma molekyl kan skrivas på tre sätt. Summaformeln räknar atomerna, strukturformeln visar alla bindningar och den kondenserade formeln är en kortform.",
+    "enkel": "Tre sätt att skriva samma molekyl, propan.",
+    "alt": "Propan skriven på tre sätt: summaformeln C₃H₈, en strukturformel där tre kolatomer i rad binder åtta väteatomer, och den kondenserade formeln CH₃CH₂CH₃.",
+    "beslut": "ny bild (arbetsordern Kap2-D1-A-C): ersätter ”Metan skriven på tre sätt”, som upprepade Materia m3-c2"
+  },
+  'k1-a3': {
+    "standard": "Ett dubbelstreck räknas som två bindningar och ett trippelstreck som tre. Summan blir alltid fyra.",
+    "enkel": "Samma två kolatomer, tre sorters bindning. Kolatomen har alltid fyra bindningar — men de kan fördelas olika.",
+    "alt": "Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra."
+  },
+  'k1-a4': {
+    "standard": "Samma antal kolatomer kan kopplas samman som kedja, gren eller ring, och ger då ämnen med olika egenskaper.",
+    "enkel": "Alla tre strukturerna har sex kolatomer. Ändå är det olika ämnen.",
+    "alt": "Tre strukturer av sex kolatomer vardera: en rak kedja, en grenad kedja och en ring. Över dem står att det är sex kolatomer i alla tre."
+  },
+  'k1-a5': {
+    "standard": "I diamant går bindningarna åt alla håll. I grafit är de starka inom skiktet men svaga mellan skikten.",
+    "enkel": "Samma sorts atomer, två helt olika mönster. Det är mönstret som gör diamanten hård och grafiten mjuk.",
+    "alt": "Till vänster diamantens nätverk där varje kolatom binder åt fyra håll. Till höger grafitens skikt av sexkantiga ringar med prickade linjer mellan skikten som visar svaga krafter."
+  },
+  'k1-a6': {
+    "standard": "Porerna ger aktivt kol en mycket stor yta i förhållande till massan, och det är på ytan ämnena fastnar.",
+    "enkel": "Aktivt kol är fullt av små hålrum. Ämnen som passerar fastnar på ytan inne i hålrummen.",
+    "alt": "Ett stycke träkol i genomskärning, fullt av porer och kanaler. I några av porerna ligger små röda partiklar.",
+    "beslut": "arbetsordern Kap2-D1-A-C: bildtext Standard ”i förhållande till massan” (tidigare ”vikten”); AI-bild"
+  },
+  'k1-a7': {
+    "standard": "Fullerenens bur, nanorörets cylinder och grafenets enda skikt är tre sätt att ordna sexkantiga nät av kolatomer.",
+    "enkel": "Tre former av rent kol som upptäckts sent. Alla består bara av kolatomer.",
+    "alt": "Tre former av kol. En klotformad bur av fem- och sexkanter märkt C₆₀, ett rör av sexkantigt nät, och ett plant ark av sexkanter märkt ett atomlager tjockt."
+  },
+  'k1-a8': {
+    "standard": "Vid fotosyntesen förs kolatomerna från luftens koldioxid in i glukosen.",
+    "enkel": "Följ de sex prickarna. Kolet i växten kommer från luften, inte från jorden.",
+    "alt": "En växt med blad, stjälk och rötter i marken. Sex mörka prickar följer en väg från koldioxid i luften, in genom ett blad, till en glukosmolekyl i stjälken. Tunnare pilar visar vatten upp från marken, ljus in uppifrån och syrgas ut."
+  },
+  'k1-a9': {
+    "standard": "Cellandningen frigör den energi som lagrades vid fotosyntesen, och kolatomerna återgår till koldioxid.",
+    "enkel": "Vid cellandningen hamnar kolatomerna från sockret i koldioxid igen.",
+    "alt": "En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden."
   }
 };
