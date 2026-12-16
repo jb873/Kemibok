@@ -2563,7 +2563,7 @@ const A2_4 = { x0: 80, y0: 22, P: 16, c: 14 };
 
 // ---------- A3. Metaller, icke-metaller och familjer (struktur) ----------
 // Tabellen i tre tonplattor (förklaring under). Familjernas namn ovanför grupp 2, 17 och 18, var och en med ett
-// kort streck ner till sin grupp; namnen för grupp 2 och 17 står i period 1, där de grupperna inte har några rutor.
+// streck ner till sin grupp; grupp 2:s namn står ovanför tabellen och halogenernas i period 1, där grupp 17 saknar ruta.
 // Övergångsmetallerna med en klammer över grupp 3–12. Alkalimetallerna med en klammer längs grupp 1 från period 2
 // (litium–francium) och namnet under tabellen, så att väterutan står utan familjenamn (Joachim 2026-12-15).
 const A3_4 = { x0: 23, y0: 30, P: 22, c: 20 };
@@ -2580,7 +2580,9 @@ const A3_4 = { x0: 23, y0: 30, P: 22, c: 20 };
   const ay1 = ty(2) + 1, ay2 = ty(7) + o.c - 1, ax = vx(1) - 9, ly = ty(7) + o.c + 22;
   ut += `  <path d="M${vx(1) - 3} ${ay1}H${ax}V${ay2}H${vx(1) - 3}M${ax} ${ay2}V${ly - 12}" fill="none" stroke="${INK}" stroke-width="1.2" data-klammer="1" data-fran="2" data-till="7"/>\n`;
   ut += txt(ax - 6, ly, 'alkalimetaller', 'font-size="14" text-anchor="start" data-familj="1"');
-  ut += fam('alkaliska jordartsmetaller', 2, 2, ty(1) + 13, 'start') + fam('halogener', 17, 2, ty(1) + 13, 'end');
+  // grupp 2: namnet står ovanför tabellen (i höjd med ädelgaser) med ett långt streck ner till berylliums ruta, så att
+  // det inte kan läsas som väterutans namn (Joachim 2026-12-16)
+  ut += fam('alkaliska jordartsmetaller', 2, 2, 21, 'start') + fam('halogener', 17, 2, ty(1) + 13, 'end');
   // övergångsmetallerna: namnet över en klammer som spänner över grupp 3–12
   const ky = ty(4) - 5;
   ut += `  <path d="M${vx(3)} ${ky}V${ky - 5}H${vx(12) + o.c}V${ky}" fill="none" stroke="${INK}" stroke-width="1.2" data-klammer="3-12"/>\n`;
@@ -3132,26 +3134,28 @@ lagerfigur('d3', 'metall', [['lager av metalljoner', 'med fria elektroner'], ['e
 
 // ---------- C1. Vätgas och klorgas bildas (förlopp, steg 1–3, två kolumner) ----------
 // Ordern ställer väte och klor i var sin rad; här står de i var sin kolumn (väte till vänster, klor till höger) och stegen
-// uppifrån och ned, så att klorets tre skal får plats i bokens bredd. Väte: ett skal (16); klor: skalen 8, 16 och 26.
-const C1_5 = { HX: 104, CX: 318, RH: [18], RCl: [9, 18, 30] };
+// uppifrån och ned, så att klorets tre skal får plats i bokens bredd. Väte: ett skal (18); klor: skalen 8, 17 och 34.
+// Det yttersta skalets elektroner är större (ey) än de inre (er), så att klors 6 egna + 2 gemensamma går att räkna i
+// bokens bredd (Joachim 2026-12-16); paren står ±13° kring sin vinkel.
+const C1_5 = { HX: 104, CX: 318, RH: [18], RCl: [8, 17, 34] };
 {
-  const { HX, CX, RH, RCl } = C1_5, er = 3.8, y1 = 78, y2 = 172, HH = 250;
+  const { HX, CX, RH, RCl } = C1_5, er = 3.2, ey = 5.2, d = 13, y1 = 80, y2 = 177, HH = 250;
   let ut = txt(HX, 15, 'väte', 'font-size="15" font-weight="bold"') + txt(CX, 15, 'klor', 'font-size="15" font-weight="bold"');
   ut += steg6(8, 34, 1, 'två atomer', 'start');
   // steg 1: fria atomer, valenselektronerna i det yttersta skalet (väte 1, klor 7 som tre par och en ensam mot grannen)
   const H1 = [[HX - 33, y1], [HX + 33, y1]], R = RCl[2], o8 = { er };
-  ut += `  <g data-steg-del="1" data-molekyl="väte">\n` + H1.map((c, n) => matom8('väte', c, RH, [], o8) + yel8([pa(c, RH[0], n ? 180 : 0)], er)).join('') + '  </g>\n';
-  const C1a = [[CX - 41, y1], [CX + 41, y1]];
+  ut += `  <g data-steg-del="1" data-molekyl="väte">\n` + H1.map((c, n) => matom8('väte', c, RH, [], o8) + yel8([pa(c, RH[0], n ? 180 : 0)], ey)).join('') + '  </g>\n';
+  const C1a = [[CX - 46, y1], [CX + 46, y1]];
   ut += `  <g data-steg-del="1" data-molekyl="klor">\n` + C1a.map((c, n) => { const m = n ? 180 : 0;
-    return matom8('klor', c, RCl, [2, 8], o8) + yel8([...par8(c, R, m + 90), ...par8(c, R, m + 180), ...par8(c, R, m + 270), pa(c, R, m)], er); }).join('') + '  </g>\n';
+    return matom8('klor', c, RCl, [2, 8], o8) + yel8([...par8(c, R, m + 90, d), ...par8(c, R, m + 180, d), ...par8(c, R, m + 270, d), pa(c, R, m)], ey); }).join('') + '  </g>\n';
   ut += steg6(8, 132, 2, 'skalen går in i varandra, ett gemensamt elektronpar', 'start');
   // steg 2: molekylerna, det gemensamma paret där skalen skär varandra
-  const H2 = [[HX - 12.5, y2], [HX + 12.5, y2]], Cl2 = [[CX - 23, y2], [CX + 23, y2]];
-  ut += `  <g data-steg-del="2" data-molekyl="väte">\n` + H2.map(c => matom8('väte', c, RH, [], o8)).join('') + yel8(snitt8(H2[0], RH[0], H2[1], RH[0]), er, 'gemensam') + '  </g>\n';
+  const H2 = [[HX - 12.5, y2], [HX + 12.5, y2]], Cl2 = [[CX - 28, y2], [CX + 28, y2]];
+  ut += `  <g data-steg-del="2" data-molekyl="väte">\n` + H2.map(c => matom8('väte', c, RH, [], o8)).join('') + yel8(snitt8(H2[0], RH[0], H2[1], RH[0]), ey, 'gemensam') + '  </g>\n';
   ut += `  <g data-steg-del="2" data-molekyl="klor">\n` + Cl2.map(c => matom8('klor', c, RCl, [2, 8], o8)).join('') +
-    Cl2.map((c, n) => { const m = n ? 180 : 0; return yel8([...par8(c, R, m + 90), ...par8(c, R, m + 180), ...par8(c, R, m + 270)], er); }).join('') + yel8(snitt8(Cl2[0], R, Cl2[1], R), er, 'gemensam') + '  </g>\n';
-  ut += txt(HX, 226, `<tspan font-weight="bold" fill="${SIGN}">3</tspan> fullt yttersta skal: 2`, 'font-size="14" data-steg="3"') + txt(HX, 245, 'H–H', 'font-size="17" font-weight="bold" data-strukturformel="H–H"');
-  ut += txt(CX, 226, '6 egna + 2 gemensamma = 8', 'font-size="14"') + txt(CX, 245, 'Cl–Cl', 'font-size="17" font-weight="bold" data-strukturformel="Cl–Cl"');
+    Cl2.map((c, n) => { const m = n ? 180 : 0; return yel8([...par8(c, R, m + 90, d), ...par8(c, R, m + 180, d), ...par8(c, R, m + 270, d)], ey); }).join('') + yel8(snitt8(Cl2[0], R, Cl2[1], R), ey, 'gemensam') + '  </g>\n';
+  ut += txt(HX, 229, `<tspan font-weight="bold" fill="${SIGN}">3</tspan> fullt yttersta skal: 2`, 'font-size="14" data-steg="3"') + txt(HX, 247, 'H–H', 'font-size="17" font-weight="bold" data-strukturformel="H–H"');
+  ut += txt(CX, 229, '6 egna + 2 gemensamma = 8', 'font-size="14"') + txt(CX, 247, 'Cl–Cl', 'font-size="17" font-weight="bold" data-strukturformel="Cl–Cl"');
   M5.c1 = { H2, Cl2 };
   S8.skriv(F8('c1'), W, HH, 'Två väteatomer och två kloratomer bildar molekyler genom att dela på ett elektronpar. I molekylerna har varje väteatom två elektroner och varje kloratom åtta i yttersta skalet. Strukturformlerna H–H och Cl–Cl står bredvid.', ut);
 }
