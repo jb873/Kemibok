@@ -28,7 +28,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Känn igen ämnet' },
         { typ: 'text', text: 'Därför kan du använda smältpunkten och kokpunkten för att ta reda på vilket ämne du har. Om en färglös vätska kokar vid 78 °C är det troligen etanol. Vatten kokar först vid 100 °C.' },
         { typ: 'text', text: 'Två ämnen kan ha nästan samma smältpunkt. Därför mäter man oftast flera egenskaper.' },
-        { typ: 'rubrik', text: 'Varför olika?' },
+        { typ: 'rubrik', text: 'Bindningarna förklarar skillnaden' },
         { typ: 'text', text: 'Hur lätt ett ämne smälter beror på hur hårt partiklarna hålls ihop.' },
         { typ: 'text', text: 'Molekyler hålls bara svagt ihop med varandra. Därför har ämnen av molekyler ofta låg smältpunkt. Syre är en gas fast det är mycket kallt.' },
         { typ: 'text', text: 'I salter hålls jonerna ihop av starka bindningar. Koksalt smälter först vid 801 °C.' },
@@ -40,7 +40,7 @@ Bok.niva('enkel', {
     {
       id: 'densitet', titel: 'Densitet är massa per volym',
       block: [
-        { typ: 'rubrik', text: 'Lika stora, olika tunga' },
+        { typ: 'rubrik', text: 'Lika stora, olika massa' },
         { typ: 'text', text: 'Tänk dig en liter vatten och en liter järn. De är lika stora, men järnet har mycket större massa. Det är det *densitet* handlar om: hur stor massa som ryms i en viss volym.' },
         { typ: 'rubrik', text: 'Enheten' },
         { typ: 'text', text: 'I kemin skriver man densitet i *gram per kubikcentimeter*, g/cm³. En kubikcentimeter är en liten kub, en centimeter åt alla håll.' },
@@ -69,8 +69,8 @@ Bok.niva('enkel', {
         ] },
         // [BILD C3: att mäta volymen med ett mätglas, förlopp: 1. mätglas med vatten, vattenytan läses av vid 50 cm³, 2. metallbiten sänks ner helt, 3. vattenytan läses av vid 60 cm³, 4. volymen är skillnaden, 10 cm³]
         { typ: 'figur', namn: 'bild', bild: 'img/m6-c3.svg', bredd: 440, hojd: 214, beskrivning: 'Fyra steg: ett mätglas med vatten till 50 kubikcentimeter, en metallbit sänks ner, vattnet står vid 60, och bitens volym är 10 kubikcentimeter.', bildtext: 'Följ siffrorna. Skillnaden är bitens volym.' },
-        { typ: 'rubrik', text: 'Varför olika densitet?' },
-        { typ: 'text', text: 'Densiteten beror på två saker: hur tunga atomerna är och hur tätt de sitter. En guldatom har mycket större massa än en aluminiumatom. Därför har guld mycket högre densitet.' },
+        { typ: 'rubrik', text: 'Densiteten beror på atomerna' },
+        { typ: 'text', text: 'Densiteten beror på två saker: hur stor massa atomerna har och hur tätt de sitter. En guldatom har mycket större massa än en aluminiumatom. Därför har guld mycket högre densitet.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: densitet är massa delat med volym, och varje ämne har sin egen densitet.' }
       ]
     },

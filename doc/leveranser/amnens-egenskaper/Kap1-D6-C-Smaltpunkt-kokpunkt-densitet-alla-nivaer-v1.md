@@ -150,7 +150,7 @@ Därför kan du använda smältpunkten och kokpunkten för att ta reda på vilke
 
 Två ämnen kan ha nästan samma smältpunkt. Därför mäter man oftast flera egenskaper.
 
-### Varför olika?
+### Bindningarna förklarar skillnaden
 Hur lätt ett ämne smälter beror på hur hårt partiklarna hålls ihop.
 
 Molekyler hålls bara svagt ihop med varandra. Därför har ämnen av molekyler ofta låg smältpunkt. Syre är en gas fast det är mycket kallt.
@@ -163,7 +163,7 @@ De flesta metaller har också hög smältpunkt. Järn smälter vid 1 538 °C. Kv
 
 ## Densitet är massa per volym (numrerad, id: densitet)
 
-### Lika stora, olika tunga
+### Lika stora, olika massa
 Tänk dig en liter vatten och en liter järn. De är lika stora, men järnet har mycket större massa. Det är det *densitet* handlar om: hur stor massa som ryms i en viss volym.
 
 ### Enheten
@@ -197,8 +197,8 @@ Om biten har en konstig form kan du inte mäta den med linjal. Gör så här:
 
 [BILD C3: att mäta volymen med ett mätglas, förlopp: 1. mätglas med vatten, vattenytan läses av vid 50 cm³, 2. metallbiten sänks ner helt, 3. vattenytan läses av vid 60 cm³, 4. volymen är skillnaden, 10 cm³]
 
-### Varför olika densitet?
-Densiteten beror på två saker: hur tunga atomerna är och hur tätt de sitter. En guldatom har mycket större massa än en aluminiumatom. Därför har guld mycket högre densitet.
+### Densiteten beror på atomerna
+Densiteten beror på två saker: hur stor massa atomerna har och hur tätt de sitter. En guldatom har mycket större massa än en aluminiumatom. Därför har guld mycket högre densitet.
 
 Nu kommer det viktigaste i hela texten: densitet är massa delat med volym, och varje ämne har sin egen densitet.
 
