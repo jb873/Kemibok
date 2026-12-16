@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m6 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
+ * (prefixet är delkapitlet: m1–m7 Materia, h1–h3 Hållbar utveckling; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -604,5 +604,59 @@ module.exports = {
     "standard": "Tre färglösa gaser avslöjas av tre olika prov.",
     "enkel": "Kalkvatten, glödande sticka och knallgasprov.",
     "alt": "Tre provrör: koldioxid gör kalkvatten grumligt, en glödande trästicka flammar upp i syrgas, och vätgas ger en liten smäll när en tändsticka hålls vid mynningen."
+  },
+  'm7-a1': {
+    "standard": "Ett rent ämne är ett grundämne eller en kemisk förening. I en blandning finns flera ämnen som inte är bundna till varandra.",
+    "enkel": "Ett ämne, ett ämne, två ämnen.",
+    "alt": "Tre rutor: ett grundämne med bara en sorts atomer, en kemisk förening med likadana vattenmolekyler, och en blandning med två sorters partiklar."
+  },
+  'm7-a2': {
+    "standard": "Rena ämnen är grundämnen eller kemiska föreningar. Blandningar är homogena eller heterogena.",
+    "enkel": "Två sorters rena ämnen och två sorters blandningar.",
+    "alt": "Indelning av ämnen: rena ämnen delas in i grundämnen och kemiska föreningar, blandningar i homogena och heterogena, med exempel på varje."
+  },
+  'm7-a3': {
+    "standard": "De större tennatomerna hindrar lagren från att glida. Därför är brons hårdare än koppar.",
+    "enkel": "I brons fastnar lagren. Därför är brons hårdare.",
+    "alt": "Till vänster koppar, där lager av lika stora metalljoner kan glida. Till höger brons, där större tennatomer hindrar lagren från att glida."
+  },
+  'm7-b1': {
+    "standard": "Sockermolekylerna lossnar och sprids ut mellan vattenmolekylerna. Sockret syns inte, men det finns kvar.",
+    "enkel": "Följ siffrorna. Sockret försvinner inte, det sprids ut.",
+    "alt": "Tre steg: en sockerbit i vatten, sockermolekyler lossnar och sprids ut mellan vattenmolekylerna, och till slut är sockret jämnt fördelat i hela glaset."
+  },
+  'm7-b2': {
+    "standard": "En mättad lösning kan inte lösa mer. Det som läggs i efter det blir liggande på botten.",
+    "enkel": "Den mättade lösningen är full.",
+    "alt": "Två bägare med saltlösning: en omättad som kan lösa mer salt och en mättad med olöst salt på botten."
+  },
+  'm7-b3': {
+    "standard": "Polära ämnen löser sig i vatten. Opolära ämnen, som olja, löser sig i opolära lösningsmedel som lacknafta.",
+    "enkel": "Lika löser lika.",
+    "alt": "Tre bägare: socker löst i vatten, olja som ligger i ett eget lager på vatten, och olja löst i lacknafta."
+  },
+  'm7-b4': {
+    "fordjupning": "Kaliumnitratets löslighet stiger brant med temperaturen. Koksaltets ändras nästan inte.",
+    "alt": "Löslighetskurvor för koksalt och kaliumnitrat från 0 till 100 grader. Koksaltets kurva är nästan vågrät kring 36–39 gram, kaliumnitratets stiger från 13 till 246 gram."
+  },
+  'm7-c1': {
+    "standard": "Sanden sjunker fort och leran långsamt. Att partiklarna sjunker kallas sedimentation.",
+    "enkel": "Följ siffrorna. Tunga korn sjunker först.",
+    "alt": "Tre steg med en flaska lerigt vatten: först grumligt överallt, sedan sand på botten och fortfarande grumligt, och till sist ett lerlager ovanpå sanden och klart vatten."
+  },
+  'm7-c2': {
+    "standard": "I en lösning är ämnet utspritt som enskilda molekyler. I en suspension finns fasta korn och i en emulsion droppar.",
+    "enkel": "Molekyler, korn eller droppar.",
+    "alt": "Tre bägare: en klar lösning med enskilda molekyler, en grumlig suspension med små fasta korn och en grumlig emulsion med små oljedroppar."
+  },
+  'm7-c3': {
+    "standard": "Den fettvänliga delen sticker in i oljedroppen och den vattenvänliga delen pekar ut mot vattnet.",
+    "enkel": "Emulgeringsmedlet bildar ett skal runt droppen.",
+    "alt": "En oljedroppe i vatten omgiven av emulgeringsmedlets molekyler, med den fettvänliga svansen in i droppen och det vattenvänliga huvudet ut mot vattnet."
+  },
+  'm7-c4': {
+    "standard": "Diskmedlet lossar fettet i små droppar som kan sköljas bort med vatten.",
+    "enkel": "Följ siffrorna. Diskmedlet bygger en bro mellan fett och vatten.",
+    "alt": "Fyra steg: fett på en tallrik, diskmedlets molekyler fastnar i fettet, fettet lossnar som en droppe omgiven av diskmedel, och droppen sköljs bort."
   }
 };
