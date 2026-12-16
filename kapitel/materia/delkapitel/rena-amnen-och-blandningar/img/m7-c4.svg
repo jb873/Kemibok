@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Fyra steg: fett på en tallrik, diskmedlets molekyler fastnar i fettet, fettet lossnar som en droppe omgiven av diskmedel, och droppen sköljs bort.</title>
+  <line x1="220" y1="6" x2="220" y2="242" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <line x1="6" y1="124" x2="434" y2="124" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-steg-ruta="1">
+  <text x="10" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> fett på tallriken</text>
+  <rect x="10" y="28" width="200" height="74" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="10" y="102" width="200" height="14" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" data-del="tallrik"/>
+  <path d="M46 102C46 65.6 138 65.6 138 102Z" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" data-del="fett"/>
+  </g>
+  <g data-steg-ruta="2">
+  <text x="230" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> diskmedlet fastnar i fettet</text>
+  <rect x="230" y="28" width="200" height="74" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="230" y="102" width="200" height="14" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" data-del="tallrik"/>
+  <path d="M266 102C266 65.6 358 65.6 358 102Z" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" data-del="fett"/>
+  <g data-emulgator="1" data-huvud="268.07,83.08" data-svansslut="283.63,98.63" data-i-fettet="1">
+  <path d="M272.31 87.32L273.45 91.85L279.67 91.28L279.1 97.5L283.63 98.63" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="268.07" cy="83.08" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="281.22,74.48" data-svansslut="289.94,94.67" data-i-fettet="1">
+  <path d="M283.6 79.99L282.98 84.61L288.97 86.38L286.15 91.95L289.94 94.67" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="281.22" cy="74.48" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="297.41,69.87" data-svansslut="300.99,91.58" data-i-fettet="1">
+  <path d="M298.38 75.79L296.67 80.13L302.05 83.3L297.97 88.02L300.99 91.58" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="297.41" cy="69.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="326.59,69.87" data-svansslut="323.01,91.58" data-i-fettet="1">
+  <path d="M325.62 75.79L322.6 79.35L326.68 84.08L321.3 87.24L323.01 91.58" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="326.59" cy="69.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="342.78,74.48" data-svansslut="334.06,94.67" data-i-fettet="1">
+  <path d="M340.4 79.99L336.61 82.71L339.43 88.28L333.44 90.05L334.06 94.67" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="342.78" cy="74.48" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="355.93,83.08" data-svansslut="340.37,98.63" data-i-fettet="1">
+  <path d="M351.69 87.32L347.16 88.45L347.72 94.68L341.5 94.11L340.37 98.63" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="355.93" cy="83.08" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="406,48" data-svansslut="426.67,55.52" >
+  <path d="M411.64 50.05L414.58 53.68L419.98 50.53L422.09 56.41L426.67 55.52" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="406" cy="48" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="390,76" data-svansslut="401,56.95" >
+  <path d="M393 70.8L397.08 68.54L394.92 62.68L401.08 61.61L401 56.95" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="390" cy="76" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  </g>
+  <g data-steg-ruta="3">
+  <text x="10" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> fettet lossnar som en droppe</text>
+  <rect x="10" y="152" width="200" height="74" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="10" y="226" width="200" height="14" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" data-del="tallrik"/>
+  <circle cx="92" cy="189" r="22" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" data-del="fettdroppe"/>
+  <g data-emulgator="1" data-huvud="117.87,199.72" data-svansslut="97.54,191.3" >
+  <path d="M112.33 197.42L109.55 193.67L104.02 196.57L102.16 190.61L97.54 191.3" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="117.87" cy="199.72" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="102.72,214.87" data-svansslut="94.3,194.54" >
+  <path d="M100.42 209.33L101.11 204.71L95.14 202.85L98.04 197.32L94.3 194.54" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="102.72" cy="214.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="81.28,214.87" data-svansslut="89.7,194.54" >
+  <path d="M83.58 209.33L87.33 206.55L84.43 201.02L90.39 199.16L89.7 194.54" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="81.28" cy="214.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="66.13,199.72" data-svansslut="86.46,191.3" >
+  <path d="M71.67 197.42L76.29 198.11L78.15 192.14L83.68 195.04L86.46 191.3" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="66.13" cy="199.72" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="66.13,178.28" data-svansslut="86.46,186.7" >
+  <path d="M71.67 180.58L74.45 184.33L79.98 181.43L81.84 187.39L86.46 186.7" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="66.13" cy="178.28" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="81.28,163.13" data-svansslut="89.7,183.46" >
+  <path d="M83.58 168.67L82.89 173.29L88.86 175.15L85.96 180.68L89.7 183.46" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="81.28" cy="163.13" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="102.72,163.13" data-svansslut="94.3,183.46" >
+  <path d="M100.42 168.67L96.67 171.45L99.57 176.98L93.61 178.84L94.3 183.46" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="102.72" cy="163.13" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="117.87,178.28" data-svansslut="97.54,186.7" >
+  <path d="M112.33 180.58L107.71 179.89L105.85 185.86L100.32 182.96L97.54 186.7" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="117.87" cy="178.28" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  </g>
+  <g data-steg-ruta="4">
+  <text x="230" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> droppen sköljs bort</text>
+  <rect x="230" y="152" width="200" height="74" fill="#a8c4d8" data-del="vatten"/>
+  <rect x="230" y="226" width="200" height="14" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" data-del="tallrik"/>
+  <circle cx="338" cy="190" r="22" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" data-del="fettdroppe"/>
+  <g data-emulgator="1" data-huvud="363.87,200.72" data-svansslut="343.54,192.3" >
+  <path d="M358.33 198.42L355.55 194.67L350.02 197.57L348.16 191.61L343.54 192.3" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="363.87" cy="200.72" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="348.72,215.87" data-svansslut="340.3,195.54" >
+  <path d="M346.42 210.33L347.11 205.71L341.14 203.85L344.04 198.32L340.3 195.54" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="348.72" cy="215.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="327.28,215.87" data-svansslut="335.7,195.54" >
+  <path d="M329.58 210.33L333.33 207.55L330.43 202.02L336.39 200.16L335.7 195.54" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="327.28" cy="215.87" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="312.13,200.72" data-svansslut="332.46,192.3" >
+  <path d="M317.67 198.42L322.29 199.11L324.15 193.14L329.68 196.04L332.46 192.3" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="312.13" cy="200.72" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="312.13,179.28" data-svansslut="332.46,187.7" >
+  <path d="M317.67 181.58L320.45 185.33L325.98 182.43L327.84 188.39L332.46 187.7" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="312.13" cy="179.28" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="327.28,164.13" data-svansslut="335.7,184.46" >
+  <path d="M329.58 169.67L328.89 174.29L334.86 176.15L331.96 181.68L335.7 184.46" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="327.28" cy="164.13" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="348.72,164.13" data-svansslut="340.3,184.46" >
+  <path d="M346.42 169.67L342.67 172.45L345.57 177.98L339.61 179.84L340.3 184.46" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="348.72" cy="164.13" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="363.87,179.28" data-svansslut="343.54,187.7" >
+  <path d="M358.33 181.58L353.71 180.89L351.85 186.86L346.32 183.96L343.54 187.7" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="363.87" cy="179.28" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <line x1="378" y1="190" x2="416.8" y2="190" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-del="bort"/>
+  <polygon points="424,190 416.8,193.6 416.8,186.4" fill="#2d4a35" data-del="bort"/>
+  </g>
+</svg>

@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Tre steg: en sockerbit i vatten, sockermolekyler lossnar och sprids ut mellan vattenmolekylerna, och till slut är sockret jämnt fördelat i hela glaset.</title>
+  <g data-steg-del="1">
+  <text x="74" y="15" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> sockerbit</text>
+  <text x="80" y="31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">i vatten</text>
+  <path d="M48 50V90Q48 95 53 95H95Q100 95 100 90V50Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M47 40V90Q47 96 53 96H95Q101 96 101 90V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="66" y="78.5" width="16" height="16" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-sockerbit="16"/>
+  <circle cx="82" cy="78.5" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="80.43" y1="84.29" x2="74" y2="108" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <rect x="6" y="108" width="136" height="112" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="1"/>
+  <g data-vatten="1" data-v="115.87" >
+  <circle cx="120.09" cy="130.37" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="105.15" cy="123.13" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="115.42" cy="120.96" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="224.18" >
+  <circle cx="35.41" cy="133.44" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="46.98" cy="121.53" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="45.81" cy="131.97" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="10.02" >
+  <circle cx="90.7" cy="142.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="87.81" cy="158.7" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="82.92" cy="149.4" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="49.37" >
+  <circle cx="129.56" cy="158.01" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="116.96" cy="168.82" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="119.07" cy="158.54" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="69.47" >
+  <circle cx="30.12" cy="185.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="14.57" cy="191.26" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="20.09" cy="182.33" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="146.95" >
+  <circle cx="129.46" cy="209.05" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="120.4" cy="195.13" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="130.32" cy="198.58" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="24.61" >
+  <circle cx="30.37" cy="145.49" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="23.46" cy="160.58" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="21.07" cy="150.36" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="89.55" >
+  <circle cx="64.58" cy="166.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="47.98" cy="166.36" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="56.23" cy="159.87" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <polygon points="46.1,195 54.76,200 54.76,210 46.1,215 37.44,210 37.44,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="64.7,195 73.36,200 73.36,210 64.7,215 56.04,210 56.04,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="83.3,195 91.96,200 91.96,210 83.3,215 74.64,210 74.64,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="101.9,195 110.56,200 110.56,210 101.9,215 93.24,210 93.24,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="55.4,178.9 64.06,183.9 64.06,193.9 55.4,198.9 46.74,193.9 46.74,183.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="74,178.9 82.66,183.9 82.66,193.9 74,198.9 65.34,193.9 65.34,183.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="92.6,178.9 101.26,183.9 101.26,193.9 92.6,198.9 83.94,193.9 83.94,183.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  </g>
+  <g data-steg-del="2">
+  <text x="220" y="15" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> molekylerna</text>
+  <text x="226" y="31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">lossnar</text>
+  <path d="M194 50V90Q194 95 199 95H241Q246 95 246 90V50Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M193 40V90Q193 96 199 96H241Q247 96 247 90V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="214.5" y="83.5" width="11" height="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-sockerbit="11"/>
+  <circle cx="225.5" cy="83.5" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="224.19" y1="89.35" x2="220" y2="108" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <rect x="152" y="108" width="136" height="112" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="2"/>
+  <g data-vatten="1" data-v="79.78" >
+  <circle cx="249.78" cy="126.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="233.44" cy="129.67" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="240.47" cy="121.87" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="72.59" >
+  <circle cx="204.76" cy="126.66" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="188.92" cy="131.63" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="194.92" cy="123.01" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="145.69" >
+  <circle cx="269.61" cy="193.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="260.25" cy="179.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="270.24" cy="182.75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="59.1" >
+  <circle cx="174.78" cy="135.52" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="160.54" cy="144.04" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="164.36" cy="134.26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="150.72" >
+  <circle cx="273.66" cy="132.89" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="265.54" cy="118.41" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="275.21" cy="122.51" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="34.8" >
+  <circle cx="177.25" cy="184.62" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="167.77" cy="198.25" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="167.23" cy="187.77" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="268.23" >
+  <circle cx="201.25" cy="139.24" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="217.85" cy="138.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="209.75" cy="145.41" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="334.7" >
+  <circle cx="202.55" cy="168.66" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="209.65" cy="183.68" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="200.29" cy="178.92" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <polygon points="192.1,195 200.76,200 200.76,210 192.1,215 183.44,210 183.44,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="210.7,195 219.36,200 219.36,210 210.7,215 202.04,210 202.04,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="229.3,195 237.96,200 237.96,210 229.3,215 220.64,210 220.64,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="247.9,195 256.56,200 256.56,210 247.9,215 239.24,210 239.24,200" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="184.22,149.88 192.88,154.88 192.88,164.88 184.22,169.88 175.56,164.88 175.56,154.88" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="261.34,145.5 270,150.5 270,160.5 261.34,165.5 252.68,160.5 252.68,150.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="226.19,159.44 234.85,164.44 234.85,174.44 226.19,179.44 217.53,174.44 217.53,164.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  </g>
+  <g data-steg-del="3">
+  <text x="366" y="15" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> jämnt</text>
+  <text x="372" y="31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">fördelat</text>
+  <path d="M340 50V90Q340 95 345 95H387Q392 95 392 90V50Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M339 40V90Q339 96 345 96H387Q393 96 393 90V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="366" cy="74" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="366" y1="80" x2="366" y2="108" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <rect x="298" y="108" width="136" height="112" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="3"/>
+  <g data-vatten="1" data-v="330.25" >
+  <circle cx="311.43" cy="185.02" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="319.67" cy="199.44" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="309.97" cy="195.42" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="151.69" >
+  <circle cx="417.46" cy="135.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="409.58" cy="120.81" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="419.18" cy="125.07" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="107.18" >
+  <circle cx="425.33" cy="203.33" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="409.47" cy="198.42" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="419.3" cy="194.73" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="6" >
+  <circle cx="317.11" cy="119.61" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="315.38" cy="136.12" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="309.85" cy="127.19" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="30.19" >
+  <circle cx="371.17" cy="118.78" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="362.82" cy="133.13" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="361.44" cy="122.72" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="3.82" >
+  <circle cx="371.14" cy="182.18" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="370.04" cy="198.75" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="364.18" cy="190.04" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="266.15" >
+  <circle cx="385.4" cy="145.72" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="401.97" cy="144.61" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="394.12" cy="151.58" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="307.96" >
+  <circle cx="338.83" cy="164.47" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="351.93" cy="174.69" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="341.43" cy="174.65" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <polygon points="338.64,122.38 347.3,127.38 347.3,137.38 338.64,142.38 329.98,137.38 329.98,127.38" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="391.16,118.47 399.83,123.47 399.83,133.47 391.16,138.47 382.5,133.47 382.5,123.47" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="319.95,157.29 328.61,162.29 328.61,172.29 319.95,177.29 311.29,172.29 311.29,162.29" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="365.09,152.64 373.75,157.64 373.75,167.64 365.09,172.64 356.43,167.64 356.43,157.64" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="411.72,156.39 420.38,161.39 420.38,171.39 411.72,176.39 403.06,171.39 403.06,161.39" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="341.32,190.2 349.98,195.2 349.98,205.2 341.32,210.2 332.66,205.2 332.66,195.2" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="391.76,186.78 400.42,191.78 400.42,201.78 391.76,206.78 383.1,201.78 383.1,191.78" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  </g>
+  <polygon points="118,230 126.66,235 126.66,245 118,250 109.34,245 109.34,235" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-forklaring="1"/>
+  <text x="133" y="245" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">sockermolekyl</text>
+  <g data-vattenforklaring="1" data-v="-90" data-forklaring="1">
+  <circle cx="259.7" cy="232.57" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="276.3" cy="232.57" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="268" cy="239" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <text x="286" y="245" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vattenmolekyl</text>
+</svg>

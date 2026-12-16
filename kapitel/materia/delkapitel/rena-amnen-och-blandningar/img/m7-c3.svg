@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">En oljedroppe i vatten omgiven av emulgeringsmedlets molekyler, med den fettvänliga svansen in i droppen och det vattenvänliga huvudet ut mot vattnet.</title>
+  <rect x="36" y="10" width="224" height="200" fill="#a8c4d8" rx="8" stroke="#2d4a35" stroke-width="1.6" data-del="vatten"/>
+  <circle cx="148" cy="110" r="46" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.4" data-del="oljedroppe"/>
+  <g data-emulgator="1" data-huvud="200,110" data-svansslut="178,110" >
+  <path d="M194 110L190 107.6L186 112.4L182 107.6L178 110" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="200" cy="110" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="194.85,132.56" data-svansslut="175.03,123.02" >
+  <path d="M189.44 129.96L186.88 126.06L181.2 128.65L179.67 122.59L175.03 123.02" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="194.85" cy="132.56" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="180.42,150.66" data-svansslut="166.7,133.45" >
+  <path d="M176.68 145.96L176.06 141.34L169.82 141.21L171.08 135.09L166.7 133.45" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="180.42" cy="150.66" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="159.57,160.7" data-svansslut="154.68,139.25" >
+  <path d="M158.24 154.85L159.69 150.41L154.12 147.58L157.91 142.61L154.68 139.25" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="159.57" cy="160.7" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="136.43,160.7" data-svansslut="141.32,139.25" >
+  <path d="M137.76 154.85L140.99 151.48L137.2 146.51L142.77 143.68L141.32 139.25" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="136.43" cy="160.7" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="115.58,150.66" data-svansslut="129.3,133.45" >
+  <path d="M119.32 145.96L123.69 144.33L122.43 138.21L128.68 138.08L129.3 133.45" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="115.58" cy="150.66" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="101.15,132.56" data-svansslut="120.97,123.02" >
+  <path d="M106.56 129.96L111.2 130.39L112.72 124.33L118.41 126.91L120.97 123.02" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="101.15" cy="132.56" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="96,110" data-svansslut="118,110" >
+  <path d="M102 110L106 112.4L110 107.6L114 112.4L118 110" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="96" cy="110" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="101.15,87.44" data-svansslut="120.97,96.98" >
+  <path d="M106.56 90.04L109.12 93.94L114.8 91.35L116.33 97.41L120.97 96.98" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="101.15" cy="87.44" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="115.58,69.34" data-svansslut="129.3,86.55" >
+  <path d="M119.32 74.04L119.94 78.66L126.18 78.79L124.92 84.91L129.3 86.55" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="115.58" cy="69.34" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="136.43,59.3" data-svansslut="141.32,80.75" >
+  <path d="M137.76 65.15L136.31 69.59L141.88 72.42L138.09 77.39L141.32 80.75" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="136.43" cy="59.3" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="159.57,59.3" data-svansslut="154.68,80.75" >
+  <path d="M158.24 65.15L155.01 68.52L158.8 73.49L153.23 76.32L154.68 80.75" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="159.57" cy="59.3" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="180.42,69.34" data-svansslut="166.7,86.55" >
+  <path d="M176.68 74.04L172.31 75.67L173.57 81.79L167.32 81.92L166.7 86.55" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="180.42" cy="69.34" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <g data-emulgator="1" data-huvud="194.85,87.44" data-svansslut="175.03,96.98" >
+  <path d="M189.44 90.04L184.8 89.61L183.28 95.67L177.59 93.09L175.03 96.98" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="194.85" cy="87.44" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6"/>
+  </g>
+  <line x1="208" y1="107" x2="300" y2="82" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="huvud"/>
+  <text x="304" y="86" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">vattenvänlig del</text>
+  <line x1="185.2" y1="112" x2="300" y2="144" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="svans"/>
+  <text x="304" y="148" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">fettvänlig del</text>
+</svg>

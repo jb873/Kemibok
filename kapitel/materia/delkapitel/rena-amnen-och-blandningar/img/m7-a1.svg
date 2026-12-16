@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-labelledby="t">
+  <title id="t">Tre rutor: ett grundämne med bara en sorts atomer, en kemisk förening med likadana vattenmolekyler, och en blandning med två sorters partiklar.</title>
+  <rect x="4" y="6" width="136" height="136" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="grundamne"/>
+  <g data-del="grundamne">
+  <circle cx="24.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="43.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="62.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="81.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="100.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="119.5" cy="25" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="34" cy="41.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="53" cy="41.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="72" cy="41.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="91" cy="41.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="110" cy="41.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="24.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="43.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="62.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="81.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="100.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="119.5" cy="58" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="34" cy="74.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="53" cy="74.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="72" cy="74.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="91" cy="74.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="110" cy="74.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="24.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="43.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="62.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="81.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="100.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="119.5" cy="91" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="34" cy="107.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="53" cy="107.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="72" cy="107.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="91" cy="107.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="110" cy="107.5" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="24.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="43.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="62.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="81.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="100.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="119.5" cy="124" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  </g>
+  <rect x="152" y="6" width="136" height="136" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="forening"/>
+  <g data-del="forening">
+  <g data-vatten="1" data-v="217.78" >
+  <circle cx="241.36" cy="35.78" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="251.53" cy="22.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="251.52" cy="33.15" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="58.54" >
+  <circle cx="195.58" cy="81.97" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="181.42" cy="90.63" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="185.14" cy="80.82" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="322.05" >
+  <circle cx="260.15" cy="115.5" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="270.37" cy="128.59" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="260.19" cy="126" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="3" >
+  <circle cx="275.22" cy="75.77" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="274.35" cy="92.35" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="268.37" cy="83.72" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="189.24" >
+  <circle cx="162.88" cy="33.92" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="165.54" cy="17.53" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="170.56" cy="26.76" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="181.8" >
+  <circle cx="193.69" cy="129.1" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="194.21" cy="112.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="200.37" cy="121.01" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="60.37" >
+  <circle cx="227.65" cy="74.41" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="213.21" cy="82.62" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="217.25" cy="72.93" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="330.53" >
+  <circle cx="213.93" cy="23.18" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="222.1" cy="37.63" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="212.42" cy="33.57" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="167.87" >
+  <circle cx="228.23" cy="116.63" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="224.75" cy="100.4" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="232.77" cy="107.17" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="241.48" >
+  <circle cx="262.36" cy="53.71" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="276.95" cy="45.78" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="272.72" cy="55.39" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="300.91" >
+  <circle cx="166.07" cy="110.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="180.32" cy="118.96" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="169.89" cy="120.21" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  </g>
+  <rect x="300" y="6" width="136" height="136" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-ruta="blandning"/>
+  <g data-del="blandning">
+  <circle cx="316.71" cy="40.02" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="335.29" cy="43.98" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="329.43" cy="25.86" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="322.57" cy="58.14" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="359.07" cy="45.25" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="376.93" cy="38.75" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="362.36" cy="26.5" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="373.64" cy="57.5" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="402.22" cy="36.55" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="417.78" cy="47.45" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="419.46" cy="28.48" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="400.54" cy="55.52" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="316.59" cy="107.32" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="335.41" cy="104.68" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="323.7" cy="89.66" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="328.3" cy="122.34" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="359.39" cy="101.99" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="376.61" cy="110.01" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="374.97" cy="91.05" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="361.03" cy="120.95" r="9.5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-atom="Fe"/>
+  <circle cx="401.77" cy="110.75" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="418.23" cy="101.25" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="401.75" cy="91.71" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  <circle cx="418.25" cy="120.29" r="9.5" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.1" data-atom="S"/>
+  </g>
+  <text x="72" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">grundämne</text>
+  <text x="220" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">kemisk förening</text>
+  <text x="368" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">blandning</text>
+</svg>

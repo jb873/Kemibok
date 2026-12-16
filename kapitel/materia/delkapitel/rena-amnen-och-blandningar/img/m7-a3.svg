@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 182" width="440" height="182" role="img" aria-labelledby="t">
+  <title id="t">Till vänster koppar, där lager av lika stora metalljoner kan glida. Till höger brons, där större tennatomer hindrar lagren från att glida.</title>
+  <line x1="220" y1="8" x2="220" y2="174" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-metall="koppar">
+  <text x="110" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">koppar</text>
+  <circle cx="54" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="82" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="110" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="138" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="166" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="40" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M35.4 52H44.6M40 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="68" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M63.4 52H72.6M68 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="96" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M91.4 52H100.6M96 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="124" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 52H128.6M124 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="152" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M147.4 52H156.6M152 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="180" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M175.4 52H184.6M180 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="40" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M35.4 80H44.6M40 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="68" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M63.4 80H72.6M68 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="96" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M91.4 80H100.6M96 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="124" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 80H128.6M124 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="152" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M147.4 80H156.6M152 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="180" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M175.4 80H184.6M180 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="40" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M35.4 108H44.6M40 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="68" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M63.4 108H72.6M68 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="96" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M91.4 108H100.6M96 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="124" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 108H128.6M124 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="152" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M147.4 108H156.6M152 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="180" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M175.4 108H184.6M180 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="12" y1="66" x2="202.8" y2="66" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-glidpil="koppar" data-slut="210"/>
+  <polygon points="210,66 202.8,69.6 202.8,62.4" fill="#2d4a35" data-glidpil="koppar" data-slut="210"/>
+  <text x="110" y="168" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">lagren kan glida</text>
+  </g>
+  <g data-metall="brons">
+  <text x="330" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">brons</text>
+  <circle cx="274" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="302" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="330" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="358" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <circle cx="386" cy="94" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" />
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="260" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M255.4 52H264.6M260 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="288" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M283.4 52H292.6M288 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="316" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M311.4 52H320.6M316 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="344" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M339.4 52H348.6M344 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="koppar">
+  <circle cx="372" cy="52" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M367.4 52H376.6M372 47.4V56.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="0" data-atomslag="tenn">
+  <circle cx="400" cy="52" r="15" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M393.5 52H406.5M400 45.5V58.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="260" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M255.4 80H264.6M260 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="288" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M283.4 80H292.6M288 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="316" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M311.4 80H320.6M316 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="tenn">
+  <circle cx="344" cy="80" r="15" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M337.5 80H350.5M344 73.5V86.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="372" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M367.4 80H376.6M372 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="1" data-atomslag="koppar">
+  <circle cx="400" cy="80" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M395.4 80H404.6M400 75.4V84.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="260" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M255.4 108H264.6M260 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="tenn">
+  <circle cx="288" cy="108" r="15" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M281.5 108H294.5M288 101.5V114.5" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="316" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M311.4 108H320.6M316 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="344" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M339.4 108H348.6M344 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="372" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M367.4 108H376.6M372 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-lager="2" data-atomslag="koppar">
+  <circle cx="400" cy="108" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M395.4 108H404.6M400 103.4V112.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <line x1="232" y1="66" x2="329.91" y2="66" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-glidpil="brons" data-slut="337.11"/>
+  <polygon points="337.11,66 329.91,69.6 329.91,62.4" fill="#2d4a35" data-glidpil="brons" data-slut="337.11"/>
+  <text x="330" y="168" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">lagren fastnar</text>
+  <line x1="299" y1="119" x2="310" y2="130" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="tenn"/>
+  <text x="313" y="135" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">tennatom</text>
+  </g>
+</svg>

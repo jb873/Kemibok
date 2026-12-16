@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">Tre bägare: socker löst i vatten, olja som ligger i ett eget lager på vatten, och olja löst i lacknafta.</title>
+  <g data-bagare="vatten och socker">
+  <text x="74" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">vatten och socker</text>
+  <path d="M29 56V140Q29 145 34 145H114Q119 145 119 140V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M28 34V140Q28 146 34 146H114Q120 146 120 140V34" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <text x="74" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-resultat="1">löst</text>
+  <text x="74" y="202" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-regel="1">polärt löser polärt</text>
+  </g>
+  <g data-bagare="vatten och olja">
+  <text x="220" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">vatten och olja</text>
+  <path d="M175 56V140Q175 145 180 145H260Q265 145 265 140V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M174 34V140Q174 146 180 146H260Q266 146 266 140V34" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="175" y="56" width="90" height="24" fill="#ecd98c" data-del="olja" data-topp="56" data-botten="80"/>
+  <line x1="175" y1="80" x2="265" y2="80" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-gransyta="1"/>
+  <text x="220" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-resultat="1">löser sig inte</text>
+  </g>
+  <g data-bagare="lacknafta och olja">
+  <text x="366" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">lacknafta och olja</text>
+  <path d="M321 56V140Q321 145 326 145H406Q411 145 411 140V56Z" fill="#f5f0e4" data-del="vatska"/>
+  <path d="M320 34V140Q320 146 326 146H406Q412 146 412 140V34" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <text x="366" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-resultat="1">löst</text>
+  <text x="366" y="202" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-regel="1">opolärt löser opolärt</text>
+  </g>
+  <line x1="16" y1="184" x2="424" y2="184" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+</svg>

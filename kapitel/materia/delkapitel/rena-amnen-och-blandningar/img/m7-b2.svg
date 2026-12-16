@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">Två bägare med saltlösning: en omättad som kan lösa mer salt och en mättad med olöst salt på botten.</title>
+  <line x1="220" y1="8" x2="220" y2="208" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-del="delare"/>
+  <g data-losning="omättad">
+  <text x="110" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">omättad</text>
+  <path d="M55 62V144Q55 149 60 149H160Q165 149 165 144V62Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M54 40V144Q54 150 60 150H160Q166 150 166 144V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="93" y="31" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="103" y="41" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="91" y="49" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="109" y="27" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <path d="M142 32A6 6 0 0 1 154 32V126.29A9 9 0 1 1 142 126.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" data-del="termometer"/>
+  <text x="160" y="38" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-temperatur="20">20 °C</text>
+  <text x="110" y="176" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="1">mer salt löser sig</text>
+  </g>
+  <g data-losning="mättad">
+  <text x="330" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">mättad</text>
+  <path d="M275 62V144Q275 149 280 149H380Q385 149 385 144V62Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M274 40V144Q274 150 280 150H380Q386 150 386 144V40" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="313" y="31" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="323" y="41" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="311" y="49" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="329" y="27" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-faller="1"/>
+  <rect x="293.4" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="299.8" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="306.2" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="312.6" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="319" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="325.4" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="331.8" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="338.2" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="344.6" y="142" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="299.8" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="306.2" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="312.6" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="319" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="325.4" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="331.8" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="338.2" y="136" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="306.2" y="130" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="312.6" y="130" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="319" y="130" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="325.4" y="130" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="331.8" y="130" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="312.6" y="124" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="319" y="124" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="325.4" y="124" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <path d="M362 32A6 6 0 0 1 374 32V126.29A9 9 0 1 1 362 126.29Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-termometer="1" data-del="termometer"/>
+  <text x="380" y="38" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-temperatur="20">20 °C</text>
+  <text x="330" y="176" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="1">mer salt blir liggande</text>
+  <text x="330" y="194" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="1">på botten</text>
+  </g>
+</svg>

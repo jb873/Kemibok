@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" width="440" height="248" role="img" aria-labelledby="t">
+  <title id="t">Löslighetskurvor för koksalt och kaliumnitrat från 0 till 100 grader. Koksaltets kurva är nästan vågrät kring 36–39 gram, kaliumnitratets stiger från 13 till 246 gram.</title>
+  <line x1="62" y1="210" x2="62" y2="20.4" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-axel="massa"/>
+  <polygon points="62,14 65.2,20.4 58.8,20.4" fill="#2d4a35" data-axel="massa"/>
+  <line x1="60" y1="208" x2="423.6" y2="208" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-axel="temperatur"/>
+  <polygon points="430,208 423.6,211.2 423.6,204.8" fill="#2d4a35" data-axel="temperatur"/>
+  <text x="70" y="20" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">g per 100 g vatten</text>
+  <text x="430" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">temperatur (°C)</text>
+  <line x1="56" y1="208" x2="62" y2="208" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="213" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="0">0</text>
+  <line x1="56" y1="173" x2="62" y2="173" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="50">50</text>
+  <line x1="56" y1="138" x2="62" y2="138" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="143" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="100">100</text>
+  <line x1="56" y1="103" x2="62" y2="103" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="108" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="150">150</text>
+  <line x1="56" y1="68" x2="62" y2="68" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="73" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="200">200</text>
+  <line x1="56" y1="33" x2="62" y2="33" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="38" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick-g="250">250</text>
+  <line x1="62" y1="208" x2="62" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="62" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="0">0</text>
+  <line x1="130" y1="208" x2="130" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="130" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="20">20</text>
+  <line x1="198" y1="208" x2="198" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="198" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="40">40</text>
+  <line x1="266" y1="208" x2="266" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="266" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="60">60</text>
+  <line x1="334" y1="208" x2="334" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="334" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="80">80</text>
+  <line x1="402" y1="208" x2="402" y2="214" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1"/>
+  <text x="402" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tick-t="100">100</text>
+  <path d="M62 198.9L68.8 198L75.6 197.01L82.4 195.92L89.2 194.74L96 193.46L102.8 192.08L109.6 190.6L116.4 189.03L123.2 187.36L130 185.6L136.8 183.74L143.6 181.78L150.4 179.73L157.2 177.58L164 175.33L170.8 172.98L177.6 170.54L184.4 168L191.2 165.37L198 162.64L204.8 159.81L211.6 156.89L218.4 153.87L225.2 150.75L232 147.54L238.8 144.23L245.6 140.82L252.4 137.32L259.2 133.72L266 130.02L272.8 126.23L279.6 122.34L286.4 118.35L293.2 114.27L300 110.09L306.8 105.81L313.6 101.44L320.4 96.97L327.2 92.4L334 87.74L340.8 82.98L347.6 78.12L354.4 73.17L361.2 68.12L368 62.98L374.8 57.74L381.6 52.4L388.4 46.96L395.2 41.43L402 35.8" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" data-kurva="kaliumnitrat"/>
+  <circle cx="62" cy="198.9" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="kaliumnitrat" data-t="0" data-g="13"/>
+  <circle cx="130" cy="185.6" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="kaliumnitrat" data-t="20" data-g="32"/>
+  <circle cx="402" cy="35.8" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="kaliumnitrat" data-t="100" data-g="246"/>
+  <path d="M62 183.01L68.8 183L75.6 182.98L82.4 182.96L89.2 182.94L96 182.92L102.8 182.9L109.6 182.88L116.4 182.85L123.2 182.83L130 182.8L136.8 182.77L143.6 182.74L150.4 182.71L157.2 182.68L164 182.64L170.8 182.61L177.6 182.57L184.4 182.53L191.2 182.49L198 182.45L204.8 182.41L211.6 182.36L218.4 182.32L225.2 182.27L232 182.22L238.8 182.17L245.6 182.12L252.4 182.07L259.2 182.02L266 181.96L272.8 181.9L279.6 181.85L286.4 181.79L293.2 181.72L300 181.66L306.8 181.6L313.6 181.53L320.4 181.47L327.2 181.4L334 181.33L340.8 181.26L347.6 181.19L354.4 181.11L361.2 181.04L368 180.96L374.8 180.88L381.6 180.81L388.4 180.73L395.2 180.64L402 180.56" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" data-kurva="koksalt"/>
+  <circle cx="62" cy="183.01" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="koksalt" data-t="0" data-g="35.7"/>
+  <circle cx="130" cy="182.8" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="koksalt" data-t="20" data-g="36"/>
+  <circle cx="402" cy="180.56" r="3.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-punkt="koksalt" data-t="100" data-g="39.2"/>
+  <text x="286.4" y="110.35" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-namn="kaliumnitrat">kaliumnitrat</text>
+  <text x="266" y="171.96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-namn="koksalt">koksalt</text>
+</svg>

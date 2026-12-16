@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" width="440" height="238" role="img" aria-labelledby="t">
+  <title id="t">Tre bägare: en klar lösning med enskilda molekyler, en grumlig suspension med små fasta korn och en grumlig emulsion med små oljedroppar.</title>
+  <g data-blandning="lösning">
+  <text x="74" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">lösning</text>
+  <path d="M37 40V90Q37 95 42 95H106Q111 95 111 90V40Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M36 28V90Q36 96 42 96H106Q112 96 112 90V28" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="74" cy="70" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="74" y1="76" x2="74" y2="114" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <rect x="6" y="114" width="136" height="118" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="lösning"/>
+  <g data-vatten="1" data-v="113.88" >
+  <circle cx="132.56" cy="183.31" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="117.37" cy="176.59" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="127.57" cy="174.07" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="153.97" >
+  <circle cx="72.25" cy="146.97" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="64.97" cy="132.05" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="74.39" cy="136.69" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="23.53" >
+  <circle cx="88.87" cy="206.91" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="82.24" cy="222.14" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="79.66" cy="211.96" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="277.64" >
+  <circle cx="20.77" cy="167.23" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="37.23" cy="169.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="28.15" cy="174.7" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="236.66" >
+  <circle cx="91.2" cy="181.18" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="105.07" cy="172.05" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="101.67" cy="181.99" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="56.44" >
+  <circle cx="70.81" cy="194.58" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="56.97" cy="203.76" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="60.33" cy="193.81" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="306.38" >
+  <circle cx="90.17" cy="146.73" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="103.54" cy="156.58" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="93.04" cy="156.83" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="205.12" >
+  <circle cx="46.67" cy="158.94" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="53.72" cy="143.91" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="56.01" cy="154.15" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <polygon points="33.88,133.33 42.54,138.33 42.54,148.33 33.88,153.33 25.22,148.33 25.22,138.33" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="112.97,130.01 121.63,135.01 121.63,145.01 112.97,150.01 104.31,145.01 104.31,135.01" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="73.69,162.96 82.35,167.96 82.35,177.96 73.69,182.96 65.03,177.96 65.03,167.96" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="38.27,194.43 46.93,199.43 46.93,209.43 38.27,214.43 29.61,209.43 29.61,199.43" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  <polygon points="111.84,197.15 120.5,202.15 120.5,212.15 111.84,217.15 103.18,212.15 103.18,202.15" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-socker="1" />
+  </g>
+  <g data-blandning="suspension">
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">suspension</text>
+  <path d="M183 40V90Q183 95 188 95H252Q257 95 257 90V40Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M182 28V90Q182 96 188 96H252Q258 96 258 90V28" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="207.46" cy="91.62" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="240.51" cy="60.57" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="203.65" cy="76.67" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="220.82" cy="52.55" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="250.48" cy="61.28" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="205.51" cy="49.4" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="190.61" cy="48.84" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="227.96" cy="89.71" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="223.49" cy="44.65" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="234.36" cy="87.14" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="190.65" cy="44.64" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="217.92" cy="82.55" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="202.72" cy="50.89" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="225.3" cy="83.42" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="253.7" cy="85.5" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="220.17" cy="51.38" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="237.58" cy="53.94" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="250.43" cy="55.49" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="230.28" cy="86.9" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="240.55" cy="65.75" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="195.51" cy="58.64" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="231.31" cy="48.78" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="235.47" cy="79.28" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="224.93" cy="68.87" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="224.83" cy="48.4" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="227.37" cy="67.71" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="219.89" cy="88.18" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="232.1" cy="56.51" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="234" cy="88.49" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="189.55" cy="87.81" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="225.43" cy="51.35" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="214.34" cy="46.24" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="249.08" cy="72.03" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="225.47" cy="91.14" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="199.51" cy="79.67" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="220.51" cy="85.71" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="186.33" cy="58.2" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="222" cy="59.12" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="212.32" cy="48.46" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="249.35" cy="65.73" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="191.44" cy="49.1" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="222.74" cy="76.12" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="200.28" cy="88.08" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="222.42" cy="79.75" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="193.92" cy="71.17" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="226.34" cy="81.45" r="1.7" fill="#8f6440" stroke="none" stroke-width="0" data-prick="1" data-grumlig="1"/>
+  <circle cx="220" cy="70" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="220" y1="76" x2="220" y2="114" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <polygon points="198.19,232 210.57,202.19 231.1,159.57 278.18,154.78 288,155.23 288,226 287.8,227.55 287.2,229 286.24,230.24 285,231.2 283.55,231.8 282,232" fill="#8f6440" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-korn="1" data-diameter="161.68"/>
+  <polygon points="210.25,114 199.86,146.94 159.94,166.77 152,169.71 152,120 152.2,118.45 152.8,117 153.76,115.76 155,114.8 156.45,114.2 158,114" fill="#8f6440" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-korn="1" data-diameter="161.68"/>
+  <g data-vatten="1" data-v="262.56" >
+  <circle cx="177.35" cy="193.89" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="193.82" cy="191.74" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="186.42" cy="199.19" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="150.24" >
+  <circle cx="236.63" cy="141.93" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="228.39" cy="127.51" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="238.09" cy="131.53" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="45.23" >
+  <circle cx="219.7" cy="157.39" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="207.91" cy="169.08" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="209.28" cy="158.67" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="125.62" >
+  <circle cx="271.88" cy="136.54" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="258.39" cy="126.87" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="268.88" cy="126.48" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="62.14" >
+  <circle cx="175.74" cy="177.71" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="161.06" cy="185.47" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="165.4" cy="175.91" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="321.41" >
+  <circle cx="166.42" cy="207.64" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="176.77" cy="220.62" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="166.57" cy="218.14" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <rect x="152" y="114" width="136" height="118" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="suspension"/>
+  </g>
+  <g data-blandning="emulsion">
+  <text x="366" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">emulsion</text>
+  <path d="M329 40V90Q329 95 334 95H398Q403 95 403 90V40Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M328 28V90Q328 96 334 96H398Q404 96 404 90V28" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <circle cx="361.97" cy="47" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="395.08" cy="46.87" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="378.92" cy="88.89" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="335.8" cy="47.36" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="390.78" cy="75.52" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="335.63" cy="78.6" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="369.65" cy="64.33" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="377.17" cy="69.26" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="399.71" cy="62.78" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="362.55" cy="71.02" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="337.29" cy="76.41" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="385.04" cy="70.76" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="357.54" cy="52.47" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="390.18" cy="57.16" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="359.5" cy="50.6" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="346.24" cy="60.19" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="355.02" cy="88.07" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="355.99" cy="64.82" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="367.78" cy="60.57" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="360.78" cy="80.87" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="338.32" cy="62.69" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="341.87" cy="54.01" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="346.24" cy="63.75" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="360.44" cy="86.05" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="384.44" cy="52.37" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="393.37" cy="63.88" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="393.67" cy="83.82" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="373.18" cy="88.37" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="352.77" cy="46.88" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="358.27" cy="78.09" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="394.66" cy="74.48" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="343.54" cy="64.79" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="383.86" cy="86.17" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="393.54" cy="73.56" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="360.65" cy="85.11" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="375.26" cy="79.79" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="379.28" cy="85.2" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="346.07" cy="49.93" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="389.04" cy="70.86" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="381.91" cy="86.89" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="398.84" cy="53.7" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="358.94" cy="87.16" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="364.96" cy="71.22" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="392.45" cy="62.74" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="333.74" cy="81.18" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="366.47" cy="77.42" r="2" fill="#ecd98c" stroke="#2d4a35" stroke-width="0.5" data-prick="1" data-grumlig="1"/>
+  <circle cx="366" cy="70" r="6" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="utsnitt"/>
+  <line x1="366" y1="76" x2="366" y2="114" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="forstoringslinje"/>
+  <polygon points="344.24,232 344.33,230.5 344.84,226.03 345.58,221.59 346.55,217.19 347.76,212.86 349.19,208.59 350.84,204.4 352.7,200.3 354.78,196.31 357.07,192.43 359.55,188.67 362.23,185.05 365.09,181.58 368.14,178.26 371.35,175.1 374.72,172.12 378.24,169.32 381.91,166.7 385.71,164.28 389.63,162.07 393.65,160.06 397.78,158.26 402,156.69 406.3,155.33 410.65,154.2 415.07,153.31 419.52,152.64 424,152.21 428.5,152.01 433,152.05 434,152.11 434,226 433.8,227.55 433.2,229 432.24,230.24 431,231.2 429.55,231.8 428,232" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-droppe="1" data-diameter="172"/>
+  <polygon points="360.58,114 359.31,118 357.74,122.22 355.94,126.35 353.93,130.37 351.72,134.29 349.3,138.09 346.68,141.76 343.88,145.28 340.9,148.65 337.74,151.86 334.42,154.91 330.95,157.77 327.33,160.45 323.57,162.93 319.69,165.22 315.7,167.3 311.6,169.16 307.41,170.81 303.14,172.24 298.81,173.45 298,173.62 298,120 298.2,118.45 298.8,117 299.76,115.76 301,114.8 302.45,114.2 304,114" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-droppe="1" data-diameter="172"/>
+  <g data-vatten="1" data-v="115.98" >
+  <circle cx="321.68" cy="195.45" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="306.76" cy="188.17" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="317.03" cy="186.03" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="92.87" >
+  <circle cx="406.94" cy="132.5" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="390.36" cy="131.67" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="398.97" cy="125.66" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="231.99" >
+  <circle cx="351.39" cy="153.07" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="364.47" cy="142.85" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="361.89" cy="153.02" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="300.41" >
+  <circle cx="317.02" cy="207.8" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="331.34" cy="216.21" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="320.92" cy="217.55" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="240.31" >
+  <circle cx="337.5" cy="180.7" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="351.92" cy="172.48" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="347.89" cy="182.18" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <g data-vatten="1" data-v="208.26" >
+  <circle cx="412.68" cy="145.03" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="420.54" cy="130.41" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H" />
+  <circle cx="422.27" cy="140.76" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O" />
+  </g>
+  <rect x="298" y="114" width="136" height="118" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.6" data-forstoring="1" data-ruta="emulsion"/>
+  </g>
+</svg>
