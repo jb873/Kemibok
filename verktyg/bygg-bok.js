@@ -96,7 +96,7 @@ const TEXTER = [
   ['h3', 'c', 'kvavets-kretslopp', 'Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'd', 'fosforns-kretslopp', 'Kap4-D3-D-Fosforns-kretslopp-alla-nivaer-v1.md'],
   ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md', ['a1', 'a2', 'a3', 'a4']],
-  ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v3.md', ['a5', 'a6', 'a7']],
+  ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v4.md', ['a5', 'a6', 'a7']],
   ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md', ['a8', 'a9']],
 ];
 

@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-B-Kolets-former-alla-nivaer-v3.md,
+/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-B-Kolets-former-alla-nivaer-v4.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -59,7 +59,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Aktivt kol har en mycket stor yta' },
         // [BILD A6: befintlig k1-a6, Aktivt kol (AI-bild). Bildtext Standard ändras till ”Porerna ger aktivt kol en mycket stor yta i förhållande till massan, och det är på ytan ämnena fastnar.”]
         { typ: 'figur', namn: 'bild', bild: 'img/k1-a6.webp', bredd: 1240, hojd: 1191, beskrivning: 'Ett stycke träkol i genomskärning, fullt av porer och kanaler. I några av porerna ligger små röda partiklar.', bildtext: 'Porerna ger aktivt kol en mycket stor yta i förhållande till massan, och det är på ytan ämnena fastnar.' },
-        { typ: 'text', text: 'Behandlas träkol så att det blir fullt av porer får man *aktivt kol*. Porerna gör att materialet får en enorm yta i förhållande till sin massa, ofta flera hundra kvadratmeter per gram. Ämnen som passerar fastnar på den ytan. Därför används aktivt kol i filter i gasmasker, och inom sjukvården vid vissa förgiftningar, där det binder giftet i magen innan kroppen hinner ta upp det.' },
+        { typ: 'text', text: 'Behandlas träkol så att det blir fullt av porer får man *aktivt kol*. Porerna ger materialet en enorm yta, ofta flera hundra kvadratmeter per gram, och ämnen som passerar fastnar på ytan. Därför används aktivt kol i gasmasker och vid vissa förgiftningar, där det binder giftet i magen innan kroppen tar upp det.' },
         { typ: 'rubrik', text: 'Fullerener är slutna burar av kolatomer' },
         { typ: 'text', text: 'I *fullerener|fulleren* sitter kolatomerna ihop i slutna strukturer. Det mest kända exemplet består av 60 kolatomer, \\(\\ce{C60}\\), och har formen av en nästan klotformad bur av femkantiga och sexkantiga ringar, ungefär som en fotboll. Fullerener bildas i små mängder när ved och olja brinner, och de kan tillverkas av grafit. Än så länge används de mest i forskning. Kolatomer kan också bilda långa *nanorör*, som är mycket starka i förhållande till sin massa. Många nanorör leder ström, och de används bland annat i batterier och i starka, lätta material.' },
         { typ: 'rubrik', text: 'Grafen är ett enda skikt grafit' },
