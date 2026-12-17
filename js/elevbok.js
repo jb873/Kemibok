@@ -15,7 +15,7 @@ window.Elevbok = (function () {
   'use strict';
 
   // ---------- Konstanter ----------
-  var PREFIX = 'geo-elev-';
+  var PREFIX = window.ELEVBOK_PREFIX || 'geo-elev-'; // ämnets prefix: sidan kan sätta window.ELEVBOK_PREFIX före modulerna
   var NYCKEL_IDENTITET = PREFIX + 'identitet';
   var SVAR_PREFIX = PREFIX + 'svar-';
   var BEGREPP_PREFIX = PREFIX + 'begrepp-';
@@ -447,8 +447,8 @@ window.Elevbok = (function () {
     // Titel: använd frågetexten om den går att hitta, annars id:t.
     var fragetext = fraga_id;
     if (textarea) {
-      var block = textarea.closest('.elevbok-fraga-block');
-      var fragaP = block && block.querySelector('.elevbok-fraga-titel, .elevbok-fraga');
+      var block = textarea.closest('.elevbok-underfraga') || textarea.closest('.elevbok-fraga-block');
+      var fragaP = block && block.querySelector('.elevbok-fraga-titel, .elevbok-fraga, .elevbok-underfraga-titel');
       if (fragaP) {
         fragetext = fragaP.textContent.trim();
       }

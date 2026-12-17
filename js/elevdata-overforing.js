@@ -25,6 +25,7 @@
   'use strict';
 
   var FORMAT_VERSION = 1;
+  var ELEV = window.ELEVBOK_PREFIX || 'geo-elev-', NIVA = ELEV.replace(/elev-$/, 'niva-'); // ämnets prefix (se elevbok.js)
 
   function el(tagg, klass, text) {
     var e = document.createElement(tagg);
@@ -37,8 +38,8 @@
 
   // Avgör om en localStorage-nyckel hör till aktuell scope.
   function horTillScope(nyckel, opts) {
-    if (nyckel.indexOf('geo-elev-') !== 0 &&
-        nyckel.indexOf('geo-niva-') !== 0) {
+    if (nyckel.indexOf(ELEV) !== 0 &&
+        nyckel.indexOf(NIVA) !== 0) {
       return false;
     }
     if (opts.scope === 'amne') {
@@ -46,11 +47,11 @@
     }
     // scope === 'kapitel': bara nycklar för detta delkapitel + globalt skattning
     var id = opts.scopeId;
-    if (nyckel === 'geo-elev-svar-' + id) { return true; }
-    if (nyckel === 'geo-elev-begrepp-' + id) { return true; }
-    if (nyckel.indexOf('geo-niva-' + id + '-') === 0) { return true; }
-    if (nyckel === 'geo-elev-skattning') { return true; }
-    if (nyckel === 'geo-elev-identitet') { return true; }
+    if (nyckel === ELEV + 'svar-' + id) { return true; }
+    if (nyckel === ELEV + 'begrepp-' + id) { return true; }
+    if (nyckel.indexOf(NIVA + id + '-') === 0) { return true; }
+    if (nyckel === ELEV + 'skattning') { return true; }
+    if (nyckel === ELEV + 'identitet') { return true; }
     return false;
   }
 
@@ -70,10 +71,10 @@
   function raknaPoster(data) {
     var res = { elevbok: 0, begrepp: 0, skattning: 0, niva: 0, ovrigt: 0 };
     Object.keys(data).forEach(function (n) {
-      if (n.indexOf('geo-elev-svar-') === 0) { res.elevbok += antalIObjekt(data[n], ['_historik']); }
-      else if (n.indexOf('geo-elev-begrepp-') === 0) { res.begrepp += antalIObjekt(data[n], []); }
-      else if (n === 'geo-elev-skattning') { res.skattning += antalIObjekt(data[n], []); }
-      else if (n.indexOf('geo-niva-') === 0) { res.niva += 1; }
+      if (n.indexOf(ELEV + 'svar-') === 0) { res.elevbok += antalIObjekt(data[n], ['_historik']); }
+      else if (n.indexOf(ELEV + 'begrepp-') === 0) { res.begrepp += antalIObjekt(data[n], []); }
+      else if (n === ELEV + 'skattning') { res.skattning += antalIObjekt(data[n], []); }
+      else if (n.indexOf(NIVA) === 0) { res.niva += 1; }
       else { res.ovrigt += 1; }
     });
     return res;

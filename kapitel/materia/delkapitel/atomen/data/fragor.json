@@ -1,0 +1,63 @@
+{
+  "delkapitel": "kemi-atomen",
+  "_kommentar": "Elevboken för Avsnitt II. Atomen, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 3, B 1, C 3, D 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a2_atomen",
+      "nummer": 2,
+      "titel": "Atomen",
+      "fragor": [
+        {
+          "id": "q_d2a_1",
+          "typ": "grund",
+          "fraga": "Vilka elementarpartiklar bygger upp atomslagen? Vilken laddning har de olika elementarpartiklarna?"
+        },
+        {
+          "id": "q_d2a_2",
+          "typ": "grund",
+          "fraga": "Hur är ett atomslag uppbyggt av de olika elementarpartiklarna?"
+        },
+        {
+          "id": "q_d2a_3",
+          "typ": "grund",
+          "fraga": "Vad finns det för samband mellan atomnummer och protoner?"
+        },
+        {
+          "id": "q_d2b_1",
+          "typ": "grund",
+          "fraga": "Använd dig av atomslagen syre och natrium och förklara uppbyggnaden av elektronskal. Använd dig av begreppen valensskal och valenselektroner."
+        },
+        {
+          "id": "q_d2c_1",
+          "typ": "grund",
+          "fraga": "Förklara begreppet isotop."
+        },
+        {
+          "id": "q_d2c_2",
+          "typ": "grund",
+          "fraga": "Vad är atommassa, och vad betyder enheten u?"
+        },
+        {
+          "id": "q_d2c_3",
+          "typ": "grund",
+          "fraga": "Varför är klors atommassa 35,45 u och inte ett heltal?"
+        },
+        {
+          "id": "q_d2d_1",
+          "typ": "grund",
+          "fraga": "Vad menas med att isotoper är instabila och radioaktiva?"
+        },
+        {
+          "id": "q_d2d_2",
+          "typ": "grund",
+          "fraga": "Varför kan isotoper vara farliga?"
+        },
+        {
+          "id": "q_d2d_3",
+          "typ": "grund",
+          "fraga": "Hur kan isotoper användas av forskare, till exempel kol-14?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "delkapitel": "kemi-materia-energi-forandring",
+  "_kommentar": "Elevboken för Avsnitt I. Materia, energi och förändring, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 3, B 1, C 1), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a1_materia-energi-forandring",
+      "nummer": 1,
+      "titel": "Materia, energi och förändring",
+      "fragor": [
+        {
+          "id": "q_d1a_1",
+          "typ": "grund",
+          "fraga": "Förklara begreppen materia och energi."
+        },
+        {
+          "id": "q_d1a_2",
+          "typ": "grund",
+          "fraga": "Hur lyder energiprincipen?"
+        },
+        {
+          "id": "q_d1a_3",
+          "typ": "grund",
+          "fraga": "Hur lyder materiaprincipen?"
+        },
+        {
+          "id": "q_d1b_1",
+          "typ": "grund",
+          "fraga": "Vad är kemiska reaktioner och fysikaliska omvandlingar? Vad skiljer de åt?"
+        },
+        {
+          "id": "q_d1c_1",
+          "typ": "grund",
+          "fraga": "Du ska kunna skriva reaktionsformler, till exempel för kolets kretslopp."
+        }
+      ]
+    }
+  ]
+}

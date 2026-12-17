@@ -1,0 +1,53 @@
+{
+  "delkapitel": "kemi-grundamnen-molekyler",
+  "_kommentar": "Elevboken för Avsnitt III. Grundämnen, molekyler och kemiska föreningar, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 3, D 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a3_grundamnen-molekyler",
+      "nummer": 3,
+      "titel": "Grundämnen, molekyler och kemiska föreningar",
+      "fragor": [
+        {
+          "id": "q_d3a_1",
+          "typ": "grund",
+          "fraga": "Redogör för begreppen molekyl, grundämne och kemisk förening. Hur är uppdelningen gjord?"
+        },
+        {
+          "id": "q_d3b_1",
+          "typ": "grund",
+          "fraga": "Våra grundämnen är uppdelade i metaller, halvmetaller och icke-metaller. Vilka egenskaper ligger bakom den här indelningen? Ge några exempel på atomslag i varje grupp."
+        },
+        {
+          "id": "q_d3b_2",
+          "typ": "grund",
+          "fraga": "Vilka kemiska tecken har de vanligaste atomslagen?"
+        },
+        {
+          "id": "q_d3c_1",
+          "typ": "grund",
+          "fraga": "Hur skriver man pinn-kul-modell och kalottmodell för olika molekyler?"
+        },
+        {
+          "id": "q_d3c_2",
+          "typ": "grund",
+          "fraga": "Hur skriver man summaformel och strukturformel för olika molekyler?"
+        },
+        {
+          "id": "q_d3c_3",
+          "typ": "grund",
+          "fraga": "Hur får en molekyl sitt namn med räkneorden mono, di och tri? Ge exempel."
+        },
+        {
+          "id": "q_d3d_1",
+          "typ": "grund",
+          "fraga": "Varför måste en reaktionsformel vara balanserad? Visa hur man balanserar en reaktionsformel."
+        },
+        {
+          "id": "q_d3d_2",
+          "typ": "grund",
+          "fraga": "Hur räknar man ut formelmassan för en molekyl?"
+        }
+      ]
+    }
+  ]
+}

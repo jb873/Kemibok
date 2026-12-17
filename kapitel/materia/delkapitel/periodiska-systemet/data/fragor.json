@@ -1,0 +1,63 @@
+{
+  "delkapitel": "kemi-periodiska-systemet",
+  "_kommentar": "Elevboken för Avsnitt IV. Periodiska systemet, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 3, D 4), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a4_periodiska-systemet",
+      "nummer": 4,
+      "titel": "Periodiska systemet",
+      "fragor": [
+        {
+          "id": "q_d4a_1",
+          "typ": "grund",
+          "fraga": "Redogör för det periodiska systemets uppbyggnad med hjälp av atomnummer, period, grupp, valenselektroner och grundämnesfamilj."
+        },
+        {
+          "id": "q_d4b_1",
+          "typ": "grund",
+          "fraga": "Vilka är de sex första ädelgaserna? Vad används de till? Hur kan radon påverka människors vardag?"
+        },
+        {
+          "id": "q_d4b_2",
+          "typ": "grund",
+          "fraga": "Hur är ädelgaserna uppbyggda? Utgå från elektronskalen i din förklaring. Varför är ädelgaserna stabila ämnen?"
+        },
+        {
+          "id": "q_d4c_1",
+          "typ": "grund",
+          "fraga": "Vilka är de fyra första alkalimetallerna, och varför räknas inte väte som en alkalimetall fast det står i grupp 1?"
+        },
+        {
+          "id": "q_d4c_2",
+          "typ": "grund",
+          "fraga": "Vad används litium, natrium och kalium till?"
+        },
+        {
+          "id": "q_d4c_3",
+          "typ": "grund",
+          "fraga": "Vilka gemensamma egenskaper har alkalimetallerna?"
+        },
+        {
+          "id": "q_d4d_1",
+          "typ": "grund",
+          "fraga": "Vilka är de fyra första halogenerna? Vad används de till?"
+        },
+        {
+          "id": "q_d4d_2",
+          "typ": "grund",
+          "fraga": "Du ska kunna att de har sju valenselektroner och att de är giftiga i grundämnesform."
+        },
+        {
+          "id": "q_d4d_3",
+          "typ": "grund",
+          "fraga": "Vilka gemensamma egenskaper har de?"
+        },
+        {
+          "id": "q_d4d_4",
+          "typ": "grund",
+          "fraga": "Hur bildar halogenerna salter?"
+        }
+      ]
+    }
+  ]
+}

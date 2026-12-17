@@ -1,0 +1,63 @@
+{
+  "delkapitel": "kemi-rena-amnen-och-blandningar",
+  "_kommentar": "Elevboken för Avsnitt VII. Rena ämnen och blandningar, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 4, B 4, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a7_rena-amnen-och-blandningar",
+      "nummer": 7,
+      "titel": "Rena ämnen och blandningar",
+      "fragor": [
+        {
+          "id": "q_d7a_1",
+          "typ": "grund",
+          "fraga": "Vad är ett rent ämne? Ge exempel på rena ämnen, både grundämnen och kemiska föreningar."
+        },
+        {
+          "id": "q_d7a_2",
+          "typ": "grund",
+          "fraga": "Redogör för vad en homogen blandning är. Vad är en legering och en lösning?"
+        },
+        {
+          "id": "q_d7a_3",
+          "typ": "grund",
+          "fraga": "Varför är en legering ofta hårdare än metallerna den består av?"
+        },
+        {
+          "id": "q_d7a_4",
+          "typ": "grund",
+          "fraga": "Redogör för vad en heterogen blandning är."
+        },
+        {
+          "id": "q_d7b_1",
+          "typ": "grund",
+          "fraga": "Vad är en mättad och en omättad lösning?"
+        },
+        {
+          "id": "q_d7b_2",
+          "typ": "grund",
+          "fraga": "Vilka metoder kan man använda för att göra lösningsprocessen snabbare?"
+        },
+        {
+          "id": "q_d7b_3",
+          "typ": "grund",
+          "fraga": "Förklara ”lika löser lika”. Varför löser vatten salt och socker men inte olja? Vilket slags lösningsmedel behövs för fett?"
+        },
+        {
+          "id": "q_d7b_4",
+          "typ": "grund",
+          "fraga": "Hur kan gaser och vätskor lösa sig? Varför är det viktigt för organismer i vatten?"
+        },
+        {
+          "id": "q_d7c_1",
+          "typ": "grund",
+          "fraga": "Förklara suspension och emulsion. Ge exempel på dem i vår vardag."
+        },
+        {
+          "id": "q_d7c_2",
+          "typ": "grund",
+          "fraga": "Vad gör ett emulgeringsmedel? Ge ett exempel."
+        }
+      ]
+    }
+  ]
+}

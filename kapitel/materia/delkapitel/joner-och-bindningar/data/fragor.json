@@ -1,0 +1,88 @@
+{
+  "delkapitel": "kemi-joner-och-bindningar",
+  "_kommentar": "Elevboken för Avsnitt V. Joner och kemiska bindningar, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 4, B 4, C 4, D 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a5_joner-och-bindningar",
+      "nummer": 5,
+      "titel": "Joner och kemiska bindningar",
+      "fragor": [
+        {
+          "id": "q_d5a_1",
+          "typ": "grund",
+          "fraga": "Vad är en jon? Hur förändras ett atomslag till en jon?"
+        },
+        {
+          "id": "q_d5a_2",
+          "typ": "grund",
+          "fraga": "Förklara begreppen enkla joner och sammansatta joner."
+        },
+        {
+          "id": "q_d5a_3",
+          "typ": "grund",
+          "fraga": "Skriv några joners kemiska formel."
+        },
+        {
+          "id": "q_d5a_4",
+          "typ": "grund",
+          "fraga": "Hur förändras namnet på negativa joner, till exempel klors namn?"
+        },
+        {
+          "id": "q_d5b_1",
+          "typ": "grund",
+          "fraga": "Redogör för hur joner bildar jonföreningar med hjälp av jonbindning. Beskriv även hur bindningen ser ut med hjälp av elektronskal."
+        },
+        {
+          "id": "q_d5b_2",
+          "typ": "grund",
+          "fraga": "Hur skapas koksalt (NaCl)?"
+        },
+        {
+          "id": "q_d5b_3",
+          "typ": "grund",
+          "fraga": "Skriv reaktionsformeln för bildandet av koksalt."
+        },
+        {
+          "id": "q_d5b_4",
+          "typ": "grund",
+          "fraga": "Vad händer med jonföreningar i en vattenlösning?"
+        },
+        {
+          "id": "q_d5c_1",
+          "typ": "grund",
+          "fraga": "Hur skapas molekyler med kovalent bindning?"
+        },
+        {
+          "id": "q_d5c_2",
+          "typ": "grund",
+          "fraga": "Vad menas med elektronpar och ädelgasstruktur?"
+        },
+        {
+          "id": "q_d5c_3",
+          "typ": "grund",
+          "fraga": "Hur skriver man elektronparmodellen? Visa den med skalmodell och med strukturformel."
+        },
+        {
+          "id": "q_d5c_4",
+          "typ": "grund",
+          "fraga": "Vad är skillnaden mellan polära och opolära molekyler? Förklara med vattenmolekylen."
+        },
+        {
+          "id": "q_d5d_1",
+          "typ": "grund",
+          "fraga": "Hur fungerar metallbindningar?"
+        },
+        {
+          "id": "q_d5d_2",
+          "typ": "grund",
+          "fraga": "Varför och hur leds elektricitet i metaller?"
+        },
+        {
+          "id": "q_d5d_3",
+          "typ": "grund",
+          "fraga": "Jämför jonbindning, kovalent bindning och metallbindning."
+        }
+      ]
+    }
+  ]
+}

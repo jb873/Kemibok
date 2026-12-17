@@ -1,0 +1,93 @@
+{
+  "delkapitel": "kemi-amnens-egenskaper",
+  "_kommentar": "Elevboken för Avsnitt VI. Ämnens egenskaper, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 2, B 4, C 4, D 6), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a6_amnens-egenskaper",
+      "nummer": 6,
+      "titel": "Ämnens egenskaper",
+      "fragor": [
+        {
+          "id": "q_d6a_1",
+          "typ": "grund",
+          "fraga": "Redogör för det naturvetenskapliga arbetssättet."
+        },
+        {
+          "id": "q_d6a_2",
+          "typ": "grund",
+          "fraga": "Du ska kunna skapa en hypotes och motivera den. Du ska sedan kunna planera en undersökning och presentera den steg för steg. Du ska även kunna presentera laborationen i en labbrapport."
+        },
+        {
+          "id": "q_d6b_1",
+          "typ": "grund",
+          "fraga": "Vad heter de tre olika temperaturskalorna? Vad är den absoluta nollpunkten?"
+        },
+        {
+          "id": "q_d6b_2",
+          "typ": "grund",
+          "fraga": "Vilka tre olika aggregationsformer kan ett ämne befinna sig i? Vad heter det när ett ämne byter aggregationsform?"
+        },
+        {
+          "id": "q_d6b_3",
+          "typ": "grund",
+          "fraga": "Redogör för sambandet mellan värme, rörelseenergi och densitet. På vilket sätt leder det till olika aggregationsformer?"
+        },
+        {
+          "id": "q_d6b_4",
+          "typ": "grund",
+          "fraga": "Vad är skillnaden mellan avdunstning och kokning?"
+        },
+        {
+          "id": "q_d6c_1",
+          "typ": "grund",
+          "fraga": "Hur kan man använda smältpunkt och kokpunkt för att analysera ämnens olika egenskaper?"
+        },
+        {
+          "id": "q_d6c_2",
+          "typ": "grund",
+          "fraga": "Hur kan man använda densitet för att analysera ämnens olika egenskaper?"
+        },
+        {
+          "id": "q_d6c_3",
+          "typ": "grund",
+          "fraga": "Hur räknar man ut densitet, och vilken enhet har den?"
+        },
+        {
+          "id": "q_d6c_4",
+          "typ": "grund",
+          "fraga": "Varför flyter is på vatten?"
+        },
+        {
+          "id": "q_d6d_1",
+          "typ": "grund",
+          "fraga": "Vilka tre vanliga metaller dras till en magnet?"
+        },
+        {
+          "id": "q_d6d_2",
+          "typ": "grund",
+          "fraga": "Hur kan man använda magnetism för att analysera ämnens olika egenskaper?"
+        },
+        {
+          "id": "q_d6d_3",
+          "typ": "grund",
+          "fraga": "Vilka andra egenskaper finns det som skiljer ämnen från varandra?"
+        },
+        {
+          "id": "q_d6d_4",
+          "typ": "grund",
+          "fraga": "Hur kan man påvisa koldioxid, syrgas och vätgas?"
+        },
+        {
+          "id": "q_d6d_5",
+          "typ": "grund",
+          "fraga": "Du ska kunna analysera ämnen utifrån de egenskaper som nämns ovan. Det ska du kunna göra genom att skapa en hypotes och planera en undersökning."
+        },
+        {
+          "id": "q_d6d_6",
+          "typ": "grund",
+          "fraga": "På vilket sätt används analyser i människans vardag?"
+        }
+      ]
+    }
+  ]
+}

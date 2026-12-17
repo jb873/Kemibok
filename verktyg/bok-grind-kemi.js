@@ -19,7 +19,9 @@
 //   4. strömformatet och texterna ordagrant: Fysikens texter och källor – hoppas över
 //   5. Kraft och rörelses ordning: Fysikens kapitel – hoppas över
 //   6. startsidan och kapitelindexet: Fysikens startsida – hoppas över
-//   7. elevboken: kemins läs-sidor har ingen elevbok än – hoppas över
+//   7. elevboken: kemins prefix för elevens svar (kemi-elev-) i stället för fysikens (fys-elev-); provet körs för de
+//      delkapitel som har en elevbok.html med data/fragor.json bredvid (Materia, Joachim 2026-12-17). Provet att
+//      geografins frågor ritas som förut kräver Fysikens verktyg/elevbok-geografi och hoppas därför över.
 //   8. --negativ: bara felen som inte kräver ett visst Fysikdelkapitel (provboken m.fl., dk i grindens FEL)
 // Allt som prövar läs-sidorna är oförändrat: navigeringsscenariot (hubben med hero-bannern, flikarna, texterna och
 // nivåerna, öppna, bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), tomma sidor, bladvändningen, brytningens
@@ -58,7 +60,7 @@ byt("if (!BARA || STROM_MAPPAR.some(m => m.includes(BARA))) {", "if (false) { //
 byt("if (!BARA || ['kraft_och_rorelse', 'atomen_repetition',", "if (false && ['kraft_och_rorelse', 'atomen_repetition', // KEMI 5\n");
 byt("for (const lage of [LAGEN[0], LAGEN[3]]) {\n      const r = await medOmkorning(() => provaSidorna(lage)",
   "for (const lage of []) { // KEMI 6: Fysikens startsida och kapitelindex\n      const r = await medOmkorning(() => provaSidorna(lage)");
-byt("const medElevbok = lista.filter(d => !d.prov && elevbokSida(d));", "const medElevbok = []; // KEMI 7: ingen elevbok än");
+byt("const ELEV_PREFIX = 'fys-elev-';", "const ELEV_PREFIX = 'kemi-elev-'; // KEMI 7: kemins prefix för elevens svar");
 // 8
 byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
   "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* KEMI 8 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");

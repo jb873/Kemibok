@@ -12,7 +12,7 @@
 window.EgnaFragor = (function () {
   'use strict';
 
-  var PREFIX = 'geo-elev-egna-fragor-';
+  var PREFIX = (window.ELEVBOK_PREFIX || 'geo-elev-') + 'egna-fragor-';
   var AUTOSPARA_DEBOUNCE = 2000;
   var SPARAD_VISNINGSTID = 3000;
 

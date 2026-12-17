@@ -1,0 +1,68 @@
+{
+  "delkapitel": "kemi-separationsmetoder",
+  "_kommentar": "Elevboken för Avsnitt VIII. Separationsmetoder, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 3, B 1, C 2, D 5), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a8_separationsmetoder",
+      "nummer": 8,
+      "titel": "Separationsmetoder",
+      "fragor": [
+        {
+          "id": "q_d8a_1",
+          "typ": "grund",
+          "fraga": "Vad betyder separation? Vad är en separationsmetod?"
+        },
+        {
+          "id": "q_d8a_2",
+          "typ": "grund",
+          "fraga": "Förklara de mekaniska metoderna: filtrering, sedimentation, dekantering och centrifugering."
+        },
+        {
+          "id": "q_d8a_3",
+          "typ": "grund",
+          "fraga": "Förklara hur sedimentation fungerar."
+        },
+        {
+          "id": "q_d8b_1",
+          "typ": "grund",
+          "fraga": "Förklara indunstning och destillation. När väljer man den ena eller den andra?"
+        },
+        {
+          "id": "q_d8c_1",
+          "typ": "grund",
+          "fraga": "Förklara kromatografi."
+        },
+        {
+          "id": "q_d8c_2",
+          "typ": "grund",
+          "fraga": "Förklara extraktion."
+        },
+        {
+          "id": "q_d8d_1",
+          "typ": "grund",
+          "fraga": "Förklara kemisk fällning."
+        },
+        {
+          "id": "q_d8d_2",
+          "typ": "grund",
+          "fraga": "Vad är flockning, och var används den?"
+        },
+        {
+          "id": "q_d8d_3",
+          "typ": "grund",
+          "fraga": "Vilka separationsmetoder används i ett vattenverk och i ett reningsverk?"
+        },
+        {
+          "id": "q_d8d_4",
+          "typ": "grund",
+          "fraga": "Ge exempel på när de olika separationsmetoderna används i vår vardag."
+        },
+        {
+          "id": "q_d8d_5",
+          "typ": "grund",
+          "fraga": "Du ska i en uppgift kunna välja vilken separationsmetod som är lämpligast att använda."
+        }
+      ]
+    }
+  ]
+}
