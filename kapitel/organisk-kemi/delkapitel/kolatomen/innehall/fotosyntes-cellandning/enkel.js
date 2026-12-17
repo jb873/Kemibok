@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -81,9 +81,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Här gör många fel. Man tror att växter har fotosyntes och djur har cellandning, som om de delade upp arbetet mellan sig.' },
         { typ: 'text', text: 'Så är det inte. Växter har både fotosyntes och cellandning. Fotosyntesen bygger upp glukosen, och cellandningen gör att växtens egna celler kan använda energin i den. Cellandningen pågår hela tiden, både på dagen och på natten.' },
         { typ: 'rubrik', text: 'Även döda organismer lämnar tillbaka sitt kol' },
-        { typ: 'text', text: 'När en växt eller ett djur dör finns kolet kvar i kroppen.' },
-        { typ: 'text', text: 'Då tar nedbrytarna vid, framför allt bakterier och svampar. De bryter ner det döda materialet och använder energin i det. Även de har cellandning, och även de avger koldioxid.' },
-        { typ: 'text', text: 'Så återvänder kolet från döda organismer till luften.' }
+        { typ: 'text', text: 'När en växt eller ett djur dör finns kolet kvar i kroppen. Då tar nedbrytarna vid, framför allt bakterier och svampar. De bryter ner det döda materialet, och eftersom även de har cellandning avger de koldioxid. Så återvänder kolet till luften.' }
       ]
     },
     {

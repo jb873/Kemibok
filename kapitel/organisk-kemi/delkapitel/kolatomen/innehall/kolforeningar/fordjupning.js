@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [

@@ -60,39 +60,44 @@ const C = (x, y, r = 12) => cirkel(x, y, r, KOL, INK, 1.2);
 const O = (x, y, r = 11) => cirkel(x, y, r, SYRE, INK, 1.2);
 const bind = (x1, y1, x2, y2) => linje(x1, y1, x2, y2, INK, 2.5);
 let antal = 0;
+// Textstorleken i A1, A3, A5 och A7 (Joachim 2026-12-17: texten för liten i bokens bredd): A2:s namn (21 i bredden 760),
+// omräknad till figurens bredd så att texten blir lika stor i boken. Fet och kursiv stil behålls.
+const A2TEXT = 21, textFor = W => Math.round(A2TEXT * W / 760);
 const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil), svg(w, h, titel, inneh)); antal++; };
 
 // ---------- A1. Organiskt och oorganiskt kol ----------
 {
-  const W = 760, HH = 330, MITT = 470;
+  const W = 760, HH = 346, MITT = 470, T = textFor(W), ft = `font-size="${T}"`;
   let ut = linje(MITT, 20, MITT, 262, SIGN, 2);
-  ut += txt(MITT / 2, 40, 'Organiska ämnen', 'font-size="19" font-weight="bold"') + txt((MITT + W) / 2, 40, 'Räknas som oorganiska', 'font-size="19" font-weight="bold"');
+  ut += txt(MITT / 2, 40, 'Organiska ämnen', `${ft} font-weight="bold"`) + txt((MITT + W) / 2, 40, 'Räknas som oorganiska', `${ft} font-weight="bold"`);
   // metan: C med fyra H
-  { const cx = 70, cy = 140; [[0, -34], [34, 0], [0, 34], [-34, 0]].forEach(([dx, dy]) => { ut += bind(cx, cy, cx + dx, cy + dy) + H(cx + dx, cy + dy); }); ut += C(cx, cy); ut += txt(cx, 210, 'metan', 'font-size="14"'); }
+  { const cx = 70, cy = 140; [[0, -34], [34, 0], [0, 34], [-34, 0]].forEach(([dx, dy]) => { ut += bind(cx, cy, cx + dx, cy + dy) + H(cx + dx, cy + dy); }); ut += C(cx, cy); ut += txt(cx, 210, 'metan', ft); }
   // etanol: C–C–O–H med väten
   { const y = 140, x0 = 150; ut += bind(x0, y, x0 + 40, y) + bind(x0 + 40, y, x0 + 78, y) + bind(x0 + 78, y, x0 + 104, y);
     [[x0, y - 30], [x0 - 22, y + 20], [x0 + 40, y - 30], [x0 + 40, y + 30]].forEach(([hx, hy]) => { ut += bind(hx < x0 + 20 ? x0 : x0 + 40, y, hx, hy) + H(hx, hy); });
-    ut += H(x0 + 104, y) + C(x0, y) + C(x0 + 40, y) + O(x0 + 78, y); ut += txt(x0 + 45, 210, 'etanol', 'font-size="14"'); }
+    ut += H(x0 + 104, y) + C(x0, y) + C(x0 + 40, y) + O(x0 + 78, y); ut += txt(x0 + 45, 210, 'etanol', ft); }
   // socker: sexring med ett syre, tre OH markerade
   { const cx = 320, cy = 140, R = 32; const P = [0, 1, 2, 3, 4, 5].map(i => [cx + R * Math.cos(Math.PI / 6 + i * Math.PI / 3), cy + R * Math.sin(Math.PI / 6 + i * Math.PI / 3)]);
     for (let i = 0; i < 6; i++) { const a = P[i], b = P[(i + 1) % 6]; ut += bind(a[0], a[1], b[0], b[1]); }
     [1, 3, 5].forEach(i => { const [px, py] = P[i]; const ox = cx + (px - cx) * 1.75, oy = cy + (py - cy) * 1.75; ut += bind(px, py, ox, oy) + O(ox, oy, 8); });
     P.forEach(([px, py], i) => { ut += i === 4 ? O(px, py, 10) : C(px, py, 10); });
-    ut += txt(cx, 210, 'socker', 'font-size="14"'); }
+    // (2026-12-17) under det nedre syret (som slutar vid y 204), inte på det
+    ut += txt(cx, 230, 'socker', ft); }
   // fettkedja: sicksack av sex kol med en syreände
   { let x = 40, y = 250; const pts = []; for (let i = 0; i < 6; i++) { pts.push([x + i * 30, y + (i % 2 ? -14 : 0)]); }
     for (let i = 0; i < 5; i++) { ut += bind(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1]); }
     const [lx, ly] = pts[5]; ut += bind(lx, ly, lx + 26, ly - 10) + bind(lx, ly, lx + 26, ly + 12) + O(lx + 26, ly - 10, 8) + O(lx + 26, ly + 12, 8);
     pts.forEach(([px, py]) => { ut += C(px, py, 9); });
-    ut += txt(130, 292, 'en bit av en fettkedja', 'font-size="14"'); }
+    ut += txt(130, 294, 'en bit av en fettkedja', ft); }
   // koldioxid: O=C=O
-  { const cx = 560, cy = 120; ut += linje(cx - 44, cy - 4, cx, cy - 4, INK, 2.5) + linje(cx - 44, cy + 4, cx, cy + 4, INK, 2.5) + linje(cx, cy - 4, cx + 44, cy - 4, INK, 2.5) + linje(cx, cy + 4, cx + 44, cy + 4, INK, 2.5);
-    ut += O(cx - 44, cy) + O(cx + 44, cy) + C(cx, cy); ut += txt(cx, 165, 'koldioxid', 'font-size="14"'); }
+  // (2026-12-17) koldioxiden och karbonatjonen 12 och 18 åt vänster: laddningen 2− i den större texten ryms i bilden
+  { const cx = 548, cy = 120; ut += linje(cx - 44, cy - 4, cx, cy - 4, INK, 2.5) + linje(cx - 44, cy + 4, cx, cy + 4, INK, 2.5) + linje(cx, cy - 4, cx + 44, cy - 4, INK, 2.5) + linje(cx, cy + 4, cx + 44, cy + 4, INK, 2.5);
+    ut += O(cx - 44, cy) + O(cx + 44, cy) + C(cx, cy); ut += txt(cx, 168, 'koldioxid', ft); }
   // karbonatjon: C med tre O i hakparentes, 2−
-  { const cx = 690, cy = 120; [[0, -36], [31, 18], [-31, 18]].forEach(([dx, dy]) => { ut += bind(cx, cy, cx + dx, cy + dy) + O(cx + dx, cy + dy); }); ut += C(cx, cy);
+  { const cx = 672, cy = 120; [[0, -36], [31, 18], [-31, 18]].forEach(([dx, dy]) => { ut += bind(cx, cy, cx + dx, cy + dy) + O(cx + dx, cy + dy); }); ut += C(cx, cy);
     ut += `  <path d="M${cx - 46} ${cy - 56}H${cx - 56}V${cy + 44}H${cx - 46}" fill="none" stroke="${INK}" stroke-width="1.5"/>\n  <path d="M${cx + 46} ${cy - 56}H${cx + 56}V${cy + 44}H${cx + 46}" fill="none" stroke="${INK}" stroke-width="1.5"/>\n`;
-    ut += txt(cx + 66, cy - 50, '2−', 'font-size="15" font-weight="bold"'); ut += txt(cx, 190, 'karbonatjon', 'font-size="14"'); }
-  ut += linje(30, 272, W - 30, 272, INK, 1) + txt(W / 2, HH - 14, 'Alla innehåller kol.', 'font-size="19" font-weight="bold"');
+    ut += txt(cx + 60, cy - 48, '2−', `${ft} font-weight="bold" text-anchor="start"`); ut += txt(cx, 192, 'karbonatjon', ft); }
+  ut += linje(30, 272, W - 30, 272, INK, 1) + txt(W / 2, HH - 14, 'Alla innehåller kol.', `${ft} font-weight="bold"`);
   skriv('k1-a1.svg', W, HH, 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', ut);
 }
 
@@ -145,7 +150,8 @@ const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil)
 // (alkener/alkyner införs i delkapitel 2 avsnitt 3). Räknerutan gäller den vänstra kolatomen, markerad med ring i signaturfärg.
 // Varje atom/streck bär data-attribut; kontrollen sist i filen räknar ur den skrivna SVG:n.
 {
-  const W = 760, HH = 260, K = W / 3, cy = 102, CC = 84, CH = 46, rC = 14, rH = 10, SB = 2.4;
+  // (2026-12-17) texten i A2:s storlek; väteringen större (rH 10 → 15) så att H i den storleken ryms, rutorna bredare
+  const W = 760, HH = 276, K = W / 3, cy = 102, CC = 84, CH = 50, rC = 14, rH = 15, SB = 2.4, T = textFor(W);
   let ut = '';
   // n parallella streck mellan (x1,y1) och (x2,y2), kortade med `in` från vardera cirkelkanten, sidoförskjutning `gap`
   const streck = (x1, y1, x2, y2, n, r1, r2, tag) => {
@@ -164,7 +170,7 @@ const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil)
       for (const v of vink) {
         const a = (riktning + 180 + v) * Math.PI / 180;   // vänster C: 120°, 180°, 240°; höger C: −60°, 0°, 60° – trubbiga vinklar, aldrig 90°
         const hx = x + Math.cos(a) * CH, hy = cy + Math.sin(a) * CH;
-        s += streck(x, cy, hx, hy, 1, rC, rH, `data-bind="C-H" data-c="${sida}" ${tag}`) + cirkel(hx, hy, rH, VATE, INK, 1.2, `data-atom="H" data-c="${sida}" ${tag}`) + txt(hx, hy + 4.5, 'H', `font-size="12" ${tag}`);
+        s += streck(x, cy, hx, hy, 1, rC, rH, `data-bind="C-H" data-c="${sida}" ${tag}`) + cirkel(hx, hy, rH, VATE, INK, 1.2, `data-atom="H" data-c="${sida}" ${tag}`) + txt(hx, hy + T * 0.36, 'H', `font-size="${T}" ${tag}`);
       }
     }
     s += cirkel(xl, cy, rC + 5, 'none', SIGN, 1.4, `data-markering="${i + 1}"`);   // ring: den kolatom räknerutan gäller
@@ -172,8 +178,8 @@ const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil)
     return s;
   };
   ut += molekyl(0, 1) + molekyl(1, 2) + molekyl(2, 3);
-  ['1+1+1+1 = 4', '1+1+2 = 4', '1+3 = 4'].forEach((t, i) => { const x = K * (i + 0.5); ut += `  <rect x="${x - 58}" y="184" width="116" height="30" rx="5" fill="none" stroke="${SIGN}" stroke-width="1.2"/>\n` + txt(x, 205, t, 'font-size="16"'); });
-  ['fyra enkelbindningar', 'två enkla + en dubbel', 'en enkel + en trippel'].forEach((t, i) => { ut += txt(K * (i + 0.5), HH - 16, t, 'font-size="14" font-style="italic"'); });
+  ['1+1+1+1 = 4', '1+1+2 = 4', '1+3 = 4'].forEach((t, i) => { const x = K * (i + 0.5); ut += `  <rect x="${x - 76}" y="186" width="152" height="36" rx="5" fill="none" stroke="${SIGN}" stroke-width="1.2"/>\n` + txt(x, 211, t, `font-size="${T}"`); });
+  ['fyra enkelbindningar', 'två enkla + en dubbel', 'en enkel + en trippel'].forEach((t, i) => { ut += txt(K * (i + 0.5), HH - 16, t, `font-size="${T}" font-style="italic"`); });
   skriv('k1-a3.svg', W, HH, 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra', ut);
 }
 
@@ -237,9 +243,9 @@ function honeycomb(a, kolumner, rader) {
 
 // ---------- A5. Diamant och grafit ----------
 {
-  const W = 820, HH = 400, MITT = 410;
+  const W = 820, HH = 420, MITT = 410, T = textFor(W), ft = `font-size="${T}"`;
   let ut = linje(MITT, 20, MITT, HH - 20, SIGN, 2);
-  ut += txt(MITT / 2, 38, 'Diamant', 'font-size="20" font-weight="bold"') + txt((MITT + W) / 2, 38, 'Grafit', 'font-size="20" font-weight="bold"');
+  ut += txt(MITT / 2, 38, 'Diamant', `${ft} font-weight="bold"`) + txt((MITT + W) / 2, 38, 'Grafit', `${ft} font-weight="bold"`);
   // diamant: kluster ur diamantgittret – centrum, fyra grannar, tre yttre per granne = 17 atomer (ordern sa 12–16; Joachim
   // 2026-09-15: behåll 17, med 16 får en granne bara tre bindningar och bildens poäng är fyra per atom); sned projektion
   {
@@ -255,8 +261,8 @@ function honeycomb(a, kolumner, rader) {
     bindn.sort((a, b) => (P[a[0]][2] + P[a[1]][2]) - (P[b[0]][2] + P[b[1]][2]));
     bindn.forEach(([i, j]) => { ut += linje(P[i][0], P[i][1], P[j][0], P[j][1], INK, 3); });
     P.map((p, i) => [p, i]).sort((a, b) => a[0][2] - b[0][2]).forEach(([p]) => { ut += cirkel(p[0], p[1], 10, KOL, INK, 1.2); });
-    ut += txt(MITT / 2, 322, 'fyra bindningar per kolatom', 'font-size="15" font-style="italic"');
-    ut += txt(MITT / 2, HH - 22, 'hårt, leder inte ström', 'font-size="17" font-weight="bold"');
+    ut += txt(MITT / 2, 326, 'fyra bindningar per kolatom', `${ft} font-style="italic"`);
+    ut += txt(MITT / 2, HH - 22, 'hårt, leder inte ström', `${ft} font-weight="bold"`);
     if (atomer.length !== 17) throw new Error('diamant: ' + atomer.length + ' atomer');
     // kontroll: inre atomer (centrum + fyra grannar) har fyra bindningar var
     const grad = atomer.map(() => 0); bindn.forEach(([i, j]) => { grad[i]++; grad[j]++; });
@@ -276,15 +282,15 @@ function honeycomb(a, kolumner, rader) {
       hc.kanter.forEach(([i, j]) => { ut += linje(P[i][0], P[i][1], P[j][0], P[j][1], INK, 1.8); });
       P.forEach(p => { ut += cirkel(p[0], p[1], 3.6, KOL, INK, 0.8); });
     }
-    ut += txt((MITT + W) / 2, 322, 'tre bindningar per kolatom', 'font-size="15" font-style="italic"') + txt((MITT + W) / 2, 344, 'svaga krafter mellan skikten', 'font-size="15" font-style="italic"');
-    ut += txt((MITT + W) / 2, HH - 22, 'mjukt, leder ström', 'font-size="17" font-weight="bold"');
+    ut += txt((MITT + W) / 2, 326, 'tre bindningar per kolatom', `${ft} font-style="italic"`) + txt((MITT + W) / 2, 354, 'svaga krafter mellan skikten', `${ft} font-style="italic"`);
+    ut += txt((MITT + W) / 2, HH - 22, 'mjukt, leder ström', `${ft} font-weight="bold"`);
   }
   skriv('k1-a5.svg', W, HH, 'Till vänster diamantens nätverk där varje kolatom binder åt fyra håll. Till höger grafitens skikt av sexkantiga ringar med prickade linjer mellan skikten som visar svaga krafter', ut);
 }
 
 // ---------- A7. Fulleren, nanorör och grafen ----------
 {
-  const W = 800, HH = 320, K = W / 3;
+  const W = 800, HH = 330, K = W / 3, T = textFor(W), ft = `font-size="${T}"`;
   let ut = '';
   // fulleren: Schlegel-diagram av C60 sett ovanifrån en sexkant – alla 12 femkanter (fyllda) och 20 sexkanter syns
   {
@@ -317,7 +323,7 @@ function honeycomb(a, kolumner, rader) {
     const yta = (y, fyll) => `  <polygon points="${y.map(i => r2(P2[i][0]) + ',' + r2(P2[i][1])).join(' ')}" fill="${fyll}" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round"/>\n`;
     ut += `  <circle cx="${cx}" cy="${cy}" r="118" fill="none" stroke="${INK}" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>\n`;
     sex.forEach(y => { ut += yta(y, 'none'); }); fem.forEach(y => { ut += yta(y, SIGN); });
-    ut += txt(cx, 290, formel('C₆₀'), 'font-size="20"') + txt(cx, 312, 'fulleren', 'font-size="15" font-style="italic"');
+    ut += txt(cx, 292, formel('C₆₀'), ft) + txt(cx, 320, 'fulleren', `${ft} font-style="italic"`);
     fs.writeFileSync(path.join(UT, '_c60-kontroll.json'), JSON.stringify({ horn: V.length, kanter: E.length, femkanter: fem.length, sexkanter: sex.length, femkanterDelarKant: false }));
   }
   // nanorör: honeycomb-ark rullat till en cylinder (n hexagoner runt), bara framsidan ritas; öppet i högra änden
@@ -329,7 +335,7 @@ function honeycomb(a, kolumner, rader) {
     hc.kanter.forEach(([i, j]) => { if (P[i][2] > -0.02 && P[j][2] > -0.02) ut += linje(P[i][0], P[i][1], P[j][0], P[j][1], INK, 1.6); });
     ut += `  <ellipse cx="${r2(x0 + kol * 1.5 * a - a * 0.5)}" cy="${cy}" rx="${r2(Rr * 0.28)}" ry="${r2(Rr)}" fill="none" stroke="${INK}" stroke-width="1.8"/>\n`;
     ut += `  <ellipse cx="${r2(x0 - a * 0.5)}" cy="${cy}" rx="${r2(Rr * 0.28)}" ry="${r2(Rr)}" fill="none" stroke="${INK}" stroke-width="1.2" stroke-dasharray="3 3"/>\n`;
-    ut += txt(cx, 312, 'nanorör', 'font-size="15" font-style="italic"');
+    ut += txt(cx, 320, 'nanorör', `${ft} font-style="italic"`);
   }
   // grafen: honeycomb-ark i sned projektion, uppböjt i övre högra hörnet
   {
@@ -337,8 +343,8 @@ function honeycomb(a, kolumner, rader) {
     const cx = K * 2.5, cy = 150, x0 = cx - 95, y0 = cy - 20;
     const P = hc.horn.map(([x, y]) => { const lyft = Math.max(0, x - 6 * 1.5 * a) * Math.max(0, (1.5 * Math.sqrt(3) * a - y)) * 0.012; return [x0 + x + y * 0.5, y0 + y * 0.45 - lyft]; });
     hc.kanter.forEach(([i, j]) => { ut += linje(P[i][0], P[i][1], P[j][0], P[j][1], INK, 1.6); });
-    ut += linje(cx + 30, cy + 66, cx + 30, cy + 40, INK, 1) + txt(cx + 30, cy + 84, 'ett atomlager tjockt', 'font-size="13" font-style="italic"');
-    ut += txt(cx, 312, 'grafen', 'font-size="15" font-style="italic"');
+    ut += linje(cx + 30, cy + 66, cx + 30, cy + 40, INK, 1) + txt(cx + 18, cy + 88, 'ett atomlager tjockt', `${ft} font-style="italic"`);
+    ut += txt(cx, 320, 'grafen', `${ft} font-style="italic"`);
   }
   skriv('k1-a7.svg', W, HH, 'Tre former av kol. En klotformad bur av fem- och sexkanter märkt C60, ett rör av sexkantigt nät, och ett plant ark av sexkanter märkt ett atomlager tjockt', ut);
 }

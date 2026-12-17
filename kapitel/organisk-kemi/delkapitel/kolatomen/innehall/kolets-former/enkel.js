@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-B-Kolets-former-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-B-Kolets-former-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -48,7 +48,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Nästa kolatom binder på samma sätt till fyra nya. Och nästa. Så fortsätter det genom hela kristallen.' },
         { typ: 'text', text: 'Resultatet är ett enda stort nätverk. Man kan säga att hela diamanten är en enda molekyl.' },
         // [BILD A5: befintlig k1-a5, Diamant och grafit, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a5.svg', bredd: 820, hojd: 400, beskrivning: 'Till vänster diamantens nätverk där varje kolatom binder åt fyra håll. Till höger grafitens skikt av sexkantiga ringar med prickade linjer mellan skikten som visar svaga krafter.', bildtext: 'Samma sorts atomer, två helt olika mönster. Det är mönstret som gör diamanten hård och grafiten mjuk.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a5.svg', bredd: 820, hojd: 420, beskrivning: 'Till vänster diamantens nätverk där varje kolatom binder åt fyra håll. Till höger grafitens skikt av sexkantiga ringar med prickade linjer mellan skikten som visar svaga krafter.', bildtext: 'Samma sorts atomer, två helt olika mönster. Det är mönstret som gör diamanten hård och grafiten mjuk.' },
         { typ: 'rubrik', text: 'Därför är diamant så hårt' },
         { typ: 'text', text: 'För att repa eller bryta en diamant räcker det inte att lossa på några få atomer. Man måste bryta ett stort antal starka bindningar samtidigt, och bindningarna håller åt alla håll.' },
         { typ: 'text', text: 'Det finns ingen svag riktning att attackera. Därför är diamant det hårdaste ämnet i naturen.' },
@@ -72,8 +72,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'Grafit används därför i batterier.' },
         { typ: 'rubrik', text: 'Samma atomer kan bilda olika mönster' },
-        { typ: 'text', text: 'Det är alltså samma kolatomer i båda materialen. I diamant bildar de ett starkt nätverk åt alla håll. I grafit bildar de starka skikt som hålls ihop svagt.' },
-        { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: diamant och grafit är båda rent kol, och det är mönstret som gör diamanten hård och grafiten mjuk.' }
+        { typ: 'text', text: 'Det är alltså samma kolatomer i båda materialen. I diamant bildar de ett starkt nätverk åt alla håll. I grafit bildar de starka skikt som hålls ihop svagt.' }
       ]
     },
     {
@@ -98,10 +97,11 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Grafen är alltså ett nät av sexkantiga ringar som bara är en atom tjockt. Tunnare än så kan ett material inte bli.' },
         { typ: 'text', text: 'Trots att det är så tunt är grafen mycket starkt. Ett felfritt skikt är ungefär 200 gånger starkare än ett lika tunt skikt stål. Det är dessutom nästan genomskinligt och går att böja, och det leder både ström och värme mycket bra.' },
         // [BILD A7: befintlig k1-a7, Fulleren, nanorör och grafen, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a7.svg', bredd: 800, hojd: 320, beskrivning: 'Tre former av kol. En klotformad bur av fem- och sexkanter märkt C₆₀, ett rör av sexkantigt nät, och ett plant ark av sexkanter märkt ett atomlager tjockt.', bildtext: 'Tre former av rent kol som upptäckts sent. Alla består bara av kolatomer.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a7.svg', bredd: 800, hojd: 330, beskrivning: 'Tre former av kol. En klotformad bur av fem- och sexkanter märkt C₆₀, ett rör av sexkantigt nät, och ett plant ark av sexkanter märkt ett atomlager tjockt.', bildtext: 'Tre former av rent kol som upptäckts sent. Alla består bara av kolatomer.' },
         { typ: 'rubrik', text: 'Nanoteknik handlar om mycket små saker' },
         { typ: 'text', text: 'Fullerener, nanorör och grafen kallas nanomaterial. *Nanoteknik* betyder att man tillverkar och använder material som är lika små som atomer och molekyler. En nanometer är en miljondels millimeter.' },
         { typ: 'text', text: 'Nanomaterial finns redan i batterier, i lätta och starka cykelramar och i solkräm. Men de små partiklarna kan också komma in i kroppen, till exempel när man andas. Man vet inte säkert hur de påverkar hälsan på lång sikt.' },
+        { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: diamant och grafit är båda rent kol, och det är mönstret som gör diamanten hård och grafiten mjuk.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

@@ -1,11 +1,11 @@
-/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
     {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
-        { typ: 'rubrik', text: 'Kol är ett ovanligt mångsidigt grundämne' },
+        { typ: 'rubrik', text: 'Kol bildar miljontals föreningar' },
         { typ: 'text', text: 'Kolatomer kan bindas samman på många olika sätt och samtidigt binda till andra atomslag, till exempel väte, syre och kväve. Därför kan kol bilda ett mycket stort antal olika kemiska föreningar. Det finns miljontals kända kolföreningar, och nya framställs hela tiden. Den del av kemin som framför allt handlar om dessa ämnen kallas *organisk kemi*.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
@@ -28,7 +28,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Försök i laboratorium visade att livskraften inte behövdes' },
         { typ: 'text', text: 'Under 1800-talet visade kemister att detta inte stämde. Organiska ämnen kunde framställas i laboratorier utan att någon levande organism var inblandad. Ett av de första exemplen var urinämne, som hade hittats i urin. År 1828 lyckades den tyske kemisten Friedrich Wöhler tillverka urinämne av ämnen som räknades som oorganiska. Tanken på en livskraft försvann inte på en gång, men under årtiondena som följde visade fler och fler försök samma sak. Trots att förklaringen med livskraft övergavs behöll man namnet *organisk kemi*.' },
         // [BILD A1: befintlig k1-a1, Organiskt och oorganiskt kol, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a1.svg', bredd: 760, hojd: 330, beskrivning: 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', bildtext: 'Gränsen mellan organiskt och oorganiskt följer inte molekylernas byggnad, utan kemins historiska indelning.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a1.svg', bredd: 760, hojd: 346, beskrivning: 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', bildtext: 'Gränsen mellan organiskt och oorganiskt följer inte molekylernas byggnad, utan kemins historiska indelning.' },
         { typ: 'rubrik', text: 'Organisk kemi är kemin om kolföreningar' },
         { typ: 'text', text: 'I dag handlar organisk kemi därför inte om huruvida ett ämne är levande eller kommer från en levande organism. Organisk kemi är i stället den del av kemin som studerar *kolföreningar|kolförening* och deras egenskaper och reaktioner.' },
         { typ: 'text', text: 'Nästan alla organiska föreningar innehåller kol tillsammans med väte, och många innehåller också syre, kväve, svavel eller andra atomslag. Exempel på organiska ämnen är metan, etanol, bensin, matolja, socker, proteiner och många plaster.' },
@@ -44,7 +44,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Det enklaste exemplet är metan. I en metanmolekyl binder en kolatom till fyra väteatomer, och kolatomen får därmed sina fyra bindningar. Ämnet skrivs \\(\\ce{CH4}\\).' },
         { typ: 'text', text: 'Bindningarna behöver inte vara fyra stycken till fyra olika atomer. I en *dubbelbindning* delar två atomer på två elektronpar, och i en *trippelbindning* på tre. Summan ska ändå alltid bli fyra: en kolatom kan ha fyra enkelbindningar, två enkelbindningar och en dubbelbindning, eller en enkelbindning och en trippelbindning.' },
         // [BILD A3: befintlig k1-a3, Fyra bindningar kan fördelas olika, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a3.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra.', bildtext: 'Ett dubbelstreck räknas som två bindningar och ett trippelstreck som tre. Summan blir alltid fyra.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a3.svg', bredd: 760, hojd: 276, beskrivning: 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra.', bildtext: 'Ett dubbelstreck räknas som två bindningar och ett trippelstreck som tre. Summan blir alltid fyra.' },
         { typ: 'rubrik', text: 'Samma molekyl kan skrivas med olika slags formler' },
         { typ: 'text', text: 'I delkapitlet om grundämnen, molekyler och kemiska föreningar mötte du *summaformeln|summaformel* (som också kallas molekylformel) och *strukturformeln|strukturformel*. Summaformeln visar vilka atomslag som ingår och hur många atomer av varje slag. Strukturformeln visar bindningarna med streck.' },
         { typ: 'text', text: 'När molekylerna blir stora blir strukturformlerna svårlästa. Då används en *kondenserad formel*, där varje kolatom skrivs med sina väteatomer direkt efter sig. Propan har summaformeln \\(\\ce{C3H8}\\), men den kondenserade formeln \\(\\ce{CH3CH2CH3}\\) visar också i vilken ordning atomerna sitter, utan att man behöver rita ut tio streck.' },

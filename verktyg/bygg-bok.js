@@ -95,9 +95,9 @@ const TEXTER = [
   ['h3', 'b', 'kolets-kretslopp', 'Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'c', 'kvavets-kretslopp', 'Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'd', 'fosforns-kretslopp', 'Kap4-D3-D-Fosforns-kretslopp-alla-nivaer-v1.md'],
-  ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v2.md', ['a1', 'a2', 'a3', 'a4']],
-  ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v2.md', ['a5', 'a6', 'a7']],
-  ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v2.md', ['a8', 'a9']],
+  ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md', ['a1', 'a2', 'a3', 'a4']],
+  ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v3.md', ['a5', 'a6', 'a7']],
+  ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md', ['a8', 'a9']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -145,8 +145,11 @@ const ordTex = s => s.split(' → ').map(x => x.split(' + ').map(t => `\\text{${
 // · → \cdot, ≈ → \approx, enheten °C/°F som ^{\circ}\text{C} (gradtecknet i \text{} blir en lös ring) (från Materia D6, 2026-12-16)
 const MATTE = /^[A-Za-zÅÄÖåäö0-9 ()+\-−·\/=≈,°]+$/;
 const arMatte = s => MATTE.test(s) && /[=≈]/.test(s);
+// En enhet direkt efter ett tal ("44 u", Kolatomen C Fördjupning 2026-12-17) får det smala mellanrummet \, som gradtecknet:
+// annars skrivs "44u" (MathJax tar bort mellanslag).
 const matteTex = s => s.replace(/(\d+(?:,\d+)?)|\s*°([CF])|([A-Za-zÅÄÖåäö]+(?: [A-Za-zÅÄÖåäö]+)*)|[·≈−]/g, (m, tal, enhet, ord) =>
-  tal ? tal.replace(',', '{,}') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m]);
+  tal ? tal.replace(',', '{,}') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m])
+  .replace(/(\d) \\text\{/g, '$1\\,\\text{');
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {

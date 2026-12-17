@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -33,7 +33,10 @@ Bok.niva('fordjupning', {
       id: 'massan', titel: 'Massan räknas också',
       block: [
         { typ: 'rubrik', text: 'Formelmassorna är lika stora på båda sidor' },
-        { typ: 'text', text: 'I delkapitlet om reaktionsformler räknade du formelmassor. Det går att göra med fotosyntesen. Koldioxid har formelmassan 44 u, vatten 18 u, glukos 180 u och syrgas 32 u. Till vänster i formeln står sex koldioxidmolekyler och sex vattenmolekyler, sammanlagt 264 u + 108 u = 372 u. Till höger står en glukosmolekyl och sex syrgasmolekyler, sammanlagt 180 u + 192 u = 372 u.' },
+        { typ: 'text', text: 'I delkapitlet om reaktionsformler räknade du formelmassor. Det går att göra med fotosyntesen. Koldioxid har formelmassan 44 u, vatten 18 u, glukos 180 u och syrgas 32 u. Till vänster i formeln står sex koldioxidmolekyler och sex vattenmolekyler:' },
+        { typ: 'text', text: '\\[6 \\cdot 44\\,\\text{u} + 6 \\cdot 18\\,\\text{u} = 264\\,\\text{u} + 108\\,\\text{u} = 372\\,\\text{u}\\]' },
+        { typ: 'text', text: 'Till höger står en glukosmolekyl och sex syrgasmolekyler:' },
+        { typ: 'text', text: '\\[180\\,\\text{u} + 6 \\cdot 32\\,\\text{u} = 180\\,\\text{u} + 192\\,\\text{u} = 372\\,\\text{u}\\]' },
         { typ: 'rubrik', text: 'Balansering och massans bevarande är samma sak' },
         { typ: 'text', text: 'Att formeln är balanserad, med lika många atomer av varje slag på båda sidor, betyder alltså också att massan är densamma före och efter reaktionen. Det är materiaprincipen igen: atomer kan byta partner, men de försvinner inte och tillkommer inte.' }
       ]

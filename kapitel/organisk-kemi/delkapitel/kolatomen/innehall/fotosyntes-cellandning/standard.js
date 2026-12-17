@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/kolatomen/Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -74,7 +74,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Fotosyntesen kräver ljus och sker bara i gröna växtdelar och i alger, medan cellandningen pågår i alla celler dygnet runt.' },
         { typ: 'text', text: 'Det finns också en skillnad mellan kolet och energin. Samma kolatomer kan gå runt mellan luften och det levande om och om igen. Energin gör det inte. Den kommer in med solljuset och lämnar till slut som värme. Ämnena går runt, men energin passerar igenom.' },
         { typ: 'rubrik', text: 'Fotosyntes och cellandning är en del av kolets kretslopp' },
-        { typ: 'text', text: 'Genom dessa båda processer rör sig kol hela tiden mellan atmosfären och levande organismer. Det är den snabba delen av kolets kretslopp. Hur kretsloppet hänger ihop, och hur en del kol lämnar det och lagras i miljontals år, kan du läsa om i kapitlet om hållbar utveckling. Formlerna i ord för kretsloppet finns också i delkapitlet om materia, energi och förändring.' },
+        { typ: 'text', text: 'Genom dessa båda processer rör sig kol hela tiden mellan atmosfären och levande organismer. Det är kolets korta kretslopp. Hur kretsloppet hänger ihop, och hur en del kol lämnar det och lagras i miljontals år, kan du läsa om i kapitlet om hållbar utveckling. Formlerna i ord för kretsloppet finns också i delkapitlet om materia, energi och förändring.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

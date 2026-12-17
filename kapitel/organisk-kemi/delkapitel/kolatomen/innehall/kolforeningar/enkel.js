@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolatomen/Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -32,7 +32,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ett tidigt exempel var urinämne. Det hade hittats i urin, alltså i något levande. År 1828 lyckades kemisten Friedrich Wöhler tillverka urinämne i sitt laboratorium, utan att någon växt eller något djur var inblandat.' },
         { typ: 'text', text: 'Efter hand gjorde andra kemister fler sådana försök. Då föll tanken om livskraft. Men namnet organisk kemi hade redan använts länge, och det behöll man.' },
         // [BILD A1: befintlig k1-a1, Organiskt och oorganiskt kol, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a1.svg', bredd: 760, hojd: 330, beskrivning: 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', bildtext: 'Alla ämnena på bilden innehåller kol. Ändå räknas bara de till vänster som organiska.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a1.svg', bredd: 760, hojd: 346, beskrivning: 'Två grupper av molekyler. Till vänster metan, etanol, socker och fett, märkta organiska ämnen. Till höger koldioxid och karbonat, märkta oorganiska. Under båda står att alla innehåller kol.', bildtext: 'Alla ämnena på bilden innehåller kol. Ändå räknas bara de till vänster som organiska.' },
         { typ: 'rubrik', text: 'I dag betyder organisk kemi något annat' },
         { typ: 'text', text: 'Organisk kemi handlar i dag inte om liv. Det handlar om *kolföreningar|kolförening*, alltså ämnen som innehåller kol.' },
         { typ: 'text', text: 'Nästan alla organiska ämnen innehåller kol och väte. Många innehåller också syre eller kväve. Metan, etanol, bensin, matolja, socker och plaster är alla organiska ämnen.' },
@@ -55,7 +55,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ibland delar två atomer på två elektronpar i stället för ett. Det kallas en *dubbelbindning* och räknas som två bindningar. Delar de på tre par blir det en *trippelbindning*, som räknas som tre.' },
         { typ: 'text', text: 'Summan blir alltid fyra. En kolatom kan ha fyra enkla bindningar. Den kan ha två enkla och en dubbel. Den kan ha en enkel och en trippel.' },
         // [BILD A3: befintlig k1-a3, Fyra bindningar kan fördelas olika, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a3.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra.', bildtext: 'Samma två kolatomer, tre sorters bindning. Kolatomen har alltid fyra bindningar — men de kan fördelas olika.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a3.svg', bredd: 760, hojd: 276, beskrivning: 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra.', bildtext: 'Samma två kolatomer, tre sorters bindning. Kolatomen har alltid fyra bindningar — men de kan fördelas olika.' },
         { typ: 'rubrik', text: 'Samma molekyl kan skrivas på flera sätt' },
         { typ: 'text', text: 'Du har redan mött två sorters formler. *Summaformeln|summaformel* visar vilka atomer som finns med och hur många av varje. Propan skrivs \\(\\ce{C3H8}\\). Den kallas också molekylformel. *Strukturformeln|strukturformel* visar bindningarna som streck.' },
         { typ: 'text', text: 'När molekylerna blir stora blir strukturformlerna jobbiga att rita. Då kan man skriva en *kondenserad formel*. Där skriver man varje kolatom med sina väteatomer direkt efter. Propan blir \\(\\ce{CH3CH2CH3}\\). Då ser man i vilken ordning atomerna sitter, utan att rita alla streck.' },
