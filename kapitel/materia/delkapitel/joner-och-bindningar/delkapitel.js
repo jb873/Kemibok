@@ -16,10 +16,15 @@ Bok.delkapitel({
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.
   // Motorn skriver bokstaven (A, B …) framför titeln, så titlarna står utan "A: " (ordern skriver bokstaven med).
+  // Podden per text (Joachim 2026-12-17: poddarna 5a–5d): Joachims YouTube-filmer i fliken Podd, som i Atomen. 5d
+  // (https://youtu.be/vBJS2NooRjc) är privat på YouTube och kan inte bäddas in: D har ingen adress än och är "kommer".
   texter: [
-    { id: 'joner', titel: 'Joner' },
-    { id: 'jonbindning', titel: 'Jonbindning' },
-    { id: 'kovalent-bindning', titel: 'Kovalent bindning' },
+    { id: 'joner', titel: 'Joner',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/A3vxrmMkwQg' } } },
+    { id: 'jonbindning', titel: 'Jonbindning',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/MdYkFu1PnkQ' } } },
+    { id: 'kovalent-bindning', titel: 'Kovalent bindning',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/S4VMJK7r7UI' } } },
     { id: 'metallbindning', titel: 'Metallbindning' }
   ],
   // Nivåerna är plattformens (📗 Enkel · 📘 Standard · 📕 Fördjupning).
