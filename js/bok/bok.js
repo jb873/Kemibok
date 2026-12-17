@@ -557,6 +557,14 @@
   const nivaFil = (t, id) => ddFor(t) ? ddFor(t).fil : `innehall/${t ? t + '/' : ''}${id}.js`;
   const RUBRIKER = ['avsnittsstart', 'rubrik', 'underrubrik'];      // står aldrig sist på en sida
   const MED_STYCKET = ['figur', 'formel', 'exempel'];               // står på samma sida som stycket före
+  // Kolonregeln (Joachim 2026-12-17, ur Kemiboken): ett stycke som slutar med kolon står på samma sida som det som
+  // följer, som stycket med figurerna, formlerna och exemplen ovan (samma grupp, samma undantag): en formel på egen
+  // rad (ett stycke som bara är en formel, \[…\]) och en numrerad lista (ett block: meningen står med listans första
+  // punkt). Annars ingenting: rubriker, punktlistor och vanliga stycken efter ett kolon följer som förut.
+  const FORMELRAD = /^\s*\\\[[\s\S]*\\\]\s*$/;
+  const kolonFoljer = (p, fore) => !!fore && fore.typ === 'text' && /:\s*$/.test(fore.b.text) &&
+    (p.typ === 'numrerad' || (p.typ === 'text' && FORMELRAD.test(p.b.text)));
+  const medStycket = (p, fore) => MED_STYCKET.includes(p.typ) || kolonFoljer(p, fore);
   // En rad i ett EXEMPEL som hör ihop med raden före och inte får börja en ny sida när ett exempel som ryms delas
   // (40 %-regeln, arbetsorder 13): raden Svar, och ett mellanled – en rad i samma stycke (utan tom rad före) som är en
   // uträkning (börjar inte med versal, eller börjar som "x = …") eller som följer en rad som slutar med kolon.
@@ -719,9 +727,14 @@
       } else if (i < poster.length && iFlodet(poster[i]) && poster[i].typ !== 'upphov') {
         const forsta = poster[i++];
         u.poster.push(forsta);
-        if (forsta.typ === 'text' && i < poster.length && MED_STYCKET.includes(poster[i].typ)) {
+        if (forsta.typ === 'text' && i < poster.length && medStycket(poster[i], forsta)) {
           u.delVid = u.poster.length;
-          while (i < poster.length && MED_STYCKET.includes(poster[i].typ)) u.poster.push(poster[i++]);
+          // (kolonregeln tar bara blocket direkt efter kolonet; efter formeln, som är ett stycke, följer figurerna,
+          // formlerna och exemplen som efter vilket stycke som helst – efter listan ingenting, som förut)
+          const kolon = kolonFoljer(poster[i], forsta);
+          if (kolon) u.poster.push(poster[i++]);
+          if (!kolon || u.poster[u.poster.length - 1].typ === 'text')
+            while (i < poster.length && MED_STYCKET.includes(poster[i].typ)) u.poster.push(poster[i++]);
         }
       }
       while (i < poster.length && (poster[i].fot || poster[i].typ === 'upphov')) u.poster.push(poster[i++]);
@@ -1164,7 +1177,7 @@
           const hoger = g.uppslag && sidor.length % 2 === 0;        // sidan s är en högersida (nr = sidor.length)
           if (u.delVid !== null && hojd(u.poster) > kap(u.poster) && !(u.folj && hoger && s.enheter.length)) {
             let vid = u.delVid;
-            while (vid + 1 < u.poster.length && MED_STYCKET.includes(u.poster[vid + 1].typ) &&
+            while (vid + 1 < u.poster.length && medStycket(u.poster[vid + 1], u.poster[vid]) &&
               hojd(u.poster.slice(0, vid + 1)) <= kap(u.poster.slice(0, vid + 1))) vid++;
             // (står det kvar figurer med stycket får den delen fortfarande delas enligt 40 %-regeln nedan; resten
             // behöver då ingen egen sida – den ryms ändå inte med stycket, men får följa en figur som flyttats fram)
@@ -1367,8 +1380,10 @@
       const fl = s.poster.filter(p => iFlodet(p) && p.typ !== 'upphov' && !p.tillagd), sista = fl[fl.length - 1], forsta = fl[0];
       if (sista && RUBRIKER.includes(sista.typ) && fl.length > 1) brott.push(`sida ${s.nr} slutar med en rubrik`);
       const d = bok.delar.find(dd => dd.avsnitt === s.avsnitt);
-      if (forsta && MED_STYCKET.includes(forsta.typ)) {
-        const fore = d.poster[d.poster.indexOf(forsta) - 1];
+      // (och efter ett kolon: formeln på egen rad och den numrerade listan, kolonregeln)
+      const foreF = forsta && d.poster[d.poster.indexOf(forsta) - 1];
+      if (forsta && medStycket(forsta, foreF)) {
+        const fore = foreF, vad = kolonFoljer(forsta, fore) ? (forsta.typ === 'numrerad' ? 'den numrerade listan' : 'formeln') + ' efter kolon' : forsta.typ;
         if (fore && fore.typ === 'text' && r.postSida.get(fore) !== s) {
           // Tillåtet bara om stycket och figuren inte ryms tillsammans på en sida, eller om stycket annars hade
           // lämnat sin sida tunn (det som står på sidan före stycket och dess rubriker är under 40 %)
@@ -1378,7 +1393,7 @@
           while (start > 0 && RUBRIKER.includes(fl[start - 1].typ)) start--;
           const innan = start > 0 ? r.matt.get(fl[start - 1]).bottom - r.matt.get(fl[0]).top : 0;
           // (nära gränsen avgjorde en riktig sida: fyllFore, se paginera)
-          if (ihop <= r.kap && innan >= TUNN * r.kap && !(P.fyllFore < TUNN)) brott.push(`sida ${s.nr}: ${forsta.typ} står skild från stycket före, fast de ryms tillsammans`);
+          if (ihop <= r.kap && innan >= TUNN * r.kap && !(P.fyllFore < TUNN)) brott.push(`sida ${s.nr}: ${vad} står skild från stycket före, fast de ryms tillsammans`);
         }
       }
       // Uppslagsregeln: figuren (och formeln, arbetsorder 11) och stycket före den på samma uppslag (datorn) / sida (mobilen)
