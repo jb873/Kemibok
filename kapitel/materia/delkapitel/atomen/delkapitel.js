@@ -15,11 +15,17 @@ Bok.delkapitel({
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.
   // Motorn skriver bokstaven (A, B …) framför titeln.
+  // Podden per text (Joachim 2026-12-17: poddarna 2a–2d): Joachims YouTube-filmer, inbäddade i fliken Podd som
+  // föreläsningarna förut (js/forelasningar.js: youtube.com/embed/<id>).
   texter: [
-    { id: 'atomens-byggstenar', titel: 'Atomens byggstenar' },
-    { id: 'elektronskal', titel: 'Elektronskal och valenselektroner' },
-    { id: 'isotoper', titel: 'Isotoper' },
-    { id: 'radioaktivitet', titel: 'Radioaktivitet och kol-14' }
+    { id: 'atomens-byggstenar', titel: 'Atomens byggstenar',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/P8z6lj888KI' } } },
+    { id: 'elektronskal', titel: 'Elektronskal och valenselektroner',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/3UAgy7-HtYI' } } },
+    { id: 'isotoper', titel: 'Isotoper',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/Yb-PSMKKRuY' } } },
+    { id: 'radioaktivitet', titel: 'Radioaktivitet och kol-14',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/kZm4Ps8JdDY' } } }
   ],
   // Nivåerna är plattformens (📗 Enkel · 📘 Standard · 📕 Fördjupning).
   nivaer: [
