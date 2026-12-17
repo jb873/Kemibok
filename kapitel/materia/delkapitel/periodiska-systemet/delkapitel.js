@@ -16,11 +16,16 @@ Bok.delkapitel({
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.
   // Motorn skriver bokstaven (A, B …) framför titeln, så titlarna står utan "A: " (ordern skriver bokstaven med).
+  // Podden per text (Joachim 2026-12-17: poddarna 4a–4d): Joachims YouTube-filmer i fliken Podd, som i Atomen.
   texter: [
-    { id: 'periodiska-systemet', titel: 'Periodiska systemets uppbyggnad' },
-    { id: 'adelgaserna', titel: 'Ädelgaserna' },
-    { id: 'alkalimetallerna', titel: 'Alkalimetallerna' },
-    { id: 'halogenerna', titel: 'Halogenerna' }
+    { id: 'periodiska-systemet', titel: 'Periodiska systemets uppbyggnad',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/SHtIjpsNYgE' } } },
+    { id: 'adelgaserna', titel: 'Ädelgaserna',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/Tn76ttEoq88' } } },
+    { id: 'alkalimetallerna', titel: 'Alkalimetallerna',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/A35aLMQaB1E' } } },
+    { id: 'halogenerna', titel: 'Halogenerna',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/ln3htFf-r3c' } } }
   ],
   // Nivåerna är plattformens (📗 Enkel · 📘 Standard · 📕 Fördjupning).
   nivaer: [
