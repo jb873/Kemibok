@@ -15,11 +15,16 @@ Bok.delkapitel({
 
   // Texterna: var och en en egen bok per nivå. id är nyckeln för det eleven sparat – byt det aldrig.
   // Motorn skriver bokstaven (A, B …) framför titeln.
+  // Podden per text (Joachim 2026-12-17: poddarna 3a–3d): Joachims YouTube-filmer i fliken Podd, som i Atomen.
   texter: [
-    { id: 'grundamnen-och-foreningar', titel: 'Grundämnen och föreningar' },
-    { id: 'metaller', titel: 'Metaller och icke-metaller' },
-    { id: 'modeller-och-formler', titel: 'Modeller och formler' },
-    { id: 'balansering', titel: 'Balansering' }
+    { id: 'grundamnen-och-foreningar', titel: 'Grundämnen och föreningar',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/8J8ytLj8wRs' } } },
+    { id: 'metaller', titel: 'Metaller och icke-metaller',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/2CDEIGlgNWs' } } },
+    { id: 'modeller-och-formler', titel: 'Modeller och formler',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/7el85-IS3-g' } } },
+    { id: 'balansering', titel: 'Balansering',
+      hjalpmedel: { podd: { href: 'https://www.youtube.com/embed/luCMSi72ibM' } } }
   ],
   // Nivåerna är plattformens (📗 Enkel · 📘 Standard · 📕 Fördjupning).
   nivaer: [
