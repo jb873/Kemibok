@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-D-Polymerer-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-D-Polymerer-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -52,10 +52,10 @@ Bok.niva('enkel', {
           'Den molekylen öppnar också sin dubbelbindning och binder till nästa.',
           'Så fortsätter det tills tusentals etenmolekyler sitter ihop i en enda lång kedja.'
         ] },
-        // [BILD D2: befintlig k2-d2, Eten polymeriserar. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-d2.svg', bredd: 760, hojd: 400, beskrivning: 'Överst tre etenmolekyler, var och en med en dubbelbindning där det ena strecket är grönt. Under dem samma tre molekyler sammankopplade till en kedja, där de gröna strecken nu sitter mellan molekylerna i stället för inom dem.', bildtext: 'Följ de gröna strecken. De försvinner inte — de flyttar och binder ihop molekylerna.' },
         { typ: 'text', text: 'Ingen kolatom får fler än fyra bindningar. Varje kolatom har fortfarande exakt fyra. Det enda som ändras är vart de pekar.' },
         { typ: 'text', text: 'Processen kallas *polymerisation*.' },
+        // [BILD D2: befintlig k2-d2, Eten polymeriserar. Bildtext Enkel oförändrad]
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-d2.svg', bredd: 760, hojd: 400, beskrivning: 'Överst tre etenmolekyler, var och en med en dubbelbindning där det ena strecket är grönt. Under dem samma tre molekyler sammankopplade till en kedja, där de gröna strecken nu sitter mellan molekylerna i stället för inom dem.', bildtext: 'Följ de gröna strecken. De försvinner inte — de flyttar och binder ihop molekylerna.' },
         { typ: 'rubrik', text: 'Dubbelbindningen behövs' },
         { typ: 'text', text: 'Alkanerna är mättade. Alla bindningar är enkla, och alla platser är upptagna av väte. En alkan har ingenting över, och kan därför inte kopplas ihop på det här sättet.' },
         { typ: 'text', text: 'Alkenerna är omättade. Dubbelbindningen kan öppnas, och det är den som gör polymerisationen möjlig. Det är samma sak som händer när eten och vätgas blir etan, som du läste om i förra texten.' },

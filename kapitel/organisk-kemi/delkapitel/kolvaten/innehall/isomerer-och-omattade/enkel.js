@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -54,12 +54,12 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ta nu samma två kolatomer med en dubbelbindning. Varje kolatom har bara två bindningar kvar. Två plus två blir fyra väteatomer. Ämnet heter eten och har formeln \\(\\ce{C2H4}\\).' },
         { typ: 'text', text: 'Och med en trippelbindning är en bindning kvar på varje kolatom. En plus en blir två väteatomer. Ämnet heter etyn och har formeln \\(\\ce{C2H2}\\).' },
         { typ: 'text', text: 'Ju fler streck mellan kolatomerna, desto färre väteatomer får plats.' },
-        // [BILD C2: befintlig k2-c2, Etan, eten och etyn. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.' },
         { typ: 'rubrik', text: 'Dubbelbindningen kan sitta på olika ställen' },
         { typ: 'text', text: 'Tänk dig fyra kolatomer på rad. Dubbelbindningen kan sitta mellan den första och andra kolatomen. Eller så kan den sitta mellan den andra och tredje.' },
         { typ: 'text', text: 'Det ger två olika ämnen. Det första heter 1-buten och det andra 2-buten. Siffran visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\), så de är isomerer.' },
-        { typ: 'text', text: 'Samma sak går att göra med en trippelbindning. Då heter ämnena 1-butyn och 2-butyn.' }
+        { typ: 'text', text: 'Samma sak går att göra med en trippelbindning. Då heter ämnena 1-butyn och 2-butyn.' },
+        // [BILD C2: befintlig k2-c2, Etan, eten och etyn. Bildtext Enkel oförändrad]
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.' }
       ]
     },
     {

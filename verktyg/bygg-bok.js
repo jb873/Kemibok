@@ -102,8 +102,8 @@ const TEXTER = [
   ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md', ['a8', 'a9']],
   ['k2', 'b', 'kolvaten-och-alkaner', 'Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v3.md', ['b1', 'b2', 'b3', 'b4']],
   ['k2', 'b', 'de-forsta-kolvatena', 'Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v3.md', ['b5', 'b6', 'b7']],
-  ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v2.md', ['c1', 'c2', 'c3']],
-  ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v2.md', ['d1', 'd2', 'd3']],
+  ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v3.md', ['c1', 'c2', 'c3']],
+  ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v3.md', ['d1', 'd2', 'd3']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
