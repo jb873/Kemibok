@@ -1,0 +1,58 @@
+{
+  "delkapitel": "kemi-fossila-branslen",
+  "_kommentar": "Elevboken för Avsnitt III. Fossila bränslen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 2, D 2, E 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a3_fossila-branslen",
+      "nummer": 3,
+      "titel": "Fossila bränslen",
+      "fragor": [
+        {
+          "id": "q_d3a_1",
+          "typ": "grund",
+          "fraga": "Vad är ett fossilt bränsle? Hur har de bildats?"
+        },
+        {
+          "id": "q_d3b_1",
+          "typ": "grund",
+          "fraga": "Hur kan vi separera kolväten i råolja genom fraktionerad destillation?"
+        },
+        {
+          "id": "q_d3b_2",
+          "typ": "grund",
+          "fraga": "Hur använder vi fossila bränslen i vår vardag?"
+        },
+        {
+          "id": "q_d3c_1",
+          "typ": "grund",
+          "fraga": "Redogör för torrdestillation."
+        },
+        {
+          "id": "q_d3c_2",
+          "typ": "grund",
+          "fraga": "Vad används kol, koks och naturgas till?"
+        },
+        {
+          "id": "q_d3d_1",
+          "typ": "grund",
+          "fraga": "Vad bildas när ett bränsle brinner med god tillgång på syre, och vad bildas när syret inte räcker?"
+        },
+        {
+          "id": "q_d3d_2",
+          "typ": "grund",
+          "fraga": "Vad är växthuseffekten? Vilka är de viktiga växthusgaserna?"
+        },
+        {
+          "id": "q_d3e_1",
+          "typ": "grund",
+          "fraga": "Vad är förnybara bränslen? Vad är fördelen med dem? Vad är biogas?"
+        },
+        {
+          "id": "q_d3e_2",
+          "typ": "grund",
+          "fraga": "Vilka nackdelar har biobränslen?"
+        }
+      ]
+    }
+  ]
+}

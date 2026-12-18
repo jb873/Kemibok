@@ -1,14 +1,15 @@
 // bygg-elevbok.js – Elevboken i läs-sidornas delkapitel, som i Fysikboken (Joachim 2026-12-17, alternativ A): Materias åtta
-// delkapitel och Organisk kemis Kolatomen och Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18, "på samma sätt som för Materia").
+// delkapitel och Organisk kemis Kolatomen och Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18, "på samma sätt som för Materia")
+// och Fossila bränslen (arbetsordern Kap2-D3-A-E, 2026-12-18).
 //
 //   node verktyg/bygg-elevbok.js           skriver data/fragor.json och elevbok.html i varje delkapitel
 //   node verktyg/bygg-elevbok.js --koll    skriver inget, säger om filerna skiljer sig från källan
 //
 // Källorna (Joachims elevböcker), en per kapitel, med "## N Delkapitel", "### X Text" och frågorna som punkter:
 //   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (godkänd 2026-12-17)
-//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md (godkänd 2026-12-18), avsnitten 1 Kolatomen och
-//   2 Kolväten. Ett delkapitel får elevboken när det är en läs-sida (har delkapitel.js); "### Flyttas ut ur Kolatomen" och
-//   "## Fossila bränslen (osorterat …)" läses inte (arbetsordern).
+//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md (godkänd 2026-12-18), avsnitten 1 Kolatomen,
+//   2 Kolväten och 3 Fossila bränslen (text A–E). Kolatomen och Kolväten är oförändrade från v1 (v1 i original/). Ett
+//   delkapitel får elevboken när det är en läs-sida (har delkapitel.js); "### Flyttas ut ur Kolatomen" läses inte.
 //
 // Som i Fysikboken (Rörelse och kraft, Fysik/README.md "Elevboken"):
 // - en elevbok.html per delkapitel, med plattformens moduler (js/elevbok.js, avsnitt.js, egna-fragor.js,
@@ -22,7 +23,7 @@
 // Id:n byts aldrig (elevernas svar sparas under dem): DELKAPITEL_ID = delkapitlets id i delkapitel.js (kemi-atomen …),
 // avsnittet a<N>_<mapp>, frågan q_d<N><text>_<nr i texten> (q_d8a_1 = delkapitel 8, text A, fråga 1).
 //
-// Frågetexten ordagrant ur källan, utan markeringarna **[rättad]**, **[flyttad]**, **[ny]**, **[förslag]** och parentesen
+// Frågetexten ordagrant ur källan, utan markeringarna **[rättad]**, **[flyttad]**, **[ny]**, **[förslag]**, **[godkänd]** och parentesen
 // efter dem (den gamla formuleringen), utan anteckningen till Joachim i 4B och utan den gamla formuleringen i 5D
 // (Joachim 2026-12-17). Organisk kemi likadant, och utan anteckningarna "(Användningen besvaras i text B.)" i Kolväten A
 // (arbetsordern) och skälet efter **[förslag]** i Kolväten D (en anteckning till Joachim, som i Materia 4B). Alla frågor
@@ -32,11 +33,11 @@ const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
 const KAPITEL = [
   { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md', godkand: '2026-12-17' },
-  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md', godkand: '2026-12-18' }
+  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md', godkand: '2026-12-18' }
 ];
 const KOLL = process.argv.includes('--koll');
 
-const MARK = /\s*\*\*\[(rättad|flyttad|ny|förslag)\]\*\*(\s*\([^()]*\))?/g;
+const MARK = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)\]\*\*(\s*\([^()]*\))?/g;
 const STRYK = [' (Radon tas bara upp kort här, resten i Hållbar utveckling.)', ' (”leds elektrisk i metallbindningar”)',
   ' (Användningen besvaras i text B.)', ' Texten förklarar polymerisationen utförligt med bild, men elevboken frågar inte efter den.'];
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
@@ -60,7 +61,7 @@ for (const rad of fs.readFileSync(KALLA, 'utf8').replace(/\r/g, '').split('\n'))
   let m;
   if ((m = /^## (\d+) (.+)$/.exec(rad))) { dk = kalla[m[1]] = { titel: m[2].trim(), texter: [] }; text = null; }
   else if (/^## /.test(rad)) { dk = null; text = null; }
-  else if (dk && (m = /^### ([A-D]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
+  else if (dk && (m = /^### ([A-E]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
   else if (/^### /.test(rad)) text = null;             // en rubrik som inte är en text (Organisk kemi: "Flyttas ut ur Kolatomen")
   else if (text && (m = /^- (.+)$/.exec(rad))) {
     let f = m[1].replace(MARK, '');

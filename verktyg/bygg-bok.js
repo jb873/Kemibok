@@ -49,13 +49,17 @@ const DK = {
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
   k1: { mapp: `${ORG}/kolatomen`, leverans: 'doc/leveranser/kolatomen' },
   k2: { mapp: `${ORG}/kolvaten`, leverans: 'doc/leveranser/kolvaten' },
+  k3: { mapp: `${ORG}/fossila-branslen`, leverans: 'doc/leveranser/fossila-branslen' },
 };
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
 // en serie, k1-a1 … k1-a10, för alla tre texterna: där står textens figurer i listan (arbetsordern Kap2-D1-A-C, 2026-12-16;
 // k1-a10 används inte längre i Kolatomen men ligger kvar i img/: Fossila bränslens k3-e2 ritas ur den, och Materias m1-c2
 // och Hållbar utvecklings h3-b2 är kopior av den). Kolväten (k2, arbetsordern Kap2-D2-A-D, 2026-12-18) likadant: serierna
-// k2-b1 … b7, c1 … c3 och d1 … d3 följer de gamla avsnitten, inte texterna (text A har b1–b4, text B b5–b7).
+// k2-b1 … b7, c1 … c3 och d1 … d3 följer de gamla avsnitten, inte texterna (text A har b1–b4, text B b5–b7). Fossila bränslen
+// (k3, arbetsordern Kap2-D3-A-E, 2026-12-18) likadant, med en ny indelning: serierna e … j följer de gamla avsnitten och k är
+// text E. k3-e2 (kretsloppen) och k3-j3 (metallerna i näringskedjan) används inte längre men ligger kvar i img/, eftersom
+// Hållbar utveckling kan behöva dem (ordern). k3-e4 är en modellbild i Fördjupningen (bara fordjupning i bok-figurtexter.js).
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -104,6 +108,11 @@ const TEXTER = [
   ['k2', 'b', 'de-forsta-kolvatena', 'Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v3.md', ['b5', 'b6', 'b7']],
   ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v3.md', ['c1', 'c2', 'c3']],
   ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v3.md', ['d1', 'd2', 'd3']],
+  ['k3', 'e', 'fossila-branslen-bildas', 'Kap2-D3-A-Fossila-branslen-bildas-alla-nivaer-v2.md', ['e1', 'f1', 'g1', 'e3', 'e4']],
+  ['k3', 'f', 'olja', 'Kap2-D3-B-Olja-alla-nivaer-v2.md', ['f2', 'f3']],
+  ['k3', 'g', 'kol-och-naturgas', 'Kap2-D3-C-Kol-och-naturgas-alla-nivaer-v2.md', ['g3', 'g2', 'h1']],
+  ['k3', 'h', 'forbranningen', 'Kap2-D3-D-Forbranningen-alla-nivaer-v2.md', ['h2', 'h3', 'j1', 'j2']],
+  ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v1.md', ['k1', 'k2', 'k3']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -153,8 +162,10 @@ const MATTE = /^[A-Za-zÅÄÖåäö0-9 ()+\-−·\/=≈,°]+$/;
 const arMatte = s => MATTE.test(s) && /[=≈]/.test(s);
 // En enhet direkt efter ett tal ("44 u", Kolatomen C Fördjupning 2026-12-17) får det smala mellanrummet \, som gradtecknet:
 // annars skrivs "44u" (MathJax tar bort mellanslag).
-const matteTex = s => s.replace(/(\d+(?:,\d+)?)|\s*°([CF])|([A-Za-zÅÄÖåäö]+(?: [A-Za-zÅÄÖåäö]+)*)|[·≈−]/g, (m, tal, enhet, ord) =>
-  tal ? tal.replace(',', '{,}') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m])
+// Ett tal med tusentalsgrupper (”1 028 u”, Fossila bränslen D Fördjupning 2026-12-18) får samma smala mellanrum mellan
+// grupperna, annars skriver MathJax ”1028” (bygg-djupdykning.js håller ihop grupperna med &nbsp; i löptext av samma skäl).
+const matteTex = s => s.replace(/(\d{1,3}(?: \d{3})+(?!\d)(?:,\d+)?|\d+(?:,\d+)?)|\s*°([CF])|([A-Za-zÅÄÖåäö]+(?: [A-Za-zÅÄÖåäö]+)*)|[·≈−]/g, (m, tal, enhet, ord) =>
+  tal ? tal.replace(',', '{,}').replace(/ /g, '\\,') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m])
   .replace(/(\d) \\text\{/g, '$1\\,\\text{');
 // Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18): ett stycke som är en allmän formel (CₙH₂ₙ₊₂) är en formel på egen rad,
 // ett matematiskt uttryck som i de gamla Kolväten-sidorna och i löptexten (lib-notation: \mathrm{C}_{n}\mathrm{H}_{2n+2},

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" width="440" height="262" role="img" aria-labelledby="t">
+  <title id="t">Kolet i ett biobränsle går runt mellan luften och växterna på några år. Kolet i ett fossilt bränsle har legat i berggrunden i miljontals år och tillförs luften när det brinner.</title>
+  <text x="110" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >Biobränsle</text>
+  <text x="330" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >Fossilt bränsle</text>
+  <line x1="220" y1="8" x2="220" y2="256" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-del="mellan"/>
+  <g data-del="luften">
+  <rect x="52" y="34" width="116" height="40" fill="#a8c4d8" rx="8" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="110" y="51" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >luften</text>
+  <text x="110" y="67" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="middle" >koldioxid</text>
+  </g>
+  <text x="184" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >växt</text>
+  <text x="110" y="236" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >bränsle</text>
+  <text x="56" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >förbränning</text>
+  <line x1="150" y1="78" x2="173.01" y2="115.8" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-slinga="bio" data-fran="luften" data-till="vaxt"/>
+  <polygon points="178,124 168.91,118.3 177.11,113.3" fill="#5a9668" data-slinga="bio" data-fran="luften" data-till="vaxt"/>
+  <text x="150" y="106" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="end" >fotosyntes</text>
+  <line x1="178" y1="158" x2="143.58" y2="206.19" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-slinga="bio" data-fran="vaxt" data-till="bransle"/>
+  <polygon points="138,214 139.67,203.4 147.49,208.98" fill="#5a9668" data-slinga="bio" data-fran="vaxt" data-till="bransle"/>
+  <line x1="82" y1="214" x2="51.33" y2="167.99" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-slinga="bio" data-fran="bransle" data-till="forbranning"/>
+  <polygon points="46,160 55.32,165.33 47.33,170.65" fill="#5a9668" data-slinga="bio" data-fran="bransle" data-till="forbranning"/>
+  <line x1="46" y1="128" x2="67.43" y2="88.44" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-slinga="bio" data-fran="forbranning" data-till="luften"/>
+  <polygon points="72,80 71.65,90.73 63.21,86.16" fill="#5a9668" data-slinga="bio" data-fran="forbranning" data-till="luften"/>
+  <text x="110" y="190" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="middle" data-tid="bio">några år</text>
+  <g data-del="luften">
+  <rect x="272" y="34" width="116" height="40" fill="#a8c4d8" rx="8" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="330" y="51" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >luften</text>
+  <text x="330" y="67" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="middle" >koldioxid</text>
+  </g>
+  <rect x="236" y="188" width="188" height="68" fill="#d6d2c8" stroke="#8A8A8A" stroke-width="1" data-del="berggrund"/>
+  <ellipse cx="330" cy="208" rx="66" ry="10" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1" data-del="lager"/>
+  <text x="330" y="244" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="middle" data-tid="fossilt">miljontals år</text>
+  <line x1="330" y1="196" x2="330" y2="167.6" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-fossil="1"/>
+  <polygon points="330,158 334.8,167.6 325.2,167.6" fill="#5a9668" data-fossil="1"/>
+  <text x="330" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="middle" >förbränning</text>
+  <line x1="330" y1="128" x2="330" y2="87.6" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-fossil="1"/>
+  <polygon points="330,78 334.8,87.6 325.2,87.6" fill="#5a9668" data-fossil="1"/>
+</svg>

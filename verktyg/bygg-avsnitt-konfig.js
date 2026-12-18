@@ -162,41 +162,11 @@ const AVSNITT_KOLATOMEN = { 1: {}, 2: {}, 3: {} };
 // dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver; byggfilerna ligger i original/bygg/
 // med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
 const AVSNITT_KOLVATEN = { 1: {}, 2: {}, 3: {}, 4: {} };
-// Fossila bränslen och förbränning (Organisk kemi 3, arbetsorder 2026-09-16, hela delkapitlet). Bildspecar i
-// doc/leveranser/fossila-branslen/original/dk3-bildspecar.md; standard-ankare = slutet av det stycke som specens
-// "vid N:e rubriken" pekar på (F3, H2 och J1 efter innehållet i stället – rapporterat), enkel/fordjupning valda av Code.
-const AVSNITT_FOSSILA = {
-  1: { dd: [],
-       bilder: {
-         'k3-e1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: '**torv** och sedan **kol**.', standard: 'miljontals år.', fordjupning: 'börjar det avge kolväten.' },
-         'k3-e2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'Det är **tiden**.', standard: 'det långsamma i miljoner år.', fordjupning: 'fyndigheter vi kallar fossila bränslen.' },
-         'k3-e3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'Kol kommer från **växter på land**.', standard: 'ungefär som vatten i en tvättsvamp.', fordjupning: 'reserver följer priset.' }
-       } },
-  2: { dd: [],
-       bilder: {
-         'k3-f1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'ungefär som vatten inuti en tvättsvamp.', standard: 'ungefär som vatten i en tvättsvamp.', fordjupning: 'Grundare ger kerogen som aldrig mognat.' },
-         'k3-f2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'Varje sådan del kallas en **fraktion**.', standard: 'Varje sådan uppsamlad del kallas en **fraktion**.', fordjupning: 'inte av vad den innehåller.' },
-         'k3-f3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'råoljan bestämma.', standard: 'efter vad råoljan råkar innehålla.', fordjupning: 'just för att vi krackar olja.' }
-       } },
-  3: { dd: [{ slug: 'gront-stal', titel: 'Stålet som inte får ryka', ikon: '🔥' }],   // djupdykning från 3.2 (arbetsorder 2026-09-16)
-       bilder: {
-         'k3-g1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'är ju samma kol som brinner.', standard: 'det är samma kol som brinner.', fordjupning: 'lämnar kolet.' },
-         'k3-g2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'flyktiga ämnena redan är borta.', standard: 'ämnena redan är borta.', fordjupning: 'en gas möter allt.' },
-         'k3-g3.webp': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'släpper ifrån sig det kol den lagrat.', standard: 'släpper ifrån sig det kol den lagrat.', fordjupning: 'framför allt för skogsbruk och jordbruk.' }
-       } },
-  4: { dd: [{ slug: 'gasledningar', titel: 'Gas går bara dit röret går', ikon: '🗺️' }],   // djupdykning från 4.1
-       bilder: {
-         'k3-h1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'byggt något rörnät som täcker landet.', standard: 'rörnät som täcker landet.', fordjupning: 'än vad industrin själv rapporterat.' },
-         'k3-h2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'CH₄ + 2 O₂ → CO₂ + 2 H₂O', standard: 'CH₄ + 2 O₂ → CO₂ + 2 H₂O', fordjupning: 'så att reaktionen kan ske vid lägre temperatur.' },
-         'k3-h3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'kolmonoxiden och sotet.', standard: 'energin aldrig frigörs.', fordjupning: 'om platsen släpper kolmonoxiden till slut.' }
-       } },
-  5: { dd: [],
-       bilder: {
-         'k3-j1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'Jorden blir varmare än den annars hade varit.', standard: 'ökar och effekten **förstärks**.', fordjupning: 'därför spelar det roll vilken gas som tillförs.' },
-         'k3-j2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'näringsämnen sköljs ur marken.', standard: 'och pH-värdet sjunker.', fordjupning: 'Men det botar inte orsaken, och måste upprepas.' },
-         'k3-j3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], enkel: 'Många av dem är giftiga redan i mycket små mängder.', standard: 'får betydelse om de pågår länge.', fordjupning: 'sjövattnet i sig inte är farligt att dricka.' }
-       } }
-};
+// Organisk kemi 3 Fossila bränslen: sedan 2026-12-18 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D3-A-E),
+// som Kolatomen och Kolväten. Avsnittssidorna, djupdykningarna Gasledningar och Grönt stål och deras bilder och ankare är
+// borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver;
+// byggfilerna ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
+const AVSNITT_FOSSILA = { 1: {}, 2: {}, 3: {}, 4: {}, 5: {} };
 // Organisk kemi 4 "Alkoholer" (arbetsorder 2026-09-18). Placering enligt bildspecen ("vid N:e rubriken", dk4-omskrivet-och-
 // bildspecar.md): på Standard efter första stycket under den rubriken; på Enkel/Fördjupning efter det stycke som bär samma
 // innehåll (samma princip som Fossila bränslen). Standard-texten levererades i chatten 2026-09-18 (dk4-bearbetade-texter.md);
@@ -301,7 +271,8 @@ const DELKAPITEL = {
     // Syror och baser (Joachims regel 2026-09-15: lägg inte in en andra version). Kontroll 2026-09-16: 38 kandidater mot 26 + 167 – en träff.
     bank: { idPrefix: 'v', avsnittOffset: 3, uteslut: {
       'enkelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (arbetsorder 6 Kolväten, 2026-09-16)' } } },
-  'fossila-branslen': { titel: 'Fossila bränslen och förbränning', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_FOSSILA,
+  'fossila-branslen': { titel: 'Fossila bränslen och förbränning', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_FOSSILA,
+    lasSida: 'kapitel/organisk-kemi/delkapitel/fossila-branslen/ (verktyg/bygg-bok.js)',
     // kapitlets bank delas med Kolatomen och Kolväten: id-prefix f, avsnitt 8–12. Dubblettkontroll 2026-09-16 (arbetsorder flipcards
     // delkapitel 3): 46 kandidater mot 63 + 167 – sju träffar, uteslutna enligt Joachims regel (lägg inte in en andra version)
     bank: { idPrefix: 'f', avsnittOffset: 7, uteslut: {

@@ -1,6 +1,9 @@
-// bilder-svg-fossila.js – de fjorton SVG-bilderna till Organisk kemi 3 "Fossila bränslen och förbränning"
+// bilder-svg-fossila.js – de sjutton SVG-bilderna till Organisk kemi 3 "Fossila bränslen" (fjorton från 2026-09, tre nya 2026-12-18)
 // (arbetsorder 2026-09-16; specar i doc/leveranser/fossila-branslen/original/dk3-bildspecar.md). Skriver till
-// kapitel/organisk-kemi/delkapitel/fossila-branslen/img/k3-{e1…j3}.svg. Kör: node verktyg/bilder-svg-fossila.js
+// kapitel/organisk-kemi/delkapitel/fossila-branslen/img/k3-{e1…k2}.svg. Kör: node verktyg/bilder-svg-fossila.js
+// Sedan 2026-12-18 (arbetsordern Kap2-D3-A-E) står bilderna i läs-sidans fem texter A–E (verktyg/bygg-bok.js); numren nedan
+// (1.1 …) är de gamla avsnittens. Nya: k3-e4 Klorofyllets ring (text A, Fördjupning), k3-k1 Två kretslopp och k3-k2 Biogasens
+// väg (text E); k3-k3 Rapsfältet är ett AI-foto (webp). k3-e2 och k3-j3 används inte längre men ligger kvar.
 //
 //   k3-e1  Från död organism till fossilt bränsle  1.1   k3-g1  Kolserien                    3.1   k3-j1  Växthuseffekten   5.1
 //   k3-e2  Det långa kretsloppet (ur k1-a10)       1.2   k3-g2  Från stenkol till järn       3.2   k3-j2  Svavlets väg      5.2
@@ -196,7 +199,9 @@ function ritaStruktur(m, o = {}) {
   // ugn nedtill
   ut += rekt(TX + 20, TB + 20, TW - 40, 50, GUL, `rx="6" stroke="${INK}" stroke-width="1.6" data-del="ugn"`) + txt(TX + TW / 2, TB + 50, '400 °C', 'font-size="15" font-weight="bold"');
   ut += pil(TX + TW / 2, TB + 20, TX + TW / 2, TB - 4, SYRE, 3) + pil(90, TB + 45, TX + 18, TB + 45, INK, 2.5) + txt(88, TB + 32, 'råolja', 'font-size="15" font-weight="bold" text-anchor="end"');
-  const fr = [['gaser', '1–4', 25, 1], ['bensin', '5–10', 70, 2], ['fotogen', '10–16', 150, 3], ['diesel', '10–22', 220, 4], ['smörjolja och tjockolja', '20–70', 300, 6], ['asfalt', 'över 70', 380, 9]];
+  // fotogen ungefär 9–16 och diesel ungefär 10–20 kolatomer, som i text B (arbetsordern Kap2-D3-A-E, 2026-12-18; förut 10–16 och
+  // 10–22, bokfelet i KD s. 123)
+  const fr = [['gaser', '1–4', 25, 1], ['bensin', '5–10', 70, 2], ['fotogen', '9–16', 150, 3], ['diesel', '10–20', 220, 4], ['smörjolja och tjockolja', '20–70', 300, 6], ['asfalt', 'över 70', 380, 9]];
   fr.forEach(([namn, kol, temp, kedja], i) => {
     const y = TT + 40 + i * ((TB - TT - 70) / (fr.length - 1));
     if (i < fr.length - 1) ut += linje(TX + 12, y + 32, TX + TW - 12, y + 32, INK, 1.2);   // hylla
@@ -274,7 +279,7 @@ function ritaStruktur(m, o = {}) {
   // överkryssat luftinlopp
   ut += linje(20, 250, 56, 250, GRA, 2.5, 'stroke-dasharray="4 4" data-del="luftinlopp-stangt"') + `  <line x1="28" y1="238" x2="48" y2="262" stroke="${SYRE}" stroke-width="3"/>\n  <line x1="48" y1="238" x2="28" y2="262" stroke="${SYRE}" stroke-width="3"/>\n` + txt(38, 280, 'ingen luft', `font-size="11" font-style="italic" fill="${SYRE}"`);
   // ut: tjära och gaser
-  ut += pil(160, 128, 160, 62, INK, 2.5, 'data-pil="gaser"') + txt(160, 48, 'tjära och gaser', 'font-size="15" font-weight="bold"') + txt(160, 30, 'metan och koloxid', 'font-size="12" font-style="italic"');
+  ut += pil(160, 128, 160, 62, INK, 2.5, 'data-pil="gaser"') + txt(160, 48, 'tjära och gaser', 'font-size="15" font-weight="bold"') + txt(160, 30, 'metan och kolmonoxid', 'font-size="12" font-style="italic"');   // kolmonoxid, inte koloxid (arbetsordern Kap2-D3-A-E)
   // koks vidare
   ut += pil(262, 250, 340, 250, SIGN, 4, 'data-pil="koks"') + txt(300, 238, 'koks', 'font-size="16" font-weight="bold"');
   ut += txt(160, 340, 'torrdestillation', 'font-size="14" font-style="italic"');
@@ -471,6 +476,111 @@ function ritaStruktur(m, o = {}) {
   skriv('k3-j3.svg', W, HH, 'En tabell med kvicksilver, bly, kadmium och arsenik, deras kemiska beteckningar och vilka bränslen de finns i. Bredvid visar en trappa hur halten ökar uppåt i näringskedjan', ut);
 }
 
+// ================= Nya bilder 2026-12-18 (arbetsordern Kap2-D3-A-E): E4, K1 och K2 =================
+// Bokens bredd: ritade i 440 enheters bredd med text i 14–15, som Hållbar utvecklings bilder (h3-b2 m.fl.), så att texten
+// går att läsa när bilden står i boken (de äldre bilderna här är 800 breda med text i 12–18). Samma färger, typsnitt och
+// pilar som de andra bilderna; signaturfärgen för ringen, slingorna, pilarna och stegnumren; ingen genomskinlighet och
+// inga dekorativa ikoner. Beskrivningen, alt-texten och bildtexterna står i markörerna i källfilerna (text A och E).
+const KALK = '#d6d2c8', VAXT = '#c8d8b3';   // berggrundens ljusa grå och växttonen, som i Hållbar utveckling (h2, h3)
+const kursiv = (x, y, t, a = 'middle', extra = '') => txt(x, y, t, `font-size="14" font-style="italic" text-anchor="${a}" ${extra}`);
+const fet = (x, y, t, a = 'middle', extra = '') => txt(x, y, t, `font-size="15" font-weight="bold" text-anchor="${a}" ${extra}`);
+// stegetikett: numret i signaturfärg och fetstil, sedan texten (som steg6 i Hållbar utveckling)
+const stegRad = (x, y, nr, t, extra = '') => txt(x, y, `<tspan font-weight="bold" fill="${SIGN}">${nr}</tspan> ${t}`, `font-size="14" data-steg="${nr}" ${extra}`);
+
+// ---------- E4. Klorofyllets ring och samma ring i råoljan (text A, Fördjupning; modellbild) ----------
+// Porfyrinringens skelett: fyra femringar (pyrroler) runt mitten, sammanbundna över fyra mellanled till en stor ring. Bara
+// linjer, inga atomer utom metallen i mitten (tunna linjer till de fyra kväveplatserna). Vänster klorofyll med magnesium och
+// den långa sidokedjan (fytolsvansen, sicksack), höger samma ring med nickel och utan sidokedjan (ordern: V eller Ni).
+{
+  const W = 440, HH = 236, SK = 1.18, RN = 24, RP = 15.3, RM = 44;
+  // ringens linjer kring (0, 0): femringarnas kanter och mellanleden, i enheter som skalas med SK
+  const ring = () => {
+    const kanter = [], n = [], hornen = [];
+    for (let i = 0; i < 4; i++) {
+      const t = i * Math.PI / 2, u = [Math.cos(t), Math.sin(t)], v = [-u[1], u[0]], d = RN + RP;
+      const p = [0, 1, 2, 3, 4].map(k => { const f = Math.PI + k * 2 * Math.PI / 5; return [u[0] * d + RP * (Math.cos(f) * u[0] + Math.sin(f) * v[0]), u[1] * d + RP * (Math.cos(f) * u[1] + Math.sin(f) * v[1])]; });
+      for (let k = 0; k < 5; k++) kanter.push([p[k], p[(k + 1) % 5]]);
+      n.push(p[0]); hornen.push(p);
+    }
+    for (let i = 0; i < 4; i++) {   // mellanledet mellan femring i och i+1: från alfakolet närmast till alfakolet i nästa
+      const t = i * Math.PI / 2 + Math.PI / 4, m = [RM * Math.cos(t), RM * Math.sin(t)];
+      kanter.push([hornen[i][1], m], [m, hornen[(i + 1) % 4][4]]);
+    }
+    return { kanter, n, hornen };
+  };
+  const R = ring(), S = ([x, y], cx, cy) => [cx + x * SK, cy + y * SK];
+  const rita = (cx, cy, metall, sida) => {
+    let ut = `  <g data-ring="${sida}">\n`;
+    R.kanter.forEach(([a, b]) => { const [x1, y1] = S(a, cx, cy), [x2, y2] = S(b, cx, cy); ut += linje(x1, y1, x2, y2, SIGN, 2.6, 'data-kant="1"'); });
+    R.n.forEach(p => { const [x, y] = S(p, cx, cy), L = Math.hypot(x - cx, y - cy); ut += linje(cx + (x - cx) * 14 / L, cy + (y - cy) * 14 / L, x, y, INK, 1.2, 'data-till-metall="1"'); });
+    ut += cirkel(cx, cy, 14, VATE, INK, 1.4, `data-metall="${metall}"`) + txt(cx, cy + 5, metall, 'font-size="14" font-weight="bold"');
+    return ut + '  </g>\n';
+  };
+  const CY = 98;
+  let ut = rita(110, CY, 'Mg', 'klorofyll') + rita(330, CY, 'Ni', 'raolja');
+  // klorofyllets långa sidokedja: från femringen nederst (i = 1, rakt ner) en sicksack åt vänster
+  const [sx, sy] = S(R.hornen[1][3], 110, CY);
+  let d = `M${r2(sx)} ${r2(sy)}`, x = sx, y = sy;
+  for (let k = 0; k < 10; k++) { x -= 9; y += k % 2 ? -5 : 5; if (k === 0) y += 8; d += ` L${r2(x)} ${r2(y)}`; }
+  ut += `  <path d="${d}" fill="none" stroke="${SIGN}" stroke-width="2.6" stroke-linejoin="round" data-sidokedja="1"/>\n`;
+  ut += fet(110, 214, 'klorofyll i en alg') + fet(330, 214, 'molekyl i råolja');
+  skriv('k3-e4.svg', W, HH, 'Klorofyllets ring och en molekyl ur råolja har samma stora ring av atomer. I råoljan har sidokedjan försvunnit och metallen i mitten bytts ut.', ut);
+}
+
+// ---------- K1. Två kretslopp: biobränsle och fossilt bränsle (text E; struktur, modell) ----------
+// Vänster en sluten slinga (luften → växt → bränsle → förbränning → luften), märkt ”några år”. Höger ett lager i
+// berggrunden, märkt ”miljontals år”, och pilar som bara går uppåt: förbränning → luften. Bara namn, inga numrerade steg.
+{
+  const W = 440, HH = 262, P = (x1, y1, x2, y2, tag) => pil(x1, y1, x2, y2, SIGN, 2.4, tag);
+  const luften = cx => `  <g data-del="luften">\n` + rekt(cx - 58, 34, 116, 40, VATSKA, `rx="8" stroke="${INK}" stroke-width="1.5"`) + fet(cx, 51, 'luften') + kursiv(cx, 67, 'koldioxid') + '  </g>\n';
+  let ut = fet(110, 18, 'Biobränsle') + fet(330, 18, 'Fossilt bränsle');
+  ut += linje(220, 8, 220, HH - 6, GRA, 1, 'data-del="mellan"');
+  // vänster: den slutna slingan
+  ut += luften(110) + fet(184, 146, 'växt') + fet(110, 236, 'bränsle') + fet(56, 146, 'förbränning');
+  ut += P(150, 78, 178, 124, 'data-slinga="bio" data-fran="luften" data-till="vaxt"') + kursiv(150, 106, 'fotosyntes', 'end');
+  ut += P(178, 158, 138, 214, 'data-slinga="bio" data-fran="vaxt" data-till="bransle"');
+  ut += P(82, 214, 46, 160, 'data-slinga="bio" data-fran="bransle" data-till="forbranning"');
+  ut += P(46, 128, 72, 80, 'data-slinga="bio" data-fran="forbranning" data-till="luften"');
+  ut += kursiv(110, 190, 'några år', 'middle', 'data-tid="bio"');
+  // höger: berggrunden med lagret, och pilarna bara uppåt
+  ut += luften(330);
+  ut += rekt(236, 188, 188, 68, KALK, `stroke="${GRA}" stroke-width="1" data-del="berggrund"`);
+  ut += `  <ellipse cx="330" cy="208" rx="66" ry="10" fill="${KOL}" stroke="${INK}" stroke-width="1" data-del="lager"/>\n` + kursiv(330, 244, 'miljontals år', 'middle', 'data-tid="fossilt"');
+  ut += P(330, 196, 330, 158, 'data-fossil="1"') + fet(330, 146, 'förbränning') + P(330, 128, 330, 78, 'data-fossil="1"');
+  skriv('k3-k1.svg', W, HH, 'Kolet i ett biobränsle går runt mellan luften och växterna på några år. Kolet i ett fossilt bränsle har legat i berggrunden i miljontals år och tillförs luften när det brinner.', ut);
+}
+
+// ---------- K2. Biogasens väg från avfall till fordonsgas (text E; process, numrerade steg) ----------
+// En vågrät rad med fyra steg och stegnumren i signaturfärg: 1 en hög avfall, 2 en sluten rötkammare med mikroorganismer som
+// prickar, 3 reningen (rågasen in, metanen ut, koldioxiden bort), 4 en tankpistol. Från rötkammaren en gren nedåt: rötresten
+// blir gödsel på åkern.
+{
+  const W = 440, HH = 222, Y0 = 66, Y1 = 126, PY = 96, P = (x1, y1, x2, y2, tag = '') => pil(x1, y1, x2, y2, INK, 2, `data-pil="1" ${tag}`);
+  let ut = '';
+  // etiketterna ovanför stegen
+  const etikett = (cx, nr, rader) => stegRad(cx, 20, nr, rader[0]) + rader.slice(1).map((r, i) => txt(cx, 36 + i * 16, r, 'font-size="14"')).join('');
+  ut += etikett(48, 1, ['matavfall,', 'gödsel, slam']) + etikett(158, 2, ['rötkammare', 'utan syre']) + etikett(272, 3, ['rening:', 'koldioxiden', 'tas bort']) + etikett(386, 4, ['fordonsgas']);
+  // 1 en hög avfall
+  ut += `  <path d="M14 ${Y1}Q48 ${Y0 + 4} 84 ${Y1}Z" fill="${VAXT}" stroke="${INK}" stroke-width="1.5" stroke-linejoin="round" data-del="avfall"/>\n`;
+  ut += P(88, PY + 14, 118, PY + 14);
+  // 2 rötkammaren: en sluten tank med mikroorganismer som prickar
+  ut += rekt(122, Y0, 72, Y1 - Y0, VATE, `rx="14" stroke="${INK}" stroke-width="2.2" data-del="rotkammare"`);
+  [[138, 84], [158, 80], [176, 90], [146, 102], [168, 106], [184, 112], [136, 116], [156, 118]].forEach(([x, y]) => { ut += cirkel(x, y, 2.6, KOL, 'none', 0, 'data-mikro="1"'); });
+  // rågasen till reningen
+  ut += P(196, PY - 14, 240, PY - 14, 'data-gas="ragas"') + kursiv(218, PY - 22, 'rågas');
+  // 3 reningen
+  ut += rekt(244, Y0 + 8, 56, Y1 - Y0 - 8, VATE, `rx="4" stroke="${INK}" stroke-width="1.8" data-del="rening"`);
+  ut += P(272, Y1 + 2, 272, Y1 + 34, 'data-gas="koldioxid"') + kursiv(280, Y1 + 28, 'koldioxid', 'start');
+  ut += P(302, PY - 14, 346, PY - 14, 'data-gas="metan"') + kursiv(323, PY - 22, 'metan');
+  // 4 tankpistolen: metanen kommer in bakifrån, pipen pekar åt höger och nedåt, handtaget nedåt
+  ut += `  <path d="M350 ${PY - 26}H404L428 ${PY - 12}L425 ${PY - 6}L404 ${PY - 14}V${PY - 6}H380L372 ${Y1}H356L362 ${PY - 6}H350Z" fill="${KOL}" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round" data-del="tankpistol"/>
+`;
+  // grenen: rötresten blir gödsel på åkern
+  ut += P(158, Y1 + 2, 158, 180, 'data-gren="1"') + fet(158, 200, 'rötrest', 'middle', 'data-gren="1"');
+  ut += P(196, 195, 236, 195, 'data-gren="1"') + fet(242, 200, 'gödsel på åkern', 'start', 'data-gren="1"');
+  skriv('k3-k2.svg', W, HH, 'Matavfall, gödsel och slam bryts ner utan syre i en rötkammare. Gasen renas från koldioxid och blir fordonsgas. Det som blir kvar blir gödsel.', ut);
+}
+
 // ================= KONTROLLER mot de skrivna filerna (specens "Kontroller" + ordern §2) =================
 const las = f => fs.readFileSync(path.join(UT, f), 'utf8');
 const element = (s, filter) => [...s.matchAll(/<(text|circle|line|rect|path|ellipse|polygon|g)\b([^>]*)>/g)].map(m => { const at = { _tag: m[1] }; for (const a of m[2].matchAll(/([a-z0-9-]+)="([^"]*)"/g)) at[a[1]] = a[2]; return at; }).filter(filter);
@@ -512,6 +622,7 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
   kolla('F2 temperatur', t.length === 6 && monoton(t, true), `uppifrån och ner ${t.join(' < ')} °C (sjunker monotont uppåt)`);
   kolla('F2 kedjelängd', k.length === 6 && monoton(k, true), `kedjemarkeringar ${k.join(' < ')} segment (växer monotont nedåt)`);
   kolla('F2 uttag', element(s, e => e['data-uttag']).length / 2 === 6, '6 uttag');
+  kolla('F2 kolatomer som i text B', />9–16 kolatomer</.test(s) && />10–20 kolatomer</.test(s) && !/10–22|11–14/.test(s), 'fotogen 9–16, diesel 10–20 (inte 10–22 eller 11–14)');
 }
 { // F3
   const s = las('k3-f3.svg');
@@ -531,6 +642,7 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
 }
 { // G2
   const s = las('k3-g2.svg');
+  kolla('G2 kolmonoxid', /metan och kolmonoxid/.test(s) && !/koloxid/.test(s), 'gaserna ur torrdestillationen: kolmonoxid, inte koloxid');
   kolla('G2 luft', element(s, e => e['data-del'] === 'luftinlopp-stangt').length === 1 && element(s, e => e['data-del'] === 'luftinlopp').length === 2, 'torrdestillationsugnen: överkryssat inlopp; masugnen: luftpil in');
 }
 { // H2
@@ -571,6 +683,33 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
   kolla('J3 näringskedjan', monoton(p) && p.join(',') === verkliga.join(','), `prickar ${verkliga.join(' < ')} uppåt i trappan`);
   const bet = [1, 2, 3, 4].map(r => (s.match(new RegExp(`data-kolumn="beteckning" data-rad="${r}"[^>]*>([^<]*)<`)) || [])[1]);
   kolla('J3 beteckningar', bet.join(',') === 'Hg,Pb,Cd,As', bet.join(', '));
+}
+{ // E4: samma ring i båda, Mg till vänster och Ni till höger, sidokedjan bara till vänster
+  const s = las('k3-e4.svg');
+  const g = id => (s.match(new RegExp(`<g data-ring="${id}">([\\s\\S]*?)</g>`)) || ['', ''])[1];
+  const rel = (t, cx) => element(t, e => e['data-kant']).map(e => [e.x1 - cx, e.y1, e.x2 - cx, e.y2].map(v => (+v).toFixed(2)).join(',')).join(';');
+  const v = rel(g('klorofyll'), 110), h = rel(g('raolja'), 330);
+  kolla('E4 samma ring', v && v === h, `${element(g('klorofyll'), e => e['data-kant'] && e._tag === 'line').length} kanter, identiska i båda molekylerna`);
+  const m = element(s, e => e['data-metall']).map(e => `${e['data-metall']}@${e.cx}`);
+  kolla('E4 metallen', m.join(',') === 'Mg@110,Ni@330', m.join(', '));
+  const sk = element(s, e => e['data-sidokedja']), xs = sk.length ? [...sk[0].d.matchAll(/[ML](-?[\d.]+) /g)].map(a => +a[1]) : [];
+  kolla('E4 sidokedjan', sk.length === 1 && Math.max(...xs) < 220 && Math.min(...xs) > 4, `en sidokedja, x ${Math.min(...xs)}–${Math.max(...xs)}, bara i klorofyllet och inom bilden`);
+}
+{ // K1: slingan sluten (fyra pilar där varje till är nästa från), fossilpilarna bara uppåt
+  const s = las('k3-k1.svg');
+  const sl = element(s, e => e['data-slinga'] === 'bio' && e._tag === 'line');
+  const ok = sl.length === 4 && sl.every((e, i) => e['data-till'] === sl[(i + 1) % 4]['data-fran']);
+  kolla('K1 sluten slinga', ok, sl.map(e => e['data-fran']).join(' → ') + ' → ' + (sl[0] || {})['data-fran']);
+  const fo = element(s, e => e['data-fossil'] && e._tag === 'line');
+  kolla('K1 fossilt bara uppåt', fo.length === 2 && fo.every(e => +e.y2 < +e.y1 && e.x1 === e.x2), `${fo.length} pilar, alla rakt uppåt`);
+  kolla('K1 tiderna', /data-tid="bio"[^>]*>några år</.test(s) && /data-tid="fossilt"[^>]*>miljontals år</.test(s), 'några år och miljontals år');
+}
+{ // K2: fyra numrerade steg i ordning, gren med rötrest och gödsel
+  const s = las('k3-k2.svg');
+  const st = element(s, e => e['data-steg']).map(e => +e['data-steg']);
+  kolla('K2 steg', st.join(',') === '1,2,3,4', `stegnummer ${st.join(', ')}`);
+  kolla('K2 gasen', ['ragas', 'metan', 'koldioxid'].every(n => new RegExp(`data-gas="${n}"`).test(s)), 'rågas in i reningen, metan ut, koldioxid bort');
+  kolla('K2 grenen', /data-gren="1"[^>]*>rötrest</.test(s) && /data-gren="1"[^>]*>gödsel på åkern</.test(s), 'rötrest → gödsel på åkern');
 }
 console.log(`${antal} SVG skrivna till ${path.relative(ROT, UT)}`);
 console.log(rapport.join('\n'));

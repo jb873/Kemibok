@@ -28,7 +28,7 @@
   <line x1="400" y1="242" x2="437.2" y2="242" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-uttag="3"/>
   <polygon points="446,242 437.2,246.4 437.2,237.6" fill="#2d4a35" data-uttag="3"/>
   <text x="456" y="247" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">fotogen</text>
-  <text x="456" y="263" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">10–16 kolatomer</text>
+  <text x="456" y="263" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">9–16 kolatomer</text>
   <path d="M636 244 l7 -6 l7 6 l7 -6" fill="none" stroke="#3a3a3a" stroke-width="2" stroke-linejoin="round" data-kedja="3"/>
   <line x1="244" y1="242" x2="250" y2="242" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
   <text x="238" y="247" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" text-anchor="end" data-temp="150">150 °C</text>
@@ -36,7 +36,7 @@
   <line x1="400" y1="318" x2="437.2" y2="318" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-uttag="4"/>
   <polygon points="446,318 437.2,322.4 437.2,313.6" fill="#2d4a35" data-uttag="4"/>
   <text x="456" y="323" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">diesel</text>
-  <text x="456" y="339" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">10–22 kolatomer</text>
+  <text x="456" y="339" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">10–20 kolatomer</text>
   <path d="M636 320 l7 -6 l7 6 l7 -6 l7 6" fill="none" stroke="#3a3a3a" stroke-width="2" stroke-linejoin="round" data-kedja="4"/>
   <line x1="244" y1="318" x2="250" y2="318" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
   <text x="238" y="323" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" text-anchor="end" data-temp="220">220 °C</text>

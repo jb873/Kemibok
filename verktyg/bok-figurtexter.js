@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k2 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten).
+ * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -842,5 +842,95 @@ module.exports = {
     "standard": "Olika monomerer ger polymerer med olika egenskaper och olika användningsområden.",
     "enkel": "Fyra vanliga plaster. Det är monomeren som avgör vad plasten blir.",
     "alt": "En tabell med fyra plaster. För varje plast står förkortningen, vilken monomer den tillverkas av, och vad den används till. PVC-raden är markerad och innehåller även klor."
+  },
+  // Organisk kemi D3 Fossila bränslen (arbetsordern Kap2-D3-A-E, 2026-12-18): figurerna k3-e1 … k3-k3 med bildtexterna och
+  // beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer och ordern §2. F1:
+  // ”efter vikt” → ”efter densitet”. Markören säger att det är bildtexten i Standard, men på de gamla sidorna står meningen i
+  // Enkel, så den ändras där (Standard är oförändrad). F2, G2: bara bildfilerna ändrade. E4 är en modellbild i Fördjupningen;
+  // E4, K1, K2 och K3 är nya (texterna ur markörerna). E2 och J3 används inte längre och har inga texter här (filerna ligger kvar).
+  'k3-e1': {
+    "standard": "Under miljontals år omvandlades det begravda organiska materialet till kolväten.",
+    "enkel": "Materialet som inte bröts ner begravdes, och trycket och värmen gjorde resten.",
+    "alt": "Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme."
+  },
+  'k3-e3': {
+    "standard": "Olja och naturgas bildades i havet, kol på land — men alla tre av levande organismer.",
+    "enkel": "Tre bränslen, två ursprung. Tillsammans står de för fyra femtedelar av all energi vi använder.",
+    "alt": "En tabell med olja, naturgas och kol. För varje bränsle står vad det bildades av, var det bildades, och hur stor andel av världens energi det står för, visat som en stapel."
+  },
+  'k3-e4': {
+    "fordjupning": "Ringen har överlevt miljontals år i berggrunden och visar att oljan kommer från organismer.",
+    "alt": "Klorofyllets ring och en molekyl ur råolja har samma stora ring av atomer. I råoljan har sidokedjan försvunnit och metallen i mitten bytts ut."
+  },
+  'k3-f1': {
+    "standard": "Oljan rör sig uppåt genom poröst berg tills den stoppas av ett tätt lager.",
+    "enkel": "Gasen överst, oljan i mitten, vattnet underst — de ordnar sig efter densitet.",
+    "alt": "Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn."
+  },
+  'k3-f2': {
+    "standard": "Fraktioneringen sorterar kolvätena efter kokpunkt, och kokpunkten följer kedjelängden.",
+    "enkel": "Ju kortare kolkedja, desto högre upp i tornet hamnar ämnet.",
+    "alt": "Ett fraktioneringstorn i genomskärning. Råolja värms till 400 grader och leds in nedtill. Uppåt i tornet blir det kallare, och olika fraktioner tas ut på olika nivåer — gaser högst upp, sedan bensin, fotogen, diesel, smörjoljor, och asfalt i botten."
+  },
+  'k3-f3': {
+    "standard": "Ur en lång molekyl blir kortare kedjor — och i brottytan bildas ofta en dubbelbindning.",
+    "enkel": "Vid krackning slås en lång kedja sönder till två kortare.",
+    "alt": "En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning."
+  },
+  'k3-g1': {
+    "standard": "Torv, brunkol och stenkol är inte olika ämnen utan olika långt kommen förkolning.",
+    "enkel": "Samma material i olika stadier. Ju längre processen gått, desto mer kol.",
+    "alt": "Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt."
+  },
+  'k3-g2': {
+    "standard": "Torrdestillationen sker utan luft, masugnen med. Skillnaden avgör vad som händer med kolet.",
+    "enkel": "Först drivs det flyktiga ut ur stenkolet. Sedan använder man koksen för att få syret ur järnmalmen.",
+    "alt": "Till vänster en sluten ugn där stenkol hettas till 1000 grader utan luft, så att tjära och gaser drivs ut och koks blir kvar. Till höger en masugn där koks och järnmalm går in, luft blåses in nedtill, smält järn kommer ut i botten och koldioxid upptill."
+  },
+  'k3-g3': {
+    "standard": "I den vattenmättade torven når inget syre ner, och därför fortsätter lagret att växa.",
+    "enkel": "Torv är växter som bara delvis brutits ner. Vattnet är det som håller nedbrytningen borta.",
+    "alt": "En torvmark i genomskärning. Överst växer mossa och tuvull. Under ytan ligger ett tjockt lager mörkbrun torv där man fortfarande kan se rester av växtdelar. Vatten står kvar i torven."
+  },
+  'k3-h1': {
+    "standard": "Rörledningen är billigare men går bara mellan två punkter. Flytande naturgas är dyrare men kan gå vart som helst.",
+    "enkel": "Gas går inte att lasta på vilken båt som helst. Antingen ett rör, eller extrem kyla.",
+    "alt": "Till vänster en rörledning över en havsbotten mellan två landmassor. Till höger en anläggning som kyler gasen till minus 162 grader, ett fartyg som fraktar den, och en mottagningsanläggning."
+  },
+  'k3-h2': {
+    "standard": "Vad ett bränsle ger vid förbränning bestäms helt av vad det innehåller.",
+    "enkel": "Följ atomerna. Kolet blir alltid koldioxid, vätet blir alltid vatten.",
+    "alt": "Tre reaktioner under varandra. Vätgas plus syre ger bara vatten. Kol plus syre ger bara koldioxid. Metan plus syre ger både koldioxid och vatten. Kolatomer och väteatomer är färgmarkerade så att de går att följa."
+  },
+  'k3-h3': {
+    "standard": "Vid syrebrist hinner inte alla kolatomer binda två syreatomer, och då bildas kolmonoxid och sot.",
+    "enkel": "Samma bränsle, men olika mycket syre. Färgen på lågan avslöjar vilket det är.",
+    "alt": "Två lågor. Den vänstra är blå, har gott om syre och ger koldioxid och vatten. Den högra är gul och sotande, har för lite syre och ger kolmonoxid, sot och koldioxid."
+  },
+  'k3-j1': {
+    "standard": "Värmestrålningen studsar inte mot ett tak — den absorberas av molekyler som sedan strålar ut energi i alla riktningar.",
+    "enkel": "Växthusgaserna tar upp värmen och skickar ut den igen åt alla håll. En del kommer tillbaka ner.",
+    "alt": "Solstrålning passerar genom atmosfären och värmer jordytan. Jordytan sänder ut värmestrålning uppåt. En del av den tas upp av växthusgasmolekyler, som sedan sänder ut strålning åt alla håll — en del uppåt mot rymden och en del tillbaka mot jorden. Annan värmestrålning lämnar atmosfären utan att tas upp."
+  },
+  'k3-j2': {
+    "standard": "Svaveldioxiden kan spridas långt innan den blir svavelsyra och faller ner.",
+    "enkel": "Svavlet i bränslet hamnar till slut i en sjö, som syra.",
+    "alt": "Fem steg i rad. Svavel i bränslet blir svaveldioxid i skorstenen, sprids med vinden, reagerar i molnet till svavelsyra, faller som surt regn och sänker pH-värdet i en sjö."
+  },
+  'k3-k1': {
+    "standard": "Kolet i ett biobränsle har nyss tagits ur luften. Kolet i ett fossilt bränsle tillförs luften för första gången på miljontals år.",
+    "enkel": "Samma kol går runt, eller nytt kol kommer upp ur marken.",
+    "alt": "Kolet i ett biobränsle går runt mellan luften och växterna på några år. Kolet i ett fossilt bränsle har legat i berggrunden i miljontals år och tillförs luften när det brinner."
+  },
+  'k3-k2': {
+    "standard": "Från avfall till fordonsgas, och rötresten går tillbaka till åkern.",
+    "enkel": "Avfall blir gas och gödsel.",
+    "alt": "Matavfall, gödsel och slam bryts ner utan syre i en rötkammare. Gasen renas från koldioxid och blir fordonsgas. Det som blir kvar blir gödsel."
+  },
+  'k3-k3': {
+    "standard": "Raps kan bli biodiesel, men samma åker kan också ge mat.",
+    "enkel": "Raps kan bli bränsle eller mat.",
+    "alt": "Ett gult rapsfält i blom med en traktor och skog bakom."
   }
 };
+
