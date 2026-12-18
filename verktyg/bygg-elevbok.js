@@ -1,10 +1,14 @@
-// bygg-elevbok.js – Elevboken i Materias åtta delkapitel, som i Fysikboken (Joachim 2026-12-17, alternativ A).
+// bygg-elevbok.js – Elevboken i läs-sidornas delkapitel, som i Fysikboken (Joachim 2026-12-17, alternativ A): Materias åtta
+// delkapitel och Organisk kemis Kolatomen och Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18, "på samma sätt som för Materia").
 //
 //   node verktyg/bygg-elevbok.js           skriver data/fragor.json och elevbok.html i varje delkapitel
 //   node verktyg/bygg-elevbok.js --koll    skriver inget, säger om filerna skiljer sig från källan
 //
-// Källan: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachims elevbok, godkänd 2026-12-17), med
-// "## N Delkapitel", "### X Text" och frågorna som punkter.
+// Källorna (Joachims elevböcker), en per kapitel, med "## N Delkapitel", "### X Text" och frågorna som punkter:
+//   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (godkänd 2026-12-17)
+//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md (godkänd 2026-12-18), avsnitten 1 Kolatomen och
+//   2 Kolväten. Ett delkapitel får elevboken när det är en läs-sida (har delkapitel.js); "### Flyttas ut ur Kolatomen" och
+//   "## Fossila bränslen (osorterat …)" läses inte (arbetsordern).
 //
 // Som i Fysikboken (Rörelse och kraft, Fysik/README.md "Elevboken"):
 // - en elevbok.html per delkapitel, med plattformens moduler (js/elevbok.js, avsnitt.js, egna-fragor.js,
@@ -20,17 +24,27 @@
 //
 // Frågetexten ordagrant ur källan, utan markeringarna **[rättad]**, **[flyttad]**, **[ny]**, **[förslag]** och parentesen
 // efter dem (den gamla formuleringen), utan anteckningen till Joachim i 4B och utan den gamla formuleringen i 5D
-// (Joachim 2026-12-17). Alla frågor är "grund".
+// (Joachim 2026-12-17). Organisk kemi likadant, och utan anteckningarna "(Användningen besvaras i text B.)" i Kolväten A
+// (arbetsordern) och skälet efter **[förslag]** i Kolväten D (en anteckning till Joachim, som i Materia 4B). Alla frågor
+// är "grund".
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
-const KALLA = path.join(ROT, 'doc', 'leveranser', 'materia-elevbok', 'Elevbok-Materia-v2.md');
-const KAP = path.join(ROT, 'kapitel', 'materia', 'delkapitel');
+const KAPITEL = [
+  { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md', godkand: '2026-12-17' },
+  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md', godkand: '2026-12-18' }
+];
 const KOLL = process.argv.includes('--koll');
 
 const MARK = /\s*\*\*\[(rättad|flyttad|ny|förslag)\]\*\*(\s*\([^()]*\))?/g;
-const STRYK = [' (Radon tas bara upp kort här, resten i Hållbar utveckling.)', ' (”leds elektrisk i metallbindningar”)'];
+const STRYK = [' (Radon tas bara upp kort här, resten i Hållbar utveckling.)', ' (”leds elektrisk i metallbindningar”)',
+  ' (Användningen besvaras i text B.)', ' Texten förklarar polymerisationen utförligt med bild, men elevboken frågar inte efter den.'];
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+let antalTexter = 0, antalFragor = 0, antalDk = 0, skiljer = 0;
+const fel = [], rapport = [];
+for (const KP of KAPITEL) {
+const KALLA = path.join(ROT, KP.kalla);
+const KAP = path.join(ROT, 'kapitel', KP.mapp, 'delkapitel');
 
 // delkapitlen ur delkapitel.js: mapp, id, nummer, titel, texter
 const delkapitel = fs.readdirSync(KAP).filter(d => fs.existsSync(path.join(KAP, d, 'delkapitel.js'))).map(mapp => {
@@ -40,13 +54,14 @@ const delkapitel = fs.readdirSync(KAP).filter(d => fs.existsSync(path.join(KAP, 
 }).sort((a, b) => a.nummer - b.nummer);
 
 // källan
-const fel = [], kalla = {};
+const kalla = {};
 let dk = null, text = null;
 for (const rad of fs.readFileSync(KALLA, 'utf8').replace(/\r/g, '').split('\n')) {
   let m;
   if ((m = /^## (\d+) (.+)$/.exec(rad))) { dk = kalla[m[1]] = { titel: m[2].trim(), texter: [] }; text = null; }
   else if (/^## /.test(rad)) { dk = null; text = null; }
   else if (dk && (m = /^### ([A-D]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
+  else if (/^### /.test(rad)) text = null;             // en rubrik som inte är en text (Organisk kemi: "Flyttas ut ur Kolatomen")
   else if (text && (m = /^- (.+)$/.exec(rad))) {
     let f = m[1].replace(MARK, '');
     for (const s of STRYK) f = f.split(s).join('');
@@ -56,7 +71,6 @@ for (const rad of fs.readFileSync(KALLA, 'utf8').replace(/\r/g, '').split('\n'))
   }
 }
 
-let antalTexter = 0, antalFragor = 0, skiljer = 0;
 const skrivOm = (fil, innehall) => {
   const fore = fs.existsSync(fil) ? fs.readFileSync(fil, 'utf8').replace(/\r/g, '') : null;
   if (fore === innehall) return;
@@ -77,8 +91,8 @@ for (const d of delkapitel) {
   const avsnittId = `a${d.nummer}_${d.mapp}`;
   const data = {
     delkapitel: d.id,
-    _kommentar: `Elevboken för Avsnitt ${ROMERSK[d.nummer]}. ${d.titel}, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md ` +
-      `(Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (${k.texter.map(t => `${t.bokstav} ${t.fragor.length}`).join(', ')}), ` +
+    _kommentar: `Elevboken för Avsnitt ${ROMERSK[d.nummer]}. ${d.titel}, ordagrant ur ${KP.kalla} ` +
+      `(Joachim, godkänd ${KP.godkand}), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (${k.texter.map(t => `${t.bokstav} ${t.fragor.length}`).join(', ')}), ` +
       'numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.',
     avsnitt: [{ id: avsnittId, nummer: d.nummer, titel: d.titel, fragor }]
   };
@@ -106,7 +120,7 @@ for (const d of delkapitel) {
   <div class="hero-inner">
     <nav class="brodsmulor" aria-label="Brödsmulor">
       <a href="../../../../index.html">Kemi</a><span class="skiljare" aria-hidden="true">›</span>
-      <a href="../../index.html">Materia</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../../index.html">${KP.namn}</a><span class="skiljare" aria-hidden="true">›</span>
       <a href="index.html"><span class="nr">${d.nummer}</span>. ${d.titel}</a><span class="skiljare" aria-hidden="true">›</span>
       <span class="aktuell" aria-current="page">Elevboken</span>
     </nav>
@@ -120,7 +134,7 @@ for (const d of delkapitel) {
   <div class="elevbok-fragor">
     <p class="laddar-fragor">Laddar frågor …</p>
   </div>
-  <p class="footnote">Kemi · Materia</p>
+  <p class="footnote">Kemi · ${KP.namn}</p>
 </main>
 <script>
   // Plattformens parametrar. Kemins prefix (kemi-elev-), så att svaren inte blandas med geografins på samma ursprung
@@ -146,8 +160,11 @@ for (const d of delkapitel) {
 `);
 }
 
-console.log(`${delkapitel.length} delkapitel, ${antalTexter} texter, ${antalFragor} frågor` +
+antalDk += delkapitel.length;
+for (const d of delkapitel) { const k = kalla[d.nummer]; if (k) rapport.push(`  ${KP.namn} ${d.nummer} ${d.titel}: ${k.texter.map(t => `${t.bokstav} ${t.fragor.length}`).join(', ')} = ${k.texter.reduce((s, t) => s + t.fragor.length, 0)}`); }
+}
+console.log(`${antalDk} delkapitel, ${antalTexter} texter, ${antalFragor} frågor` +
   (KOLL ? ` – ${skiljer ? skiljer + ' filer skiljer' : 'alla filer som källan'}` : ` – ${skiljer} filer skrivna`));
-for (const d of delkapitel) { const k = kalla[d.nummer]; if (k) console.log(`  ${d.nummer} ${d.titel}: ${k.texter.map(t => `${t.bokstav} ${t.fragor.length}`).join(', ')} = ${k.texter.reduce((s, t) => s + t.fragor.length, 0)}`); }
+rapport.forEach(r => console.log(r));
 if (fel.length) { fel.forEach(f => console.error('FEL ' + f)); process.exit(1); }
 if (KOLL && skiljer) process.exit(1);

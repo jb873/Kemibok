@@ -1,0 +1,58 @@
+{
+  "delkapitel": "kemi-kolatomen",
+  "_kommentar": "Elevboken för Avsnitt I. Kolatomen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 5, B 2, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a1_kolatomen",
+      "nummer": 1,
+      "titel": "Kolatomen",
+      "fragor": [
+        {
+          "id": "q_d1a_1",
+          "typ": "grund",
+          "fraga": "Förklara uppbyggnaden av molekyler med hjälp av grundämne och kemisk förening."
+        },
+        {
+          "id": "q_d1a_2",
+          "typ": "grund",
+          "fraga": "Förklara hur kolatomen binder till andra atomer med kovalenta bindningar."
+        },
+        {
+          "id": "q_d1a_3",
+          "typ": "grund",
+          "fraga": "Varför kan kolatomen bilda så många föreningar?"
+        },
+        {
+          "id": "q_d1a_4",
+          "typ": "grund",
+          "fraga": "Förklara kemins uppdelning i oorganisk och organisk kemi. Vilka kolföreningar är undantag och hör till den oorganiska kemin?"
+        },
+        {
+          "id": "q_d1a_5",
+          "typ": "grund",
+          "fraga": "Vilka fyra huvudgrupper är organisk kemi uppdelad i?"
+        },
+        {
+          "id": "q_d1b_1",
+          "typ": "grund",
+          "fraga": "I vilka former kan rent kol finnas? Vilka egenskaper har formerna, och hur använder vi dem i vår vardag?"
+        },
+        {
+          "id": "q_d1b_2",
+          "typ": "grund",
+          "fraga": "Vad är nanoteknik? På vilket sätt kan nanoteknik vara viktigt för människan i hennes vardag? Vad finns det för risker?"
+        },
+        {
+          "id": "q_d1c_1",
+          "typ": "grund",
+          "fraga": "Förklara fotosyntes och cellandning med de två reaktionsformlerna. Följ kolatomerna."
+        },
+        {
+          "id": "q_d1c_2",
+          "typ": "grund",
+          "fraga": "Vilka olika ämnen omvandlar växter glukos till? Vilken funktion har dessa ämnen?"
+        }
+      ]
+    }
+  ]
+}

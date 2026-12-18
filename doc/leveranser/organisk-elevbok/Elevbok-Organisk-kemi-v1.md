@@ -1,0 +1,87 @@
+# Elevbok – Kapitel 2 Organisk kemi · version 1 (förslag 2026-12-17)
+
+Bygger på Joachims elevbok för organisk kemi. Delarna Kolväten och Fossila bränslen lämnades i huvudchatten
+2026-12-17 (projektdokumentet ”Projekt 2 Organisk kemi – elevbok (styrdokument)”). Kolatomens frågor står i
+Organisk_D1_Kolatomen_underlag.md, punkt 2. Alkoholer, Organiska syror och estrar och Livets molekyler är inte
+lämnade än.
+
+Frågorna är sorterade efter bokens delkapitel och texter, på samma sätt som Materias elevbok v2. Dina frågor står kvar
+med dina ord. Ändringar är markerade:
+
+- **[flyttad]**: din fråga, flyttad till den text där svaret står.
+- **[förslag]**: ny fråga eller ändrad formulering som inte är beslutad. Den gamla formuleringen står inom parentes.
+  Stryk eller behåll.
+
+Omarkerade frågor är dina, med stavningen rättad.
+
+Det här är klart: Kolatomen (delkapitel 1) och Kolväten (delkapitel 2). Fossila bränslen står osorterat längst ner och
+sorteras när det delkapitlet bearbetas.
+
+---
+
+## 1 Kolatomen
+
+### A Kolföreningar
+- Förklara uppbyggnaden av molekyler med hjälp av grundämne och kemisk förening.
+- Förklara hur kolatomen binder till andra atomer med kovalenta bindningar. **[förslag]** (”Förklara molekylbindningar med hjälp av kovalent bindning”. Ordet molekylbindning används inte i Materia, eftersom böckerna använder det om olika saker.)
+- Varför kan kolatomen bilda så många föreningar?
+- Förklara kemins uppdelning i oorganisk och organisk kemi. Vilka kolföreningar är undantag och hör till den oorganiska kemin?
+- Vilka fyra huvudgrupper är organisk kemi uppdelad i?
+
+### B Kolets former
+- I vilka former kan rent kol finnas? Vilka egenskaper har formerna, och hur använder vi dem i vår vardag? **[förslag]** (”Vilka olika grundämnen kan kol ska? Vilka speciella egenskaper har dessa grundämnen? Hur använder vi människor dessa grundämnen i vår vardag?” Diamant, grafit och de andra formerna är samma grundämne, kol.)
+- Vad är nanoteknik? På vilket sätt kan nanoteknik vara viktigt för människan i hennes vardag? Vad finns det för risker?
+
+### C Fotosyntes och cellandning
+- Förklara fotosyntes och cellandning med de två reaktionsformlerna. Följ kolatomerna. **[förslag]** (”Redogör för kolets kretslopp i en växt med hjälp av fotosyntes och cellandning samt de två kemiska reaktionsformlerna”. Kretsloppet förklaras i kapitlet om hållbar utveckling, fotosyntesen och cellandningen här.)
+- Vilka olika ämnen omvandlar växter glukos till? Vilken funktion har dessa ämnen?
+
+### Flyttas ut ur Kolatomen
+- ”Förklara uppbyggnaden av materia med hjälp av begreppen atomslag, isotop och jon. Använd gärna syre som exempel.” **[förslag: stryks här]** Besvaras i Materia delkapitel 2 och 5, och Materias elevbok har redan frågorna.
+- ”Redogör för torrdestillation.” **[flyttad]** till Fossila bränslen, där texten finns.
+- ”Hur bryter djur ned de längre sockermolekylerna till glukos?” **[flyttad]** till Livets molekyler.
+
+---
+
+## 2 Kolväten
+
+### A Kolväten och alkaner
+- Vad är ett kolväte? Vad är en alkan?
+- Hur är alkanserien (metanserien) uppbyggd? Vilka är de första kolvätena i alkanserien? Hur används dessa kolväten i vår vardag? Du ska kunna skriva dessa med summaformel och strukturformel. (Användningen besvaras i text B.)
+
+### B De första kolvätena
+- På vilket sätt finns metan i naturen? Vilka vardagliga namn har metangas? Hur kan det påverka miljön och människan?
+- Vilka olika egenskaper har kolväten? Till exempel löslighet, energirika, kokpunkt och aggregationsform.
+
+### C Isomerer och omättade kolväten
+- Vad är en isomer? Hur är en isomer uppbyggd och hur namnges den?
+- Hur skiljer sig isomerernas egenskaper från den raka kedjans? **[förslag]** (”Hur skiljer sig isomernas egenskaper från dess normala tillstånd?” Normal syftar på n-butan, men ordet tillstånd kan läsas som aggregationsform.)
+- Vad heter gruppen som har dubbelbindning? Vad heter gruppen som har trippelbindning? Ge exempel, till exempel utifrån etan, propan och butan.
+- Hur namnger man kolväten med enkel-, dubbel- och trippelbindningar?
+- Hur skiljer sig egenskaperna mellan mättade och omättade kolväten? Hur blir de omättade kolvätena mättade? Vad betyder begreppet reaktiv?
+- Redogör för alkener och alkyner som isomerer.
+
+### D Polymerer
+- Vad är en polymer? Hur använder vi människor polymerer i vår vardag?
+- Hur bildas polyeten av eten? Förklara vad som händer med dubbelbindningen. **[förslag]** Texten förklarar polymerisationen utförligt med bild, men elevboken frågar inte efter den.
+
+---
+
+## Fossila bränslen (osorterat, sorteras när delkapitlet bearbetas)
+- Vad är ett fossilt bränsle? Hur har de bildats?
+- Hur använder vi fossila bränslen i vår vardag?
+- Vad är växthuseffekten? Vilka är de viktiga växthusgaserna?
+- Hur kan vi separera kolväten i råolja genom fraktionerad destillation?
+- Vad är förnyelsebara bränslen? Vad är fördelen med dem? Vad är biogas?
+- Redogör för torrdestillation. **[flyttad]** (från Kolatomen)
+
+**Att avgöra när Fossila bränslen bearbetas:** frågan om växthuseffekten står här, men enligt planen ska Fossila
+bränslen bara ta upp kemin i förbränningen, medan verkningarna flyttas till Hållbar utveckling D4. Antingen står
+frågan kvar och Fossila bränslen behåller en kort förklaring av växthuseffekten, eller så flyttas frågan till Hållbar
+utveckling.
+
+---
+
+## Att bestämma
+- Fem **[förslag]**: två ändrade formuleringar i Kolatomen (A och B), en i Kolatomen C, en i Kolväten C och en ny fråga i Kolväten D. Behåll eller stryk var för sig.
+- En fråga stryks ur Kolatomen (materians uppbyggnad), eftersom Materias elevbok redan har den.

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" aria-labelledby="t">
-  <title id="t">Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och molekylformeln</title>
+  <title id="t">Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln</title>
   <line x1="116.67" y1="96" x2="136.67" y2="96" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-molekyl="1"/>
   <line x1="103.67" y1="85" x2="103.67" y2="73" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-c="103.67" data-molekyl="1"/>
   <text x="103.67" y="68.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34"  data-atom="H" data-molekyl="1">H</text>

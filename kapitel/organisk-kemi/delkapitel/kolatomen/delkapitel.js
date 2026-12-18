@@ -30,8 +30,10 @@ Bok.delkapitel({
   ],
   // Hjälpmedlen som i Materia: ingen adress än, så flikarna och länkarna är tonade och "kommer" (Joachim 2026-12-09).
   // Kolatomens äldre flipcards och kortsvar (kapitel/organisk-kemi/data/) är inte kopplade hit; Joachim beslutar om dem.
+  // Elevboken (arbetsordern Kap2-D2-A-D, 2026-12-18): plattformens elevbok med kemins frågor, som i Materia och Fysikboken
+  // (elevbok.html och data/fragor.json i mappen, skrivna av verktyg/bygg-elevbok.js).
   hjalpmedel: {
     forelasning: { href: null }, ova: { href: null }, sjalvskattning: { href: null }, begreppslista: { href: null },
-    elevbok: { href: null }, musikvideo: { href: null }, podd: { href: null }
+    elevbok: { href: 'elevbok.html' }, musikvideo: { href: null }, podd: { href: null }
   }
 });

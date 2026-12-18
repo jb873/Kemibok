@@ -48,12 +48,14 @@ const DK = {
   h2: { mapp: `${HU}/sex-principer`, leverans: 'doc/leveranser/hallbar-utveckling' },
   h3: { mapp: `${HU}/kretslopp`, leverans: 'doc/leveranser/hallbar-utveckling' },
   k1: { mapp: `${ORG}/kolatomen`, leverans: 'doc/leveranser/kolatomen' },
+  k2: { mapp: `${ORG}/kolvaten`, leverans: 'doc/leveranser/kolvaten' },
 };
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
 // en serie, k1-a1 … k1-a10, för alla tre texterna: där står textens figurer i listan (arbetsordern Kap2-D1-A-C, 2026-12-16;
 // k1-a10 används inte längre i Kolatomen men ligger kvar i img/: Fossila bränslens k3-e2 ritas ur den, och Materias m1-c2
-// och Hållbar utvecklings h3-b2 är kopior av den).
+// och Hållbar utvecklings h3-b2 är kopior av den). Kolväten (k2, arbetsordern Kap2-D2-A-D, 2026-12-18) likadant: serierna
+// k2-b1 … b7, c1 … c3 och d1 … d3 följer de gamla avsnitten, inte texterna (text A har b1–b4, text B b5–b7).
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -98,6 +100,10 @@ const TEXTER = [
   ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md', ['a1', 'a2', 'a3', 'a4']],
   ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v4.md', ['a5', 'a6', 'a7']],
   ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md', ['a8', 'a9']],
+  ['k2', 'b', 'kolvaten-och-alkaner', 'Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v2.md', ['b1', 'b2', 'b3', 'b4']],
+  ['k2', 'b', 'de-forsta-kolvatena', 'Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v2.md', ['b5', 'b6', 'b7']],
+  ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v2.md', ['c1', 'c2', 'c3']],
+  ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v2.md', ['d1', 'd2', 'd3']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -150,15 +156,24 @@ const arMatte = s => MATTE.test(s) && /[=≈]/.test(s);
 const matteTex = s => s.replace(/(\d+(?:,\d+)?)|\s*°([CF])|([A-Za-zÅÄÖåäö]+(?: [A-Za-zÅÄÖåäö]+)*)|[·≈−]/g, (m, tal, enhet, ord) =>
   tal ? tal.replace(',', '{,}') : enhet ? `\\,^{\\circ}\\text{${enhet}}` : ord ? `\\text{${ord}}` : { '·': '\\cdot', '≈': '\\approx', '−': '-' }[m])
   .replace(/(\d) \\text\{/g, '$1\\,\\text{');
+// Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18): ett stycke som är en allmän formel (CₙH₂ₙ₊₂) är en formel på egen rad,
+// ett matematiskt uttryck som i de gamla Kolväten-sidorna och i löptexten (lib-notation: \mathrm{C}_{n}\mathrm{H}_{2n+2},
+// aldrig \ce, KOMPONENTER DEL 9.5). Ett stycke som bara är formler med · emellan (Enkel: ”CH₄ · C₂H₆ · C₃H₈ · C₄H₁₀”) är
+// också en formel på egen rad: varje formel i \ce, punkten \cdot.
+const arFormelrad = s => s.includes(' · ') && /[₀-₉]/.test(s) && s.split(' · ').every(t => /^(?:[A-Z][a-z]?[₀-₉]*)+$/.test(t));
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {
   for (const avs of Object.values(bocker)) for (const a of avs) {
-    if (UNI.test(a.titel)) throw new Error(`avsnittets titel har en formel (sidhuvudet typsätts inte): ${a.titel}`);
+    // (en allmän formel får stå kvar i titeln som Unicode, Kolväten A Fördjupning ”Regeln CₙH₂ₙ₊₂ gäller bara öppna kedjor”:
+    // sidhuvudet och innehållsförteckningen typsätts inte, så titeln står som text överallt, 2026-12-18)
+    if (UNI.test(a.titel.replace(/(?:[A-Z][a-z]?[₀-₉ₙ₊₋]*)*[A-Z][a-z]?[₀-₉₊₋]*ₙ[₀-₉ₙ₊₋]*(?:[A-Z][a-z]?[₀-₉ₙ₊₋]*)*/g, ''))) throw new Error(`avsnittets titel har en formel (sidhuvudet typsätts inte): ${a.titel}`);
     a.block = a.block.map(b => {
       if (b.kommentar || arNormrutan(b)) return b;
       // ett stycke som är en hel ordformel: en formel på egen rad med pilen \rightarrow (KOMPONENTER DEL 8.3)
       if (b.typ === 'text' && arMatte(ren(b.text))) return { typ: 'text', text: `\\[${matteTex(ren(b.text))}\\]` };
+      if (b.typ === 'text' && N.arAllmanFormel(ren(b.text))) return { typ: 'text', text: `\\[${N.allmanTex(ren(b.text))}\\]` };
+      if (b.typ === 'text' && arFormelrad(ren(b.text))) return { typ: 'text', text: `\\[${ren(b.text).split(' · ').map(t => `\\ce{${N.ceify(t)}}`).join(' \\cdot ')}\\]` };
       if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };

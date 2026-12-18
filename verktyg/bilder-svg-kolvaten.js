@@ -28,7 +28,7 @@ ${inneh}</svg>
 `;
 const txt = (x, y, t, extra = '') => `  <text x="${r2(x)}" y="${r2(y)}" ${/fill=/.test(extra) ? '' : `fill="${INK}"`} ${/font-size=/.test(extra) ? '' : 'font-size="16"'} ${/text-anchor=/.test(extra) ? '' : 'text-anchor="middle"'} ${FONT} ${extra}>${t}</text>\n`;
 const SUBT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9' };
-// molekylformel i Unicode → tspans med nedsänkta index
+// summaformel i Unicode → tspans med nedsänkta index
 const formel = s => s.replace(/([₀-₉]+)([^₀-₉]*)/g, (_, ix, rest) => `<tspan font-size="0.7em" dy="0.3em">${[...ix].map(c => SUBT[c]).join('')}</tspan>` + (rest ? `<tspan dy="-0.3em">${rest}</tspan>` : ''));
 const linje = (x1, y1, x2, y2, farg = INK, bredd = 2, extra = '') => `  <line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${farg}" stroke-width="${bredd}" stroke-linecap="round" ${extra}/>\n`;
 const cirkel = (x, y, r, fyll, kontur = INK, bredd = 1.2, extra = '') => `  <circle cx="${r2(x)}" cy="${r2(y)}" r="${r}" fill="${fyll}" stroke="${kontur}" stroke-width="${bredd}" ${extra}/>\n`;
@@ -115,7 +115,7 @@ function modell(n, cx, cy, o = {}) {
 // ---------- B2. Alkanserien som trappa (omritad efter rättelse 2026-09-15, doc/leveranser/kolvaten/rattelse-b2.md) ----------
 // Strukturformlerna ritas med samma rutin och samma värden som B3 (alkan(): DX 46, ritaStruktur(): fontsize 19). Den
 // tillkomna kolatomen, dess två väten och de tre strecken som hör till dem i signaturfärg – ingen ruta, ingen platta.
-// Tre kolumner: namn, strukturformel, molekylformel. Ingen "+ CH₂", ingen fetad rad. Metanraden utan markering.
+// Tre kolumner: namn, strukturformel, summaformel (molekylformel före 2026-12-18). Ingen "+ CH₂", ingen fetad rad. Metanraden utan markering.
 {
   const W = 760, RH = 92, HH = 4 * RH + 16;
   let ut = '';
@@ -136,7 +136,7 @@ function modell(n, cx, cy, o = {}) {
 {
   const KOLX = [0, 110, 240, 500, 780], W = KOLX[4], RH = 100, TOP = 44, HH = TOP + 4 * RH + 10;
   let ut = '';
-  const rubrik = ['Namn', 'Molekylformel', 'Strukturformel', 'Molekylmodell'];
+  const rubrik = ['Namn', 'Summaformel', 'Strukturformel', 'Molekylmodell'];   // ”Summaformel”: arbetsordern Kap2-D2-A-D (2026-12-18)
   rubrik.forEach((t, i) => { ut += txt((KOLX[i] + KOLX[i + 1]) / 2, 28, t, 'font-size="15" font-style="italic"'); });
   ut += linje(20, TOP - 6, W - 20, TOP - 6, INK, 1.4);
   const namn = ['metan', 'etan', 'propan', 'butan'], form = ['CH₄', 'C₂H₆', 'C₃H₈', 'C₄H₁₀'];
@@ -149,7 +149,7 @@ function modell(n, cx, cy, o = {}) {
     ut += modell(n, (KOLX[3] + KOLX[4]) / 2, y, { tag: `data-rad="${r}" data-kolumn="modell"` }).svg;
     if (r < 3) ut += linje(20, TOP + (r + 1) * RH, W - 20, TOP + (r + 1) * RH, INK, 0.8);
   }
-  skriv('k2-b3.svg', W, HH, 'Tabell med fyra rader: metan, etan, propan och butan. Kolumnerna visar namn, molekylformel, strukturformel med streck och molekylmodell med kulor, där kolkedjan är vinklad', ut);
+  skriv('k2-b3.svg', W, HH, 'Tabell med fyra rader: metan, etan, propan och butan. Kolumnerna visar namn, summaformel, strukturformel med streck och molekylmodell med kulor, där kolkedjan är vinklad', ut);
 }
 
 // ---------- B4. Så ritar du en strukturformel (fyra rutor) ----------
@@ -172,7 +172,7 @@ function modell(n, cx, cy, o = {}) {
     else { ut += txt(cx, my + 14, formel('C₄H₁₀'), `font-size="44" ${tag}`); }
     ut += txt(cx, HH - 40, under[i], `font-size="${i === 3 ? 15 : 14}" font-style="italic"`);
   }
-  skriv('k2-b4.svg', W, HH, 'Fyra numrerade rutor. Ett: fyra kolatomer i rad. Två: streck mellan dem. Tre: gröna väteatomer på alla lediga platser, tio stycken. Fyra: molekylformeln C4H10', ut);
+  skriv('k2-b4.svg', W, HH, 'Fyra numrerade rutor. Ett: fyra kolatomer i rad. Två: streck mellan dem. Tre: gröna väteatomer på alla lediga platser, tio stycken. Fyra: summaformeln C4H10', ut);
 }
 
 // ---------- B6. Butan i en tändare (avsnitt 2, arbetsorder 2 2026-09-15) ----------
@@ -209,7 +209,7 @@ const tunnPil = (x1, y1, x2, y2, farg, bredd = 1.4, extra = '') => {   // smal k
 
 // ---------- B7. Kokpunkten stiger med kedjans längd (avsnitt 2, arbetsorder 2 2026-09-15) ----------
 // Tio kokpunkter (ordern §4, tabellen), rumstemperaturlinje 20 °C mellan butan och pentan, färgfält gas 1–4 /
-// vätska 5–10 / fast "18 och uppåt" (utan punkt). Varje punkt bär data-amne/data-c/data-kp så att värdena läses ur filen.
+// vätska 5–10 / fast "17 och uppåt" (utan punkt; 18 före 2026-12-18: heptadekan, C₁₇, smälter vid 22 °C). Varje punkt bär data-amne/data-c/data-kp så att värdena läses ur filen.
 const KOKPUNKTER = [['metan', -162], ['etan', -89], ['propan', -42], ['butan', -0.5], ['pentan', 36], ['hexan', 69], ['heptan', 98], ['oktan', 126], ['nonan', 151], ['dekan', 174]];
 {
   const W = 780, HH = 400, X0 = 96, DXP = 54, XF = X0 + 10 * DXP + 40, YT = 36, YB = 318, TMIN = -190, TMAX = 200;
@@ -225,7 +225,7 @@ const KOKPUNKTER = [['metan', -162], ['etan', -89], ['propan', -42], ['butan', -
   ut += linje(X0 - 40, YB, XF + 34, YB, INK, 1.4) + linje(X0 - 40, YT - 6, X0 - 40, YB, INK, 1.4);
   for (let t = -150; t <= 150; t += 50) { ut += linje(X0 - 44, py(t), X0 - 40, py(t), INK, 1) + txt(X0 - 48, py(t) + 4, tal(t) + ' °C', 'font-size="11" text-anchor="end"'); }
   ut += txt(X0 - 40, YT - 14, 'kokpunkt', 'font-size="13" font-style="italic"');
-  // avbrott mellan dekan och "18 och uppåt"
+  // avbrott mellan dekan och "17 och uppåt"
   ut += `  <path d="M${px(10) + 30} ${YB + 6} l6 -12 l6 12" fill="none" stroke="${INK}" stroke-width="1.2"/>\n` + `  <path d="M${px(10) + 42} ${YB + 6} l6 -12 l6 12" fill="none" stroke="${INK}" stroke-width="1.2"/>\n`;
   // rumstemperatur 20 °C – streckad linje över hela plottytan
   ut += linje(X0 - 40, py(20), XF + 34, py(20), INK, 1.2, `stroke-dasharray="6 5" data-rumstemperatur="20"`) + txt(XF + 34, py(20) - 6, 'rumstemperatur 20 °C', 'font-size="12" font-style="italic" text-anchor="end"');
@@ -238,9 +238,9 @@ const KOKPUNKTER = [['metan', -162], ['etan', -89], ['propan', -42], ['butan', -
     ut += txt(x, YB + 16, namn, 'font-size="12"') + linje(x, YB, x, YB + 4, INK, 1);
     ut += txt(x, YB - 8, String(i + 1), `font-size="10" fill="${GRA}"`);
   });
-  ut += txt(XF, YB + 16, '18 och uppåt', 'font-size="12"') + linje(XF, YB, XF, YB + 4, INK, 1) + txt(XF, YB - 8, '18+', `font-size="10" fill="${GRA}"`);
+  ut += txt(XF, YB + 16, '17 och uppåt', 'font-size="12"') + linje(XF, YB, XF, YB + 4, INK, 1) + txt(XF, YB - 8, '17+', `font-size="10" fill="${GRA}"`);
   ut += txt((px(1) + XF) / 2, HH - 6, 'antal kolatomer', 'font-size="13" font-style="italic"');
-  skriv('k2-b7.svg', W, HH, 'En kurva som visar kokpunkten för de tio första alkanerna. Kokpunkten stiger stadigt från metan vid minus 162 grader till dekan vid 174 grader. En streckad linje vid 20 grader markerar rumstemperatur. Under axeln visar färgfält att de fyra första är gaser och de följande vätskor, och längst till höger att alkaner med arton kolatomer eller fler är fasta', ut);
+  skriv('k2-b7.svg', W, HH, 'En kurva som visar kokpunkten för de tio första alkanerna. Kokpunkten stiger stadigt från metan vid minus 162 grader till dekan vid 174 grader. En streckad linje vid 20 grader markerar rumstemperatur. Under axeln visar färgfält att de fyra första är gaser och de följande vätskor, och längst till höger att alkaner med sjutton kolatomer eller fler är fasta', ut);
 }
 
 // ---------- C1. n-butan och isobutan (avsnitt 3, arbetsorder 3 2026-09-15; spec i bildrutan) ----------
@@ -265,12 +265,13 @@ function isobutan(x0, y) {
   ut += ritaStruktur(m1, { tag: 'data-molekyl="n-butan"', fontsize: 19 });
   ut += ritaStruktur(m2, { tag: 'data-molekyl="isobutan"', fontsize: 19 });
   ut += linje(K, 30, K, HH - 20, SIGN, 1.2, 'data-skiljelinje="1"');
-  [['n-butan', 'C₄H₁₀', '0 °C', K * 0.5], ['isobutan', 'C₄H₁₀', '−12 °C', K * 1.5]].forEach(([namn, f, kp, x]) => {
+  // n-butan kokar vid −0,5 °C (0 °C före 2026-12-18, arbetsordern Kap2-D2-A-D), som i text B
+  [['n-butan', 'C₄H₁₀', '−0,5 °C', K * 0.5], ['isobutan', 'C₄H₁₀', '−12 °C', K * 1.5]].forEach(([namn, f, kp, x]) => {
     ut += txt(x, 246, namn, `font-size="17" font-weight="bold" fill="${SIGN}" data-etikett="${namn}"`);
     ut += txt(x, 280, formel(f), 'font-size="22" data-formel="' + namn + '"');
     ut += txt(x, 310, 'kokpunkt ' + kp, 'font-size="14" font-style="italic" data-kokpunkt="' + namn + '"');
   });
-  skriv('k2-c1.svg', W, HH, 'Två strukturformler. Till vänster butan som en rak kedja av fyra kolatomer, till höger som en grenad kedja där den fjärde kolatomen sitter som en gren på mitten. Under båda står molekylformeln C4H10', ut);
+  skriv('k2-c1.svg', W, HH, 'Två strukturformler. Till vänster butan som en rak kedja av fyra kolatomer, till höger som en grenad kedja där den fjärde kolatomen sitter som en gren på mitten. Under båda står summaformeln C4H10', ut);
 }
 
 // ---------- C2. Etan, eten och etyn (avsnitt 3; omritad i bokstavsstil, Joachim 2026-09-15) ----------
@@ -296,7 +297,7 @@ function isobutan(x0, y) {
     }
     ut += txt(K * (i + 0.5), 200, namn, `font-size="18" font-weight="bold" data-namn="${namn}"`) + txt(K * (i + 0.5), 232, formel(f), `font-size="20" data-formel="${namn}" data-h="${f.match(/H([₀-₉]+)/)[1].replace(/[₀-₉]/g, c => SUBT[c])}"`);
   });
-  skriv('k2-c2.svg', W, HH, 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och molekylformeln', ut);
+  skriv('k2-c2.svg', W, HH, 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln', ut);
 }
 
 // ---------- C3. Tre serier kolväten (avsnitt 3; tabell) ----------
@@ -487,7 +488,7 @@ function kolla(namn, villkor, text) { rapport.push(`${villkor ? 'OK ' : 'FEL'} $
   const delar = element(s, e => e['data-del']).map(e => e['data-del']);
   kolla('B6 delar', ['vatska', 'yta', 'kropp', 'ventil'].every(d => delar.includes(d)) && element(s, e => e['data-pil'] === 'forangning').length === 9 && element(s, e => e['data-pil'] === 'ut').length === 3, `vätska, yta, kropp, ventil; 3 förångningspilar, 1 pil ut`);
 }
-{ // B7: tio kokpunkter ur filen, rumstemperaturlinjen mellan butan och pentan, fälten 1–4 och 5–10, "18 och uppåt" utan punkt
+{ // B7: tio kokpunkter ur filen, rumstemperaturlinjen mellan butan och pentan, fälten 1–4 och 5–10, "17 och uppåt" utan punkt
   const s = las('k2-b7.svg');
   const p = element(s, e => e['data-amne']).map(e => ({ amne: e['data-amne'], c: +e['data-c'], kp: +e['data-kp'], cx: +e.cx, cy: +e.cy }));
   const facit = [['metan', 1, -162], ['etan', 2, -89], ['propan', 3, -42], ['butan', 4, -0.5], ['pentan', 5, 36], ['hexan', 6, 69], ['heptan', 7, 98], ['oktan', 8, 126], ['nonan', 9, 151], ['dekan', 10, 174]];
@@ -499,7 +500,7 @@ function kolla(namn, villkor, text) { rapport.push(`${villkor ? 'OK ' : 'FEL'} $
   const inom = (f, x) => +f.x <= x && x <= +f.x + +f.width;
   const gas = falt('gas'), vat = falt('vatska'), fast = falt('fast');
   kolla('B7 gasfält 1–4, vätskefält 5–10', p.slice(0, 4).every(x => inom(gas, x.cx) && !inom(vat, x.cx)) && p.slice(4).every(x => inom(vat, x.cx) && !inom(gas, x.cx)) && p.every(x => !inom(fast, x.cx)), `gas x ${gas.x}–${+gas.x + +gas.width} täcker ${p.slice(0, 4).map(x => x.c).join(',')}; vätska x ${vat.x}–${+vat.x + +vat.width} täcker ${p.slice(4).map(x => x.c).join(',')}`);
-  kolla('B7 "18 och uppåt" utan punkt', />18 och uppåt</.test(s) && !p.some(x => x.c >= 18) && !element(s, e => e['data-amne']).some(e => inom(fast, +e.cx)), 'etikett finns, ingen punkt i fast-fältet');
+  kolla('B7 "17 och uppåt" utan punkt', />17 och uppåt</.test(s) && />17\+</.test(s) && !/18 och uppåt|>18\+</.test(s) && !p.some(x => x.c >= 17) && !element(s, e => e['data-amne']).some(e => inom(fast, +e.cx)), 'etikett 17 och uppåt och 17+ (inte 18), ingen punkt i fast-fältet');
 }
 { // C1: 4 C + 10 H i båda, fyra streck per kolatom, grenen på mittenkolatomen
   const s = las('k2-c1.svg');
@@ -511,7 +512,7 @@ function kolla(namn, villkor, text) { rapport.push(`${villkor ? 'OK ' : 'FEL'} $
   const iso = isobutan(0, 0), rad = iso.atomer.filter(a => a.typ === 'C' && a.c < 3), gren = iso.atomer.find(a => a.typ === 'C' && a.c === 3);
   const granne = iso.bind.find(b => b.typ === 'C-C' && b.b === 3).a;
   kolla('C1 grenkolatom', granne === 1 && gren.x === rad[1].x && rad[1].x > rad[0].x && rad[1].x < rad[2].x, `grenen bunden till kolatom ${granne + 1} av 3 (mitten), rakt ovanför den (x ${gren.x} = ${rad[1].x}); mittenkolatomen bär ${iso.atomer.filter(a => a.typ === 'H' && a.c === 1).length} H`);
-  kolla('C1 etiketter', /data-etikett="n-butan"/.test(s) && /data-etikett="isobutan"/.test(s) && (s.match(/data-formel=/g) || []).length === 2 && /−12 °C/.test(s) && /0 °C/.test(s), 'n-butan, isobutan, två C₄H₁₀, kokpunkter 0 °C och −12 °C (U+2212)');
+  kolla('C1 etiketter', /data-etikett="n-butan"/.test(s) && /data-etikett="isobutan"/.test(s) && (s.match(/data-formel=/g) || []).length === 2 && /kokpunkt −12 °C/.test(s) && /kokpunkt −0,5 °C/.test(s) && !/kokpunkt 0 °C/.test(s), 'n-butan, isobutan, två C₄H₁₀, kokpunkter −0,5 °C och −12 °C (U+2212)');
 }
 { // C2: bokstavsstil – 2 C + 6/4/2 H, 1/2/3 streck, fyra bindningar per kolatom, namn + formel; ingen koppling till A3
   const s = las('k2-c2.svg');

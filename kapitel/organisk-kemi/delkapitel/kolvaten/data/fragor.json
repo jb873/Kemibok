@@ -1,0 +1,73 @@
+{
+  "delkapitel": "kemi-kolvaten",
+  "_kommentar": "Elevboken för Avsnitt II. Kolväten, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v1.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 2, B 2, C 6, D 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a2_kolvaten",
+      "nummer": 2,
+      "titel": "Kolväten",
+      "fragor": [
+        {
+          "id": "q_d2a_1",
+          "typ": "grund",
+          "fraga": "Vad är ett kolväte? Vad är en alkan?"
+        },
+        {
+          "id": "q_d2a_2",
+          "typ": "grund",
+          "fraga": "Hur är alkanserien (metanserien) uppbyggd? Vilka är de första kolvätena i alkanserien? Hur används dessa kolväten i vår vardag? Du ska kunna skriva dessa med summaformel och strukturformel."
+        },
+        {
+          "id": "q_d2b_1",
+          "typ": "grund",
+          "fraga": "På vilket sätt finns metan i naturen? Vilka vardagliga namn har metangas? Hur kan det påverka miljön och människan?"
+        },
+        {
+          "id": "q_d2b_2",
+          "typ": "grund",
+          "fraga": "Vilka olika egenskaper har kolväten? Till exempel löslighet, energirika, kokpunkt och aggregationsform."
+        },
+        {
+          "id": "q_d2c_1",
+          "typ": "grund",
+          "fraga": "Vad är en isomer? Hur är en isomer uppbyggd och hur namnges den?"
+        },
+        {
+          "id": "q_d2c_2",
+          "typ": "grund",
+          "fraga": "Hur skiljer sig isomerernas egenskaper från den raka kedjans?"
+        },
+        {
+          "id": "q_d2c_3",
+          "typ": "grund",
+          "fraga": "Vad heter gruppen som har dubbelbindning? Vad heter gruppen som har trippelbindning? Ge exempel, till exempel utifrån etan, propan och butan."
+        },
+        {
+          "id": "q_d2c_4",
+          "typ": "grund",
+          "fraga": "Hur namnger man kolväten med enkel-, dubbel- och trippelbindningar?"
+        },
+        {
+          "id": "q_d2c_5",
+          "typ": "grund",
+          "fraga": "Hur skiljer sig egenskaperna mellan mättade och omättade kolväten? Hur blir de omättade kolvätena mättade? Vad betyder begreppet reaktiv?"
+        },
+        {
+          "id": "q_d2c_6",
+          "typ": "grund",
+          "fraga": "Redogör för alkener och alkyner som isomerer."
+        },
+        {
+          "id": "q_d2d_1",
+          "typ": "grund",
+          "fraga": "Vad är en polymer? Hur använder vi människor polymerer i vår vardag?"
+        },
+        {
+          "id": "q_d2d_2",
+          "typ": "grund",
+          "fraga": "Hur bildas polyeten av eten? Förklara vad som händer med dubbelbindningen."
+        }
+      ]
+    }
+  ]
+}

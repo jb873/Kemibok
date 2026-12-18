@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen).
+ * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k2 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -773,5 +773,73 @@ module.exports = {
     "standard": "Cellandningen frigör den energi som lagrades vid fotosyntesen, och kolatomerna återgår till koldioxid.",
     "enkel": "Vid cellandningen hamnar kolatomerna från sockret i koldioxid igen.",
     "alt": "En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden."
+  },
+  // Organisk kemi D2 Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18): figurerna k2-b1 … k2-d3 med bildtexterna och
+  // beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer: molekylformel →
+  // summaformel (B2, B3, B4, C1, C2), B7 fast från sjutton kolatomer. Ingen ”Titta efter” (som i Kolatomen).
+  'k2-b1': {
+    "standard": "Kolatomerna i ändarna binder till en granne och bär tre väteatomer. De i mitten binder åt två håll och bär två.",
+    "enkel": "Kolatomerna bildar stommen. Väteatomerna fyller ut de bindningar som blir över.",
+    "alt": "Metan och butan ritade som strukturformler. Kolatomerna och bindningarna mellan dem är markerade i grönt som en stomme, väteatomerna i grått runt omkring. Vid varje kolatom i butan står hur många väteatomer den bär."
+  },
+  'k2-b2': {
+    "standard": "Skillnaden mellan två grannar i alkanserien är alltid CH₂.",
+    "enkel": "För varje steg i serien kommer en kolatom och två väteatomer till.",
+    "alt": "Fyra molekyler under varandra som en trappa: metan, etan, propan och butan. I varje rad är den tillkomna kolatomen med sina två väteatomer markerad i grönt. Till höger står summaformlerna."
+  },
+  'k2-b3': {
+    "standard": "Summaformeln räknar atomerna, strukturformeln visar bindningarna och modellen visar formen.",
+    "enkel": "Samma fyra ämnen visade på fyra sätt. Varje kolumn berättar något de andra inte gör.",
+    "alt": "En tabell med fyra rader för metan, etan, propan och butan. Kolumnerna visar namn, summaformel, strukturformel med streck, och molekylmodell med kulor."
+  },
+  'k2-b4': {
+    "standard": "Metoden fungerar för alla alkaner. Det enda som ändras är hur många kolatomer du börjar med.",
+    "enkel": "Fyra steg från namnet till den färdiga strukturformeln.",
+    "alt": "Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀."
+  },
+  'k2-b5': {
+    "standard": "I syrefritt bottenslam bryts dött växtmaterial ner så att metan bildas.",
+    "enkel": "Bubblorna som stiger ur ett kärr innehåller ofta metan.",
+    "alt": "Ett kärr i genomskärning. Ur det mörka bottenslammet stiger små bubblor i strängar upp genom vattnet och spricker vid ytan. Vass växer upp genom vattnet."
+  },
+  'k2-b6': {
+    "standard": "Under tryck är butan flytande. När ventilen öppnas strömmar gas ut, och ny vätska förångas för att ersätta den.",
+    "enkel": "Inne i tändaren är butanen vätska. Det är därför så mycket bränsle får plats.",
+    "alt": "En genomskinlig tändare i genomskärning. Nedre delen är fylld med flytande butan, övre delen med gas. Små pilar vid vätskeytan visar att vätska förångas, och en pil upptill visar gas som strömmar ut genom ventilen."
+  },
+  'k2-b7': {
+    "standard": "Kokpunkten stiger regelbundet med kedjelängden, och det är därför de kortaste alkanerna är gaser medan de längre är vätskor eller fasta ämnen.",
+    "enkel": "Ju längre kolkedjan är, desto högre kokpunkt. Den streckade linjen är rumstemperatur.",
+    "alt": "En kurva som visar kokpunkten för de tio första alkanerna. Kokpunkten stiger stadigt från metan vid minus 162 grader till dekan vid 174 grader. En streckad linje vid 20 grader markerar rumstemperatur. Under axeln visar färgfält att de fyra första är gaser och de följande vätskor, och längst till höger att alkaner med sjutton kolatomer eller fler är fasta."
+  },
+  'k2-c1': {
+    "standard": "n-butan och isobutan har samma summaformel men olika strukturformel. De är isomerer.",
+    "enkel": "Samma fyra kolatomer och samma tio väteatomer — men två olika ämnen.",
+    "alt": "Två strukturformler. Till vänster butan som en rak kedja av fyra kolatomer, till höger som en grenad kedja där den fjärde kolatomen sitter som en gren på mitten. Under båda står summaformeln C₄H₁₀."
+  },
+  'k2-c2': {
+    "standard": "Varje extra bindning mellan kolatomerna tar en bindning som annars hade gått till väte.",
+    "enkel": "Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.",
+    "alt": "Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln."
+  },
+  'k2-c3': {
+    "standard": "Ändelsen visar bindningen, och formeln visar hur många väteatomer som ryms.",
+    "enkel": "Tre serier kolväten. Det enda som skiljer dem är bindningen mellan kolatomerna.",
+    "alt": "En tabell med tre rader för alkaner, alkener och alkyner. Kolumnerna visar namnändelse, bindningen mellan kolatomerna ritad som ett, två eller tre streck, den allmänna formeln, och ett exempel med två kolatomer."
+  },
+  'k2-d1': {
+    "standard": "Monomererna är byggstenarna, och den långa kedjan de bildar är polymeren.",
+    "enkel": "Många likadana små delar kopplas samman till en enda lång molekyl.",
+    "alt": "Överst fem likadana fristående enheter med lediga bindningar åt sidorna, märkta monomerer. Under dem samma fem enheter sammankopplade till en kedja som fortsätter åt höger, märkt polymer."
+  },
+  'k2-d2': {
+    "standard": "Den bindning som ingick i dubbelbindningen används nu till att koppla samman molekylerna.",
+    "enkel": "Följ de gröna strecken. De försvinner inte — de flyttar och binder ihop molekylerna.",
+    "alt": "Överst tre etenmolekyler, var och en med en dubbelbindning där det ena strecket är grönt. Under dem samma tre molekyler sammankopplade till en kedja, där de gröna strecken nu sitter mellan molekylerna i stället för inom dem."
+  },
+  'k2-d3': {
+    "standard": "Olika monomerer ger polymerer med olika egenskaper och olika användningsområden.",
+    "enkel": "Fyra vanliga plaster. Det är monomeren som avgör vad plasten blir.",
+    "alt": "En tabell med fyra plaster. För varje plast står förkortningen, vilken monomer den tillverkas av, och vad den används till. PVC-raden är markerad och innehåller även klor."
   }
 };
