@@ -279,7 +279,7 @@ function ritaStruktur(m, o = {}) {
   // överkryssat luftinlopp
   ut += linje(20, 250, 56, 250, GRA, 2.5, 'stroke-dasharray="4 4" data-del="luftinlopp-stangt"') + `  <line x1="28" y1="238" x2="48" y2="262" stroke="${SYRE}" stroke-width="3"/>\n  <line x1="48" y1="238" x2="28" y2="262" stroke="${SYRE}" stroke-width="3"/>\n` + txt(38, 280, 'ingen luft', `font-size="11" font-style="italic" fill="${SYRE}"`);
   // ut: tjära och gaser
-  ut += pil(160, 128, 160, 62, INK, 2.5, 'data-pil="gaser"') + txt(160, 48, 'tjära och gaser', 'font-size="15" font-weight="bold"') + txt(160, 30, 'metan och kolmonoxid', 'font-size="12" font-style="italic"');   // kolmonoxid, inte koloxid (arbetsordern Kap2-D3-A-E)
+  ut += pil(160, 128, 160, 62, INK, 2.5, 'data-pil="gaser"') + txt(160, 48, 'tjära och gaser', 'font-size="15" font-weight="bold"') + txt(160, 30, 'vätgas, metan och kolmonoxid', 'font-size="12" font-style="italic"');   // kolmonoxid, inte koloxid (arbetsordern Kap2-D3-A-E); vätgas först, som i texten (Joachim 2026-12-18)
   // koks vidare
   ut += pil(262, 250, 340, 250, SIGN, 4, 'data-pil="koks"') + txt(300, 238, 'koks', 'font-size="16" font-weight="bold"');
   ut += txt(160, 340, 'torrdestillation', 'font-size="14" font-style="italic"');
@@ -642,7 +642,7 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
 }
 { // G2
   const s = las('k3-g2.svg');
-  kolla('G2 kolmonoxid', /metan och kolmonoxid/.test(s) && !/koloxid/.test(s), 'gaserna ur torrdestillationen: kolmonoxid, inte koloxid');
+  kolla('G2 kolmonoxid', /vätgas, metan och kolmonoxid/.test(s) && !/koloxid/.test(s), 'gaserna ur torrdestillationen: vätgas, metan och kolmonoxid, inte koloxid');
   kolla('G2 luft', element(s, e => e['data-del'] === 'luftinlopp-stangt').length === 1 && element(s, e => e['data-del'] === 'luftinlopp').length === 2, 'torrdestillationsugnen: överkryssat inlopp; masugnen: luftpil in');
 }
 { // H2

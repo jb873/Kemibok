@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -61,7 +61,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Råoljan ger en viss mängd av varje fraktion. Men vi vill ha mer av de korta kolvätena, som bensin, än vad oljan ger. Och vi vill ha mindre av de tunga fraktionerna.' },
         { typ: 'rubrik', text: 'Krackning slår sönder kedjorna' },
         { typ: 'text', text: 'Lösningen kallas *krackning*.' },
-        { typ: 'text', text: 'Långa kolvätekedjor värms upp kraftigt, oftast med hjälp av en *katalysator*. Då slås kedjorna sönder. Ur en lång molekyl blir det kortare molekyler, till exempel bensin. Vad en katalysator är läser du om i texten om förbränningen.' },
+        { typ: 'text', text: 'Långa kolvätekedjor värms upp kraftigt, oftast med hjälp av en katalysator. Då slås kedjorna sönder. Ur en lång molekyl blir det kortare molekyler, till exempel bensin. Vad en katalysator är läser du om i texten om förbränningen.' },
         { typ: 'text', text: 'När kedjorna slås sönder bildas också eten, med en dubbelbindning.' },
         // [BILD F3: befintlig k3-f3, Krackning. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k3-f3.svg', bredd: 900, hojd: 300, beskrivning: 'En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning.', bildtext: 'Vid krackning slås en lång kedja sönder till två kortare.' },

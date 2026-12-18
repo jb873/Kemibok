@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -63,7 +63,7 @@ Bok.niva('fordjupning', {
         { typ: 'punkter', punkter: [
           'Olja bildas i oljefönstret, mellan ungefär 60 och 120 °C. Djupare och varmare krackas oljan till gas.',
           'En fraktion är en blandning av ämnen med ungefär samma kokpunkt. Oktantalet mäter hur väl bensin tål att pressas ihop utan att självantända.',
-          'Vid krackning blir långa mättade kolväten kortare, och en del av dem omättade: \\(\\ce{C16H34}\\) kan bli \\(\\ce{C6H14}\\), \\(\\ce{C2H4}\\) och \\(\\ce{C8H16}\\).',
+          'Vid krackning blir långa mättade kolväten kortare, och en del av dem blir omättade.',
           'Ångkrackning är världens största källa till eten, råvaran till polyeten.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

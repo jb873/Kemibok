@@ -109,7 +109,7 @@ const TEXTER = [
   ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v3.md', ['c1', 'c2', 'c3']],
   ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v3.md', ['d1', 'd2', 'd3']],
   ['k3', 'e', 'fossila-branslen-bildas', 'Kap2-D3-A-Fossila-branslen-bildas-alla-nivaer-v2.md', ['e1', 'f1', 'g1', 'e3', 'e4']],
-  ['k3', 'f', 'olja', 'Kap2-D3-B-Olja-alla-nivaer-v2.md', ['f2', 'f3']],
+  ['k3', 'f', 'olja', 'Kap2-D3-B-Olja-alla-nivaer-v3.md', ['f2', 'f3']],
   ['k3', 'g', 'kol-och-naturgas', 'Kap2-D3-C-Kol-och-naturgas-alla-nivaer-v2.md', ['g3', 'g2', 'h1']],
   ['k3', 'h', 'forbranningen', 'Kap2-D3-D-Forbranningen-alla-nivaer-v2.md', ['h2', 'h3', 'j1', 'j2']],
   ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v1.md', ['k1', 'k2', 'k3']],

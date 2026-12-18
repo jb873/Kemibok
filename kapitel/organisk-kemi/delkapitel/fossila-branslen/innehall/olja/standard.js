@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/fossila-branslen/Kap2-D3-B-Olja-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -50,7 +50,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Krackning gör bensin av längre kedjor' },
         { typ: 'text', text: 'Fraktioneringen ger en viss mängd av varje fraktion, bestämd av vad råoljan råkar innehålla. Efterfrågan ser inte likadan ut. Det behövs mer av de korta kolvätena än vad råoljan naturligt ger, och mindre av de tyngsta fraktionerna.' },
-        { typ: 'text', text: 'Lösningen kallas *krackning*. Längre kolvätekedjor hettas upp, ofta med hjälp av en *katalysator*, så att de slås sönder till kortare kedjor. Vad en katalysator är kan du läsa om i texten om förbränningen. Ur långa molekyler får man på så sätt kedjor med fem till tio kolatomer, alltså bensin.' },
+        { typ: 'text', text: 'Lösningen kallas *krackning*. Längre kolvätekedjor hettas upp, ofta med hjälp av en katalysator, så att de slås sönder till kortare kedjor. Vad en katalysator är kan du läsa om i texten om förbränningen. Ur långa molekyler får man på så sätt kedjor med fem till tio kolatomer, alltså bensin.' },
         { typ: 'text', text: 'När en lång kedja slås sönder räcker väteatomerna inte till för att alla bitar ska bli mättade. Därför bildas också omättade kolväten, till exempel eten.' },
         // [BILD F3: befintlig k3-f3, Krackning. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k3-f3.svg', bredd: 900, hojd: 300, beskrivning: 'En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning.', bildtext: 'Ur en lång molekyl blir kortare kedjor — och i brottytan bildas ofta en dubbelbindning.' },
