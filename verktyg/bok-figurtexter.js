@@ -776,7 +776,8 @@ module.exports = {
   },
   // Organisk kemi D2 Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18): figurerna k2-b1 … k2-d3 med bildtexterna och
   // beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer: molekylformel →
-  // summaformel (B2, B3, B4, C1, C2), B7 fast från sjutton kolatomer. Ingen ”Titta efter” (som i Kolatomen).
+  // summaformel (B2, B3, B4, C1, C2), B7 fast från sjutton kolatomer. Ingen ”Titta efter” (som i Kolatomen). B4 Standard
+  // har samma bildtext som Enkel (källfil A v3, Joachims granskning 2026-12-18): den gamla upprepade stycket ovanför.
   'k2-b1': {
     "standard": "Kolatomerna i ändarna binder till en granne och bär tre väteatomer. De i mitten binder åt två håll och bär två.",
     "enkel": "Kolatomerna bildar stommen. Väteatomerna fyller ut de bindningar som blir över.",
@@ -793,7 +794,7 @@ module.exports = {
     "alt": "En tabell med fyra rader för metan, etan, propan och butan. Kolumnerna visar namn, summaformel, strukturformel med streck, och molekylmodell med kulor."
   },
   'k2-b4': {
-    "standard": "Metoden fungerar för alla alkaner. Det enda som ändras är hur många kolatomer du börjar med.",
+    "standard": "Fyra steg från namnet till den färdiga strukturformeln.",
     "enkel": "Fyra steg från namnet till den färdiga strukturformeln.",
     "alt": "Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀."
   },

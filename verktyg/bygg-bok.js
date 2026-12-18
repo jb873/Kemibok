@@ -100,8 +100,8 @@ const TEXTER = [
   ['k1', 'a', 'kolforeningar', 'Kap2-D1-A-Kolforeningar-alla-nivaer-v3.md', ['a1', 'a2', 'a3', 'a4']],
   ['k1', 'a', 'kolets-former', 'Kap2-D1-B-Kolets-former-alla-nivaer-v4.md', ['a5', 'a6', 'a7']],
   ['k1', 'a', 'fotosyntes-cellandning', 'Kap2-D1-C-Fotosyntes-och-cellandning-alla-nivaer-v3.md', ['a8', 'a9']],
-  ['k2', 'b', 'kolvaten-och-alkaner', 'Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v2.md', ['b1', 'b2', 'b3', 'b4']],
-  ['k2', 'b', 'de-forsta-kolvatena', 'Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v2.md', ['b5', 'b6', 'b7']],
+  ['k2', 'b', 'kolvaten-och-alkaner', 'Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v3.md', ['b1', 'b2', 'b3', 'b4']],
+  ['k2', 'b', 'de-forsta-kolvatena', 'Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v3.md', ['b5', 'b6', 'b7']],
   ['k2', 'c', 'isomerer-och-omattade', 'Kap2-D2-C-Isomerer-och-omattade-kolvaten-alla-nivaer-v2.md', ['c1', 'c2', 'c3']],
   ['k2', 'd', 'polymerer', 'Kap2-D2-D-Polymerer-alla-nivaer-v2.md', ['d1', 'd2', 'd3']],
 ];

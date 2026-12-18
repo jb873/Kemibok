@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/kolvaten/Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/kolvaten/Kap2-D2-A-Kolvaten-och-alkaner-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -71,8 +71,8 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Så ritar du en strukturformel' },
         { typ: 'text', text: 'Med butan som exempel går det i fyra steg. Du ritar kolatomerna utifrån namnet, sätter ut bindningarna mellan dem, fyller på med väteatomer där bindningar saknas och räknar ihop till en summaformel.' },
         { typ: 'text', text: 'Samma metod fungerar för alla alkaner, hur långa de än är. Det enda som ändras är hur många kolatomer du börjar med.' },
-        // [BILD B4: befintlig k2-b4, Så ritar du en strukturformel. Alt: ”sist molekylformeln C₄H₁₀” → ”sist summaformeln C₄H₁₀”. Bildtexterna oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-b4.svg', bredd: 894, hojd: 262, beskrivning: 'Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀.', bildtext: 'Metoden fungerar för alla alkaner. Det enda som ändras är hur många kolatomer du börjar med.' },
+        // [BILD B4: befintlig k2-b4, Så ritar du en strukturformel. Alt: ”sist molekylformeln C₄H₁₀” → ”sist summaformeln C₄H₁₀”. Bildtext Standard: ”Metoden fungerar för alla alkaner …” → ”Fyra steg från namnet till den färdiga strukturformeln.” (samma som Enkel). Bildtext Enkel oförändrad]
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-b4.svg', bredd: 894, hojd: 262, beskrivning: 'Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀.', bildtext: 'Fyra steg från namnet till den färdiga strukturformeln.' },
         { typ: 'rubrik', text: 'Strukturformeln går att kontrollräkna' },
         { typ: 'text', text: 'När du ritar eller granskar en strukturformel gäller en enkel regel: varje kolatom ska ha sammanlagt fyra bindningar och varje väteatom en. Titta på en kolatom i taget och räkna strecken runt den. Blir det inte fyra har något blivit fel.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

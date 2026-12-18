@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/kolvaten/Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -87,7 +87,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En liten molekyl som metan hålls fast dåligt och slipper lätt loss. Det räcker med mycket lite energi, alltså låg temperatur. En lång molekyl hålls fast av många grannar längs hela sin längd. Den behöver mycket mer energi för att komma loss. Därför har långa kolväten hög kokpunkt och korta har låg.' },
         { typ: 'rubrik', text: 'Kolväten och vatten blandas inte' },
         { typ: 'text', text: 'Lampolja består av kolväten. Häller man lite lampolja i ett glas vatten lägger den sig överst och blandas inte. Samma sak händer med bensin och andra kolväten.' },
-        { typ: 'text', text: 'Det beror på att vattenmolekyler har laddade sidor, men kolvätemolekyler har inga. Vattenmolekylerna dras hellre till varandra än till kolvätena. Det är regeln lika löser lika, som du mötte i texten om lösningar.' },
+        { typ: 'text', text: 'Det beror på att vattenmolekyler har laddade sidor, men kolvätemolekyler har inga. Vattenmolekylerna dras starkare till varandra än till kolvätena. Det är regeln lika löser lika, som du mötte i texten om lösningar.' },
         { typ: 'text', text: 'Kolväten kan i stället lösa upp fett. Därför går det att få bort fett och färg med bensin eller lacknafta.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: de första kolvätena är gaser som används som bränslen, och ju längre kedjan är, desto högre är kokpunkten.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

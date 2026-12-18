@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/kolvaten/Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/kolvaten/Kap2-D2-B-De-forsta-kolvatena-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -71,7 +71,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Som du såg i delkapitlet om ämnens egenskaper betyder kokning att molekylerna får så mycket energi att de lämnar vätskan och blir gas.' },
         { typ: 'text', text: 'Större molekyler dras till varandra starkare än mindre. Ju längre en kolvätemolekyl är, desto bättre fastnar den vid sina grannar, och desto mer energi krävs för att slita loss den. Därför har längre kolväten högre kokpunkt. De små molekylerna lossnar lätt och blir gaser, medan de större hålls kvar och blir vätskor eller fasta ämnen.' },
         { typ: 'rubrik', text: 'Kolväten löser sig inte i vatten' },
-        { typ: 'text', text: 'Kolvätemolekyler har inga laddade sidor. De är opolära. Vattenmolekyler är polära och dras hellre till varandra än till kolvätena. Därför löser sig kolväten inte i vatten. Det är samma regel som du mötte i texten om lösningar i delkapitlet om rena ämnen och blandningar: lika löser lika.' },
+        { typ: 'text', text: 'Kolvätemolekyler har inga laddade sidor. De är opolära. Vattenmolekyler är polära och dras starkare till varandra än till kolvätena. Därför löser sig kolväten inte i vatten. Det är samma regel som du mötte i texten om lösningar i delkapitlet om rena ämnen och blandningar: lika löser lika.' },
         { typ: 'text', text: 'Kolväten är i stället bra lösningsmedel för andra opolära ämnen, som fett. Därför kan bensin och lacknafta lösa upp fett och färg. Flytande kolväten har dessutom lägre densitet än vatten. Olja som läcker ut i havet blandas därför inte med vattnet utan lägger sig som ett lager på ytan.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
