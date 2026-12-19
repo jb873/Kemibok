@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/fossila-branslen/Kap2-D3-E-Biobranslen-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/fossila-branslen/Kap2-D3-E-Biobranslen-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [

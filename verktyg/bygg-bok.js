@@ -112,7 +112,7 @@ const TEXTER = [
   ['k3', 'f', 'olja', 'Kap2-D3-B-Olja-alla-nivaer-v3.md', ['f2', 'f3']],
   ['k3', 'g', 'kol-och-naturgas', 'Kap2-D3-C-Kol-och-naturgas-alla-nivaer-v2.md', ['g3', 'g2', 'h1']],
   ['k3', 'h', 'forbranningen', 'Kap2-D3-D-Forbranningen-alla-nivaer-v2.md', ['h2', 'h3', 'j1', 'j2']],
-  ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v1.md', ['k1', 'k2', 'k3']],
+  ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v2.md', ['k1', 'k2', 'k3']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer

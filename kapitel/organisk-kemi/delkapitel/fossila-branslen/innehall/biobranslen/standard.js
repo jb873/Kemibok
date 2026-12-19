@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/fossila-branslen/Kap2-D3-E-Biobranslen-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/fossila-branslen/Kap2-D3-E-Biobranslen-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -52,10 +52,10 @@ Bok.niva('standard', {
         { typ: 'text', text: '*Biogas* kan framställas av matavfall, gödsel och avloppsslam. Materialet samlas i en sluten behållare som kallas *rötkammare*.' },
         { typ: 'text', text: 'I rötkammaren bryter mikroorganismer ner materialet utan tillgång till syre. Processen kallas *rötning*.' },
         { typ: 'text', text: 'Gasen som bildas är en blandning av framför allt metan och koldioxid. När koldioxiden och andra ämnen har tagits bort återstår nästan bara metan. Gasen kan då användas som fordonsgas.' },
-        { typ: 'text', text: 'Metanet i biogas är samma kemiska ämne som metanet i naturgas, som du såg i delkapitlet om kolväten. Skillnaden är att biogasen är förnybar medan naturgasen är fossil.' },
-        { typ: 'text', text: 'Materialet som blir kvar i rötkammaren kallas *rötrest* och kan användas som gödsel på åkrar.' },
         // [BILD K2: ny, k3-k2, process (numrerade steg). En vågrät rad med fyra steg: 1 ”Matavfall, gödsel, slam” (en hög), 2 ”Rötkammare utan syre” (en sluten tank, mikroorganismer som prickar), 3 ”Rening: koldioxiden tas bort” (rågas metan + koldioxid in, metan ut), 4 ”Fordonsgas” (en tankpistol). Från rötkammaren en gren nedåt till ”Rötrest → gödsel på åkern”. Stegnummer i signaturfärg. Inga dekorativa ikoner utöver det som visar steget. Alt: Matavfall, gödsel och slam bryts ner utan syre i en rötkammare. Gasen renas från koldioxid och blir fordonsgas. Det som blir kvar blir gödsel. Bildtext Standard: Från avfall till fordonsgas, och rötresten går tillbaka till åkern. Bildtext Enkel: Avfall blir gas och gödsel]
         { typ: 'figur', namn: 'bild', bild: 'img/k3-k2.svg', bredd: 440, hojd: 222, beskrivning: 'Matavfall, gödsel och slam bryts ner utan syre i en rötkammare. Gasen renas från koldioxid och blir fordonsgas. Det som blir kvar blir gödsel.', bildtext: 'Från avfall till fordonsgas, och rötresten går tillbaka till åkern.' },
+        { typ: 'text', text: 'Metanet i biogas är samma kemiska ämne som metanet i naturgas, som du såg i delkapitlet om kolväten. Skillnaden är att biogasen är förnybar medan naturgasen är fossil.' },
+        { typ: 'text', text: 'Materialet som blir kvar i rötkammaren kallas *rötrest* och kan användas som gödsel på åkrar.' },
         { typ: 'rubrik', text: 'Biodiesel kan tillverkas av rapsolja' },
         { typ: 'text', text: '*Biodiesel* kan framställas av vegetabiliska oljor, alltså oljor från växter. I Sverige används ofta rapsolja.' },
         { typ: 'text', text: 'En vanlig sorts biodiesel kallas *RME*, som betyder rapsmetylester. Den framställs genom att rapsolja reagerar med metanol.' },
@@ -67,9 +67,9 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Odling av bränslegrödor kräver mark' },
         { typ: 'text', text: 'När åkermark används för att odla grödor till bränsle minskar den mark som finns tillgänglig för att producera livsmedel. Det kan leda till högre matpriser.' },
-        { typ: 'text', text: 'Om skog huggs ner för att ge plats åt bränslegrödor frigörs kol som har varit lagrat i träden och marken. Samtidigt försvinner livsmiljöer för många växter och djur.' },
         // [BILD K3: ny, k3-k3, AI-foto. Ett rapsfält i blom med en traktor i kanten och skog i bakgrunden, sett från sidan i dagsljus. Inga människor i närbild, ingen text i bilden. Alt: Ett gult rapsfält i blom med en traktor och skog bakom. Bildtext Standard: Raps kan bli biodiesel, men samma åker kan också ge mat. Bildtext Enkel: Raps kan bli bränsle eller mat]
         { typ: 'figur', namn: 'bild', bild: 'img/k3-k3.webp', bredd: 1672, hojd: 941, beskrivning: 'Ett gult rapsfält i blom med en traktor och skog bakom.', bildtext: 'Raps kan bli biodiesel, men samma åker kan också ge mat.' },
+        { typ: 'text', text: 'Om skog huggs ner för att ge plats åt bränslegrödor frigörs kol som har varit lagrat i träden och marken. Samtidigt försvinner livsmiljöer för många växter och djur.' },
         { typ: 'rubrik', text: 'Tillverkningen kräver energi och kan orsaka utsläpp' },
         { typ: 'text', text: 'Jordbruksmaskiner, transporter och fabriker behöver energi. Om energin kommer från fossila bränslen bildas koldioxid som ökar klimatpåverkan från biobränslet.' },
         { typ: 'text', text: 'Vid framställning och transport av biogas kan metan läcka ut i atmosfären. Metan är en kraftig växthusgas. Om tillräckligt mycket metan läcker ut kan klimatfördelen med biogasen försvinna.' },
