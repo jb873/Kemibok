@@ -1,0 +1,81 @@
+{
+  "avsnitt": 3,
+  "titel": "Fotosyntes och cellandning",
+  "delkapitel": "kolatomen",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 3 (Fotosyntes och cellandning), delkapitel Kolatomen. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kolatomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fotosyntes",
+      "svar": "Den process där växter och alger bygger druvsocker och syrgas av koldioxid och vatten med hjälp av solljusets energi."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cellandning",
+      "svar": "Den process där glukos reagerar med syrgas så att koldioxid och vatten bildas och energi frigörs. Den sker i alla celler dygnet runt."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk energi",
+      "svar": "Energi som är lagrad i ämnen. Vid fotosyntesen ökar den kemiska energin, och vid cellandningen minskar den."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Glukos",
+      "svar": "Ett socker som kallas druvsocker. Det bildas vid fotosyntesen och bryts ner vid cellandningen."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Klyvöppning",
+      "svar": "En liten öppning i bladet som växten tar upp koldioxid genom."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stärkelse",
+      "svar": "Ett ämne som växten bygger av glukos och använder som energiförråd."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cellulosa",
+      "svar": "Ett ämne som växten bygger av glukos och som bygger upp cellväggarna."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nedbrytare",
+      "svar": "Organismer, framför allt bakterier och svampar, som bryter ner döda organismer. De har cellandning och återför kolet till luften."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolets korta kretslopp",
+      "svar": "Kolets väg mellan luften och det levande, genom fotosyntes och cellandning."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Jäsning",
+      "svar": "En nedbrytning av glukos utan syre. Jäst gör etanol och koldioxid av glukosen, och det mesta av energin stannar kvar i etanolen."
+    }
+  ],
+  "modellkort": []
+}

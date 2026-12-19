@@ -3,7 +3,7 @@
   "kapitel_titel": "Organisk kemi",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 26 + Kolväten 37 + Fossila bränslen och förbränning 39 + Alkoholer 27 + Organiska syror och estrar 22 + Livets molekyler 32 = 183.",
+  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 25 + Kolväten 19 + Fossila bränslen 27 + Alkoholer 16 + Organiska syror och estrar 22 + Livets molekyler 32 = 141.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -12,479 +12,362 @@
     {
       "id": "k1-b1",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
       "term": "organisk kemi",
-      "expertdefinition": "Den del av kemin som handlar om kolföreningar. Namnet kommer från en äldre tid och har ingenting med liv att göra.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "expertdefinition": "Den del av kemin som studerar kolföreningar. Namnet kommer från den gamla tron att det krävdes en livskraft för att tillverka ämnena.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k1-b2",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
       "term": "kolförening",
       "expertdefinition": "Ett ämne som innehåller kol. Nästan alla innehåller också väte, och många dessutom syre eller kväve.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k1-b3",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
-      "term": "elektronparbindning",
-      "expertdefinition": "En bindning där två atomer delar på ett elektronpar och använder det tillsammans. Kallas också kovalent bindning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
-    },
-    {
-      "id": "k1-b4",
-      "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
-      "delkapitel_titel": "Kolatomen",
-      "term": "metan",
-      "expertdefinition": "Den enklaste kolföreningen. En kolatom bunden till fyra väteatomer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
-    },
-    {
-      "id": "k1-b7",
-      "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
-      "delkapitel_titel": "Kolatomen",
-      "term": "molekylformel",
-      "expertdefinition": "En formel som visar vilka atomslag som ingår och hur många av varje. Den visar inte hur atomerna sitter ihop.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "term": "oorganiska kolföreningar",
+      "expertdefinition": "Några enkla kolföreningar som av tradition räknas till den oorganiska kemin: koldioxid, kolmonoxid, kolsyra och karbonater, till exempel kalksten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k1-b9",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
-      "term": "förenklad strukturformel",
-      "expertdefinition": "Ett kortare skrivsätt där varje kolatom skrivs tillsammans med sina väteatomer, i stället för att bindningarna ritas ut.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "term": "kondenserad formel",
+      "expertdefinition": "En formel där varje kolatom skrivs med sina väteatomer direkt efter sig. Den visar i vilken ordning atomerna sitter, utan att alla streck behöver ritas.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k1-b10",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
       "term": "kolkedja",
-      "expertdefinition": "Flera kolatomer bundna efter varandra. Kan vara några få atomer lång eller innehålla tusentals.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "expertdefinition": "Kolatomer som är bundna till varandra efter varandra. En kedja kan ha några få eller tusentals kolatomer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k1-b11",
       "avsnitt": "1",
-      "avsnitt_titel": "Kol bildar fler föreningar än något annat grundämne",
+      "avsnitt_titel": "Kolföreningar",
       "delkapitel_titel": "Kolatomen",
-      "term": "kolring",
-      "expertdefinition": "En kolkedja som slutits, så att sista kolatomen binder till den första.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kol-bildar-fler-foreningar.json"
+      "term": "grenad kolkedja",
+      "expertdefinition": "En kolkedja där en kolatom binder till flera andra kolatomer, så att kedjan förgrenar sig.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b12",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "ring",
+      "expertdefinition": "En kolkedja som har slutits, så att den sista kolatomen binder till den första.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
       "id": "k2-b1",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "allotrop",
-      "expertdefinition": "En av flera former som samma grundämne kan förekomma i, beroende på hur atomerna är ordnade.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "En av flera former som samma grundämne kan förekomma i. Diamant och grafit är två allotroper av kol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b2",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "diamant",
-      "expertdefinition": "Kol där varje kolatom binder till fyra andra i ett tredimensionellt nätverk. Genomskinligt, hårdast av alla ämnen, leder inte ström.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "En form av rent kol där varje kolatom binder till fyra andra i ett nätverk åt alla håll. Det hårdaste ämnet i naturen, och det leder inte ström.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b3",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "grafit",
-      "expertdefinition": "Kol där varje kolatom binder till tre andra i platta skikt. Mörkt, mjukt och leder ström.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "En form av rent kol där varje kolatom binder till tre andra i platta skikt. Skikten glider lätt, och grafit leder ström.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b4",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "amorft kol",
-      "expertdefinition": "Kol utan regelbundet mönster över längre avstånd. Finns i sot och träkol.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "Kol som saknar ett regelbundet mönster över längre avstånd. Sot och träkol innehåller mycket amorft kol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b5",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "aktivt kol",
-      "expertdefinition": "Träkol som behandlats så att det blivit fullt av porer. Den stora ytan gör att ämnen fastnar på den.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "Kol som är fullt av porer och därför har en mycket stor yta. Ämnen fastnar på ytan. Det används i gasmasker och vid förgiftningar.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b6",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
       "term": "fulleren",
-      "expertdefinition": "Kol där atomerna bildar en sluten bur av fem- och sexkantiga ringar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "expertdefinition": "En form av kol där kolatomerna sitter i en sluten bur. Den mest kända har 60 kolatomer och ser ut ungefär som en fotboll.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b7",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
-      "term": "buckminsterfulleren",
-      "expertdefinition": "den mest kända fullerenen, en bur av sextio kolatomer som påminner om en fotboll.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "term": "nanorör",
+      "expertdefinition": "Långa rör av kolatomer. De är mycket starka i förhållande till sin massa, och många leder ström.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b8",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
-      "term": "nanorör",
-      "expertdefinition": "Kolatomer ordnade som ett långt rör av sexkantiga ringar. Mycket starkt för sin vikt och leder ström.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "term": "grafen",
+      "expertdefinition": "Ett enda skikt grafit: ett nät av sexkantiga ringar som bara är en atom tjockt. Det är starkt, böjligt och leder ström och värme mycket bra.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k2-b9",
       "avsnitt": "2",
-      "avsnitt_titel": "Samma kolatomer kan bygga helt olika ämnen",
+      "avsnitt_titel": "Kolets former",
       "delkapitel_titel": "Kolatomen",
-      "term": "grafen",
-      "expertdefinition": "Ett enda skikt grafit, ett atomlager tjockt. Starkare än stål, genomskinligt, böjligt och ledande.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-samma-kolatomer-olika-amnen.json"
+      "term": "nanoteknik",
+      "expertdefinition": "Att tillverka och använda material som är byggda i atomernas och molekylernas storlek. En nanometer är en miljondels millimeter.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-kolets-former.json"
     },
     {
       "id": "k3-b1",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
       "term": "fotosyntes",
-      "expertdefinition": "Den process där en växt med hjälp av ljusenergi bygger druvsocker av koldioxid och vatten. Syrgas bildas samtidigt.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "expertdefinition": "Den process där växter och alger bygger druvsocker och syrgas av koldioxid och vatten med hjälp av solljusets energi.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b2",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
       "term": "cellandning",
-      "expertdefinition": "Den process där glukos reagerar med syrgas så att koldioxid och vatten bildas och energi frigörs.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "expertdefinition": "Den process där glukos reagerar med syrgas så att koldioxid och vatten bildas och energi frigörs. Den sker i alla celler dygnet runt.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b3",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "druvsocker (glukos)",
-      "expertdefinition": "det socker som bildas vid fotosyntesen och som cellandningen bryter ner. Innehåller sex kolatomer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "kemisk energi",
+      "expertdefinition": "Energi som är lagrad i ämnen. Vid fotosyntesen ökar den kemiska energin, och vid cellandningen minskar den.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b4",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "klyvöppning",
-      "expertdefinition": "En liten öppning på bladets undersida där växten tar in koldioxid. Kan öppnas och stängas.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "glukos",
+      "expertdefinition": "Ett socker som kallas druvsocker. Det bildas vid fotosyntesen och bryts ner vid cellandningen.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b5",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "nedbrytare",
-      "expertdefinition": "Bakterier och svampar som bryter ner döda växter och djur. De har cellandning och avger därför koldioxid.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "klyvöppning",
+      "expertdefinition": "En liten öppning i bladet som växten tar upp koldioxid genom.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b6",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "näringskedja",
-      "expertdefinition": "Vägen som ämnen och energi tar när en organism äter en annan.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "stärkelse",
+      "expertdefinition": "Ett ämne som växten bygger av glukos och använder som energiförråd.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b7",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "kemisk energi",
-      "expertdefinition": "Energi som finns lagrad i ett ämnes bindningar och kan frigöras när ämnet reagerar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "cellulosa",
+      "expertdefinition": "Ett ämne som växten bygger av glukos och som bygger upp cellväggarna.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b8",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "kolets kretslopp",
-      "expertdefinition": "Kolets rörelse mellan atmosfären och levande organismer, driven av fotosyntes, cellandning och nedbrytning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "nedbrytare",
+      "expertdefinition": "Organismer, framför allt bakterier och svampar, som bryter ner döda organismer. De har cellandning och återför kolet till luften.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "k3-b9",
       "avsnitt": "3",
-      "avsnitt_titel": "Kol rör sig mellan luften och det levande",
+      "avsnitt_titel": "Fotosyntes och cellandning",
       "delkapitel_titel": "Kolatomen",
-      "term": "det snabba kretsloppet",
-      "expertdefinition": "Den del av kolets kretslopp där kolet rör sig mellan luften och det levande på timmar till årtionden.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-mellan-luften-och-det-levande.json"
+      "term": "kolets korta kretslopp",
+      "expertdefinition": "Kolets väg mellan luften och det levande, genom fotosyntes och cellandning.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-fotosyntes-cellandning.json"
     },
     {
       "id": "kv1-b1",
       "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
+      "avsnitt_titel": "Kolväten och alkaner",
       "delkapitel_titel": "Kolväten",
       "term": "kolväte",
-      "expertdefinition": "En kolförening som bara innehåller kolatomer och väteatomer, inga andra atomslag.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
+      "expertdefinition": "En kolförening som bara innehåller kolatomer och väteatomer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-och-alkaner.json"
     },
     {
       "id": "kv1-b2",
       "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
+      "avsnitt_titel": "Kolväten och alkaner",
       "delkapitel_titel": "Kolväten",
       "term": "alkan",
-      "expertdefinition": "Ett kolväte där alla bindningar mellan kolatomerna är enkelbindningar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
+      "expertdefinition": "Ett kolväte där alla bindningar mellan kolatomerna är enkelbindningar. Namnen slutar på -an: metan, etan, propan, butan.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-och-alkaner.json"
     },
     {
-      "id": "kv1-b3",
+      "id": "kv1-b4",
       "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
+      "avsnitt_titel": "Kolväten och alkaner",
       "delkapitel_titel": "Kolväten",
       "term": "alkanserien",
-      "expertdefinition": "Serien av alkaner, där varje nytt ämne har en kolatom mer än det föregående: metan, etan, propan, butan och så vidare.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
-    },
-    {
-      "id": "kv1-b5",
-      "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
-      "delkapitel_titel": "Kolväten",
-      "term": "etan",
-      "expertdefinition": "Alkanen med två kolatomer. Formeln är C₂H₆.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
-    },
-    {
-      "id": "kv1-b6",
-      "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
-      "delkapitel_titel": "Kolväten",
-      "term": "propan",
-      "expertdefinition": "Alkanen med tre kolatomer. Formeln är C₃H₈. Ingår i gasol.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
-    },
-    {
-      "id": "kv1-b7",
-      "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
-      "delkapitel_titel": "Kolväten",
-      "term": "butan",
-      "expertdefinition": "Alkanen med fyra kolatomer. Formeln är C₄H₁₀. Ingår i gasol och i tändare.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
-    },
-    {
-      "id": "kv1-b8",
-      "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
-      "delkapitel_titel": "Kolväten",
-      "term": "molekylmodell",
-      "expertdefinition": "En bild av en molekyl där atomerna visas som kulor, så att molekylens form framgår.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
-    },
-    {
-      "id": "kv1-b9",
-      "avsnitt": "4",
-      "avsnitt_titel": "Kolväten består av kol och väte",
-      "delkapitel_titel": "Kolväten",
-      "term": "allmän formel för alkaner",
-      "expertdefinition": "En regel som ger antalet väteatomer i en alkan om man vet antalet kolatomer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-bestar-av-kol-och-vate.json"
+      "expertdefinition": "Alkanerna ordnade efter antalet kolatomer. För varje steg tillkommer en kolatom och två väteatomer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-och-alkaner.json"
     },
     {
       "id": "kv2-b1",
       "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
+      "avsnitt_titel": "De första kolvätena",
       "delkapitel_titel": "Kolväten",
-      "term": "sumpgas",
-      "expertdefinition": "Metan som bildas när organiskt material bryts ner i syrefria miljöer, till exempel i bottenslam och kärr.",
+      "term": "metan",
+      "expertdefinition": "Den enklaste alkanen, med en kolatom och fyra väteatomer. En gas som bildas när organiskt material bryts ner utan syre. Den kallas också sumpgas, och i gruvor gruvgas.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
     },
     {
       "id": "kv2-b2",
       "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
+      "avsnitt_titel": "De första kolvätena",
       "delkapitel_titel": "Kolväten",
-      "term": "gruvgas",
-      "expertdefinition": "Metan som varit instängd i berggrunden och frigörs vid kolbrytning. Blandad med luft kan den explodera.",
+      "term": "naturgas",
+      "expertdefinition": "En gas som kommer ur berggrunden och mest består av metan. Den har bildats under mycket lång tid av organiskt material djupt nere i marken.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
     },
     {
       "id": "kv2-b3",
       "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
+      "avsnitt_titel": "De första kolvätena",
       "delkapitel_titel": "Kolväten",
-      "term": "naturgas",
-      "expertdefinition": "Ett bränsle som till största delen består av metan och som utvunnits ur berggrunden.",
+      "term": "biogas",
+      "expertdefinition": "En gas som mest består av metan och som bildas när matavfall, gödsel eller avloppsslam bryts ner utan syre i en rötkammare.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
     },
     {
       "id": "kv2-b4",
       "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
+      "avsnitt_titel": "De första kolvätena",
       "delkapitel_titel": "Kolväten",
-      "term": "biogas",
-      "expertdefinition": "Ett bränsle som till största delen består av metan och som framställs ur organiskt avfall i en syrefri behållare.",
+      "term": "växthusgas",
+      "expertdefinition": "En gas i atmosfären som håller kvar värme som jorden strålar ut. Metan är en kraftig växthusgas.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
     },
     {
       "id": "kv2-b5",
       "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
-      "delkapitel_titel": "Kolväten",
-      "term": "rötkammare",
-      "expertdefinition": "En sluten behållare utan syre där matavfall, gödsel eller avloppsslam bryts ner så att biogas bildas.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
-    },
-    {
-      "id": "kv2-b6",
-      "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
+      "avsnitt_titel": "De första kolvätena",
       "delkapitel_titel": "Kolväten",
       "term": "gasol",
-      "expertdefinition": "Ett bränsle som består av propan, butan eller en blandning av dem, lagrat som vätska under tryck.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
-    },
-    {
-      "id": "kv2-b7",
-      "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
-      "delkapitel_titel": "Kolväten",
-      "term": "paraffin",
-      "expertdefinition": "Ett fast material som består av kolväten med långa kolkedjor. Stearinljus görs av det.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
-    },
-    {
-      "id": "kv2-b8",
-      "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
-      "delkapitel_titel": "Kolväten",
-      "term": "fullständig förbränning",
-      "expertdefinition": "En förbränning där det finns tillräckligt med syre, så att det bara bildas koldioxid och vatten.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
-    },
-    {
-      "id": "kv2-b9",
-      "avsnitt": "5",
-      "avsnitt_titel": "De första kolvätena och vad de används till",
-      "delkapitel_titel": "Kolväten",
-      "term": "kokpunkt",
-      "expertdefinition": "Den temperatur då ett ämne övergår från vätska till gas.",
+      "expertdefinition": "Ett bränsle som består av propan, butan eller en blandning av dem. Det blir vätska under måttligt tryck och säljs i flaskor.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-de-forsta-kolvatena.json"
     },
     {
       "id": "kv3-b1",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
       "term": "isomerer",
-      "expertdefinition": "Ämnen som har samma molekylformel men olika strukturformel.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "expertdefinition": "Ämnen som har samma summaformel men olika strukturformel. De är olika ämnen med olika egenskaper.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b2",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "n-butan",
-      "expertdefinition": "Butan med rak kolkedja, där alla fyra kolatomer sitter efter varandra. Kokar vid ungefär 0 °C.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "alken",
+      "expertdefinition": "Ett kolväte med en dubbelbindning mellan två kolatomer. Namnen slutar på -en: eten, propen, buten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b3",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "isobutan",
-      "expertdefinition": "Butan med grenad kolkedja, där den fjärde kolatomen sitter som en gren på mittenkolatomen. Kokar vid ungefär −12 °C.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "alkyn",
+      "expertdefinition": "Ett kolväte med en trippelbindning mellan två kolatomer. Namnen slutar på -yn: etyn, propyn, butyn.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b4",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "alken",
-      "expertdefinition": "Ett kolväte med minst en dubbelbindning mellan kolatomerna. Namnet slutar på -en.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "mättat kolväte",
+      "expertdefinition": "Ett kolväte där kolatomerna bara har enkelbindningar och binder så många väteatomer som möjligt. Alkanerna är mättade.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b5",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "alkyn",
-      "expertdefinition": "Ett kolväte med minst en trippelbindning mellan kolatomerna. Namnet slutar på -yn.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "omättat kolväte",
+      "expertdefinition": "Ett kolväte med en dubbel- eller trippelbindning, där fler väteatomer skulle kunna bindas. Alkener och alkyner är omättade.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b6",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "alkenserien",
-      "expertdefinition": "Serien av alkener: eten, propen, buten och så vidare.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "reaktiv",
+      "expertdefinition": "Ett ämne som lätt reagerar med andra ämnen. Omättade kolväten är mer reaktiva än mättade.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv3-b7",
       "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
+      "avsnitt_titel": "Isomerer och omättade kolväten",
       "delkapitel_titel": "Kolväten",
-      "term": "alkynserien",
-      "expertdefinition": "Serien av alkyner: etyn, propyn, butyn och så vidare.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
-    },
-    {
-      "id": "kv3-b8",
-      "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
-      "delkapitel_titel": "Kolväten",
-      "term": "mättat kolväte",
-      "expertdefinition": "Ett kolväte som innehåller så många väteatomer som får plats. Alla bindningar mellan kolatomerna är enkla.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
-    },
-    {
-      "id": "kv3-b9",
-      "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
-      "delkapitel_titel": "Kolväten",
-      "term": "omättat kolväte",
-      "expertdefinition": "Ett kolväte med dubbel- eller trippelbindning, och därför färre väteatomer än ett mättat med lika många kolatomer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
-    },
-    {
-      "id": "kv3-b10",
-      "avsnitt": "6",
-      "avsnitt_titel": "Kolväten kan se olika ut fast de har samma formel",
-      "delkapitel_titel": "Kolväten",
-      "term": "acetylen",
-      "expertdefinition": "Ett äldre namn på etyn. Brinner med mycket het låga och används vid gassvetsning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-samma-formel-olika-struktur.json"
+      "term": "additionsreaktion",
+      "expertdefinition": "En reaktion där två molekyler blir en, genom att en dubbel- eller trippelbindning öppnas.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-isomerer-och-omattade.json"
     },
     {
       "id": "kv4-b1",
@@ -492,7 +375,7 @@
       "avsnitt_titel": "Polymerer",
       "delkapitel_titel": "Kolväten",
       "term": "monomer",
-      "expertdefinition": "En liten molekyl som kan kopplas samman med många likadana till en polymer.",
+      "expertdefinition": "En liten molekyl som kan byggas ihop med många andra till en stor molekyl.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
     },
     {
@@ -501,7 +384,7 @@
       "avsnitt_titel": "Polymerer",
       "delkapitel_titel": "Kolväten",
       "term": "polymer",
-      "expertdefinition": "En mycket stor molekyl som består av ett stort antal upprepade enheter.",
+      "expertdefinition": "En stor molekyl som bildas när många monomerer kopplas samman. Poly betyder många.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
     },
     {
@@ -510,7 +393,7 @@
       "avsnitt_titel": "Polymerer",
       "delkapitel_titel": "Kolväten",
       "term": "polymerisation",
-      "expertdefinition": "Processen där många monomerer kopplas samman till en polymer.",
+      "expertdefinition": "Processen där monomerer kopplas samman till en polymer.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
     },
     {
@@ -519,413 +402,251 @@
       "avsnitt_titel": "Polymerer",
       "delkapitel_titel": "Kolväten",
       "term": "polyeten",
-      "expertdefinition": "Plasten som bildas när många etenmolekyler kopplas samman. Används i plastpåsar, flaskor och plastfilm.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b5",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "polypropen",
-      "expertdefinition": "Plast som tillverkas av propen. Används i matförpackningar, plastlådor, rep och textilfibrer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b6",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "polystyren",
-      "expertdefinition": "Plast som tillverkas av styren. Används i engångsprodukter, isolering och skyddsförpackningar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b7",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "pvc",
-      "expertdefinition": "Polyvinylklorid, en plast som tillverkas av vinylklorid. Innehåller också kloratomer, till skillnad från de övriga vanliga plasterna.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b8",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "termoplast",
-      "expertdefinition": "En plast där kedjorna inte är fastbundna vid varandra. Den mjuknar vid uppvärmning och går att forma om.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b9",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "härdplast",
-      "expertdefinition": "En plast där kedjorna är sammanbundna till ett nätverk. Den mjuknar inte vid uppvärmning utan bryts ner.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
-    },
-    {
-      "id": "kv4-b10",
-      "avsnitt": "7",
-      "avsnitt_titel": "Polymerer",
-      "delkapitel_titel": "Kolväten",
-      "term": "cellulosa",
-      "expertdefinition": "En naturlig polymer som bygger upp växternas cellväggar. Byggstenen är glukos.",
+      "expertdefinition": "En plast som bildas när många etenmolekyler kopplas samman. Dubbelbindningarna öppnas, och kolatomerna binder till varandra i en lång kedja.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-polymerer.json"
     },
     {
       "id": "kf1-b1",
       "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
       "term": "fossilt bränsle",
-      "expertdefinition": "Kol, olja eller naturgas — bränslen som bildats av organismer som begravdes och omvandlades under miljontals år.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
+      "expertdefinition": "Kol, olja och naturgas. De har bildats av rester av växter och djur som levde för miljontals år sedan.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
     },
     {
       "id": "kf1-b2",
       "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "sediment",
-      "expertdefinition": "Lager av lera, sand och annat material som avsätts på en botten och begraver det som ligger under.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "oljefälla",
+      "expertdefinition": "Ett ställe i berggrunden där olja och gas samlas under ett tätt lager. Gasen ligger överst, oljan i mitten och vattnet underst.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
     },
     {
       "id": "kf1-b3",
       "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "plankton",
-      "expertdefinition": "Små växter och djur som lever fritt i vattnet. Deras rester blev till olja och naturgas.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "torv",
+      "expertdefinition": "Delvis nedbrutna växtrester som har samlats på hög i en myr. Det första steget på vägen mot kol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
+    },
+    {
+      "id": "kf1-b4",
+      "avsnitt": "8",
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "brunkol",
+      "expertdefinition": "Kol som har bildats av torv under lång tid. Det innehåller mindre kol än stenkol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
     },
     {
       "id": "kf1-b5",
       "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "det långsamma kretsloppet",
-      "expertdefinition": "Kolets rörelse genom berggrunden, via begravning, vittring och vulkanism. Ett varv tar hundratusentals till miljontals år.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "stenkol",
+      "expertdefinition": "Kol som har bildats av brunkol under mycket längre tid. Det innehåller mer kol än brunkol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
     },
     {
       "id": "kf1-b6",
       "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "fossilt kol",
-      "expertdefinition": "Kol som legat lagrat utanför det snabba kretsloppet under geologisk tid.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
-    },
-    {
-      "id": "kf1-b7",
-      "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "geologisk tid",
-      "expertdefinition": "Tidsskalor på miljontals år, som de processer i jordskorpan pågår på.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
-    },
-    {
-      "id": "kf1-b8",
-      "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "ändlig resurs",
-      "expertdefinition": "En resurs som bildas så långsamt att den i praktiken inte ersätts i den takt den används. Kallas också icke förnybar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
-    },
-    {
-      "id": "kf1-b9",
-      "avsnitt": "8",
-      "avsnitt_titel": "Kolet som blev kvar",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "kolhalt",
-      "expertdefinition": "Hur stor andel av ett bränsles vikt som är kol. Ju högre kolhalt, desto mer koldioxid per energienhet.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolet-som-blev-kvar.json"
+      "avsnitt_titel": "Fossila bränslen bildas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "ändlig",
+      "expertdefinition": "En resurs som inte hinner bildas på nytt inom en människas livstid. Fossila bränslen är ändliga, eller icke förnybara.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-fossila-branslen-bildas.json"
     },
     {
       "id": "kf2-b1",
       "avsnitt": "9",
       "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
+      "delkapitel_titel": "Fossila bränslen",
       "term": "råolja",
-      "expertdefinition": "Den olja som pumpas upp ur berggrunden, en blandning av hundratals olika kolväten. Kallas också petroleum.",
+      "expertdefinition": "Den olja som pumpas upp ur berggrunden, också kallad petroleum. En blandning av mycket olika kolväten.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
     },
     {
       "id": "kf2-b2",
       "avsnitt": "9",
       "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "oljefälla",
-      "expertdefinition": "En plats i berggrunden där olja och gas stoppats av ett tätt berglager och samlats. Gasen ligger överst, oljan i mitten, vattnet underst.",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "raffinering",
+      "expertdefinition": "När råoljan delas upp och görs användbar. Det sker på ett raffinaderi.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
     },
     {
       "id": "kf2-b3",
       "avsnitt": "9",
       "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "raffinering",
-      "expertdefinition": "Att dela upp råolja i användbara delar.",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "fraktionerad destillation",
+      "expertdefinition": "En metod som delar upp råoljan efter kokpunkt i ett fraktioneringstorn. Korta kolväten stiger högst, långa stannar längre ner.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
     },
     {
       "id": "kf2-b4",
       "avsnitt": "9",
       "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "fraktionerad destillation",
-      "expertdefinition": "Metoden att dela upp råolja genom att utnyttja att kolväten med olika långa kedjor har olika kokpunkt.",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "fraktion",
+      "expertdefinition": "En del av råoljan som samlas upp vid destillationen. Den består av kolväten med ungefär samma kokpunkt.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
     },
     {
       "id": "kf2-b5",
       "avsnitt": "9",
       "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "fraktioneringstorn",
-      "expertdefinition": "Tornet där uppdelningen sker. Råoljan värms till ungefär 400 grader nedtill, och tornet blir svalare uppåt.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
-    },
-    {
-      "id": "kf2-b6",
-      "avsnitt": "9",
-      "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "fraktion",
-      "expertdefinition": "En del av råoljan som samlats upp på en viss nivå i tornet, alltså kolväten med ungefär samma kokpunkt.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
-    },
-    {
-      "id": "kf2-b7",
-      "avsnitt": "9",
-      "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
+      "delkapitel_titel": "Fossila bränslen",
       "term": "krackning",
-      "expertdefinition": "Att slå sönder långa kolvätekedjor till kortare, för att få mer bensin än råoljan naturligt ger.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
-    },
-    {
-      "id": "kf2-b8",
-      "avsnitt": "9",
-      "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "bensin",
-      "expertdefinition": "Den fraktion som består av kolväten med fem till tio kolatomer.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
-    },
-    {
-      "id": "kf2-b9",
-      "avsnitt": "9",
-      "avsnitt_titel": "Olja",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "fotogen",
-      "expertdefinition": "Fraktionen mellan bensin och diesel. Används bland annat som flygbränsle.",
+      "expertdefinition": "När långa kolväten bryts sönder till kortare, ofta med hjälp av en katalysator. Det ger mer bensin och råvaror till plast.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-olja.json"
     },
     {
       "id": "kf3-b1",
       "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "stenkol",
-      "expertdefinition": "Kol som bildades av landväxter för 300 till 350 miljoner år sedan. Kolhalt 75 till 90 procent.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
+      "avsnitt_titel": "Kol och naturgas",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "torrdestillation",
+      "expertdefinition": "När ett ämne hettas upp utan tillgång till luft, så att det inte kan brinna. De ämnen som förångas drivs ut.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-och-naturgas.json"
     },
     {
       "id": "kf3-b2",
       "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "brunkol",
-      "expertdefinition": "Kol som bildades för 2 till 65 miljoner år sedan. Kolhalt 60 till 70 procent, och det innehåller mycket vatten.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b3",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "karbon",
-      "expertdefinition": "Den period för 300 till 350 miljoner år sedan då stenkolet bildades. Namnet kommer av det latinska ordet för kol.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b4",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "torv",
-      "expertdefinition": "Delvis nedbrutna växtdelar som samlats i syrefattiga våtmarker. Det första steget mot kol.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b5",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "torvmark",
-      "expertdefinition": "Våtmark där torv bildas. Ungefär 15 procent av Sveriges yta.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b6",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "förkolning",
-      "expertdefinition": "Processen där vatten, syre och väte gradvis pressas ut ur organiskt material medan kolet blir kvar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b7",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "torrdestillation",
-      "expertdefinition": "Att hetta upp stenkol till ungefär 1000 grader utan tillgång till luft, så att tjära och gaser drivs ut.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b8",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
+      "avsnitt_titel": "Kol och naturgas",
+      "delkapitel_titel": "Fossila bränslen",
       "term": "koks",
-      "expertdefinition": "Det poröst, nästan rena kolmaterial som blir kvar efter torrdestillation. Används vid järnframställning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
+      "expertdefinition": "Ett poröst material som är nästan rent kol. Det blir kvar när stenkol torrdestilleras och används när järn framställs.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-och-naturgas.json"
     },
     {
-      "id": "kf3-b9",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "järnmalm",
-      "expertdefinition": "Bergart där järn sitter bundet till syre. Måste befrias från syret för att ge användbart järn.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
-    },
-    {
-      "id": "kf3-b10",
-      "avsnitt": "10",
-      "avsnitt_titel": "Kol, koks och torv",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "masugn",
-      "expertdefinition": "Ugnen där järnmalm och koks möts och järnet frigörs från sitt syre.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-kol-koks-och-torv.json"
+      "id": "kf4-b1",
+      "avsnitt": "11",
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "fullständig förbränning",
+      "expertdefinition": "Förbränning med god tillgång på syre. Kolet blir koldioxid och vätet blir vatten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
       "id": "kf4-b2",
       "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "gasfält",
-      "expertdefinition": "En fyndighet där det finns naturgas men ingen olja.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "ofullständig förbränning",
+      "expertdefinition": "Förbränning när syret inte räcker. Då bildas kolmonoxid eller sot.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
       "id": "kf4-b3",
       "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "rörledning",
-      "expertdefinition": "Långt rör som gas trycks genom. Går bara mellan två bestämda punkter och kan inte flyttas.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "kolmonoxid",
+      "expertdefinition": "En giftig gas med en kolatom och en syreatom. Den bildas vid ofullständig förbränning.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
       "id": "kf4-b4",
       "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "flytande naturgas",
-      "expertdefinition": "Metan som kylts till −162 °C för att bli vätska och kunna fraktas på fartyg.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
-    },
-    {
-      "id": "kf4-b5",
-      "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "förbränning",
-      "expertdefinition": "En reaktion där ett ämne reagerar med syre och energi frigörs.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "sot",
+      "expertdefinition": "Kol som inte har reagerat alls vid en förbränning.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
       "id": "kf4-b6",
       "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "ofullständig förbränning",
-      "expertdefinition": "Förbränning där syret inte räcker till. Då bildas kolmonoxid och sot i stället för bara koldioxid.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
-    },
-    {
-      "id": "kf4-b7",
-      "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "kolmonoxid",
-      "expertdefinition": "En färglös och luktfri gas som bildas vid ofullständig förbränning. Livsfarlig att andas in.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
-    },
-    {
-      "id": "kf4-b8",
-      "avsnitt": "11",
-      "avsnitt_titel": "Naturgas och förbränning",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "sot",
-      "expertdefinition": "Kol som inte reagerat alls vid förbränningen. Ger en gul, sotande låga.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-naturgas-och-forbranning.json"
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "växthuseffekten",
+      "expertdefinition": "Växthusgaserna i atmosfären håller kvar värme som jorden strålar ut. Utan dem skulle jorden vara omkring −18 °C i stället för 15 °C.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
       "id": "kf5-b1",
       "avsnitt": "12",
-      "avsnitt_titel": "Fossila bränslen och miljön",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "växthuseffekten",
-      "expertdefinition": "Att växthusgaser i atmosfären tar upp värmestrålning från jordytan och strålar ut den igen åt alla håll, så att en del stannar kvar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-fossila-branslen-och-miljon.json"
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "biobränsle",
+      "expertdefinition": "Ett bränsle som tillverkas av växter, alger eller avfall från levande organismer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
     },
     {
       "id": "kf5-b2",
       "avsnitt": "12",
-      "avsnitt_titel": "Fossila bränslen och miljön",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "växthusgas",
-      "expertdefinition": "En gas som kan ta upp värmestrålning. Vattenånga, koldioxid och metan är de viktigaste.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-fossila-branslen-och-miljon.json"
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "biomassa",
+      "expertdefinition": "Det material som används för att framställa biobränslen.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
     },
     {
       "id": "kf5-b3",
       "avsnitt": "12",
-      "avsnitt_titel": "Fossila bränslen och miljön",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "värmestrålning",
-      "expertdefinition": "Den infraröda strålning en varm yta sänder ut. Det är den växthusgaserna tar upp.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-fossila-branslen-och-miljon.json"
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "förnybar",
+      "expertdefinition": "Något som kan bildas på nytt inom en människas livstid. Biobränslen är förnybara.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
+    },
+    {
+      "id": "kf5-b4",
+      "avsnitt": "12",
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "jäsning",
+      "expertdefinition": "När jästsvampar omvandlar socker till etanol och koldioxid utan tillgång till syre.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
+    },
+    {
+      "id": "kf5-b5",
+      "avsnitt": "12",
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "rötkammare",
+      "expertdefinition": "En sluten behållare där matavfall, gödsel och slam bryts ner utan syre så att biogas bildas.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
+    },
+    {
+      "id": "kf5-b6",
+      "avsnitt": "12",
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "rötning",
+      "expertdefinition": "Nedbrytningen utan syre som sker i rötkammaren.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
+    },
+    {
+      "id": "kf5-b7",
+      "avsnitt": "12",
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "rötrest",
+      "expertdefinition": "Materialet som blir kvar i rötkammaren. Det kan användas som gödsel på åkrar.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
     },
     {
       "id": "kf5-b8",
       "avsnitt": "12",
-      "avsnitt_titel": "Fossila bränslen och miljön",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "övergödning",
-      "expertdefinition": "Att ett ekosystem tillförs mer näring än det är anpassat till, så att artsammansättningen ändras och syrebrist kan uppstå.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-fossila-branslen-och-miljon.json"
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "biodiesel",
+      "expertdefinition": "Ett bränsle som framställs av vegetabiliska oljor, alltså oljor från växter.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
     },
     {
       "id": "kf5-b9",
       "avsnitt": "12",
-      "avsnitt_titel": "Fossila bränslen och miljön",
-      "delkapitel_titel": "Fossila bränslen och förbränning",
-      "term": "tungmetall",
-      "expertdefinition": "Metall som kvicksilver, bly eller kadmium. De är giftiga i små mängder och kan inte brytas ner.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-fossila-branslen-och-miljon.json"
+      "avsnitt_titel": "Biobränslen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "rme",
+      "expertdefinition": "En vanlig sorts biodiesel. Namnet betyder rapsmetylester. Den framställs genom att rapsolja reagerar med metanol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-biobranslen.json"
     },
     {
       "id": "ka1-b1",
@@ -933,7 +654,7 @@
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
       "term": "alkohol",
-      "expertdefinition": "En kolförening där en väteatom ersatts av en hydroxylgrupp.",
+      "expertdefinition": "En kolförening där en av kolvätets väteatomer har bytts mot en hydroxylgrupp. Namnen slutar på -ol.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -942,7 +663,7 @@
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
       "term": "hydroxylgrupp",
-      "expertdefinition": "Gruppen –OH. Alkoholernas funktionella grupp.",
+      "expertdefinition": "Gruppen OH i en alkohol, kallas också OH-grupp. Den har ingen laddning, till skillnad från hydroxidjonen.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -951,7 +672,7 @@
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
       "term": "funktionell grupp",
-      "expertdefinition": "En bestämd grupp atomer som ger en organisk molekyl många av dess egenskaper.",
+      "expertdefinition": "En grupp atomer som ger ämnet många av dess egenskaper. Hydroxylgruppen är alkoholernas funktionella grupp.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -959,8 +680,8 @@
       "avsnitt": "13",
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
-      "term": "metanol",
-      "expertdefinition": "Den enklaste alkoholen, CH₃OH. En kolatom och en hydroxylgrupp.",
+      "term": "kolvätedel",
+      "expertdefinition": "Den del av en alkohol som liknar ett kolväte. Den är opolär och dras inte till vatten.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -968,8 +689,8 @@
       "avsnitt": "13",
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
-      "term": "etanol",
-      "expertdefinition": "Alkoholen med två kolatomer, C₂H₅OH. Finns i alkoholhaltiga drycker.",
+      "term": "metanol",
+      "expertdefinition": "Den enklaste alkoholen, med en kolatom och en hydroxylgrupp. Den är mycket giftig.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -977,35 +698,8 @@
       "avsnitt": "13",
       "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
       "delkapitel_titel": "Alkoholer",
-      "term": "propanol",
-      "expertdefinition": "Alkoholen med tre kolatomer, C₃H₇OH.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
-    },
-    {
-      "id": "ka1-b7",
-      "avsnitt": "13",
-      "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
-      "delkapitel_titel": "Alkoholer",
-      "term": "isobutanol",
-      "expertdefinition": "En alkohol med fyra kolatomer och grenad kolkedja.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
-    },
-    {
-      "id": "ka1-b8",
-      "avsnitt": "13",
-      "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
-      "delkapitel_titel": "Alkoholer",
-      "term": "kondenserad formel",
-      "expertdefinition": "Ett skrivsätt där den funktionella gruppen skrivs för sig, till exempel C₂H₅OH.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
-    },
-    {
-      "id": "ka1-b9",
-      "avsnitt": "13",
-      "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
-      "delkapitel_titel": "Alkoholer",
-      "term": "utskriven formel",
-      "expertdefinition": "Ett skrivsätt med streck mellan delarna, till exempel CH₃–CH₂–OH. Visar ordningen mellan atomerna.",
+      "term": "etanol",
+      "expertdefinition": "Alkoholen med två kolatomer och en hydroxylgrupp. Den finns i vin och öl och används som lösningsmedel och bränsle.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
@@ -1014,16 +708,7 @@
       "avsnitt_titel": "Metanol och etanol",
       "delkapitel_titel": "Alkoholer",
       "term": "träsprit",
-      "expertdefinition": "Äldre namn på metanol. Kommer av att ämnet framställdes genom upphettning av trä utan luft.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b3",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "jäsning",
-      "expertdefinition": "Process där jästsvampar bryter ner glukos utan syre och bildar etanol och koldioxid.",
+      "expertdefinition": "Ett äldre namn på metanol. Förr framställdes metanol genom torrdestillation av trä.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
     },
     {
@@ -1031,53 +716,8 @@
       "avsnitt": "14",
       "avsnitt_titel": "Metanol och etanol",
       "delkapitel_titel": "Alkoholer",
-      "term": "jäst",
-      "expertdefinition": "En svamp som använder glukos som energikälla och bildar etanol och koldioxid när syret tryter.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b5",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "glukos",
-      "expertdefinition": "Druvsocker. Jästens energikälla vid jäsning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b6",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "destillation",
-      "expertdefinition": "Metod att skilja ämnen åt genom att utnyttja att de har olika kokpunkt.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b7",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "t-röd",
-      "expertdefinition": "Etanol som gjorts odrickbar och används som bränsle och lösningsmedel.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b8",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "biomassa",
-      "expertdefinition": "Växtmaterial som kan användas för att framställa bränsle, till exempel etanol.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
-    },
-    {
-      "id": "ka2-b9",
-      "avsnitt": "14",
-      "avsnitt_titel": "Metanol och etanol",
-      "delkapitel_titel": "Alkoholer",
-      "term": "lever",
-      "expertdefinition": "Det organ där kroppen bryter ner etanol och metanol.",
+      "term": "denaturerad",
+      "expertdefinition": "Teknisk sprit, till exempel rödsprit, som har fått tillsatser som smakar illa eller får en att kräkas, så att den inte går att dricka.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
     },
     {
@@ -1085,8 +725,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "glykol",
-      "expertdefinition": "Vardagsnamn på etandiol, en alkohol med två hydroxylgrupper.",
+      "term": "tvåvärd alkohol",
+      "expertdefinition": "En alkohol med två hydroxylgrupper, på var sin kolatom. Glykol är en tvåvärd alkohol.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1094,8 +734,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "etandiol",
-      "expertdefinition": "Det systematiska namnet på glykol. Två kolatomer, två hydroxylgrupper.",
+      "term": "trevärd alkohol",
+      "expertdefinition": "En alkohol med tre hydroxylgrupper, på var sin kolatom. Glycerol är en trevärd alkohol.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1103,8 +743,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "tvåvärd alkohol",
-      "expertdefinition": "Alkohol med två hydroxylgrupper.",
+      "term": "glykol",
+      "expertdefinition": "Vardagsnamnet på etandiol, en tvåvärd alkohol med två kolatomer. Den används i kylarvätska och är giftig.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1113,7 +753,7 @@
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
       "term": "glycerol",
-      "expertdefinition": "Alkohol med tre kolatomer och tre hydroxylgrupper. Trögflytande och starkt vattenbindande.",
+      "expertdefinition": "Kallas också glycerin och propantriol. En trevärd alkohol med tre kolatomer. Den binder vatten, är inte giftig och finns i hudkräm och i alla fetter.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1121,8 +761,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "propantriol",
-      "expertdefinition": "Det systematiska namnet på glycerol.",
+      "term": "fryspunktsnedsättning",
+      "expertdefinition": "När ett löst ämne gör att en vätska fryser vid lägre temperatur. Glykol i vatten ger fryspunktsnedsättning.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1130,8 +770,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "trevärd alkohol",
-      "expertdefinition": "Alkohol med tre hydroxylgrupper.",
+      "term": "propandiol",
+      "expertdefinition": "En tvåvärd alkohol med tre kolatomer. Den fungerar som glykol i kylarvätska men är mycket mindre giftig.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1139,8 +779,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "fryspunktsnedsättning",
-      "expertdefinition": "Att fryspunkten sjunker när ett ämne löses i en vätska. Det är därför glykol används i kylarvätska.",
+      "term": "nitroglycerin",
+      "expertdefinition": "Ett mycket energirikt ämne som bildas när glycerol reagerar med salpetersyra. Det kan sönderfalla explosionsartat och används också som medicin vid kärlkramp.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {
@@ -1148,26 +788,8 @@
       "avsnitt": "15",
       "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
       "delkapitel_titel": "Alkoholer",
-      "term": "kylarvätska",
-      "expertdefinition": "Blandning av vatten och glykol som används i bilmotorer. Fryser vid betydligt lägre temperatur än rent vatten.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
-    },
-    {
-      "id": "ka3-b9",
-      "avsnitt": "15",
-      "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
-      "delkapitel_titel": "Alkoholer",
-      "term": "nitroglycerin",
-      "expertdefinition": "Ämne som bildas när glycerol reagerar med salpetersyra. Används i dynamit och som medicin vid kärlkramp.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
-    },
-    {
-      "id": "ka3-b10",
-      "avsnitt": "15",
-      "avsnitt_titel": "Alkoholer med flera hydroxylgrupper",
-      "delkapitel_titel": "Alkoholer",
       "term": "dynamit",
-      "expertdefinition": "Nitroglycerin uppsuget i ett poröst material, vilket gör det hanterbart. Patenterat av Alfred Nobel 1867.",
+      "expertdefinition": "Nitroglycerin som har sugits upp av kiselgur, så att det går att hantera. Alfred Nobel tog patent på dynamit 1867.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-alkoholer-med-flera-hydroxylgrupper.json"
     },
     {

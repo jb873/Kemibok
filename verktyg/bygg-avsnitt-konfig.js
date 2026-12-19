@@ -153,25 +153,32 @@ const AVSNITT_SALTER = {
 };
 // Organisk kemi 1 Kolatomen: sedan 2026-12-16 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D1-A-C).
 // Avsnittssidorna, djupdykningen och deras bilder och ankare är borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida).
-// Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver (bygg-flipcards.js, bygg-kortsvar.js): avsnittens
-// huvuden (titel, slug) läses ur byggfilerna, som ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om
-// flipcards och kortsvar (rör dem inte).
-const AVSNITT_KOLATOMEN = { 1: {}, 2: {}, 3: {} };
+// Kvar är det som flipcards och kapitlets begreppsbank behöver (bygg-flipcards.js).
+// Flipcards v2 (arbetsordern Flipcards Organisk 1–4, Joachim 2026-12-19): bara begreppskort, och kortsvar utgår. Avsnitt N är
+// text N på läs-sidan; slug och titel är textens id och titel i delkapitel.js (de nya flipcards-JSON-filerna heter så).
+// Byggfilen doc/leveranser/<delkapitel>/bygg/flipcards.md skrivs av verktyg/satt-ihop-flipcards.js ur flipcards-<delkapitel>-v2.md.
+const AVSNITT_KOLATOMEN = { 1: { slug: 'kolforeningar', titel: 'Kolföreningar' }, 2: { slug: 'kolets-former', titel: 'Kolets former' },
+  3: { slug: 'fotosyntes-cellandning', titel: 'Fotosyntes och cellandning' } };
 // Organisk kemi 2 Kolväten: sedan 2026-12-18 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D2-A-D), som
 // Kolatomen. Avsnittssidorna, djupdykningen Namnsystemet och deras bilder och ankare är borttagna; bygg-avsnitt.js vägrar bygga
-// dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver; byggfilerna ligger i original/bygg/
-// med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
-const AVSNITT_KOLVATEN = { 1: {}, 2: {}, 3: {}, 4: {} };
+// dem (lasSida). Kvar är det som flipcards och kapitlets begreppsbank behöver.
+// (flipcards v2 som Kolatomen)
+const AVSNITT_KOLVATEN = { 1: { slug: 'kolvaten-och-alkaner', titel: 'Kolväten och alkaner' }, 2: { slug: 'de-forsta-kolvatena', titel: 'De första kolvätena' },
+  3: { slug: 'isomerer-och-omattade', titel: 'Isomerer och omättade kolväten' }, 4: { slug: 'polymerer', titel: 'Polymerer' } };
 // Organisk kemi 3 Fossila bränslen: sedan 2026-12-18 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D3-A-E),
 // som Kolatomen och Kolväten. Avsnittssidorna, djupdykningarna Gasledningar och Grönt stål och deras bilder och ankare är
-// borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver;
-// byggfilerna ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
-const AVSNITT_FOSSILA = { 1: {}, 2: {}, 3: {}, 4: {}, 5: {} };
+// borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards och kapitlets
+// begreppsbank behöver.
+// (flipcards v2 som Kolatomen)
+const AVSNITT_FOSSILA = { 1: { slug: 'fossila-branslen-bildas', titel: 'Fossila bränslen bildas' }, 2: { slug: 'olja', titel: 'Olja' },
+  3: { slug: 'kol-och-naturgas', titel: 'Kol och naturgas' }, 4: { slug: 'forbranningen', titel: 'Förbränningen' }, 5: { slug: 'biobranslen', titel: 'Biobränslen' } };
 // Organisk kemi 4 Alkoholer: sedan 2026-12-19 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D4-A-C), som
 // Kolatomen, Kolväten och Fossila bränslen. Avsnittssidorna, djupdykningen Nobel och deras bilder och ankare är borttagna;
-// bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver;
-// byggfilerna ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
-const AVSNITT_ALKOHOLER = { 1: {}, 2: {}, 3: {} };
+// bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards och kapitlets
+// begreppsbank behöver.
+// (flipcards v2 som Kolatomen)
+const AVSNITT_ALKOHOLER = { 1: { slug: 'alkoholer-har-en-hydroxylgrupp', titel: 'Alkoholer har en hydroxylgrupp' },
+  2: { slug: 'metanol-och-etanol', titel: 'Metanol och etanol' }, 3: { slug: 'alkoholer-med-flera-hydroxylgrupper', titel: 'Alkoholer med flera hydroxylgrupper' } };
 // Organisk kemi 5 "Organiska syror och estrar" (arbetsorder 2026-09-18). Placering enligt bildspecen ("vid N:e rubriken",
 // dk5-bildspecar.md), på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila och Alkoholer).
 // Avvikelser från rubriknumret (rapporterade): L2 under Standard-rubrik 2 (gruppen och dess fyra bindningar), inte 3 (namnen);
@@ -238,39 +245,43 @@ const DELKAPITEL = {
     'jonbindning': 'finns redan i repetition avsnitt 3, där eleven möter begreppet först (Joachim 2026-09-14)',
     'sammansatt jon': 'finns redan i repetition avsnitt 1, där eleven möter begreppet först (Joachim 2026-09-14)' } } },
   // Organisk kemi: eget kapitel (kapitel/organisk-kemi/), byggfiler i undermappen bygg/; bank läggs till i order 3
-  kolatomen: { titel: 'Kolatomen', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_KOLATOMEN,
+  kolatomen: { titel: 'Kolatomen', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_KOLATOMEN,
     lasSida: 'kapitel/organisk-kemi/delkapitel/kolatomen/ (verktyg/bygg-bok.js)',
     // egen begreppsbank per kapitel (kapitel/organisk-kemi/data/). uteslut: kapitelöverskridande dubbletter mot Syror och baser
     // (repetition avsnitt 3) – Joachims regel 2026-09-15: lägg inte in en andra version, skriv inte om den befintliga
+    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 30 kandidater, sex träffar. Glukos ägs av Kolatomen, som inför begreppet (utesluts i Livets molekyler).
     bank: { idPrefix: '', avsnittOffset: 0, uteslut: {
+      'kovalent bindning': 'finns redan i Syror och baser, repetition avsnitt 3',
       'dubbelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)',
       'trippelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)',
+      'summaformel': 'finns redan i Syror och baser, repetition avsnitt 3',
       'strukturformel': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)' } } },
-  kolvaten: { titel: 'Kolväten', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_KOLVATEN,
+  kolvaten: { titel: 'Kolväten', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_KOLVATEN,
     lasSida: 'kapitel/organisk-kemi/delkapitel/kolvaten/ (verktyg/bygg-bok.js)',
     // kapitlets bank delas med Kolatomen: id-prefix v (kv1-b1 …) och avsnitt 4–7 så att id/avsnitt är unika. uteslut: dubblett mot
     // Syror och baser (Joachims regel 2026-09-15: lägg inte in en andra version). Kontroll 2026-09-16: 38 kandidater mot 26 + 167 – en träff.
+    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 20 kandidater, en träff.
     bank: { idPrefix: 'v', avsnittOffset: 3, uteslut: {
       'enkelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (arbetsorder 6 Kolväten, 2026-09-16)' } } },
-  'fossila-branslen': { titel: 'Fossila bränslen och förbränning', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_FOSSILA,
+  'fossila-branslen': { titel: 'Fossila bränslen', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_FOSSILA,
     lasSida: 'kapitel/organisk-kemi/delkapitel/fossila-branslen/ (verktyg/bygg-bok.js)',
     // kapitlets bank delas med Kolatomen och Kolväten: id-prefix f, avsnitt 8–12. Dubblettkontroll 2026-09-16 (arbetsorder flipcards
     // delkapitel 3): 46 kandidater mot 63 + 167 – sju träffar, uteslutna enligt Joachims regel (lägg inte in en andra version)
+    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 30 kandidater, tre träffar (naturgas, biogas, växthusgas och etanol har inget kort här, enligt leveransen).
     bank: { idPrefix: 'f', avsnittOffset: 7, uteslut: {
-      'det snabba kretsloppet': 'finns redan i Kolatomen avsnitt 3 (kapitlets bank)',
-      'naturgas': 'finns redan i Kolväten avsnitt 2 (kapitlets bank)',
       'katalysator': 'finns redan i Syror och baser, försurning avsnitt 3',
       'svaveldioxid': 'finns redan i Syror och baser, försurning avsnitt 1',
-      'svavelsyra': 'finns redan i Syror och baser, syror avsnitt 5',
-      'kväveoxider': 'finns redan i Syror och baser, försurning avsnitt 1',
-      'försurning': 'finns redan i Syror och baser, försurning avsnitt 1' } } },
-  alkoholer: { titel: 'Alkoholer', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_ALKOHOLER,
+      'kväveoxider': 'finns redan i Syror och baser, försurning avsnitt 1' } } },
+  alkoholer: { titel: 'Alkoholer', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_ALKOHOLER,
     lasSida: 'kapitel/organisk-kemi/delkapitel/alkoholer/ (verktyg/bygg-bok.js)',
     // kapitlets bank delas med de övriga delkapitlen: id-prefix a, avsnitt 13–15. Dubblettkontroll 2026-09-18 (Öva-ordern):
     // 28 kandidater mot 125 + 167 – två träffar: myrsyra (utesluten) och glycerol, som Alkoholer äger (Joachim 2026-09-18:
     // definitionen ska komma från det delkapitel som förklarar ämnet) – utesluts i Organiska syror och estrar i stället
+    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 19 kandidater, tre träffar. Glycerol ägs fortfarande av Alkoholer.
     bank: { idPrefix: 'a', avsnittOffset: 12, uteslut: {
-      'myrsyra': 'finns redan i Syror och baser, syror avsnitt 5' } } },
+      'lika löser lika': 'finns redan i Syror och baser, repetition avsnitt 5',
+      'myrsyra': 'finns redan i Syror och baser, syror avsnitt 5',
+      'ättiksyra': 'finns redan i Syror och baser, syror avsnitt 5' } } },
   'syror-och-estrar': { titel: 'Organiska syror och estrar', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_SYROR_ESTRAR,
     // kapitlets bank delas med de fyra tidigare delkapitlen: id-prefix e, avsnitt 16–18. uteslut fylls av dubblettkontrollen
     // (arbetsorder 2026-09-18 §4: alla 28 kandidater mot kapitelbanken och Syror och basers 167).
@@ -287,7 +298,7 @@ const DELKAPITEL = {
     // (arbetsorder 2026-09-19 §5: alla 37 kandidater mot kapitelbanken och Syror och basers 167).
     // Dubblettkontroll 2026-09-19: 37 kandidater mot 151 + 167 – fem träffar
     bank: { idPrefix: 'l', avsnittOffset: 18, uteslut: {
-      'glukos': 'finns redan i Alkoholer avsnitt 2 (kapitlets bank)',
+      'glukos': 'finns redan i Kolatomen avsnitt 3 (kapitlets bank, flipcards v2 2026-12-19)',
       'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)',
       'ammoniak': 'finns redan i Syror och baser, baser avsnitt 1',
       'jon': 'finns redan i Syror och baser, repetition avsnitt 1',

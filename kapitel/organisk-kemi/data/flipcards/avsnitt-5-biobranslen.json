@@ -1,0 +1,81 @@
+{
+  "avsnitt": 5,
+  "titel": "Biobränslen",
+  "delkapitel": "fossila-branslen",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 5 (Biobränslen), delkapitel Fossila bränslen. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/fossila-branslen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k5-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biobränsle",
+      "svar": "Ett bränsle som tillverkas av växter, alger eller avfall från levande organismer."
+    },
+    {
+      "id": "k5-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biomassa",
+      "svar": "Det material som används för att framställa biobränslen."
+    },
+    {
+      "id": "k5-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förnybar",
+      "svar": "Något som kan bildas på nytt inom en människas livstid. Biobränslen är förnybara."
+    },
+    {
+      "id": "k5-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Jäsning",
+      "svar": "När jästsvampar omvandlar socker till etanol och koldioxid utan tillgång till syre."
+    },
+    {
+      "id": "k5-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rötkammare",
+      "svar": "En sluten behållare där matavfall, gödsel och slam bryts ner utan syre så att biogas bildas."
+    },
+    {
+      "id": "k5-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rötning",
+      "svar": "Nedbrytningen utan syre som sker i rötkammaren."
+    },
+    {
+      "id": "k5-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rötrest",
+      "svar": "Materialet som blir kvar i rötkammaren. Det kan användas som gödsel på åkrar."
+    },
+    {
+      "id": "k5-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biodiesel",
+      "svar": "Ett bränsle som framställs av vegetabiliska oljor, alltså oljor från växter."
+    },
+    {
+      "id": "k5-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "RME",
+      "svar": "En vanlig sorts biodiesel. Namnet betyder rapsmetylester. Den framställs genom att rapsolja reagerar med metanol."
+    },
+    {
+      "id": "k5-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "HVO",
+      "svar": "Ett biobränsle av vegetabiliska oljor och fetter som består av samma sorts molekyler som fossil diesel. Det kan användas i vanliga dieselmotorer."
+    }
+  ],
+  "modellkort": []
+}

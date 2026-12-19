@@ -1,0 +1,74 @@
+{
+  "avsnitt": 1,
+  "titel": "Fossila bränslen bildas",
+  "delkapitel": "fossila-branslen",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 1 (Fossila bränslen bildas), delkapitel Fossila bränslen. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/fossila-branslen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fossilt bränsle",
+      "svar": "Kol, olja och naturgas. De har bildats av rester av växter och djur som levde för miljontals år sedan."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Oljefälla",
+      "svar": "Ett ställe i berggrunden där olja och gas samlas under ett tätt lager. Gasen ligger överst, oljan i mitten och vattnet underst."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Torv",
+      "svar": "Delvis nedbrutna växtrester som har samlats på hög i en myr. Det första steget på vägen mot kol."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Brunkol",
+      "svar": "Kol som har bildats av torv under lång tid. Det innehåller mindre kol än stenkol."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stenkol",
+      "svar": "Kol som har bildats av brunkol under mycket längre tid. Det innehåller mer kol än brunkol."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ändlig",
+      "svar": "En resurs som inte hinner bildas på nytt inom en människas livstid. Fossila bränslen är ändliga, eller icke förnybara."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kerogen",
+      "svar": "Ett segt material som bildas när begravt organiskt material omvandlas. När kerogenet hettas upp tillräckligt avger det kolväten."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Resurs",
+      "svar": "Allt av ett ämne som finns i berggrunden, oavsett om det går att komma åt."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Reserv",
+      "svar": "Den del av en resurs som går att utvinna med dagens teknik och med vinst vid dagens pris."
+    }
+  ],
+  "modellkort": []
+}

@@ -1,0 +1,102 @@
+{
+  "avsnitt": 1,
+  "titel": "Kolföreningar",
+  "delkapitel": "kolatomen",
+  "version": "1.0",
+  "kort_totalt": 13,
+  "_kommentar": "Flipcards för avsnitt 1 (Kolföreningar), delkapitel Kolatomen. 13 begreppskort + 0 modellkort = 13 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kolatomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Organisk kemi",
+      "svar": "Den del av kemin som studerar kolföreningar. Namnet kommer från den gamla tron att det krävdes en livskraft för att tillverka ämnena."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolförening",
+      "svar": "Ett ämne som innehåller kol. Nästan alla innehåller också väte, och många dessutom syre eller kväve."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Oorganiska kolföreningar",
+      "svar": "Några enkla kolföreningar som av tradition räknas till den oorganiska kemin: koldioxid, kolmonoxid, kolsyra och karbonater, till exempel kalksten."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kovalent bindning",
+      "svar": "En bindning där två atomer delar på ett elektronpar. Kallas också elektronparbindning. Kolatomen bildar fyra sådana bindningar."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Dubbelbindning",
+      "svar": "En bindning där två atomer delar på två elektronpar. Den räknas som två av kolatomens fyra bindningar och ritas med två streck."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Trippelbindning",
+      "svar": "En bindning där två atomer delar på tre elektronpar. Den räknas som tre av kolatomens fyra bindningar och ritas med tre streck."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Summaformel",
+      "svar": "En formel som visar vilka atomslag som ingår och hur många atomer av varje slag. Kallas också molekylformel."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Strukturformel",
+      "svar": "En formel som visar alla atomer och alla bindningar. Bindningarna ritas som streck."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kondenserad formel",
+      "svar": "En formel där varje kolatom skrivs med sina väteatomer direkt efter sig. Den visar i vilken ordning atomerna sitter, utan att alla streck behöver ritas."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolkedja",
+      "svar": "Kolatomer som är bundna till varandra efter varandra. En kedja kan ha några få eller tusentals kolatomer."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grenad kolkedja",
+      "svar": "En kolkedja där en kolatom binder till flera andra kolatomer, så att kedjan förgrenar sig."
+    },
+    {
+      "id": "k1-b12",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ring",
+      "svar": "En kolkedja som har slutits, så att den sista kolatomen binder till den första."
+    },
+    {
+      "id": "k1-b13",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Spegelbildsmolekyler",
+      "svar": "Två molekyler med samma atomer och samma bindningar som är varandras spegelbilder. De går inte att vrida så att de täcker varandra, precis som en vänsterhandske och en högerhandske."
+    }
+  ],
+  "modellkort": []
+}

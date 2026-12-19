@@ -1,0 +1,95 @@
+{
+  "avsnitt": 2,
+  "titel": "Kolets former",
+  "delkapitel": "kolatomen",
+  "version": "1.0",
+  "kort_totalt": 12,
+  "_kommentar": "Flipcards för avsnitt 2 (Kolets former), delkapitel Kolatomen. 12 begreppskort + 0 modellkort = 12 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kolatomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Allotrop",
+      "svar": "En av flera former som samma grundämne kan förekomma i. Diamant och grafit är två allotroper av kol."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Diamant",
+      "svar": "En form av rent kol där varje kolatom binder till fyra andra i ett nätverk åt alla håll. Det hårdaste ämnet i naturen, och det leder inte ström."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grafit",
+      "svar": "En form av rent kol där varje kolatom binder till tre andra i platta skikt. Skikten glider lätt, och grafit leder ström."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Amorft kol",
+      "svar": "Kol som saknar ett regelbundet mönster över längre avstånd. Sot och träkol innehåller mycket amorft kol."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Aktivt kol",
+      "svar": "Kol som är fullt av porer och därför har en mycket stor yta. Ämnen fastnar på ytan. Det används i gasmasker och vid förgiftningar."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fulleren",
+      "svar": "En form av kol där kolatomerna sitter i en sluten bur. Den mest kända har 60 kolatomer och ser ut ungefär som en fotboll."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nanorör",
+      "svar": "Långa rör av kolatomer. De är mycket starka i förhållande till sin massa, och många leder ström."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grafen",
+      "svar": "Ett enda skikt grafit: ett nät av sexkantiga ringar som bara är en atom tjockt. Det är starkt, böjligt och leder ström och värme mycket bra."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nanoteknik",
+      "svar": "Att tillverka och använda material som är byggda i atomernas och molekylernas storlek. En nanometer är en miljondels millimeter."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Metastabil",
+      "svar": "Ett ämne som ligger kvar i en form som inte är den mest stabila. Diamant är metastabil, eftersom grafit är den stabila formen av kol."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Adsorption",
+      "svar": "När ett ämne fastnar på en yta och stannar där. Det är vad aktivt kol gör."
+    },
+    {
+      "id": "k2-b12",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Absorption",
+      "svar": "När ett ämne tas upp i ett material och fördelar sig genom hela dess volym, som när en svamp suger upp vatten."
+    }
+  ],
+  "modellkort": []
+}

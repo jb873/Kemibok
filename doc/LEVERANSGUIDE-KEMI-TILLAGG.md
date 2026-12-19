@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-11 (v1.4)
+**Senast uppdaterad:** 2026-12-19 (v1.5)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -59,45 +59,18 @@ Varje träff ska ligga inuti `\ce{}` eller `\(...\)`, eller vara en enhet i löp
 
 ---
 
-## 2 — Flipcards: två korttyper, inte tre
+## 2 — Flipcards: bara begreppskort
 
-### Kemi startar utan redogörelsekort
+Kemins flipcards består bara av begreppskort, med nivån `grundlaggande` eller `fordjupning` (Joachim 2026-12-19).
 
-`redogorelsekort` är byggt kring att eleven **skriver på papper först** — det har
-`instruktion`, `modellsvar` och `stodlarare`-block. I kemi lever skrivandet i **Elevboken**.
-Kemins flipcards är rena fråga/svar: eleven läser, tänker, vänder.
+- Grundläggande är begrepp som står i Standard och Enkel.
+- Fördjupning är begrepp som bara står i Fördjupning.
+- Korten bygger på begreppen som är markerade i texterna och på begrepp som elevboken frågar efter.
+- Modellkort och formelkort används inte.
 
-**Kemi levererar därför `begreppskort` och `modellkort`.** Sektionen `redogorelsekort` utelämnas
-eller lämnas som tom array — Code bekräftar vilket `flipcards.js` kräver.
-
-> Detta är ett **startbeslut, inte ett principbeslut.** Redogörelsekort läggs till efter hand om
-> behov visar sig i klassrummet. Logga i så fall som 🔵-post.
-
-### Fördelning per avsnitt (kemi)
-
-Huvuddokumentets 50/30/20 gäller inte. Kemi:
-
-- ~60 % `begreppskort`
-- ~40 % `modellkort`
-
-**Riktmärke:** 8–14 kort per avsnitt. Kemi är begreppstät — hellre fler korta kort än få långa.
-
-### Nivåfördelning — oförändrad
-
-~75 % `grundlaggande`, ~25 % `fordjupning`. Endast dessa två strängar.
-
-> **Observera:** `niva` på ett flipcard anger **kortets svårighetsgrad**, inte vilken textnivå
-> det hör till. Ett avsnitt utan fördjupningstext kan mycket väl ha `fordjupning`-kort.
-
-### Formelkort — villkorat
-
-Ett kort med `\ce{...}` i `fraga`-fältet är tekniskt ett `modellkort`.
-
-**Producera inga formelkort förrän MathJax-omkörningen efter flipcards-rendering är verifierad**
-(`KOMPONENTER-INNEHALL.md` DEL 8.5, krav 3). Utan den står `\ce{}` som rå text på kortet.
-
-Code ska också bekräfta om kortens fält tillåter HTML — det avgör om `\ce{}` alls går att
-använda där.
+Öva-sidan väntar på ett gemensamt utförande för flipcards och de NP-liknande frågorna. Den utformas en gång för hela
+boken, Materia inräknad, när frågeformatet är klart (Joachim 2026-12-19). Till dess står Öva som ”kommer” i
+delkapitlen i bokskalet.
 
 ---
 
@@ -304,70 +277,9 @@ standardtexten. Uppackning betyder fler steg genom samma material, inte nytt mat
 
 ---
 
-## 8 — Kortsvar: en leveransdel som inte finns i andra ämnen
+## 8 — Kortsvar: utgår
 
-Kemi har ett fjärde övningsformat, **Testa dig själv**, under Öva-fliken (KOMPONENTER DEL 10).
-Det levereras som en JSON-fil per avsnitt:
-
-**Fil:** `kapitel/{kapitel}/data/kortsvar/avsnitt-N-{slug}.json`
-
-```json
-{
-  "avsnitt": 1,
-  "titel": "Atomer, molekyler och joner",
-  "delkapitel": "repetition",
-  "version": "1.0",
-  "antal_per_omgang": 10,
-  "fragor": [
-    { "id": "k1-s1", "typ": "tal", "fraga": "Hur många atomer finns det i en molekyl \\(\\ce{H2O}\\)?", "svar": 3,
-      "forklaring": "Två väteatomer och en syreatom. Står ingen siffra efter O menas en." },
-    { "id": "k1-s2", "typ": "formel", "fraga": "Skriv formeln för en vattenmolekyl.", "svar": ["H2O"],
-      "forklaring": "Två väteatomer och en syreatom." },
-    { "id": "k1-s3", "typ": "ord", "fraga": "Vad kallas en atom som fått laddning?", "svar": ["jon"],
-      "forklaring": "…" },
-    { "id": "k1-s4", "typ": "flerval", "fraga": "Vilket är ett grundämne?",
-      "alternativ": ["\\(\\ce{H2O}\\)", "\\(\\ce{O2}\\)", "\\(\\ce{CO2}\\)"], "svar": 1, "forklaring": "…" }
-  ]
-}
-```
-
-### Fält-för-fält
-
-| Fält | Krävs | Beskrivning |
-|---|---|---|
-| `avsnitt`, `titel`, `delkapitel`, `version` | ✅ | Som flipcards |
-| `antal_per_omgang` | ❌ | Antal frågor per omgång, slumpat urval (6–12). Utan → alla |
-| `fragor.id` | ✅ | `k{nr}-s{n}`, unikt |
-| `fragor.typ` | ✅ | `tal`, `tal-par`, `flerval`, `markera`, `ord`, `formel` |
-| `fragor.fraga` | ✅ | Frågetexten; formler som `\\(\\ce{…}\\)` (backslash dubblas i JSON) |
-| `fragor.svar` | ✅ | Se typtabellen |
-| `fragor.forklaring` | ✅ | **Obligatorisk.** Visas direkt vid fel svar. Filen laddas inte om den saknas |
-| `fragor.alternativ` | flerval/markera | Lista; blandas per omgång |
-| `fragor.tolerans` | ❌ (tal, tal-par) | `{"abs": 0.1}` eller `{"rel": 0.02}` |
-| `fragor.enhet` | ❌ (tal) | Utelämnad = enhet i svaret ignoreras; `"mol/dm³"` = enheten krävs |
-| `fragor.oordnad` | ❌ (tal-par) | `true` = valfri ordning |
-| `fragor.skiftlage` | ❌ (formel) | `false` = skiftlägesokänslig. Default känslig (CO ≠ Co) |
-
-### Svar per typ
-
-| Typ | `svar` | Eleven skriver/väljer | Rättas på |
-|---|---|---|---|
-| `tal` | tal | text | värde; decimalkomma och -punkt, alla minus-varianter; enhet strippas |
-| `tal-par` | `[a, b]` | två fält | båda värdena |
-| `flerval` | index | ett alternativ | index |
-| `markera` | `[index, …]` | flera alternativ | exakt mängd – alla rätta, inga fel |
-| `ord` | `["ord", …]` | text | **skiftlägesokänsligt** (Jon = jon), ändelser tolereras (jonen, joner, jonerna); flera accepterade former |
-| `formel` | `["H2O", …]` | text | normaliserat: H₂O = H2O, Na⁺ = Na+, SO₄²⁻ = SO4^2- = SO4 2-; skiftlägeskänsligt |
-
-### Riktmärken
-
-- 10–15 frågor per avsnitt i filen, `antal_per_omgang` 6–12.
-- Blanda typer. Räknefrågor (`tal`) och formler (`formel`) är det kortsvar gör som flipcards inte kan.
-- `forklaring` säger **varför**, inte bara vad – det är den eleven lär sig av.
-- **Frågan får inte innehålla svaret.** "Kväve har atomnummer 7 – hur många protoner?" fungerar som
-  flipcard (sambandet är poängen) men inte som kortsvar (svaret står i frågan). Vänd den: "Vilket
-  ämne har atomnummer 7?" Kontrollera varje fråga: går den att läsa sig till är den fel.
-- Formler i `fraga` och `alternativ` renderas; i `svar` skrivs de utan `\\ce{}` (`"H2O"`).
+Kortsvar utgår (Joachim 2026-12-19). Det de prövade läggs i egna NP-liknande frågor per delkapitel.
 
 ---
 
@@ -407,11 +319,16 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 | 5 | Disabled nivåknapp när fördjupning saknas | Nytt plattformsbeteende. Knappen får inte leda till tom vit yta. |
 | 6 | `faktaruta` — CSS byggs och verifieras | Kemins enda helt nya komponent. `KOMPONENTER-INNEHALL.md` DEL 4.6. |
 | 7 | Exakt `kallfil`-sökväg i kemis fyra-nivåers struktur | Geografis exempel är skrivet för platt struktur. |
+| 8 | Syror och baser: begreppsbankens förklaring av *katalysator* (försurning avsnitt 3) beskriver bilens katalysator, inte begreppet | Rättas när Syror och baser förs över till bokformatet (Joachim 2026-12-19). |
 
 ---
 
 ## Revisionshistorik
 
+- **v1.5 (2026-12-19):** §2 flipcards är bara begreppskort (grundläggande och fördjupning); modellkort och
+  formelkort används inte. Öva-sidan väntar på ett gemensamt utförande för flipcards och NP-liknande frågor. §8 Kortsvar
+  utgår (Joachim 2026-12-19). Den tidigare texten i §2 och §8 finns i git-historiken. Öppna punkter: nr 8
+  (katalysator i Syror och basers begreppsbank).
 - **v1.4 (2026-12-11):** §9 tillagt – svenska citattecken ”…” i alla källtexter, aldrig raka "…" (Joachim
   2026-12-11). `verktyg/bygg-bok.js` varnar för raka citattecken. 164 raka citattecken i tolv av läs-sidornas
   källfiler och en bildtext ersatta samma dag.

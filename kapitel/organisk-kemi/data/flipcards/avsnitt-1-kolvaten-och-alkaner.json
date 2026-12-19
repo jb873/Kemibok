@@ -1,0 +1,39 @@
+{
+  "avsnitt": 1,
+  "titel": "Kolväten och alkaner",
+  "delkapitel": "kolvaten",
+  "version": "1.0",
+  "kort_totalt": 4,
+  "_kommentar": "Flipcards för avsnitt 1 (Kolväten och alkaner), delkapitel Kolväten. 4 begreppskort + 0 modellkort = 4 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kolvaten/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolväte",
+      "svar": "En kolförening som bara innehåller kolatomer och väteatomer."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkan",
+      "svar": "Ett kolväte där alla bindningar mellan kolatomerna är enkelbindningar. Namnen slutar på -an: metan, etan, propan, butan."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Enkelbindning",
+      "svar": "En bindning där två atomer delar på ett elektronpar. Den ritas med ett streck."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkanserien",
+      "svar": "Alkanerna ordnade efter antalet kolatomer. För varje steg tillkommer en kolatom och två väteatomer."
+    }
+  ],
+  "modellkort": []
+}

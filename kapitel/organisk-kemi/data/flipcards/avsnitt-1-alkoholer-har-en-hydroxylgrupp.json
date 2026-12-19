@@ -3,122 +3,86 @@
   "titel": "Alkoholer har en hydroxylgrupp",
   "delkapitel": "alkoholer",
   "version": "1.0",
-  "kort_totalt": 16,
-  "_kommentar": "Flipcards för avsnitt 1 (Alkoholer har en hydroxylgrupp), delkapitel Alkoholer. 12 begreppskort + 4 modellkort = 16 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/alkoholer/flipcards.md.",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 1 (Alkoholer har en hydroxylgrupp), delkapitel Alkoholer. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/alkoholer/flipcards.md.",
   "begreppskort": [
     {
       "id": "k1-b1",
       "type": "begrepp",
       "niva": "grundlaggande",
       "fraga": "Alkohol",
-      "svar": "En kolförening där en väteatom ersatts av en hydroxylgrupp."
+      "svar": "En kolförening där en av kolvätets väteatomer har bytts mot en hydroxylgrupp. Namnen slutar på -ol."
     },
     {
       "id": "k1-b2",
       "type": "begrepp",
       "niva": "grundlaggande",
       "fraga": "Hydroxylgrupp",
-      "svar": "Gruppen –OH. Alkoholernas funktionella grupp."
+      "svar": "Gruppen OH i en alkohol, kallas också OH-grupp. Den har ingen laddning, till skillnad från hydroxidjonen."
     },
     {
       "id": "k1-b3",
       "type": "begrepp",
       "niva": "grundlaggande",
       "fraga": "Funktionell grupp",
-      "svar": "En bestämd grupp atomer som ger en organisk molekyl många av dess egenskaper."
+      "svar": "En grupp atomer som ger ämnet många av dess egenskaper. Hydroxylgruppen är alkoholernas funktionella grupp."
     },
     {
       "id": "k1-b4",
       "type": "begrepp",
       "niva": "grundlaggande",
-      "fraga": "Metanol",
-      "svar": "Den enklaste alkoholen, \\(\\ce{CH3OH}\\). En kolatom och en hydroxylgrupp."
+      "fraga": "Kolvätedel",
+      "svar": "Den del av en alkohol som liknar ett kolväte. Den är opolär och dras inte till vatten."
     },
     {
       "id": "k1-b5",
       "type": "begrepp",
       "niva": "grundlaggande",
-      "fraga": "Etanol",
-      "svar": "Alkoholen med två kolatomer, \\(\\ce{C2H5OH}\\). Finns i alkoholhaltiga drycker."
+      "fraga": "Metanol",
+      "svar": "Den enklaste alkoholen, med en kolatom och en hydroxylgrupp. Den är mycket giftig."
     },
     {
       "id": "k1-b6",
       "type": "begrepp",
       "niva": "grundlaggande",
-      "fraga": "Propanol",
-      "svar": "Alkoholen med tre kolatomer, \\(\\ce{C3H7OH}\\)."
+      "fraga": "Etanol",
+      "svar": "Alkoholen med två kolatomer och en hydroxylgrupp. Den finns i vin och öl och används som lösningsmedel och bränsle."
     },
     {
       "id": "k1-b7",
       "type": "begrepp",
       "niva": "grundlaggande",
-      "fraga": "Isobutanol",
-      "svar": "En alkohol med fyra kolatomer och grenad kolkedja."
+      "fraga": "Lika löser lika",
+      "svar": "Regeln att polära ämnen löser sig i polära lösningsmedel och opolära i opolära. Alkoholer med kort kolvätedel blandar sig därför med vatten."
     },
     {
       "id": "k1-b8",
       "type": "begrepp",
-      "niva": "grundlaggande",
-      "fraga": "Kondenserad formel",
-      "svar": "Ett skrivsätt där den funktionella gruppen skrivs för sig, till exempel \\(\\ce{C2H5OH}\\)."
+      "niva": "fordjupning",
+      "fraga": "Primär alkohol",
+      "svar": "En alkohol där OH-gruppen sitter på en kolatom som bara har en kolgranne. Etanol och 1-propanol är primära."
     },
     {
       "id": "k1-b9",
       "type": "begrepp",
-      "niva": "grundlaggande",
-      "fraga": "Utskriven formel",
-      "svar": "Ett skrivsätt med streck mellan delarna, till exempel \\(\\ce{CH3-CH2-OH}\\). Visar ordningen mellan atomerna."
+      "niva": "fordjupning",
+      "fraga": "Sekundär alkohol",
+      "svar": "En alkohol där OH-gruppen sitter på en kolatom med två kolgrannar. 2-propanol är sekundär."
     },
     {
       "id": "k1-b10",
       "type": "begrepp",
       "niva": "fordjupning",
-      "fraga": "Vätebindning",
-      "svar": "En särskild sorts attraktion som uppstår när en väteatom sitter bunden till syre, kväve eller fluor. Ungefär tio gånger starkare än van der Waals-krafter."
+      "fraga": "Tertiär alkohol",
+      "svar": "En alkohol där OH-gruppen sitter på en kolatom med tre kolgrannar."
     },
     {
       "id": "k1-b11",
       "type": "begrepp",
       "niva": "fordjupning",
-      "fraga": "Primär alkohol",
-      "svar": "Alkohol där hydroxylgruppen sitter på en kolatom i änden av kedjan. Kan oxideras hela vägen till en syra."
-    },
-    {
-      "id": "k1-b12",
-      "type": "begrepp",
-      "niva": "fordjupning",
-      "fraga": "Tertiär alkohol",
-      "svar": "Alkohol där kolatomen med hydroxylgruppen har tre kolgrannar och ingen väteatom. Kan inte oxideras."
+      "fraga": "Vätebindning",
+      "svar": "En attraktion mellan en väteatom som sitter på syre, kväve eller fluor och en syreatom i en annan molekyl. Den är flera gånger starkare än van der Waals-krafter och ger alkoholerna deras höga kokpunkt."
     }
   ],
-  "modellkort": [
-    {
-      "id": "k1-m1",
-      "type": "modell",
-      "niva": "grundlaggande",
-      "fraga": "Varför är metanol en vätska när metan är en gas?",
-      "svar": "Hydroxylgruppen gör att molekylerna dras mycket starkare till varandra. Det krävs därför mer energi för att slita loss dem."
-    },
-    {
-      "id": "k1-m2",
-      "type": "modell",
-      "niva": "grundlaggande",
-      "fraga": "Varför löser sig etanol i vatten men inte bensin?",
-      "svar": "Etanol har en hydroxylgrupp som vattenmolekylerna dras till. Bensin består bara av kolväten och har ingen sådan grupp."
-    },
-    {
-      "id": "k1-m3",
-      "type": "modell",
-      "niva": "fordjupning",
-      "fraga": "Varför skiljer det över tvåhundra grader mellan metan och metanol?",
-      "svar": "Kolvätet hålls bara ihop av van der Waals-krafter. Alkoholen hålls dessutom ihop av vätebindningar, som är mycket starkare."
-    },
-    {
-      "id": "k1-m4",
-      "type": "modell",
-      "niva": "fordjupning",
-      "fraga": "Varför behövs begreppet funktionell grupp?",
-      "svar": "Antalet kolföreningar är för stort för att lära sig var för sig. En grupp beter sig ungefär likadant oavsett vilken molekyl den sitter på, och därför kan man förutsäga egenskaper utan att känna ämnet."
-    }
-  ]
+  "modellkort": []
 }

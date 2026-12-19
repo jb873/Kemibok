@@ -1,0 +1,67 @@
+{
+  "avsnitt": 3,
+  "titel": "Isomerer och omättade kolväten",
+  "delkapitel": "kolvaten",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 3 (Isomerer och omättade kolväten), delkapitel Kolväten. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kolvaten/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Isomerer",
+      "svar": "Ämnen som har samma summaformel men olika strukturformel. De är olika ämnen med olika egenskaper."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alken",
+      "svar": "Ett kolväte med en dubbelbindning mellan två kolatomer. Namnen slutar på -en: eten, propen, buten."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkyn",
+      "svar": "Ett kolväte med en trippelbindning mellan två kolatomer. Namnen slutar på -yn: etyn, propyn, butyn."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mättat kolväte",
+      "svar": "Ett kolväte där kolatomerna bara har enkelbindningar och binder så många väteatomer som möjligt. Alkanerna är mättade."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Omättat kolväte",
+      "svar": "Ett kolväte med en dubbel- eller trippelbindning, där fler väteatomer skulle kunna bindas. Alkener och alkyner är omättade."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reaktiv",
+      "svar": "Ett ämne som lätt reagerar med andra ämnen. Omättade kolväten är mer reaktiva än mättade."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Additionsreaktion",
+      "svar": "En reaktion där två molekyler blir en, genom att en dubbel- eller trippelbindning öppnas."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Cis och trans",
+      "svar": "Två former av samma molekyl med en dubbelbindning. Atomgrupperna sitter på samma sida om dubbelbindningen (cis) eller på var sin sida (trans). Det är två olika ämnen."
+    }
+  ],
+  "modellkort": []
+}

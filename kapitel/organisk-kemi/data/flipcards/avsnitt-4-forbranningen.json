@@ -1,0 +1,74 @@
+{
+  "avsnitt": 4,
+  "titel": "Förbränningen",
+  "delkapitel": "fossila-branslen",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 4 (Förbränningen), delkapitel Fossila bränslen. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/fossila-branslen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fullständig förbränning",
+      "svar": "Förbränning med god tillgång på syre. Kolet blir koldioxid och vätet blir vatten."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ofullständig förbränning",
+      "svar": "Förbränning när syret inte räcker. Då bildas kolmonoxid eller sot."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolmonoxid",
+      "svar": "En giftig gas med en kolatom och en syreatom. Den bildas vid ofullständig förbränning."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sot",
+      "svar": "Kol som inte har reagerat alls vid en förbränning."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Katalysator",
+      "svar": "Ett ämne som får en reaktion att gå snabbare, och vid lägre temperatur, utan att självt förbrukas. Bilens katalysator renar avgaserna."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Växthuseffekten",
+      "svar": "Växthusgaserna i atmosfären håller kvar värme som jorden strålar ut. Utan dem skulle jorden vara omkring −18 °C i stället för 15 °C."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kväveoxider",
+      "svar": "Gaser som bildas när luftens kväve reagerar med syre vid höga temperaturer, till exempel i en motor."
+    },
+    {
+      "id": "k4-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Svaveldioxid",
+      "svar": "En gas som bildas när svavel i bränslet brinner. Den bidrar till surt regn."
+    },
+    {
+      "id": "k4-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Aktiveringsenergi",
+      "svar": "Den energi som krävs för att en reaktion ska komma igång. Den levereras till exempel av en tändsticka eller en gnista."
+    }
+  ],
+  "modellkort": []
+}
