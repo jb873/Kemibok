@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-19 (v1.5)
+**Senast uppdaterad:** 2026-12-19 (v1.6)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -306,6 +306,21 @@ Fysikbokens grind, och tecknet är en kemiregel. Se också `KOMPONENTER-INNEHALL
 
 ---
 
+## 10 — Grindar och skärmbilder: kontrollera ledigt minne först
+
+Joachim 2026-12-19, efter att datorn låst sig två gånger med fullt minne. Gäller Code i alla kemiordrar.
+
+- **Före varje grind och varje skärmbildskörning:** kontrollera att minst 4 GB minne är ledigt. Är det mindre:
+  starta inte, utan säg till Joachim, som stänger fönster.
+- **En körning i taget.** Kör en grind i taget och ingen skärmbildskörning samtidigt. Starta inte heller när en
+  annan sessions grind körs.
+- **Efteråt:** stäng alla webbläsare som körningen startade (headless Chrome och Chromium) och kontrollera att inga
+  finns kvar. Stäng bara det du själv har startat.
+- **Inga köskript.** Grinden körs direkt när laddaren sitter i och minnet räcker, inte via skript som väntar i
+  bakgrunden.
+
+---
+
 ## Öppna punkter — Code inventerar och rapporterar
 
 Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
@@ -325,6 +340,8 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 
 ## Revisionshistorik
 
+- **v1.6 (2026-12-19):** §10 tillagt – kontrollera att minst 4 GB minne är ledigt före varje grind och
+  skärmbildskörning, en körning i taget, stäng alla webbläsare efteråt, inga köskript (Joachim 2026-12-19).
 - **v1.5 (2026-12-19):** §2 flipcards är bara begreppskort (grundläggande och fördjupning); modellkort och
   formelkort används inte. Öva-sidan väntar på ett gemensamt utförande för flipcards och NP-liknande frågor. §8 Kortsvar
   utgår (Joachim 2026-12-19). Den tidigare texten i §2 och §8 finns i git-historiken. Öppna punkter: nr 8
