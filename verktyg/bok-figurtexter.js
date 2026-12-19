@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
  * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen).
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -931,6 +931,56 @@ module.exports = {
     "standard": "Raps kan bli biodiesel, men samma åker kan också ge mat.",
     "enkel": "Raps kan bli bränsle eller mat.",
     "alt": "Ett gult rapsfält i blom med en traktor och skog bakom."
+  },
+  // Organisk kemi D4 Alkoholer (arbetsordern Kap2-D4-A-C, 2026-12-19): figurerna k4-k1 … k4-k9 med bildtexterna och
+  // beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer och ordern §2. K3: tre
+  // skrivsätt (summaformel, kondenserad formel, strukturformel); bildtexten i Enkel som i Standard (Enkelmarkören), så den
+  // nya formuleringen av den gamla Enkeltexten (”Samma molekyl, tre skrivsätt …”) används inte; ”fyra sätt” → ”tre sätt” i
+  // beskrivningen. K7: bildtexten i Enkel som i Standard. Formlerna i beskrivningarna med nedsänkta siffror, som i Kolväten.
+  'k4-k1': {
+    "standard": "Hydroxylgruppen ersätter en väteatom. Kolkedjan är oförändrad.",
+    "enkel": "En enda väteatom byts ut — och ämnet blir något helt annat.",
+    "alt": "Till vänster metan med fyra väteatomer, varav en är markerad. Till höger metanol, där den markerade väteatomen ersatts av en OH-grupp med syreatomen i rött."
+  },
+  'k4-k2': {
+    "standard": "Alkoholserien följer alkanserien. Skillnaden i formeln är en syreatom.",
+    "enkel": "Varje alkan har en alkohol som motsvarighet. Namnet är detsamma plus -ol.",
+    "alt": "En tabell med de fyra första alkanerna till vänster och motsvarande alkoholer till höger. I alkoholnamnen är ändelsen -ol markerad och i formlerna är OH-gruppen markerad i rött."
+  },
+  'k4-k3': {
+    "standard": "Summaformeln räknar atomerna, den kondenserade formeln visar gruppen, och strukturformeln visar allt.",
+    "enkel": "Summaformeln räknar atomerna, den kondenserade formeln visar gruppen, och strukturformeln visar allt.",
+    "alt": "Etanol visad på tre sätt: summaformeln C₂H₆O, den kondenserade formeln C₂H₅OH, och längst ner den fullständiga strukturformeln utritad med alla atomer."
+  },
+  'k4-k4': {
+    "standard": "Kokpunkten skiljer sig med över hundra grader trots att molekylerna har nästan lika många atomer.",
+    "enkel": "Alla alkanerna är gaser. Alla alkoholerna är vätskor. Skillnaden är en OH-grupp.",
+    "alt": "Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över."
+  },
+  'k4-k5': {
+    "standard": "I levern omvandlas metanol till myrsyra, som skadar synnerven och näthinnan.",
+    "enkel": "Det farliga är inte metanolen själv, utan vad kroppen gör med den.",
+    "alt": "Tre steg. Metanolmolekylen, en pil märkt i levern, myrsyramolekylen, och sist ett öga där synnerven är markerad."
+  },
+  'k4-k6': {
+    "standard": "Jästsvampen bryter ner glukos utan syre och bildar etanol och koldioxid.",
+    "enkel": "Följ de sex kolatomerna. Fyra hamnar i etanolen, två i koldioxiden.",
+    "alt": "En jästcell som tar in en glukosmolekyl och avger två etanolmolekyler, två koldioxidmolekyler och energi. Sex kolatomer följs som mörka prickar från glukosen till produkterna."
+  },
+  'k4-k7': {
+    "standard": "Hydroxylgruppen samverkar med vatten, kolvätedelen med opolära ämnen.",
+    "enkel": "Hydroxylgruppen samverkar med vatten, kolvätedelen med opolära ämnen.",
+    "alt": "En etanolmolekyl delad av en streckad linje. Till vänster kolvätedelen mot grått fält, till höger hydroxylgruppen mot blått fält, med vattenmolekyler som dras mot den."
+  },
+  'k4-k8': {
+    "standard": "Iskristallen kräver ett regelbundet mönster. Glykolmolekylerna stör det, och därför sjunker fryspunkten.",
+    "enkel": "Glykolen lägger sig i vägen så att vattnet inte kan bli is.",
+    "alt": "Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts."
+  },
+  'k4-k9': {
+    "standard": "Antalet hydroxylgrupper avgör både kokpunkten och hur starkt ämnet samverkar med vatten.",
+    "enkel": "Fler OH-grupper, högre kokpunkt. Följ ringarna.",
+    "alt": "Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten."
   }
 };
 

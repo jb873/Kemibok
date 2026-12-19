@@ -1,6 +1,6 @@
 {
   "delkapitel": "kemi-kolatomen",
-  "_kommentar": "Elevboken för Avsnitt I. Kolatomen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 5, B 2, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "_kommentar": "Elevboken för Avsnitt I. Kolatomen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v4.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 5, B 2, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
   "avsnitt": [
     {
       "id": "a1_kolatomen",

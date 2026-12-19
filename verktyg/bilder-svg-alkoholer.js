@@ -8,6 +8,10 @@
 //
 // Palett: konturer/text #2d4a35, signaturfärg #5a9668, kol #3a3a3a, syre #C0392B, väte #f5f0e4, vätska #a8c4d8, grått #8A8A8A,
 // energi #e8c547. Bokstavsstil (KOMPONENTER 9.5). Genomgående: syreatomen (och OH i formler) i #C0392B – kontrolleras sist.
+//
+// Arbetsordern Kap2-D4-A-C (2026-12-18): k4-k3 visar tre skrivsätt, summaformel, kondenserad formel och strukturformel
+// (”Molekylformel” → ”Summaformel”, den utskrivna formeln CH₃–CH₂–OH borttagen). De två formlerna står centrerade i var sin
+// halva, så att ingen tom kolumn blir kvar, och strukturformeln står kvar under dem. Övriga bilder oförändrade.
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROT = path.join(__dirname, '..');
@@ -103,18 +107,18 @@ const ring = (x, y, r, tag = '') => cirkel(x, y, r, 'none', SIGN, 1.4, `data-rin
 
 // ---------- K3. Tre sätt att skriva etanol (1.2) ----------
 {
-  const W = 780, HH = 340, K = W / 3;
+  const W = 780, HH = 340, K = W / 2;   // två kolumner (arbetsordern Kap2-D4-A-C: den utskrivna formeln borttagen)
   let ut = '';
-  [['Molekylformel', sub('C₂H₆O'), 'räknar atomerna'], ['Kondenserad formel', formelOH('C₂H₅OH'), 'visar gruppen'], ['Utskriven formel', sub('CH₃') + '–' + sub('CH₂') + '–' + `<tspan fill="${SYRE}" data-oh="1">OH</tspan>`, 'visar ordningen']].forEach(([rub, f, under], i) => {
+  [['Summaformel', sub('C₂H₆O'), 'räknar atomerna'], ['Kondenserad formel', formelOH('C₂H₅OH'), 'visar gruppen']].forEach(([rub, f, under], i) => {
     const x = K * (i + 0.5);
     ut += txt(x, 34, rub, `font-size="14" font-style="italic" fill="${SIGN}"`) + txt(x, 90, f, `font-size="30" data-skrivsatt="${i + 1}"`) + txt(x, 122, under, 'font-size="13" font-style="italic"');
   });
   ut += linje(40, 150, W - 40, 150, INK, 1);
   const m = etanol(W / 2 - 1.5 * DX, 232);
-  ut += rita(m, { tag: 'data-skrivsatt="4"' });
+  ut += rita(m, { tag: 'data-skrivsatt="3"' });
   ut += txt(W / 2, 178, 'Strukturformel', `font-size="14" font-style="italic" fill="${SIGN}"`);
   ut += txt(W / 2, 316, 'och så här ser den ut utritad – alla atomer och alla bindningar', 'font-size="13" font-style="italic"');
-  skriv('k4-k3.svg', W, HH, 'Etanol visad på fyra sätt: molekylformeln C2H6O, den kondenserade formeln C2H5OH, den utskrivna formeln CH3–CH2–OH, och längst ner den fullständiga strukturformeln utritad med alla atomer', ut);
+  skriv('k4-k3.svg', W, HH, 'Etanol visad på tre sätt: summaformeln C2H6O, den kondenserade formeln C2H5OH, och längst ner den fullständiga strukturformeln utritad med alla atomer', ut);
 }
 
 // ---------- K4. Kokpunkt: alkan mot alkohol (1.3) ----------
@@ -256,10 +260,11 @@ const rakna = m => ({ C: m.atomer.filter(a => a.t === 'C').length, H: m.atomer.f
   kolla('K2 markeringar', (s.match(/data-oh="1">OH<\/tspan>/g) || []).length === 4 && (s.match(/data-ol="1">ol<\/tspan>/g) || []).length === 4, '4 × OH i rött, 4 × -ol i signaturfärg');
 }
 { // K3
-  const s = las('k4-k3.svg'); const e4 = element(s, e => e['data-skrivsatt'] === '4');
+  const s = las('k4-k3.svg'); const e3 = element(s, e => e['data-skrivsatt'] === '3');
   const t = k => (s.match(new RegExp(`data-skrivsatt="${k}"[^>]*>(.*?)</text>`)) || [])[1].replace(/<[^>]+>/g, '');
   const rak = txt_ => { const c = (txt_.match(/C(\d*)/g) || []).reduce((a, x) => a + (+x.slice(1) || 1), 0), h = (txt_.match(/H(\d*)/g) || []).reduce((a, x) => a + (+x.slice(1) || 1), 0), o = (txt_.match(/O(\d*)/g) || []).reduce((a, x) => a + (+x.slice(1) || 1), 0); return `${c} C, ${h} H, ${o} O`; };
-  kolla('K3 fyra skrivsätt', [1, 2, 3].every(k => rak(t(k)) === '2 C, 6 H, 1 O') && antalAtom(e4, 'C') === 2 && antalAtom(e4, 'H') === 6 && antalAtom(e4, 'O') === 1, `${t(1)} → ${rak(t(1))}; ${t(2)} → ${rak(t(2))}; ${t(3)} → ${rak(t(3))}; utritad ${antalAtom(e4, 'C')} C, ${antalAtom(e4, 'H')} H, ${antalAtom(e4, 'O')} O`);
+  kolla('K3 tre skrivsätt', [1, 2].every(k => rak(t(k)) === '2 C, 6 H, 1 O') && antalAtom(e3, 'C') === 2 && antalAtom(e3, 'H') === 6 && antalAtom(e3, 'O') === 1, `${t(1)} → ${rak(t(1))}; ${t(2)} → ${rak(t(2))}; utritad ${antalAtom(e3, 'C')} C, ${antalAtom(e3, 'H')} H, ${antalAtom(e3, 'O')} O`);
+  kolla('K3 summaformel', /Summaformel/.test(s) && !/Molekylformel|molekylformel|Utskriven|utskrivna|CH3–CH2/.test(s), 'etiketten Summaformel, ingen molekylformel och ingen utskriven formel (arbetsordern Kap2-D4-A-C)');
   kolla('K3 bindningar', perC(etanol(0, 0)).every(x => x === 4) && perO(etanol(0, 0)).every(x => x === 2), 'kolatomer 4 streck, syreatom 2 (data)');
 }
 { // K4

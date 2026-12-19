@@ -1,6 +1,6 @@
 {
   "delkapitel": "kemi-fossila-branslen",
-  "_kommentar": "Elevboken för Avsnitt III. Fossila bränslen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 2, D 2, E 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "_kommentar": "Elevboken för Avsnitt III. Fossila bränslen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v4.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 2, D 2, E 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
   "avsnitt": [
     {
       "id": "a3_fossila-branslen",
@@ -51,6 +51,11 @@
           "id": "q_d3e_2",
           "typ": "grund",
           "fraga": "Vilka nackdelar har biobränslen?"
+        },
+        {
+          "id": "q_d3e_3",
+          "typ": "grund",
+          "fraga": "Vilka fördelar och nackdelar finns det med etanol som bränsle?"
         }
       ]
     }

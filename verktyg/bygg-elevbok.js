@@ -1,14 +1,16 @@
 // bygg-elevbok.js – Elevboken i läs-sidornas delkapitel, som i Fysikboken (Joachim 2026-12-17, alternativ A): Materias åtta
 // delkapitel och Organisk kemis Kolatomen och Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18, "på samma sätt som för Materia")
-// och Fossila bränslen (arbetsordern Kap2-D3-A-E, 2026-12-18).
+// och Fossila bränslen (arbetsordern Kap2-D3-A-E, 2026-12-18) och Alkoholer (arbetsordern Kap2-D4-A-C, 2026-12-19).
 //
 //   node verktyg/bygg-elevbok.js           skriver data/fragor.json och elevbok.html i varje delkapitel
 //   node verktyg/bygg-elevbok.js --koll    skriver inget, säger om filerna skiljer sig från källan
 //
 // Källorna (Joachims elevböcker), en per kapitel, med "## N Delkapitel", "### X Text" och frågorna som punkter:
 //   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (godkänd 2026-12-17)
-//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md (godkänd 2026-12-18), avsnitten 1 Kolatomen,
-//   2 Kolväten och 3 Fossila bränslen (text A–E). Kolatomen och Kolväten är oförändrade från v1 (v1 i original/). Ett
+//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v4.md (godkänd 2026-12-18), avsnitten 1 Kolatomen,
+//   2 Kolväten, 3 Fossila bränslen (text A–E) och 4 Alkoholer (text A–C). v4 flyttar frågan om etanol som bränsle från
+//   Alkoholer till Fossila bränslen E och märker förslagen i Kolatomen och Kolväten **[godkänd]**; frågetexterna där är
+//   oförändrade från v1 (v1 och v3 i original/). Ett
 //   delkapitel får elevboken när det är en läs-sida (har delkapitel.js); "### Flyttas ut ur Kolatomen" läses inte.
 //
 // Som i Fysikboken (Rörelse och kraft, Fysik/README.md "Elevboken"):
@@ -33,11 +35,15 @@ const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
 const KAPITEL = [
   { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md', godkand: '2026-12-17' },
-  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v3.md', godkand: '2026-12-18' }
+  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v4.md', godkand: '2026-12-18' }
 ];
 const KOLL = process.argv.includes('--koll');
 
 const MARK = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)\]\*\*(\s*\([^()]*\))?/g;
+// Arbetsordern Kap2-D4-A-C (Elevbok v4): frågetexten utan markeringarna och utan texten efter dem (”Ny fråga (NP vt15:6).”);
+// allt från den första markeringen till radens slut tas bort. En fråga som fortsätter på en indragen rad (”**[flyttad]** (från
+// Alkoholer, där texten bara tar upp / kemin och hänvisar hit)”) läses som en rad.
+const MARK_TILL_SLUT = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)(?:: [^\]]*)?\]\*\*[\s\S]*$/;
 const STRYK = [' (Radon tas bara upp kort här, resten i Hållbar utveckling.)', ' (”leds elektrisk i metallbindningar”)',
   ' (Användningen besvaras i text B.)', ' Texten förklarar polymerisationen utförligt med bild, men elevboken frågar inte efter den.'];
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
@@ -63,14 +69,16 @@ for (const rad of fs.readFileSync(KALLA, 'utf8').replace(/\r/g, '').split('\n'))
   else if (/^## /.test(rad)) { dk = null; text = null; }
   else if (dk && (m = /^### ([A-E]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
   else if (/^### /.test(rad)) text = null;             // en rubrik som inte är en text (Organisk kemi: "Flyttas ut ur Kolatomen")
-  else if (text && (m = /^- (.+)$/.exec(rad))) {
-    let f = m[1].replace(MARK, '');
-    for (const s of STRYK) f = f.split(s).join('');
-    f = f.trim();
-    if (/\*\*|\[|\]/.test(f)) fel.push(`markering kvar: ${f}`);
-    text.fragor.push(f);
-  }
+  else if (text && (m = /^- (.+)$/.exec(rad))) text.fragor.push(m[1]);
+  else if (text && text.fragor.length && /^  +\S/.test(rad)) text.fragor[text.fragor.length - 1] += ' ' + rad.trim();
 }
+for (const d of Object.values(kalla)) for (const t of d.texter) t.fragor = t.fragor.map(raa => {
+  let f = raa.replace(MARK_TILL_SLUT, '').replace(MARK, '');
+  for (const s of STRYK) f = f.split(s).join('');
+  f = f.trim();
+  if (/\*\*|\[|\]/.test(f)) fel.push(`markering kvar: ${f}`);
+  return f;
+});
 
 const skrivOm = (fil, innehall) => {
   const fore = fs.existsSync(fil) ? fs.readFileSync(fil, 'utf8').replace(/\r/g, '') : null;

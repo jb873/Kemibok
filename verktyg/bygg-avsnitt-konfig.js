@@ -167,30 +167,11 @@ const AVSNITT_KOLVATEN = { 1: {}, 2: {}, 3: {}, 4: {} };
 // borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver;
 // byggfilerna ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
 const AVSNITT_FOSSILA = { 1: {}, 2: {}, 3: {}, 4: {}, 5: {} };
-// Organisk kemi 4 "Alkoholer" (arbetsorder 2026-09-18). Placering enligt bildspecen ("vid N:e rubriken", dk4-omskrivet-och-
-// bildspecar.md): på Standard efter första stycket under den rubriken; på Enkel/Fördjupning efter det stycke som bär samma
-// innehåll (samma princip som Fossila bränslen). Standard-texten levererades i chatten 2026-09-18 (dk4-bearbetade-texter.md);
-// på Standard följer K4, K5, K8 innehållet (stycket som nämner det bilden visar) i stället för första stycket under rubriken.
-const AVSNITT_ALKOHOLER = {
-  1: { dd: [],
-       bilder: {
-         'k4-k1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Gruppen –OH kallas **hydroxylgrupp**.', enkel: 'har formeln **CH₃OH**.', fordjupning: 'kolatom lika väl som en sockermolekyl med sex.' },
-         'k4-k2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: '**metan → metanol · etan → etanol · propan → propanol · butan → butanol**', enkel: 'Ändelsen **-ol** säger att det finns en', fordjupning: 'namn. Ämnena beter sig olika.' },
-         'k4-k3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'ytterligare ett skrivsätt, som ligger mitt emellan', enkel: 'Alla tre är samma molekyl. Skillnaden är hur mycket de visar.', fordjupning: 'inte har någon väteatom kvar att avge.' },
-         'k4-k4.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Samma mönster hos etan och etanol: **−89 °C** mot **+78 °C**.', enkel: 'Etan kokar vid ungefär **−89 °C**. Etanol kokar vid **+78 °C**.', fordjupning: 'gånger starkare** än van der Waals-krafterna.' }
-       } },
-  2: { dd: [],
-       bilder: {
-         'k4-k5.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Särskilt känsliga är **synnerven och näthinnan**.', enkel: 'är **synnerven och näthinnan** i ögat.', fordjupning: 'synnerven är en av kroppens mest energikrävande vävnader.' },
-         'k4-k6.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: '**C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ + energi**', enkel: 'En glukosmolekyl ger alltså **två** etanolmolekyler och **två** koldioxidmolekyler.', fordjupning: 'Utbytet blir **2 ATP** per glukosmolekyl. Ungefär en femtondel.' },
-         'k4-k7.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Etanol är ovanligt användbar som lösningsmedel', enkel: 'De flesta lösningsmedel kan bara det ena. Etanol kan båda.', fordjupning: 'Nedbrytningen sker i två steg, precis som för metanol.' }
-       } },
-  3: { dd: [{ slug: 'nobel', titel: 'Mannen som gjorde sprängämnet säkert', ikon: '🧨' }],   // djupdykning från 3.2 (ordern 2026-09-18)
-       bilder: {
-         'k4-k8.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Det kallas **fryspunktsnedsättning**.', enkel: 'Det kallas **fryspunktsnedsättning**.', fordjupning: 'Det har den inte. **Vilket löst ämne som helst** sänker fryspunkten.' },
-         'k4-k9.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: '**etanol 78 °C · glykol 197 °C · glycerol 290 °C**', enkel: 'Ju fler grupper, desto fler platser på molekylen som kan samverka med vattenmolekyler.', fordjupning: 'och därav glycerolens kokpunkt på 290 grader.' }
-       } }
-};
+// Organisk kemi 4 Alkoholer: sedan 2026-12-19 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D4-A-C), som
+// Kolatomen, Kolväten och Fossila bränslen. Avsnittssidorna, djupdykningen Nobel och deras bilder och ankare är borttagna;
+// bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards, kortsvar och kapitlets begreppsbank behöver;
+// byggfilerna ligger i original/bygg/ med de gamla leveransfilerna. Joachim beslutar om flipcards och kortsvar (rör dem inte).
+const AVSNITT_ALKOHOLER = { 1: {}, 2: {}, 3: {} };
 // Organisk kemi 5 "Organiska syror och estrar" (arbetsorder 2026-09-18). Placering enligt bildspecen ("vid N:e rubriken",
 // dk5-bildspecar.md), på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila och Alkoholer).
 // Avvikelser från rubriknumret (rapporterade): L2 under Standard-rubrik 2 (gruppen och dess fyra bindningar), inte 3 (namnen);
@@ -283,7 +264,8 @@ const DELKAPITEL = {
       'svavelsyra': 'finns redan i Syror och baser, syror avsnitt 5',
       'kväveoxider': 'finns redan i Syror och baser, försurning avsnitt 1',
       'försurning': 'finns redan i Syror och baser, försurning avsnitt 1' } } },
-  alkoholer: { titel: 'Alkoholer', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_ALKOHOLER,
+  alkoholer: { titel: 'Alkoholer', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'original/bygg', avsnitt: AVSNITT_ALKOHOLER,
+    lasSida: 'kapitel/organisk-kemi/delkapitel/alkoholer/ (verktyg/bygg-bok.js)',
     // kapitlets bank delas med de övriga delkapitlen: id-prefix a, avsnitt 13–15. Dubblettkontroll 2026-09-18 (Öva-ordern):
     // 28 kandidater mot 125 + 167 – två träffar: myrsyra (utesluten) och glycerol, som Alkoholer äger (Joachim 2026-09-18:
     // definitionen ska komma från det delkapitel som förklarar ämnet) – utesluts i Organiska syror och estrar i stället

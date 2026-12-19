@@ -50,6 +50,7 @@ const DK = {
   k1: { mapp: `${ORG}/kolatomen`, leverans: 'doc/leveranser/kolatomen' },
   k2: { mapp: `${ORG}/kolvaten`, leverans: 'doc/leveranser/kolvaten' },
   k3: { mapp: `${ORG}/fossila-branslen`, leverans: 'doc/leveranser/fossila-branslen' },
+  k4: { mapp: `${ORG}/alkoholer`, leverans: 'doc/leveranser/alkoholer' },
 };
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
@@ -60,6 +61,8 @@ const DK = {
 // (k3, arbetsordern Kap2-D3-A-E, 2026-12-18) likadant, med en ny indelning: serierna e … j följer de gamla avsnitten och k är
 // text E. k3-e2 (kretsloppen) och k3-j3 (metallerna i näringskedjan) används inte längre men ligger kvar i img/, eftersom
 // Hållbar utveckling kan behöva dem (ordern). k3-e4 är en modellbild i Fördjupningen (bara fordjupning i bok-figurtexter.js).
+// Alkoholer (k4, arbetsordern Kap2-D4-A-C, 2026-12-19) har en serie, k4-k1 … k4-k9, för alla tre texterna: text A har k1–k4,
+// text B k5–k7 och text C k8–k9.
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -113,6 +116,9 @@ const TEXTER = [
   ['k3', 'g', 'kol-och-naturgas', 'Kap2-D3-C-Kol-och-naturgas-alla-nivaer-v2.md', ['g3', 'g2', 'h1']],
   ['k3', 'h', 'forbranningen', 'Kap2-D3-D-Forbranningen-alla-nivaer-v2.md', ['h2', 'h3', 'j1', 'j2']],
   ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v2.md', ['k1', 'k2', 'k3']],
+  ['k4', 'k', 'alkoholer-har-en-hydroxylgrupp', 'Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v2.md', ['k1', 'k2', 'k3', 'k4']],
+  ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v2.md', ['k5', 'k6', 'k7']],
+  ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v2.md', ['k8', 'k9']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -171,6 +177,10 @@ const matteTex = s => s.replace(/(\d{1,3}(?: \d{3})+(?!\d)(?:,\d+)?|\d+(?:,\d+)?
 // ett matematiskt uttryck som i de gamla Kolväten-sidorna och i löptexten (lib-notation: \mathrm{C}_{n}\mathrm{H}_{2n+2},
 // aldrig \ce, KOMPONENTER DEL 9.5). Ett stycke som bara är formler med · emellan (Enkel: ”CH₄ · C₂H₆ · C₃H₈ · C₄H₁₀”) är
 // också en formel på egen rad: varje formel i \ce, punkten \cdot.
+// Alkoholer (arbetsordern Kap2-D4-A-C, 2026-12-19): ett stycke som är en hel kondenserad formel med streck och parentes
+// (glykolens HO–CH₂–CH₂–OH, glycerolens HO–CH₂–CH(OH)–CH₂–OH) är ingen reaktion men står på egen rad med \ce{}, så att
+// strecken och parentesen syns som i källan.
+const arKondenserad = s => s.includes('–') && /[₀-₉]/.test(s) && /^(?:[A-Z][a-z]?[₀-₉]*|\(|\)|–)+$/.test(s);
 const arFormelrad = s => s.includes(' · ') && /[₀-₉]/.test(s) && s.split(' · ').every(t => /^(?:[A-Z][a-z]?[₀-₉]*)+$/.test(t));
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
@@ -185,6 +195,7 @@ function formler(bocker) {
       if (b.typ === 'text' && arMatte(ren(b.text))) return { typ: 'text', text: `\\[${matteTex(ren(b.text))}\\]` };
       if (b.typ === 'text' && N.arAllmanFormel(ren(b.text))) return { typ: 'text', text: `\\[${N.allmanTex(ren(b.text))}\\]` };
       if (b.typ === 'text' && arFormelrad(ren(b.text))) return { typ: 'text', text: `\\[${ren(b.text).split(' · ').map(t => `\\ce{${N.ceify(t)}}`).join(' \\cdot ')}\\]` };
+      if (b.typ === 'text' && arKondenserad(ren(b.text))) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
       if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };

@@ -1,0 +1,48 @@
+{
+  "delkapitel": "kemi-alkoholer",
+  "_kommentar": "Elevboken för Avsnitt IV. Alkoholer, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v4.md (Joachim, godkänd 2026-12-18), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 3, B 2, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a4_alkoholer",
+      "nummer": 4,
+      "titel": "Alkoholer",
+      "fragor": [
+        {
+          "id": "q_d4a_1",
+          "typ": "grund",
+          "fraga": "Hur är alkoholer uppbyggda?"
+        },
+        {
+          "id": "q_d4a_2",
+          "typ": "grund",
+          "fraga": "Vilka är alkoholers egenskaper? Vad betyder ”lika löser lika”? Hur fungerar alkoholers löslighet?"
+        },
+        {
+          "id": "q_d4a_3",
+          "typ": "grund",
+          "fraga": "Varför kokar alkoholer vid högre temperatur än kolväten, och varför kokar etanol högre än metanol?"
+        },
+        {
+          "id": "q_d4b_1",
+          "typ": "grund",
+          "fraga": "Hur är metanol uppbyggt? Vilka egenskaper har metanol? Vad kallas metanol?"
+        },
+        {
+          "id": "q_d4b_2",
+          "typ": "grund",
+          "fraga": "Hur är etanol uppbyggt? Vilka egenskaper har etanol? Vad betyder denaturerad?"
+        },
+        {
+          "id": "q_d4c_1",
+          "typ": "grund",
+          "fraga": "Vad är en tvåvärd alkohol? Hur är de uppbyggda? Hur är glykol uppbyggd? Vilket är glykolens vardagliga användningsområde?"
+        },
+        {
+          "id": "q_d4c_2",
+          "typ": "grund",
+          "fraga": "Vad är en trevärd alkohol? Hur är de uppbyggda? Hur är glycerol uppbyggd? Vilket är glycerolens vardagliga användningsområde?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,141 +1,18 @@
-// satt-ihop-alkoholer.js – sätter ihop byggfiler för Organisk kemi 4 "Alkoholer" ur leveransfilerna
-// (doc/leveranser/alkoholer/, framtagna ur Joachims arbetsfiler av verktyg/rensa-alkoholer.js):
-//   avsnitt-N.md                    (Standard: ingress före ---, "## N.X Titel", "### rubrik"; inga bildrutor)
-//   avsnitt-N-enkel-fordjupning.md  ("# 📗 ENKEL" [med "## Avsnittsingress" = Enkel-ingressen] / "# 📕 FÖRDJUPNING", "## N.X Titel")
-//   original/dk4-omskrivet-och-bildspecar.md  (bildspecar efter "# Bildspecar": "### K1 — Titel" + "*1.1, vid andra rubriken*", alla SVG)
-//   knapptitlar-och-ingresser.md    (valfri, Joachims beslut), karnpunkter.md (valfri), flipcards.md/kortsvar.md (valfria)
-// → doc/leveranser/alkoholer/bygg/… i bygg-avsnitt.js-format. Bildankare per nivå ligger i bygg-avsnitt-konfig.js.
-// Kör: node verktyg/satt-ihop-alkoholer.js [N…], sedan node verktyg/bygg-avsnitt.js alkoholer N.
-// Kopia av satt-ihop-fossila.js (arbetsorder 2026-09-18) med bildspecar ur omskrivet-filen, Enkel-ingress ur nivåfilen och
-// k4-prefix; övriga regler lika.
+// satt-ihop-alkoholer.js – sätter ihop byggfilerna för Alkoholers flipcards och kortsvar (Organisk kemi 4):
+//   doc/leveranser/alkoholer/flipcards.md, kortsvar.md → doc/leveranser/alkoholer/original/bygg/flipcards.md och kortsvar.md,
+//   som verktyg/bygg-flipcards.js och bygg-kortsvar.js läser. Kör: node verktyg/satt-ihop-alkoholer.js
+// Sedan 2026-12-19 är Alkoholer en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D4-A-C), som Kolatomen,
+// Kolväten och Fossila bränslen. Delen som satte ihop byggfilerna till de gamla avsnittssidorna (avsnitt-N.md med kärnpunkter,
+// knapptitlar, bildspecar och djupdykningen) är borttagen, liksom verktyg/rensa-alkoholer.js, som bara tog fram deras
+// leveransfiler; de gamla leveransfilerna och byggfilerna ligger i doc/leveranser/alkoholer/original/. Flipcards och kortsvar
+// är orörda tills Joachim beslutar om dem; avsnittens titlar läses fortfarande ur original/avsnitt-N.md.
 'use strict';
 const fs = require('fs'), path = require('path');
-const { arReaktion } = require('./lib-notation.js');
 const R = path.join(__dirname, '..', 'doc', 'leveranser', 'alkoholer');
-const UT = path.join(R, 'bygg');
+const UT = path.join(R, 'original', 'bygg');
 fs.mkdirSync(UT, { recursive: true });
 const finns = f => fs.existsSync(path.join(R, f));
 const norm = f => fs.readFileSync(path.join(R, f), 'utf8').replace(/\r\n/g, '\n');
-// slug per avsnitt (Code-förslag, Joachim 2026-09-18: "Behåll dina tre"). Hero-underrubriker och knapptitlar ur
-// knapptitlar-och-ingresser.md (Joachims beslut samma dag); sub här är bara reserv om filen saknas.
-const HUVUD = {
-  1: { slug: 'alkoholer-har-en-hydroxylgrupp', sub: 'gruppen som ändrar allt' },
-  2: { slug: 'metanol-och-etanol', sub: 'två molekyler, två helt olika öden' },
-  3: { slug: 'alkoholer-med-flera-hydroxylgrupper', sub: 'när en grupp inte räcker' }
-};
-const BOK = ['A', 'B', 'C'];
-let KORT = {}, SUB = {}, INGRESS = {};
-if (finns('knapptitlar-och-ingresser.md')) {
-  const KI = norm('knapptitlar-och-ingresser.md');
-  KORT = Object.fromEntries([...KI.matchAll(/^\| (\d)\.(\d) \| ([^|]+) \|$/gm)].map(m => [m[1] + '.' + m[2], m[3].trim()]));
-  SUB = Object.fromEntries([...KI.matchAll(/^\| (\d) \| ([^|]+) \|$/gm)].map(m => [m[1], m[2].trim()]));
-  INGRESS = Object.fromEntries([...KI.matchAll(/### Avsnitt (\d)\n\n([\s\S]*?)(?=\n\n###|\n\n## |$)/g)].map(m => [m[1], m[2].trim()]));
-}
-const KP = {};
-if (finns('karnpunkter.md')) {
-  for (const m of norm('karnpunkter.md').matchAll(/\n### (\d)\.(\d) [^\n]+\n\n((?:- [^\n]+\n)+)/g)) { KP[m[1] + '.' + m[2]] = m[3].trim(); }
-  const n = Object.values(KP).reduce((x, l) => x + l.split('\n').length, 0);   // ordern 2026-09-18: 9 underdelar × 5 = 45
-  if (Object.keys(KP).length !== 9 || n !== 45) throw new Error(`karnpunkter.md: ${Object.keys(KP).length} underdelar, ${n} punkter (väntat 9 × 5 = 45)`);
-  console.log(`karnpunkter.md: ${Object.keys(KP).length} underdelar × 5 = ${n} frågor`);
-}
-const rensa = t => t.split('\n').filter(l => !/^> /.test(l) && !/^\*ca \d+ ord\*$/.test(l.trim()) && !/^\*[^*]+undantaget[^*]*\*$/.test(l.trim()) && !/^\*{1,2}Djupdykning härifrån:/.test(l) && !/^Bildspecarna ligger inbakade i bildrutorna/.test(l) && !/^\*Fyra rubriker[^*]*\*$/.test(l.trim())).join('\n')   // även kursiv djupdykningsrad (avsnitt 3, djupdykningen inte skriven) och leveransnoten om bildspecar
-  .replace(/\n{3,}/g, '\n\n').trim();
-const fetaReaktioner = t => t.split(/\n\n+/).map(p => (!/\n/.test(p) && !/\*\*/.test(p) && arReaktion(p.trim(), { energi: true })) ? `**${p.trim()}**` : p).join('\n\n');   // "+ energi" som sista term (jäsningen, 2.2)
-
-const AVSNITT = process.argv.slice(2).map(Number).filter(Boolean);
-if (!AVSNITT.length) { for (let n = 1; finns(`avsnitt-${n}.md`); n++) { AVSNITT.push(n); } }
-for (const N of AVSNITT) {
-  if (!HUVUD[N]) throw new Error(`avsnitt ${N}: slug/underrubrik saknas i HUVUD`);
-  const std = norm(`avsnitt-${N}.md`);
-  const titel = std.match(/^# Avsnitt \d — ([^\n]+)/)[1].trim();
-  const intro = rensa(std.slice(std.indexOf('\n') + 1, std.search(/\n## \d\.1 /)).replace(/^---\s*$/gm, ''));   // allt före ## N.1; --- och leveransnot tas bort
-  const under = [...std.matchAll(/\n## (\d)\.(\d) ([^\n]+)\n([\s\S]*?)(?=\n## \d\.\d |$)/g)].map(m => ({ nr: +m[2], titel: m[3].trim(), text: m[4] }));
-  if (under.length !== 3) throw new Error(`avsnitt ${N}: ${under.length} underdelar i Standard`);
-  // bildrutor → bildspec + ankare (sista raden i stycket före rutan)
-  const specar = [];
-  for (const u of under) {
-    // bildrutor i två format: "> **Bild B1 — Namn** (SVG)" (avsnitt 1–2) och "> ### Bild C1 — Namn" + "> **SVG · placering: …**" (avsnitt 3, specen inbakad)
-    const delar = u.text.split(/\n(?=> (?:\*\*|### )Bild [A-Z]\d+)/);
-    let text = delar[0];
-    for (const d of delar.slice(1)) {
-      const ruta = d.match(/^((?:>[^\n]*\n?)+)/)[1]; const rest = d.slice(ruta.length);
-      const k = ruta.split('\n').map(l => l.replace(/^> ?/, '')).join('\n');
-      const h = k.match(/^\*\*Bild ([A-Z]\d+) — ([^*]+)\*\* \(([^)]+)\)/) || k.match(/^### Bild ([A-Z]\d+) — ([^\n]+)\n\*\*(SVG|AI)[^*]*\*\*/);
-      const f = (rub) => { const x = k.match(new RegExp('\\*\\*' + rub + ':\\*\\* ([\\s\\S]*?)(?=\\n\\n|\\n\\*\\*|$)')); return x[1].replace(/\s*\n\s*/g, ' ').trim(); };
-      const punkter = [...k.matchAll(/^- (.+)$/gm)].map(x => x[1].trim());
-      const fil = 'k4-' + h[1].toLowerCase() + (h[3].startsWith('AI') ? '.webp' : '.svg');
-      const fore = text.trim().split(/\n\n+/).pop().split('\n').pop().trim();
-      specar.push({ fil, underdel: BOK[u.nr - 1], namn: h[2].trim(), alt: f('Alt'), enkel: f('Bildtext Enkel'), standard: f('Bildtext Standard'), punkter, ankareStandard: fore, rubriker: (text.match(/^### /gm) || []).length });
-      text += rest;
-    }
-    u.text = rensa(text);
-    u.rubriker = (u.text.match(/^### /gm) || []).length;
-  }
-  // bildspecar ur original/dk4-omskrivet-och-bildspecar.md efter "# Bildspecar": "### K1 — Titel" + "*1.1, vid andra rubriken*" (alla SVG)
-  const BS = fs.readFileSync(path.join(R, 'original', 'dk4-omskrivet-och-bildspecar.md'), 'utf8').replace(/\r\n/g, '\n');
-  const BSdel = BS.slice(BS.indexOf('\n# Bildspecar\n'));
-  for (const b0 of BSdel.matchAll(/\n### ([A-Z]\d) — ([^\n]+)\n\*(\d)\.(\d), vid ([^*]+?)\*\n([\s\S]*?)(?=\n---\n|\n# )/g)) {
-    const b = [b0[0], b0[1], b0[2], 'SVG', b0[3], b0[4], b0[5], b0[6]];   // samma fältordning som i satt-ihop-fossila.js
-    if (+b[4] !== N) { continue; }
-    const k = b[7], f = (rub) => { const x = k.match(new RegExp('\\*\\*' + rub + ':\\*\\* ([\\s\\S]*?)(?=\\n\\n|\\n\\*\\*|$)')); if (!x) throw new Error(`bildspec ${b[1]}: ${rub} saknas`); return x[1].replace(/\s*\n\s*/g, ' ').trim(); };
-    const titta = k.match(/\*\*Titta efter \(endast Enkel\):\*\*\n((?:- [^\n]+\n?)+)/);
-    const punkter = titta ? [...titta[1].matchAll(/^- (.+)$/gm)].map(x => x[1].trim()) : [];
-    specar.push({ fil: 'k4-' + b[1].toLowerCase() + (b[3] === 'AI-bild' ? '.webp' : '.svg'), underdel: BOK[+b[5] - 1], namn: b[2].trim(), placering: b[6].trim(), alt: f('Alt'), enkel: f('Bildtext Enkel'), standard: f('Bildtext Standard'), punkter, ankareStandard: 'konfig' });
-  }
-  // Enkel och Fördjupning (valfria i förhandsbygget)
-  let enkel = null, fordj = null;
-  if (finns(`avsnitt-${N}-enkel-fordjupning.md`)) {
-    const ef = norm(`avsnitt-${N}-enkel-fordjupning.md`);
-    const enkelDel = ef.match(/\n# 📗 ENKEL\n([\s\S]*?)\n# 📕 FÖRDJUPNING\n/)[1], fordjDel = ef.match(/\n# 📕 FÖRDJUPNING\n([\s\S]*)$/)[1];
-    const ing = enkelDel.match(/## Avsnittsingress\n([\s\S]*?)\n---\n/);   // Enkel-ingressen levererad i nivåfilen (Alkoholer)
-    if (ing && !INGRESS[String(N)]) { INGRESS[String(N)] = rensa(ing[1]); }
-    const dela = del => [...del.matchAll(/\n## (\d)\.(\d) ([^\n]+)\n([\s\S]*?)(?=\n## \d\.\d |$)/g)].map(m => ({ nr: +m[2], titel: m[3].trim(), text: rensa(m[4].replace(/\n---\s*$/, '')) }));
-    enkel = dela(enkelDel); fordj = dela(fordjDel);
-    if (enkel.length !== 3 || fordj.length !== 3) throw new Error(`avsnitt ${N}: ${enkel.length} enkel, ${fordj.length} fördjupning`);
-    fordj.forEach(u => { if (!/\*\*Om modellen\.\*\*/.test(u.text)) throw new Error(`avsnitt ${N}.${u.nr}: "Om modellen" saknas`); });
-  }
-  const sub = SUB[String(N)] || HUVUD[N].sub;
-  let ut = `# Alkoholer, avsnitt ${N} — ${titel}
-## Byggfil, sammansatt av verktyg/satt-ihop-alkoholer.js ur avsnitt-${N}.md${enkel ? ` och avsnitt-${N}-enkel-fordjupning.md` : ' (bara Standard levererad – Enkel och Fördjupning utelämnade)'} – redigera inte här
-
-**Sökväg:** \`kapitel/organisk-kemi/delkapitel/alkoholer/avsnitt-${N}-${HUVUD[N].slug}.html\`
-**AVSNITT_ID:** \`a${N}_${HUVUD[N].slug}\`
-**Underrubrik i hero:** ${sub}
-
----
-
-## BILDSPECIFIKATIONER
-
-`;
-  for (const s of specar) {
-    ut += `### \`${s.fil}\` — underdel ${s.underdel}, alla nivåer\n\n${s.namn}. Placering: ${s.placering} (dk4-omskrivet-och-bildspecar.md); ankare per nivå i bygg-avsnitt-konfig.js.\n\n**Alt-text:** ${s.alt}\n\n**Bildtext Enkel:** ${s.enkel}\n\n**Bildtext Standard:** ${s.standard}\n\n### Bildguide (endast Enkel)\n${s.punkter.map(p => '- ' + p).join('\n')}\n\n`;
-  }
-  ut += '---\n';
-  for (let i = 0; i < 3; i++) {
-    const X = BOK[i], u = under[i];
-    const stdText = (i === 0 && intro ? intro + '\n\n' : '') + u.text;
-    const kort = KORT[N + '.' + u.nr] || u.titel;
-    const kp = KP[N + '.' + u.nr] ? `## Kärnpunkter (Enkel)\n\n${KP[N + '.' + u.nr]}\n\n## Kärnpunkter (Standard)\n\n${KP[N + '.' + u.nr]}\n\n` : '';
-    ut += `\n# UNDERDEL ${X} — ${kort}\n\n${kp}---\n\n`;
-    if (enkel) {
-      const e = enkel[i]; if (e.nr !== u.nr) throw new Error('underdelsnummer stämmer inte');
-      const enkelText = (i === 0 && INGRESS[String(N)] ? INGRESS[String(N)] + '\n\n' : '') + e.text;
-      ut += `## ${X} — ENKEL\n\n${fetaReaktioner(enkelText)}\n\n---\n\n`;
-    }
-    ut += `## ${X} — STANDARD\n\n${fetaReaktioner(stdText)}\n\n---\n`;
-    if (fordj) {
-      const fd = fordj[i]; if (fd.nr !== u.nr) throw new Error('underdelsnummer stämmer inte');
-      ut += `\n## ${X} — FÖRDJUPNING\n\n### ${fd.titel}\n\n${fetaReaktioner(fd.text)}\n\n---\n`;
-    }
-  }
-  fs.writeFileSync(path.join(UT, `avsnitt-${N}.md`), ut);
-  // kontrollräkning (ordern §0): underdelar, mellanrubriker per underdel, bilder per underdel och typ
-  const perU = under.map(u => u.rubriker), bilderPerU = under.map(u => specar.filter(s => s.underdel === BOK[u.nr - 1]).length);
-  const svg = specar.filter(s => s.fil.endsWith('.svg')).length;
-  console.log(`bygg/avsnitt-${N}.md: ${titel} | nivåer: ${enkel ? 'Enkel + ' : ''}Standard${fordj ? ' + Fördjupning' : ''} | kärnpunkter: ${Object.keys(KP).length ? 'ja' : 'nej'} | knapptitlar: ${Object.keys(KORT).length ? 'ur knapptitlar-och-ingresser.md' : 'långa rubriker (provisoriskt)'}`);
-  console.log(`   underdelar ${under.length} | mellanrubriker ${perU.reduce((a, b) => a + b, 0)} (${perU.join(' + ')}) | bilder ${specar.length} (${bilderPerU.join(' + ')}) = ${svg} SVG + ${specar.length - svg} AI`);
-  specar.forEach(s => console.log(`   ${s.fil} (${s.underdel}) ${s.placering}`));
-}
 
 // ---------- Öva (arbetsorder 6, 2026-09-16): flipcards.md → bygg/flipcards.md; kortsvar.md → bygg/kortsvar.md när den finns ----------
 // Samma leveransformat som Kolatomen (satt-ihop-kolatomen.js): "# Avsnitt N — Titel", "## Begreppskort, grundlaggande" osv.,
@@ -143,7 +20,7 @@ for (const N of AVSNITT) {
 // "*Kontrollera mot banken …*" tas bort. Begreppskortens framsida = termen, baksida = definitionen.
 if (finns('flipcards.md')) {
   const fc = norm('flipcards.md');
-  const TITLAR = {}; for (const N of [1, 2, 3]) { if (finns(`avsnitt-${N}.md`)) TITLAR[N] = norm(`avsnitt-${N}.md`).match(/^# Avsnitt \d — ([^\n]+)/)[1].trim(); }
+  const TITLAR = {}; for (const N of [1, 2, 3]) { if (finns(`original/avsnitt-${N}.md`)) TITLAR[N] = norm(`original/avsnitt-${N}.md`).match(/^# Avsnitt \d — ([^\n]+)/)[1].trim(); }
   let fut = `# Flipcards — delkapitel Alkoholer (byggfil)\n\n> Sammansatt av verktyg/satt-ihop-alkoholer.js ur flipcards.md – redigera inte här.\n> Framsidan på begreppskorten är termen; baksidan definitionen. Bankformuleringar under Begreppsbanken.\n`;
   const bankRader = []; const fcAntal = { b: 0, m: 0, bg: 0, bf: 0, mg: 0, mf: 0, formel: 0 }; const perAvsnitt = {};
   for (const a of fc.matchAll(/\n# Avsnitt (\d)(?: — [^\n]*)?\n([\s\S]*?)(?=\n# Avsnitt |\n---\n\n## Att kontrollera|$)/g)) {
@@ -185,7 +62,7 @@ if (finns('kortsvar.md')) {
   const allmanCe = t => t.replace(/([A-Z][a-z]?)([₀-₉ₙ₊₋]*)/g, (_, el, ix) => el + (ix ? `_{$${[...ix].map(c => SUBN[c]).join('')}$}` : ''));
   const allmanPlain = t => t.replace(/[₀-₉ₙ₊₋]/g, c => SUBN[c]);
   const ks = norm('kortsvar.md');
-  const TITLAR = {}; for (const N of [1, 2, 3]) { if (finns(`avsnitt-${N}.md`)) TITLAR[N] = norm(`avsnitt-${N}.md`).match(/^# Avsnitt \d — ([^\n]+)/)[1].trim(); }
+  const TITLAR = {}; for (const N of [1, 2, 3]) { if (finns(`original/avsnitt-${N}.md`)) TITLAR[N] = norm(`original/avsnitt-${N}.md`).match(/^# Avsnitt \d — ([^\n]+)/)[1].trim(); }
   let kut = `# Kortsvar — delkapitel Alkoholer (byggfil)\n\n> Sammansatt av verktyg/satt-ihop-alkoholer.js ur kortsvar.md – redigera inte här. Blockform (KEMI-TILLAGG §8).\n`;
   const ksAntal = {}, perAvsnitt = {};
   for (const a of ks.matchAll(/\n# Avsnitt (\d)(?: — [^\n]*)?\n([\s\S]*?)(?=\n# Avsnitt |\n---\n\n## Att kontrollera|$)/g)) {
