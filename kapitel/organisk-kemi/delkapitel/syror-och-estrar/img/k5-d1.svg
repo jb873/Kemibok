@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img" aria-labelledby="t">
   <title id="t">Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.</title>
+<g transform="translate(0 -36)" data-beskuren="36">
   <line x1="83" y1="110" x2="103" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="attiksyra"/>
   <line x1="70" y1="97" x2="70" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="attiksyra"/>
   <line x1="70" y1="123" x2="70" y2="135" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="attiksyra"/>
@@ -67,4 +68,5 @@
   <text x="882" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">jonbindning</text>
   <text x="926" y="276.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-salt="natriumklorid">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
   <text x="818" y="336" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">natriumklorid, koksalt</text>
+</g>
 </svg>

@@ -1005,7 +1005,7 @@ module.exports = {
   'k5-l4': {
     "standard": "I en svag syra är de flesta molekylerna oförändrade vid varje given tidpunkt.",
     "enkel": "Bara en av tjugo molekyler har avgett sin vätejon. Resten är hela.",
-    "alt": "Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en etanoatjon och en vätejon."
+    "alt": "Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en acetatjon och en vätejon."
   },
   'k5-a1': {
     "standard": "Väteatomen på karboxylgruppens syre lossnar som vätejon. Elektronen stannar kvar, och resten blir en negativ jon.",

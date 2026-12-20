@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-20 (v1.7)
+**Senast uppdaterad:** 2026-12-20 (v1.8)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -318,6 +318,9 @@ Joachim 2026-12-19, efter att datorn låst sig två gånger med fullt minne. Gä
   finns kvar. Stäng bara det du själv har startat.
 - **Inga köskript.** Grinden körs direkt när laddaren sitter i och minnet räcker, inte via skript som väntar i
   bakgrunden.
+- **Underagenter:** varje uppdrag till en underagent som kan starta en webbläsare (rendering, skärmbilder, grind)
+  ska innehålla minnesregeln uttryckligen: kontrollera ledigt minne först och avstå under 4 GB ledigt, och stäng
+  webbläsaren efteråt (Joachim 2026-12-20).
 
 ---
 
@@ -353,6 +356,8 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 
 ## Revisionshistorik
 
+- **v1.8 (2026-12-20):** §10 – varje uppdrag till en underagent ska innehålla minnesregeln uttryckligen (avstå
+  under 4 GB ledigt, stäng webbläsaren efteråt), efter att en underagent renderade figurer med 3,77 GB ledigt.
 - **v1.7 (2026-12-20):** §11 tillagt – dubbletter mellan kapitlens begreppsbanker är tillåtna, inom ett kapitel finns
   varje begrepp en gång (Joachim 2026-12-20). Ersätter regeln från 2026-09-15 för kemin.
 - **v1.6 (2026-12-19):** §10 tillagt – kontrollera att minst 4 GB minne är ledigt före varje grind och

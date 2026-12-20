@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 277" width="960" height="277" role="img" aria-labelledby="t">
   <title id="t">Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre</title>
+<g transform="translate(0 -123)" data-beskuren="123">
   <line x1="40" y1="210" x2="650" y2="210" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
   <line x1="670" y1="210" x2="930" y2="210" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
   <line x1="660" y1="218" x2="670" y2="202" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-avbrott="1"/>
   <line x1="670" y1="218" x2="680" y2="202" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-avbrott="1"/>
   <ellipse cx="80" cy="150" rx="30" ry="15" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="myrsyra"/>
   <text x="80" y="155" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-syra="myrsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <line x1="36" y1="150" x2="50" y2="150" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bind="C-H" data-syra="myrsyra"/>
+  <text x="28" y="155" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-atom="H" data-syra="myrsyra">H</text>
   <text x="80" y="240" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">myrsyra</text>
   <text x="80" y="266" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13">1 kolatom</text>
   <rect x="46" y="278" width="68" height="22" fill="#a8c4d8" rx="11" data-tillstand="vätska"/>
@@ -46,4 +49,5 @@
   <text x="700" y="293"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#fff">fast</text>
   <text x="700" y="322" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">stearinljus</text>
   <text x="480" y="386" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">karboxylgruppen är densamma i alla fem</text>
+</g>
 </svg>

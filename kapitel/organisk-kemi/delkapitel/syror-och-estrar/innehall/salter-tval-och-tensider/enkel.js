@@ -27,7 +27,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'I text A läste du att en organisk syra kan lämna ifrån sig en vätejon, \\(\\ce{H+}\\). Kvar blir en negativ jon. Ättiksyra blir acetatjon, \\(\\ce{CH3COO-}\\). En sådan jon kallas *karboxylatjon*.' },
         { typ: 'text', text: 'Om en positiv metalljon tar vätejonens plats bildas ett salt. Natriumjoner och acetatjoner bildar saltet *natriumacetat*. Jonerna hålls ihop av jonbindningar, precis som i koksalt.' },
         // [BILD K1: ny k5-d1, Ett salt av en organisk syra. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-d1.svg', bredd: 960, hojd: 360, beskrivning: 'Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.', bildtext: 'Acetatjonen och natriumjonen bildar saltet natriumacetat, precis som kloridjonen och natriumjonen bildar koksalt.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d1.svg', bredd: 960, hojd: 316, beskrivning: 'Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.', bildtext: 'Acetatjonen och natriumjonen bildar saltet natriumacetat, precis som kloridjonen och natriumjonen bildar koksalt.' },
         { typ: 'rubrik', text: 'Namnen slutar på -⁠at' },
         { typ: 'text', text: 'Du känner redan till joner som heter nitrat och sulfat. Jonerna från organiska syror slutar också på -⁠at:' },
         { typ: 'punkter', punkter: [
@@ -60,7 +60,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\text{fett} + \\text{natriumhydroxid} \\rightarrow \\text{tvål} + \\text{glycerol}\\]' },
         { typ: 'text', text: 'Reaktionen kallas *förtvålning*.' },
         // [BILD K2: ny k5-d2, Förtvålning. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-d2.svg', bredd: 900, hojd: 660, beskrivning: 'En fettmolekyl kokas med natriumhydroxid. De tre esterbindningarna bryts. Det bildas glycerol och tre fettsyrajoner som tillsammans med natriumjoner är tvål.', bildtext: 'Fettet delas i glycerol och tre delar tvål.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d2.svg', bredd: 900, hojd: 637, beskrivning: 'En fettmolekyl kokas med natriumhydroxid. De tre esterbindningarna bryts. Det bildas glycerol och tre fettsyrajoner som tillsammans med natriumjoner är tvål.', bildtext: 'Fettet delas i glycerol och tre delar tvål.' },
         { typ: 'rubrik', text: 'Tvål gav bättre hygien' },
         { typ: 'text', text: 'Människor har gjort tvål i tusentals år. På 1800-talet började man göra tvål i fabriker. Då kunde fler köpa tvål. Hygienen blev bättre, och färre blev sjuka av smitta.' }
       ]
@@ -73,7 +73,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Huvudet är laddat. Det dras till vatten. Den delen kallas *hydrofil*, som betyder vattenvänlig.' },
         { typ: 'text', text: 'Svansen är en lång kolkedja. Den dras till fett. Den delen kallas *hydrofob*. Den är fettvänlig.' },
         // [BILD K3: ny k5-d3, Tvålens jon. Som i Standard. Bildtext Enkel: ”Huvudet dras till vatten. Svansen dras till fett.”]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-d3.svg', bredd: 700, hojd: 300, beskrivning: 'Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett.', bildtext: 'Huvudet dras till vatten. Svansen dras till fett.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d3.svg', bredd: 700, hojd: 253, beskrivning: 'Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett.', bildtext: 'Huvudet dras till vatten. Svansen dras till fett.' },
         { typ: 'rubrik', text: 'Tensider sänker ytspänningen' },
         { typ: 'text', text: 'Ämnen med en vattenvänlig och en fettvänlig del kallas *tensider|tensid*. Tvål är en tensid.' },
         { typ: 'text', text: 'Vattenmolekylerna dras till varandra. Därför fungerar vattenytan nästan som en tunn hinna. Det kallas *ytspänning*. Ytspänningen gör att vatten bildar runda droppar.' },
@@ -88,7 +88,7 @@ Bok.niva('enkel', {
           'Dropparna sköljs bort med vattnet.'
         ] },
         // [BILD K5: ny k5-d5, Så tar tvål bort fett. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-d5.svg', bredd: 960, hojd: 280, beskrivning: 'Tre steg: tensidernas svansar tränger in i en fettfläck, fettet lossnar från tyget, och fettdroppen omges av tensider och följer med vattnet.', bildtext: 'Tvålen griper fettet med svansen och vattnet med huvudet.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d5.svg', bredd: 960, hojd: 266, beskrivning: 'Tre steg: tensidernas svansar tränger in i en fettfläck, fettet lossnar från tyget, och fettdroppen omges av tensider och följer med vattnet.', bildtext: 'Tvålen griper fettet med svansen och vattnet med huvudet.' },
         { typ: 'rubrik', text: 'Diskmedel fungerar likadant' },
         { typ: 'text', text: 'Diskmedel och tvättmedel innehåller *syntetiska tensider|syntetisk tensid*. De tillverkas i fabrik. De har också ett vattenvänligt huvud och en fettvänlig svans, och de tar bort fett på samma sätt.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: tvål är ett salt av en fettsyra, och tvålens jon har ett vattenvänligt huvud och en fettvänlig svans. Därför kan tvål ta bort fett.' },

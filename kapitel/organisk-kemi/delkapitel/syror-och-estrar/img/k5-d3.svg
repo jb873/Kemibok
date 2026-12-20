@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 253" width="700" height="253" role="img" aria-labelledby="t">
   <title id="t">Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett.</title>
+<g transform="translate(0 -35)" data-beskuren="35">
   <text x="50" y="96.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" >Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
   <line x1="117" y1="90" x2="137" y2="90" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-C"   data-molekyl="stearatjon"/>
   <line x1="146.4" y1="77" x2="146.4" y2="69" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="stearatjon"/>
@@ -18,4 +19,5 @@
   </g>
   <text x="124" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"><tspan font-weight="bold">hydrofil</tspan>, vattenvänlig, laddad</text>
   <text x="416" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"><tspan font-weight="bold">hydrofob</tspan>, fettvänlig, opolär</text>
+</g>
 </svg>

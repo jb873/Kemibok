@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 325" width="740" height="325" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 281" width="740" height="281" role="img" aria-labelledby="t">
   <title id="t">Syror med en karboxylgrupp i varje ände och alkoholer med en OH-grupp i varje ände kopplas ihop växelvis till en lång kedja. Vid varje esterbindning lämnar en vattenmolekyl.</title>
+<g transform="translate(0 -35)" data-beskuren="35">
   <rect x="150" y="47" width="120" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="utgang"/>
   <text x="146" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="end"><tspan fill="#C0392B" data-o="1">HOO</tspan>C</text>
   <text x="274" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan>C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
@@ -39,4 +40,5 @@
   <rect x="566" y="237" width="96" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="kedja"/>
   <text x="670" y="256" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" text-anchor="start">…</text>
   <text x="370" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">polyester</text>
+</g>
 </svg>

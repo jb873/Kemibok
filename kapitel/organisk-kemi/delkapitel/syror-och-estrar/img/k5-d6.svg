@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" width="600" height="410" role="img" aria-labelledby="t">
   <title id="t">Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe.</title>
+<g transform="translate(0 -8)" data-beskuren="8">
   <circle cx="300" cy="220" r="46" fill="#e8c547" stroke="#2d4a35" stroke-width="1.3" fill-opacity="0.75" data-del="fettdroppe"/>
   <g data-tensid="1" data-huvud="420,220" data-svansslut="338,220" >
   <path d="M410 220L398 216L386 224L374 216L362 224L350 216L338 220" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" data-svans="72"/>
@@ -107,4 +108,5 @@
   <path d="M389.9 80.43 L399.9 87.43 L409.9 80.43" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(345 399.9 87.43)" data-vatten="1"/>
   <path d="M419.48 87.96 L429.48 94.96 L439.48 87.96" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(32 429.48 94.96)" data-vatten="1"/>
   <path d="M479.03 169.36 L489.03 176.36 L499.03 169.36" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(79 489.03 176.36)" data-vatten="1"/>
+</g>
 </svg>

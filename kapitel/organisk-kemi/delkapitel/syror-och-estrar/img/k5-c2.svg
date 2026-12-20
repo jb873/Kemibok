@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" width="860" height="345" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 318" width="860" height="318" role="img" aria-labelledby="t">
   <title id="t">Glycerol och tre salpetersyramolekyler bildar glyceroltrinitrat och tre vattenmolekyler. Varje OH-grupp i glycerolen bildar en bindning med en salpetersyramolekyl.</title>
+<g transform="translate(0 -27)" data-beskuren="27">
   <line x1="80" y1="93" x2="80" y2="147" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol"/>
   <line x1="80" y1="173" x2="80" y2="227" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol"/>
   <line x1="67" y1="80" x2="43" y2="80" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol"/>
@@ -108,4 +109,5 @@
   <text x="606" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glyceroltrinitrat</text>
   <text x="606" y="335" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(nitroglycerin)</text>
   <text x="790" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">vatten</text>
+</g>
 </svg>

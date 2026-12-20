@@ -123,7 +123,7 @@ const L3 = {};
   ut += jon(490, 290) + vatejon(120, 320);
   // förklaringsruta
   ut += rekt(600, 120, 250, 90, VATE, `rx="8" stroke="${INK}" stroke-width="1.2"`) + txt(725, 156, 'hela molekyler: de flesta', 'font-size="15" font-weight="bold"') + txt(725, 186, 'joner: några få', 'font-size="15" font-weight="bold"');
-  ut += txt(725, 236, '20 hela molekyler', `font-size="13" font-style="italic" fill="${GRA}"`) + txt(725, 254, '1 etanoatjon + 1 vätejon', `font-size="13" font-style="italic" fill="${GRA}"`);
+  ut += txt(725, 236, '20 hela molekyler', `font-size="13" font-style="italic" fill="${GRA}"`) + txt(725, 254, '1 acetatjon + 1 vätejon', `font-size="13" font-style="italic" fill="${GRA}"`);
   // reaktionsformeln med enkelpil (till 2026-12-20: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ och noten ”går åt båda hållen samtidigt”)
   const fy = 405;
   ut += txt(250, fy + 6, formelO('CH₃COOH'), 'font-size="20" data-formel="vanster"') + pil(326, fy, 386, fy, INK, 1.8, 'data-pil="reaktion"') + txt(490, fy + 6, formelO('CH₃COO⁻') + ' + H<tspan font-size="0.7em" dy="-0.45em">+</tspan>', 'font-size="20" data-formel="hoger"');
@@ -156,6 +156,8 @@ const L3 = {};
     const x = X[i];
     // karboxylgruppen: inringad symbol COOH (identisk i alla fem)
     ut += ellips(x, AY, 30, 15, `data-ring="karboxyl" data-syra="${namn}"`) + txt(x, AY + 5, `<tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OOH</tspan>`, `font-size="14" data-syra="${namn}"`);
+    // myrsyran: väteatomen före den inringade karboxylgruppen, H–COOH (Joachim 2026-12-20)
+    if (n === 1) ut += linje(x - 44, AY, x - 30, AY, INK, 1.6, `data-bind="C-H" data-syra="${namn}"`) + txt(x - 52, AY + 5, 'H', `font-size="14" data-atom="H" data-syra="${namn}"`);
     // kolkedjan som sicksack: n − 1 segment om SEG px (proportion mot kolantalet)
     let d = `M${x + 30} ${AY}`; for (let k = 1; k < n; k++) { d += ` l${SEG} ${k % 2 ? -8 : 8}`; }
     if (n > 1) ut += `  <path d="${d}" fill="none" stroke="${KOL}" stroke-width="2.4" stroke-linejoin="round" data-kedja="${namn}" data-kol="${n}"/>\n`;
@@ -349,26 +351,28 @@ const NY = {};   // molekyldata för kontrollerna
 }
 
 // ---------- B1. De fyra första organiska syrorna (text B, K2; tabell, förebild SpK s. 175 och SK s. 133–134) ----------
+// Joachim 2026-12-20: den kondenserade formeln under strukturformeln i samma cell (fem kolumner), texten i samma storlek
+// som i tabellen k5-l8 (15 i samma bredd, 860), figuren högre.
 {
-  const KX = [15, 95, 415, 585, 705, 820, 1025], W = 1040, TOP = 12, RUB = 52, RH = 116, HH = TOP + RUB + 4 * RH + 14;
-  let ut = rekt(KX[0], TOP, KX[6] - KX[0], RUB, SIGN, 'data-del="rubrikrad"');
-  [['antal', 'kolatomer'], ['strukturformel'], ['kondenserad', 'formel'], ['systematiskt', 'namn'], ['vardagligt', 'namn'], ['finns i eller', 'används till']].forEach((r, i) => {
-    const x = (KX[i] + KX[i + 1]) / 2; r.forEach((t, k) => { ut += txt(x, TOP + (r.length === 1 ? 32 : 23 + k * 18), t, 'font-size="14" font-weight="bold" fill="#fff"'); }); });
-  const rader = [[1, 'HCOOH', 'metansyra', 'myrsyra', ['myror,', 'konservering av djurfoder']], [2, 'CH₃COOH', 'etansyra', 'ättiksyra', ['vinäger och ättika,', 'inläggning']],
+  const KX = [10, 95, 425, 540, 650, 850], W = 860, TOP = 12, RUB = 54, RH = 150, HH = TOP + RUB + 4 * RH + 14;
+  let ut = rekt(KX[0], TOP, KX[5] - KX[0], RUB, SIGN, 'data-del="rubrikrad"');
+  [['antal', 'kolatomer'], ['strukturformel och', 'kondenserad formel'], ['systematiskt', 'namn'], ['vardagligt', 'namn'], ['finns i eller', 'används till']].forEach((r, i) => {
+    const x = (KX[i] + KX[i + 1]) / 2; r.forEach((t, k) => { ut += txt(x, TOP + 23 + k * 19, t, 'font-size="15" font-weight="bold" fill="#fff"'); }); });
+  const rader = [[1, 'HCOOH', 'metansyra', 'myrsyra', ['myror,', 'konservering av', 'djurfoder']], [2, 'CH₃COOH', 'etansyra', 'ättiksyra', ['vinäger och ättika,', 'inläggning']],
     [3, 'CH₃CH₂COOH', 'propansyra', 'propionsyra', ['bröd och djurfoder', 'mot mögel']], [4, 'CH₃CH₂CH₂COOH', 'butansyra', 'smörsyra', ['härsket smör']]];
   const mitt = i => (KX[i] + KX[i + 1]) / 2;
   NY.b1 = [];
   rader.forEach(([n, f, sys, vard, anv], i) => {
-    const r0 = TOP + RUB + i * RH, y = r0 + 68, yt = y + 6;
-    const m = syraN(n, 295, y); NY.b1.push({ n, m, f });
+    const r0 = TOP + RUB + i * RH, y = r0 + 66, yt = r0 + RH / 2 + 5;
+    const m = syraN(n, 301, y); NY.b1.push({ n, m, f });
     ut += rita(m, { tag: `data-rad="${n}"` }) + karboxylRing(m, m.ck, `data-rad="${n}"`);
-    ut += txt(mitt(0), yt, String(n), `font-size="18" font-weight="bold" data-rad="${n}" data-kolumn="1"`) + txt(mitt(2), yt, formelO(f), `font-size="16" data-rad="${n}" data-kolumn="3"`);
-    ut += txt(mitt(3), yt, sys, `font-size="15" data-rad="${n}" data-kolumn="4"`) + txt(mitt(4), yt, vard, `font-size="15" data-rad="${n}" data-kolumn="5"`);
-    anv.forEach((t, k) => { ut += txt(mitt(5), yt + (k - (anv.length - 1) / 2) * 20, t, `font-size="14" data-rad="${n}" data-kolumn="6"`); });
-    ut += linje(KX[0], r0 + RH, KX[6], r0 + RH, INK, 0.8);
+    ut += txt(mitt(0), yt, String(n), `font-size="15" font-weight="bold" data-rad="${n}" data-kolumn="1"`) + txt(mitt(1), r0 + RH - 14, formelO(f), `font-size="15" data-rad="${n}" data-kolumn="2" data-formel="kondenserad"`);
+    ut += txt(mitt(2), yt, sys, `font-size="15" data-rad="${n}" data-kolumn="3"`) + txt(mitt(3), yt, vard, `font-size="15" data-rad="${n}" data-kolumn="4"`);
+    anv.forEach((t, k) => { ut += txt(mitt(4), yt + (k - (anv.length - 1) / 2) * 20, t, `font-size="15" data-rad="${n}" data-kolumn="5"`); });
+    ut += linje(KX[0], r0 + RH, KX[5], r0 + RH, INK, 0.8);
   });
-  ut += linje(KX[0], TOP, KX[0], TOP + RUB + 4 * RH, INK, 1) + linje(KX[6], TOP, KX[6], TOP + RUB + 4 * RH, INK, 1);
-  skriv('k5-b1.svg', W, HH, 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', ut);
+  ut += linje(KX[0], TOP, KX[0], TOP + RUB + 4 * RH, INK, 1) + linje(KX[5], TOP, KX[5], TOP + RUB + 4 * RH, INK, 1);
+  skriv('k5-b1.svg', W, HH, 'Tabell över de fyra första organiska syrorna med strukturformel och kondenserad formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', ut);
 }
 
 // ---------- C2. Nitroglycerin bildas (text C, K5; förebild SK s. 136) ----------
@@ -533,6 +537,47 @@ const NY = {};   // molekyldata för kontrollerna
 }
 
 // ================= KONTROLLER =================
+// ---------- beskärning (Joachim 2026-12-20): ingen tom yta över eller under innehållet ----------
+// Höjden blir innehållets utsträckning plus MARG upptill och nertill, och innehållet flyttas upp med en yttre
+// <g transform="translate(0 −y0)">, så att viewBox fortfarande börjar i 0 0 (bygg-bok.js läser måtten så); bredden är oförändrad. Utsträckningen räknas ur
+// koordinaterna: text (y − 0,8 och + 0,25 teckenhöjd), cirkel, ellips, rektangel, linje, bana och polygon, med translate på g.
+// L9 undantas: uppställningen delas med Livets molekylers M3 och M7 (lib-kondensation.js).
+const MARG = 12;
+function utstrackning(s) {
+  const tal = t => (t.match(/-?\d*\.?\d+(?:e-?\d+)?/g) || []).map(Number);
+  const banaY = d => { const ys = []; let x = 0, y = 0; for (const [, c, arg] of d.matchAll(/([MLHVCSQTAZmlhvcsqtaz])([^MLHVCSQTAZmlhvcsqtaz]*)/g)) {
+    if (/z/i.test(c)) continue; const a = tal(arg), C = c.toUpperCase(), rel = c !== C, n = { M: 2, L: 2, T: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, A: 7 }[C];
+    for (let i = 0; i + n <= a.length; i += n) { const g = a.slice(i, i + n);
+      if (C === 'H') x = rel ? x + g[0] : g[0]; else if (C === 'V') y = rel ? y + g[0] : g[0];
+      else { const p = C === 'A' ? [[g[5], g[6]]] : Array.from({ length: n / 2 }, (_, k) => [g[2 * k], g[2 * k + 1]]);
+        p.forEach(([, py]) => ys.push(rel ? y + py : py)); x = rel ? x + p[p.length - 1][0] : p[p.length - 1][0]; y = rel ? y + p[p.length - 1][1] : p[p.length - 1][1]; }
+      ys.push(y); } } return ys; };
+  let lo = Infinity, hi = -Infinity; const stack = [0];
+  for (const [, sl, tag, at, sj] of s.matchAll(/<(\/?)(\w+)([^>]*?)(\/?)>/g)) {
+    if (tag === 'g') { if (sl) stack.pop(); else { const t = at.match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/); stack.push(stack[stack.length - 1] + (t ? +t[2] : 0)); if (sj) stack.pop(); } continue; }
+    if (sl || ['svg', 'title', 'desc', 'defs', 'tspan', 'marker'].includes(tag)) continue;
+    const A = Object.fromEntries([...at.matchAll(/([\w-]+)="([^"]*)"/g)].map(m => [m[1], m[2]])); let dy = stack[stack.length - 1], ys = [];
+    if (tag === 'text') { const fs = parseFloat(A['font-size'] || '16'), y = +(A.y || 0); ys = [y - fs * 0.8, y + fs * 0.25]; }
+    else if (tag === 'circle') ys = [+A.cy - +A.r, +A.cy + +A.r];
+    else if (tag === 'ellipse') ys = [+A.cy - +A.ry, +A.cy + +A.ry];
+    else if (tag === 'rect') ys = [+(A.y || 0), +(A.y || 0) + +A.height];
+    else if (tag === 'line') ys = [+A.y1, +A.y2];
+    else if (tag === 'path' && A.d) ys = banaY(A.d);
+    else if (tag === 'polygon' || tag === 'polyline') ys = tal(A.points).filter((_, i) => i % 2);
+    const t = A.transform && A.transform.match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/); if (t) dy += +t[2];
+    for (const v of ys) { lo = Math.min(lo, v + dy); hi = Math.max(hi, v + dy); }
+  }
+  return [lo, hi];
+}
+for (const f of fs.readdirSync(UT).filter(f => /^k5-.*\.svg$/.test(f) && f !== 'k5-l9.svg')) {
+  const s = fs.readFileSync(path.join(UT, f), 'utf8'), m = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"/);
+  const [lo, hi] = utstrackning(s), y0 = Math.max(0, Math.floor(lo - MARG)), y1 = Math.min(+m[2], Math.ceil(hi + MARG));
+  if (y0 === 0 && y1 === +m[2]) continue;
+  const i = s.indexOf('</title>\n') + 9, j = s.lastIndexOf('</svg>');
+  fs.writeFileSync(path.join(UT, f), s.slice(0, i).replace(m[0], `viewBox="0 0 ${m[1]} ${y1 - y0}" width="${m[3]}" height="${y1 - y0}"`)
+    + (y0 ? `<g transform="translate(0 -${y0})" data-beskuren="${y0}">\n${s.slice(i, j)}</g>\n` : s.slice(i, j)) + s.slice(j));
+}
+
 const las = SK.las;
 const element = (s, filter) => [...s.matchAll(/<(text|circle|line|rect|path|ellipse|polygon|tspan|g)\b([^>]*)>/g)].map(m => { const at = { _tag: m[1] }; for (const a of m[2].matchAll(/([a-z0-9-]+)="([^"]*)"/g)) at[a[1]] = a[2]; return at; }).filter(filter);
 const rapport = []; function kolla(n, ok, t) { rapport.push(`${ok ? 'OK ' : 'FEL'} ${n}: ${t}`); if (!ok) process.exitCode = 1; }
@@ -578,7 +623,7 @@ const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) 
   const s = las('k5-l4.svg'); const n = t => element(s, e => e['data-part'] === t);
   const p = [...n('jon'), ...n('vatejon')].map(e => e.transform.match(/translate\(([\d.]+) ([\d.]+)\)/).slice(1).map(Number));
   const avst = Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]);
-  kolla('L4 proportion', n('hel').length === 20 && n('jon').length === 1 && n('vatejon').length === 1 && avst > 150, `${n('hel').length} hela molekyler, ${n('jon').length} etanoatjon, ${n('vatejon').length} vätejon; jonerna ${Math.round(avst)} px isär`);
+  kolla('L4 proportion', n('hel').length === 20 && n('jon').length === 1 && n('vatejon').length === 1 && avst > 150, `${n('hel').length} hela molekyler, ${n('jon').length} acetatjon, ${n('vatejon').length} vätejon; jonerna ${Math.round(avst)} px isär`);
   kolla('L4 enkelpil', /data-formel="vanster"/.test(s) && /data-formel="hoger"/.test(s) && element(s, e => e['data-pil'] === 'reaktion' && e._tag === 'polygon').length === 1 && !/båda hållen/.test(s), 'reaktionsformeln CH₃COOH → CH₃COO⁻ + H⁺ med enkelpil under bägaren');
 }
 { // L5

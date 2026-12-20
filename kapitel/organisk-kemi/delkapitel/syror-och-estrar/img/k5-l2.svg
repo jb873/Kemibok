@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" width="760" height="308" role="img" aria-labelledby="t">
   <title id="t">Karboxylgruppen förstorad. Kolatomen har två streck upp till en syreatom, ett streck till en hydroxylgrupp och ett streck till resten av molekylen</title>
+<g transform="translate(0 -72)" data-beskuren="72">
   <rect x="261" y="168" width="96" height="44" fill="#f5f0e4" rx="6" stroke="#8A8A8A" stroke-width="1.4" data-del="rest"/>
   <text x="309" y="188"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8A8A8A">resten av</text>
   <text x="309" y="203"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8A8A8A">molekylen</text>
@@ -19,4 +20,5 @@
   <text x="537.5" y="274" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="start">hydroxylgrupp</text>
   <text x="380" y="252"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#5a9668" data-raknare="4">2 + 1 + 1 = 4 bindningar</text>
   <text x="380" y="366" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">alla fyra bindningarna är upptagna – därför sitter gruppen alltid i änden</text>
+</g>
 </svg>

@@ -27,7 +27,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: 'Löser man lite tvål i vatten samlas tensiderna först vid ytan. När ytan är full börjar de bilda små klot inne i vattnet. I varje klot pekar svansarna inåt, mot varandra, och de laddade huvudena utåt mot vattnet. Ett sådant klot kallas *micell*. Ett klot består av omkring hundra tensider.' },
         { typ: 'text', text: 'I mitten av micellen finns ett litet område helt utan vatten. Där kan fett lösas. När du tvättar hamnar fettet inne i micellerna och följer med vattnet ut. Fettdropparna i Standardtexten är alltså miceller med fett i mitten.' },
         // [BILD K6: ny k5-d6, En micell. Modell. Ett tvärsnitt av ett klot där tensiderna i samma stil som k5-d3 sitter i en cirkel med huvudena utåt och svansarna inåt. I mitten en liten gul fettdroppe. Runt klotet små vattenmolekyler. Alt: ”Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe.” Bildtext Fördjupning: ”I micellen pekar svansarna inåt. Där inne kan fett lösas.”]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-d6.svg', bredd: 600, hojd: 440, beskrivning: 'Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe.', bildtext: 'I micellen pekar svansarna inåt. Där inne kan fett lösas.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d6.svg', bredd: 600, hojd: 410, beskrivning: 'Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe.', bildtext: 'I micellen pekar svansarna inåt. Där inne kan fett lösas.' }
       ]
     },
     {
