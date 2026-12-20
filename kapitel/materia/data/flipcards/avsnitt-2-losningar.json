@@ -1,0 +1,88 @@
+{
+  "avsnitt": 2,
+  "titel": "Lösningar",
+  "delkapitel": "rena-amnen-och-blandningar",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 2 (Lösningar), delkapitel Rena ämnen och blandningar. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/rena-amnen-och-blandningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Lösning",
+      "svar": "En homogen blandning där ett ämne är löst i ett annat."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Lösningsmedel",
+      "svar": "Det ämne som löser upp ett annat. Det vanligaste lösningsmedlet är vatten."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Löst ämne",
+      "svar": "Det ämne som har lösts upp i lösningsmedlet."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Löslighet",
+      "svar": "Hur mycket av ett ämne som kan lösas i en viss mängd lösningsmedel."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mättad lösning",
+      "svar": "En lösning där inget mer av ämnet kan lösas. Det som tillsätts blir liggande på botten."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Omättad lösning",
+      "svar": "En lösning som kan lösa mer av ämnet."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Utspädd lösning",
+      "svar": "En lösning med låg halt av det lösta ämnet."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Koncentrerad lösning",
+      "svar": "En lösning med hög halt av det lösta ämnet."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Lika löser lika",
+      "svar": "Regeln att polära ämnen och många salter löser sig i polära lösningsmedel, och opolära ämnen i opolära."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Löslighetskurva",
+      "svar": "Ett diagram som visar hur många gram av ett ämne som kan lösas i 100 g vatten vid olika temperaturer."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Övermättad lösning",
+      "svar": "En ostadig lösning som innehåller mer löst ämne än den egentligen kan hålla."
+    }
+  ],
+  "modellkort": []
+}

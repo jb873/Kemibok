@@ -1,0 +1,39 @@
+{
+  "avsnitt": 3,
+  "titel": "Alkalimetallerna",
+  "delkapitel": "periodiska-systemet",
+  "version": "1.0",
+  "kort_totalt": 4,
+  "_kommentar": "Flipcards för avsnitt 3 (Alkalimetallerna), delkapitel Periodiska systemet. 4 begreppskort + 0 modellkort = 4 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/periodiska-systemet/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reaktiv",
+      "svar": "Ett reaktivt ämne deltar lätt i kemiska reaktioner. Alkalimetallerna är mycket reaktiva."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vätgas",
+      "svar": "Den gas som bildas när en alkalimetall reagerar med vatten. Den syns som bubblor vid metallens yta."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Basisk",
+      "svar": "Vatten blir basiskt när en alkalimetall har reagerat med det. ”Alkalisk” betyder basisk."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Flamprov",
+      "svar": "Ett sätt att visa vilket atomslag ett ämne innehåller genom att se vilken färg ämnet ger en låga."
+    }
+  ],
+  "modellkort": []
+}

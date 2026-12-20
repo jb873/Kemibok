@@ -1,0 +1,74 @@
+{
+  "avsnitt": 3,
+  "titel": "Suspension och emulsion",
+  "delkapitel": "rena-amnen-och-blandningar",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 3 (Suspension och emulsion), delkapitel Rena ämnen och blandningar. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/rena-amnen-och-blandningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Suspension",
+      "svar": "En heterogen blandning där små korn av ett fast ämne är fördelade i en vätska utan att vara lösta. Kallas också uppslamning."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Emulsion",
+      "svar": "En heterogen blandning av två vätskor som inte löser sig i varandra, till exempel olja och vatten."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Emulgeringsmedel",
+      "svar": "Ett ämne som hindrar en emulsion från att dela upp sig i lager."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenvänlig",
+      "svar": "Den polära delen av ett emulgeringsmedel, som dras till vatten."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fettvänlig",
+      "svar": "Den opolära delen av ett emulgeringsmedel, som dras till fett."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sedimentation",
+      "svar": "Att partiklar i en suspension sjunker till botten."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kolloid",
+      "svar": "En blandning där partiklarna är så små att de inte sjunker eller flyter upp, men stora nog att sprida ljus."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Tyndalleffekten",
+      "svar": "Att en ljusstråle syns som en ljus stång när den går genom en kolloid, till exempel vatten med några droppar mjölk. Partiklarna sprider ljuset."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Homogenisering",
+      "svar": "Att mjölk pressas genom mycket smala öppningar så att fettdropparna blir så små att de inte flyter upp."
+    }
+  ],
+  "modellkort": []
+}

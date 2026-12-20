@@ -1,0 +1,67 @@
+{
+  "avsnitt": 3,
+  "titel": "Kovalent bindning",
+  "delkapitel": "joner-och-bindningar",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 3 (Kovalent bindning), delkapitel Joner och kemiska bindningar. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/joner-och-bindningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kovalent bindning",
+      "svar": "Bindningen som bildas när två atomer delar på ett elektronpar. Den kallas också elektronparbindning."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Elektronpar",
+      "svar": "Två elektroner som två atomer delar på. Elektronerna dras till båda atomkärnorna."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Dubbelbindning",
+      "svar": "En bindning där två atomer delar på två elektronpar. Den visas med två streck i strukturformeln."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Polär",
+      "svar": "En polär molekyl har ojämnt fördelad laddning, med en svagt positiv och en svagt negativ sida. Vatten är polärt."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Opolär",
+      "svar": "En opolär molekyl har jämnt fördelad laddning, som vätgas och klorgas."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Prickformel",
+      "svar": "En formel där valenselektronerna ritas som prickar runt det kemiska tecknet."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Fritt elektronpar",
+      "svar": "Ett elektronpar som bara hör till en atom och inte delas i en bindning."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Elektronegativitet",
+      "svar": "Hur hårt en atom drar i delade elektroner. Den ökar mot övre högra hörnet i periodiska systemet."
+    }
+  ],
+  "modellkort": []
+}

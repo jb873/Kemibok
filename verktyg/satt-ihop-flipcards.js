@@ -1,8 +1,9 @@
-// satt-ihop-flipcards.js – skriver om flipcards v2 (bara begreppskort, Joachim 2026-12-19) för Organisk kemi 1–4 till det
-// format som verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och
-// kapitlets begreppsbank med bygg-flipcards.js, som förut (arbetsordern Flipcards Organisk 1–4, 2026-12-19).
+// satt-ihop-flipcards.js – skriver om flipcards med bara begreppskort (Joachim 2026-12-19) till det format som
+// verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och kapitlets
+// begreppsbank med bygg-flipcards.js, som förut. Gäller Organisk kemi 1–4 (arbetsordern Flipcards Organisk 1–4) och
+// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19.
 //
-//   node verktyg/satt-ihop-flipcards.js          skriver de fyra byggfilerna
+//   node verktyg/satt-ihop-flipcards.js          skriver byggfilerna
 //   node verktyg/satt-ihop-flipcards.js --koll   skriver inget; slutkod 1 om en byggfil skiljer sig från källan
 //
 // Källan: ”# Avsnitt N — Titel”, ”## Begreppskort, grundlaggande|fordjupning”, ”**n. Begrepp**” följt av förklaringen.
@@ -12,23 +13,35 @@
 const fs = require('fs'), path = require('path');
 const ROT = path.join(__dirname, '..');
 const KOLL = process.argv.includes('--koll');
+// delkapitel (= mappen i doc/leveranser/) → källfilen och läs-sidans mapp
+const ORG = 'kapitel/organisk-kemi/delkapitel', MAT = 'kapitel/materia/delkapitel';
 const DK = {
-  kolatomen: 'flipcards-kolatomen-v2.md',
-  kolvaten: 'flipcards-kolvaten-v2.md',
-  'fossila-branslen': 'flipcards-fossila-branslen-v2.md',
-  alkoholer: 'flipcards-alkoholer-v2.md'
+  kolatomen: { kalla: 'flipcards-kolatomen-v2.md', sida: `${ORG}/kolatomen` },
+  kolvaten: { kalla: 'flipcards-kolvaten-v2.md', sida: `${ORG}/kolvaten` },
+  'fossila-branslen': { kalla: 'flipcards-fossila-branslen-v2.md', sida: `${ORG}/fossila-branslen` },
+  alkoholer: { kalla: 'flipcards-alkoholer-v2.md', sida: `${ORG}/alkoholer` },
+  'materia-energi': { kalla: 'flipcards-materia-energi-v1.md', sida: `${MAT}/materia-energi-forandring` },
+  atomen: { kalla: 'flipcards-atomen-v1.md', sida: `${MAT}/atomen` },
+  'grundamnen-molekyler': { kalla: 'flipcards-grundamnen-molekyler-v1.md', sida: `${MAT}/grundamnen-molekyler` },
+  'periodiska-systemet': { kalla: 'flipcards-periodiska-systemet-v1.md', sida: `${MAT}/periodiska-systemet` },
+  'joner-och-bindningar': { kalla: 'flipcards-joner-och-bindningar-v1.md', sida: `${MAT}/joner-och-bindningar` },
+  // avsnitt 1 heter ”Undersöka egenskaper” i leveransen och ”Undersöka ett ämne” på läs-sidan: textens titel gäller
+  'amnens-egenskaper': { kalla: 'flipcards-amnens-egenskaper-v1.md', sida: `${MAT}/amnens-egenskaper`, annanRubrik: { 1: 'Undersöka egenskaper' } },
+  'rena-amnen-och-blandningar': { kalla: 'flipcards-rena-amnen-och-blandningar-v1.md', sida: `${MAT}/rena-amnen-och-blandningar` },
+  separationsmetoder: { kalla: 'flipcards-separationsmetoder-v1.md', sida: `${MAT}/separationsmetoder` }
 };
 const NIVA = { grundlaggande: 'grundläggande', fordjupning: 'fördjupning' };
 let fel = 0, skiljer = 0;
-for (const [dk, kalla] of Object.entries(DK)) {
+for (const [dk, { kalla, sida: sidMapp, annanRubrik = {} }] of Object.entries(DK)) {
   const md = fs.readFileSync(path.join(ROT, 'doc', 'leveranser', dk, kalla), 'utf8').replace(/\r\n/g, '\n');
   // texternas titlar i delkapitlets sida
-  const sida = fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', dk, 'delkapitel.js'), 'utf8');
-  const texter = [...sida.replace(/^[\s\S]*?texter: \[/, '').replace(/\][\s\S]*$/, '').matchAll(/\{ id: '([^']+)', titel: '([^']+)' \}/g)].map(m => ({ id: m[1], titel: m[2] }));
+  const sida = fs.readFileSync(path.join(ROT, sidMapp, 'delkapitel.js'), 'utf8');
+  const texter = [...sida.replace(/^[\s\S]*?texter: \[/, '').replace(/\n  \],[\s\S]*$/, '').matchAll(/\{ id: '([^']+)', titel: '([^']+)'/g)].map(m => ({ id: m[1], titel: m[2] }));
   const avsnitt = [...md.matchAll(/^# Avsnitt (\d+) — ([^\n]+)\n([\s\S]*?)(?=^# Avsnitt |(?![\s\S]))/gm)];
   const rakna = {}, ut = [`# Flipcards – ${dk}, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/${dk}/${kalla}. Ändra källan, inte den här filen.`, ''];
   avsnitt.forEach((a, i) => {
-    const N = +a[1], titel = a[2].trim();
+    const N = +a[1], rubrik = a[2].trim();
+    const titel = annanRubrik[N] === rubrik && texter[i] ? texter[i].titel : rubrik;   // känd avvikande rubrik: textens titel
     if (N !== i + 1) { console.error(`FEL ${dk}: avsnitt ${N} står på plats ${i + 1}`); fel++; }
     if (!texter[i] || texter[i].titel !== titel) { console.error(`FEL ${dk} avsnitt ${N}: ”${titel}” är inte text ${i + 1} i delkapitel.js (”${texter[i] && texter[i].titel}”)`); fel++; }
     const delar = [...a[3].matchAll(/^## Begreppskort, (grundlaggande|fordjupning)\n([\s\S]*?)(?=^## |^---|(?![\s\S]))/gm)];

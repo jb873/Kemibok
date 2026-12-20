@@ -1,0 +1,25 @@
+{
+  "avsnitt": 2,
+  "titel": "Ädelgaserna",
+  "delkapitel": "periodiska-systemet",
+  "version": "1.0",
+  "kort_totalt": 2,
+  "_kommentar": "Flipcards för avsnitt 2 (Ädelgaserna), delkapitel Periodiska systemet. 2 begreppskort + 0 modellkort = 2 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/periodiska-systemet/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ädelgasstruktur",
+      "svar": "Ett lika fullt yttersta skal som ädelgaserna har. Andra atomer kan få det när de reagerar."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Skyddsgas",
+      "svar": "En gas som skyddar något från att reagera med luften. Argon används som skyddsgas vid svetsning."
+    }
+  ],
+  "modellkort": []
+}

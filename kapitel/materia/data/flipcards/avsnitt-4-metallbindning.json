@@ -1,0 +1,25 @@
+{
+  "avsnitt": 4,
+  "titel": "Metallbindning",
+  "delkapitel": "joner-och-bindningar",
+  "version": "1.0",
+  "kort_totalt": 2,
+  "_kommentar": "Flipcards för avsnitt 4 (Metallbindning), delkapitel Joner och kemiska bindningar. 2 begreppskort + 0 modellkort = 2 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/joner-och-bindningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fri elektron",
+      "svar": "En elektron som rör sig fritt mellan metalljonerna i en metall. De fria elektronerna gör att metaller leder ström."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metallbindning",
+      "svar": "Den elektriska dragningen mellan de positiva metalljonerna och de fria elektronerna."
+    }
+  ],
+  "modellkort": []
+}

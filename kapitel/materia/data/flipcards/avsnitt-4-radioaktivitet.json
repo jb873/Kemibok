@@ -1,0 +1,74 @@
+{
+  "avsnitt": 4,
+  "titel": "Radioaktivitet och kol-14",
+  "delkapitel": "atomen",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 4 (Radioaktivitet och kol-14), delkapitel Atomen. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/atomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Radioaktiv",
+      "svar": "En isotop är radioaktiv om dess kärna är instabil och sänder ut strålning när den sönderfaller."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Radioaktivt sönderfall",
+      "svar": "Förändringen i en instabil atomkärna. Den sker inne i kärnan, oavsett vilket ämne atomen sitter i."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Strålning",
+      "svar": "Det som en instabil kärna sänder ut när den sönderfaller, i form av partiklar eller energi."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Halveringstid",
+      "svar": "Den tid det tar för ungefär hälften av kärnorna i en stor mängd av en radioaktiv isotop att sönderfalla. För kol-14 är den cirka 5 700 år."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kol-14-metoden",
+      "svar": "En metod att bestämma åldern på något som har levt, till exempel trä eller ben, genom att mäta hur mycket kol-14 som finns kvar."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Arvsmassa",
+      "svar": "Den information som cellerna behöver för att fungera. Strålning från radioaktiva ämnen kan skada den."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Alfastrålning",
+      "svar": "Strålning av heliumkärnor. Den stoppas av ett papper men är farlig om ämnet kommer in i kroppen."
+    },
+    {
+      "id": "k4-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Betastrålning",
+      "svar": "Strålning av elektroner. Den går längre än alfastrålning men stoppas av några millimeter aluminium."
+    },
+    {
+      "id": "k4-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Gammastrålning",
+      "svar": "Strålning av ren energi som går igenom det mesta. Den kräver tjockt bly eller betong som skydd."
+    }
+  ],
+  "modellkort": []
+}

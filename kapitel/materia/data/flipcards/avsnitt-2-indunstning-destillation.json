@@ -1,0 +1,60 @@
+{
+  "avsnitt": 2,
+  "titel": "Indunstning och destillation",
+  "delkapitel": "separationsmetoder",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 2 (Indunstning och destillation), delkapitel Separationsmetoder. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Indunstning",
+      "svar": "En separationsmetod där vätskan i en lösning får förångas så att det lösta ämnet blir kvar."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Destillation",
+      "svar": "En separationsmetod där en lösning värms tills vätskan kokar. Ångan kyls och blir vätska igen, som samlas upp."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kylare",
+      "svar": "Den del av destillationsapparaten där ångan kyls så att den kondenserar."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Destillat",
+      "svar": "Den vätska som samlas upp vid en destillation."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Destillerat vatten",
+      "svar": "Vatten som har renats genom destillation. Det är i det närmaste kemiskt rent."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Fraktionerad destillation",
+      "svar": "Destillation där en blandning av vätskor delas i flera delar, fraktioner, efter kokpunkt."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kolonn",
+      "svar": "Ett högt rör där ångan kondenserar och förångas många gånger på vägen upp. Används vid fraktionerad destillation."
+    }
+  ],
+  "modellkort": []
+}

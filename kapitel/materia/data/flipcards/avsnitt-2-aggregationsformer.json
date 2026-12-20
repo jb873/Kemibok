@@ -1,0 +1,130 @@
+{
+  "avsnitt": 2,
+  "titel": "Aggregationsformer",
+  "delkapitel": "amnens-egenskaper",
+  "version": "1.0",
+  "kort_totalt": 17,
+  "_kommentar": "Flipcards för avsnitt 2 (Aggregationsformer), delkapitel Ämnens egenskaper. 17 begreppskort + 0 modellkort = 17 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/amnens-egenskaper/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Partikel",
+      "svar": "Gemensamt namn på atomer, molekyler och joner."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Aggregationsform",
+      "svar": "Fast form, flytande form eller gasform. Den kallas också aggregationstillstånd eller fas."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Temperatur",
+      "svar": "Ett mått på partiklarnas genomsnittliga rörelseenergi."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Smälta",
+      "svar": "Att övergå från fast till flytande form."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Smältpunkt",
+      "svar": "Den temperatur där ett ämne smälter."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stelna",
+      "svar": "Att övergå från flytande till fast form."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förångas",
+      "svar": "Att övergå från flytande form till gasform."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kondensera",
+      "svar": "Att övergå från gasform till flytande form."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sublimera",
+      "svar": "Att övergå direkt från fast form till gasform, som torris."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Avdunstning",
+      "svar": "När en del av molekylerna lämnar vätskans yta och blir gas. Det sker vid alla temperaturer där ämnet är flytande."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kokning",
+      "svar": "När det bildas bubblor av gas i hela vätskan. Det sker vid kokpunkten."
+    },
+    {
+      "id": "k2-b12",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kokpunkt",
+      "svar": "Den temperatur där en vätska kokar."
+    },
+    {
+      "id": "k2-b13",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Celsius",
+      "svar": "Den temperaturskala som används i Sverige. Vatten fryser vid 0 °C och kokar vid 100 °C."
+    },
+    {
+      "id": "k2-b14",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fahrenheit",
+      "svar": "Den temperaturskala som används i USA."
+    },
+    {
+      "id": "k2-b15",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kelvin",
+      "svar": "Den temperaturskala som används inom naturvetenskapen. Den börjar vid absoluta nollpunkten."
+    },
+    {
+      "id": "k2-b16",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Absoluta nollpunkten",
+      "svar": "Den lägsta möjliga temperaturen, −273,15 °C eller 0 K. Där är partiklarnas rörelse så liten som den kan bli."
+    },
+    {
+      "id": "k2-b17",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Lufttryck",
+      "svar": "Det tryck som luften utövar på till exempel en vattenyta. Ju lägre lufttryck, desto lägre kokpunkt."
+    }
+  ],
+  "modellkort": []
+}

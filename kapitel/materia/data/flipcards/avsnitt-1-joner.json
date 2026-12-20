@@ -1,0 +1,60 @@
+{
+  "avsnitt": 1,
+  "titel": "Joner",
+  "delkapitel": "joner-och-bindningar",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 1 (Joner), delkapitel Joner och kemiska bindningar. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/joner-och-bindningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Jon",
+      "svar": "En atom som har lämnat eller tagit upp elektroner och därför har fått en elektrisk laddning."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Positiv jon",
+      "svar": "En jon som har bildats när atomen lämnat elektroner. Den har fler protoner än elektroner."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Negativ jon",
+      "svar": "En jon som har bildats när atomen tagit upp elektroner. Den har fler elektroner än protoner."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Jonladdning",
+      "svar": "Jonens laddning, som är antalet protoner minus antalet elektroner."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Enkel jon",
+      "svar": "En jon som består av en enda atom, som natriumjon eller kloridjon."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sammansatt jon",
+      "svar": "En jon som består av flera atomer som sitter ihop och tillsammans har en laddning, till exempel hydroxidjonen."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kloridjon",
+      "svar": "Den enkla negativa jon som klor bildar. Negativa enkla joner får ändelsen -id."
+    }
+  ],
+  "modellkort": []
+}

@@ -1,0 +1,88 @@
+{
+  "avsnitt": 1,
+  "titel": "Atomens byggstenar",
+  "delkapitel": "atomen",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 1 (Atomens byggstenar), delkapitel Atomen. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/atomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Elementarpartikel",
+      "svar": "En av de små partiklar som atomer är uppbyggda av: protoner, neutroner och elektroner."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Atomkärna",
+      "svar": "Atomens mitt, där protonerna och neutronerna finns. Nästan hela atomens massa finns i kärnan."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Proton",
+      "svar": "En partikel i atomkärnan med positiv elektrisk laddning. Antalet protoner bestämmer atomslaget."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Neutron",
+      "svar": "En partikel i atomkärnan som saknar laddning och alltså är neutral."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Elektron",
+      "svar": "En partikel med negativ elektrisk laddning som rör sig runt atomkärnan. Området där elektronerna finns ger atomen dess storlek."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Repellera",
+      "svar": "Att stöta bort varandra. Partiklar med lika laddning repellerar varandra."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Attrahera",
+      "svar": "Att dra till sig varandra. Partiklar med olika laddning attraherar varandra."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Atomnummer",
+      "svar": "Antalet protoner i atomkärnan. Atomnumret bestämmer vilket atomslag det är: väte har 1, kol 6 och syre 8."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Valenselektron",
+      "svar": "En elektron i atomens yttersta skal. Antalet valenselektroner avgör till stor del hur atomslaget reagerar."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Stark kärnkraft",
+      "svar": "Den kraft som håller ihop protoner och neutroner i atomkärnan. Den är mycket starkare än den elektriska repulsionen mellan protonerna."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kvark",
+      "svar": "En mindre partikel som protoner och neutroner är uppbyggda av, tre kvarkar i varje."
+    }
+  ],
+  "modellkort": []
+}

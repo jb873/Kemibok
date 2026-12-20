@@ -1,0 +1,95 @@
+{
+  "avsnitt": 1,
+  "titel": "Materia och energi",
+  "delkapitel": "materia-energi",
+  "version": "1.0",
+  "kort_totalt": 12,
+  "_kommentar": "Flipcards för avsnitt 1 (Materia och energi), delkapitel Materia, energi och förändring. 12 begreppskort + 0 modellkort = 12 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/materia-energi/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Materia",
+      "svar": "Allt som har massa och tar plats. Vatten, sten och luft är materia, men ljus, ljud och värme är det inte."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Atom",
+      "svar": "De mycket små partiklar som bygger upp materian. Atomerna sitter ofta ihop i små grupper."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Massa",
+      "svar": "Ett mått på hur mycket materia något innehåller. Massa mäts med en våg i gram eller kilogram och är inte samma sak som tyngd."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Energi",
+      "svar": "Det som behövs för att något ska hända eller förändras, till exempel för att sätta något i rörelse, värma något eller få något att lysa."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rörelseenergi",
+      "svar": "Energi som något har när det rör sig, till exempel en cykel som rullar."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Värmeenergi",
+      "svar": "Energi som hänger samman med hur partiklarna i ett ämne rör sig. Ju snabbare partiklarna rör sig, desto mer värmeenergi."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Strålningsenergi",
+      "svar": "Energi som kan färdas som ljus, till exempel solljus som värmer huden."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk energi",
+      "svar": "Energi som finns lagrad i ämnen, till exempel i mat och bränsle. Den frigörs vid kemiska reaktioner."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Energiprincipen",
+      "svar": "Energi kan varken skapas eller förstöras. Den kan bara omvandlas från en form till en annan eller överföras mellan föremål."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Materiaprincipen",
+      "svar": "Vid en kemisk reaktion skapas eller förstörs ingen materia. Inga atomer försvinner och inga nya bildas, de sätts bara ihop på nya sätt."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Lägesenergi",
+      "svar": "Energi som något har på grund av sitt läge, som en bok högt upp på en hylla. Kemisk energi är atomernas lägesenergi."
+    },
+    {
+      "id": "k1-b12",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kärnreaktion",
+      "svar": "En reaktion där atomkärnorna förändras och nya atomslag bildas, som i solen och i kärnkraftverk. Där ändras massan märkbart."
+    }
+  ],
+  "modellkort": []
+}

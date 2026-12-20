@@ -1,0 +1,67 @@
+{
+  "avsnitt": 3,
+  "titel": "Modeller och formler",
+  "delkapitel": "grundamnen-molekyler",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 3 (Modeller och formler), delkapitel Grundämnen, molekyler och kemiska föreningar. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/grundamnen-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk bindning",
+      "svar": "Det som håller ihop atomerna i en molekyl. I en pinn-kul-modell visas den som en pinne."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Pinn-kul-modell",
+      "svar": "En modell där atomerna visas som kulor och bindningarna som pinnar mellan dem."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kalottmodell",
+      "svar": "En modell där atomerna visas som kulor som går in i varandra. Den visar atomernas storlek och hur nära de sitter."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Summaformel",
+      "svar": "En formel som visar vilka atomslag som finns i en molekyl och hur många atomer det finns av varje slag."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Strukturformel",
+      "svar": "En formel där varje atom skrivs med sin kemiska beteckning och varje bindning med ett streck. Den visar hur atomerna sitter ihop."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Räkneord",
+      "svar": "Grekiska ord i kemiska namn som visar antalet atomer: mono betyder ett, di två, tri tre, tetra fyra och penta fem."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Isomer",
+      "svar": "Ämnen med samma summaformel men olika struktur. Atomerna sitter ihop på olika sätt, och därför har ämnena olika egenskaper."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Tetraeder",
+      "svar": "En pyramid med fyra lika sidor. I metan sitter väteatomerna i en tetraeders hörn."
+    }
+  ],
+  "modellkort": []
+}

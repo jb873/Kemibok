@@ -1,0 +1,46 @@
+{
+  "avsnitt": 2,
+  "titel": "Fysikalisk eller kemisk",
+  "delkapitel": "materia-energi",
+  "version": "1.0",
+  "kort_totalt": 5,
+  "_kommentar": "Flipcards för avsnitt 2 (Fysikalisk eller kemisk), delkapitel Materia, energi och förändring. 5 begreppskort + 0 modellkort = 5 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/materia-energi/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fysikalisk förändring",
+      "svar": "En förändring där ämnet ändrar form eller utseende men är samma ämne före och efter, till exempel is som smälter."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk reaktion",
+      "svar": "En förändring där ämnen omvandlas till nya ämnen med andra egenskaper. Atomerna finns kvar men sätts ihop på nya sätt."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Avdunsta",
+      "svar": "När en vätska övergår till gas från vätskans yta, utan att koka. Det som var löst i vätskan blir kvar."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Exoterm",
+      "svar": "En reaktion som avger energi till omgivningen, till exempel förbränning."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Endoterm",
+      "svar": "En reaktion som tar upp energi från omgivningen, så att det blir kallare där den sker. Fotosyntesen är ett exempel."
+    }
+  ],
+  "modellkort": []
+}

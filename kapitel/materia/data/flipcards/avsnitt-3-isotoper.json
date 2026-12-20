@@ -1,0 +1,67 @@
+{
+  "avsnitt": 3,
+  "titel": "Isotoper",
+  "delkapitel": "atomen",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 3 (Isotoper), delkapitel Atomen. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/atomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Atommassenhet",
+      "svar": "Den enhet som används för atomers massa. Den skrivs u, och protoner och neutroner har massan ungefär 1 u var."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Masstal",
+      "svar": "Summan av antalet protoner och neutroner i atomkärnan. Masstalet skrivs efter namnet, som i kol-12."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Isotop",
+      "svar": "En variant av ett atomslag med samma antal protoner men olika antal neutroner, till exempel kol-12 och kol-14."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Deuterium",
+      "svar": "Väte-2, även kallat tungt väte. Kärnan har en proton och en neutron."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tritium",
+      "svar": "Väte-3. Kärnan har en proton och två neutroner och är instabil."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stabil",
+      "svar": "En stabil atomkärna förblir oförändrad med tiden. De flesta isotoper i naturen är stabila."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Instabil",
+      "svar": "En instabil atomkärna sönderfaller med tiden, som hos kol-14 och tritium."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Medelvärde",
+      "svar": "Atommassan i periodiska systemet är ett medelvärde av atomslagets isotoper, där de vanligaste isotoperna räknas mest. Därför har klor atommassan 35,45 u."
+    }
+  ],
+  "modellkort": []
+}

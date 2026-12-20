@@ -1,0 +1,46 @@
+{
+  "avsnitt": 2,
+  "titel": "Elektronskal och valenselektroner",
+  "delkapitel": "atomen",
+  "version": "1.0",
+  "kort_totalt": 5,
+  "_kommentar": "Flipcards för avsnitt 2 (Elektronskal och valenselektroner), delkapitel Atomen. 5 begreppskort + 0 modellkort = 5 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/atomen/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Elektronskal",
+      "svar": "I skolans atommodell delas elektronerna in i skal på olika avstånd från kärnan. Det innersta skalet rymmer två elektroner."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Valensskal",
+      "svar": "Det yttersta skalet som innehåller elektroner. Ett fullt valensskal gör atomen stabil."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Skalmodell",
+      "svar": "Ett förenklat sätt att visa hur elektronerna är ordnade i skal, ofta ritade som cirklar runt kärnan."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Sannolikhetsmoln",
+      "svar": "Ett område runt kärnan där elektronen troligen befinner sig, tätare på vissa ställen och glesare på andra."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Orbital",
+      "svar": "Ett område runt atomkärnan där en elektron troligen finns. Ett elektronskal är en samling orbitaler."
+    }
+  ],
+  "modellkort": []
+}

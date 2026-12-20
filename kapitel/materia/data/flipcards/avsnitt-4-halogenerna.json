@@ -1,0 +1,39 @@
+{
+  "avsnitt": 4,
+  "titel": "Halogenerna",
+  "delkapitel": "periodiska-systemet",
+  "version": "1.0",
+  "kort_totalt": 4,
+  "_kommentar": "Flipcards för avsnitt 4 (Halogenerna), delkapitel Periodiska systemet. 4 begreppskort + 0 modellkort = 4 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/periodiska-systemet/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Saltbildare",
+      "svar": "Betydelsen av ordet halogen. Halogenerna bildar salter när de reagerar med metaller."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Salt",
+      "svar": "En typ av kemisk förening som kan bildas när en halogen reagerar med en metall, till exempel koksalt."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fluorid",
+      "svar": "Fluor bundet i en förening, till exempel i tandkräm. Fluoriden stärker tandemaljen."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Joderat salt",
+      "svar": "Bordssalt med tillsatt jod i form av en jodförening."
+    }
+  ],
+  "modellkort": []
+}

@@ -1,0 +1,32 @@
+{
+  "avsnitt": 3,
+  "titel": "Smältpunkt, kokpunkt och densitet",
+  "delkapitel": "amnens-egenskaper",
+  "version": "1.0",
+  "kort_totalt": 3,
+  "_kommentar": "Flipcards för avsnitt 3 (Smältpunkt, kokpunkt och densitet), delkapitel Ämnens egenskaper. 3 begreppskort + 0 modellkort = 3 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/amnens-egenskaper/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Densitet",
+      "svar": "Hur stor massa en viss volym av ett ämne har. I kemin anges den ofta i gram per kubikcentimeter."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Van der Waals-krafter",
+      "svar": "Svaga krafter som finns mellan alla molekyler. De är starkare ju större molekylerna är."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Vätebindning",
+      "svar": "Dragningen mellan en svagt positiv väteatom i en molekyl och en svagt negativ syreatom i en annan. Den är starkare än van der Waals-krafterna."
+    }
+  ],
+  "modellkort": []
+}

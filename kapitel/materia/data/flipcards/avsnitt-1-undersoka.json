@@ -1,0 +1,88 @@
+{
+  "avsnitt": 1,
+  "titel": "Undersöka ett ämne",
+  "delkapitel": "amnens-egenskaper",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 1 (Undersöka ett ämne), delkapitel Ämnens egenskaper. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/amnens-egenskaper/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Naturvetenskapligt arbetssätt",
+      "svar": "Att ta reda på något genom att göra en undersökning: ställa en fråga, göra en hypotes, undersöka och dra slutsatser."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Frågeställning",
+      "svar": "Den fråga en undersökning börjar med. Den ska gå att besvara genom en undersökning."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Hypotes",
+      "svar": "Ett tänkbart svar på frågeställningen innan undersökningen genomförs."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Analysera",
+      "svar": "Att undersöka ett ämne för att ta reda på vad det består av eller vilket ämne det är."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Labbrapport",
+      "svar": "En redovisning av en undersökning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Resultat",
+      "svar": "Den del av labbrapporten där man redovisar bara det man såg och mätte."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tolkning",
+      "svar": "Den del av labbrapporten där man förklarar vad resultatet betyder."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Diskussion",
+      "svar": "Den del av labbrapporten där man jämför resultatet med hypotesen och tar upp felkällor."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Felkälla",
+      "svar": "Något som kan ha gjort resultatet osäkert, till exempel en smutsig bägare."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Oberoende variabel",
+      "svar": "Det man själv ändrar i en undersökning."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Beroende variabel",
+      "svar": "Det man mäter för att se vad som händer när man ändrar den oberoende variabeln."
+    }
+  ],
+  "modellkort": []
+}

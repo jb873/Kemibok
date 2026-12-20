@@ -232,6 +232,22 @@ const AVSNITT_LIVETS = {
          'k6-m12.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'varierande slag.', enkel: '**Vitaminer** är organiska molekyler av mycket varierande slag.', fordjupning: 'byggda efter deras storlek och laddning.' }
        } }
 };
+// Materia 1–8 (arbetsordern Flipcards Materia 1–8, Joachim 2026-12-19): flipcards med bara begreppskort och kapitlets egen
+// begreppsbank (kapitel/materia/data/), som Organisk kemi. Läs-sidorna finns redan (verktyg/bygg-bok.js); här finns bara det
+// som flipcards och banken behöver. Avsnitt N är text N; slug och titel är textens id och titel i delkapitel.js. Byggfilen
+// doc/leveranser/<delkapitel>/bygg/flipcards.md skrivs av verktyg/satt-ihop-flipcards.js ur flipcards-<delkapitel>-v1.md.
+// Banken: id-prefix per delkapitel och löpande avsnittsnummer 1–30 över kapitlet. uteslut: dubblettkontrollen 2026-12-20 mot
+// bankerna i Organisk kemi och Syror och baser (Hållbar utveckling har ingen bank), Joachims regel 2026-09-15: lägg inte in en
+// andra version. 185 kandidater, 49 träffar. Joachim avgör vilket kapitel som ska äga dem (ordern: Materia är den naturliga ägaren).
+const AVSNITT_M_MATERIA_ENERGI = { 1: { slug: 'materia-och-energi', titel: 'Materia och energi' }, 2: { slug: 'fysikalisk-eller-kemisk', titel: 'Fysikalisk eller kemisk' }, 3: { slug: 'reaktionsformler', titel: 'Reaktionsformler i ord' } };
+const AVSNITT_M_ATOMEN = { 1: { slug: 'atomens-byggstenar', titel: 'Atomens byggstenar' }, 2: { slug: 'elektronskal', titel: 'Elektronskal och valenselektroner' }, 3: { slug: 'isotoper', titel: 'Isotoper' }, 4: { slug: 'radioaktivitet', titel: 'Radioaktivitet och kol-14' } };
+const AVSNITT_M_GRUNDAMNEN_MOLEKYLER = { 1: { slug: 'grundamnen-och-foreningar', titel: 'Grundämnen och föreningar' }, 2: { slug: 'metaller', titel: 'Metaller och icke-metaller' }, 3: { slug: 'modeller-och-formler', titel: 'Modeller och formler' }, 4: { slug: 'balansering', titel: 'Balansering' } };
+const AVSNITT_M_PERIODISKA_SYSTEMET = { 1: { slug: 'periodiska-systemet', titel: 'Periodiska systemets uppbyggnad' }, 2: { slug: 'adelgaserna', titel: 'Ädelgaserna' }, 3: { slug: 'alkalimetallerna', titel: 'Alkalimetallerna' }, 4: { slug: 'halogenerna', titel: 'Halogenerna' } };
+const AVSNITT_M_JONER_OCH_BINDNINGAR = { 1: { slug: 'joner', titel: 'Joner' }, 2: { slug: 'jonbindning', titel: 'Jonbindning' }, 3: { slug: 'kovalent-bindning', titel: 'Kovalent bindning' }, 4: { slug: 'metallbindning', titel: 'Metallbindning' } };
+const AVSNITT_M_AMNENS_EGENSKAPER = { 1: { slug: 'undersoka', titel: 'Undersöka ett ämne' }, 2: { slug: 'aggregationsformer', titel: 'Aggregationsformer' }, 3: { slug: 'smaltpunkt-densitet', titel: 'Smältpunkt, kokpunkt och densitet' }, 4: { slug: 'magnetism-analys', titel: 'Magnetism och analys' } };
+const AVSNITT_M_RENA_AMNEN_OCH_BLANDNINGAR = { 1: { slug: 'rena-amnen', titel: 'Rena ämnen och blandningar' }, 2: { slug: 'losningar', titel: 'Lösningar' }, 3: { slug: 'suspension-emulsion', titel: 'Suspension och emulsion' } };
+const AVSNITT_M_SEPARATIONSMETODER = { 1: { slug: 'mekaniska-metoder', titel: 'Mekaniska metoder' }, 2: { slug: 'indunstning-destillation', titel: 'Indunstning och destillation' }, 3: { slug: 'kromatografi-extraktion', titel: 'Kromatografi och extraktion' }, 4: { slug: 'vattenverk-reningsverk', titel: 'Vattenverk och reningsverk' } };
+
 const DELKAPITEL = {
   // bank: id-prefix och avsnittsoffset i kapitlets begreppsbank (en fil per kapitel; id/avsnitt unika över delkapitlen)
   repetition: { titel: 'Bakgrund och repetition', avsnitt: AVSNITT_REPETITION, bank: { idPrefix: '', avsnittOffset: 0 } },
@@ -302,6 +318,79 @@ const DELKAPITEL = {
       'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)',
       'ammoniak': 'finns redan i Syror och baser, baser avsnitt 1',
       'jon': 'finns redan i Syror och baser, repetition avsnitt 1',
-      'grundämne': 'finns redan i Syror och baser, repetition avsnitt 1' } } }
+      'grundämne': 'finns redan i Syror och baser, repetition avsnitt 1' } } },
+  'materia-energi': { titel: 'Materia, energi och förändring', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_MATERIA_ENERGI,
+    lasSida: 'kapitel/materia/delkapitel/materia-energi-forandring/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: '', avsnittOffset: 0, uteslut: {
+      'kemisk energi': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
+      'fotosyntes': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
+      'cellandning': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
+      'atomslag': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner' } } },
+  'atomen': { titel: 'Atomen', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_ATOMEN,
+    lasSida: 'kapitel/materia/delkapitel/atomen/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 't', avsnittOffset: 3, uteslut: {
+      'atomkärna': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'proton': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'neutron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'elektron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'repellera': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'attrahera': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'atomnummer': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'valenselektron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'valensskal': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet' } } },
+  'grundamnen-molekyler': { titel: 'Grundämnen, molekyler och kemiska föreningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_GRUNDAMNEN_MOLEKYLER,
+    lasSida: 'kapitel/materia/delkapitel/grundamnen-molekyler/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'g', avsnittOffset: 7, uteslut: {
+      'molekyl': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'grundämne': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'kemisk förening': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'metall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'icke-metall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'halvmetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'grafit': 'finns redan i Organisk kemi, Kolatomen, avsnittet Kolets former',
+      'kemisk bindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'kalottmodell': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'summaformel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'strukturformel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar' } } },
+  'periodiska-systemet': { titel: 'Periodiska systemet', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_PERIODISKA_SYSTEMET,
+    lasSida: 'kapitel/materia/delkapitel/periodiska-systemet/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'p', avsnittOffset: 11, uteslut: {
+      'period': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'grupp': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'alkalimetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'alkalisk jordartsmetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'halogen': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'ädelgas': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
+      'ädelgasstruktur': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'reaktiv': 'finns redan i Organisk kemi, Kolväten, avsnittet Isomerer och omättade kolväten',
+      'salt': 'finns redan i Syror och baser, Neutralisation, avsnittet Vad neutralisation är' } } },
+  'joner-och-bindningar': { titel: 'Joner och kemiska bindningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_JONER_OCH_BINDNINGAR,
+    lasSida: 'kapitel/materia/delkapitel/joner-och-bindningar/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'j', avsnittOffset: 15, uteslut: {
+      'jon': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'sammansatt jon': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
+      'kloridjon': 'finns redan i Syror och baser, Syror, avsnittet Vad är en syra?',
+      'jonbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'kovalent bindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'elektronpar': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'dubbelbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
+      'metallbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar' } } },
+  'amnens-egenskaper': { titel: 'Ämnens egenskaper', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_AMNENS_EGENSKAPER,
+    lasSida: 'kapitel/materia/delkapitel/amnens-egenskaper/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'e', avsnittOffset: 19, uteslut: {
+      'densitet': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Vattnets egenskaper' } } },
+  'rena-amnen-och-blandningar': { titel: 'Rena ämnen och blandningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_RENA_AMNEN_OCH_BLANDNINGAR,
+    lasSida: 'kapitel/materia/delkapitel/rena-amnen-och-blandningar/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'r', avsnittOffset: 23, uteslut: {
+      'lösning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
+      'lösningsmedel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
+      'löst ämne': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
+      'löslighet': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
+      'mättad lösning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
+      'lika löser lika': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar' } } },
+  'separationsmetoder': { titel: 'Separationsmetoder', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_SEPARATIONSMETODER,
+    lasSida: 'kapitel/materia/delkapitel/separationsmetoder/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 's', avsnittOffset: 26, uteslut: {
+      'fällning': 'finns redan i Syror och baser, Salter, avsnittet Salter i vatten' } } }
 };
 module.exports = { DELKAPITEL };

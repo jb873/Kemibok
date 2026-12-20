@@ -1,0 +1,53 @@
+{
+  "avsnitt": 1,
+  "titel": "Grundämnen och föreningar",
+  "delkapitel": "grundamnen-molekyler",
+  "version": "1.0",
+  "kort_totalt": 6,
+  "_kommentar": "Flipcards för avsnitt 1 (Grundämnen och föreningar), delkapitel Grundämnen, molekyler och kemiska föreningar. 6 begreppskort + 0 modellkort = 6 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/grundamnen-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Molekyl",
+      "svar": "Två eller flera atomer som sitter ihop. En syrgasmolekyl består av två syreatomer."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grundämne",
+      "svar": "Ett ämne som bara består av ett atomslag, till exempel syrgas eller järn."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk förening",
+      "svar": "Ett ämne som innehåller minst två olika atomslag, till exempel vatten och koldioxid."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Proportion",
+      "svar": "Förhållandet mellan antalen atomer av olika atomslag. I en kemisk förening är proportionerna alltid desamma."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Modifikation",
+      "svar": "En av flera former som ett grundämne kan ha. Syrgas och ozon är två modifikationer av syre."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Ozon",
+      "svar": "En modifikation av syre med tre syreatomer i molekylen. Det är ett annat ämne än syrgas, med andra egenskaper."
+    }
+  ],
+  "modellkort": []
+}

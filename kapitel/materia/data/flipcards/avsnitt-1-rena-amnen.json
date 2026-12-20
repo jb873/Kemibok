@@ -1,0 +1,53 @@
+{
+  "avsnitt": 1,
+  "titel": "Rena ämnen och blandningar",
+  "delkapitel": "rena-amnen-och-blandningar",
+  "version": "1.0",
+  "kort_totalt": 6,
+  "_kommentar": "Flipcards för avsnitt 1 (Rena ämnen och blandningar), delkapitel Rena ämnen och blandningar. 6 begreppskort + 0 modellkort = 6 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/rena-amnen-och-blandningar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rent ämne",
+      "svar": "Ett ämne som består av ett enda ämne. Det kan vara ett grundämne, som guld, eller en kemisk förening, som vatten."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Blandning",
+      "svar": "Två eller flera ämnen som inte har reagerat med varandra och bildat ett nytt ämne."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Homogen blandning",
+      "svar": "En blandning där ämnena är jämnt fördelade, så att den ser likadan ut överallt."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Heterogen blandning",
+      "svar": "En blandning där ämnena är ojämnt fördelade, så att de olika delarna går att se."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Legering",
+      "svar": "En blandning av en metall och ett eller flera andra ämnen, oftast andra metaller, till exempel mässing och rostfritt stål."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Karat",
+      "svar": "Det mått som anger guldhalten. 24 karat är rent guld."
+    }
+  ],
+  "modellkort": []
+}

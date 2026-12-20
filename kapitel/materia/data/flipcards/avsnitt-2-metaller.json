@@ -1,0 +1,74 @@
+{
+  "avsnitt": 2,
+  "titel": "Metaller och icke-metaller",
+  "delkapitel": "grundamnen-molekyler",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 2 (Metaller och icke-metaller), delkapitel Grundämnen, molekyler och kemiska föreningar. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/grundamnen-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metall",
+      "svar": "Ett grundämne som leder elektrisk ström och värme bra och har metallglans. Ungefär tre fjärdedelar av grundämnena är metaller."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Icke-metall",
+      "svar": "Ett grundämne som oftast leder ström och värme dåligt och saknar metallglans. Fasta icke-metaller är ofta spröda."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Halvmetall",
+      "svar": "Ett grundämne med egenskaper mellan metallernas och icke-metallernas, till exempel kisel."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk beteckning",
+      "svar": "En internationell förkortning för ett grundämne med en eller två bokstäver, där den första är stor."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metallglans",
+      "svar": "Den glans som metaller har, till exempel en putsad silversked."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Spröd",
+      "svar": "Ett sprött ämne spricker eller går sönder när man slår på det. Många fasta icke-metaller är spröda."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grafit",
+      "svar": "En form av grundämnet kol som finns i blyertspennor. Grafit är ett undantag bland icke-metallerna, eftersom den leder elektrisk ström."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Halvledare",
+      "svar": "Ett ämne som leder ström dåligt vid rumstemperatur men bättre när det blir varmare, som kisel."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Dopning",
+      "svar": "Att tillsätta små mängder av ett annat ämne till kisel för att ändra hur det leder ström. Så byggs transistorer."
+    }
+  ],
+  "modellkort": []
+}

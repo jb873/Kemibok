@@ -1,0 +1,81 @@
+{
+  "avsnitt": 1,
+  "titel": "Periodiska systemets uppbyggnad",
+  "delkapitel": "periodiska-systemet",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 1 (Periodiska systemets uppbyggnad), delkapitel Periodiska systemet. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/periodiska-systemet/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Periodiska systemet",
+      "svar": "En tabell över alla kända atomslag, ordnade efter atomnummer."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Period",
+      "svar": "En vågrät rad i periodiska systemet. I huvudgrupperna visar periodens nummer hur många elektronskal som innehåller elektroner."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grupp",
+      "svar": "En lodrät kolumn i periodiska systemet, numrerad 1–18. Atomslagen i en huvudgrupp har lika många valenselektroner."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Huvudgrupp",
+      "svar": "Grupp 1, grupp 2 och grupperna 13–18 i periodiska systemet."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grundämnesfamilj",
+      "svar": "Grundämnena i samma grupp, som ofta har liknande kemiska egenskaper."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Övergångsmetall",
+      "svar": "Metallerna i mitten av periodiska systemet, grupperna 3–12, till exempel järn, koppar och guld."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkalimetall",
+      "svar": "Metallerna i grupp 1, utom väte. De har en valenselektron och är mycket reaktiva."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkalisk jordartsmetall",
+      "svar": "Metallerna i grupp 2. De har två valenselektroner."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Halogen",
+      "svar": "Grundämnena i grupp 17. De har sju valenselektroner och bildar salter med metaller."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ädelgas",
+      "svar": "Grundämnena i grupp 18. De har fullt valensskal och reagerar nästan aldrig."
+    }
+  ],
+  "modellkort": []
+}

@@ -1,0 +1,74 @@
+{
+  "avsnitt": 4,
+  "titel": "Vattenverk och reningsverk",
+  "delkapitel": "separationsmetoder",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 4 (Vattenverk och reningsverk), delkapitel Separationsmetoder. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenverk",
+      "svar": "En anläggning som renar vatten så att det kan användas som dricksvatten."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reningsverk",
+      "svar": "En anläggning som renar avloppsvatten innan det släpps ut i en sjö eller i havet."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Flockning",
+      "svar": "Ett reningssteg där man tillsätter ett flockningsmedel som får små partiklar att klumpa ihop sig till större flockar."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fällning",
+      "svar": "En metod där man tillsätter ett ämne som reagerar med något som är löst i vattnet, så att ett svårlösligt ämne bildas. Den enda separationsmetoden som bygger på en kemisk reaktion."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Desinfektion",
+      "svar": "Ett reningssteg som oskadliggör bakterier och andra mikroorganismer, med klor eller UV-ljus."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mekanisk rening",
+      "svar": "Det steg i reningsverket där galler fångar upp skräp."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biologisk rening",
+      "svar": "Det steg i reningsverket där bakterier bryter ner lösta organiska ämnen."
+    },
+    {
+      "id": "k4-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk rening",
+      "svar": "Det steg i reningsverket där man tillsätter ämnen som gör att fosfat fälls ut."
+    },
+    {
+      "id": "k4-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Konstgjord infiltration",
+      "svar": "Att vatten från en sjö eller å sprids över en grusås och får sjunka ner genom marken. Efter några veckor pumpas det upp som grundvatten."
+    }
+  ],
+  "modellkort": []
+}

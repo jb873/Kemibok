@@ -1,0 +1,88 @@
+{
+  "avsnitt": 1,
+  "titel": "Mekaniska metoder",
+  "delkapitel": "separationsmetoder",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 1 (Mekaniska metoder), delkapitel Separationsmetoder. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Separation",
+      "svar": "Att skilja ämnena i en blandning åt."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Separationsmetod",
+      "svar": "Det sätt som används för att skilja ämnena i en blandning åt."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mekanisk separationsmetod",
+      "svar": "En separationsmetod som bygger på skillnader i kornstorlek eller densitet."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Filtrering",
+      "svar": "En separationsmetod där en blandning hälls genom ett filter. Fasta korn som är större än porerna stannar kvar."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Por",
+      "svar": "Ett litet hål i ett filter. Vätskan och det som är löst i den passerar genom porerna."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Filtrat",
+      "svar": "Vätskan som har passerat genom filtret."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sediment",
+      "svar": "Lagret av fasta korn som har sjunkit till botten."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Dekantering",
+      "svar": "Att försiktigt hälla av vätskan när sedimentet har lagt sig på botten."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Centrifugering",
+      "svar": "En separationsmetod där blandningen snurras mycket snabbt i en centrifug. Det som har högst densitet pressas utåt."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mjölkseparator",
+      "svar": "En centrifug på mejeriet som skiljer grädden från mjölken."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Membranfilter",
+      "svar": "Ett filter med så små porer att det kan stoppa bakterier."
+    }
+  ],
+  "modellkort": []
+}

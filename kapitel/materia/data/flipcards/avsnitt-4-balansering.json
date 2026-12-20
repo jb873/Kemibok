@@ -1,0 +1,53 @@
+{
+  "avsnitt": 4,
+  "titel": "Balansering",
+  "delkapitel": "grundamnen-molekyler",
+  "version": "1.0",
+  "kort_totalt": 6,
+  "_kommentar": "Flipcards för avsnitt 4 (Balansering), delkapitel Grundämnen, molekyler och kemiska föreningar. 6 begreppskort + 0 modellkort = 6 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/grundamnen-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Balansera",
+      "svar": "Att skriva tal framför formlerna så att det finns lika många atomer av varje slag på båda sidor om pilen. Det kallas också att stämma av formeln."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Koefficient",
+      "svar": "Ett tal framför en formel i en reaktionsformel. Koefficienten gäller hela formeln."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Formelmassa",
+      "svar": "Summan av massorna för alla atomer i en kemisk formel, räknad i u."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Brandtriangeln",
+      "svar": "De tre saker som behövs för att något ska brinna: bränsle, syrgas och värme. De ritas som hörnen i en triangel."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Flampunkt",
+      "svar": "Den lägsta temperatur där en vätska avger så mycket gas att gasen kan tändas av en låga eller gnista."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Antändningstemperatur",
+      "svar": "Den temperatur där ett ämne börjar brinna av sig självt, utan låga eller gnista."
+    }
+  ],
+  "modellkort": []
+}

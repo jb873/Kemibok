@@ -1,0 +1,88 @@
+{
+  "avsnitt": 3,
+  "titel": "Reaktionsformler i ord",
+  "delkapitel": "materia-energi",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 3 (Reaktionsformler i ord), delkapitel Materia, energi och förändring. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/materia-energi/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reaktionsformel",
+      "svar": "Ett kort sätt att visa vilka ämnen som reagerar och vilka ämnen som bildas i en kemisk reaktion. Pilen betyder ”reagerar och bildar”."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Utgångsämne",
+      "svar": "Ett ämne som reagerar i en kemisk reaktion. Utgångsämnena står till vänster om pilen i en reaktionsformel."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Produkt",
+      "svar": "Ett nytt ämne som bildas i en kemisk reaktion. Produkterna står till höger om pilen i en reaktionsformel."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Syrgas",
+      "svar": "Den gasform av syre som finns i luften. Syrgas behövs när något brinner."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förbränning",
+      "svar": "En reaktion där ett ämne reagerar med syrgas och energi avges som värme och ljus. När kol brinner bildas koldioxid."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fotosyntes",
+      "svar": "Reaktionen där växter med energi från solljuset bildar druvsocker och syrgas av koldioxid och vatten."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cellandning",
+      "svar": "Reaktionen där druvsocker reagerar med syrgas och bildar koldioxid och vatten, så att energi frigörs. Så får människor, djur och växter energi ur maten."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolets kretslopp",
+      "svar": "Att kolatomer hela tiden cirkulerar mellan luften och det levande, bland annat genom fotosyntes och cellandning."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Atomslag",
+      "svar": "En sort av atomer, till exempel kol, väte eller syre. Samma atomslag måste finnas på båda sidor om pilen i en reaktionsformel."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Alkemist",
+      "svar": "En person som för flera hundra år sedan försökte göra guld av billigare metaller. Det lyckades aldrig, eftersom inga nya atomslag bildas vid en kemisk reaktion."
+    },
+    {
+      "id": "k3-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kolmonoxid",
+      "svar": "En giftig gas utan färg och lukt som bildas när kol brinner med för lite syrgas. Den hindrar blodet från att föra ut syre i kroppen."
+    }
+  ],
+  "modellkort": []
+}

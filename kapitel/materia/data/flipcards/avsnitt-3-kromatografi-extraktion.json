@@ -1,0 +1,60 @@
+{
+  "avsnitt": 3,
+  "titel": "Kromatografi och extraktion",
+  "delkapitel": "separationsmetoder",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 3 (Kromatografi och extraktion), delkapitel Separationsmetoder. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kromatografi",
+      "svar": "En separationsmetod där ämnen i en blandning vandrar olika långt med en vätska, till exempel för att undersöka färgämnen i tusch."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kromatogram",
+      "svar": "Det färdiga papperet med de åtskilda fläckarna efter en kromatografi."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Extraktion",
+      "svar": "En separationsmetod där man använder ett lösningsmedel för att dra ut ett eller flera ämnen ur en blandning."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Separertratt",
+      "svar": "En tratt med kran som används för att skilja två vätskor som inte blandas."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Rf-värde",
+      "svar": "Ämnets sträcka delat med vätskans sträcka i ett kromatogram. Samma ämne har samma Rf-värde med samma papper och lösningsmedel."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kolonnkromatografi",
+      "svar": "Kromatografi där blandningen följer med en vätska ner genom ett rör fyllt med pulver."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Gaskromatografi",
+      "svar": "Kromatografi där provet förångas och följer med en gas genom ett långt, tunt rör."
+    }
+  ],
+  "modellkort": []
+}

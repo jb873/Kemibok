@@ -1,0 +1,1237 @@
+{
+  "kapitel_id": "materia",
+  "kapitel_titel": "Materia",
+  "version": 3,
+  "skapad": "2026-09-13",
+  "kommentar": "Begreppsbank för kapitlet Materia. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Materia, energi och förändring 19 + Atomen 16 + Grundämnen, molekyler och kemiska föreningar 9 + Periodiska systemet 10 + Joner och kemiska bindningar 9 + Ämnens egenskaper 32 + Rena ämnen och blandningar 15 + Separationsmetoder 26 = 136.",
+  "upplasning": {
+    "min_ord": 8,
+    "anvand_nyckelord": false
+  },
+  "begrepp": [
+    {
+      "id": "k1-b1",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "materia",
+      "expertdefinition": "Allt som har massa och tar plats. Vatten, sten och luft är materia, men ljus, ljud och värme är det inte.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b2",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "atom",
+      "expertdefinition": "De mycket små partiklar som bygger upp materian. Atomerna sitter ofta ihop i små grupper.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b3",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "massa",
+      "expertdefinition": "Ett mått på hur mycket materia något innehåller. Massa mäts med en våg i gram eller kilogram och är inte samma sak som tyngd.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b4",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "energi",
+      "expertdefinition": "Det som behövs för att något ska hända eller förändras, till exempel för att sätta något i rörelse, värma något eller få något att lysa.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b5",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "rörelseenergi",
+      "expertdefinition": "Energi som något har när det rör sig, till exempel en cykel som rullar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b6",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "värmeenergi",
+      "expertdefinition": "Energi som hänger samman med hur partiklarna i ett ämne rör sig. Ju snabbare partiklarna rör sig, desto mer värmeenergi.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b7",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "strålningsenergi",
+      "expertdefinition": "Energi som kan färdas som ljus, till exempel solljus som värmer huden.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b9",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "energiprincipen",
+      "expertdefinition": "Energi kan varken skapas eller förstöras. Den kan bara omvandlas från en form till en annan eller överföras mellan föremål.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b10",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "materiaprincipen",
+      "expertdefinition": "Vid en kemisk reaktion skapas eller förstörs ingen materia. Inga atomer försvinner och inga nya bildas, de sätts bara ihop på nya sätt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k2-b1",
+      "avsnitt": "2",
+      "avsnitt_titel": "Fysikalisk eller kemisk",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "fysikalisk förändring",
+      "expertdefinition": "En förändring där ämnet ändrar form eller utseende men är samma ämne före och efter, till exempel is som smälter.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-fysikalisk-eller-kemisk.json"
+    },
+    {
+      "id": "k2-b2",
+      "avsnitt": "2",
+      "avsnitt_titel": "Fysikalisk eller kemisk",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "kemisk reaktion",
+      "expertdefinition": "En förändring där ämnen omvandlas till nya ämnen med andra egenskaper. Atomerna finns kvar men sätts ihop på nya sätt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-fysikalisk-eller-kemisk.json"
+    },
+    {
+      "id": "k2-b3",
+      "avsnitt": "2",
+      "avsnitt_titel": "Fysikalisk eller kemisk",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "avdunsta",
+      "expertdefinition": "När en vätska övergår till gas från vätskans yta, utan att koka. Det som var löst i vätskan blir kvar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-fysikalisk-eller-kemisk.json"
+    },
+    {
+      "id": "k3-b1",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "reaktionsformel",
+      "expertdefinition": "Ett kort sätt att visa vilka ämnen som reagerar och vilka ämnen som bildas i en kemisk reaktion. Pilen betyder ”reagerar och bildar”.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b2",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "utgångsämne",
+      "expertdefinition": "Ett ämne som reagerar i en kemisk reaktion. Utgångsämnena står till vänster om pilen i en reaktionsformel.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b3",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "produkt",
+      "expertdefinition": "Ett nytt ämne som bildas i en kemisk reaktion. Produkterna står till höger om pilen i en reaktionsformel.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b4",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "syrgas",
+      "expertdefinition": "Den gasform av syre som finns i luften. Syrgas behövs när något brinner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b5",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "förbränning",
+      "expertdefinition": "En reaktion där ett ämne reagerar med syrgas och energi avges som värme och ljus. När kol brinner bildas koldioxid.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b8",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "kolets kretslopp",
+      "expertdefinition": "Att kolatomer hela tiden cirkulerar mellan luften och det levande, bland annat genom fotosyntes och cellandning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b10",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "alkemist",
+      "expertdefinition": "En person som för flera hundra år sedan försökte göra guld av billigare metaller. Det lyckades aldrig, eftersom inga nya atomslag bildas vid en kemisk reaktion.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "kt1-b1",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "elementarpartikel",
+      "expertdefinition": "En av de små partiklar som atomer är uppbyggda av: protoner, neutroner och elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt2-b1",
+      "avsnitt": "5",
+      "avsnitt_titel": "Elektronskal och valenselektroner",
+      "delkapitel_titel": "Atomen",
+      "term": "elektronskal",
+      "expertdefinition": "I skolans atommodell delas elektronerna in i skal på olika avstånd från kärnan. Det innersta skalet rymmer två elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-elektronskal.json"
+    },
+    {
+      "id": "kt2-b3",
+      "avsnitt": "5",
+      "avsnitt_titel": "Elektronskal och valenselektroner",
+      "delkapitel_titel": "Atomen",
+      "term": "skalmodell",
+      "expertdefinition": "Ett förenklat sätt att visa hur elektronerna är ordnade i skal, ofta ritade som cirklar runt kärnan.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-elektronskal.json"
+    },
+    {
+      "id": "kt3-b1",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "atommassenhet",
+      "expertdefinition": "Den enhet som används för atomers massa. Den skrivs u, och protoner och neutroner har massan ungefär 1 u var.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b2",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "masstal",
+      "expertdefinition": "Summan av antalet protoner och neutroner i atomkärnan. Masstalet skrivs efter namnet, som i kol-12.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b3",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "isotop",
+      "expertdefinition": "En variant av ett atomslag med samma antal protoner men olika antal neutroner, till exempel kol-12 och kol-14.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b4",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "deuterium",
+      "expertdefinition": "Väte-2, även kallat tungt väte. Kärnan har en proton och en neutron.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b5",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "tritium",
+      "expertdefinition": "Väte-3. Kärnan har en proton och två neutroner och är instabil.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b6",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "stabil",
+      "expertdefinition": "En stabil atomkärna förblir oförändrad med tiden. De flesta isotoper i naturen är stabila.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt3-b7",
+      "avsnitt": "6",
+      "avsnitt_titel": "Isotoper",
+      "delkapitel_titel": "Atomen",
+      "term": "instabil",
+      "expertdefinition": "En instabil atomkärna sönderfaller med tiden, som hos kol-14 och tritium.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-isotoper.json"
+    },
+    {
+      "id": "kt4-b1",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "radioaktiv",
+      "expertdefinition": "En isotop är radioaktiv om dess kärna är instabil och sänder ut strålning när den sönderfaller.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kt4-b2",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "radioaktivt sönderfall",
+      "expertdefinition": "Förändringen i en instabil atomkärna. Den sker inne i kärnan, oavsett vilket ämne atomen sitter i.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kt4-b3",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "strålning",
+      "expertdefinition": "Det som en instabil kärna sänder ut när den sönderfaller, i form av partiklar eller energi.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kt4-b4",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "halveringstid",
+      "expertdefinition": "Den tid det tar för ungefär hälften av kärnorna i en stor mängd av en radioaktiv isotop att sönderfalla. För kol-14 är den cirka 5 700 år.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kt4-b5",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "kol-14-metoden",
+      "expertdefinition": "En metod att bestämma åldern på något som har levt, till exempel trä eller ben, genom att mäta hur mycket kol-14 som finns kvar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kt4-b6",
+      "avsnitt": "7",
+      "avsnitt_titel": "Radioaktivitet och kol-14",
+      "delkapitel_titel": "Atomen",
+      "term": "arvsmassa",
+      "expertdefinition": "Den information som cellerna behöver för att fungera. Strålning från radioaktiva ämnen kan skada den.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
+    },
+    {
+      "id": "kg1-b4",
+      "avsnitt": "8",
+      "avsnitt_titel": "Grundämnen och föreningar",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "proportion",
+      "expertdefinition": "Förhållandet mellan antalen atomer av olika atomslag. I en kemisk förening är proportionerna alltid desamma.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-grundamnen-och-foreningar.json"
+    },
+    {
+      "id": "kg2-b4",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "kemisk beteckning",
+      "expertdefinition": "En internationell förkortning för ett grundämne med en eller två bokstäver, där den första är stor.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg2-b5",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "metallglans",
+      "expertdefinition": "Den glans som metaller har, till exempel en putsad silversked.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg2-b6",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "spröd",
+      "expertdefinition": "Ett sprött ämne spricker eller går sönder när man slår på det. Många fasta icke-metaller är spröda.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg3-b2",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "pinn-kul-modell",
+      "expertdefinition": "En modell där atomerna visas som kulor och bindningarna som pinnar mellan dem.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
+      "id": "kg3-b6",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "räkneord",
+      "expertdefinition": "Grekiska ord i kemiska namn som visar antalet atomer: mono betyder ett, di två, tri tre, tetra fyra och penta fem.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
+      "id": "kg4-b1",
+      "avsnitt": "11",
+      "avsnitt_titel": "Balansering",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "balansera",
+      "expertdefinition": "Att skriva tal framför formlerna så att det finns lika många atomer av varje slag på båda sidor om pilen. Det kallas också att stämma av formeln.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-balansering.json"
+    },
+    {
+      "id": "kg4-b2",
+      "avsnitt": "11",
+      "avsnitt_titel": "Balansering",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "koefficient",
+      "expertdefinition": "Ett tal framför en formel i en reaktionsformel. Koefficienten gäller hela formeln.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-balansering.json"
+    },
+    {
+      "id": "kg4-b3",
+      "avsnitt": "11",
+      "avsnitt_titel": "Balansering",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "formelmassa",
+      "expertdefinition": "Summan av massorna för alla atomer i en kemisk formel, räknad i u.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-balansering.json"
+    },
+    {
+      "id": "kp1-b1",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "periodiska systemet",
+      "expertdefinition": "En tabell över alla kända atomslag, ordnade efter atomnummer.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b4",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "huvudgrupp",
+      "expertdefinition": "Grupp 1, grupp 2 och grupperna 13–18 i periodiska systemet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b5",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "grundämnesfamilj",
+      "expertdefinition": "Grundämnena i samma grupp, som ofta har liknande kemiska egenskaper.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b6",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "övergångsmetall",
+      "expertdefinition": "Metallerna i mitten av periodiska systemet, grupperna 3–12, till exempel järn, koppar och guld.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp2-b2",
+      "avsnitt": "13",
+      "avsnitt_titel": "Ädelgaserna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "skyddsgas",
+      "expertdefinition": "En gas som skyddar något från att reagera med luften. Argon används som skyddsgas vid svetsning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-adelgaserna.json"
+    },
+    {
+      "id": "kp3-b2",
+      "avsnitt": "14",
+      "avsnitt_titel": "Alkalimetallerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "vätgas",
+      "expertdefinition": "Den gas som bildas när en alkalimetall reagerar med vatten. Den syns som bubblor vid metallens yta.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-alkalimetallerna.json"
+    },
+    {
+      "id": "kp3-b3",
+      "avsnitt": "14",
+      "avsnitt_titel": "Alkalimetallerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "basisk",
+      "expertdefinition": "Vatten blir basiskt när en alkalimetall har reagerat med det. ”Alkalisk” betyder basisk.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-alkalimetallerna.json"
+    },
+    {
+      "id": "kp4-b1",
+      "avsnitt": "15",
+      "avsnitt_titel": "Halogenerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "saltbildare",
+      "expertdefinition": "Betydelsen av ordet halogen. Halogenerna bildar salter när de reagerar med metaller.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
+    },
+    {
+      "id": "kp4-b3",
+      "avsnitt": "15",
+      "avsnitt_titel": "Halogenerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "fluorid",
+      "expertdefinition": "Fluor bundet i en förening, till exempel i tandkräm. Fluoriden stärker tandemaljen.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
+    },
+    {
+      "id": "kp4-b4",
+      "avsnitt": "15",
+      "avsnitt_titel": "Halogenerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "joderat salt",
+      "expertdefinition": "Bordssalt med tillsatt jod i form av en jodförening.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
+    },
+    {
+      "id": "kj1-b2",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "positiv jon",
+      "expertdefinition": "En jon som har bildats när atomen lämnat elektroner. Den har fler protoner än elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj1-b3",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "negativ jon",
+      "expertdefinition": "En jon som har bildats när atomen tagit upp elektroner. Den har fler elektroner än protoner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj1-b4",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "jonladdning",
+      "expertdefinition": "Jonens laddning, som är antalet protoner minus antalet elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj1-b5",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "enkel jon",
+      "expertdefinition": "En jon som består av en enda atom, som natriumjon eller kloridjon.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj2-b2",
+      "avsnitt": "17",
+      "avsnitt_titel": "Jonbindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "jonkristall",
+      "expertdefinition": "En ordnad samling av positiva och negativa joner, som i ett saltkorn.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-jonbindning.json"
+    },
+    {
+      "id": "kj2-b3",
+      "avsnitt": "17",
+      "avsnitt_titel": "Jonbindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "jonförening",
+      "expertdefinition": "Ett ämne som hålls ihop av jonbindningar. Det kallas också ett salt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-jonbindning.json"
+    },
+    {
+      "id": "kj3-b4",
+      "avsnitt": "18",
+      "avsnitt_titel": "Kovalent bindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "polär",
+      "expertdefinition": "En polär molekyl har ojämnt fördelad laddning, med en svagt positiv och en svagt negativ sida. Vatten är polärt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kovalent-bindning.json"
+    },
+    {
+      "id": "kj3-b5",
+      "avsnitt": "18",
+      "avsnitt_titel": "Kovalent bindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "opolär",
+      "expertdefinition": "En opolär molekyl har jämnt fördelad laddning, som vätgas och klorgas.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kovalent-bindning.json"
+    },
+    {
+      "id": "kj4-b1",
+      "avsnitt": "19",
+      "avsnitt_titel": "Metallbindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "fri elektron",
+      "expertdefinition": "En elektron som rör sig fritt mellan metalljonerna i en metall. De fria elektronerna gör att metaller leder ström.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-metallbindning.json"
+    },
+    {
+      "id": "ke1-b1",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "naturvetenskapligt arbetssätt",
+      "expertdefinition": "Att ta reda på något genom att göra en undersökning: ställa en fråga, göra en hypotes, undersöka och dra slutsatser.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b2",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "frågeställning",
+      "expertdefinition": "Den fråga en undersökning börjar med. Den ska gå att besvara genom en undersökning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b3",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "hypotes",
+      "expertdefinition": "Ett tänkbart svar på frågeställningen innan undersökningen genomförs.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b4",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "analysera",
+      "expertdefinition": "Att undersöka ett ämne för att ta reda på vad det består av eller vilket ämne det är.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b5",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "labbrapport",
+      "expertdefinition": "En redovisning av en undersökning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b6",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "resultat",
+      "expertdefinition": "Den del av labbrapporten där man redovisar bara det man såg och mätte.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b7",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "tolkning",
+      "expertdefinition": "Den del av labbrapporten där man förklarar vad resultatet betyder.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b8",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "diskussion",
+      "expertdefinition": "Den del av labbrapporten där man jämför resultatet med hypotesen och tar upp felkällor.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke1-b9",
+      "avsnitt": "20",
+      "avsnitt_titel": "Undersöka ett ämne",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "felkälla",
+      "expertdefinition": "Något som kan ha gjort resultatet osäkert, till exempel en smutsig bägare.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-undersoka.json"
+    },
+    {
+      "id": "ke2-b1",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "partikel",
+      "expertdefinition": "Gemensamt namn på atomer, molekyler och joner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b2",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "aggregationsform",
+      "expertdefinition": "Fast form, flytande form eller gasform. Den kallas också aggregationstillstånd eller fas.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b3",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "temperatur",
+      "expertdefinition": "Ett mått på partiklarnas genomsnittliga rörelseenergi.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b4",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "smälta",
+      "expertdefinition": "Att övergå från fast till flytande form.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b5",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "smältpunkt",
+      "expertdefinition": "Den temperatur där ett ämne smälter.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b6",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "stelna",
+      "expertdefinition": "Att övergå från flytande till fast form.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b7",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "förångas",
+      "expertdefinition": "Att övergå från flytande form till gasform.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b8",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kondensera",
+      "expertdefinition": "Att övergå från gasform till flytande form.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b9",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "sublimera",
+      "expertdefinition": "Att övergå direkt från fast form till gasform, som torris.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b10",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "avdunstning",
+      "expertdefinition": "När en del av molekylerna lämnar vätskans yta och blir gas. Det sker vid alla temperaturer där ämnet är flytande.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b11",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kokning",
+      "expertdefinition": "När det bildas bubblor av gas i hela vätskan. Det sker vid kokpunkten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b12",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kokpunkt",
+      "expertdefinition": "Den temperatur där en vätska kokar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b13",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "celsius",
+      "expertdefinition": "Den temperaturskala som används i Sverige. Vatten fryser vid 0 °C och kokar vid 100 °C.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b14",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "fahrenheit",
+      "expertdefinition": "Den temperaturskala som används i USA.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b15",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kelvin",
+      "expertdefinition": "Den temperaturskala som används inom naturvetenskapen. Den börjar vid absoluta nollpunkten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke2-b16",
+      "avsnitt": "21",
+      "avsnitt_titel": "Aggregationsformer",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "absoluta nollpunkten",
+      "expertdefinition": "Den lägsta möjliga temperaturen, −273,15 °C eller 0 K. Där är partiklarnas rörelse så liten som den kan bli.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
+    },
+    {
+      "id": "ke4-b1",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "fysikalisk egenskap",
+      "expertdefinition": "En egenskap som kan undersökas utan att ämnet omvandlas till ett nytt ämne, till exempel färg, hårdhet eller densitet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b2",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kemisk egenskap",
+      "expertdefinition": "En egenskap som beskriver hur ett ämne reagerar med andra ämnen.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b3",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "magnetisk",
+      "expertdefinition": "Ett ämne som tydligt dras till en magnet. De tre vanliga magnetiska metallerna är järn, kobolt och nickel.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b4",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "reagens",
+      "expertdefinition": "Ett ämne som ger en tydlig reaktion med ett visst ämne som man söker efter.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b5",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "kalkvatten",
+      "expertdefinition": "En klar lösning som blir grumlig när koldioxid leds ner i den. Används för att påvisa koldioxid.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b6",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "glödande trästicka",
+      "expertdefinition": "Används för att påvisa syrgas. I syrgas flammar stickan upp och börjar brinna igen.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "ke4-b7",
+      "avsnitt": "23",
+      "avsnitt_titel": "Magnetism och analys",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "knallgasprovet",
+      "expertdefinition": "Används för att påvisa vätgas. En brinnande tändsticka vid provröret ger en liten smäll.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-magnetism-analys.json"
+    },
+    {
+      "id": "kr1-b1",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "rent ämne",
+      "expertdefinition": "Ett ämne som består av ett enda ämne. Det kan vara ett grundämne, som guld, eller en kemisk förening, som vatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr1-b2",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "blandning",
+      "expertdefinition": "Två eller flera ämnen som inte har reagerat med varandra och bildat ett nytt ämne.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr1-b3",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "homogen blandning",
+      "expertdefinition": "En blandning där ämnena är jämnt fördelade, så att den ser likadan ut överallt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr1-b4",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "heterogen blandning",
+      "expertdefinition": "En blandning där ämnena är ojämnt fördelade, så att de olika delarna går att se.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr1-b5",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "legering",
+      "expertdefinition": "En blandning av en metall och ett eller flera andra ämnen, oftast andra metaller, till exempel mässing och rostfritt stål.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr1-b6",
+      "avsnitt": "24",
+      "avsnitt_titel": "Rena ämnen och blandningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "karat",
+      "expertdefinition": "Det mått som anger guldhalten. 24 karat är rent guld.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
+    },
+    {
+      "id": "kr2-b6",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "omättad lösning",
+      "expertdefinition": "En lösning som kan lösa mer av ämnet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b7",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "utspädd lösning",
+      "expertdefinition": "En lösning med låg halt av det lösta ämnet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b8",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "koncentrerad lösning",
+      "expertdefinition": "En lösning med hög halt av det lösta ämnet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr3-b1",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "suspension",
+      "expertdefinition": "En heterogen blandning där små korn av ett fast ämne är fördelade i en vätska utan att vara lösta. Kallas också uppslamning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "kr3-b2",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "emulsion",
+      "expertdefinition": "En heterogen blandning av två vätskor som inte löser sig i varandra, till exempel olja och vatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "kr3-b3",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "emulgeringsmedel",
+      "expertdefinition": "Ett ämne som hindrar en emulsion från att dela upp sig i lager.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "kr3-b4",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "vattenvänlig",
+      "expertdefinition": "Den polära delen av ett emulgeringsmedel, som dras till vatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "kr3-b5",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "fettvänlig",
+      "expertdefinition": "Den opolära delen av ett emulgeringsmedel, som dras till fett.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "kr3-b6",
+      "avsnitt": "26",
+      "avsnitt_titel": "Suspension och emulsion",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "sedimentation",
+      "expertdefinition": "Att partiklar i en suspension sjunker till botten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-suspension-emulsion.json"
+    },
+    {
+      "id": "ks1-b1",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "separation",
+      "expertdefinition": "Att skilja ämnena i en blandning åt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b2",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "separationsmetod",
+      "expertdefinition": "Det sätt som används för att skilja ämnena i en blandning åt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b3",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "mekanisk separationsmetod",
+      "expertdefinition": "En separationsmetod som bygger på skillnader i kornstorlek eller densitet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b4",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "filtrering",
+      "expertdefinition": "En separationsmetod där en blandning hälls genom ett filter. Fasta korn som är större än porerna stannar kvar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b5",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "por",
+      "expertdefinition": "Ett litet hål i ett filter. Vätskan och det som är löst i den passerar genom porerna.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b6",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "filtrat",
+      "expertdefinition": "Vätskan som har passerat genom filtret.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b7",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "sediment",
+      "expertdefinition": "Lagret av fasta korn som har sjunkit till botten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b8",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "dekantering",
+      "expertdefinition": "Att försiktigt hälla av vätskan när sedimentet har lagt sig på botten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b9",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "centrifugering",
+      "expertdefinition": "En separationsmetod där blandningen snurras mycket snabbt i en centrifug. Det som har högst densitet pressas utåt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks1-b10",
+      "avsnitt": "27",
+      "avsnitt_titel": "Mekaniska metoder",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "mjölkseparator",
+      "expertdefinition": "En centrifug på mejeriet som skiljer grädden från mjölken.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-mekaniska-metoder.json"
+    },
+    {
+      "id": "ks2-b1",
+      "avsnitt": "28",
+      "avsnitt_titel": "Indunstning och destillation",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "indunstning",
+      "expertdefinition": "En separationsmetod där vätskan i en lösning får förångas så att det lösta ämnet blir kvar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-indunstning-destillation.json"
+    },
+    {
+      "id": "ks2-b2",
+      "avsnitt": "28",
+      "avsnitt_titel": "Indunstning och destillation",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "destillation",
+      "expertdefinition": "En separationsmetod där en lösning värms tills vätskan kokar. Ångan kyls och blir vätska igen, som samlas upp.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-indunstning-destillation.json"
+    },
+    {
+      "id": "ks2-b3",
+      "avsnitt": "28",
+      "avsnitt_titel": "Indunstning och destillation",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "kylare",
+      "expertdefinition": "Den del av destillationsapparaten där ångan kyls så att den kondenserar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-indunstning-destillation.json"
+    },
+    {
+      "id": "ks2-b4",
+      "avsnitt": "28",
+      "avsnitt_titel": "Indunstning och destillation",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "destillat",
+      "expertdefinition": "Den vätska som samlas upp vid en destillation.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-indunstning-destillation.json"
+    },
+    {
+      "id": "ks2-b5",
+      "avsnitt": "28",
+      "avsnitt_titel": "Indunstning och destillation",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "destillerat vatten",
+      "expertdefinition": "Vatten som har renats genom destillation. Det är i det närmaste kemiskt rent.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-indunstning-destillation.json"
+    },
+    {
+      "id": "ks3-b1",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "kromatografi",
+      "expertdefinition": "En separationsmetod där ämnen i en blandning vandrar olika långt med en vätska, till exempel för att undersöka färgämnen i tusch.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b2",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "kromatogram",
+      "expertdefinition": "Det färdiga papperet med de åtskilda fläckarna efter en kromatografi.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b3",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "extraktion",
+      "expertdefinition": "En separationsmetod där man använder ett lösningsmedel för att dra ut ett eller flera ämnen ur en blandning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b4",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "separertratt",
+      "expertdefinition": "En tratt med kran som används för att skilja två vätskor som inte blandas.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks4-b1",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "vattenverk",
+      "expertdefinition": "En anläggning som renar vatten så att det kan användas som dricksvatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b2",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "reningsverk",
+      "expertdefinition": "En anläggning som renar avloppsvatten innan det släpps ut i en sjö eller i havet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b3",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "flockning",
+      "expertdefinition": "Ett reningssteg där man tillsätter ett flockningsmedel som får små partiklar att klumpa ihop sig till större flockar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b5",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "desinfektion",
+      "expertdefinition": "Ett reningssteg som oskadliggör bakterier och andra mikroorganismer, med klor eller UV-ljus.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b6",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "mekanisk rening",
+      "expertdefinition": "Det steg i reningsverket där galler fångar upp skräp.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b7",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "biologisk rening",
+      "expertdefinition": "Det steg i reningsverket där bakterier bryter ner lösta organiska ämnen.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b8",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "kemisk rening",
+      "expertdefinition": "Det steg i reningsverket där man tillsätter ämnen som gör att fosfat fälls ut.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    }
+  ]
+}

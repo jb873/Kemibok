@@ -1,0 +1,60 @@
+{
+  "avsnitt": 4,
+  "titel": "Magnetism och analys",
+  "delkapitel": "amnens-egenskaper",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 4 (Magnetism och analys), delkapitel Ämnens egenskaper. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/amnens-egenskaper/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fysikalisk egenskap",
+      "svar": "En egenskap som kan undersökas utan att ämnet omvandlas till ett nytt ämne, till exempel färg, hårdhet eller densitet."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk egenskap",
+      "svar": "En egenskap som beskriver hur ett ämne reagerar med andra ämnen."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Magnetisk",
+      "svar": "Ett ämne som tydligt dras till en magnet. De tre vanliga magnetiska metallerna är järn, kobolt och nickel."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reagens",
+      "svar": "Ett ämne som ger en tydlig reaktion med ett visst ämne som man söker efter."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kalkvatten",
+      "svar": "En klar lösning som blir grumlig när koldioxid leds ner i den. Används för att påvisa koldioxid."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Glödande trästicka",
+      "svar": "Används för att påvisa syrgas. I syrgas flammar stickan upp och börjar brinna igen."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Knallgasprovet",
+      "svar": "Används för att påvisa vätgas. En brinnande tändsticka vid provröret ger en liten smäll."
+    }
+  ],
+  "modellkort": []
+}
