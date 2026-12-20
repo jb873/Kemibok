@@ -107,7 +107,7 @@
   <text x="103" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glycerol</text>
   <text x="290" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">salpetersyra</text>
   <text x="606" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glyceroltrinitrat</text>
-  <text x="606" y="335" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">(nitroglycerin)</text>
+  <text x="606" y="335" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">(nitroglycerin)</text>
   <text x="790" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">vatten</text>
 </g>
 </svg>

@@ -459,8 +459,9 @@ const rapport = []; function kolla(n, ok, t) { rapport.push(`${ok ? 'OK ' : 'FEL
   const nej = element(s, e => e['data-kolumn'] === '4');
   kolla('M12 tabell', b.length === 3 && element(s, e => e['data-del'] === 'mineralrad').length === 1 && (s.match(/data-rad="\d" data-kolumn="1"/g) || []).length === 5 && nej.length === 5, `5 rader; bindningskolumnen glykosid/ester/peptid; mineralraden ensam med grå bakgrund och "nej"`);
 }
-{ // gemensam uppställning M3 / M7 / L9
-  const j = KOND.jamfor({ L9: fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', 'syror-och-estrar', 'img', 'k5-l9.svg'), 'utf8'), M3: las('k6-m3.svg'), M7: las('k6-m7.svg') });
+{ // gemensam uppställning M3 / M7 (L9 i Organiska syror och estrar fick egna mått 2026-12-20, för textstorleken på sidan:
+  // Joachim ”ändra bara k5-l9 nu och notera M3 och M7 till Livets molekyler” – M3 och M7 har samma lilla text, ca 6 px)
+  const j = KOND.jamfor({ M3: las('k6-m3.svg'), M7: las('k6-m7.svg') });
   for (const r of j.res) kolla(`uppställning ${r.namn}`, r.ok, `${r.storlek}; ${j.rader} mallrader (stegrubriker 1–2, "dessa två lämnar", vattenrutan med molekyl, pil och text, dubbelpilen) ordagrant på plats${r.saknas.length ? ' – SAKNAS: ' + r.saknas.length : ''}; steg: ${r.steg.join(' | ')}`);
   // steg 3-rubriken får skilja sig (Joachim 2026-09-19, beslut b): bilden ska lära ut vad bindningen heter – esterbindning,
   // glykosidbindning, peptidbindning. Likheten bärs av allt annat. Rapporteras, kontrolleras inte.
