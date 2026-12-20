@@ -1,254 +1,217 @@
-# Flipcards — delkapitel Organiska syror och estrar (byggfil)
-
-> Sammansatt av verktyg/satt-ihop-syror-estrar.js ur flipcards.md – redigera inte här.
-> Framsidan på begreppskorten är termen; baksidan definitionen. Bankformuleringar under Begreppsbanken.
-
----
+# Flipcards – syror-och-estrar, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/syror-och-estrar/flipcards-syror-och-estrar-v2.md. Ändra källan, inte den här filen.
 
 # AVSNITT 1 — Karboxylgruppen
-**16 kort:** 12 begreppskort, 4 modellkort
+**13 kort:** 13 begreppskort, 0 modellkort
 
 ## Begreppskort — grundläggande
 
 **Organisk syra**
 F: Organisk syra
-S: En kolförening med en karboxylgrupp. Kallas också karboxylsyra.
+S: En kolförening med en karboxylgrupp. Namnen slutar på -syra. Organiska syror kallas också karboxylsyror.
 
 **Karboxylgrupp**
 F: Karboxylgrupp
-S: Den funktionella grupp som gör ett ämne till en organisk syra: en kolatom med en dubbelbunden syreatom och en hydroxylgrupp. Skrivs –COOH.
+S: Gruppen COOH i änden av en organisk syra. En dubbelbunden syreatom och en hydroxylgrupp sitter på samma kolatom.
 
-**Metansyra**
-F: Metansyra
-S: Den enklaste organiska syran. Kallas oftast myrsyra.
+**Ättiksyrabakterie**
+F: Ättiksyrabakterie
+S: En bakterie som får etanolen i vin att reagera med syre från luften, så att ättiksyra bildas. Så blir vin till vinäger.
 
-**Etansyra**
-F: Etansyra
-S: Organisk syra med två kolatomer. Kallas oftast ättiksyra.
+**Vätejon**
+F: Vätejon
+S: En väteatom som har lämnat ifrån sig sin elektron. Den skrivs H⁺. En organisk syra kan lämna ifrån sig väteatomen i karboxylgruppen som en vätejon.
 
-**Oxidation**
-F: Oxidation
-S: Att ett ämne tar upp syre eller avger väte.
+**Acetatjon**
+F: Acetatjon
+S: Den negativa jon som blir kvar när ättiksyra har lämnat ifrån sig en vätejon. Den kallas också etanoatjon.
 
-**Ättiksyrabakterier**
-F: Ättiksyrabakterier
-S: Bakterier som oxiderar etanol till ättiksyra. Det är så vinäger bildas.
-
-**Vinäger**
-F: Vinäger
-S: Utspädd ättiksyra. Ordet betyder surt vin.
-
-**Etanoatjon**
-F: Etanoatjon
-S: Jonen som blir kvar när etansyra avgett sin vätejon. Kallas oftare acetatjon.
+**Syra**
+F: Syra
+S: Ett ämne som kan lämna ifrån sig vätejoner. Vätejonerna gör att ämnet smakar surt och kan fräta.
 
 **Svag syra**
 F: Svag syra
-S: En syra där bara en del av molekylerna avger sin vätejon i vatten.
+S: En syra där bara en liten del av molekylerna lämnar ifrån sig sin vätejon. De flesta organiska syror är svaga syror.
 
+**Stark syra**
+F: Stark syra
+S: En syra där nästan alla molekyler lämnar ifrån sig sin vätejon, till exempel saltsyra.
+
+**Koncentrerad**
+F: Koncentrerad
+S: En koncentrerad lösning innehåller mycket av det lösta ämnet. Hur farlig en syra är beror också på hur koncentrerad den är.
 
 ## Begreppskort — fördjupning
 
 **Resonans**
 F: Resonans
-S: Att en laddning fördelar sig över flera atomer i stället för att sitta på en enda. Det gör jonen stabilare.
+S: Att laddningen i en jon är utspridd över flera atomer. I acetatjonen delas laddningen på två syreatomer, och därför är jonen stabil.
 
-**Aldehyd**
-F: Aldehyd
-S: Mellansteget när en alkohol oxideras till en syra. Kolatomen har en dubbelbunden syreatom men ingen hydroxylgrupp.
+**Oxalsyra**
+F: Oxalsyra
+S: Den enklaste syran med två karboxylgrupper. Den finns i rabarber och spenat.
 
-**pKa**
-F: pKa
-S: Ett tal som anger hur stark en syra är. Ju lägre tal, desto starkare syra.
+**Äppelsyra**
+F: Äppelsyra
+S: Syran i äpplen. Den har två karboxylgrupper och en OH-grupp.
 
+**Vinsyra**
+F: Vinsyra
+S: Syran i vindruvor. Den har två karboxylgrupper och två OH-grupper.
 
-## Modellkort — grundläggande
-
-**Varför räcker inte en OH-grupp för att göra ett ämne till en syra?**
-F: Varför räcker inte en OH-grupp för att göra ett ämne till en syra?
-S: Alkoholer har också en OH-grupp. Det speciella hos syran är kombinationen: en dubbelbunden syreatom och en hydroxylgrupp på samma kolatom.
-
-**Varför sitter karboxylgruppen alltid i änden av kolkedjan?**
-F: Varför sitter karboxylgruppen alltid i änden av kolkedjan?
-S: Kolatomen i gruppen använder redan tre av sina fyra bindningar till syre. Bara en är kvar, och den går till resten av molekylen.
-
-
-## Modellkort — fördjupning
-
-**Varför är en karboxylsyra sur när en alkohol inte är det?**
-F: Varför är en karboxylsyra sur när en alkohol inte är det?
-S: Det avgörs av jonen som blir kvar. Hos syran fördelas den negativa laddningen över två syreatomer och jonen blir stabil. Hos alkoholen sitter laddningen på en enda atom.
-
-**Hur stor del av molekylerna i vanlig ättiksyra har avgett sin vätejon?**
-F: Hur stor del av molekylerna i vanlig ättiksyra har avgett sin vätejon?
-S: Ungefär en av hundra. I saltsyra av samma styrka har praktiskt taget alla gjort det.
-
-
----
-
-# AVSNITT 2 — Organiska syror omkring oss
-**16 kort:** 12 begreppskort, 4 modellkort
+# AVSNITT 2 — Organiska syror i vardagen
+**11 kort:** 11 begreppskort, 0 modellkort
 
 ## Begreppskort — grundläggande
 
-**Myrsyra**
-F: Myrsyra
-S: Den enklaste organiska syran, HCOOH. Finns i myrors försvarssekret och i nässlornas brännhår. Starkast av de enkla organiska syrorna.
-
-**Ättiksyra**
-F: Ättiksyra
-S: Organisk syra med två kolatomer, CH₃COOH. Ger vinäger dess smak och används för att konservera.
-
-**Propansyra**
-F: Propansyra
-S: Organisk syra med tre kolatomer. Hämmar mögel och används i bröd och djurfoder.
+**Propionsyra**
+F: Propionsyra
+S: Propansyra, med tre kolatomer. Den hindrar mögel och tillsätts i bröd och djurfoder.
 
 **Smörsyra**
 F: Smörsyra
-S: Organisk syra med fyra kolatomer. Ger härsket smör dess lukt, men bildas också i tjocktarmen.
+S: Butansyra, med fyra kolatomer. Den luktar härsket smör och finns i svett.
 
-**Acetylsalicylsyra**
-F: Acetylsalicylsyra
-S: Organisk syra med nio kolatomer. Används som smärtstillande och febernedsättande läkemedel.
+**Ättika**
+F: Ättika
+S: Ättiksyra utspädd i vatten till 12 procent. Ättiksprit har 24 procent och vinäger oftast 5–6 procent.
 
 **Stearinsyra**
 F: Stearinsyra
-S: Organisk syra med arton kolatomer. Fast vid rumstemperatur och används i stearinljus.
+S: En fettsyra med arton kolatomer. Den är fast och används till stearinljus tillsammans med palmitinsyra.
+
+**Palmitinsyra**
+F: Palmitinsyra
+S: En fettsyra med sexton kolatomer. Den är fast vid rumstemperatur.
 
 **Fettsyra**
 F: Fettsyra
-S: En organisk syra med lång kolkedja. Byggsten i fett.
+S: En lång organisk syra som är en byggsten i fett, till exempel stearinsyra och palmitinsyra.
 
-**Citronsyra**
-F: Citronsyra
-S: Organisk syra som finns i citrusfrukter och som har en roll i cellernas energiomsättning.
+**Mjölksyrabakterie**
+F: Mjölksyrabakterie
+S: En bakterie som bildar mjölksyra av socker, till exempel när mjölk blir filmjölk och vitkål blir surkål.
 
 **Mjölksyra**
 F: Mjölksyra
-S: Organisk syra som bildas i musklerna vid hårt arbete när syret inte räcker till.
+S: En organisk syra som mjölksyrabakterier bildar. Den gör maten så sur att andra bakterier inte kan växa.
 
-**Fibrer**
-F: Fibrer
-S: Delar av växtmaterial som kroppen inte kan bryta ner själv, men som tarmbakterier kan använda.
-
+**Citronsyra**
+F: Citronsyra
+S: Syran som ger citroner och apelsiner deras sura smak. Den har tre karboxylgrupper och används som tillsats.
 
 ## Begreppskort — fördjupning
 
 **Induktiv effekt**
 F: Induktiv effekt
-S: Att en atomgrupp drar eller skjuter elektroner längs kolkedjan och därmed påverkar syrans styrka.
+S: Att atomer i kolkedjan skjuter eller drar elektroner och därmed påverkar syrans styrka. En kolkedja gör syran lite svagare, klor gör den starkare.
 
-**Kortkedjiga fettsyror**
-F: Kortkedjiga fettsyror
-S: Organiska syror med få kolatomer som bildas av tarmbakterier. Smörsyra är en av dem.
-
-
-## Modellkort — grundläggande
-
-**Varför är stearinsyra fast medan ättiksyra är flytande?**
-F: Varför är stearinsyra fast medan ättiksyra är flytande?
-S: Stearinsyra har arton kolatomer. Den långa kolkedjan gör att molekylerna håller fast hårt vid varandra, precis som hos långa kolväten.
-
-**Varför luktar härsket smör illa, och vad är poängen med det?**
-F: Varför luktar härsket smör illa, och vad är poängen med det?
-S: Lukten kommer från smörsyra som bildats när fettet brutits ner. Luktsinnet varnar för att organiskt material håller på att förstöras.
-
-
-## Modellkort — fördjupning
-
-**Varför blir en syra svagare när kolkedjan blir längre?**
-F: Varför blir en syra svagare när kolkedjan blir längre?
-S: Kolkedjan skjuter ifrån sig elektroner och trycker laddningen tillbaka mot syreatomerna. Jonen blir mindre stabil, och syran något svagare.
-
-**Varför äter tarmcellerna smörsyra i stället för glukos?**
-F: Varför äter tarmcellerna smörsyra i stället för glukos?
-S: Smörsyran finns på plats. Den bildas av bakterierna precis utanför cellerna, medan glukos måste hämtas ur blodet på andra sidan tarmväggen.
-
-
----
+**Bensoesyra**
+F: Bensoesyra
+S: En organisk syra där karboxylgruppen sitter på en ring av sex kolatomer. Den finns i lingon och hjortron och hämmar mögel och jäst.
 
 # AVSNITT 3 — Estrar
-**16 kort:** 12 begreppskort, 4 modellkort
+**8 kort:** 8 begreppskort, 0 modellkort
 
 ## Begreppskort — grundläggande
 
 **Ester**
 F: Ester
-S: Ett ämne som bildas när en alkohol och en organisk syra reagerar med varandra.
+S: Ett ämne som bildas när en alkohol reagerar med en organisk syra. Många estrar doftar av frukt.
 
 **Esterbindning**
 F: Esterbindning
-S: Kopplingen mellan syrans kolatom och alkoholens syreatom i en ester.
+S: Bindningen mellan syrans kolatom och alkoholens syreatom i en ester. En vattenmolekyl lämnar när den bildas.
 
-**Esterbildning**
-F: Esterbildning
-S: Reaktionen där en alkohol och en organisk syra bildar en ester och en vattenmolekyl. Kallas också förestring.
+**Förestring**
+F: Förestring
+S: Reaktionen där en alkohol och en organisk syra bildar en ester och vatten. Svavelsyra används som katalysator.
 
-**Etylacetat**
-F: Etylacetat
-S: En vanlig ester som bildas av etanol och etansyra. Används som lösningsmedel i lack och lim.
+**Naturidentiskt aromämne**
+F: Naturidentiskt aromämne
+S: Ett smak- eller doftämne som tillverkas i fabrik men är exakt samma ämne som det som finns i naturen.
 
-**Katalysator**
-F: Katalysator
-S: Ett ämne som får en reaktion att gå snabbare utan att själv förbrukas. Vid esterbildning används ofta svavelsyra.
-
-**Glycerol**
-F: Glycerol
-S: Trevärd alkohol med tre hydroxylgrupper. Sitter i mitten av varje fettmolekyl.
-
-**Fett**
-F: Fett
-S: En ester av glycerol och tre fettsyror, alltså en molekyl med tre esterbindningar.
-
-**Enzym**
-F: Enzym
-S: Kroppens verktyg för att få bestämda reaktioner att ske, till exempel att bryta esterbindningar.
-
-**Arom**
-F: Arom
-S: Ett doft- eller smakämne. Många aromer är estrar.
-
+**Salpetersyra**
+F: Salpetersyra
+S: En oorganisk syra. Tillsammans med glycerol bildar den estern nitroglycerin.
 
 ## Begreppskort — fördjupning
 
-**Jämvikt**
-F: Jämvikt
-S: Ett läge där en reaktion pågår lika fort åt båda hållen, så att mängderna inte ändras.
-
-**Hydrolys**
-F: Hydrolys
-S: Att en bindning bryts genom reaktion med vatten. Esterbindningen bryts så när fett smälts.
-
 **Tröskelvärde**
 F: Tröskelvärde
-S: Den lägsta halt av ett ämne som näsan kan känna. Den varierar enormt mellan olika molekyler.
+S: Den lägsta halt av ett ämne som näsan kan känna. Den skiljer sig mycket mellan olika ämnen.
 
+**Jämvikt**
+F: Jämvikt
+S: Ett läge där en reaktion går lika fort åt båda hållen, så att ingenting ändras som går att mäta.
 
-## Modellkort — grundläggande
+**Polyester**
+F: Polyester
+S: En lång kedja som bildas när syror och alkoholer med två grupper var kopplas ihop med esterbindningar, till exempel PET.
 
-**Vilken del lämnar syran och vilken lämnar alkoholen när en ester bildas?**
-F: Vilken del lämnar syran och vilken lämnar alkoholen när en ester bildas?
-S: Syran lämnar en OH-grupp och alkoholen lämnar en väteatom. Tillsammans bildar de en vattenmolekyl.
+# AVSNITT 4 — Salter, tvål och tensider
+**15 kort:** 15 begreppskort, 0 modellkort
 
-**Varför har en fettmolekyl just tre fettsyror?**
-F: Varför har en fettmolekyl just tre fettsyror?
-S: För att glycerol har tre hydroxylgrupper, och varje grupp kan bilda en esterbindning.
+## Begreppskort — grundläggande
 
+**Karboxylatjon**
+F: Karboxylatjon
+S: Den negativa jon som blir kvar när en organisk syra har lämnat ifrån sig en vätejon, till exempel acetatjonen.
 
-## Modellkort — fördjupning
+**Natriumacetat**
+F: Natriumacetat
+S: Ett salt av natriumjoner och acetatjoner. Det används i värmedynor.
 
-**Varför tar esterbildningen aldrig slut?**
-F: Varför tar esterbildningen aldrig slut?
-S: Reaktionen går åt båda hållen. Ester bildas och bryts ner i samma takt, och därför ändras ingenting mätbart trots att allt fortfarande pågår.
+**Natriumstearat**
+F: Natriumstearat
+S: Ett salt av natriumjoner och stearatjoner. Det är ett vanligt ämne i tvål.
 
-**Varför är olivolja flytande medan smör är fast?**
-F: Varför är olivolja flytande medan smör är fast?
-S: Olivoljans fettsyror har dubbelbindningar som ger kedjan en knyck. Knyckiga kedjor kan inte packas lika tätt, och attraktionen mellan molekylerna blir svagare.
+**Tvål**
+F: Tvål
+S: Salter av fettsyror, till exempel natriumstearat. Tvål görs av fett och lut.
 
+**Lut**
+F: Lut
+S: Natriumhydroxid löst i vatten. Lut är mycket frätande och används för att göra tvål av fett.
 
----
+**Förtvålning**
+F: Förtvålning
+S: Reaktionen när fett kokas med lut. Fettets esterbindningar bryts, och det bildas tvål och glycerol.
 
-## Begreppsbanken
+**Hydrofil**
+F: Hydrofil
+S: Vattenvänlig. Den laddade delen av tvålens jon är hydrofil.
 
-Endast grundläggande begreppskort. Bankformuleringar (kortets term → bankterm) ur leveransen:
+**Hydrofob**
+F: Hydrofob
+S: Fettvänlig, ungefär vattenskyende. Den långa kolvätekedjan i tvålens jon är hydrofob.
 
+**Tensid**
+F: Tensid
+S: Ett ämne med en vattenvänlig och en fettvänlig del, som sänker vattnets ytspänning. Tvål är en tensid.
+
+**Ytspänning**
+F: Ytspänning
+S: Att vattenmolekylerna dras till varandra så att vattenytan fungerar som en tunn hinna. Den gör att vatten bildar droppar.
+
+**Ytaktivt ämne**
+F: Ytaktivt ämne
+S: Ett annat namn på tensid, eftersom ämnet samlas vid vattenytan och sänker ytspänningen.
+
+**Syntetisk tensid**
+F: Syntetisk tensid
+S: En tensid som tillverkas i fabrik av råolja eller växtoljor. Den finns i tvättmedel och diskmedel.
+
+## Begreppskort — fördjupning
+
+**Micell**
+F: Micell
+S: Ett litet klot av tensider i vatten, med svansarna inåt och huvudena utåt. Fett kan lösas i mitten.
+
+**Hårt vatten**
+F: Hårt vatten
+S: Vatten med mycket kalciumjoner och magnesiumjoner. Där fungerar tvål sämre.
+
+**Kalktvål**
+F: Kalktvål
+S: Det svårlösliga salt som bildas när tvålens jon möter kalciumjoner i hårt vatten. Det är den grå beläggningen i handfatet.

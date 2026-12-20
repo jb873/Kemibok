@@ -116,11 +116,9 @@
   <ellipse cx="369" cy="560" rx="30" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning" data-steg="3"/>
   <line x1="369" y1="582" x2="369" y2="616" stroke="#5a9668" stroke-width="1.2" stroke-linecap="round" />
   <text x="369" y="632"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#5a9668">esterbindning</text>
-  <text x="392" y="660" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">etyletanoat (etylacetat), CH<tspan font-size="0.7em" dy="0.3em">3</tspan>–C<tspan fill="#C0392B">OO</tspan>–CH<tspan font-size="0.7em" dy="0.3em">2</tspan>–CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <text x="392" y="660" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">etyletanoat (etylacetat), <tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">C</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">​</tspan></text>
   <text x="420" y="698" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="end">alkohol + organisk syra</text>
   <text x="540" y="698" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start">ester + vatten</text>
-  <line x1="440" y1="690" x2="520" y2="690" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <line x1="520" y1="690" x2="513" y2="685" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <line x1="440" y1="696" x2="520" y2="696" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <line x1="440" y1="696" x2="447" y2="701" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="440" y1="693" x2="513.6" y2="693" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-pil="reaktion"/>
+  <polygon points="520,693 513.6,696.2 513.6,689.8" fill="#2d4a35" data-pil="reaktion"/>
 </svg>

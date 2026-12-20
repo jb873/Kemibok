@@ -1,7 +1,7 @@
 // satt-ihop-flipcards.js – skriver om flipcards med bara begreppskort (Joachim 2026-12-19) till det format som
 // verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och kapitlets
 // begreppsbank med bygg-flipcards.js, som förut. Gäller Organisk kemi 1–4 (arbetsordern Flipcards Organisk 1–4) och
-// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19.
+// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20).
 //
 //   node verktyg/satt-ihop-flipcards.js          skriver byggfilerna
 //   node verktyg/satt-ihop-flipcards.js --koll   skriver inget; slutkod 1 om en byggfil skiljer sig från källan
@@ -20,6 +20,7 @@ const DK = {
   kolvaten: { kalla: 'flipcards-kolvaten-v2.md', sida: `${ORG}/kolvaten` },
   'fossila-branslen': { kalla: 'flipcards-fossila-branslen-v2.md', sida: `${ORG}/fossila-branslen` },
   alkoholer: { kalla: 'flipcards-alkoholer-v2.md', sida: `${ORG}/alkoholer` },
+  'syror-och-estrar': { kalla: 'flipcards-syror-och-estrar-v2.md', sida: `${ORG}/syror-och-estrar` },
   'materia-energi': { kalla: 'flipcards-materia-energi-v1.md', sida: `${MAT}/materia-energi-forandring` },
   atomen: { kalla: 'flipcards-atomen-v1.md', sida: `${MAT}/atomen` },
   'grundamnen-molekyler': { kalla: 'flipcards-grundamnen-molekyler-v1.md', sida: `${MAT}/grundamnen-molekyler` },

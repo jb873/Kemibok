@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 325" width="740" height="325" role="img" aria-labelledby="t">
+  <title id="t">Syror med en karboxylgrupp i varje ände och alkoholer med en OH-grupp i varje ände kopplas ihop växelvis till en lång kedja. Vid varje esterbindning lämnar en vattenmolekyl.</title>
+  <rect x="150" y="47" width="120" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="utgang"/>
+  <text x="146" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="end"><tspan fill="#C0392B" data-o="1">HOO</tspan>C</text>
+  <text x="274" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan>C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
+  <text x="390" y="68" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22">+</text>
+  <rect x="500" y="55" width="60" height="10" fill="#8A8A8A" rx="5" data-del="glykol" data-rad="utgang"/>
+  <text x="496" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="end"><tspan fill="#C0392B" data-o="1">HO</tspan></text>
+  <text x="564" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <text x="210" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">syra</text>
+  <text x="530" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">alkohol (glykol)</text>
+  <line x1="370" y1="126" x2="370" y2="157.2" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <polygon points="370,166 365.6,157.2 374.4,157.2" fill="#2d4a35" />
+  <text x="42" y="256" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" text-anchor="end">…</text>
+  <rect x="50" y="237" width="96" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="kedja"/>
+  <text x="174" y="256" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-fog="1">C<tspan fill="#C0392B" data-o="1">OO</tspan></text>
+  <ellipse cx="174" cy="250" rx="30" ry="19" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning"/>
+  <line x1="174" y1="226" x2="174" y2="201.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-lamnar="vatten"/>
+  <polygon points="174,194 177.6,201.2 170.4,201.2" fill="#2d4a35" data-lamnar="vatten"/>
+  <text x="174" y="186" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-vatten-lamnar="1"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <rect x="202" y="245" width="50" height="10" fill="#8A8A8A" rx="5" data-del="glykol" data-rad="kedja"/>
+  <text x="280" y="256" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-fog="1"><tspan fill="#C0392B" data-o="1">OO</tspan>C</text>
+  <ellipse cx="280" cy="250" rx="30" ry="19" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning"/>
+  <line x1="280" y1="226" x2="280" y2="201.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-lamnar="vatten"/>
+  <polygon points="280,194 283.6,201.2 276.4,201.2" fill="#2d4a35" data-lamnar="vatten"/>
+  <text x="280" y="186" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-vatten-lamnar="1"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <rect x="308" y="237" width="96" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="kedja"/>
+  <text x="432" y="256" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-fog="1">C<tspan fill="#C0392B" data-o="1">OO</tspan></text>
+  <ellipse cx="432" cy="250" rx="30" ry="19" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning"/>
+  <line x1="432" y1="226" x2="432" y2="201.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-lamnar="vatten"/>
+  <polygon points="432,194 435.6,201.2 428.4,201.2" fill="#2d4a35" data-lamnar="vatten"/>
+  <text x="432" y="186" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-vatten-lamnar="1"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <rect x="460" y="245" width="50" height="10" fill="#8A8A8A" rx="5" data-del="glykol" data-rad="kedja"/>
+  <text x="538" y="256" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-fog="1"><tspan fill="#C0392B" data-o="1">OO</tspan>C</text>
+  <ellipse cx="538" cy="250" rx="30" ry="19" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning"/>
+  <line x1="538" y1="226" x2="538" y2="201.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-lamnar="vatten"/>
+  <polygon points="538,194 541.6,201.2 534.4,201.2" fill="#2d4a35" data-lamnar="vatten"/>
+  <text x="538" y="186" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-vatten-lamnar="1"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <rect x="566" y="237" width="96" height="26" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="syra" data-rad="kedja"/>
+  <text x="670" y="256" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" text-anchor="start">…</text>
+  <text x="370" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">polyester</text>
+</svg>

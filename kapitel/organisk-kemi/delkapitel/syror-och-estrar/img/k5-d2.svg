@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" role="img" aria-labelledby="t">
+  <title id="t">En fettmolekyl kokas med natriumhydroxid. De tre esterbindningarna bryts. Det bildas glycerol och tre fettsyrajoner som tillsammans med natriumjoner är tvål.</title>
+  <line x1="80" y1="83" x2="80" y2="129" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="80" y1="155" x2="80" y2="201" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="67" y1="70" x2="43" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="80" y1="57" x2="80" y2="45" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="67" y1="142" x2="43" y2="142" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="67" y1="214" x2="43" y2="214" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="80" y1="227" x2="80" y2="239" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="93" y1="70" x2="113" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="93" y1="142" x2="113" y2="142" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="fett"/>
+  <line x1="93" y1="214" x2="113" y2="214" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="fett"/>
+  <text x="80" y="76.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="fett">C</text>
+  <text x="80" y="148.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="fett">C</text>
+  <text x="80" y="220.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="fett">C</text>
+  <text x="34" y="76.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="fett">H</text>
+  <text x="80" y="42.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="fett">H</text>
+  <text x="34" y="148.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="fett">H</text>
+  <text x="34" y="220.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="fett">H</text>
+  <text x="80" y="254.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="fett">H</text>
+  <text x="126" y="76.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="fett">O</text>
+  <text x="126" y="148.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="fett">O</text>
+  <text x="126" y="220.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="fett">O</text>
+  <line x1="139" y1="70" x2="159" y2="70" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-C" data-mark="esterbindning" data-fettsyra="1" data-del="fett"/>
+  <line x1="168.4" y1="57" x2="168.4" y2="49" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="1" data-del="fett"/>
+  <line x1="175.6" y1="57" x2="175.6" y2="49" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="1" data-del="fett"/>
+  <text x="172" y="76.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyra="1" data-del="fett">C</text>
+  <text x="172" y="42.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyra="1" data-del="fett">O</text>
+  <path d="M186 70 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="1" data-kol="15" data-del="fett"/>
+  <ellipse cx="149" cy="66" rx="46" ry="30" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning" data-fettsyra="1" data-del="fett"/>
+  <line x1="139" y1="142" x2="159" y2="142" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-C" data-mark="esterbindning" data-fettsyra="2" data-del="fett"/>
+  <line x1="168.4" y1="129" x2="168.4" y2="121" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="2" data-del="fett"/>
+  <line x1="175.6" y1="129" x2="175.6" y2="121" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="2" data-del="fett"/>
+  <text x="172" y="148.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyra="2" data-del="fett">C</text>
+  <text x="172" y="114.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyra="2" data-del="fett">O</text>
+  <path d="M186 142 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="2" data-kol="11" data-del="fett"/>
+  <ellipse cx="149" cy="138" rx="46" ry="30" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning" data-fettsyra="2" data-del="fett"/>
+  <line x1="139" y1="214" x2="159" y2="214" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-C" data-mark="esterbindning" data-fettsyra="3" data-del="fett"/>
+  <line x1="168.4" y1="201" x2="168.4" y2="193" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="3" data-del="fett"/>
+  <line x1="175.6" y1="201" x2="175.6" y2="193" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyra="3" data-del="fett"/>
+  <text x="172" y="220.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyra="3" data-del="fett">C</text>
+  <text x="172" y="186.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyra="3" data-del="fett">O</text>
+  <path d="M186 214 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="3" data-kol="18" data-del="fett"/>
+  <ellipse cx="149" cy="210" rx="46" ry="30" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning" data-fettsyra="3" data-del="fett"/>
+  <text x="300" y="288" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">fett</text>
+  <text x="620" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22">+</text>
+  <text x="680" y="76.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="lut">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <text x="760" y="76.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="OH-" data-del="lut"><tspan fill="#C0392B" data-o="1">OH</tspan><tspan font-size="0.7em" dy="-0.45em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.45em">​</tspan></text>
+  <text x="680" y="148.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="lut">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <text x="760" y="148.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="OH-" data-del="lut"><tspan fill="#C0392B" data-o="1">OH</tspan><tspan font-size="0.7em" dy="-0.45em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.45em">​</tspan></text>
+  <text x="680" y="220.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="lut">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <text x="760" y="220.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="OH-" data-del="lut"><tspan fill="#C0392B" data-o="1">OH</tspan><tspan font-size="0.7em" dy="-0.45em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.45em">​</tspan></text>
+  <line x1="450" y1="300" x2="450" y2="360" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="450,370 445,360 455,360" fill="#2d4a35" />
+  <text x="466" y="342" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start">kokas</text>
+  <line x1="80" y1="433" x2="80" y2="479" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="80" y1="505" x2="80" y2="551" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="67" y1="420" x2="43" y2="420" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="80" y1="407" x2="80" y2="395" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="67" y1="492" x2="43" y2="492" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="67" y1="564" x2="43" y2="564" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="80" y1="577" x2="80" y2="589" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="93" y1="420" x2="113" y2="420" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="139" y1="420" x2="163" y2="420" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="93" y1="492" x2="113" y2="492" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="139" y1="492" x2="163" y2="492" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="93" y1="564" x2="113" y2="564" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol" data-del="produkt"/>
+  <line x1="139" y1="564" x2="163" y2="564" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="glycerol" data-del="produkt"/>
+  <text x="80" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="produkt">C</text>
+  <text x="80" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="produkt">C</text>
+  <text x="80" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol" data-del="produkt">C</text>
+  <text x="34" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="80" y="392.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="34" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="34" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="80" y="604.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="126" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="produkt">O</text>
+  <text x="172" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="126" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="produkt">O</text>
+  <text x="172" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="126" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol" data-del="produkt">O</text>
+  <text x="172" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol" data-del="produkt">H</text>
+  <text x="240" y="500" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22">+</text>
+  <text x="300" y="426.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="tval">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <line x1="365" y1="420" x2="385" y2="420" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-C"   data-fettsyrajon="1" data-del="tval"/>
+  <line x1="394.4" y1="407" x2="394.4" y2="399" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="1" data-del="tval"/>
+  <line x1="401.6" y1="407" x2="401.6" y2="399" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="1" data-del="tval"/>
+  <text x="352" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="1" data-del="tval">O</text>
+  <text x="398" y="426.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyrajon="1" data-del="tval">C</text>
+  <text x="398" y="392.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="1" data-del="tval">O</text>
+  <text x="365" y="414" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-del="tval">−</text>
+  <path d="M412 420 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="1" data-kol="15" data-del="tval"/>
+  <text x="300" y="498.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="tval">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <line x1="365" y1="492" x2="385" y2="492" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-C"   data-fettsyrajon="2" data-del="tval"/>
+  <line x1="394.4" y1="479" x2="394.4" y2="471" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="2" data-del="tval"/>
+  <line x1="401.6" y1="479" x2="401.6" y2="471" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="2" data-del="tval"/>
+  <text x="352" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="2" data-del="tval">O</text>
+  <text x="398" y="498.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyrajon="2" data-del="tval">C</text>
+  <text x="398" y="464.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="2" data-del="tval">O</text>
+  <text x="365" y="486" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-del="tval">−</text>
+  <path d="M412 492 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="2" data-kol="11" data-del="tval"/>
+  <text x="300" y="570.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-del="tval">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <line x1="365" y1="564" x2="385" y2="564" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-C"   data-fettsyrajon="3" data-del="tval"/>
+  <line x1="394.4" y1="551" x2="394.4" y2="543" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="3" data-del="tval"/>
+  <line x1="401.6" y1="551" x2="401.6" y2="543" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-fettsyrajon="3" data-del="tval"/>
+  <text x="352" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="3" data-del="tval">O</text>
+  <text x="398" y="570.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-fettsyrajon="3" data-del="tval">C</text>
+  <text x="398" y="536.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-fettsyrajon="3" data-del="tval">O</text>
+  <text x="365" y="558" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-del="tval">−</text>
+  <path d="M412 564 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10 l22 10 l22 -10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="3" data-kol="18" data-del="tval"/>
+  <line x1="812" y1="380" x2="812" y2="590" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="812" y1="380" x2="804" y2="380" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="812" y1="590" x2="804" y2="590" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <text x="826" y="492" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" text-anchor="start">tvål</text>
+  <text x="103" y="636" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glycerol</text>
+</svg>

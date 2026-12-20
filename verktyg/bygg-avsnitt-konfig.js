@@ -179,33 +179,16 @@ const AVSNITT_FOSSILA = { 1: { slug: 'fossila-branslen-bildas', titel: 'Fossila 
 // (flipcards v2 som Kolatomen)
 const AVSNITT_ALKOHOLER = { 1: { slug: 'alkoholer-har-en-hydroxylgrupp', titel: 'Alkoholer har en hydroxylgrupp' },
   2: { slug: 'metanol-och-etanol', titel: 'Metanol och etanol' }, 3: { slug: 'alkoholer-med-flera-hydroxylgrupper', titel: 'Alkoholer med flera hydroxylgrupper' } };
-// Organisk kemi 5 "Organiska syror och estrar" (arbetsorder 2026-09-18). Placering enligt bildspecen ("vid N:e rubriken",
-// dk5-bildspecar.md), på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila och Alkoholer).
-// Avvikelser från rubriknumret (rapporterade): L2 under Standard-rubrik 2 (gruppen och dess fyra bindningar), inte 3 (namnen);
-// L7 under 2.3:s tredje rubrik (2.3 har tre, specen säger fjärde); L8 under Standard-rubrik 1 (esternas dofter), inte 2.
-const AVSNITT_SYROR_ESTRAR = {
-  1: { dd: [],
-       bilder: {
-         'k5-l1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Ställ tre ämnen bredvid varandra.', enkel: 'Titta på tre ämnen som alla har två kolatomer.', fordjupning: 'Etanol är inte en syra.' },
-         'k5-l2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Den fjärde går till resten av molekylen.', enkel: 'sitter **alltid i änden** av kolkedjan', fordjupning: 'och en resonansstabiliserad jon är betydligt mer stabil.' },
-         'k5-l3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'precis som definitionen säger.', enkel: 'Oxideras den blir det **etansyra, CH₃COOH**', fordjupning: 'Det är en **karboxylsyra**.' },
-         'k5-l4.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Många molekyler finns kvar oförändrade i lösningen.', enkel: 'Det handlar om **hur stor andel** av molekylerna som faktiskt', fordjupning: 'De övriga nittionio är hela.' }
-       } },
-  2: { dd: [{ slug: 'aspirin', titel: 'Barken som blev en tablett', ikon: '💊' }],   // djupdykning från 2.2 (ordern 2026-09-18)
-       bilder: {
-         'k5-l5.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'och den sitter i karboxylgruppen. Det finns alltså ingen', enkel: 'Formeln är **HCOOH**.', fordjupning: 'Myrsyra har ingen kedja alls och är därför starkast av dem.' },
-         'k5-l6.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'är ämnet **fast vid rumstemperatur**.', enkel: '**fast** vid rumstemperatur.', fordjupning: 'Det som ändras är hur stor del av molekylen den utgör.' },
-         'k5-l7.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'När bakterierna bryter ner fibrerna bildas bland annat **smörsyra**.', enkel: 'Det är alltså **exakt samma molekyl** som luktar härsket smör.', fordjupning: 'Smörsyra är en av dem.' }
-       } },
-  3: { dd: [],
-       bilder: {
-         'k5-l8.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'påminner starkt om banan', enkel: 'En tredje om ananas.', fordjupning: 'de som näsan råkar vara känsligast för.' },
-         'k5-l9.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'OH och H bildar tillsammans **H₂O**.', enkel: 'kopplas alkoholen och syran ihop', fordjupning: 'omvandlas till ester, och där stannar det.' },
-         'k5-l10.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Det betyder tre platser där esterbindningar kan bildas.', enkel: 'Den hade **tre** hydroxylgrupper.', fordjupning: 'En **omättad** har minst en dubbelbindning.' }
-       } }
-};
+// Organisk kemi 5 Organiska syror och estrar: sedan 2026-12-20 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern
+// Kap2-D5-A-D), som Kolatomen, Kolväten, Fossila bränslen och Alkoholer. Avsnittssidorna, djupdykningen aspirin och deras
+// bilder och ankare är borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards och kapitlets
+// begreppsbank behöver.
+// (flipcards v2 som Kolatomen)
+const AVSNITT_SYROR_ESTRAR = { 1: { slug: 'karboxylgruppen', titel: 'Karboxylgruppen' },
+  2: { slug: 'organiska-syror-i-vardagen', titel: 'Organiska syror i vardagen' }, 3: { slug: 'estrar', titel: 'Estrar' },
+  4: { slug: 'salter-tval-och-tensider', titel: 'Salter, tvål och tensider' } };
 // Organisk kemi 6 "Livets molekyler" (arbetsorder 2026-09-19). Placering enligt bildspecen ("vid N:e rubriken", dk6-bildspecar.md),
-// på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila, Alkoholer och Syror och estrar).
+// på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila, Alkoholer och Syror och estrar hade).
 const AVSNITT_LIVETS = {
   1: { dd: [{ slug: 'laktos', titel: 'Enzymet som skulle ha slutat', ikon: '🥛' }],   // djupdykning från 1.2 (ordern 2026-09-19)
        bilder: {
@@ -280,7 +263,8 @@ const DELKAPITEL = {
     // definitionen ska komma från det delkapitel som förklarar ämnet) och utesluts i Organiska syror och estrar.
     bank: { idPrefix: 'a', avsnittOffset: 12 } },
   'syror-och-estrar': { titel: 'Organiska syror och estrar', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_SYROR_ESTRAR,
-    // kapitlets bank delas med de fyra tidigare delkapitlen: id-prefix e, avsnitt 16–18. uteslut: dubbletter inom kapitlet
+    lasSida: 'kapitel/organisk-kemi/delkapitel/syror-och-estrar/ (verktyg/bygg-bok.js)',
+    // kapitlets bank delas med de fyra tidigare delkapitlen: id-prefix e, avsnitt 16–19 (fyra texter sedan 2026-12-20). uteslut: dubbletter inom kapitlet
     // (dubblettkontroll 2026-12-20, KEMI-TILLAGG §11). Katalysator, myrsyra och ättiksyra ägs av delkapitlen före, där de
     // uteslöts mot Syror och baser fram till 2026-12-20 och nu kommer tillbaka.
     bank: { idPrefix: 'e', avsnittOffset: 15, uteslut: {
@@ -289,9 +273,9 @@ const DELKAPITEL = {
       'ättiksyra': 'finns redan i Alkoholer avsnitt 2 (kapitlets bank)',
       'glycerol': 'ägs av Alkoholer avsnitt 3 (kapitlets bank), som inför begreppet (Joachim 2026-09-18)' } } },
   'livets-molekyler': { titel: 'Livets molekyler', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_LIVETS,
-    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 19–22. uteslut: dubbletter inom kapitlet
-    // (KEMI-TILLAGG §11).
-    bank: { idPrefix: 'l', avsnittOffset: 18, uteslut: {
+    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 20–22 (Syror och estrar har fyra avsnitt
+    // sedan 2026-12-20). uteslut: dubbletter inom kapitlet (KEMI-TILLAGG §11).
+    bank: { idPrefix: 'l', avsnittOffset: 19, uteslut: {
       'glukos': 'finns redan i Kolatomen avsnitt 3 (kapitlets bank, flipcards v2 2026-12-19)',
       'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)' } } },
   'materia-energi': { titel: 'Materia, energi och förändring', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_MATERIA_ENERGI,

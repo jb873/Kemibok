@@ -3,7 +3,7 @@
   "kapitel_titel": "Organisk kemi",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 30 + Kolväten 20 + Fossila bränslen 30 + Alkoholer 19 + Organiska syror och estrar 24 + Livets molekyler 35 = 158.",
+  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 30 + Kolväten 20 + Fossila bränslen 30 + Alkoholer 19 + Organiska syror och estrar 35 + Livets molekyler 35 = 169.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -906,7 +906,7 @@
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
       "term": "organisk syra",
-      "expertdefinition": "En kolförening med en karboxylgrupp. Kallas också karboxylsyra.",
+      "expertdefinition": "En kolförening med en karboxylgrupp. Namnen slutar på -syra. Organiska syror kallas också karboxylsyror.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -915,7 +915,7 @@
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
       "term": "karboxylgrupp",
-      "expertdefinition": "Den funktionella grupp som gör ett ämne till en organisk syra: en kolatom med en dubbelbunden syreatom och en hydroxylgrupp. Skrivs –COOH.",
+      "expertdefinition": "Gruppen COOH i änden av en organisk syra. En dubbelbunden syreatom och en hydroxylgrupp sitter på samma kolatom.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -923,8 +923,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "metansyra",
-      "expertdefinition": "Den enklaste organiska syran. Kallas oftast myrsyra.",
+      "term": "ättiksyrabakterie",
+      "expertdefinition": "En bakterie som får etanolen i vin att reagera med syre från luften, så att ättiksyra bildas. Så blir vin till vinäger.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -932,8 +932,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "etansyra",
-      "expertdefinition": "Organisk syra med två kolatomer. Kallas oftast ättiksyra.",
+      "term": "vätejon",
+      "expertdefinition": "En väteatom som har lämnat ifrån sig sin elektron. Den skrivs H⁺. En organisk syra kan lämna ifrån sig väteatomen i karboxylgruppen som en vätejon.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -941,8 +941,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "oxidation",
-      "expertdefinition": "Att ett ämne tar upp syre eller avger väte.",
+      "term": "acetatjon",
+      "expertdefinition": "Den negativa jon som blir kvar när ättiksyra har lämnat ifrån sig en vätejon. Den kallas också etanoatjon.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -950,8 +950,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "ättiksyrabakterier",
-      "expertdefinition": "Bakterier som oxiderar etanol till ättiksyra. Det är så vinäger bildas.",
+      "term": "syra",
+      "expertdefinition": "Ett ämne som kan lämna ifrån sig vätejoner. Vätejonerna gör att ämnet smakar surt och kan fräta.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -959,8 +959,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "vinäger",
-      "expertdefinition": "Utspädd ättiksyra. Ordet betyder surt vin.",
+      "term": "svag syra",
+      "expertdefinition": "En syra där bara en liten del av molekylerna lämnar ifrån sig sin vätejon. De flesta organiska syror är svaga syror.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -968,8 +968,8 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "etanoatjon",
-      "expertdefinition": "Jonen som blir kvar när etansyra avgett sin vätejon. Kallas oftare acetatjon.",
+      "term": "stark syra",
+      "expertdefinition": "En syra där nästan alla molekyler lämnar ifrån sig sin vätejon, till exempel saltsyra.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
@@ -977,81 +977,90 @@
       "avsnitt": "16",
       "avsnitt_titel": "Karboxylgruppen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "svag syra",
-      "expertdefinition": "En syra där bara en del av molekylerna avger sin vätejon i vatten.",
+      "term": "koncentrerad",
+      "expertdefinition": "En koncentrerad lösning innehåller mycket av det lösta ämnet. Hur farlig en syra är beror också på hur koncentrerad den är.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
+    },
+    {
+      "id": "ke2-b1",
+      "avsnitt": "17",
+      "avsnitt_titel": "Organiska syror i vardagen",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "propionsyra",
+      "expertdefinition": "Propansyra, med tre kolatomer. Den hindrar mögel och tillsätts i bröd och djurfoder.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
+    },
+    {
+      "id": "ke2-b2",
+      "avsnitt": "17",
+      "avsnitt_titel": "Organiska syror i vardagen",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "smörsyra",
+      "expertdefinition": "Butansyra, med fyra kolatomer. Den luktar härsket smör och finns i svett.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b3",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "propansyra",
-      "expertdefinition": "Organisk syra med tre kolatomer. Hämmar mögel och används i bröd och djurfoder.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "ättika",
+      "expertdefinition": "Ättiksyra utspädd i vatten till 12 procent. Ättiksprit har 24 procent och vinäger oftast 5–6 procent.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b4",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "smörsyra",
-      "expertdefinition": "Organisk syra med fyra kolatomer. Ger härsket smör dess lukt, men bildas också i tjocktarmen.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "stearinsyra",
+      "expertdefinition": "En fettsyra med arton kolatomer. Den är fast och används till stearinljus tillsammans med palmitinsyra.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b5",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "acetylsalicylsyra",
-      "expertdefinition": "Organisk syra med nio kolatomer. Används som smärtstillande och febernedsättande läkemedel.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "palmitinsyra",
+      "expertdefinition": "En fettsyra med sexton kolatomer. Den är fast vid rumstemperatur.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b6",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "stearinsyra",
-      "expertdefinition": "Organisk syra med arton kolatomer. Fast vid rumstemperatur och används i stearinljus.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "fettsyra",
+      "expertdefinition": "En lång organisk syra som är en byggsten i fett, till exempel stearinsyra och palmitinsyra.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b7",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "fettsyra",
-      "expertdefinition": "En organisk syra med lång kolkedja. Byggsten i fett.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "mjölksyrabakterie",
+      "expertdefinition": "En bakterie som bildar mjölksyra av socker, till exempel när mjölk blir filmjölk och vitkål blir surkål.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b8",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "citronsyra",
-      "expertdefinition": "Organisk syra som finns i citrusfrukter och som har en roll i cellernas energiomsättning.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "mjölksyra",
+      "expertdefinition": "En organisk syra som mjölksyrabakterier bildar. Den gör maten så sur att andra bakterier inte kan växa.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke2-b9",
       "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
+      "avsnitt_titel": "Organiska syror i vardagen",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "mjölksyra",
-      "expertdefinition": "Organisk syra som bildas i musklerna vid hårt arbete när syret inte räcker till.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
-    },
-    {
-      "id": "ke2-b10",
-      "avsnitt": "17",
-      "avsnitt_titel": "Organiska syror omkring oss",
-      "delkapitel_titel": "Organiska syror och estrar",
-      "term": "fibrer",
-      "expertdefinition": "Delar av växtmaterial som kroppen inte kan bryta ner själv, men som tarmbakterier kan använda.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+      "term": "citronsyra",
+      "expertdefinition": "Syran som ger citroner och apelsiner deras sura smak. Den har tre karboxylgrupper och används som tillsats.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-i-vardagen.json"
     },
     {
       "id": "ke3-b1",
@@ -1059,7 +1068,7 @@
       "avsnitt_titel": "Estrar",
       "delkapitel_titel": "Organiska syror och estrar",
       "term": "ester",
-      "expertdefinition": "Ett ämne som bildas när en alkohol och en organisk syra reagerar med varandra.",
+      "expertdefinition": "Ett ämne som bildas när en alkohol reagerar med en organisk syra. Många estrar doftar av frukt.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
     },
     {
@@ -1068,7 +1077,7 @@
       "avsnitt_titel": "Estrar",
       "delkapitel_titel": "Organiska syror och estrar",
       "term": "esterbindning",
-      "expertdefinition": "Kopplingen mellan syrans kolatom och alkoholens syreatom i en ester.",
+      "expertdefinition": "Bindningen mellan syrans kolatom och alkoholens syreatom i en ester. En vattenmolekyl lämnar när den bildas.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
     },
     {
@@ -1076,8 +1085,8 @@
       "avsnitt": "18",
       "avsnitt_titel": "Estrar",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "esterbildning",
-      "expertdefinition": "Reaktionen där en alkohol och en organisk syra bildar en ester och en vattenmolekyl. Kallas också förestring.",
+      "term": "förestring",
+      "expertdefinition": "Reaktionen där en alkohol och en organisk syra bildar en ester och vatten. Svavelsyra används som katalysator.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
     },
     {
@@ -1085,40 +1094,130 @@
       "avsnitt": "18",
       "avsnitt_titel": "Estrar",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "etylacetat",
-      "expertdefinition": "En vanlig ester som bildas av etanol och etansyra. Används som lösningsmedel i lack och lim.",
+      "term": "naturidentiskt aromämne",
+      "expertdefinition": "Ett smak- eller doftämne som tillverkas i fabrik men är exakt samma ämne som det som finns i naturen.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
     },
     {
-      "id": "ke3-b7",
+      "id": "ke3-b5",
       "avsnitt": "18",
       "avsnitt_titel": "Estrar",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "fett",
-      "expertdefinition": "En ester av glycerol och tre fettsyror, alltså en molekyl med tre esterbindningar.",
+      "term": "salpetersyra",
+      "expertdefinition": "En oorganisk syra. Tillsammans med glycerol bildar den estern nitroglycerin.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
     },
     {
-      "id": "ke3-b8",
-      "avsnitt": "18",
-      "avsnitt_titel": "Estrar",
+      "id": "ke4-b1",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "enzym",
-      "expertdefinition": "Kroppens verktyg för att få bestämda reaktioner att ske, till exempel att bryta esterbindningar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
+      "term": "karboxylatjon",
+      "expertdefinition": "Den negativa jon som blir kvar när en organisk syra har lämnat ifrån sig en vätejon, till exempel acetatjonen.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
     },
     {
-      "id": "ke3-b9",
-      "avsnitt": "18",
-      "avsnitt_titel": "Estrar",
+      "id": "ke4-b2",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
       "delkapitel_titel": "Organiska syror och estrar",
-      "term": "arom",
-      "expertdefinition": "Ett doft- eller smakämne. Många aromer är estrar.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-estrar.json"
+      "term": "natriumacetat",
+      "expertdefinition": "Ett salt av natriumjoner och acetatjoner. Det används i värmedynor.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b3",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "natriumstearat",
+      "expertdefinition": "Ett salt av natriumjoner och stearatjoner. Det är ett vanligt ämne i tvål.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b4",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "tvål",
+      "expertdefinition": "Salter av fettsyror, till exempel natriumstearat. Tvål görs av fett och lut.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b5",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "lut",
+      "expertdefinition": "Natriumhydroxid löst i vatten. Lut är mycket frätande och används för att göra tvål av fett.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b6",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "förtvålning",
+      "expertdefinition": "Reaktionen när fett kokas med lut. Fettets esterbindningar bryts, och det bildas tvål och glycerol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b7",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "hydrofil",
+      "expertdefinition": "Vattenvänlig. Den laddade delen av tvålens jon är hydrofil.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b8",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "hydrofob",
+      "expertdefinition": "Fettvänlig, ungefär vattenskyende. Den långa kolvätekedjan i tvålens jon är hydrofob.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b9",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "tensid",
+      "expertdefinition": "Ett ämne med en vattenvänlig och en fettvänlig del, som sänker vattnets ytspänning. Tvål är en tensid.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b10",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "ytspänning",
+      "expertdefinition": "Att vattenmolekylerna dras till varandra så att vattenytan fungerar som en tunn hinna. Den gör att vatten bildar droppar.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b11",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "ytaktivt ämne",
+      "expertdefinition": "Ett annat namn på tensid, eftersom ämnet samlas vid vattenytan och sänker ytspänningen.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
+    },
+    {
+      "id": "ke4-b12",
+      "avsnitt": "19",
+      "avsnitt_titel": "Salter, tvål och tensider",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "syntetisk tensid",
+      "expertdefinition": "En tensid som tillverkas i fabrik av råolja eller växtoljor. Den finns i tvättmedel och diskmedel.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-salter-tval-och-tensider.json"
     },
     {
       "id": "kl1-b1",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "kolhydrat",
@@ -1127,7 +1226,7 @@
     },
     {
       "id": "kl1-b2",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "monosackarid",
@@ -1136,7 +1235,7 @@
     },
     {
       "id": "kl1-b4",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "fruktos",
@@ -1145,7 +1244,7 @@
     },
     {
       "id": "kl1-b5",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "galaktos",
@@ -1154,7 +1253,7 @@
     },
     {
       "id": "kl1-b6",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "disackarid",
@@ -1163,7 +1262,7 @@
     },
     {
       "id": "kl1-b7",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "glykosidbindning",
@@ -1172,7 +1271,7 @@
     },
     {
       "id": "kl1-b8",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "kondensationsreaktion",
@@ -1181,7 +1280,7 @@
     },
     {
       "id": "kl1-b9",
-      "avsnitt": "19",
+      "avsnitt": "20",
       "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
       "delkapitel_titel": "Livets molekyler",
       "term": "hydrolys",
@@ -1190,7 +1289,7 @@
     },
     {
       "id": "kl2-b1",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "triglycerid",
@@ -1199,7 +1298,7 @@
     },
     {
       "id": "kl2-b3",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "mättad fettsyra",
@@ -1208,7 +1307,7 @@
     },
     {
       "id": "kl2-b4",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "omättad fettsyra",
@@ -1217,7 +1316,7 @@
     },
     {
       "id": "kl2-b5",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "enkelomättad",
@@ -1226,7 +1325,7 @@
     },
     {
       "id": "kl2-b6",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "fleromättad",
@@ -1235,7 +1334,7 @@
     },
     {
       "id": "kl2-b7",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "van der waals-krafter",
@@ -1244,7 +1343,7 @@
     },
     {
       "id": "kl2-b8",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "vegetabiliskt fett",
@@ -1253,7 +1352,7 @@
     },
     {
       "id": "kl2-b9",
-      "avsnitt": "20",
+      "avsnitt": "21",
       "avsnitt_titel": "Fetter är estrar",
       "delkapitel_titel": "Livets molekyler",
       "term": "lipas",
@@ -1262,7 +1361,7 @@
     },
     {
       "id": "kl3-b1",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "protein",
@@ -1271,7 +1370,7 @@
     },
     {
       "id": "kl3-b2",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "aminosyra",
@@ -1280,7 +1379,7 @@
     },
     {
       "id": "kl3-b3",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "aminogrupp",
@@ -1289,7 +1388,7 @@
     },
     {
       "id": "kl3-b4",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "sidokedja",
@@ -1298,7 +1397,7 @@
     },
     {
       "id": "kl3-b5",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "peptidbindning",
@@ -1307,7 +1406,7 @@
     },
     {
       "id": "kl3-b6",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "polypeptid",
@@ -1316,7 +1415,7 @@
     },
     {
       "id": "kl3-b7",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "veckning",
@@ -1325,7 +1424,7 @@
     },
     {
       "id": "kl3-b8",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "denaturering",
@@ -1334,7 +1433,7 @@
     },
     {
       "id": "kl3-b9",
-      "avsnitt": "21",
+      "avsnitt": "22",
       "avsnitt_titel": "Proteiner är kedjor av aminosyror",
       "delkapitel_titel": "Livets molekyler",
       "term": "kväve",
@@ -1343,7 +1442,7 @@
     },
     {
       "id": "kl4-b1",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "urea",
@@ -1352,7 +1451,7 @@
     },
     {
       "id": "kl4-b2",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "ammoniak",
@@ -1361,7 +1460,7 @@
     },
     {
       "id": "kl4-b3",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "vitamin",
@@ -1370,7 +1469,7 @@
     },
     {
       "id": "kl4-b4",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "fettlösligt vitamin",
@@ -1379,7 +1478,7 @@
     },
     {
       "id": "kl4-b5",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "vattenlösligt vitamin",
@@ -1388,7 +1487,7 @@
     },
     {
       "id": "kl4-b6",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "mineralämne",
@@ -1397,7 +1496,7 @@
     },
     {
       "id": "kl4-b7",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "kalcium",
@@ -1406,7 +1505,7 @@
     },
     {
       "id": "kl4-b8",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "järn",
@@ -1415,7 +1514,7 @@
     },
     {
       "id": "kl4-b9",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "jon",
@@ -1424,7 +1523,7 @@
     },
     {
       "id": "kl4-b10",
-      "avsnitt": "22",
+      "avsnitt": "23",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
       "delkapitel_titel": "Livets molekyler",
       "term": "grundämne",

@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
  * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer).
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer); Kap2-D5-A-D (2026-12-20, Organiska syror och estrar).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -981,6 +981,121 @@ module.exports = {
     "standard": "Antalet hydroxylgrupper avgör både kokpunkten och hur starkt ämnet samverkar med vatten.",
     "enkel": "Fler OH-grupper, högre kokpunkt. Följ ringarna.",
     "alt": "Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten."
+  },
+  // Organisk kemi D5 Organiska syror och estrar (arbetsordern Kap2-D5-A-D, 2026-12-20): de befintliga figurerna k5-l1 … l10
+  // med bildtexterna och beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer;
+  // de nya k5-a1 … d6 med texterna i markörerna. k5-l7 används inte längre. k5-b2, k5-c1 och k5-d4 är AI-foton som Joachim
+  // gör (vantar): markören står kvar utan figur tills bildfilen ligger i img/. Markörerna börjar om på K1 i varje text;
+  // kartan markör → fil står i verktyg/bygg-bok.js.
+  'k5-l1': {
+    "standard": "Kolväte, alkohol och organisk syra — tre grupper på samma kolskelett.",
+    "enkel": "Samma två kolatomer i alla tre. Det som skiljer dem är hur mycket syre som sitter på.",
+    "alt": "Tre molekyler i rad med två kolatomer vardera. Etan utan syre, etanol med en OH-grupp inringad, etansyra med en karboxylgrupp inringad där en syreatom är dubbelbunden."
+  },
+  'k5-l2': {
+    "standard": "Karboxylgruppen kan bara sitta i änden av kolkedjan, eftersom kolatomen inte har fler bindningar att ge.",
+    "enkel": "Fyra bindningar, alla upptagna. Tre går till syre, en till resten av molekylen.",
+    "alt": "Karboxylgruppen förstorad. Kolatomen har två streck upp till en syreatom, ett streck till en hydroxylgrupp och ett streck till resten av molekylen."
+  },
+  'k5-l3': {
+    "standard": "Syret från luften hamnar i ättiksyrans karboxylgrupp och i vattnet.",
+    "enkel": "Följ syret från luften. En syreatom hamnar i ättiksyran och en i vattnet.",
+    "alt": "Etanol och syrgas till vänster, ättiksyra och vatten till höger. Syreatomerna från syrgasen är markerade och hamnar i ättiksyran och i vattnet."
+  },
+  'k5-l4': {
+    "standard": "I en svag syra är de flesta molekylerna oförändrade vid varje given tidpunkt.",
+    "enkel": "Bara en av tjugo molekyler har avgett sin vätejon. Resten är hela.",
+    "alt": "Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en etanoatjon och en vätejon."
+  },
+  'k5-a1': {
+    "standard": "Väteatomen på karboxylgruppens syre lossnar som vätejon. Elektronen stannar kvar, och resten blir en negativ jon.",
+    "enkel": "Vätejonen lossnar. Resten av molekylen blir en negativ jon.",
+    "alt": "Ättiksyra delas i en acetatjon med negativ laddning och en vätejon med positiv laddning. Väteatomen som lossnar satt på syret i karboxylgruppen."
+  },
+  'k5-a2': {
+    "fordjupning": "Laddningen i acetatjonen är delad på två syreatomer. Därför är jonen stabil.",
+    "alt": "Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer."
+  },
+  'k5-l5': {
+    "standard": "Hos myrsyra är kolatomen i karboxylgruppen molekylens enda kolatom.",
+    "enkel": "Myrsyra är bara karboxylgruppen. Ättiksyra har en kolatom till.",
+    "alt": "Myrsyra till vänster med en enda kolatom som helt ligger inom den inringade karboxylgruppen. Ättiksyra till höger där en kolatom ligger utanför ringen."
+  },
+  'k5-b1': {
+    "standard": "De fyra första organiska syrorna. Varje rad har en kolatom till i kedjan.",
+    "enkel": "För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.",
+    "alt": "Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma."
+  },
+  'k5-l6': {
+    "standard": "När kolkedjan blir längre ändras ämnets egenskaper, medan karboxylgruppen förblir densamma.",
+    "enkel": "Samma grupp i alla fem. Det är kedjan som växer.",
+    "alt": "Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre."
+  },
+  'k5-b2': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
+    "standard": "Ättiksyran i ättikan gör det så surt att bakterierna inte kan växa.",
+    "enkel": "Det sura gör att maten håller längre.",
+    "alt": "Glasburkar med inlagd gurka, rödbetor och sill bredvid en flaska ättika."
+  },
+  'k5-l9': {
+    "standard": "När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.",
+    "enkel": "Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.",
+    "alt": "Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning."
+  },
+  'k5-l8': {
+    "standard": "Enskilda estrar har tydliga dofter, men en naturlig fruktdoft är alltid en blandning.",
+    "enkel": "Varje ester har sin egen doft. En frukt innehåller många av dem.",
+    "alt": "En tabell med sex estrar, vad deras doft påminner om och var de finns naturligt."
+  },
+  'k5-c1': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
+    "standard": "Doften av frukten och lukten av nagellacket kommer från samma grupp ämnen: estrar.",
+    "enkel": "Både frukten och nagellacket innehåller estrar.",
+    "alt": "En banan, en ananas och päron bredvid nagellack och lim."
+  },
+  'k5-l10': {
+    "standard": "Varje esterbindning bildades genom att en vattenmolekyl lämnade. Tre bindningar betyder tre vattenmolekyler.",
+    "enkel": "Ett fett är glycerol med tre fettsyror. Tre OH-grupper gav tre platser.",
+    "alt": "En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade."
+  },
+  'k5-c2': {
+    "standard": "Nitroglycerin är en ester av glycerol och salpetersyra. Tre bindningar, tre vattenmolekyler.",
+    "enkel": "Glycerol och salpetersyra blir nitroglycerin. Tre vattenmolekyler lämnar.",
+    "alt": "Glycerol och tre salpetersyramolekyler bildar glyceroltrinitrat och tre vattenmolekyler. Varje OH-grupp i glycerolen bildar en bindning med en salpetersyramolekyl."
+  },
+  'k5-c3': {
+    "fordjupning": "Med två grupper i varje molekyl kan esterbindningarna fortsätta i en kedja: en polyester.",
+    "alt": "Syror med en karboxylgrupp i varje ände och alkoholer med en OH-grupp i varje ände kopplas ihop växelvis till en lång kedja. Vid varje esterbindning lämnar en vattenmolekyl."
+  },
+  'k5-d1': {
+    "standard": "Natriumacetat och koksalt är båda salter: en positiv natriumjon och en negativ jon.",
+    "enkel": "Acetatjonen och natriumjonen bildar saltet natriumacetat, precis som kloridjonen och natriumjonen bildar koksalt.",
+    "alt": "Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt."
+  },
+  'k5-d2': {
+    "standard": "Luten bryter fettets tre esterbindningar. Kvar blir glycerol och tvål.",
+    "enkel": "Fettet delas i glycerol och tre delar tvål.",
+    "alt": "En fettmolekyl kokas med natriumhydroxid. De tre esterbindningarna bryts. Det bildas glycerol och tre fettsyrajoner som tillsammans med natriumjoner är tvål."
+  },
+  'k5-d3': {
+    "standard": "Ett laddat, vattenvänligt huvud och en lång, fettvänlig svans.",
+    "enkel": "Huvudet dras till vatten. Svansen dras till fett.",
+    "alt": "Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett."
+  },
+  'k5-d4': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
+    "standard": "Tensiden sänker ytspänningen, så att vattnet kan tränga in i tyget.",
+    "enkel": "Med tensid sjunker vattnet in i tyget.",
+    "alt": "Till vänster ligger en vattendroppe kvar som en kula på tyget. Till höger har en droppe med diskmedel brett ut sig och sugits in."
+  },
+  'k5-d5': {
+    "standard": "Svansarna fäster i fettet och huvudena i vattnet. Fettet lossnar och sköljs bort.",
+    "enkel": "Tvålen griper fettet med svansen och vattnet med huvudet.",
+    "alt": "Tre steg: tensidernas svansar tränger in i en fettfläck, fettet lossnar från tyget, och fettdroppen omges av tensider och följer med vattnet."
+  },
+  'k5-d6': {
+    "fordjupning": "I micellen pekar svansarna inåt. Där inne kan fett lösas.",
+    "alt": "Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe."
   }
 };
 

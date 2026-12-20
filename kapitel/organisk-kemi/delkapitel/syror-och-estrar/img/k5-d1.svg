@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t">
+  <title id="t">Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.</title>
+  <line x1="83" y1="110" x2="103" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="attiksyra"/>
+  <line x1="70" y1="97" x2="70" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="attiksyra"/>
+  <line x1="70" y1="123" x2="70" y2="135" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="attiksyra"/>
+  <line x1="57" y1="110" x2="33" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="attiksyra"/>
+  <line x1="112.4" y1="97" x2="112.4" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="attiksyra"/>
+  <line x1="119.6" y1="97" x2="119.6" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="attiksyra"/>
+  <line x1="129" y1="110" x2="149" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="attiksyra"/>
+  <line x1="175" y1="110" x2="199" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="attiksyra"/>
+  <text x="70" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="attiksyra">C</text>
+  <text x="116" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="attiksyra">C</text>
+  <text x="70" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="attiksyra">H</text>
+  <text x="70" y="150.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="attiksyra">H</text>
+  <text x="24" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="attiksyra">H</text>
+  <text x="116" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="attiksyra">O</text>
+  <text x="162" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="attiksyra">O</text>
+  <text x="208" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="attiksyra">H</text>
+  <ellipse cx="162" cy="94.7" rx="66.7" ry="45.9" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-molekyl="attiksyra"/>
+  <line x1="252" y1="110" x2="332" y2="110" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="342,110 332,115 332,105" fill="#2d4a35" />
+  <text x="297" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">vätejonen lämnar</text>
+  <line x1="433" y1="110" x2="453" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="acetatjon"/>
+  <line x1="420" y1="97" x2="420" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
+  <line x1="420" y1="123" x2="420" y2="135" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
+  <line x1="407" y1="110" x2="383" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
+  <line x1="462.4" y1="97" x2="462.4" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="acetatjon"/>
+  <line x1="469.6" y1="97" x2="469.6" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="acetatjon"/>
+  <line x1="479" y1="110" x2="499" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="acetatjon"/>
+  <text x="420" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="acetatjon">C</text>
+  <text x="466" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="acetatjon">C</text>
+  <text x="420" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="420" y="150.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="374" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="466" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="acetatjon">O</text>
+  <text x="512" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="acetatjon">O</text>
+  <text x="525" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-molekyl="acetatjon">−</text>
+  <line x1="528" y1="126" x2="551.63" y2="151.32" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="556,156 549.29,153.5 553.97,149.14" fill="#2d4a35" />
+  <text x="572" y="180.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19"  data-jon="H+" data-molekyl="vatejon">H<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <line x1="604" y1="110" x2="674" y2="110" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="684,110 674,115 674,105" fill="#2d4a35" />
+  <line x1="763" y1="110" x2="783" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="natriumacetat"/>
+  <line x1="750" y1="97" x2="750" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="natriumacetat"/>
+  <line x1="750" y1="123" x2="750" y2="135" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="natriumacetat"/>
+  <line x1="737" y1="110" x2="713" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="natriumacetat"/>
+  <line x1="792.4" y1="97" x2="792.4" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="natriumacetat"/>
+  <line x1="799.6" y1="97" x2="799.6" y2="89" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="natriumacetat"/>
+  <line x1="809" y1="110" x2="829" y2="110" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="natriumacetat"/>
+  <text x="750" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="natriumacetat">C</text>
+  <text x="796" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="natriumacetat">C</text>
+  <text x="750" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="natriumacetat">H</text>
+  <text x="750" y="150.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="natriumacetat">H</text>
+  <text x="704" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="natriumacetat">H</text>
+  <text x="796" y="82.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="natriumacetat">O</text>
+  <text x="842" y="116.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="natriumacetat">O</text>
+  <text x="855" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-molekyl="natriumacetat">−</text>
+  <line x1="866" y1="110" x2="898" y2="110" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3" data-jonbindning="1" data-salt="natriumacetat"/>
+  <text x="882" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">jonbindning</text>
+  <text x="926" y="116.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-salt="natriumacetat">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <text x="116" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">ättiksyra</text>
+  <text x="443" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">acetatjon</text>
+  <text x="818" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">natriumacetat, <tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">C</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan>Na</tspan></text>
+  <line x1="700" y1="232" x2="945" y2="232" stroke="#8A8A8A" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 4"/>
+  <text x="842" y="276.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Cl-" data-salt="natriumklorid">Cl<tspan font-size="0.7em" dy="-0.45em">−</tspan></text>
+  <line x1="866" y1="270" x2="898" y2="270" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3" data-jonbindning="1" data-salt="natriumklorid"/>
+  <text x="882" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">jonbindning</text>
+  <text x="926" y="276.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" data-salt="natriumklorid">Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <text x="818" y="336" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">natriumklorid, koksalt</text>
+</svg>

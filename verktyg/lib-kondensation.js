@@ -6,7 +6,7 @@
 //
 // Alla koordinater är L9:s ursprungliga (bilder-svg-syror-estrar.js 2026-09-18), så att L9 byggs byte-identiskt genom mallen.
 // Molekylerna ritas av anroparen i tre callbacks; allt annat (stegrubriker, "dessa två lämnar", vattenrutan, pilen, stegtexten,
-// ordreaktionen med dubbelpil) kommer härifrån. mall() ger mallens egna element för den programmatiska jämförelsen.
+// ordreaktionen med pil) kommer härifrån. mall() ger mallens egna element för den programmatiska jämförelsen.
 'use strict';
 const B = require('./lib-svg-bokstav.js');
 const { INK, SIGN, GUL, txt, linje, rekt, pil, cirkel, molekyl, H, rita, formelO, DX } = B;
@@ -35,13 +35,16 @@ function delar(o) {
   d.push({ mall: false, s: o.steg3 ? o.steg3(Y3) : '' });
   const fy = HH - 22;
   d.push({ mall: false, s: txt(W / 2 - 60, fy, o.reaktion ? o.reaktion[0] : '', 'font-size="15" font-style="italic" text-anchor="end"') + txt(W / 2 + 60, fy, o.reaktion ? o.reaktion[1] : '', 'font-size="15" font-style="italic" text-anchor="start"') });
-  d.push({ mall: true, s: linje(W / 2 - 40, fy - 8, W / 2 + 40, fy - 8, INK, 1.6) + linje(W / 2 + 40, fy - 8, W / 2 + 33, fy - 13, INK, 1.6) + linje(W / 2 - 40, fy - 2, W / 2 + 40, fy - 2, INK, 1.6) + linje(W / 2 - 40, fy - 2, W / 2 - 33, fy + 3, INK, 1.6) });
+  // reaktionspilen: dubbelpil (M3, M7) eller enkelpil (L9 sedan arbetsordern Kap2-D5 2026-12-20: esterbildningen skrivs med →)
+  d.push({ mall: true, pil: true, s: o.enkelpil ? pil(W / 2 - 40, fy - 5, W / 2 + 40, fy - 5, INK, 1.6, 'data-pil="reaktion"')
+    : linje(W / 2 - 40, fy - 8, W / 2 + 40, fy - 8, INK, 1.6) + linje(W / 2 + 40, fy - 8, W / 2 + 33, fy - 13, INK, 1.6) + linje(W / 2 - 40, fy - 2, W / 2 + 40, fy - 2, INK, 1.6) + linje(W / 2 - 40, fy - 2, W / 2 - 33, fy + 3, INK, 1.6) });
   return { vatten: w, delar: d };
 }
 // hela bildens innehåll
 function kondensation(o) { return delar(o).delar.map(x => x.s).join(''); }
 // mallens egna rader (utan molekyler och utan de bildspecifika texterna) – för jämförelsen mellan L9, M3 och M7
-function mallRader(steg3etikett) { return delar({ steg3etikett }).delar.filter(x => x.mall).map(x => x.s).join('').split('\n').filter(Boolean); }
+// (reaktionspilen räknas inte med: L9 har enkelpil sedan 2026-12-20, M3 och M7 dubbelpil)
+function mallRader(steg3etikett) { return delar({ steg3etikett }).delar.filter(x => x.mall && !x.pil).map(x => x.s).join('').split('\n').filter(Boolean); }
 // jämför tre färdiga SVG-filer: alla mallrader måste finnas ordagrant i varje fil, bredd/höjd lika; stegrubrikerna rapporteras
 function jamfor(filer) {
   const rader = mallRader('Steg 3 – bindningen').filter(r => !/Steg 3/.test(r));

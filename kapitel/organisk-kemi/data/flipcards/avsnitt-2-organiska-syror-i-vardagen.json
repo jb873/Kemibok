@@ -1,0 +1,88 @@
+{
+  "avsnitt": 2,
+  "titel": "Organiska syror i vardagen",
+  "delkapitel": "syror-och-estrar",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 2 (Organiska syror i vardagen), delkapitel Organiska syror och estrar. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/syror-och-estrar/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Propionsyra",
+      "svar": "Propansyra, med tre kolatomer. Den hindrar mögel och tillsätts i bröd och djurfoder."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Smörsyra",
+      "svar": "Butansyra, med fyra kolatomer. Den luktar härsket smör och finns i svett."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ättika",
+      "svar": "Ättiksyra utspädd i vatten till 12 procent. Ättiksprit har 24 procent och vinäger oftast 5–6 procent."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stearinsyra",
+      "svar": "En fettsyra med arton kolatomer. Den är fast och används till stearinljus tillsammans med palmitinsyra."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Palmitinsyra",
+      "svar": "En fettsyra med sexton kolatomer. Den är fast vid rumstemperatur."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fettsyra",
+      "svar": "En lång organisk syra som är en byggsten i fett, till exempel stearinsyra och palmitinsyra."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mjölksyrabakterie",
+      "svar": "En bakterie som bildar mjölksyra av socker, till exempel när mjölk blir filmjölk och vitkål blir surkål."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mjölksyra",
+      "svar": "En organisk syra som mjölksyrabakterier bildar. Den gör maten så sur att andra bakterier inte kan växa."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Citronsyra",
+      "svar": "Syran som ger citroner och apelsiner deras sura smak. Den har tre karboxylgrupper och används som tillsats."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Induktiv effekt",
+      "svar": "Att atomer i kolkedjan skjuter eller drar elektroner och därmed påverkar syrans styrka. En kolkedja gör syran lite svagare, klor gör den starkare."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Bensoesyra",
+      "svar": "En organisk syra där karboxylgruppen sitter på en ring av sex kolatomer. Den finns i lingon och hjortron och hämmar mögel och jäst."
+    }
+  ],
+  "modellkort": []
+}

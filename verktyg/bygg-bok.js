@@ -51,6 +51,7 @@ const DK = {
   k2: { mapp: `${ORG}/kolvaten`, leverans: 'doc/leveranser/kolvaten' },
   k3: { mapp: `${ORG}/fossila-branslen`, leverans: 'doc/leveranser/fossila-branslen' },
   k4: { mapp: `${ORG}/alkoholer`, leverans: 'doc/leveranser/alkoholer' },
+  k5: { mapp: `${ORG}/syror-och-estrar`, leverans: 'doc/leveranser/syror-och-estrar' },
 };
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
@@ -63,6 +64,8 @@ const DK = {
 // Hållbar utveckling kan behöva dem (ordern). k3-e4 är en modellbild i Fördjupningen (bara fordjupning i bok-figurtexter.js).
 // Alkoholer (k4, arbetsordern Kap2-D4-A-C, 2026-12-19) har en serie, k4-k1 … k4-k9, för alla tre texterna: text A har k1–k4,
 // text B k5–k7 och text C k8–k9.
+// Organiska syror och estrar (k5, arbetsordern Kap2-D5-A-D, 2026-12-20): markörerna börjar om på K1 i varje text och
+// pekar på bildfiler med andra namn (befintliga k5-l1 … l10, nya k5-a1 … d6). Figurlistan är där en karta markör → fil.
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -119,6 +122,10 @@ const TEXTER = [
   ['k4', 'k', 'alkoholer-har-en-hydroxylgrupp', 'Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v3.md', ['k1', 'k2', 'k3', 'k4']],
   ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v3.md', ['k5', 'k6', 'k7']],
   ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md', ['k8', 'k9']],
+  ['k5', 'k', 'karboxylgruppen', 'Kap2-D5-A-Karboxylgruppen-alla-nivaer-v2.md', { K1: 'l1', K2: 'l2', K3: 'l3', K4: 'a1', K5: 'l4', K6: 'a2' }],
+  ['k5', 'k', 'organiska-syror-i-vardagen', 'Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v2.md', { K1: 'l5', K2: 'b1', K3: 'l6', K4: 'b2' }],
+  ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v2.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3' }],
+  ['k5', 'k', 'salter-tval-och-tensider', 'Kap2-D5-D-Salter-tval-och-tensider-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5', K6: 'd6' }],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -207,6 +214,9 @@ function formler(bocker) {
       if (b.typ === 'text' && arFormelrad(ren(b.text))) return { typ: 'text', text: `\\[${ren(b.text).split(' · ').map(t => `\\ce{${N.ceify(t)}}`).join(' \\cdot ')}\\]` };
       if (b.typ === 'text' && arKondenserad(ren(b.text))) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
       if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
+      // Organiska syror och estrar (2026-12-20): källan skriver reaktionsformeln som \(\ce{…}\) i ett eget stycke. Den står på
+      // egen rad, \[\ce{…}\], som reaktionsformlerna i Alkoholer (ordern: ”reaktionsformler med \ce{} på egen rad”).
+      if (b.typ === 'text' && /^\\\(\\ce\{[^]*\}\\\)$/.test(b.text.trim()) && !/\\\)[^]*\\\(/.test(b.text)) return { typ: 'text', text: `\\[${b.text.trim().slice(2, -2)}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
       const f = v => typeof v === 'string' ? bindStreck(lop(v)) : Array.isArray(v) ? v.map(f) : v;
@@ -228,12 +238,18 @@ function matt(fil) {
   if (typ === 'VP8L') { const b = buf.readUInt32LE(21); return [1 + (b & 0x3fff), 1 + ((b >> 14) & 0x3fff)]; }
   throw new Error('okänt webp-huvud: ' + fil);
 }
+// lista: bildfilerna (markören är filnamnet), eller en karta markör → bildfil (k5). Med karta räknas inte en AI-bild som
+// väntar (vantar i bok-figurtexter.js) och inte finns i img/ än.
+const kartaFor = lista => lista && !Array.isArray(lista) ? lista : null;
 function figurtabell(dk, serie, fel, lista) {
-  const img = path.join(ROT, DK[dk].mapp, 'img');
-  const filer = fs.readdirSync(img).filter(f => lista ? lista.includes(f.slice(dk.length + 1).replace(/\.(svg|webp)$/, '')) : f.startsWith(`${dk}-${serie}`));
-  if (lista && filer.length !== lista.length) fel.push(`figurlistan ${lista.join(', ')}: ${filer.length} bildfiler i img/`);
+  const img = path.join(ROT, DK[dk].mapp, 'img'), karta = kartaFor(lista);
+  const namn = karta ? Object.values(karta) : lista;
+  const filer = fs.readdirSync(img).filter(f => namn ? namn.includes(f.slice(dk.length + 1).replace(/\.(svg|webp)$/, '')) : f.startsWith(`${dk}-${serie}`));
+  const vantas = namn ? namn.filter(x => karta && FIG[`${dk}-${x}`] && FIG[`${dk}-${x}`].vantar && !filer.some(f => f.startsWith(`${dk}-${x}.`))).length : 0;
+  if (namn && filer.length + vantas !== namn.length) fel.push(`figurlistan ${namn.join(', ')}: ${filer.length} bildfiler i img/`);
   return filer.map(f => {
-    const nyck = f.replace(/\.(svg|webp)$/, ''), id = nyck.slice(dk.length + 1).toUpperCase(), t = FIG[nyck];
+    const nyck = f.replace(/\.(svg|webp)$/, ''), fid = nyck.slice(dk.length + 1);
+    const id = karta ? Object.keys(karta).find(k => karta[k] === fid) : fid.toUpperCase(), t = FIG[nyck];
     if (!t) { fel.push(`${f}: saknas i verktyg/bok-figurtexter.js`); return null; }
     const [bredd, hojd] = matt(path.join(img, f));
     // nivåerna figuren står i: Fördjupningen om den har en fordjupning-bildtext, annars Standard och Enkel
@@ -263,7 +279,7 @@ for (const [dk, serie, id, kalla, lista] of TEXTER) {
     const mark = bocker[n].flatMap(a => a.block).map(b => b.kommentar && /^\[BILD ([A-Z]\d+):/.exec(b.kommentar)).filter(Boolean).map(m => m[1]);
     const ids = tab.filter(t => t.nivaer.includes(n)).map(t => t.id);
     // en AI-bild som Joachim inte har gjort än (vantar i bok-figurtexter.js): markören står kvar som kommentar, ingen figur
-    mark.filter(m => !ids.includes(m)).forEach(m => { const nyck = `${dk}-${m.toLowerCase()}`;
+    mark.filter(m => !ids.includes(m)).forEach(m => { const karta = kartaFor(lista), nyck = `${dk}-${karta ? karta[m] : m.toLowerCase()}`;
       if (FIG[nyck] && FIG[nyck].vantar) { if (n === 'standard') { vantar++; console.warn(`VÄNTAR ${kalla}: ${nyck} (${FIG[nyck].vantar}) finns inte i img/ – markören står kvar, ingen figur`); } }
       else fel.push(`${n}: [BILD ${m}] har ingen bildfil i img/`); });
     ids.filter(m => !mark.includes(m)).forEach(m => fel.push(`${n}: bildfilen för ${m} har ingen markering`));

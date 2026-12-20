@@ -49,6 +49,6 @@
   <ellipse cx="209" cy="266" rx="46" ry="30" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="esterbindning" data-fettsyra="3"/>
   <text x="628" y="275" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="start">fettsyra 3</text>
   <text x="232" y="332"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" fill="#5a9668">tre esterbindningar</text>
-  <text x="480" y="430" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">glycerol + tre fettsyror → fett + vatten</text>
+  <text x="480" y="430" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">glycerol + tre fettsyror → fett + tre vattenmolekyler</text>
   <text x="480" y="452"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#8A8A8A">tre vattenmolekyler lämnar, en per bindning</text>
 </svg>

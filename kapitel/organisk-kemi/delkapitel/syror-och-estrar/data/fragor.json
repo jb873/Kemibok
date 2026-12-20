@@ -1,0 +1,73 @@
+{
+  "delkapitel": "kemi-syror-och-estrar",
+  "_kommentar": "Elevboken för Avsnitt V. Organiska syror och estrar, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v5.md (Joachim, godkänd 2026-12-20), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 3, B 3, C 3, D 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a5_syror-och-estrar",
+      "nummer": 5,
+      "titel": "Organiska syror och estrar",
+      "fragor": [
+        {
+          "id": "q_d5a_1",
+          "typ": "grund",
+          "fraga": "Hur är organiska syror uppbyggda? Hur är en karboxylgrupp uppbyggd?"
+        },
+        {
+          "id": "q_d5a_2",
+          "typ": "grund",
+          "fraga": "Vilka egenskaper har organiska syror?"
+        },
+        {
+          "id": "q_d5a_3",
+          "typ": "grund",
+          "fraga": "Hur bildas ättiksyra när etanol reagerar med syre?"
+        },
+        {
+          "id": "q_d5b_1",
+          "typ": "grund",
+          "fraga": "Vilka är de organiska syrorna som vi träffar i vardagliga sammanhang?"
+        },
+        {
+          "id": "q_d5b_2",
+          "typ": "grund",
+          "fraga": "Vilka är de fyra första organiska syrorna? Hur är de uppbyggda? Vad använder vi människor dessa till i vår vardag?"
+        },
+        {
+          "id": "q_d5b_3",
+          "typ": "grund",
+          "fraga": "Varför håller mat längre när den är sur?"
+        },
+        {
+          "id": "q_d5c_1",
+          "typ": "grund",
+          "fraga": "Hur är en ester uppbyggd?"
+        },
+        {
+          "id": "q_d5c_2",
+          "typ": "grund",
+          "fraga": "Hur används estrar i naturen och av människor i sin vardag?"
+        },
+        {
+          "id": "q_d5c_3",
+          "typ": "grund",
+          "fraga": "Varför är fett en ester?"
+        },
+        {
+          "id": "q_d5d_1",
+          "typ": "grund",
+          "fraga": "Hur bildar karboxylsyrorna salter och hur namnges de?"
+        },
+        {
+          "id": "q_d5d_2",
+          "typ": "grund",
+          "fraga": "Hur tillverkas tvål av fett och lut?"
+        },
+        {
+          "id": "q_d5d_3",
+          "typ": "grund",
+          "fraga": "Vad är tensider och hur används dessa ämnen i vår vardag?"
+        }
+      ]
+    }
+  ]
+}
