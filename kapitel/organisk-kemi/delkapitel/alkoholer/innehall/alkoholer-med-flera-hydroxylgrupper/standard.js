@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/alkoholer/Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/alkoholer/Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -9,8 +9,8 @@ Bok.niva('standard', {
         { typ: 'text', text: 'En alkohol behöver inte ha bara en hydroxylgrupp. En molekyl kan innehålla två, tre eller fler. När antalet ökar förändras egenskaperna. Molekylerna dras starkare både till vatten och till varandra, och det påverkar löslighet, kokpunkt och användning. Två viktiga exempel är *glykol* med två hydroxylgrupper och *glycerol* med tre.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad en *tvåvärd alkohol|tvåvärd* alkohol är, hur glykol är uppbyggd och varför den finns i kylarvätska',
-          'vad en *trevärd alkohol|trevärd* alkohol är, hur glycerol är uppbyggd och vad den används till',
+          'vad en *tvåvärd alkohol* är, hur glykol är uppbyggd och varför den finns i kylarvätska',
+          'vad en *trevärd alkohol* är, hur glycerol är uppbyggd och vad den används till',
           'hur antalet hydroxylgrupper påverkar kokpunkten och förmågan att binda vatten'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'glykol', titel: 'Glykol har två hydroxylgrupper',
       block: [
         { typ: 'rubrik', text: 'Etandiol kallas glykol' },
-        { typ: 'text', text: 'Det ämne som i vardagen kallas glykol heter egentligen *etandiol*. Namnet visar hur molekylen är uppbyggd. Etan- betyder två kolatomer, och ändelsen -diol betyder att det finns två hydroxylgrupper. Di betyder två.' },
+        { typ: 'text', text: 'Det ämne som i vardagen kallas glykol heter egentligen *etandiol*. Namnet visar hur molekylen är uppbyggd. Etan- betyder två kolatomer, och ändelsen -⁠diol betyder att det finns två hydroxylgrupper. Di betyder två.' },
         { typ: 'text', text: 'Molekylen har två kolatomer med en hydroxylgrupp på vardera. Den kondenserade formeln kan skrivas med streck mellan grupperna:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH2-OH}\\]' },
         { typ: 'text', text: 'En alkohol med två hydroxylgrupper, på var sin kolatom, kallas *tvåvärd alkohol|tvåvärd*. Jämför med etanol. Den har lika många kolatomer, men bara en OH-grupp. Den skillnaden räcker för att ämnena ska få helt olika användning.' },
@@ -34,14 +34,14 @@ Bok.niva('standard', {
         // [BILD K8: befintlig k4-k8, Glykolen hindrar vattnet från att bli is. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k8.svg', bredd: 800, hojd: 360, beskrivning: 'Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts.', bildtext: 'Iskristallen kräver ett regelbundet mönster. Glykolmolekylerna stör det, och därför sjunker fryspunkten.' },
         { typ: 'rubrik', text: 'Glykol är giftig' },
-        { typ: 'text', text: 'Etandiol är giftigt, och en förgiftning kan bli livshotande. Ämnet smakar dessutom sött. Det gör det särskilt farligt för barn och djur, som kan lockas att dricka utspilld kylarvätska. I många kylarvätskor används därför i stället *propandiol*. Den har tre kolatomer och två hydroxylgrupper och fungerar på samma sätt, men är mycket mindre giftig.' }
+        { typ: 'text', text: 'Etandiol är giftig, och en förgiftning kan bli livshotande. Ämnet smakar dessutom sött. Det gör det särskilt farligt för barn och djur, som kan lockas att dricka utspilld kylarvätska. I många kylarvätskor används därför i stället *propandiol*. Den har tre kolatomer och två hydroxylgrupper och fungerar på samma sätt, men är mycket mindre giftig.' }
       ]
     },
     {
       id: 'glycerol', titel: 'Glycerol har tre hydroxylgrupper',
       block: [
         { typ: 'rubrik', text: 'Propantriol kallas glycerol' },
-        { typ: 'text', text: 'En alkohol med tre hydroxylgrupper är *glycerol*, som också kallas glycerin. Det systematiska namnet är *propantriol*, och namnet visar uppbyggnaden. Propan- betyder tre kolatomer, och ändelsen -triol betyder tre hydroxylgrupper. Glycerol har en hydroxylgrupp på var och en av sina tre kolatomer och kallas därför *trevärd alkohol|trevärd*.' },
+        { typ: 'text', text: 'En alkohol med tre hydroxylgrupper är *glycerol*, som också kallas glycerin. Det systematiska namnet är *propantriol*, och namnet visar uppbyggnaden. Propan- betyder tre kolatomer, och ändelsen -⁠triol betyder tre hydroxylgrupper. Glycerol har en hydroxylgrupp på var och en av sina tre kolatomer och kallas därför *trevärd alkohol|trevärd*.' },
         { typ: 'rubrik', text: 'Parentesen visar en grupp som sitter på sidan' },
         { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\). Den formeln går att läsa rakt igenom, från ena änden till den andra. Glycerol går inte att skriva så, eftersom den mellersta kolatomen bär en OH-grupp som inte sitter i kedjan utan på sidan av den. Då används en parentes:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH(OH)-CH2-OH}\\]' },
@@ -66,9 +66,9 @@ Bok.niva('standard', {
         { typ: 'text', text: 'En bilmotor och en hudkräm har inte mycket gemensamt, men kemiskt bygger de på samma egenskap. Glykolen stör vattnet när det ska bilda iskristaller, och därför sjunker fryspunkten. Glycerolen håller kvar vattenmolekyler omkring sig, och därför torkar inte huden. I båda fallen är det hydroxylgruppernas samverkan med vatten som avgör.' },
         { typ: 'rubrik', text: 'Kokpunkten stiger också' },
         { typ: 'text', text: 'Hydroxylgrupperna får inte bara molekylerna att dras till vatten. De får dem också att dras till varandra. Det syns på kokpunkterna. Etanol kokar vid 78 °C, glykol vid 197 °C och glycerol vid 290 °C. Fler hydroxylgrupper ger starkare attraktion mellan molekylerna, och då krävs mer energi för att skilja dem åt.' },
+        { typ: 'text', text: 'Här hänger flera delar av kemin ihop. Molekylens struktur bestämmer krafterna mellan molekylerna, och krafterna bestämmer ämnets egenskaper. Det är därför funktionella grupper är så viktiga. Vet man vilka grupper en molekyl har kan man börja förutsäga hur ämnet beter sig.' },
         // [BILD K9: befintlig k4-k9, Etanol, glykol och glycerol. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k9.svg', bredd: 940, hojd: 400, beskrivning: 'Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten.', bildtext: 'Antalet hydroxylgrupper avgör både kokpunkten och hur starkt ämnet samverkar med vatten.' },
-        { typ: 'text', text: 'Här hänger flera delar av kemin ihop. Molekylens struktur bestämmer krafterna mellan molekylerna, och krafterna bestämmer ämnets egenskaper. Det är därför funktionella grupper är så viktiga. Vet man vilka grupper en molekyl har kan man börja förutsäga hur ämnet beter sig.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/alkoholer/Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/alkoholer/Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -57,7 +57,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Metanol tillverkas av syntesgas: CO + 2 \\(\\ce{H2}\\) \\(\\rightarrow\\) \\(\\ce{CH3OH}\\).',
+          'Metanol tillverkas av syntesgas, en blandning av kolmonoxid och vätgas.',
           'Kroppen gör om metanol till formaldehyd och sedan till myrsyra. Därför kommer symtomen sent.',
           'Levern bryter ner etanol före metanol. Därför fungerar etanol som motgift.',
           'Jäsningen stannar halvvägs, och det mesta av glukosens energi finns kvar i etanolen.',

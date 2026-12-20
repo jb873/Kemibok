@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/alkoholer/Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/alkoholer/Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -10,7 +10,7 @@ Bok.niva('fordjupning', {
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'varför funktionella grupper gör ett enormt ämne möjligt att överblicka',
-          'vad *primär alkohol|primär*, *sekundär alkohol|sekundär* och *tertiär alkohol|tertiär* alkohol betyder',
+          'vad *primär alkohol*, *sekundär alkohol* och *tertiär alkohol* betyder',
           'hur *vätebindningar|vätebindning* förklarar kokpunkten, och varför etanol och vatten krymper när de blandas'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
@@ -35,9 +35,9 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Primär, sekundär och tertiär' },
         { typ: 'text', text: 'Standardtexten visar att OH-gruppen kan sitta på den första eller den mittersta kolatomen i propanol. Platserna har namn. Sitter OH-gruppen på en kolatom som bara har en kolgranne kallas alkoholen *primär alkohol|primär*. Sitter den på en kolatom med två kolgrannar kallas den *sekundär alkohol|sekundär*. Med fyra kolatomer finns en tredje möjlighet: en kolatom med tre kolgrannar. Då kallas alkoholen *tertiär alkohol|tertiär*.' },
-        { typ: 'text', text: '1-propanol är alltså primär och 2-propanol sekundär. Etanol och metanol är primära, eftersom OH-gruppen inte kan sitta någon annanstans.' },
+        { typ: 'text', text: '1-⁠propanol är alltså primär och 2-⁠propanol sekundär. Etanol och metanol är primära, eftersom OH-gruppen inte kan sitta någon annanstans.' },
         { typ: 'rubrik', text: 'Platsen ger olika ämnen' },
-        { typ: 'text', text: 'De här isomererna är inte bara olika namn på samma sak. 1-propanol kokar vid 97 °C och 2-propanol vid 82 °C. En OH-grupp mitt i molekylen är mer inbäddad bland kolvätedelen och når sina grannar sämre, så molekylerna hålls ihop något svagare. Det är 2-propanol, ofta kallad isopropanol, som finns i mycket handsprit och i rengöringsmedel för elektronik.' },
+        { typ: 'text', text: 'De här isomererna är inte bara olika namn på samma sak. 1-⁠propanol kokar vid 97 °C och 2-⁠propanol vid 82 °C. En OH-grupp mitt i molekylen är mer inbäddad bland kolvätedelen och når sina grannar sämre, så molekylerna hålls ihop något svagare. Det är 2-⁠propanol, ofta kallad isopropanol, som finns i mycket handsprit och i rengöringsmedel för elektronik.' },
         { typ: 'text', text: 'Platsen avgör också hur alkoholen reagerar. Primära, sekundära och tertiära alkoholer ger olika produkter i samma reaktion, och därför använder kemister namnen när de beskriver alkoholer.' }
       ]
     },
@@ -60,7 +60,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Det finns hundratals miljoner kolföreningar. Kemister förutsäger egenskaperna med hjälp av de funktionella grupperna.',
-          'En alkohol är primär, sekundär eller tertiär beroende på hur många kolgrannar kolatomen med OH-gruppen har. 1-propanol är primär och 2-propanol sekundär.',
+          'En alkohol är primär, sekundär eller tertiär beroende på hur många kolgrannar kolatomen med OH-gruppen har. 1-⁠propanol är primär och 2-⁠propanol sekundär.',
           'Alkoholmolekyler binder till varandra med vätebindningar. De är flera gånger starkare än van der Waals-krafterna och ger den höga kokpunkten.',
           'Vätebindningar mellan etanol och vatten gör att blandningen får mindre volym än de två vätskorna hade var för sig.'
         ] },

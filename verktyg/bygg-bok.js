@@ -116,9 +116,9 @@ const TEXTER = [
   ['k3', 'g', 'kol-och-naturgas', 'Kap2-D3-C-Kol-och-naturgas-alla-nivaer-v2.md', ['g3', 'g2', 'h1']],
   ['k3', 'h', 'forbranningen', 'Kap2-D3-D-Forbranningen-alla-nivaer-v2.md', ['h2', 'h3', 'j1', 'j2']],
   ['k3', 'k', 'biobranslen', 'Kap2-D3-E-Biobranslen-alla-nivaer-v2.md', ['k1', 'k2', 'k3']],
-  ['k4', 'k', 'alkoholer-har-en-hydroxylgrupp', 'Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v2.md', ['k1', 'k2', 'k3', 'k4']],
-  ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v2.md', ['k5', 'k6', 'k7']],
-  ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v2.md', ['k8', 'k9']],
+  ['k4', 'k', 'alkoholer-har-en-hydroxylgrupp', 'Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v3.md', ['k1', 'k2', 'k3', 'k4']],
+  ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v3.md', ['k5', 'k6', 'k7']],
+  ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md', ['k8', 'k9']],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -182,6 +182,16 @@ const matteTex = s => s.replace(/(\d{1,3}(?: \d{3})+(?!\d)(?:,\d+)?|\d+(?:,\d+)?
 // strecken och parentesen syns som i källan.
 const arKondenserad = s => s.includes('–') && /[₀-₉]/.test(s) && /^(?:[A-Z][a-z]?[₀-₉]*|\(|\)|–)+$/.test(s);
 const arFormelrad = s => s.includes(' · ') && /[₀-₉]/.test(s) && s.split(' · ').every(t => /^(?:[A-Z][a-z]?[₀-₉]*)+$/.test(t));
+// Bindestrecket i en ändelse (-an, -en, -ol, -diol, -triol) och i ett namn som börjar med siffra och bindestreck
+// (1-propanol, 2-buten, 2-metylpropan: en siffra för platsen) bryts inte: ett ordskarvstecken (U+2060, syns inte) efter
+// strecket, samma metod som bokskalet använder för intervallet 80–90 (bindTal i js/bok/bok.js). Ett bindestreck mellan
+// två ord (OH-gruppen), efter ett årtal (1800-talet), i kol-14-metoden och direkt efter en formel (\(\ce{CH2}\)-grupp)
+// får brytas som förut. TeX (\(…\), \[…\]) rörs inte. (Joachims order 2026-12-19, Alkoholer-skärmbilderna punkt 5:
+// ”-” sist på raden före ”en”, och ”2-propanol” delad mellan två rader.)
+const TEX_DEL = /(\\\(.*?\\\)|\\\[.*?\\\])/;
+const bindStreck = s => s.split(TEX_DEL).map((d, k) => k % 2 ? d : d
+  .replace(/(^|[\s(”’*])-(?=\p{Ll})/gu, (m, fore, i) => i === 0 && k > 0 ? m : fore + '-⁠')
+  .replace(/(?<![\p{L}\p{N},.\-])(\d(?:,\d)*)-(?=\p{L})/gu, '$1-⁠')).join('');
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {
@@ -199,7 +209,7 @@ function formler(bocker) {
       if (b.typ === 'text' && arOrdformel(ren(b.text))) return { typ: 'text', text: `\\[${ordTex(ren(b.text))}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
-      const f = v => typeof v === 'string' ? lop(v) : Array.isArray(v) ? v.map(f) : v;
+      const f = v => typeof v === 'string' ? bindStreck(lop(v)) : Array.isArray(v) ? v.map(f) : v;
       const ut = Object.assign({}, b);
       for (const k of ['text', 'rader', 'punkter', 'stycken', 'rubrik']) if (ut[k]) ut[k] = f(ut[k]);
       return ut;
@@ -229,7 +239,7 @@ function figurtabell(dk, serie, fel, lista) {
     // nivåerna figuren står i: Fördjupningen om den har en fordjupning-bildtext, annars Standard och Enkel
     const nivaer = t.fordjupning ? ['fordjupning'] : ['standard', 'enkel'];
     return { borjar: `[BILD ${id}:`, id, fil: f, nivaer, figurer: niva => !nivaer.includes(niva) ? [] :
-      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: lop(t[niva]) }] };
+      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: bindStreck(lop(t[niva])) }] };
   }).filter(Boolean);
 }
 

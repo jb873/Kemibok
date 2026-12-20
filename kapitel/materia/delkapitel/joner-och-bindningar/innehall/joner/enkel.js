@@ -79,12 +79,12 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Enkla joner' },
         { typ: 'text', text: 'En jon som bara består av en atom kallas en *enkel jon*. De positiva jonerna heter som atomslaget: natriumjon och magnesiumjon.' },
-        { typ: 'rubrik', text: 'Negativa joner slutar på -id' },
-        { typ: 'text', text: 'De enkla negativa jonerna får ett nytt slut på namnet, -id. Klor blir *kloridjon*. Syre blir oxidjon. Fluor blir fluoridjon. Svavel blir sulfidjon. Fluoriden i tandkrämen är alltså fluoridjoner, och de skyddar tänderna.' },
+        { typ: 'rubrik', text: 'Negativa joner slutar på -⁠id' },
+        { typ: 'text', text: 'De enkla negativa jonerna får ett nytt slut på namnet, -⁠id. Klor blir *kloridjon*. Syre blir oxidjon. Fluor blir fluoridjon. Svavel blir sulfidjon. Fluoriden i tandkrämen är alltså fluoridjoner, och de skyddar tänderna.' },
         { typ: 'rubrik', text: 'Sammansatta joner' },
         { typ: 'text', text: 'En *sammansatt jon* består av flera atomer som sitter ihop. Hela gruppen har en gemensam laddning. Hydroxidjonen \\(\\ce{OH-}\\) består av en syreatom och en väteatom. Minustecknet gäller båda tillsammans. Ammoniumjonen \\(\\ce{NH4+}\\) är en sammansatt jon som är positiv.' },
-        { typ: 'rubrik', text: 'Många slutar på -at' },
-        { typ: 'text', text: 'Många sammansatta joner med syre i slutar på -at: nitratjon \\(\\ce{NO3-}\\), sulfatjon \\(\\ce{SO4^2-}\\), karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\). Nitrat, fosfat och ammonium möter du igen i kapitlet om kretslopp och övergödning.' },
+        { typ: 'rubrik', text: 'Många slutar på -⁠at' },
+        { typ: 'text', text: 'Många sammansatta joner med syre i slutar på -⁠at: nitratjon \\(\\ce{NO3-}\\), sulfatjon \\(\\ce{SO4^2-}\\), karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\). Nitrat, fosfat och ammonium möter du igen i kapitlet om kretslopp och övergödning.' },
         { typ: 'rubrik', text: 'Plus och minus dras till varandra' },
         { typ: 'text', text: 'Positiva och negativa joner dras till varandra. Det läser du mer om i texten om jonbindning.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
@@ -99,7 +99,7 @@ Bok.niva('enkel', {
           'Laddningen skrivs upphöjd: \\(\\ce{Na+}\\), \\(\\ce{Cl-}\\), \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\).',
           'Natrium lämnar en elektron till klor. Då får båda jonerna fullt yttersta skal, ädelgasstruktur.',
           'Metaller blir positiva joner och icke-metaller negativa. Gruppen i periodiska systemet visar laddningen.',
-          'Enkla negativa joner slutar på -id, som kloridjon. Sammansatta joner består av flera atomer, och många slutar på -at.'
+          'Enkla negativa joner slutar på -⁠id, som kloridjon. Sammansatta joner består av flera atomer, och många slutar på -⁠at.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

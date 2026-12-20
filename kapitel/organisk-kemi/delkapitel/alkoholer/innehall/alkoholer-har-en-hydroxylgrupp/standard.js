@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/alkoholer/Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/alkoholer/Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -42,9 +42,9 @@ Bok.niva('standard', {
     {
       id: 'serien', titel: 'Alkoholerna bildar en serie precis som alkanerna',
       block: [
-        { typ: 'rubrik', text: 'Namnet bildas med ändelsen -ol' },
+        { typ: 'rubrik', text: 'Namnet bildas med ändelsen -⁠ol' },
         { typ: 'text', text: 'Alkoholer med en hydroxylgrupp kan ordnas i en serie, precis som alkanerna. Namnet bygger på motsvarande alkan: metan blir metanol, etan blir etanol, propan blir propanol och butan blir butanol.' },
-        { typ: 'text', text: 'Stammen visar hur många kolatomer molekylen har. Ändelsen -ol visar att det finns en hydroxylgrupp. Det är samma system som förut. Ändelsen -an betyder alkan, -en betyder alken, och -ol betyder alkohol.' },
+        { typ: 'text', text: 'Stammen visar hur många kolatomer molekylen har. Ändelsen -⁠ol visar att det finns en hydroxylgrupp. Det är samma system som förut. Ändelsen -⁠an betyder alkan, -⁠en betyder alken, och -⁠ol betyder alkohol.' },
         // [BILD K2: befintlig k4-k2, Alkanerna och alkoholerna. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k2.svg', bredd: 640, hojd: 266, beskrivning: 'En tabell med de fyra första alkanerna till vänster och motsvarande alkoholer till höger. I alkoholnamnen är ändelsen -ol markerad och i formlerna är OH-gruppen markerad i rött.', bildtext: 'Alkoholserien följer alkanserien. Skillnaden i formeln är en syreatom.' },
         { typ: 'rubrik', text: 'Serien följer alkanserien' },
@@ -58,7 +58,7 @@ Bok.niva('standard', {
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k3.svg', bredd: 780, hojd: 340, beskrivning: 'Etanol visad på tre sätt: summaformeln C₂H₆O, den kondenserade formeln C₂H₅OH, och längst ner den fullständiga strukturformeln utritad med alla atomer.', bildtext: 'Summaformeln räknar atomerna, den kondenserade formeln visar gruppen, och strukturformeln visar allt.' },
         { typ: 'text', text: 'Alla skrivsätten beskriver samma molekyl. Skillnaden är hur mycket de visar.' },
         { typ: 'rubrik', text: 'Alkoholer kan vara isomerer' },
-        { typ: 'text', text: 'Alkoholer kan vara isomerer, precis som kolväten. Men alkoholer har en möjlighet till: hydroxylgruppen behöver inte sitta i änden av kedjan. Med tre kolatomer kan OH-gruppen sitta på den första kolatomen eller på den mittersta. Det ger två olika ämnen med samma summaformel, \\(\\ce{C3H7OH}\\). De heter 1-propanol och 2-propanol. Siffran visar på vilken kolatom OH-gruppen sitter, på samma sätt som siffran i 1-buten och 2-buten visar var dubbelbindningen sitter.' },
+        { typ: 'text', text: 'Alkoholer kan vara isomerer, precis som kolväten. Men alkoholer har en möjlighet till: hydroxylgruppen behöver inte sitta i änden av kedjan. Med tre kolatomer kan OH-gruppen sitta på den första kolatomen eller på den mittersta. Det ger två olika ämnen med samma summaformel, \\(\\ce{C3H7OH}\\). De heter 1-⁠propanol och 2-⁠propanol. Siffran visar på vilken kolatom OH-gruppen sitter, på samma sätt som siffran i 1-⁠buten och 2-⁠buten visar var dubbelbindningen sitter.' },
         { typ: 'text', text: 'Därför har alkoholer fler isomerer än motsvarande alkaner. Både kedjans form och gruppens plats påverkar ämnet.' }
       ]
     },
@@ -67,11 +67,11 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Skillnaden i kokpunkt är stor' },
         { typ: 'text', text: 'Metan kokar vid ungefär −162 °C, metanol vid 65 °C. Skillnaden är mer än tvåhundra grader. Samma mönster syns hos etan och etanol: −89 °C mot 78 °C. Molekylerna har nästan lika många atomer. Förklaringen kan alltså inte vara storleken. Den måste ligga i hydroxylgruppen.' },
-        // [BILD K4: befintlig k4-k4, Kokpunkter för alkaner och alkoholer. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k4.svg', bredd: 820, hojd: 430, beskrivning: 'Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över.', bildtext: 'Kokpunkten skiljer sig med över hundra grader trots att molekylerna har nästan lika många atomer.' },
         { typ: 'rubrik', text: 'Hydroxylgruppen gör att molekylerna håller ihop hårdare' },
         { typ: 'text', text: 'Som du såg i delkapitlet om ämnens egenskaper måste molekylerna få tillräckligt med energi för att lämna varandra när en vätska kokar. I ett kolväte är attraktionen mellan molekylerna svag. I en alkohol är den mycket starkare.' },
         { typ: 'text', text: 'Skälet är att syreatomen drar hårdare i elektronerna än väteatomen gör. Laddningen blir därför ojämnt fördelad i OH-gruppen, på samma sätt som i en vattenmolekyl. Den delen av molekylen är polär, och molekylerna dras starkt till varandra. De sitter bättre fast vid sina grannar, mer energi krävs innan de kan lämna vätskan, och kokpunkten blir högre. Vad den starka attraktionen heter tar Fördjupningen upp.' },
+        // [BILD K4: befintlig k4-k4, Kokpunkter för alkaner och alkoholer. Alt och bildtexter oförändrade]
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k4.svg', bredd: 820, hojd: 430, beskrivning: 'Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över.', bildtext: 'Kokpunkten skiljer sig med över hundra grader trots att molekylerna har nästan lika många atomer.' },
         { typ: 'rubrik', text: 'Etanol kokar högre än metanol' },
         { typ: 'text', text: 'Metanol och etanol har samma funktionella grupp, men kokpunkterna skiljer sig: metanol kokar vid 65 °C och etanol vid 78 °C. Skillnaden ligger i kolvätedelen. Etanol har en kolatom till, och längre molekyler dras till varandra starkare, precis som hos alkanerna. Därför kokar propanol ännu högre, vid 97 °C. Det gör också att en blandning av metanol och etanol kan skiljas åt genom destillation.' },
         { typ: 'rubrik', text: 'Alkoholer löser sig i vatten' },
@@ -88,7 +88,7 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'En alkohol har en hydroxylgrupp, OH, i stället för en av kolvätets väteatomer. Alkoholer innehåller kol, väte och syre.',
           'Hydroxylgruppen är alkoholernas funktionella grupp. Den är inte laddad, till skillnad från hydroxidjonen.',
-          'Alkoholernas namn slutar på -ol. Serien följer alkanserien, med den allmänna formeln \\(\\mathrm{C}_{n}\\mathrm{H}_{2n+1}\\mathrm{O}\\mathrm{H}\\).',
+          'Alkoholernas namn slutar på -⁠ol. Den allmänna formeln \\(\\mathrm{C}_{n}\\mathrm{H}_{2n+1}\\mathrm{O}\\mathrm{H}\\) visar att serien följer alkanserien.',
           'Alkoholer kokar vid mycket högre temperatur än motsvarande kolväten, eftersom OH-grupperna drar molekylerna till varandra. Längre kolvätedel ger högre kokpunkt.',
           'Lika löser lika. Alkoholer med kort kedja blandar sig med vatten. Ju längre kolvätedelen är, desto sämre löser sig alkoholen.'
         ] },

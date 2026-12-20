@@ -52,19 +52,19 @@ Bok.niva('standard', {
         { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Varje extra bindning mellan kolatomerna tar en bindning som annars hade gått till väte.' },
         { typ: 'rubrik', text: 'Dubbelbindningen kan sitta på olika ställen' },
         { typ: 'text', text: 'I en längre kedja kan dubbelbindningen sitta på olika platser. I en kedja med fyra kolatomer kan den sitta mellan första och andra kolatomen, eller mellan andra och tredje.' },
-        { typ: 'text', text: 'Då får man 1-buten och 2-buten. Siffran i namnet visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\), men strukturformlerna är olika. Det är alltså en ny sorts isomeri: i förra avsnittet handlade skillnaden om rak eller grenad kedja, här om var dubbelbindningen sitter.' },
-        { typ: 'text', text: 'Samma sak gäller trippelbindningen. I 1-butyn sitter den mellan första och andra kolatomen, i 2-butyn mellan andra och tredje. Båda har summaformeln \\(\\ce{C4H6}\\). Alkener och alkyner kan alltså vara isomerer på samma sätt som alkaner, fast skillnaden ligger i var bindningen sitter.' }
+        { typ: 'text', text: 'Då får man 1-⁠buten och 2-⁠buten. Siffran i namnet visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\), men strukturformlerna är olika. Det är alltså en ny sorts isomeri: i förra avsnittet handlade skillnaden om rak eller grenad kedja, här om var dubbelbindningen sitter.' },
+        { typ: 'text', text: 'Samma sak gäller trippelbindningen. I 1-⁠butyn sitter den mellan första och andra kolatomen, i 2-⁠butyn mellan andra och tredje. Båda har summaformeln \\(\\ce{C4H6}\\). Alkener och alkyner kan alltså vara isomerer på samma sätt som alkaner, fast skillnaden ligger i var bindningen sitter.' }
       ]
     },
     {
       id: 'mattade', titel: 'Alkener och alkyner har namn som slutar på -en och -yn',
       block: [
         { typ: 'rubrik', text: 'Kolväten med dubbelbindning kallas alkener' },
-        { typ: 'text', text: 'Kolväten med en dubbelbindning mellan kolatomerna kallas *alkener|alken*, och namnen slutar på -en: eten, propen, buten. Namnen bildas från samma stammar som alkanerna. Eten hör ihop med etan, propen med propan och buten med butan.' },
+        { typ: 'text', text: 'Kolväten med en dubbelbindning mellan kolatomerna kallas *alkener|alken*, och namnen slutar på -⁠en: eten, propen, buten. Namnen bildas från samma stammar som alkanerna. Eten hör ihop med etan, propen med propan och buten med butan.' },
         { typ: 'text', text: 'Gruppen kallas alkenserien, och för en alken med en dubbelbindning i en öppen kedja gäller:' },
         { typ: 'text', text: '\\[\\mathrm{C}_{n}\\mathrm{H}_{2n}\\]' },
         { typ: 'rubrik', text: 'Kolväten med trippelbindning kallas alkyner' },
-        { typ: 'text', text: 'Kolväten med en trippelbindning kallas *alkyner|alkyn*, med ändelsen -yn: etyn, propyn, butyn. Serien kallas alkynserien:' },
+        { typ: 'text', text: 'Kolväten med en trippelbindning kallas *alkyner|alkyn*, med ändelsen -⁠yn: etyn, propyn, butyn. Serien kallas alkynserien:' },
         { typ: 'text', text: '\\[\\mathrm{C}_{n}\\mathrm{H}_{2n-2}\\]' },
         { typ: 'text', text: 'Etyn är också känt som acetylen. Det brinner med syrgas med en låga som blir över 3 000 °C och används vid gassvetsning.' },
         { typ: 'rubrik', text: 'Mättade och omättade kolväten' },
@@ -92,8 +92,8 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'Isomerer har samma summaformel men olika strukturformel, som n-butan och isobutan. De är olika ämnen med olika kokpunkt.',
           'Ju fler kolatomer, desto fler isomerer. Butan har två, pentan tre och oktan arton.',
-          'Kolväten med en dubbelbindning kallas alkener (-en, \\(\\mathrm{C}_{n}\\mathrm{H}_{2n}\\)). Kolväten med en trippelbindning kallas alkyner (-yn, \\(\\mathrm{C}_{n}\\mathrm{H}_{2n-2}\\)).',
-          'Siffran i 1-buten och 2-buten visar var dubbelbindningen sitter. Alkener och alkyner kan vara isomerer på det sättet.',
+          'Kolväten med en dubbelbindning kallas alkener (-⁠en, \\(\\mathrm{C}_{n}\\mathrm{H}_{2n}\\)). Kolväten med en trippelbindning kallas alkyner (-⁠yn, \\(\\mathrm{C}_{n}\\mathrm{H}_{2n-2}\\)).',
+          'Siffran i 1-⁠buten och 2-⁠buten visar var dubbelbindningen sitter. Alkener och alkyner kan vara isomerer på det sättet.',
           'Alkaner är mättade. Alkener och alkyner är omättade och mer reaktiva.',
           'I en additionsreaktion öppnas dubbelbindningen. Eten och vätgas ger etan, och eten och vatten ger etanol.'
         ] },

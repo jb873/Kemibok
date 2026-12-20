@@ -52,11 +52,11 @@ Bok.niva('standard', {
     {
       id: 'namn', titel: 'Joner har namn som visar vad de består av',
       block: [
-        { typ: 'rubrik', text: 'Enkla negativa joner får ändelsen ”-id”' },
+        { typ: 'rubrik', text: 'Enkla negativa joner får ändelsen ”-⁠id”' },
         { typ: 'text', text: 'En jon som består av en enda atom kallas en *enkel jon*. En enkel positiv jon får atomslagets namn följt av ”jon”, som i natriumjon och magnesiumjon. När en atom bildar en enkel negativ jon ändras namnet. Klor bildar *kloridjon*, syre bildar oxidjon, fluor bildar fluoridjon och svavel bildar sulfidjon. Fluoridjonerna är den form av fluor som skyddar tänderna när vi borstar dem med fluoridtandkräm.' },
         { typ: 'rubrik', text: 'Sammansatta joner består av flera atomer' },
         { typ: 'text', text: 'En *sammansatt jon* består av flera atomer som sitter ihop och tillsammans har en laddning. I hydroxidjonen \\(\\ce{OH-}\\) sitter syre och väte ihop. Minustecknet gäller hela jonen. Ammoniumjonen \\(\\ce{NH4+}\\) är ett exempel på en positiv sammansatt jon.' },
-        { typ: 'text', text: 'Många sammansatta negativa joner som innehåller syre har namn som slutar på ”-at” före ordet ”jon”. Exempel är nitratjon \\(\\ce{NO3-}\\), sulfatjon \\(\\ce{SO4^2-}\\), karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\). Nitrat, fosfat och ammonium återkommer i kapitlet om kretslopp och övergödning.' },
+        { typ: 'text', text: 'Många sammansatta negativa joner som innehåller syre har namn som slutar på ”-⁠at” före ordet ”jon”. Exempel är nitratjon \\(\\ce{NO3-}\\), sulfatjon \\(\\ce{SO4^2-}\\), karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\). Nitrat, fosfat och ammonium återkommer i kapitlet om kretslopp och övergödning.' },
         { typ: 'text', text: 'Positiva och negativa joner dras till varandra. Hur den attraktionen håller ihop jonerna i ett ämne förklaras i texten om jonbindning.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
@@ -70,7 +70,7 @@ Bok.niva('standard', {
           'Laddningen skrivs upphöjd efter det kemiska tecknet: \\(\\ce{Na+}\\), \\(\\ce{Cl-}\\), \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\).',
           'När natrium lämnar en elektron och klor tar upp en får båda jonerna fullt yttersta skal, ädelgasstruktur. Elektronen går över från natrium till klor, så jonerna bildas samtidigt.',
           'Metaller bildar positiva joner och icke-metaller negativa. För huvudgrupperna visar gruppen laddningen: grupp 1 plus ett, grupp 2 plus två, grupp 13 plus tre, grupp 16 minus två och grupp 17 minus ett.',
-          'Enkla negativa joner får ändelsen -id, till exempel kloridjon. Sammansatta joner består av flera atomer med en gemensam laddning, till exempel hydroxidjon, ammoniumjon och nitratjon. Många slutar på -at.'
+          'Enkla negativa joner får ändelsen -⁠id, till exempel kloridjon. Sammansatta joner består av flera atomer med en gemensam laddning, till exempel hydroxidjon, ammoniumjon och nitratjon. Många slutar på -⁠at.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

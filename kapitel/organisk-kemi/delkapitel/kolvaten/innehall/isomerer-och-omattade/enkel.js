@@ -56,8 +56,8 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ju fler streck mellan kolatomerna, desto färre väteatomer får plats.' },
         { typ: 'rubrik', text: 'Dubbelbindningen kan sitta på olika ställen' },
         { typ: 'text', text: 'Tänk dig fyra kolatomer på rad. Dubbelbindningen kan sitta mellan den första och andra kolatomen. Eller så kan den sitta mellan den andra och tredje.' },
-        { typ: 'text', text: 'Det ger två olika ämnen. Det första heter 1-buten och det andra 2-buten. Siffran visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\), så de är isomerer.' },
-        { typ: 'text', text: 'Samma sak går att göra med en trippelbindning. Då heter ämnena 1-butyn och 2-butyn.' },
+        { typ: 'text', text: 'Det ger två olika ämnen. Det första heter 1-⁠buten och det andra 2-⁠buten. Siffran visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\), så de är isomerer.' },
+        { typ: 'text', text: 'Samma sak går att göra med en trippelbindning. Då heter ämnena 1-⁠butyn och 2-⁠butyn.' },
         // [BILD C2: befintlig k2-c2, Etan, eten och etyn. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.' }
       ]
@@ -66,12 +66,12 @@ Bok.niva('enkel', {
       id: 'mattade', titel: 'Alkener och alkyner har namn som slutar på -en och -yn',
       block: [
         { typ: 'rubrik', text: 'Kolväten med dubbelbindning heter alkener' },
-        { typ: 'text', text: 'Ett kolväte med en dubbelbindning mellan kolatomerna kallas en *alken*. Namnen slutar på -en: eten, propen, buten.' },
+        { typ: 'text', text: 'Ett kolväte med en dubbelbindning mellan kolatomerna kallas en *alken*. Namnen slutar på -⁠en: eten, propen, buten.' },
         { typ: 'text', text: 'Jämför med alkanerna. Etan blir eten. Propan blir propen. Butan blir buten. Början av namnet är densamma, det är slutet som ändras.' },
         { typ: 'rubrik', text: 'Kolväten med trippelbindning heter alkyner' },
-        { typ: 'text', text: 'Ett kolväte med en trippelbindning kallas en *alkyn*. Namnen slutar på -yn: etyn, propyn, butyn.' },
+        { typ: 'text', text: 'Ett kolväte med en trippelbindning kallas en *alkyn*. Namnen slutar på -⁠yn: etyn, propyn, butyn.' },
         { typ: 'text', text: 'Etyn har ett äldre namn som fortfarande används: acetylen. Den brinner med en mycket het låga och används därför vid gassvetsning, när man smälter ihop metall.' },
-        { typ: 'text', text: 'Slutet på namnet visar alltså bindningen. -an betyder bara enkelbindningar, -en en dubbelbindning och -yn en trippelbindning.' },
+        { typ: 'text', text: 'Slutet på namnet visar alltså bindningen. -⁠an betyder bara enkelbindningar, -⁠en en dubbelbindning och -⁠yn en trippelbindning.' },
         { typ: 'rubrik', text: 'Mättat betyder full av väte' },
         { typ: 'text', text: 'Alkanerna har bara enkelbindningar. De innehåller så många väteatomer som över huvud taget får plats. Man säger att de är *mättade|mättat kolväte*.' },
         { typ: 'text', text: 'Alkener och alkyner har dubbel- eller trippelbindningar och därför färre väteatomer. De är *omättade|omättat kolväte*. Det finns plats för fler atomer.' },
@@ -101,8 +101,8 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Isomerer har samma summaformel men olika strukturformel. n-butan och isobutan är isomerer.',
-          'En alken har en dubbelbindning och ett namn som slutar på -en. En alkyn har en trippelbindning och ett namn som slutar på -yn.',
-          'I 1-buten och 2-buten visar siffran var dubbelbindningen sitter.',
+          'En alken har en dubbelbindning och ett namn som slutar på -⁠en. En alkyn har en trippelbindning och ett namn som slutar på -⁠yn.',
+          'I 1-⁠buten och 2-⁠buten visar siffran var dubbelbindningen sitter.',
           'Alkaner är mättade. Alkener och alkyner är omättade och mer reaktiva.',
           'När dubbelbindningen öppnas kan fler atomer fästa. Eten och vätgas blir etan.'
         ] },

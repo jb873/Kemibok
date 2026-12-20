@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/alkoholer/Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/alkoholer/Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -9,8 +9,8 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En alkohol kan ha mer än en OH-grupp. Den kan ha två, tre eller fler. Ju fler OH-grupper molekylen har, desto mer ändras ämnets egenskaper. Två viktiga exempel är *glykol*, som har två OH-grupper, och *glycerol*, som har tre.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad en *tvåvärd alkohol|tvåvärd* alkohol är, och varför glykol finns i bilens kylarvätska',
-          'vad en *trevärd alkohol|trevärd* alkohol är, och vad glycerol används till',
+          'vad en *tvåvärd alkohol* är, och varför glykol finns i bilens kylarvätska',
+          'vad en *trevärd alkohol* är, och vad glycerol används till',
           'varför fler OH-grupper ger högre kokpunkt'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'glykol', titel: 'Glykol har två hydroxylgrupper',
       block: [
         { typ: 'rubrik', text: 'Namnet berättar hur molekylen ser ut' },
-        { typ: 'text', text: 'Det som kallas glykol heter egentligen *etandiol*. Läs namnet i delar. Etan- betyder två kolatomer. -diol betyder två OH-grupper, eftersom di betyder två. Alltså är glykol en alkohol med två kolatomer och två OH-grupper.' },
+        { typ: 'text', text: 'Det som kallas glykol heter egentligen *etandiol*. Läs namnet i delar. Etan- betyder två kolatomer. -⁠diol betyder två OH-grupper, eftersom di betyder två. Alltså är glykol en alkohol med två kolatomer och två OH-grupper.' },
         { typ: 'text', text: 'Formeln kan skrivas så här:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH2-OH}\\]' },
         { typ: 'text', text: 'Det är en OH-grupp i vardera änden, med två kolatomer emellan. En alkohol med två OH-grupper kallas *tvåvärd alkohol|tvåvärd*.' },
@@ -35,14 +35,14 @@ Bok.niva('enkel', {
         // [BILD K8: befintlig k4-k8, Glykolen hindrar vattnet från att bli is. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k8.svg', bredd: 800, hojd: 360, beskrivning: 'Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts.', bildtext: 'Glykolen lägger sig i vägen så att vattnet inte kan bli is.' },
         { typ: 'rubrik', text: 'Glykol är giftig' },
-        { typ: 'text', text: 'Glykol är giftigt, och man kan dö av det. Glykol smakar dessutom sött. Därför kan barn och djur lockas att dricka kylarvätska som runnit ut. I många kylarvätskor används i stället *propandiol*, som fungerar på samma sätt men är mycket mindre giftig.' }
+        { typ: 'text', text: 'Glykol är giftig, och man kan dö av den. Glykol smakar dessutom sött. Därför kan barn och djur lockas att dricka kylarvätska som runnit ut. I många kylarvätskor används i stället *propandiol*, som fungerar på samma sätt men är mycket mindre giftig.' }
       ]
     },
     {
       id: 'glycerol', titel: 'Glycerol har tre hydroxylgrupper',
       block: [
         { typ: 'rubrik', text: 'Namnet berättar här också' },
-        { typ: 'text', text: 'En alkohol med tre OH-grupper heter *glycerol*. Den kallas också glycerin. Det systematiska namnet är *propantriol*. Propan- betyder tre kolatomer. -triol betyder tre OH-grupper, eftersom tri betyder tre. Glycerol har en OH-grupp på varje kolatom och kallas *trevärd alkohol|trevärd*.' },
+        { typ: 'text', text: 'En alkohol med tre OH-grupper heter *glycerol*. Den kallas också glycerin. Det systematiska namnet är *propantriol*. Propan- betyder tre kolatomer. -⁠triol betyder tre OH-grupper, eftersom tri betyder tre. Glycerol har en OH-grupp på varje kolatom och kallas *trevärd alkohol|trevärd*.' },
         { typ: 'rubrik', text: 'Parentesen visar en grupp som sitter på sidan' },
         { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\). Den formeln kan du läsa rakt igenom. Glycerol går inte att skriva så, eftersom den mittersta kolatomen har en OH-grupp som sitter på sidan. Då används en parentes:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH(OH)-CH2-OH}\\]' },
@@ -69,9 +69,9 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Nu har du mött tre alkoholer. Etanol har en OH-grupp, glykol två och glycerol tre. Varje OH-grupp kan dra till sig vatten. Fler OH-grupper betyder alltså att ämnet drar till sig vatten starkare.' },
         { typ: 'rubrik', text: 'Kokpunkten stiger' },
         { typ: 'text', text: 'OH-grupperna drar inte bara till sig vatten. De drar också molekylerna till varandra. Det syns på kokpunkterna. Etanol kokar vid 78 °C, glykol vid 197 °C och glycerol vid 290 °C. Ju fler OH-grupper, desto hårdare håller molekylerna ihop, och desto högre blir kokpunkten.' },
+        { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: glykol har två OH-grupper och glycerol tre, och ju fler OH-grupper en alkohol har, desto högre blir kokpunkten och desto bättre binder den vatten.' },
         // [BILD K9: befintlig k4-k9, Etanol, glykol och glycerol. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k4-k9.svg', bredd: 940, hojd: 400, beskrivning: 'Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten.', bildtext: 'Fler OH-grupper, högre kokpunkt. Följ ringarna.' },
-        { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: glykol har två OH-grupper och glycerol tre, och ju fler OH-grupper en alkohol har, desto högre blir kokpunkten och desto bättre binder den vatten.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
