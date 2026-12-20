@@ -3,7 +3,7 @@
   "kapitel_titel": "Materia",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Materia. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Materia, energi och förändring 19 + Atomen 16 + Grundämnen, molekyler och kemiska föreningar 9 + Periodiska systemet 10 + Joner och kemiska bindningar 9 + Ämnens egenskaper 32 + Rena ämnen och blandningar 15 + Separationsmetoder 26 = 136.",
+  "kommentar": "Begreppsbank för kapitlet Materia. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Materia, energi och förändring 23 + Atomen 25 + Grundämnen, molekyler och kemiska föreningar 20 + Periodiska systemet 19 + Joner och kemiska bindningar 17 + Ämnens egenskaper 33 + Rena ämnen och blandningar 21 + Separationsmetoder 27 = 185.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -70,6 +70,15 @@
       "delkapitel_titel": "Materia, energi och förändring",
       "term": "strålningsenergi",
       "expertdefinition": "Energi som kan färdas som ljus, till exempel solljus som värmer huden.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
+    },
+    {
+      "id": "k1-b8",
+      "avsnitt": "1",
+      "avsnitt_titel": "Materia och energi",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "kemisk energi",
+      "expertdefinition": "Energi som finns lagrad i ämnen, till exempel i mat och bränsle. Den frigörs vid kemiska reaktioner.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-materia-och-energi.json"
     },
     {
@@ -163,12 +172,39 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
     },
     {
+      "id": "k3-b6",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "fotosyntes",
+      "expertdefinition": "Reaktionen där växter med energi från solljuset bildar druvsocker och syrgas av koldioxid och vatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b7",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "cellandning",
+      "expertdefinition": "Reaktionen där druvsocker reagerar med syrgas och bildar koldioxid och vatten, så att energi frigörs. Så får människor, djur och växter energi ur maten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
       "id": "k3-b8",
       "avsnitt": "3",
       "avsnitt_titel": "Reaktionsformler i ord",
       "delkapitel_titel": "Materia, energi och förändring",
       "term": "kolets kretslopp",
       "expertdefinition": "Att kolatomer hela tiden cirkulerar mellan luften och det levande, bland annat genom fotosyntes och cellandning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
+    },
+    {
+      "id": "k3-b9",
+      "avsnitt": "3",
+      "avsnitt_titel": "Reaktionsformler i ord",
+      "delkapitel_titel": "Materia, energi och förändring",
+      "term": "atomslag",
+      "expertdefinition": "En sort av atomer, till exempel kol, väte eller syre. Samma atomslag måste finnas på båda sidor om pilen i en reaktionsformel.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-reaktionsformler.json"
     },
     {
@@ -190,12 +226,93 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
     },
     {
+      "id": "kt1-b2",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "atomkärna",
+      "expertdefinition": "Atomens mitt, där protonerna och neutronerna finns. Nästan hela atomens massa finns i kärnan.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b3",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "proton",
+      "expertdefinition": "En partikel i atomkärnan med positiv elektrisk laddning. Antalet protoner bestämmer atomslaget.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b4",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "neutron",
+      "expertdefinition": "En partikel i atomkärnan som saknar laddning och alltså är neutral.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b5",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "elektron",
+      "expertdefinition": "En partikel med negativ elektrisk laddning som rör sig runt atomkärnan. Området där elektronerna finns ger atomen dess storlek.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b6",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "repellera",
+      "expertdefinition": "Att stöta bort varandra. Partiklar med lika laddning repellerar varandra.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b7",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "attrahera",
+      "expertdefinition": "Att dra till sig varandra. Partiklar med olika laddning attraherar varandra.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b8",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "atomnummer",
+      "expertdefinition": "Antalet protoner i atomkärnan. Atomnumret bestämmer vilket atomslag det är: väte har 1, kol 6 och syre 8.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
+      "id": "kt1-b9",
+      "avsnitt": "4",
+      "avsnitt_titel": "Atomens byggstenar",
+      "delkapitel_titel": "Atomen",
+      "term": "valenselektron",
+      "expertdefinition": "En elektron i atomens yttersta skal. Antalet valenselektroner avgör till stor del hur atomslaget reagerar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-atomens-byggstenar.json"
+    },
+    {
       "id": "kt2-b1",
       "avsnitt": "5",
       "avsnitt_titel": "Elektronskal och valenselektroner",
       "delkapitel_titel": "Atomen",
       "term": "elektronskal",
       "expertdefinition": "I skolans atommodell delas elektronerna in i skal på olika avstånd från kärnan. Det innersta skalet rymmer två elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-elektronskal.json"
+    },
+    {
+      "id": "kt2-b2",
+      "avsnitt": "5",
+      "avsnitt_titel": "Elektronskal och valenselektroner",
+      "delkapitel_titel": "Atomen",
+      "term": "valensskal",
+      "expertdefinition": "Det yttersta skalet som innehåller elektroner. Ett fullt valensskal gör atomen stabil.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-elektronskal.json"
     },
     {
@@ -325,6 +442,33 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-radioaktivitet.json"
     },
     {
+      "id": "kg1-b1",
+      "avsnitt": "8",
+      "avsnitt_titel": "Grundämnen och föreningar",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "molekyl",
+      "expertdefinition": "Två eller flera atomer som sitter ihop. En syrgasmolekyl består av två syreatomer.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-grundamnen-och-foreningar.json"
+    },
+    {
+      "id": "kg1-b2",
+      "avsnitt": "8",
+      "avsnitt_titel": "Grundämnen och föreningar",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "grundämne",
+      "expertdefinition": "Ett ämne som bara består av ett atomslag, till exempel syrgas eller järn.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-grundamnen-och-foreningar.json"
+    },
+    {
+      "id": "kg1-b3",
+      "avsnitt": "8",
+      "avsnitt_titel": "Grundämnen och föreningar",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "kemisk förening",
+      "expertdefinition": "Ett ämne som innehåller minst två olika atomslag, till exempel vatten och koldioxid.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-grundamnen-och-foreningar.json"
+    },
+    {
       "id": "kg1-b4",
       "avsnitt": "8",
       "avsnitt_titel": "Grundämnen och föreningar",
@@ -332,6 +476,33 @@
       "term": "proportion",
       "expertdefinition": "Förhållandet mellan antalen atomer av olika atomslag. I en kemisk förening är proportionerna alltid desamma.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-grundamnen-och-foreningar.json"
+    },
+    {
+      "id": "kg2-b1",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "metall",
+      "expertdefinition": "Ett grundämne som leder elektrisk ström och värme bra och har metallglans. Ungefär tre fjärdedelar av grundämnena är metaller.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg2-b2",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "icke-metall",
+      "expertdefinition": "Ett grundämne som oftast leder ström och värme dåligt och saknar metallglans. Fasta icke-metaller är ofta spröda.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg2-b3",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "halvmetall",
+      "expertdefinition": "Ett grundämne med egenskaper mellan metallernas och icke-metallernas, till exempel kisel.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
     },
     {
       "id": "kg2-b4",
@@ -361,12 +532,57 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
     },
     {
+      "id": "kg2-b7",
+      "avsnitt": "9",
+      "avsnitt_titel": "Metaller och icke-metaller",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "grafit",
+      "expertdefinition": "En form av grundämnet kol som finns i blyertspennor. Grafit är ett undantag bland icke-metallerna, eftersom den leder elektrisk ström.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-metaller.json"
+    },
+    {
+      "id": "kg3-b1",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "kemisk bindning",
+      "expertdefinition": "Det som håller ihop atomerna i en molekyl. I en pinn-kul-modell visas den som en pinne.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
       "id": "kg3-b2",
       "avsnitt": "10",
       "avsnitt_titel": "Modeller och formler",
       "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
       "term": "pinn-kul-modell",
       "expertdefinition": "En modell där atomerna visas som kulor och bindningarna som pinnar mellan dem.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
+      "id": "kg3-b3",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "kalottmodell",
+      "expertdefinition": "En modell där atomerna visas som kulor som går in i varandra. Den visar atomernas storlek och hur nära de sitter.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
+      "id": "kg3-b4",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "summaformel",
+      "expertdefinition": "En formel som visar vilka atomslag som finns i en molekyl och hur många atomer det finns av varje slag.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
+    },
+    {
+      "id": "kg3-b5",
+      "avsnitt": "10",
+      "avsnitt_titel": "Modeller och formler",
+      "delkapitel_titel": "Grundämnen, molekyler och kemiska föreningar",
+      "term": "strukturformel",
+      "expertdefinition": "En formel där varje atom skrivs med sin kemiska beteckning och varje bindning med ett streck. Den visar hur atomerna sitter ihop.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-modeller-och-formler.json"
     },
     {
@@ -415,6 +631,24 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
     },
     {
+      "id": "kp1-b2",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "period",
+      "expertdefinition": "En vågrät rad i periodiska systemet. I huvudgrupperna visar periodens nummer hur många elektronskal som innehåller elektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b3",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "grupp",
+      "expertdefinition": "En lodrät kolumn i periodiska systemet, numrerad 1–18. Atomslagen i en huvudgrupp har lika många valenselektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
       "id": "kp1-b4",
       "avsnitt": "12",
       "avsnitt_titel": "Periodiska systemets uppbyggnad",
@@ -442,6 +676,51 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
     },
     {
+      "id": "kp1-b7",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "alkalimetall",
+      "expertdefinition": "Metallerna i grupp 1, utom väte. De har en valenselektron och är mycket reaktiva.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b8",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "alkalisk jordartsmetall",
+      "expertdefinition": "Metallerna i grupp 2. De har två valenselektroner.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b9",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "halogen",
+      "expertdefinition": "Grundämnena i grupp 17. De har sju valenselektroner och bildar salter med metaller.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp1-b10",
+      "avsnitt": "12",
+      "avsnitt_titel": "Periodiska systemets uppbyggnad",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "ädelgas",
+      "expertdefinition": "Grundämnena i grupp 18. De har fullt valensskal och reagerar nästan aldrig.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-periodiska-systemet.json"
+    },
+    {
+      "id": "kp2-b1",
+      "avsnitt": "13",
+      "avsnitt_titel": "Ädelgaserna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "ädelgasstruktur",
+      "expertdefinition": "Ett lika fullt yttersta skal som ädelgaserna har. Andra atomer kan få det när de reagerar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-adelgaserna.json"
+    },
+    {
       "id": "kp2-b2",
       "avsnitt": "13",
       "avsnitt_titel": "Ädelgaserna",
@@ -449,6 +728,15 @@
       "term": "skyddsgas",
       "expertdefinition": "En gas som skyddar något från att reagera med luften. Argon används som skyddsgas vid svetsning.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-adelgaserna.json"
+    },
+    {
+      "id": "kp3-b1",
+      "avsnitt": "14",
+      "avsnitt_titel": "Alkalimetallerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "reaktiv",
+      "expertdefinition": "Ett reaktivt ämne deltar lätt i kemiska reaktioner. Alkalimetallerna är mycket reaktiva.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-alkalimetallerna.json"
     },
     {
       "id": "kp3-b2",
@@ -478,6 +766,15 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
     },
     {
+      "id": "kp4-b2",
+      "avsnitt": "15",
+      "avsnitt_titel": "Halogenerna",
+      "delkapitel_titel": "Periodiska systemet",
+      "term": "salt",
+      "expertdefinition": "En typ av kemisk förening som kan bildas när en halogen reagerar med en metall, till exempel koksalt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
+    },
+    {
       "id": "kp4-b3",
       "avsnitt": "15",
       "avsnitt_titel": "Halogenerna",
@@ -494,6 +791,15 @@
       "term": "joderat salt",
       "expertdefinition": "Bordssalt med tillsatt jod i form av en jodförening.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-halogenerna.json"
+    },
+    {
+      "id": "kj1-b1",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "jon",
+      "expertdefinition": "En atom som har lämnat eller tagit upp elektroner och därför har fått en elektrisk laddning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
     },
     {
       "id": "kj1-b2",
@@ -532,6 +838,33 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
     },
     {
+      "id": "kj1-b6",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "sammansatt jon",
+      "expertdefinition": "En jon som består av flera atomer som sitter ihop och tillsammans har en laddning, till exempel hydroxidjonen.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj1-b7",
+      "avsnitt": "16",
+      "avsnitt_titel": "Joner",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "kloridjon",
+      "expertdefinition": "Den enkla negativa jon som klor bildar. Negativa enkla joner får ändelsen -id.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-joner.json"
+    },
+    {
+      "id": "kj2-b1",
+      "avsnitt": "17",
+      "avsnitt_titel": "Jonbindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "jonbindning",
+      "expertdefinition": "Den elektriska dragningen mellan joner med motsatt laddning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-jonbindning.json"
+    },
+    {
       "id": "kj2-b2",
       "avsnitt": "17",
       "avsnitt_titel": "Jonbindning",
@@ -548,6 +881,33 @@
       "term": "jonförening",
       "expertdefinition": "Ett ämne som hålls ihop av jonbindningar. Det kallas också ett salt.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-jonbindning.json"
+    },
+    {
+      "id": "kj3-b1",
+      "avsnitt": "18",
+      "avsnitt_titel": "Kovalent bindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "kovalent bindning",
+      "expertdefinition": "Bindningen som bildas när två atomer delar på ett elektronpar. Den kallas också elektronparbindning.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kovalent-bindning.json"
+    },
+    {
+      "id": "kj3-b2",
+      "avsnitt": "18",
+      "avsnitt_titel": "Kovalent bindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "elektronpar",
+      "expertdefinition": "Två elektroner som två atomer delar på. Elektronerna dras till båda atomkärnorna.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kovalent-bindning.json"
+    },
+    {
+      "id": "kj3-b3",
+      "avsnitt": "18",
+      "avsnitt_titel": "Kovalent bindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "dubbelbindning",
+      "expertdefinition": "En bindning där två atomer delar på två elektronpar. Den visas med två streck i strukturformeln.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kovalent-bindning.json"
     },
     {
       "id": "kj3-b4",
@@ -574,6 +934,15 @@
       "delkapitel_titel": "Joner och kemiska bindningar",
       "term": "fri elektron",
       "expertdefinition": "En elektron som rör sig fritt mellan metalljonerna i en metall. De fria elektronerna gör att metaller leder ström.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-metallbindning.json"
+    },
+    {
+      "id": "kj4-b2",
+      "avsnitt": "19",
+      "avsnitt_titel": "Metallbindning",
+      "delkapitel_titel": "Joner och kemiska bindningar",
+      "term": "metallbindning",
+      "expertdefinition": "Den elektriska dragningen mellan de positiva metalljonerna och de fria elektronerna.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-metallbindning.json"
     },
     {
@@ -802,6 +1171,15 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-aggregationsformer.json"
     },
     {
+      "id": "ke3-b1",
+      "avsnitt": "22",
+      "avsnitt_titel": "Smältpunkt, kokpunkt och densitet",
+      "delkapitel_titel": "Ämnens egenskaper",
+      "term": "densitet",
+      "expertdefinition": "Hur stor massa en viss volym av ett ämne har. I kemin anges den ofta i gram per kubikcentimeter.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-smaltpunkt-densitet.json"
+    },
+    {
       "id": "ke4-b1",
       "avsnitt": "23",
       "avsnitt_titel": "Magnetism och analys",
@@ -919,6 +1297,51 @@
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-1-rena-amnen.json"
     },
     {
+      "id": "kr2-b1",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "lösning",
+      "expertdefinition": "En homogen blandning där ett ämne är löst i ett annat.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b2",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "lösningsmedel",
+      "expertdefinition": "Det ämne som löser upp ett annat. Det vanligaste lösningsmedlet är vatten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b3",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "löst ämne",
+      "expertdefinition": "Det ämne som har lösts upp i lösningsmedlet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b4",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "löslighet",
+      "expertdefinition": "Hur mycket av ett ämne som kan lösas i en viss mängd lösningsmedel.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b5",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "mättad lösning",
+      "expertdefinition": "En lösning där inget mer av ämnet kan lösas. Det som tillsätts blir liggande på botten.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
       "id": "kr2-b6",
       "avsnitt": "25",
       "avsnitt_titel": "Lösningar",
@@ -943,6 +1366,15 @@
       "delkapitel_titel": "Rena ämnen och blandningar",
       "term": "koncentrerad lösning",
       "expertdefinition": "En lösning med hög halt av det lösta ämnet.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
+    },
+    {
+      "id": "kr2-b9",
+      "avsnitt": "25",
+      "avsnitt_titel": "Lösningar",
+      "delkapitel_titel": "Rena ämnen och blandningar",
+      "term": "lika löser lika",
+      "expertdefinition": "Regeln att polära ämnen och många salter löser sig i polära lösningsmedel, och opolära ämnen i opolära.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-2-losningar.json"
     },
     {
@@ -1195,6 +1627,15 @@
       "delkapitel_titel": "Separationsmetoder",
       "term": "flockning",
       "expertdefinition": "Ett reningssteg där man tillsätter ett flockningsmedel som får små partiklar att klumpa ihop sig till större flockar.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
+    },
+    {
+      "id": "ks4-b4",
+      "avsnitt": "30",
+      "avsnitt_titel": "Vattenverk och reningsverk",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "fällning",
+      "expertdefinition": "En metod där man tillsätter ett ämne som reagerar med något som är löst i vattnet, så att ett svårlösligt ämne bildas. Den enda separationsmetoden som bygger på en kemisk reaktion.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-4-vattenverk-reningsverk.json"
     },
     {

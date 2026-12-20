@@ -236,9 +236,8 @@ const AVSNITT_LIVETS = {
 // begreppsbank (kapitel/materia/data/), som Organisk kemi. Läs-sidorna finns redan (verktyg/bygg-bok.js); här finns bara det
 // som flipcards och banken behöver. Avsnitt N är text N; slug och titel är textens id och titel i delkapitel.js. Byggfilen
 // doc/leveranser/<delkapitel>/bygg/flipcards.md skrivs av verktyg/satt-ihop-flipcards.js ur flipcards-<delkapitel>-v1.md.
-// Banken: id-prefix per delkapitel och löpande avsnittsnummer 1–30 över kapitlet. uteslut: dubblettkontrollen 2026-12-20 mot
-// bankerna i Organisk kemi och Syror och baser (Hållbar utveckling har ingen bank), Joachims regel 2026-09-15: lägg inte in en
-// andra version. 185 kandidater, 49 träffar. Joachim avgör vilket kapitel som ska äga dem (ordern: Materia är den naturliga ägaren).
+// Banken: id-prefix per delkapitel och löpande avsnittsnummer 1–30 över kapitlet. Alla 185 grundläggande begrepp: dubbletter mot
+// andra kapitels banker är tillåtna (Joachim 2026-12-20, KEMI-TILLAGG §11), och inom Materia finns inga.
 const AVSNITT_M_MATERIA_ENERGI = { 1: { slug: 'materia-och-energi', titel: 'Materia och energi' }, 2: { slug: 'fysikalisk-eller-kemisk', titel: 'Fysikalisk eller kemisk' }, 3: { slug: 'reaktionsformler', titel: 'Reaktionsformler i ord' } };
 const AVSNITT_M_ATOMEN = { 1: { slug: 'atomens-byggstenar', titel: 'Atomens byggstenar' }, 2: { slug: 'elektronskal', titel: 'Elektronskal och valenselektroner' }, 3: { slug: 'isotoper', titel: 'Isotoper' }, 4: { slug: 'radioaktivitet', titel: 'Radioaktivitet och kol-14' } };
 const AVSNITT_M_GRUNDAMNEN_MOLEKYLER = { 1: { slug: 'grundamnen-och-foreningar', titel: 'Grundämnen och föreningar' }, 2: { slug: 'metaller', titel: 'Metaller och icke-metaller' }, 3: { slug: 'modeller-och-formler', titel: 'Modeller och formler' }, 4: { slug: 'balansering', titel: 'Balansering' } };
@@ -263,134 +262,61 @@ const DELKAPITEL = {
   // Organisk kemi: eget kapitel (kapitel/organisk-kemi/), byggfiler i undermappen bygg/; bank läggs till i order 3
   kolatomen: { titel: 'Kolatomen', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_KOLATOMEN,
     lasSida: 'kapitel/organisk-kemi/delkapitel/kolatomen/ (verktyg/bygg-bok.js)',
-    // egen begreppsbank per kapitel (kapitel/organisk-kemi/data/). uteslut: kapitelöverskridande dubbletter mot Syror och baser
-    // (repetition avsnitt 3) – Joachims regel 2026-09-15: lägg inte in en andra version, skriv inte om den befintliga
-    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 30 kandidater, sex träffar. Glukos ägs av Kolatomen, som inför begreppet (utesluts i Livets molekyler).
-    bank: { idPrefix: '', avsnittOffset: 0, uteslut: {
-      'kovalent bindning': 'finns redan i Syror och baser, repetition avsnitt 3',
-      'dubbelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)',
-      'trippelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)',
-      'summaformel': 'finns redan i Syror och baser, repetition avsnitt 3',
-      'strukturformel': 'finns redan i Syror och baser, repetition avsnitt 3 (Joachim 2026-09-15)' } } },
+    // egen begreppsbank per kapitel (kapitel/organisk-kemi/data/). Dubbletter mot andra kapitels banker är tillåtna (Joachim
+    // 2026-12-20, KEMI-TILLAGG §11; ersätter regeln 2026-09-15). uteslut gäller bara dubbletter inom kapitlet.
+    // Glukos ägs av Kolatomen, som inför begreppet (utesluts i Livets molekyler).
+    bank: { idPrefix: '', avsnittOffset: 0 } },
   kolvaten: { titel: 'Kolväten', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_KOLVATEN,
     lasSida: 'kapitel/organisk-kemi/delkapitel/kolvaten/ (verktyg/bygg-bok.js)',
-    // kapitlets bank delas med Kolatomen: id-prefix v (kv1-b1 …) och avsnitt 4–7 så att id/avsnitt är unika. uteslut: dubblett mot
-    // Syror och baser (Joachims regel 2026-09-15: lägg inte in en andra version). Kontroll 2026-09-16: 38 kandidater mot 26 + 167 – en träff.
-    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 20 kandidater, en träff.
-    bank: { idPrefix: 'v', avsnittOffset: 3, uteslut: {
-      'enkelbindning': 'finns redan i Syror och baser, repetition avsnitt 3 (arbetsorder 6 Kolväten, 2026-09-16)' } } },
+    // kapitlets bank delas med Kolatomen: id-prefix v (kv1-b1 …) och avsnitt 4–7 så att id/avsnitt är unika.
+    bank: { idPrefix: 'v', avsnittOffset: 3 } },
   'fossila-branslen': { titel: 'Fossila bränslen', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_FOSSILA,
     lasSida: 'kapitel/organisk-kemi/delkapitel/fossila-branslen/ (verktyg/bygg-bok.js)',
-    // kapitlets bank delas med Kolatomen och Kolväten: id-prefix f, avsnitt 8–12. Dubblettkontroll 2026-09-16 (arbetsorder flipcards
-    // delkapitel 3): 46 kandidater mot 63 + 167 – sju träffar, uteslutna enligt Joachims regel (lägg inte in en andra version)
-    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 30 kandidater, tre träffar (naturgas, biogas, växthusgas och etanol har inget kort här, enligt leveransen).
-    bank: { idPrefix: 'f', avsnittOffset: 7, uteslut: {
-      'katalysator': 'finns redan i Syror och baser, försurning avsnitt 3',
-      'svaveldioxid': 'finns redan i Syror och baser, försurning avsnitt 1',
-      'kväveoxider': 'finns redan i Syror och baser, försurning avsnitt 1' } } },
+    // kapitlets bank delas med Kolatomen och Kolväten: id-prefix f, avsnitt 8–12.
+    bank: { idPrefix: 'f', avsnittOffset: 7 } },
   alkoholer: { titel: 'Alkoholer', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_ALKOHOLER,
     lasSida: 'kapitel/organisk-kemi/delkapitel/alkoholer/ (verktyg/bygg-bok.js)',
-    // kapitlets bank delas med de övriga delkapitlen: id-prefix a, avsnitt 13–15. Dubblettkontroll 2026-09-18 (Öva-ordern):
-    // 28 kandidater mot 125 + 167 – två träffar: myrsyra (utesluten) och glycerol, som Alkoholer äger (Joachim 2026-09-18:
-    // definitionen ska komma från det delkapitel som förklarar ämnet) – utesluts i Organiska syror och estrar i stället
-    // Dubblettkontroll 2026-12-19 (flipcards v2, Joachims regel 2026-09-15: lägg inte in en andra version): 19 kandidater, tre träffar. Glycerol ägs fortfarande av Alkoholer.
-    bank: { idPrefix: 'a', avsnittOffset: 12, uteslut: {
-      'lika löser lika': 'finns redan i Syror och baser, repetition avsnitt 5',
-      'myrsyra': 'finns redan i Syror och baser, syror avsnitt 5',
-      'ättiksyra': 'finns redan i Syror och baser, syror avsnitt 5' } } },
+    // kapitlets bank delas med de övriga delkapitlen: id-prefix a, avsnitt 13–15. Glycerol ägs av Alkoholer (Joachim 2026-09-18:
+    // definitionen ska komma från det delkapitel som förklarar ämnet) och utesluts i Organiska syror och estrar.
+    bank: { idPrefix: 'a', avsnittOffset: 12 } },
   'syror-och-estrar': { titel: 'Organiska syror och estrar', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_SYROR_ESTRAR,
-    // kapitlets bank delas med de fyra tidigare delkapitlen: id-prefix e, avsnitt 16–18. uteslut fylls av dubblettkontrollen
-    // (arbetsorder 2026-09-18 §4: alla 28 kandidater mot kapitelbanken och Syror och basers 167).
-    // Dubblettkontroll 2026-09-18: 28 kandidater mot 102 + 167 – fem träffar, alla i Syror och baser
+    // kapitlets bank delas med de fyra tidigare delkapitlen: id-prefix e, avsnitt 16–18. uteslut: dubbletter inom kapitlet
+    // (dubblettkontroll 2026-12-20, KEMI-TILLAGG §11). Katalysator, myrsyra och ättiksyra ägs av delkapitlen före, där de
+    // uteslöts mot Syror och baser fram till 2026-12-20 och nu kommer tillbaka.
     bank: { idPrefix: 'e', avsnittOffset: 15, uteslut: {
-      'svag syra': 'finns redan i Syror och baser, syror avsnitt 3',
-      'myrsyra': 'finns redan i Syror och baser, syror avsnitt 5',
-      'ättiksyra': 'finns redan i Syror och baser, syror avsnitt 5',
-      'citronsyra': 'finns redan i Syror och baser, syror avsnitt 5',
-      'katalysator': 'finns redan i Syror och baser, försurning avsnitt 3',
+      'katalysator': 'finns redan i Fossila bränslen avsnitt 4 (kapitlets bank)',
+      'myrsyra': 'finns redan i Alkoholer avsnitt 2 (kapitlets bank)',
+      'ättiksyra': 'finns redan i Alkoholer avsnitt 2 (kapitlets bank)',
       'glycerol': 'ägs av Alkoholer avsnitt 3 (kapitlets bank), som inför begreppet (Joachim 2026-09-18)' } } },
   'livets-molekyler': { titel: 'Livets molekyler', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_LIVETS,
-    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 19–22. uteslut fylls av dubblettkontrollen
-    // (arbetsorder 2026-09-19 §5: alla 37 kandidater mot kapitelbanken och Syror och basers 167).
-    // Dubblettkontroll 2026-09-19: 37 kandidater mot 151 + 167 – fem träffar
+    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 19–22. uteslut: dubbletter inom kapitlet
+    // (KEMI-TILLAGG §11).
     bank: { idPrefix: 'l', avsnittOffset: 18, uteslut: {
       'glukos': 'finns redan i Kolatomen avsnitt 3 (kapitlets bank, flipcards v2 2026-12-19)',
-      'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)',
-      'ammoniak': 'finns redan i Syror och baser, baser avsnitt 1',
-      'jon': 'finns redan i Syror och baser, repetition avsnitt 1',
-      'grundämne': 'finns redan i Syror och baser, repetition avsnitt 1' } } },
+      'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)' } } },
   'materia-energi': { titel: 'Materia, energi och förändring', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_MATERIA_ENERGI,
     lasSida: 'kapitel/materia/delkapitel/materia-energi-forandring/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: '', avsnittOffset: 0, uteslut: {
-      'kemisk energi': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
-      'fotosyntes': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
-      'cellandning': 'finns redan i Organisk kemi, Kolatomen, avsnittet Fotosyntes och cellandning',
-      'atomslag': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner' } } },
+    bank: { idPrefix: '', avsnittOffset: 0 } },
   'atomen': { titel: 'Atomen', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_ATOMEN,
     lasSida: 'kapitel/materia/delkapitel/atomen/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 't', avsnittOffset: 3, uteslut: {
-      'atomkärna': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'proton': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'neutron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'elektron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'repellera': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'attrahera': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'atomnummer': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'valenselektron': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'valensskal': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet' } } },
+    bank: { idPrefix: 't', avsnittOffset: 3 } },
   'grundamnen-molekyler': { titel: 'Grundämnen, molekyler och kemiska föreningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_GRUNDAMNEN_MOLEKYLER,
     lasSida: 'kapitel/materia/delkapitel/grundamnen-molekyler/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'g', avsnittOffset: 7, uteslut: {
-      'molekyl': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'grundämne': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'kemisk förening': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'metall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'icke-metall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'halvmetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'grafit': 'finns redan i Organisk kemi, Kolatomen, avsnittet Kolets former',
-      'kemisk bindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'kalottmodell': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'summaformel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'strukturformel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar' } } },
+    bank: { idPrefix: 'g', avsnittOffset: 7 } },
   'periodiska-systemet': { titel: 'Periodiska systemet', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_PERIODISKA_SYSTEMET,
     lasSida: 'kapitel/materia/delkapitel/periodiska-systemet/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'p', avsnittOffset: 11, uteslut: {
-      'period': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'grupp': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'alkalimetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'alkalisk jordartsmetall': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'halogen': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'ädelgas': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Det periodiska systemet',
-      'ädelgasstruktur': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'reaktiv': 'finns redan i Organisk kemi, Kolväten, avsnittet Isomerer och omättade kolväten',
-      'salt': 'finns redan i Syror och baser, Neutralisation, avsnittet Vad neutralisation är' } } },
+    bank: { idPrefix: 'p', avsnittOffset: 11 } },
   'joner-och-bindningar': { titel: 'Joner och kemiska bindningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_JONER_OCH_BINDNINGAR,
     lasSida: 'kapitel/materia/delkapitel/joner-och-bindningar/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'j', avsnittOffset: 15, uteslut: {
-      'jon': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'sammansatt jon': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Atomer, molekyler och joner',
-      'kloridjon': 'finns redan i Syror och baser, Syror, avsnittet Vad är en syra?',
-      'jonbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'kovalent bindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'elektronpar': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'dubbelbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar',
-      'metallbindning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Kemiska bindningar' } } },
+    bank: { idPrefix: 'j', avsnittOffset: 15 } },
   'amnens-egenskaper': { titel: 'Ämnens egenskaper', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_AMNENS_EGENSKAPER,
     lasSida: 'kapitel/materia/delkapitel/amnens-egenskaper/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'e', avsnittOffset: 19, uteslut: {
-      'densitet': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Vattnets egenskaper' } } },
+    bank: { idPrefix: 'e', avsnittOffset: 19 } },
   'rena-amnen-och-blandningar': { titel: 'Rena ämnen och blandningar', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_RENA_AMNEN_OCH_BLANDNINGAR,
     lasSida: 'kapitel/materia/delkapitel/rena-amnen-och-blandningar/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'r', avsnittOffset: 23, uteslut: {
-      'lösning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
-      'lösningsmedel': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
-      'löst ämne': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
-      'löslighet': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
-      'mättad lösning': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar',
-      'lika löser lika': 'finns redan i Syror och baser, Bakgrund och repetition, avsnittet Lösningar' } } },
+    bank: { idPrefix: 'r', avsnittOffset: 23 } },
   'separationsmetoder': { titel: 'Separationsmetoder', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_SEPARATIONSMETODER,
     lasSida: 'kapitel/materia/delkapitel/separationsmetoder/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 's', avsnittOffset: 26, uteslut: {
-      'fällning': 'finns redan i Syror och baser, Salter, avsnittet Salter i vatten' } } }
+    bank: { idPrefix: 's', avsnittOffset: 26 } }
 };
 module.exports = { DELKAPITEL };

@@ -3,7 +3,7 @@
   "kapitel_titel": "Organisk kemi",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 25 + Kolväten 19 + Fossila bränslen 27 + Alkoholer 16 + Organiska syror och estrar 22 + Livets molekyler 32 = 141.",
+  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 30 + Kolväten 20 + Fossila bränslen 30 + Alkoholer 19 + Organiska syror och estrar 24 + Livets molekyler 35 = 158.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -34,6 +34,51 @@
       "delkapitel_titel": "Kolatomen",
       "term": "oorganiska kolföreningar",
       "expertdefinition": "Några enkla kolföreningar som av tradition räknas till den oorganiska kemin: koldioxid, kolmonoxid, kolsyra och karbonater, till exempel kalksten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b4",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "kovalent bindning",
+      "expertdefinition": "En bindning där två atomer delar på ett elektronpar. Kallas också elektronparbindning. Kolatomen bildar fyra sådana bindningar.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b5",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "dubbelbindning",
+      "expertdefinition": "En bindning där två atomer delar på två elektronpar. Den räknas som två av kolatomens fyra bindningar och ritas med två streck.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b6",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "trippelbindning",
+      "expertdefinition": "En bindning där två atomer delar på tre elektronpar. Den räknas som tre av kolatomens fyra bindningar och ritas med tre streck.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b7",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "summaformel",
+      "expertdefinition": "En formel som visar vilka atomslag som ingår och hur många atomer av varje slag. Kallas också molekylformel.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
+    },
+    {
+      "id": "k1-b8",
+      "avsnitt": "1",
+      "avsnitt_titel": "Kolföreningar",
+      "delkapitel_titel": "Kolatomen",
+      "term": "strukturformel",
+      "expertdefinition": "En formel som visar alla atomer och alla bindningar. Bindningarna ritas som streck.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolforeningar.json"
     },
     {
@@ -250,6 +295,15 @@
       "delkapitel_titel": "Kolväten",
       "term": "alkan",
       "expertdefinition": "Ett kolväte där alla bindningar mellan kolatomerna är enkelbindningar. Namnen slutar på -an: metan, etan, propan, butan.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-och-alkaner.json"
+    },
+    {
+      "id": "kv1-b3",
+      "avsnitt": "4",
+      "avsnitt_titel": "Kolväten och alkaner",
+      "delkapitel_titel": "Kolväten",
+      "term": "enkelbindning",
+      "expertdefinition": "En bindning där två atomer delar på ett elektronpar. Den ritas med ett streck.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolvaten-och-alkaner.json"
     },
     {
@@ -559,12 +613,39 @@
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
+      "id": "kf4-b5",
+      "avsnitt": "11",
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "katalysator",
+      "expertdefinition": "Ett ämne som får en reaktion att gå snabbare, och vid lägre temperatur, utan att självt förbrukas. Bilens katalysator renar avgaserna.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
+    },
+    {
       "id": "kf4-b6",
       "avsnitt": "11",
       "avsnitt_titel": "Förbränningen",
       "delkapitel_titel": "Fossila bränslen",
       "term": "växthuseffekten",
       "expertdefinition": "Växthusgaserna i atmosfären håller kvar värme som jorden strålar ut. Utan dem skulle jorden vara omkring −18 °C i stället för 15 °C.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
+    },
+    {
+      "id": "kf4-b7",
+      "avsnitt": "11",
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "kväveoxider",
+      "expertdefinition": "Gaser som bildas när luftens kväve reagerar med syre vid höga temperaturer, till exempel i en motor.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
+    },
+    {
+      "id": "kf4-b8",
+      "avsnitt": "11",
+      "avsnitt_titel": "Förbränningen",
+      "delkapitel_titel": "Fossila bränslen",
+      "term": "svaveldioxid",
+      "expertdefinition": "En gas som bildas när svavel i bränslet brinner. Den bidrar till surt regn.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-forbranningen.json"
     },
     {
@@ -703,12 +784,39 @@
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
     },
     {
+      "id": "ka1-b7",
+      "avsnitt": "13",
+      "avsnitt_titel": "Alkoholer har en hydroxylgrupp",
+      "delkapitel_titel": "Alkoholer",
+      "term": "lika löser lika",
+      "expertdefinition": "Regeln att polära ämnen löser sig i polära lösningsmedel och opolära i opolära. Alkoholer med kort kolvätedel blandar sig därför med vatten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-alkoholer-har-en-hydroxylgrupp.json"
+    },
+    {
       "id": "ka2-b1",
       "avsnitt": "14",
       "avsnitt_titel": "Metanol och etanol",
       "delkapitel_titel": "Alkoholer",
       "term": "träsprit",
       "expertdefinition": "Ett äldre namn på metanol. Förr framställdes metanol genom torrdestillation av trä.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
+    },
+    {
+      "id": "ka2-b2",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metanol och etanol",
+      "delkapitel_titel": "Alkoholer",
+      "term": "myrsyra",
+      "expertdefinition": "Det ämne som kroppen gör av metanol i levern. Det är myrsyran som gör metanol giftig.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
+    },
+    {
+      "id": "ka2-b3",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metanol och etanol",
+      "delkapitel_titel": "Alkoholer",
+      "term": "ättiksyra",
+      "expertdefinition": "Det ämne som levern bryter ner etanol till.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-metanol-och-etanol.json"
     },
     {
@@ -865,6 +973,15 @@
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
     },
     {
+      "id": "ke1-b9",
+      "avsnitt": "16",
+      "avsnitt_titel": "Karboxylgruppen",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "svag syra",
+      "expertdefinition": "En syra där bara en del av molekylerna avger sin vätejon i vatten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-karboxylgruppen.json"
+    },
+    {
       "id": "ke2-b3",
       "avsnitt": "17",
       "avsnitt_titel": "Organiska syror omkring oss",
@@ -907,6 +1024,15 @@
       "delkapitel_titel": "Organiska syror och estrar",
       "term": "fettsyra",
       "expertdefinition": "En organisk syra med lång kolkedja. Byggsten i fett.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
+    },
+    {
+      "id": "ke2-b8",
+      "avsnitt": "17",
+      "avsnitt_titel": "Organiska syror omkring oss",
+      "delkapitel_titel": "Organiska syror och estrar",
+      "term": "citronsyra",
+      "expertdefinition": "Organisk syra som finns i citrusfrukter och som har en roll i cellernas energiomsättning.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-organiska-syror-omkring-oss.json"
     },
     {
@@ -1225,6 +1351,15 @@
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
     },
     {
+      "id": "kl4-b2",
+      "avsnitt": "22",
+      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "ammoniak",
+      "expertdefinition": "NH₃. Giftig kväveförening som bildas när aminosyror bryts ner och som levern omvandlar till urea.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+    },
+    {
       "id": "kl4-b3",
       "avsnitt": "22",
       "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
@@ -1276,6 +1411,24 @@
       "delkapitel_titel": "Livets molekyler",
       "term": "järn",
       "expertdefinition": "Mineralämne som bland annat sitter i hemoglobin och binder syret i blodet.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+    },
+    {
+      "id": "kl4-b9",
+      "avsnitt": "22",
+      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "jon",
+      "expertdefinition": "Atom eller atomgrupp med elektrisk laddning. Mineralämnen transporteras ofta som joner.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+    },
+    {
+      "id": "kl4-b10",
+      "avsnitt": "22",
+      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "grundämne",
+      "expertdefinition": "Ämne som består av en enda sorts atomer och som inte kan brytas ner kemiskt till något enklare.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
     }
   ]

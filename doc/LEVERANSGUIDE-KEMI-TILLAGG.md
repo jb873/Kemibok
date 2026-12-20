@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-19 (v1.6)
+**Senast uppdaterad:** 2026-12-20 (v1.7)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -321,6 +321,19 @@ Joachim 2026-12-19, efter att datorn låst sig två gånger med fullt minne. Gä
 
 ---
 
+## 11 — Begreppsbanken: centrala begrepp repeteras mellan kapitlen
+
+Joachim 2026-12-20. Ersätter för kemin regeln från 2026-09-15 (”lägg inte in en andra version”).
+
+- **Mellan kapitel är dubbletter tillåtna.** Varje kapitels begreppsbank innehåller alla grundläggande begrepp som har
+  kort i kapitlets delkapitel, också när samma begrepp finns i ett annat kapitels bank. Centrala begrepp ska repeteras.
+- **Inom ett kapitel finns varje begrepp en gång.** Har två delkapitel kort för samma begrepp, går begreppet till banken
+  från det delkapitel som äger det. Det andra delkapitlet utesluter det (`bank.uteslut` i `verktyg/bygg-avsnitt-konfig.js`).
+- **Dubblettkontrollen** före varje ny bank gäller därför bara det egna kapitlet.
+- Syror och basers bank ändras inte nu. Den följer regeln när kapitlet förs över till bokformatet.
+
+---
+
 ## Öppna punkter — Code inventerar och rapporterar
 
 Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
@@ -340,6 +353,8 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 
 ## Revisionshistorik
 
+- **v1.7 (2026-12-20):** §11 tillagt – dubbletter mellan kapitlens begreppsbanker är tillåtna, inom ett kapitel finns
+  varje begrepp en gång (Joachim 2026-12-20). Ersätter regeln från 2026-09-15 för kemin.
 - **v1.6 (2026-12-19):** §10 tillagt – kontrollera att minst 4 GB minne är ledigt före varje grind och
   skärmbildskörning, en körning i taget, stäng alla webbläsare efteråt, inga köskript (Joachim 2026-12-19).
 - **v1.5 (2026-12-19):** §2 flipcards är bara begreppskort (grundläggande och fördjupning); modellkort och
