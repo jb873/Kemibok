@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-20 (v1.8)
+**Senast uppdaterad:** 2026-12-20 (v1.9)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -308,19 +308,22 @@ Fysikbokens grind, och tecknet är en kemiregel. Se också `KOMPONENTER-INNEHALL
 
 ## 10 — Grindar och skärmbilder: kontrollera ledigt minne först
 
-Joachim 2026-12-19, efter att datorn låst sig två gånger med fullt minne. Gäller Code i alla kemiordrar.
+Joachim 2026-12-19, efter att datorn låst sig två gånger med fullt minne. Gränserna ändrade 2026-12-20, eftersom
+datorn inte får mer än cirka 3,2 GB ledigt ens med allt stängt. Gäller Code i alla kemiordrar.
 
-- **Före varje grind och varje skärmbildskörning:** kontrollera att minst 4 GB minne är ledigt. Är det mindre:
-  starta inte, utan säg till Joachim, som stänger fönster.
-- **En körning i taget.** Kör en grind i taget och ingen skärmbildskörning samtidigt. Starta inte heller när en
-  annan sessions grind körs.
+- **Före varje grind och varje skärmbildskörning:** kontrollera att minst 2,5 GB minne är ledigt. Är det mindre:
+  starta inte, utan säg till Joachim.
+- **En webbläsare i taget, en sida i taget.** Körningen öppnar bara en webbläsare och bara en sida åt gången, och
+  stänger webbläsaren efteråt. Kör en grind i taget och ingen skärmbildskörning samtidigt.
+- **Ingen annan session samtidigt.** Starta inte när en annan session kör en grind eller en webbläsare.
+- **Under körningen:** sjunker ledigt minne under 1,5 GB, avbryt körningen och rapportera till Joachim.
 - **Efteråt:** stäng alla webbläsare som körningen startade (headless Chrome och Chromium) och kontrollera att inga
   finns kvar. Stäng bara det du själv har startat.
 - **Inga köskript.** Grinden körs direkt när laddaren sitter i och minnet räcker, inte via skript som väntar i
   bakgrunden.
 - **Underagenter:** varje uppdrag till en underagent som kan starta en webbläsare (rendering, skärmbilder, grind)
-  ska innehålla minnesregeln uttryckligen: kontrollera ledigt minne först och avstå under 4 GB ledigt, och stäng
-  webbläsaren efteråt (Joachim 2026-12-20).
+  ska innehålla minnesregeln uttryckligen: kontrollera ledigt minne först och avstå under 2,5 GB ledigt, en
+  webbläsare och en sida i taget, avbryt under 1,5 GB, och stäng webbläsaren efteråt (Joachim 2026-12-20).
 
 ---
 
@@ -356,6 +359,8 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 
 ## Revisionshistorik
 
+- **v1.9 (2026-12-20):** §10 – nya gränser: starta vid minst 2,5 GB ledigt, avbryt och rapportera under 1,5 GB.
+  En webbläsare och en sida i taget, ingen annan sessions grind eller webbläsare samtidigt (Joachim 2026-12-20).
 - **v1.8 (2026-12-20):** §10 – varje uppdrag till en underagent ska innehålla minnesregeln uttryckligen (avstå
   under 4 GB ledigt, stäng webbläsaren efteråt), efter att en underagent renderade figurer med 3,77 GB ledigt.
 - **v1.7 (2026-12-20):** §11 tillagt – dubbletter mellan kapitlens begreppsbanker är tillåtna, inom ett kapitel finns
