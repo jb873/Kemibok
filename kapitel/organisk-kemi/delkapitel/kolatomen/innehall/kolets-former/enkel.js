@@ -90,7 +90,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ämnen som passerar förbi fastnar på den ytan. Det gör aktivt kol användbart. Det sitter i filter i gasmasker, och används inom sjukvården vid vissa förgiftningar, där det binder giftet i magen innan kroppen hinner ta upp det.' },
         { typ: 'rubrik', text: 'Fullerener är burar av kolatomer' },
         { typ: 'text', text: 'I en *fulleren* sitter kolatomerna ihop i en sluten form, som ett skal utan innehåll.' },
-        { typ: 'text', text: 'Den mest kända fullerenen består av 60 kolatomer och skrivs \\(\\ce{C60}\\). Den är byggd av femkantiga och sexkantiga ringar och ser nästan ut som en liten fotboll. Små mängder fullerener bildas när ved brinner.' },
+        { typ: 'text', text: 'Den mest kända fullerenen består av 60 kolatomer och skrivs \\(\\ce{C60}\\)⁠. Den är byggd av femkantiga och sexkantiga ringar och ser nästan ut som en liten fotboll. Små mängder fullerener bildas när ved brinner.' },
         { typ: 'text', text: 'Kolatomer kan också bilda långa rör, *nanorör*. De är mycket starka för sin storlek, och många av dem leder elektrisk ström. De används bland annat i batterier.' },
         { typ: 'rubrik', text: 'Grafen är ett enda skikt grafit' },
         { typ: 'text', text: 'Grafit består av skikt som ligger på varandra. Om man tar loss ett enda av de skikten får man *grafen*.' },

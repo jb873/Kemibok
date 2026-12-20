@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -32,13 +32,13 @@ Bok.niva('enkel', {
         { typ: 'numrerad', punkter: [
           'Syran lämnar ifrån sig OH från karboxylgruppen.',
           'Alkoholen lämnar ifrån sig väteatomen från OH-gruppen.',
-          'OH och H blir tillsammans en vattenmolekyl, \\(\\ce{H2O}\\).'
+          'OH och H blir tillsammans en vattenmolekyl, \\(\\ce{H2O}\\)⁠.'
         ] },
-        { typ: 'text', text: 'Sedan sätts resten av syran och resten av alkoholen ihop. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs \\(\\ce{CH3COOCH2CH3}\\).' },
-        // [BILD K1: befintlig k5-l9, Esterbildningen. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 960, hojd: 720, beskrivning: 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning.', bildtext: 'Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.' },
+        { typ: 'text', text: 'Sedan sätts resten av syran och resten av alkoholen ihop. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs \\(\\ce{CH3COOCH2CH3}\\)⁠.' },
         { typ: 'rubrik', text: 'Svavelsyra hjälper till' },
-        { typ: 'text', text: 'Förestringen går långsamt. Därför tillsätter man lite svavelsyra. Svavelsyran är en *katalysator*. Den gör att reaktionen går snabbare, men den förbrukas inte.' }
+        { typ: 'text', text: 'Förestringen går långsamt. Därför tillsätter man lite svavelsyra. Svavelsyran är en *katalysator*. Den gör att reaktionen går snabbare, men den förbrukas inte.' },
+        // [BILD K1: befintlig k5-l9, Esterbildningen. Ändras som i Standard. Bildtext Enkel oförändrad]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 730, hojd: 625, beskrivning: 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning.', bildtext: 'Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.' }
       ]
     },
     {
@@ -65,9 +65,9 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Glycerol har tre OH-grupper. Varje OH-grupp kan binda en fettsyra. När glycerol reagerar med tre fettsyror bildas en fettmolekyl:' },
         { typ: 'text', text: '\\[\\text{glycerol} + \\text{tre fettsyror} \\rightarrow \\text{fett} + \\text{tre vattenmolekyler}\\]' },
         { typ: 'text', text: 'En vattenmolekyl lämnar för varje fettsyra som binds. Fett är alltså en ester.' },
-        // [BILD K4: befintlig k5-l10, Fettmolekylen. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 960, hojd: 432, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Ett fett är glycerol med tre fettsyror. Tre OH-grupper gav tre platser.' },
         { typ: 'text', text: 'Esterbindningen kan också brytas igen. Då delas estern i en alkohol och en syra. Det behövs när man gör tvål av fett, i text D.' },
+        // [BILD K4: befintlig k5-l10, Fettmolekylen. Ändras som i Standard. Bildtext Enkel oförändrad]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 960, hojd: 444, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Ett fett är glycerol med tre fettsyror. Tre OH-grupper gav tre platser.' },
         { typ: 'rubrik', text: 'Biodiesel' },
         { typ: 'text', text: 'Biodiesel kan göras av rapsolja. Den heter RME. Rapsoljan får reagera med metanol, och då bildas nya estrar. RME betyder rapsmetylester.' },
         { typ: 'rubrik', text: 'Nitroglycerin' },

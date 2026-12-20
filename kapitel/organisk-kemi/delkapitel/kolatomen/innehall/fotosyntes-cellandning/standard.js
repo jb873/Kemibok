@@ -25,7 +25,7 @@ Bok.niva('standard', {
       id: 'fotosyntes', titel: 'Fotosyntesen bygger socker av koldioxid och vatten',
       block: [
         { typ: 'rubrik', text: 'Växten hämtar koldioxid ur luften och vatten ur marken' },
-        { typ: 'text', text: 'Luften omkring oss innehåller koldioxid, \\(\\ce{CO2}\\). Varje koldioxidmolekyl innehåller en kolatom. Växter tar upp koldioxid genom små öppningar i bladen, som kallas klyvöppningar. Samtidigt tar växtens rötter upp vatten ur marken. Koldioxiden och vattnet är växtens råvaror. Det betyder att kolet i en växt kommer från luften, inte från jorden.' },
+        { typ: 'text', text: 'Luften omkring oss innehåller koldioxid, \\(\\ce{CO2}\\)⁠. Varje koldioxidmolekyl innehåller en kolatom. Växter tar upp koldioxid genom små öppningar i bladen, som kallas klyvöppningar. Samtidigt tar växtens rötter upp vatten ur marken. Koldioxiden och vattnet är växtens råvaror. Det betyder att kolet i en växt kommer från luften, inte från jorden.' },
         { typ: 'rubrik', text: 'Solljusets energi gör att druvsocker kan bildas' },
         { typ: 'text', text: 'Med hjälp av energi från solljuset kan växten använda koldioxid och vatten för att bygga druvsocker, glukos. Vid reaktionen bildas också syrgas.' },
         { typ: 'text', text: 'Fotosyntesen kan sammanfattas:' },

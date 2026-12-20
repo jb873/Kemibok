@@ -32,9 +32,9 @@ Bok.niva('fordjupning', {
       id: 'sammansatta', titel: 'Salter kan innehålla sammansatta joner',
       block: [
         { typ: 'rubrik', text: 'Den sammansatta jonen hålls ihop som en enhet' },
-        { typ: 'text', text: 'En sammansatt jon fungerar i ett salt som en enda jon. Kalciumkarbonat består av kalciumjoner \\(\\ce{Ca^2+}\\) och karbonatjoner \\(\\ce{CO3^2-}\\). Laddningarna tar ut varandra en mot en, och formeln blir \\(\\ce{CaCO3}\\).' },
+        { typ: 'text', text: 'En sammansatt jon fungerar i ett salt som en enda jon. Kalciumkarbonat består av kalciumjoner \\(\\ce{Ca^2+}\\) och karbonatjoner \\(\\ce{CO3^2-}\\)⁠. Laddningarna tar ut varandra en mot en, och formeln blir \\(\\ce{CaCO3}\\)⁠.' },
         { typ: 'rubrik', text: 'Parentesen visar att jonen finns flera gånger' },
-        { typ: 'text', text: 'Behövs fler än en sammansatt jon skrivs den inom parentes, med siffran efter. I kalciumnitrat behövs två nitratjoner \\(\\ce{NO3-}\\) för varje kalciumjon \\(\\ce{Ca^2+}\\). Formeln blir \\(\\ce{Ca(NO3)2}\\). I ammoniumsulfat behövs två ammoniumjoner \\(\\ce{NH4+}\\) för varje sulfatjon \\(\\ce{SO4^2-}\\). Formeln blir \\(\\ce{(NH4)2SO4}\\).' },
+        { typ: 'text', text: 'Behövs fler än en sammansatt jon skrivs den inom parentes, med siffran efter. I kalciumnitrat behövs två nitratjoner \\(\\ce{NO3-}\\) för varje kalciumjon \\(\\ce{Ca^2+}\\)⁠. Formeln blir \\(\\ce{Ca(NO3)2}\\)⁠. I ammoniumsulfat behövs två ammoniumjoner \\(\\ce{NH4+}\\) för varje sulfatjon \\(\\ce{SO4^2-}\\)⁠. Formeln blir \\(\\ce{(NH4)2SO4}\\)⁠.' },
         { typ: 'text', text: 'Kalciumnitrat och ammoniumsulfat används i konstgödsel, eftersom växterna tar upp kväve i form av nitratjoner och ammoniumjoner. Det kommer du att möta igen i kapitlet om kretslopp och övergödning.' }
       ]
     },
@@ -56,7 +56,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Jonbindningen blir starkare med större laddningar och mindre joner. Natriumklorid smälter vid 801 °C och magnesiumoxid vid 2 852 °C.',
-          'En sammansatt jon fungerar som en enda jon i saltet. Behövs flera skrivs den inom parentes, som i \\(\\ce{Ca(NO3)2}\\) och \\(\\ce{(NH4)2SO4}\\).',
+          'En sammansatt jon fungerar som en enda jon i saltet. Behövs flera skrivs den inom parentes, som i \\(\\ce{Ca(NO3)2}\\) och \\(\\ce{(NH4)2SO4}\\)⁠.',
           'Jonerna i olika salter kan sitta i olika mönster. I natriumklorid har varje jon sex grannar och i cesiumklorid åtta.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

@@ -43,7 +43,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Propantriol kallas glycerol' },
         { typ: 'text', text: 'En alkohol med tre hydroxylgrupper är *glycerol*, som också kallas glycerin. Det systematiska namnet är *propantriol*, och namnet visar uppbyggnaden. Propan- betyder tre kolatomer, och ändelsen -⁠triol betyder tre hydroxylgrupper. Glycerol har en hydroxylgrupp på var och en av sina tre kolatomer och kallas därför *trevärd alkohol|trevärd*.' },
         { typ: 'rubrik', text: 'Parentesen visar en grupp som sitter på sidan' },
-        { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\). Den formeln går att läsa rakt igenom, från ena änden till den andra. Glycerol går inte att skriva så, eftersom den mellersta kolatomen bär en OH-grupp som inte sitter i kedjan utan på sidan av den. Då används en parentes:' },
+        { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\)⁠. Den formeln går att läsa rakt igenom, från ena änden till den andra. Glycerol går inte att skriva så, eftersom den mellersta kolatomen bär en OH-grupp som inte sitter i kedjan utan på sidan av den. Då används en parentes:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH(OH)-CH2-OH}\\]' },
         { typ: 'text', text: 'Läs formeln långsamt. Först kommer en hydroxylgrupp. Sedan en kolatom med två väteatomer. Sedan mittenkolatomen, och parentesen (OH) betyder att en hydroxylgrupp sitter på just den. Sedan ytterligare en kolatom med två väteatomer, och sist en tredje hydroxylgrupp. Ett streck går vidare i kedjan. En parentes går ut åt sidan.' },
         { typ: 'rubrik', text: 'Glycerol binder vatten' },

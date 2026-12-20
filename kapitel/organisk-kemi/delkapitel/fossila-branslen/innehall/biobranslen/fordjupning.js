@@ -24,7 +24,7 @@ Bok.niva('fordjupning', {
       id: 'energi', titel: 'Etanol har redan börjat brinna',
       block: [
         { typ: 'rubrik', text: 'Syret finns redan i molekylen' },
-        { typ: 'text', text: 'Ett kilo bensin ger omkring 44 MJ energi när det brinner, ett kilo etanol bara omkring 27 MJ. Förklaringen syns i molekylerna. Bensinens kolväten består bara av kol och väte. Etanolmolekylen, \\(\\ce{C2H5OH}\\), har redan en syreatom. En del av molekylen har så att säga redan reagerat med syre, och den delen kan inte ge någon energi när bränslet brinner. Därför går det åt mer E85 än bensin för samma körsträcka.' },
+        { typ: 'text', text: 'Ett kilo bensin ger omkring 44 MJ energi när det brinner, ett kilo etanol bara omkring 27 MJ. Förklaringen syns i molekylerna. Bensinens kolväten består bara av kol och väte. Etanolmolekylen, \\(\\ce{C2H5OH}\\)⁠, har redan en syreatom. En del av molekylen har så att säga redan reagerat med syre, och den delen kan inte ge någon energi när bränslet brinner. Därför går det åt mer E85 än bensin för samma körsträcka.' },
         { typ: 'rubrik', text: 'Samma sak gäller trä' },
         { typ: 'text', text: 'Samma förklaring gäller andra biobränslen. Trä innehåller mycket syre, bundet i cellulosa och andra ämnen. Därför ger ett kilo torr ved ungefär hälften så mycket energi som ett kilo olja. Stenkol, där det mesta av syret har drivits ut under miljontals år, ger mer.' }
       ]

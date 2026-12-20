@@ -27,9 +27,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Vad är en molekyl?' },
         { typ: 'text', text: 'När två eller flera atomer sitter ihop kallas de en *molekyl*. Atomerna i en molekyl kan vara av samma sort, eller av olika sorter.' },
         { typ: 'rubrik', text: 'Tre molekyler du behöver känna till' },
-        { typ: 'text', text: 'En syremolekyl är två syreatomer som sitter ihop. Den skrivs \\(\\ce{O2}\\). En vattenmolekyl är två väteatomer och en syreatom. Den skrivs \\(\\ce{H2O}\\). En koldioxidmolekyl är en kolatom och två syreatomer. Den skrivs \\(\\ce{CO2}\\).' },
+        { typ: 'text', text: 'En syremolekyl är två syreatomer som sitter ihop. Den skrivs \\(\\ce{O2}\\)⁠. En vattenmolekyl är två väteatomer och en syreatom. Den skrivs \\(\\ce{H2O}\\)⁠. En koldioxidmolekyl är en kolatom och två syreatomer. Den skrivs \\(\\ce{CO2}\\)⁠.' },
         { typ: 'rubrik', text: 'Så läser du en formel' },
-        { typ: 'text', text: 'Bokstäverna i en formel visar vilka atomslag som finns. H är väte, O är syre och C är kol. De små siffrorna nere till höger visar hur många atomer det finns av varje sort. Titta på \\(\\ce{H2O}\\). Tvåan efter H betyder två väteatomer. Efter O står ingen siffra, och då betyder det en syreatom. Tvåan gäller alltså bara bokstaven precis framför den.' },
+        { typ: 'text', text: 'Bokstäverna i en formel visar vilka atomslag som finns. H är väte, O är syre och C är kol. De små siffrorna nere till höger visar hur många atomer det finns av varje sort. Titta på \\(\\ce{H2O}\\)⁠. Tvåan efter H betyder två väteatomer. Efter O står ingen siffra, och då betyder det en syreatom. Tvåan gäller alltså bara bokstaven precis framför den.' },
         // [BILD A1: vad siffrorna i H₂O och CO₂ betyder, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-a1.svg', bredd: 440, hojd: 214, beskrivning: 'Formlerna H₂O och CO₂ med molekylerna under. Linjer visar att H₂ är två väteatomer och O en syreatom i vatten, och att C är en kolatom och O₂ två syreatomer i koldioxid.', bildtext: 'Följ linjerna från formeln till atomerna. \\(\\ce{H2}\\) betyder två väteatomer, och O utan siffra betyder en syreatom.' }
       ]
@@ -42,7 +42,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Samma namn för ämnet och atomen' },
         { typ: 'text', text: 'Varje grundämne har sitt eget atomslag, och de har samma namn. Det kan vara lite förvirrande. När vi säger grundämnet syre menar vi ämnet, alltså syrgasen i luften. När vi säger atomslaget syre menar vi en sorts atom. Båda skrivs med bokstaven O.' },
         { typ: 'rubrik', text: 'Två atomer kan fortfarande vara ett grundämne' },
-        { typ: 'text', text: 'I luften sitter syreatomerna ihop två och två, som \\(\\ce{O2}\\). Det är två atomer, men båda är syre. Därför är syrgas ett grundämne. Samma sak gäller väte, \\(\\ce{H2}\\), och kväve, \\(\\ce{N2}\\). Det är alltså inte antalet atomer som räknas, utan hur många sorter.' },
+        { typ: 'text', text: 'I luften sitter syreatomerna ihop två och två, som \\(\\ce{O2}\\)⁠. Det är två atomer, men båda är syre. Därför är syrgas ett grundämne. Samma sak gäller väte, \\(\\ce{H2}\\)⁠, och kväve, \\(\\ce{N2}\\)⁠. Det är alltså inte antalet atomer som räknas, utan hur många sorter.' },
         { typ: 'rubrik', text: 'Metaller är också grundämnen' },
         { typ: 'text', text: 'Alla grundämnen består inte av molekyler. Järn och koppar är grundämnen, men deras atomer sitter ordnade på ett annat sätt, tätt packade bredvid varandra. Det får du läsa mer om senare.' },
         // [BILD A2: fyra grundämnen, struktur]
@@ -53,7 +53,7 @@ Bok.niva('enkel', {
       id: 'forening', titel: 'En kemisk förening består av minst två atomslag',
       block: [
         { typ: 'rubrik', text: 'Vad är en kemisk förening?' },
-        { typ: 'text', text: 'En *kemisk förening* är ett ämne som innehåller minst två olika sorters atomer. Vatten, \\(\\ce{H2O}\\), är en kemisk förening, eftersom det innehåller både väte och syre. Koldioxid, \\(\\ce{CO2}\\), är också en förening, eftersom den innehåller både kol och syre.' },
+        { typ: 'text', text: 'En *kemisk förening* är ett ämne som innehåller minst två olika sorters atomer. Vatten, \\(\\ce{H2O}\\)⁠, är en kemisk förening, eftersom det innehåller både väte och syre. Koldioxid, \\(\\ce{CO2}\\)⁠, är också en förening, eftersom den innehåller både kol och syre.' },
         { typ: 'rubrik', text: 'En förening blir något helt nytt' },
         { typ: 'text', text: 'När grundämnen bildar en förening blir det något helt nytt. Natrium är en mjuk metall som reagerar häftigt om den kommer i vatten. Klor är en giftig gas med gulgrön färg. När natrium och klor reagerar med varandra bildas natriumklorid. Det är vanligt koksalt, ett vitt pulver som du strör på maten och som inte alls är farligt. Föreningen har helt andra egenskaper än grundämnena den är byggd av.' },
         // [BILD A3: natrium, klor och koksalt, struktur]
@@ -66,7 +66,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det krävs en reaktion för att dela en förening' },
         { typ: 'text', text: 'Om du kokar vatten blir det vattenånga, men det är fortfarande vatten. Molekylerna är desamma. För att dela vatten i väte och syre krävs en kemisk reaktion, där atomerna sätts ihop på nya sätt.' },
         // [BILD A4: syremolekylen och vattenmolekylen, återanvänd grundamne-forening.webp]
-        { typ: 'figur', namn: 'bild', bild: 'img/m3-a4.svg', bredd: 440, hojd: 172, beskrivning: 'Till vänster en syremolekyl, två lika stora röda syreatomer sammanbundna. Till höger en vattenmolekyl, en röd syreatom med två mindre vita väteatomer i en vinkel.', bildtext: 'Till vänster \\(\\ce{O2}\\): två atomer, men bara en sort. Till höger \\(\\ce{H2O}\\): tre atomer och två olika sorter.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/m3-a4.svg', bredd: 440, hojd: 172, beskrivning: 'Till vänster en syremolekyl, två lika stora röda syreatomer sammanbundna. Till höger en vattenmolekyl, en röd syreatom med två mindre vita väteatomer i en vinkel.', bildtext: 'Till vänster \\(\\ce{O2}\\)⁠: två atomer, men bara en sort. Till höger \\(\\ce{H2O}\\)⁠: tre atomer och två olika sorter.' },
         { typ: 'text', text: 'Alla kemiska föreningar består inte av molekyler. En del ämnen är byggda av laddade partiklar som kallas joner. Dem får du läsa om senare.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
@@ -77,8 +77,8 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En molekyl är två eller flera atomer som sitter ihop. I \\(\\ce{H2O}\\) betyder tvåan två väteatomer, och utan siffra är det en syreatom.',
-          'Ett grundämne har bara en sorts atomer, till exempel syre, \\(\\ce{O2}\\). Det finns ungefär 90 i naturen.',
-          'En kemisk förening har minst två sorters atomer, till exempel vatten, \\(\\ce{H2O}\\). Den har helt nya egenskaper, som koksalt jämfört med natrium och klor.',
+          'Ett grundämne har bara en sorts atomer, till exempel syre, \\(\\ce{O2}\\)⁠. Det finns ungefär 90 i naturen.',
+          'En kemisk förening har minst två sorters atomer, till exempel vatten, \\(\\ce{H2O}\\)⁠. Den har helt nya egenskaper, som koksalt jämfört med natrium och klor.',
           'I en förening finns atomslagen alltid i samma proportioner.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'metan', titel: 'Metan är det enklaste kolvätet',
       block: [
         { typ: 'rubrik', text: 'En kolatom och fyra väteatomer' },
-        { typ: 'text', text: 'Metan är det enklaste kolväte som finns. Formeln är \\(\\ce{CH4}\\).' },
+        { typ: 'text', text: 'Metan är det enklaste kolväte som finns. Formeln är \\(\\ce{CH4}\\)⁠.' },
         { typ: 'text', text: 'En kolatom i mitten, fyra väteatomer runt om. Det går inte att göra ett kolväte med färre atomer än så. Därför står metan först i alkanserien.' },
         { typ: 'rubrik', text: 'Metan bildas där det inte finns syre' },
         { typ: 'text', text: 'När växter och djur dör bryts de ner. Oftast sker det med syre, och då bildas koldioxid.' },
@@ -49,10 +49,10 @@ Bok.niva('enkel', {
       id: 'gasol', titel: 'Etan, propan och butan används som bränslen',
       block: [
         { typ: 'rubrik', text: 'Etan blir plast, inte värme' },
-        { typ: 'text', text: 'Nästa kolväte efter metan är etan, \\(\\ce{C2H6}\\). Det finns ofta tillsammans med metan i naturgas.' },
+        { typ: 'text', text: 'Nästa kolväte efter metan är etan, \\(\\ce{C2H6}\\)⁠. Det finns ofta tillsammans med metan i naturgas.' },
         { typ: 'text', text: 'Men etan används sällan som bränsle. I stället är det en råvara. I industrin byggs etan om till andra ämnen, framför allt till eten, som i sin tur blir plast.' },
         { typ: 'rubrik', text: 'Propan och butan går att pressa till vätska' },
-        { typ: 'text', text: 'Sedan kommer propan, \\(\\ce{C3H8}\\), och butan, \\(\\ce{C4H10}\\).' },
+        { typ: 'text', text: 'Sedan kommer propan, \\(\\ce{C3H8}\\)⁠, och butan, \\(\\ce{C4H10}\\)⁠.' },
         { typ: 'text', text: 'Båda är gaser när de ligger fritt i luften. Men om man pressar ihop dem blir de vätska. Det krävs inget extremt tryck.' },
         { typ: 'text', text: 'Det är hela idén med *gasol*. Gasol är propan, butan eller en blandning av båda. Gasolen i en flaska är nästan bara propan. I en tändare är det butan.' },
         { typ: 'rubrik', text: 'Därför får det plats så mycket i en gasoltub' },

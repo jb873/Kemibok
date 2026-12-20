@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'metanol', titel: 'Metanol är den enklaste alkoholen',
       block: [
         { typ: 'rubrik', text: 'En kolatom och en OH-grupp' },
-        { typ: 'text', text: 'Metanol har formeln \\(\\ce{CH3OH}\\). Den har en kolatom, fyra väteatomer och en syreatom. Det är metan där en väteatom har bytts mot en OH-grupp.' },
+        { typ: 'text', text: 'Metanol har formeln \\(\\ce{CH3OH}\\)⁠. Den har en kolatom, fyra väteatomer och en syreatom. Det är metan där en väteatom har bytts mot en OH-grupp.' },
         { typ: 'rubrik', text: 'Därför heter det träsprit' },
         { typ: 'text', text: 'Förr gjorde man metanol genom att hetta upp trä utan luft. Det kallas torrdestillation, och du läste om det i texten om kol och naturgas. Därför fick metanol namnet *träsprit*. I dag tillverkas metanol av två gaser, kolmonoxid och vätgas.' },
         { typ: 'rubrik', text: 'Metanol används till mycket' },

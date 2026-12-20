@@ -40,7 +40,7 @@ Bok.niva('standard', {
       id: 'polymerisation', titel: 'Eten polymeriserar när dubbelbindningen öppnas',
       block: [
         { typ: 'rubrik', text: 'Dubbelbindningen öppnas och blir två nya bindningar' },
-        { typ: 'text', text: 'Ett viktigt sätt att framställa polymerer är att utgå från molekyler med en dubbelbindning mellan två kolatomer. Ta eten, \\(\\ce{C2H4}\\). De två kolatomerna sitter ihop med en dubbelbindning, och varje kolatom bär dessutom två väteatomer.' },
+        { typ: 'text', text: 'Ett viktigt sätt att framställa polymerer är att utgå från molekyler med en dubbelbindning mellan två kolatomer. Ta eten, \\(\\ce{C2H4}\\)⁠. De två kolatomerna sitter ihop med en dubbelbindning, och varje kolatom bär dessutom två väteatomer.' },
         { typ: 'text', text: 'När eten polymeriserar öppnas en del av dubbelbindningen, så att bindningen mellan kolatomerna blir enkel. Då har varje kolatom en bindning över, och den används till att binda till en kolatom i nästa etenmolekyl. När många etenmolekyler gör samma sak kopplas de samman efter varandra till en lång kedja.' },
         { typ: 'text', text: 'Kolatomerna får inte fler än fyra bindningar. Varje kolatom har fortfarande fyra sammanlagt. Det som ändras är hur de är fördelade. Processen kallas *polymerisation*.' },
         // [BILD D2: befintlig k2-d2, Eten polymeriserar. Alt och bildtexter oförändrade]

@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'fotosyntes', titel: 'Fotosyntesen bygger socker av koldioxid och vatten',
       block: [
         { typ: 'rubrik', text: 'Växten hämtar två råvaror från två håll' },
-        { typ: 'text', text: 'Luften omkring oss innehåller koldioxid, \\(\\ce{CO2}\\). Det är inte mycket, ungefär fyra molekyler av tiotusen, men det räcker.' },
+        { typ: 'text', text: 'Luften omkring oss innehåller koldioxid, \\(\\ce{CO2}\\)⁠. Det är inte mycket, ungefär fyra molekyler av tiotusen, men det räcker.' },
         { typ: 'text', text: 'Varje koldioxidmolekyl innehåller en kolatom. Det är den kolatomen som allt handlar om.' },
         { typ: 'text', text: 'Växten tar in koldioxid genom små öppningar på bladens undersida. Öppningarna kallas klyvöppningar och kan öppnas och stängas.' },
         { typ: 'text', text: 'Samtidigt tar växtens rötter upp vatten ur marken. Vattnet transporteras upp genom stammen till bladen.' },
@@ -36,7 +36,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\text{koldioxid} + \\text{vatten} + \\text{ljusenergi} \\rightarrow \\text{druvsocker} + \\text{syrgas}\\]' },
         { typ: 'text', text: 'Med kemiska formler:' },
         { typ: 'text', text: '\\[\\ce{6 CO2 + 6 H2O ->[ljus] C6H12O6 + 6 O2}\\]' },
-        { typ: 'text', text: 'Läs formeln långsamt. Till vänster står sex koldioxidmolekyler. Varje sådan har en kolatom, alltså sex kolatomer totalt. Till höger står en glukosmolekyl, \\(\\ce{C6H12O6}\\), som innehåller sex kolatomer.' },
+        { typ: 'text', text: 'Läs formeln långsamt. Till vänster står sex koldioxidmolekyler. Varje sådan har en kolatom, alltså sex kolatomer totalt. Till höger står en glukosmolekyl, \\(\\ce{C6H12O6}\\)⁠, som innehåller sex kolatomer.' },
         { typ: 'text', text: 'Sex in, sex ut. Inga kolatomer försvinner. De har bara flyttat. Formeln är balanserad.' },
         // [BILD A8: befintlig k1-a8, Fotosyntesen, oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k1-a8.svg', bredd: 800, hojd: 420, beskrivning: 'En växt med blad, stjälk och rötter i marken. Sex mörka prickar följer en väg från koldioxid i luften, in genom ett blad, till en glukosmolekyl i stjälken. Tunnare pilar visar vatten upp från marken, ljus in uppifrån och syrgas ut.', bildtext: 'Följ de sex prickarna. Kolet i växten kommer från luften, inte från jorden.' },

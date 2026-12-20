@@ -44,7 +44,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Namnet berättar här också' },
         { typ: 'text', text: 'En alkohol med tre OH-grupper heter *glycerol*. Den kallas också glycerin. Det systematiska namnet är *propantriol*. Propan- betyder tre kolatomer. -⁠triol betyder tre OH-grupper, eftersom tri betyder tre. Glycerol har en OH-grupp på varje kolatom och kallas *trevärd alkohol|trevärd*.' },
         { typ: 'rubrik', text: 'Parentesen visar en grupp som sitter på sidan' },
-        { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\). Den formeln kan du läsa rakt igenom. Glycerol går inte att skriva så, eftersom den mittersta kolatomen har en OH-grupp som sitter på sidan. Då används en parentes:' },
+        { typ: 'text', text: 'Glykol skrevs \\(\\ce{HO-CH2-CH2-OH}\\)⁠. Den formeln kan du läsa rakt igenom. Glycerol går inte att skriva så, eftersom den mittersta kolatomen har en OH-grupp som sitter på sidan. Då används en parentes:' },
         { typ: 'text', text: '\\[\\ce{HO-CH2-CH(OH)-CH2-OH}\\]' },
         { typ: 'text', text: 'Läs formeln så här:' },
         { typ: 'numrerad', punkter: [

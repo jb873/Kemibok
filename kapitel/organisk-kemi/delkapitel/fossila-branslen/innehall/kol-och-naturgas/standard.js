@@ -54,7 +54,7 @@ Bok.niva('standard', {
       id: 'naturgas', titel: 'Naturgas transporteras i rör eller som vätska',
       block: [
         { typ: 'rubrik', text: 'Naturgas är nästan bara metan' },
-        { typ: 'text', text: 'Naturgas består till största delen av metan, \\(\\ce{CH4}\\), som du mötte i delkapitlet om kolväten. Den finns i hålrum i berggrunden, både under havsbotten och på land, och används till uppvärmning, el, industri och som bränsle i fordon.' },
+        { typ: 'text', text: 'Naturgas består till största delen av metan, \\(\\ce{CH4}\\)⁠, som du mötte i delkapitlet om kolväten. Den finns i hålrum i berggrunden, både under havsbotten och på land, och används till uppvärmning, el, industri och som bränsle i fordon.' },
         { typ: 'rubrik', text: 'Gasen måste transporteras i rör eller kylas' },
         { typ: 'text', text: 'En gas tar mycket större plats än en vätska. Naturgas går därför inte att lasta på en vanlig båt som olja. I stället byggs rörledningar, ofta mycket långa. Den andra vägen är att kyla gasen till −162 °C, så att den blir flytande naturgas. Då kan den fraktas i fartyg. Det är dyrare, men fartyget kan gå vart som helst.' },
         { typ: 'text', text: 'Rörledningarna gör länder beroende av varandra. Två ledningar under Östersjön, Nord Stream, byggdes för att föra rysk naturgas till Tyskland. De skadades av sprängningar 2022 och används inte. I Sverige används lite naturgas, eftersom det bara finns ett rörnät i sydvästra delen av landet.' },

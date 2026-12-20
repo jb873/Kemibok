@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/syror-och-estrar/Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/syror-och-estrar/Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -30,14 +30,14 @@ Bok.niva('standard', {
         // [BILD K1: befintlig k5-l5, Myrsyra och ättiksyra. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k5-l5.svg', bredd: 860, hojd: 277, beskrivning: 'Myrsyra till vänster med en enda kolatom som helt ligger inom den inringade karboxylgruppen. Ättiksyra till höger där en kolatom ligger utanför ringen.', bildtext: 'Hos myrsyra är kolatomen i karboxylgruppen molekylens enda kolatom.' },
         { typ: 'rubrik', text: 'Ättiksyra finns i vinäger och ättika' },
-        { typ: 'text', text: 'Nästa syra är etansyra, som oftast kallas *ättiksyra*. Formeln är \\(\\ce{CH3COOH}\\). Molekylen har två kolatomer, en i karboxylgruppen och en i kedjan.' },
+        { typ: 'text', text: 'Nästa syra är etansyra, som oftast kallas *ättiksyra*. Formeln är \\(\\ce{CH3COOH}\\)⁠. Molekylen har två kolatomer, en i karboxylgruppen och en i kedjan.' },
         { typ: 'text', text: 'Ättiksyra ger vinäger dess sura smak och lukt. Vinäger innehåller oftast 5–6 procent ättiksyra. I affären finns också *ättika* med 12 procent och *ättiksprit* med 24 procent. Ättika används för att lägga in sill, gurka och rödbetor. Ättiksyra finns också i dressing, majonnäs och ketchup. Inom industrin är ättiksyra en råvara för plast och lim.' },
         { typ: 'rubrik', text: 'Propionsyra hindrar mögel' },
         { typ: 'text', text: 'Propansyra har tre kolatomer och kallas ofta *propionsyra*. Den hindrar mögel och vissa bakterier från att växa. Därför tillsätts den i bröd och i djurfoder. Propionsyra bildas också naturligt när schweizerost mognar.' },
         { typ: 'rubrik', text: 'Smörsyra luktar härsket' },
         { typ: 'text', text: 'Butansyra har fyra kolatomer och kallas oftast *smörsyra*. Den har en stark, obehaglig lukt. Det är smörsyra som luktar när smör har härsknat, och den finns också i svett. Men samma syra kan bli något som luktar gott. I text C ser du att smörsyra kan bilda ämnen som doftar ananas.' },
         // [BILD K2: ny k5-b1, De fyra första organiska syrorna. Förebild SpK s. 175 och SK s. 133–134. En tabell med fyra rader och kolumnerna: antal kolatomer · strukturformel (karboxylgruppen inringad, syret rött som i k5-l2) · kondenserad formel · systematiskt namn · vardagligt namn · finns i eller används till. Rader: 1, HCOOH, metansyra, myrsyra, myror, konservering av djurfoder · 2, CH₃COOH, etansyra, ättiksyra, vinäger och ättika, inläggning · 3, CH₃CH₂COOH, propansyra, propionsyra, bröd och djurfoder mot mögel · 4, CH₃CH₂CH₂COOH, butansyra, smörsyra, härsket smör. Alt: ”Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.” Bildtext Standard: ”De fyra första organiska syrorna. Varje rad har en kolatom till i kedjan.” Bildtext Enkel: ”För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.”]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 860, hojd: 678, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'De fyra första organiska syrorna. Varje rad har en kolatom till i kedjan.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 880, hojd: 632, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'De fyra första organiska syrorna. Varje rad har en kolatom till i kedjan.' }
       ]
     },
     {
@@ -50,7 +50,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Längre kedja ger sämre löslighet' },
         { typ: 'text', text: 'De korta syrorna löser sig bra i vatten, eftersom karboxylgruppen dras till vattenmolekylerna. Ju längre kolkedjan är, desto sämre löser sig syran. Kolkedjan är opolär, och lika löser lika. Det är samma mönster som du såg hos alkoholerna. De korta syrorna smakar och luktar surt. De långa smakar ingenting.' },
         // [BILD K3: befintlig k5-l6, Syrorna efter kedjelängd. Ändras: kolumnen ”Används till” för myrsyra → ”myrornas försvar, djurfoder”, för propansyra → namnet ”propionsyra” och ”mot mögel”, för smörsyra → ”härsket smör”. Inget om nässlor. ”Titta efter” utgår. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l6.svg', bredd: 960, hojd: 277, beskrivning: 'Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre.', bildtext: 'När kolkedjan blir längre ändras ämnets egenskaper, medan karboxylgruppen förblir densamma.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l6.svg', bredd: 960, hojd: 280, beskrivning: 'Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre.', bildtext: 'När kolkedjan blir längre ändras ämnets egenskaper, medan karboxylgruppen förblir densamma.' },
         { typ: 'rubrik', text: 'Stearinsyra och palmitinsyra är fettsyror' },
         { typ: 'text', text: '*Stearinsyra* har arton kolatomer och *palmitinsyra* sexton. Båda är fasta vid rumstemperatur. Stearinljus görs av en blandning av dem, som kallas *stearin*. Så långa organiska syror kallas *fettsyror|fettsyra*, eftersom de är byggstenar i fett. Hur fett är uppbyggt ser du i text C, och mer om fetterna kommer i delkapitlet om livets molekyler.' }
       ]

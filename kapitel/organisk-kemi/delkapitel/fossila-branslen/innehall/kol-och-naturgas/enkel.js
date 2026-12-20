@@ -63,7 +63,7 @@ Bok.niva('enkel', {
       id: 'naturgas', titel: 'Naturgas transporteras i rör eller som vätska',
       block: [
         { typ: 'rubrik', text: 'Naturgas är nästan bara metan' },
-        { typ: 'text', text: 'Naturgas är nästan bara metan, \\(\\ce{CH4}\\). Den finns i hålrum i berget, under havsbotten och på land. Den används till uppvärmning, el och som bränsle i bilar och bussar.' },
+        { typ: 'text', text: 'Naturgas är nästan bara metan, \\(\\ce{CH4}\\)⁠. Den finns i hålrum i berget, under havsbotten och på land. Den används till uppvärmning, el och som bränsle i bilar och bussar.' },
         { typ: 'rubrik', text: 'Gas är svår att frakta' },
         { typ: 'text', text: 'En gas tar mycket plats. Därför går det inte att lasta naturgas på en vanlig båt.' },
         { typ: 'text', text: 'I stället byggs långa rörledningar. Det andra sättet är att kyla gasen till −162 °C. Då blir den flytande och kan fraktas i fartyg.' },

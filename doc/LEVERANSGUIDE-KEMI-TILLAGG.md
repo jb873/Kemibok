@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-20 (v1.9)
+**Senast uppdaterad:** 2026-12-20 (v1.10)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -56,6 +56,19 @@ Varje träff ska ligga inuti `\ce{}` eller `\(...\)`, eller vara en enhet i löp
 
 > ⚠️ **Ingen text går vidare till Code med Unicode-formler kvar.** Renderas de inte ser texten
 > *nästan* rätt ut — den upptäcks inte i granskning, utan i klassrummet.
+
+### Radbrytning: formeln och skiljetecknet hålls ihop
+
+En formel i löptexten som följs direkt av skiljetecken (`. , : ;`) bryts aldrig mellan formeln och tecknet. Punkten
+efter H₂O hamnar alltså inte ensam på nästa rad. Bokbygget (`verktyg/bygg-bok.js`) sätter ett osynligt
+ordskarvstecken (U+2060) mellan formeln och tecknet, i löptexten och i bildtexterna, på samma sätt som för
+bindestrecket i ändelser och namn (-ol, 2-propanol). Källtexten skrivs som vanligt; inget behöver markeras
+(Joachim 2026-12-20). Regeln gäller läs-sidorna som bokbygget gör, i Materia och Organisk kemi. De äldre
+handskrivna sidorna (Syror och baser, Livets molekyler) har den inte.
+
+**Fungerar inte än i webbläsaren (2026-12-20):** formeln ritas som ett eget block, och då bryter webbläsaren
+raden efter formeln trots ordskarvstecknet (C Estrar, Enkel s. 4: punkten efter H₂O står fortfarande ensam).
+Se öppna punkter nr 10.
 
 ---
 
@@ -354,11 +367,17 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 | 6 | `faktaruta` — CSS byggs och verifieras | Kemins enda helt nya komponent. `KOMPONENTER-INNEHALL.md` DEL 4.6. |
 | 7 | Exakt `kallfil`-sökväg i kemis fyra-nivåers struktur | Geografis exempel är skrivet för platt struktur. |
 | 8 | Syror och baser: begreppsbankens förklaring av *katalysator* (försurning avsnitt 3) beskriver bilens katalysator, inte begreppet | Rättas när Syror och baser förs över till bokformatet (Joachim 2026-12-19). |
+| 9 | Livets molekyler: k6-m3 och k6-m7 (kondensationsbilderna) har för liten text på sidan, cirka 6 px | Samma uppställning som k5-l9 hade (`verktyg/lib-kondensation.js`). k5-l9 fick egna mått och större text 2026-12-20; M3 och M7 rättas på samma sätt när Livets molekyler förs över till bokformatet (Joachim 2026-12-20). |
+| 10 | Formel följd av skiljetecken: ordskarvstecknet från bokbygget (§1) hindrar inte radbrytningen, eftersom formeln ritas som ett eget block (C Estrar, Enkel s. 4) | Lösningen kräver ett beslut av Joachim (till exempel att bokmotorn håller ihop formeln och tecknet) – ingen ändring i `js/bok/` utan godkännande. |
 
 ---
 
 ## Revisionshistorik
 
+- **v1.10 (2026-12-20):** §1 – en formel följd av skiljetecken (. , : ;) bryts inte mellan formeln och tecknet;
+  bokbygget håller ihop dem med ett ordskarvstecken, som bindestrecksregeln (Joachim 2026-12-20). Öppna punkter: nr 9
+  (k6-m3 och k6-m7 i Livets molekyler har för liten text på sidan, som k5-l9 hade) och nr 10 (ordskarvstecknet räcker
+  inte i webbläsaren).
 - **v1.9 (2026-12-20):** §10 – nya gränser: starta vid minst 2,5 GB ledigt, avbryt och rapportera under 1,5 GB.
   En webbläsare och en sida i taget, ingen annan sessions grind eller webbläsare samtidigt (Joachim 2026-12-20).
 - **v1.8 (2026-12-20):** §10 – varje uppdrag till en underagent ska innehålla minnesregeln uttryckligen (avstå

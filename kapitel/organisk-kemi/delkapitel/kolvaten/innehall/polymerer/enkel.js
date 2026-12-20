@@ -43,7 +43,7 @@ Bok.niva('enkel', {
       id: 'polymerisation', titel: 'Eten polymeriserar när dubbelbindningen öppnas',
       block: [
         { typ: 'rubrik', text: 'Eten är monomeren' },
-        { typ: 'text', text: 'Ett vanligt sätt att göra polymerer är att börja med en molekyl som har en dubbelbindning. Eten, \\(\\ce{C2H4}\\), är det enklaste exemplet. Två kolatomer sitter ihop med en dubbelbindning, och det sitter två väteatomer på varje kolatom.' },
+        { typ: 'text', text: 'Ett vanligt sätt att göra polymerer är att börja med en molekyl som har en dubbelbindning. Eten, \\(\\ce{C2H4}\\)⁠, är det enklaste exemplet. Två kolatomer sitter ihop med en dubbelbindning, och det sitter två väteatomer på varje kolatom.' },
         { typ: 'rubrik', text: 'Dubbelbindningen öppnas' },
         { typ: 'text', text: 'Så här går det till:' },
         { typ: 'numrerad', punkter: [

@@ -29,11 +29,11 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Byggsatsen har bara två regler' },
         { typ: 'text', text: 'Från förra delkapitlet vet du att en kolatom kan bilda fyra bindningar. En väteatom kan bilda en enda.' },
         { typ: 'text', text: 'Det är hela byggsatsen. Kolatomer kan binda till varandra och till väte. Väteatomer kan bara sitta fast på ett ställe.' },
-        { typ: 'text', text: 'Det enklaste kolvätet är metan, \\(\\ce{CH4}\\). Det är en kolatom med fyra väteatomer runt sig.' },
+        { typ: 'text', text: 'Det enklaste kolvätet är metan, \\(\\ce{CH4}\\)⁠. Det är en kolatom med fyra väteatomer runt sig.' },
         { typ: 'rubrik', text: 'Kolatomerna bildar en stomme' },
         { typ: 'text', text: 'När flera kolatomer är med bildar de en kedja. Kedjan är molekylens *stomme*.' },
         { typ: 'text', text: 'Varje kolatom ska ha fyra bindningar. Om en kolatom binder till en annan kolatom har den använt en bindning. Tre är kvar, och de går till väteatomer.' },
-        { typ: 'text', text: 'Ta etan. Två kolatomer sitter ihop. Varje kolatom använder en bindning till den andra och har tre kvar. Det blir tre väteatomer på varje kolatom, alltså sex. Formeln blir \\(\\ce{C2H6}\\).' },
+        { typ: 'text', text: 'Ta etan. Två kolatomer sitter ihop. Varje kolatom använder en bindning till den andra och har tre kvar. Det blir tre väteatomer på varje kolatom, alltså sex. Formeln blir \\(\\ce{C2H6}\\)⁠.' },
         { typ: 'text', text: 'En kolatom som sitter mitt i en längre kedja binder åt två håll. Då är bara två bindningar kvar till väte.' },
         { typ: 'text', text: 'Väteatomerna fyller alltså ut det som blir över. Vet du hur kolatomerna sitter, kan du räkna ut hur många väteatomer molekylen har.' },
         // [BILD B1: befintlig k2-b1, Kolstommen och väteatomerna. Bildtext Enkel oförändrad]
@@ -59,11 +59,11 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Titta på formlerna:' },
         { typ: 'text', text: '\\[\\ce{CH4} \\cdot \\ce{C2H6} \\cdot \\ce{C3H8} \\cdot \\ce{C4H10}\\]' },
         { typ: 'text', text: 'Från metan till etan kommer en kolatom och två väteatomer till. Från etan till propan samma sak. Från propan till butan samma sak igen.' },
-        { typ: 'text', text: 'Skillnaden mellan två grannar i serien är alltså alltid \\(\\ce{CH2}\\). Det är bara skillnaden mellan två molekyler, inte en färdig bit som sätts fast.' },
+        { typ: 'text', text: 'Skillnaden mellan två grannar i serien är alltså alltid \\(\\ce{CH2}\\)⁠. Det är bara skillnaden mellan två molekyler, inte en färdig bit som sätts fast.' },
         { typ: 'rubrik', text: 'En regel för alla alkaner' },
         { typ: 'text', text: 'Mönstret går att skriva som en regel. Om en alkan har n kolatomer har den formeln:' },
         { typ: 'text', text: '\\[\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\]' },
-        { typ: 'text', text: 'Testa den. Har alkanen fem kolatomer blir det 2 · 5 + 2 = 12 väteatomer, alltså \\(\\ce{C5H12}\\). Har den åtta kolatomer blir det 2 · 8 + 2 = 18, alltså \\(\\ce{C8H18}\\).' },
+        { typ: 'text', text: 'Testa den. Har alkanen fem kolatomer blir det 2 · 5 + 2 = 12 väteatomer, alltså \\(\\ce{C5H12}\\)⁠. Har den åtta kolatomer blir det 2 · 8 + 2 = 18, alltså \\(\\ce{C8H18}\\)⁠.' },
         { typ: 'rubrik', text: 'Alkaner har bara enkelbindningar' },
         { typ: 'text', text: 'Det som gör en alkan till en alkan är att alla bindningar mellan kolatomerna är *enkelbindningar|enkelbindning*. Det är ett elektronpar, och det ritas som ett streck.' },
         { typ: 'text', text: 'I etan finns ett sådant streck mellan kolatomerna. I propan två. I butan tre.' },
@@ -74,7 +74,7 @@ Bok.niva('enkel', {
       id: 'rita', titel: 'Strukturformeln kan ritas och kontrollräknas',
       block: [
         { typ: 'rubrik', text: 'Två formler som visar olika saker' },
-        { typ: 'text', text: 'Du har redan mött summaformeln och strukturformeln. Summaformeln talar om vilka atomer som finns och hur många. Butan har summaformeln \\(\\ce{C4H10}\\), alltså fyra kolatomer och tio väteatomer.' },
+        { typ: 'text', text: 'Du har redan mött summaformeln och strukturformeln. Summaformeln talar om vilka atomer som finns och hur många. Butan har summaformeln \\(\\ce{C4H10}\\)⁠, alltså fyra kolatomer och tio väteatomer.' },
         { typ: 'text', text: 'I en *strukturformel* ritas varje bindning som ett streck. Där syns det som summaformeln inte visar: vilken atom som sitter bunden till vilken.' },
         // [BILD B3: befintlig k2-b3, Fyra sätt att visa samma kolväte. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k2-b3.svg', bredd: 780, hojd: 454, beskrivning: 'En tabell med fyra rader för metan, etan, propan och butan. Kolumnerna visar namn, summaformel, strukturformel med streck, och molekylmodell med kulor.', bildtext: 'Samma fyra ämnen visade på fyra sätt. Varje kolumn berättar något de andra inte gör.' },
@@ -84,7 +84,7 @@ Bok.niva('enkel', {
           'Namnet butan betyder fyra kolatomer. Rita fyra C efter varandra.',
           'Sätt streck mellan kolatomerna, och streck ut åt sidorna där det fattas. Varje kolatom ska ha fyra streck.',
           'Sätt ett H på varje ledigt streck. Kolatomerna i ändarna får tre väteatomer var, de i mitten två var.',
-          'Räkna ihop. Fyra kolatomer och tio väteatomer ger summaformeln \\(\\ce{C4H10}\\).'
+          'Räkna ihop. Fyra kolatomer och tio väteatomer ger summaformeln \\(\\ce{C4H10}\\)⁠.'
         ] },
         // [BILD B4: befintlig k2-b4, Så ritar du en strukturformel. Bildtext Enkel oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k2-b4.svg', bredd: 894, hojd: 262, beskrivning: 'Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀.', bildtext: 'Fyra steg från namnet till den färdiga strukturformeln.' },
@@ -102,7 +102,7 @@ Bok.niva('enkel', {
         { typ: 'punkter', punkter: [
           'Ett kolväte innehåller bara kolatomer och väteatomer.',
           'Alkanserien börjar med metan, etan, propan och butan. Varje steg har en kolatom mer.',
-          'Alkaner har bara enkelbindningar och formeln \\(\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\).',
+          'Alkaner har bara enkelbindningar och formeln \\(\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\)⁠.',
           'Bensin och diesel är blandningar av många kolväten.',
           'En strukturformel ritas i fyra steg. Varje kolatom har fyra streck och varje väteatom ett.'
         ] },

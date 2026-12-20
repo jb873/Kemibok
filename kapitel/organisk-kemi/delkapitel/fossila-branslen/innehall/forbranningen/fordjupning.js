@@ -24,7 +24,7 @@ Bok.niva('fordjupning', {
       id: 'massan', titel: 'Massan går att räkna ut',
       block: [
         { typ: 'rubrik', text: 'Oktan får stå för bensinen' },
-        { typ: 'text', text: 'Bensin är en blandning, men oktan, \\(\\ce{C8H18}\\), kan få stå för den. Den balanserade formeln för fullständig förbränning är:' },
+        { typ: 'text', text: 'Bensin är en blandning, men oktan, \\(\\ce{C8H18}\\)⁠, kan få stå för den. Den balanserade formeln för fullständig förbränning är:' },
         { typ: 'text', text: '\\[\\ce{2 C8H18 + 25 O2 -> 16 CO2 + 18 H2O}\\]' },
         { typ: 'rubrik', text: 'Massorna före och efter' },
         { typ: 'text', text: 'Med formelmassorna oktan 114 u, syrgas 32 u, koldioxid 44 u och vatten 18 u blir massorna:' },

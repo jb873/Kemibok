@@ -26,7 +26,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'En molekyl är två eller flera atomer tillsammans' },
         { typ: 'text', text: 'En *molekyl* består av två eller flera atomer som sitter tillsammans. Atomerna kan tillhöra samma atomslag eller olika atomslag.' },
-        { typ: 'text', text: 'En syremolekyl består av två syreatomer och skrivs \\(\\ce{O2}\\). En vattenmolekyl består av två väteatomer och en syreatom och skrivs \\(\\ce{H2O}\\). En koldioxidmolekyl består av en kolatom och två syreatomer och skrivs \\(\\ce{CO2}\\).' },
+        { typ: 'text', text: 'En syremolekyl består av två syreatomer och skrivs \\(\\ce{O2}\\)⁠. En vattenmolekyl består av två väteatomer och en syreatom och skrivs \\(\\ce{H2O}\\)⁠. En koldioxidmolekyl består av en kolatom och två syreatomer och skrivs \\(\\ce{CO2}\\)⁠.' },
         { typ: 'rubrik', text: 'Siffrorna i formeln räknar atomerna' },
         { typ: 'text', text: 'De små siffrorna i en kemisk formel visar hur många atomer av ett visst atomslag som finns i molekylen. I \\(\\ce{H2O}\\) visar tvåan att molekylen innehåller två väteatomer. Eftersom det inte står någon siffra efter O finns det bara en syreatom.' },
         // [BILD A1: vad siffrorna i H₂O och CO₂ betyder, struktur]
@@ -42,7 +42,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Ett grundämne kan inte delas upp i enklare ämnen genom kemiska reaktioner. Vid en sådan reaktion kan atomer sättas ihop på nya sätt, men de behåller sina atomslag. En syreatom har fortfarande åtta protoner i kärnan även när den har satts ihop med atomer av andra atomslag.' },
         { typ: 'text', text: 'Det finns ungefär 90 grundämnen i naturen. Varje grundämne har sitt eget atomslag, och grundämnet och atomslaget har samma namn och samma kemiska beteckning. När vi talar om grundämnet syre menar vi själva ämnet, till exempel syrgasen i luften. När vi talar om atomslaget syre menar vi en sorts atom. Den kemiska beteckningen O står för syre. Formeln \\(\\ce{O2}\\) visar hur atomerna sitter ihop två och två i en syremolekyl.' },
         { typ: 'rubrik', text: 'Många grundämnen består av molekyler' },
-        { typ: 'text', text: 'Syre är ett grundämne eftersom det bara innehåller syreatomer. I luften finns syret framför allt som molekyler med två syreatomer, \\(\\ce{O2}\\). Trots att varje syremolekyl består av två atomer är syre fortfarande ett grundämne — båda atomerna tillhör samma atomslag.' },
+        { typ: 'text', text: 'Syre är ett grundämne eftersom det bara innehåller syreatomer. I luften finns syret framför allt som molekyler med två syreatomer, \\(\\ce{O2}\\)⁠. Trots att varje syremolekyl består av två atomer är syre fortfarande ett grundämne — båda atomerna tillhör samma atomslag.' },
         { typ: 'text', text: 'Även väte och kväve förekommer som molekyler: \\(\\ce{H2}\\) är väte och \\(\\ce{N2}\\) är kväve. Båda är grundämnen, eftersom molekylerna bara innehåller ett atomslag.' },
         { typ: 'text', text: 'Alla grundämnen består inte av molekyler. Järn, koppar och andra metaller är också grundämnen, men deras atomer är ordnade på ett annat sätt. Vi återkommer till det när vi arbetar med kemiska bindningar.' },
         // [BILD A2: fyra grundämnen, struktur]
@@ -54,7 +54,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Kemiska föreningar' },
         { typ: 'text', text: 'En *kemisk förening* är ett ämne som innehåller minst två olika atomslag.' },
-        { typ: 'text', text: 'Vatten, \\(\\ce{H2O}\\), är en kemisk förening eftersom varje vattenmolekyl innehåller både väteatomer och syreatomer. Koldioxid, \\(\\ce{CO2}\\), är också en kemisk förening, eftersom molekylen innehåller både kolatomer och syreatomer.' },
+        { typ: 'text', text: 'Vatten, \\(\\ce{H2O}\\)⁠, är en kemisk förening eftersom varje vattenmolekyl innehåller både väteatomer och syreatomer. Koldioxid, \\(\\ce{CO2}\\)⁠, är också en kemisk förening, eftersom molekylen innehåller både kolatomer och syreatomer.' },
         { typ: 'rubrik', text: 'En förening har nya egenskaper' },
         { typ: 'text', text: 'En kemisk förening kan ha helt andra egenskaper än de grundämnen som den är uppbyggd av. Natrium är en mjuk metall som reagerar häftigt med vatten. Klor är en giftig gulgrön gas. När natrium och klor reagerar med varandra bildas natriumklorid, det vi kallar koksalt. Det är det vita, fasta ämne som vi strör på maten.' },
         // [BILD A3: natrium, klor och koksalt, struktur]
@@ -77,8 +77,8 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En molekyl består av två eller flera atomer som sitter ihop. Siffrorna i formeln visar hur många atomer av varje atomslag molekylen har: \\(\\ce{H2O}\\) har två väteatomer och en syreatom.',
-          'Ett grundämne består av bara ett atomslag, till exempel syre, \\(\\ce{O2}\\). Det finns ungefär 90 grundämnen i naturen.',
-          'En kemisk förening består av minst två olika atomslag, till exempel vatten, \\(\\ce{H2O}\\). Den har andra egenskaper än sina grundämnen, och atomslagen finns alltid i samma proportioner.',
+          'Ett grundämne består av bara ett atomslag, till exempel syre, \\(\\ce{O2}\\)⁠. Det finns ungefär 90 grundämnen i naturen.',
+          'En kemisk förening består av minst två olika atomslag, till exempel vatten, \\(\\ce{H2O}\\)⁠. Den har andra egenskaper än sina grundämnen, och atomslagen finns alltid i samma proportioner.',
           'Det är antalet olika atomslag som avgör, inte antalet atomer.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

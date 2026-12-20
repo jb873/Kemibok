@@ -48,7 +48,7 @@ Bok.niva('fordjupning', {
         { typ: 'punkter', punkter: [
           'Molekyler är tredimensionella. Metan är en tetraeder med vinkeln 109 grader, vatten är böjt med 104 grader och ammoniak är en låg pyramid med 107 grader.',
           'Strukturformler på papper är platta förenklingar. Kemister ritar ibland kilar för att visa djupet.',
-          'Isomerer har samma summaformel men olika struktur och olika egenskaper, som etanol och dimetyleter, \\(\\ce{C2H6O}\\).'
+          'Isomerer har samma summaformel men olika struktur och olika egenskaper, som etanol och dimetyleter, \\(\\ce{C2H6O}\\)⁠.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

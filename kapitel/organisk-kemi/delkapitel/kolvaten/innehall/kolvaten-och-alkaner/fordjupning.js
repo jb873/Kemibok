@@ -35,11 +35,11 @@ Bok.niva('fordjupning', {
       id: 'oppna-kedjor', titel: 'Regeln CₙH₂ₙ₊₂ gäller bara öppna kedjor',
       block: [
         { typ: 'rubrik', text: 'En ring kostar två väteatomer' },
-        { typ: 'text', text: 'En kolkedja med sex kolatomer har två ändar. Ändkolatomerna får tre väteatomer var och de fyra i mitten två var, sammanlagt fjorton. Summaformeln blir \\(\\ce{C6H14}\\), och regeln stämmer: 2 · 6 + 2 = 14.' },
-        { typ: 'text', text: 'Men kolatomer kan också bindas samman så att kedjan sluts till en ring. Då finns inga ändar kvar. Varje kolatom binder till två grannar och bär två väteatomer. Sex kolatomer ger då tolv väteatomer. Ämnet heter cyklohexan och har summaformeln \\(\\ce{C6H12}\\).' },
+        { typ: 'text', text: 'En kolkedja med sex kolatomer har två ändar. Ändkolatomerna får tre väteatomer var och de fyra i mitten två var, sammanlagt fjorton. Summaformeln blir \\(\\ce{C6H14}\\)⁠, och regeln stämmer: 2 · 6 + 2 = 14.' },
+        { typ: 'text', text: 'Men kolatomer kan också bindas samman så att kedjan sluts till en ring. Då finns inga ändar kvar. Varje kolatom binder till två grannar och bär två väteatomer. Sex kolatomer ger då tolv väteatomer. Ämnet heter cyklohexan och har summaformeln \\(\\ce{C6H12}\\)⁠.' },
         { typ: 'text', text: 'Slutningen kostar alltså två väteatomer, samma två som satt på ändarna innan kedjan slöts. Regeln \\(\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\) förutsätter därför en öppen kedja, rak eller grenad. Skillnaden på två väteatomer återkommer i texten om omättade kolväten, där en dubbelbindning kostar exakt lika mycket.' },
         { typ: 'rubrik', text: 'Varje steg i serien ökar formelmassan med 14 u' },
-        { typ: 'text', text: 'Eftersom varje steg i alkanserien lägger till \\(\\ce{CH2}\\), ökar formelmassan lika mycket varje gång. En kolatom har massan 12 u och en väteatom 1 u, så \\(\\ce{CH2}\\) har formelmassan 14 u.' },
+        { typ: 'text', text: 'Eftersom varje steg i alkanserien lägger till \\(\\ce{CH2}\\)⁠, ökar formelmassan lika mycket varje gång. En kolatom har massan 12 u och en väteatom 1 u, så \\(\\ce{CH2}\\) har formelmassan 14 u.' },
         { typ: 'text', text: 'Metan har formelmassan 16 u, etan 30 u och propan 44 u. Skillnaden mellan grannarna är 14 u hela vägen. I nästa text ser du att kokpunkten stiger på samma regelbundna sätt.' }
       ]
     },
@@ -62,7 +62,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En C–H-bindning är något starkare än en C–C-bindning. Kolkedjan ritas som stomme för att det är kolatomerna som skiljer ämnena åt.',
-          '\\(\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\) gäller öppna kedjor. En ring av sex kolatomer, cyklohexan, har summaformeln \\(\\ce{C6H12}\\).',
+          '\\(\\mathrm{C}_{n}\\mathrm{H}_{2n+2}\\) gäller öppna kedjor. En ring av sex kolatomer, cyklohexan, har summaformeln \\(\\ce{C6H12}\\)⁠.',
           'Varje steg i alkanserien ökar formelmassan med 14 u.',
           'En kolkedja är ett sicksack som hela tiden vrider sig kring enkelbindningarna. Två ritningar som går att vrida över i varandra föreställer samma ämne.'
         ] },

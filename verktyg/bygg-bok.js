@@ -123,8 +123,8 @@ const TEXTER = [
   ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v3.md', ['k5', 'k6', 'k7']],
   ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md', ['k8', 'k9']],
   ['k5', 'k', 'karboxylgruppen', 'Kap2-D5-A-Karboxylgruppen-alla-nivaer-v2.md', { K1: 'l1', K2: 'l2', K3: 'l3', K4: 'a1', K5: 'l4', K6: 'a2' }],
-  ['k5', 'k', 'organiska-syror-i-vardagen', 'Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v2.md', { K1: 'l5', K2: 'b1', K3: 'l6', K4: 'b2' }],
-  ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v2.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3' }],
+  ['k5', 'k', 'organiska-syror-i-vardagen', 'Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v3.md', { K1: 'l5', K2: 'b1', K3: 'l6', K4: 'b2' }],
+  ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v3.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3' }],
   ['k5', 'k', 'salter-tval-och-tensider', 'Kap2-D5-D-Salter-tval-och-tensider-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5', K6: 'd6' }],
 ];
 
@@ -195,6 +195,10 @@ const arFormelrad = s => s.includes(' · ') && /[₀-₉]/.test(s) && s.split(' 
 // två ord (OH-gruppen), efter ett årtal (1800-talet), i kol-14-metoden och direkt efter en formel (\(\ce{CH2}\)-grupp)
 // får brytas som förut. TeX (\(…\), \[…\]) rörs inte. (Joachims order 2026-12-19, Alkoholer-skärmbilderna punkt 5:
 // ”-” sist på raden före ”en”, och ”2-propanol” delad mellan två rader.)
+// En formel i löptexten (\(…\)) direkt följd av skiljetecken (. , : ;) bryts inte mellan formeln och tecknet: samma
+// ordskarvstecken efter formeln. (Joachims order 2026-12-20, Syror och estrar-skärmbilderna punkt 3: punkten efter
+// H₂O ensam på nästa rad.)
+const bindFormel = s => s.replace(/\\\)(?=[.,:;])/g, '\\)⁠');
 const TEX_DEL = /(\\\(.*?\\\)|\\\[.*?\\\])/;
 const bindStreck = s => s.split(TEX_DEL).map((d, k) => k % 2 ? d : d
   .replace(/(^|[\s(”’*])-(?=\p{Ll})/gu, (m, fore, i) => i === 0 && k > 0 ? m : fore + '-⁠')
@@ -219,7 +223,7 @@ function formler(bocker) {
       if (b.typ === 'text' && /^\\\(\\ce\{[^]*\}\\\)$/.test(b.text.trim()) && !/\\\)[^]*\\\(/.test(b.text)) return { typ: 'text', text: `\\[${b.text.trim().slice(2, -2)}\\]` };
       // ett stycke som är en hel reaktion: en formel på egen rad (FORMAT.md, som kemins div.formel)
       if (b.typ === 'text' && UNI.test(b.text) && N.arReaktion(ren(b.text), { energi: true })) return { typ: 'text', text: `\\[\\ce{${N.ceify(ren(b.text))}}\\]` };
-      const f = v => typeof v === 'string' ? bindStreck(lop(v)) : Array.isArray(v) ? v.map(f) : v;
+      const f = v => typeof v === 'string' ? bindFormel(bindStreck(lop(v))) : Array.isArray(v) ? v.map(f) : v;
       const ut = Object.assign({}, b);
       for (const k of ['text', 'rader', 'punkter', 'stycken', 'rubrik']) if (ut[k]) ut[k] = f(ut[k]);
       return ut;
@@ -255,7 +259,7 @@ function figurtabell(dk, serie, fel, lista) {
     // nivåerna figuren står i: Fördjupningen om den har en fordjupning-bildtext, annars Standard och Enkel
     const nivaer = t.fordjupning ? ['fordjupning'] : ['standard', 'enkel'];
     return { borjar: `[BILD ${id}:`, id, fil: f, nivaer, figurer: niva => !nivaer.includes(niva) ? [] :
-      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: bindStreck(lop(t[niva])) }] };
+      [{ typ: 'figur', namn: 'bild', bild: 'img/' + f, bredd, hojd, beskrivning: t.alt, bildtext: bindFormel(bindStreck(lop(t[niva]))) }] };
   }).filter(Boolean);
 }
 

@@ -23,7 +23,7 @@ Bok.niva('fordjupning', {
       id: 'flera-former', titel: 'Ett grundämne kan finnas i flera former',
       block: [
         { typ: 'rubrik', text: 'Syrgas och ozon är båda syre' },
-        { typ: 'text', text: 'Syret i luften finns nästan bara som syrgas, \\(\\ce{O2}\\). Men syreatomer kan också sitta ihop tre och tre, som \\(\\ce{O3}\\). Det ämnet heter ozon. Ozon består bara av syreatomer och är alltså också grundämnet syre, men det är ett annat ämne än syrgas, med andra egenskaper. Syrgas saknar lukt och behövs för att vi ska kunna andas. Ozon luktar skarpt och är giftigt att andas in.' },
+        { typ: 'text', text: 'Syret i luften finns nästan bara som syrgas, \\(\\ce{O2}\\)⁠. Men syreatomer kan också sitta ihop tre och tre, som \\(\\ce{O3}\\)⁠. Det ämnet heter ozon. Ozon består bara av syreatomer och är alltså också grundämnet syre, men det är ett annat ämne än syrgas, med andra egenskaper. Syrgas saknar lukt och behövs för att vi ska kunna andas. Ozon luktar skarpt och är giftigt att andas in.' },
         { typ: 'text', text: 'Högt upp i atmosfären finns ett lager med ozon. Det tar upp en stor del av solens ultravioletta strålning, som annars skulle skada växter och djur på jorden.' },
         { typ: 'rubrik', text: 'Kol har också flera former' },
         { typ: 'text', text: 'Kol är ett annat exempel. Grafit, som finns i blyertspennor, och diamant, världens hårdaste naturliga ämne, består båda bara av kolatomer. Det som skiljer dem är hur atomerna sitter ihop. Kolets former får du läsa mer om i kapitlet om organisk kemi.' },
@@ -47,7 +47,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Ett grundämne kan finnas i flera former. Syrgas, \\(\\ce{O2}\\), och ozon, \\(\\ce{O3}\\), är båda syre men olika ämnen. Grafit och diamant är båda kol.',
+          'Ett grundämne kan finnas i flera former. Syrgas, \\(\\ce{O2}\\)⁠, och ozon, \\(\\ce{O3}\\)⁠, är båda syre men olika ämnen. Grafit och diamant är båda kol.',
           'Forskarna känner till 118 grundämnen, men bara ungefär 90 till 94 finns i naturen. Resten har gjorts i laboratorier och sönderfaller snabbt.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

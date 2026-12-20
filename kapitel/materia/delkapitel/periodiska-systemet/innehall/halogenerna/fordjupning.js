@@ -37,7 +37,7 @@ Bok.niva('fordjupning', {
       id: 'formeln', titel: 'Koksaltet med kemiska tecken',
       block: [
         { typ: 'rubrik', text: 'Klor består av molekyler' },
-        { typ: 'text', text: 'I Standardtexten skrevs bildningen av koksalt med ord. Med kemiska tecken behöver man tänka på att grundämnet klor består av molekyler med två atomer, \\(\\ce{Cl2}\\). Formeln måste därför balanseras, som du lärde dig i delkapitlet om balansering:' },
+        { typ: 'text', text: 'I Standardtexten skrevs bildningen av koksalt med ord. Med kemiska tecken behöver man tänka på att grundämnet klor består av molekyler med två atomer, \\(\\ce{Cl2}\\)⁠. Formeln måste därför balanseras, som du lärde dig i delkapitlet om balansering:' },
         { typ: 'text', text: '\\[\\ce{2 Na + Cl2 -> 2 NaCl}\\]' },
         { typ: 'text', text: 'Två natriumatomer och två kloratomer finns på båda sidor om pilen. Formeln stämmer alltså med materiaprincipen.' },
         { typ: 'rubrik', text: 'Jod i saltet' },

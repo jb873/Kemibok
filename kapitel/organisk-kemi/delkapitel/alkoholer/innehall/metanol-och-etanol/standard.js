@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'metanol', titel: 'Metanol är den enklaste alkoholen',
       block: [
         { typ: 'rubrik', text: 'En kolatom och en hydroxylgrupp' },
-        { typ: 'text', text: 'Metanol har formeln \\(\\ce{CH3OH}\\): en kolatom, fyra väteatomer och en syreatom. Tre av väteatomerna sitter på kolatomen och den fjärde i hydroxylgruppen. Metanol är alltså metan där en väteatom har bytts mot en OH-grupp.' },
+        { typ: 'text', text: 'Metanol har formeln \\(\\ce{CH3OH}\\)⁠: en kolatom, fyra väteatomer och en syreatom. Tre av väteatomerna sitter på kolatomen och den fjärde i hydroxylgruppen. Metanol är alltså metan där en väteatom har bytts mot en OH-grupp.' },
         { typ: 'rubrik', text: 'Metanol kallas träsprit' },
         { typ: 'text', text: 'Förr framställdes metanol genom torrdestillation av trä, som du läste om i texten om kol och naturgas. Därför fick den det äldre namnet *träsprit*. I dag framställs metanol i industrin ur två gaser:' },
         { typ: 'text', text: '\\[\\text{kolmonoxid} + \\text{vätgas} \\rightarrow \\text{metanol}\\]' },
@@ -84,9 +84,9 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Metanol, \\(\\ce{CH3OH}\\), kallas träsprit. I dag tillverkas den av kolmonoxid och vätgas. Den används som råvara, lösningsmedel och bränsle.',
+          'Metanol, \\(\\ce{CH3OH}\\)⁠, kallas träsprit. I dag tillverkas den av kolmonoxid och vätgas. Den används som råvara, lösningsmedel och bränsle.',
           'Metanol är mycket giftig. Kroppen omvandlar den till myrsyra, som kan ge blindhet.',
-          'Etanol, \\(\\ce{C2H5OH}\\), bildas när jäst omvandlar socker utan syre. Jäsningen stannar vid omkring 12–15 procent. Etanol kan också framställas ur eten och vatten.',
+          'Etanol, \\(\\ce{C2H5OH}\\)⁠, bildas när jäst omvandlar socker utan syre. Jäsningen stannar vid omkring 12–15 procent. Etanol kan också framställas ur eten och vatten.',
           'Etanol är ett bra lösningsmedel, eftersom molekylen har en polär och en opolär del. Teknisk sprit är denaturerad, så att den inte går att dricka.',
           'Etanol och metanol ger mindre energi än bensin, eftersom molekylerna redan innehåller syre.'
         ] },

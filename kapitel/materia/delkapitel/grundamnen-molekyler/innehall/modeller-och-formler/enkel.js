@@ -39,7 +39,7 @@ Bok.niva('enkel', {
       id: 'formler', titel: 'Formler beskriver molekyler med bokstäver och siffror',
       block: [
         { typ: 'rubrik', text: 'Summaformeln räknar atomerna' },
-        { typ: 'text', text: 'En *summaformel* talar om vilka atomer en molekyl har och hur många det finns av varje. Vattnets summaformel är \\(\\ce{H2O}\\): två väteatomer och en syreatom. Koldioxid är \\(\\ce{CO2}\\): en kolatom och två syreatomer. Metan är \\(\\ce{CH4}\\): en kolatom och fyra väteatomer. Ammoniak är \\(\\ce{NH3}\\): en kväveatom och tre väteatomer.' },
+        { typ: 'text', text: 'En *summaformel* talar om vilka atomer en molekyl har och hur många det finns av varje. Vattnets summaformel är \\(\\ce{H2O}\\)⁠: två väteatomer och en syreatom. Koldioxid är \\(\\ce{CO2}\\)⁠: en kolatom och två syreatomer. Metan är \\(\\ce{CH4}\\)⁠: en kolatom och fyra väteatomer. Ammoniak är \\(\\ce{NH3}\\)⁠: en kväveatom och tre väteatomer.' },
         { typ: 'rubrik', text: 'Men summaformeln visar inte formen' },
         { typ: 'text', text: 'Summaformeln säger bara hur många atomer det finns. Den säger ingenting om vilka atomer som sitter ihop med vilka.' },
         { typ: 'rubrik', text: 'Strukturformeln visar vem som sitter ihop med vem' },
@@ -57,13 +57,13 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Räkneord från grekiskan' },
         { typ: 'text', text: 'Många namn på kemiska föreningar innehåller små räkneord från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. De kallas *räkneord*.' },
         { typ: 'rubrik', text: 'Så läser du namnet' },
-        { typ: 'text', text: 'Räkneordet står precis framför det atomslag som det räknar. Kolmonoxid, CO, har en syreatom. Koldioxid, \\(\\ce{CO2}\\), har två syreatomer. Svaveltrioxid, \\(\\ce{SO3}\\), har tre syreatomer. Koltetraklorid, \\(\\ce{CCl4}\\), har fyra kloratomer. Räkneordet säger alltså samma sak som den lilla siffran i formeln.' },
+        { typ: 'text', text: 'Räkneordet står precis framför det atomslag som det räknar. Kolmonoxid, CO, har en syreatom. Koldioxid, \\(\\ce{CO2}\\)⁠, har två syreatomer. Svaveltrioxid, \\(\\ce{SO3}\\)⁠, har tre syreatomer. Koltetraklorid, \\(\\ce{CCl4}\\)⁠, har fyra kloratomer. Räkneordet säger alltså samma sak som den lilla siffran i formeln.' },
         // [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-c3.svg', bredd: 440, hojd: 154, beskrivning: 'Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.', bildtext: 'Mono är ett, di är två, tri är tre och tetra är fyra. Räkna atomerna och jämför.' },
         { typ: 'rubrik', text: 'Ingen etta först' },
         { typ: 'text', text: 'Framför det första atomslaget brukar man inte skriva ”mono”. Det heter koldioxid, inte monokoldioxid, fast det bara finns en kolatom.' },
         { typ: 'rubrik', text: 'Några föreningar har egna namn' },
-        { typ: 'text', text: 'Vissa vanliga föreningar har namn som inte följer reglerna: vatten, \\(\\ce{H2O}\\), metan, \\(\\ce{CH4}\\), och ammoniak, \\(\\ce{NH3}\\). Där får du läsa antalet i formeln i stället.' },
+        { typ: 'text', text: 'Vissa vanliga föreningar har namn som inte följer reglerna: vatten, \\(\\ce{H2O}\\)⁠, metan, \\(\\ce{CH4}\\)⁠, och ammoniak, \\(\\ce{NH3}\\)⁠. Där får du läsa antalet i formeln i stället.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
@@ -73,7 +73,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Pinn-kul-modellen visar atomer som kulor och bindningar som pinnar. Kalottmodellen visar molekylens form. Kol är svart, väte vitt, syre rött och kväve blått.',
-          'Summaformeln visar antalet atomer, till exempel \\(\\ce{CH4}\\). Strukturformeln visar hur de sitter ihop, till exempel H–O–H.',
+          'Summaformeln visar antalet atomer, till exempel \\(\\ce{CH4}\\)⁠. Strukturformeln visar hur de sitter ihop, till exempel H–O–H.',
           'Väte har ett streck, syre två, kväve tre och kol fyra.',
           'Mono, di, tri, tetra och penta betyder ett, två, tre, fyra och fem. Koldioxid har två syreatomer.'
         ] },

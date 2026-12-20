@@ -37,8 +37,8 @@ Bok.niva('standard', {
       id: 'formler', titel: 'Formler beskriver molekyler med bokstäver och siffror',
       block: [
         { typ: 'rubrik', text: 'Summaformeln visar vilka atomer som finns' },
-        { typ: 'text', text: 'En *summaformel* visar vilka atomslag som finns i en molekyl och hur många atomer det finns av varje slag. Vatten har summaformeln \\(\\ce{H2O}\\) och koldioxid har summaformeln \\(\\ce{CO2}\\). Tvåan i \\(\\ce{H2O}\\) hör till H och visar att det finns två väteatomer. Tvåan i \\(\\ce{CO2}\\) hör till O och visar att det finns två syreatomer.' },
-        { typ: 'text', text: 'Metan har summaformeln \\(\\ce{CH4}\\). En metanmolekyl innehåller alltså en kolatom och fyra väteatomer. Ammoniak har summaformeln \\(\\ce{NH3}\\) och innehåller en kväveatom och tre väteatomer per molekyl. Summaformeln ger oss antalen, men visar inte hur atomerna sitter ihop.' },
+        { typ: 'text', text: 'En *summaformel* visar vilka atomslag som finns i en molekyl och hur många atomer det finns av varje slag. Vatten har summaformeln \\(\\ce{H2O}\\) och koldioxid har summaformeln \\(\\ce{CO2}\\)⁠. Tvåan i \\(\\ce{H2O}\\) hör till H och visar att det finns två väteatomer. Tvåan i \\(\\ce{CO2}\\) hör till O och visar att det finns två syreatomer.' },
+        { typ: 'text', text: 'Metan har summaformeln \\(\\ce{CH4}\\)⁠. En metanmolekyl innehåller alltså en kolatom och fyra väteatomer. Ammoniak har summaformeln \\(\\ce{NH3}\\) och innehåller en kväveatom och tre väteatomer per molekyl. Summaformeln ger oss antalen, men visar inte hur atomerna sitter ihop.' },
         { typ: 'rubrik', text: 'Strukturformeln visar hur atomerna sitter ihop' },
         { typ: 'text', text: 'I en *strukturformel* skrivs varje atom med sin kemiska beteckning. Varje streck står för en bindning. Vattnets strukturformel skrivs H–O–H. Den visar att de två väteatomerna är bundna till syreatomen. Formeln ritas ofta på en rak rad även om vattenmolekylen är böjd.' },
         { typ: 'text', text: 'I metanets strukturformel står kolatomen i mitten. Från den går ett streck till var och en av de fyra väteatomerna. När vi ritar strukturformler för de vanliga molekylerna i det här avsnittet har väte alltid ett streck. Syre har två, kväve har tre och kol har fyra. Varför atomerna bildar det antalet bindningar kommer i ett senare delkapitel.' },
@@ -51,12 +51,12 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Räkneord talar om antalet' },
         { typ: 'text', text: 'Många namn på kemiska föreningar innehåller *räkneord* från grekiskan. ”Mono” betyder ett, ”di” betyder två, ”tri” betyder tre, ”tetra” betyder fyra och ”penta” betyder fem. Räkneordet står framför den del av namnet som det gäller.' },
-        { typ: 'text', text: 'I kolmonoxid, CO, visar ”mono” att molekylen innehåller en syreatom. I koldioxid, \\(\\ce{CO2}\\), visar ”di” att molekylen innehåller två syreatomer. Räkneordet ”mono” brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara ”kol”.' },
-        { typ: 'text', text: 'I svaveltrioxid, \\(\\ce{SO3}\\), visar ”tri” att det finns tre syreatomer. I koltetraklorid, \\(\\ce{CCl4}\\), står ”tetra” framför ”klorid” och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.' },
+        { typ: 'text', text: 'I kolmonoxid, CO, visar ”mono” att molekylen innehåller en syreatom. I koldioxid, \\(\\ce{CO2}\\)⁠, visar ”di” att molekylen innehåller två syreatomer. Räkneordet ”mono” brukar utelämnas framför det första atomslaget i namnet. Därför börjar båda namnen med bara ”kol”.' },
+        { typ: 'text', text: 'I svaveltrioxid, \\(\\ce{SO3}\\)⁠, visar ”tri” att det finns tre syreatomer. I koltetraklorid, \\(\\ce{CCl4}\\)⁠, står ”tetra” framför ”klorid” och visar att det finns fyra kloratomer. Räkneordet och den nedsänkta siffran ger alltså samma information.' },
         // [BILD C3: räkneorden i kolmonoxid, koldioxid, svaveltrioxid och koltetraklorid]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-c3.svg', bredd: 440, hojd: 154, beskrivning: 'Fyra molekyler. Kolmonoxid med en kolatom och en syreatom. Koldioxid med en kolatom och två syreatomer. Svaveltrioxid med en svavelatom och tre syreatomer. Koltetraklorid med en kolatom och fyra kloratomer.', bildtext: 'Räkneordet i namnet och den lilla siffran i formeln visar samma sak.' },
         { typ: 'rubrik', text: 'Vissa föreningar har egna namn' },
-        { typ: 'text', text: 'En del vanliga föreningar har egna namn som saknar räkneord. Hit hör vatten, \\(\\ce{H2O}\\), metan, \\(\\ce{CH4}\\), och ammoniak, \\(\\ce{NH3}\\). Namnet ammoniak anger exempelvis inget antal. Det kan vi i stället läsa av i summaformeln, där trean efter H visar att det finns tre väteatomer i varje ammoniakmolekyl.' },
+        { typ: 'text', text: 'En del vanliga föreningar har egna namn som saknar räkneord. Hit hör vatten, \\(\\ce{H2O}\\)⁠, metan, \\(\\ce{CH4}\\)⁠, och ammoniak, \\(\\ce{NH3}\\)⁠. Namnet ammoniak anger exempelvis inget antal. Det kan vi i stället läsa av i summaformeln, där trean efter H visar att det finns tre väteatomer i varje ammoniakmolekyl.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
@@ -66,9 +66,9 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En pinn-kul-modell visar atomerna som kulor och bindningarna som pinnar. En kalottmodell visar molekylens form. Färgerna är överenskomna: kol svart, väte vitt, syre rött, kväve blått.',
-          'En summaformel visar vilka atomer som finns och hur många, till exempel \\(\\ce{CH4}\\). En strukturformel visar hur de sitter ihop, till exempel H–O–H.',
+          'En summaformel visar vilka atomer som finns och hur många, till exempel \\(\\ce{CH4}\\)⁠. En strukturformel visar hur de sitter ihop, till exempel H–O–H.',
           'I strukturformler har väte ett streck, syre två, kväve tre och kol fyra.',
-          'Räkneorden mono, di, tri, tetra och penta i ett namn visar antalet atomer: koldioxid, \\(\\ce{CO2}\\), har två syreatomer.'
+          'Räkneorden mono, di, tri, tetra och penta i ett namn visar antalet atomer: koldioxid, \\(\\ce{CO2}\\)⁠, har två syreatomer.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

@@ -49,7 +49,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Kolatomen lämnar inte ifrån sig elektroner och tar inte upp några. I stället delar den elektroner med andra atomer. Två atomer delar ett elektronpar mellan sig. Det kallas en *kovalent bindning* (elektronparbindning). Du har läst om det i delkapitlet om kemiska bindningar.' },
         { typ: 'text', text: 'Kolatomen delar fyra elektronpar. Då har den åtta elektroner i det yttersta skalet. Kolatomen har alltså fyra bindningar.' },
         { typ: 'rubrik', text: 'Metan är det enklaste exemplet' },
-        { typ: 'text', text: 'I metan sitter en kolatom ihop med fyra väteatomer. Varje väteatom bidrar med en bindning, och kolatomen får sina fyra. Metan skrivs \\(\\ce{CH4}\\).' },
+        { typ: 'text', text: 'I metan sitter en kolatom ihop med fyra väteatomer. Varje väteatom bidrar med en bindning, och kolatomen får sina fyra. Metan skrivs \\(\\ce{CH4}\\)⁠.' },
         { typ: 'rubrik', text: 'Bindningarna kan fördelas på olika sätt' },
         { typ: 'text', text: 'De fyra bindningarna behöver inte gå till fyra olika atomer.' },
         { typ: 'text', text: 'Ibland delar två atomer på två elektronpar i stället för ett. Det kallas en *dubbelbindning* och räknas som två bindningar. Delar de på tre par blir det en *trippelbindning*, som räknas som tre.' },
@@ -57,8 +57,8 @@ Bok.niva('enkel', {
         // [BILD A3: befintlig k1-a3, Fyra bindningar kan fördelas olika, oförändrad]
         { typ: 'figur', namn: 'bild', bild: 'img/k1-a3.svg', bredd: 760, hojd: 276, beskrivning: 'Tre molekyler med två kolatomer vardera. I den första sitter kolatomerna ihop med ett streck och bär tre väteatomer var, i den andra med två streck och två väteatomer var, i den tredje med tre streck och en väteatom var. Vid varje molekyl står en uträkning som ger fyra.', bildtext: 'Samma två kolatomer, tre sorters bindning. Kolatomen har alltid fyra bindningar — men de kan fördelas olika.' },
         { typ: 'rubrik', text: 'Samma molekyl kan skrivas på flera sätt' },
-        { typ: 'text', text: 'Du har redan mött två sorters formler. *Summaformeln|summaformel* visar vilka atomer som finns med och hur många av varje. Propan skrivs \\(\\ce{C3H8}\\). Den kallas också molekylformel. *Strukturformeln|strukturformel* visar bindningarna som streck.' },
-        { typ: 'text', text: 'När molekylerna blir stora blir strukturformlerna jobbiga att rita. Då kan man skriva en *kondenserad formel*. Där skriver man varje kolatom med sina väteatomer direkt efter. Propan blir \\(\\ce{CH3CH2CH3}\\). Då ser man i vilken ordning atomerna sitter, utan att rita alla streck.' },
+        { typ: 'text', text: 'Du har redan mött två sorters formler. *Summaformeln|summaformel* visar vilka atomer som finns med och hur många av varje. Propan skrivs \\(\\ce{C3H8}\\)⁠. Den kallas också molekylformel. *Strukturformeln|strukturformel* visar bindningarna som streck.' },
+        { typ: 'text', text: 'När molekylerna blir stora blir strukturformlerna jobbiga att rita. Då kan man skriva en *kondenserad formel*. Där skriver man varje kolatom med sina väteatomer direkt efter. Propan blir \\(\\ce{CH3CH2CH3}\\)⁠. Då ser man i vilken ordning atomerna sitter, utan att rita alla streck.' },
         // [BILD A2: propan skriven på tre sätt, struktur: summaformeln C₃H₈, strukturformeln med alla bindningar utritade och den kondenserade formeln CH₃CH₂CH₃, bredvid varandra med namnen under. Ersätter v1:s bild ”Metan skriven på tre sätt”, som upprepade Materia m3-c2]
         { typ: 'figur', namn: 'bild', bild: 'img/k1-a2.svg', bredd: 760, hojd: 250, beskrivning: 'Propan skriven på tre sätt: summaformeln C₃H₈, en strukturformel där tre kolatomer i rad binder åtta väteatomer, och den kondenserade formeln CH₃CH₂CH₃.', bildtext: 'Tre sätt att skriva samma molekyl, propan.' }
       ]

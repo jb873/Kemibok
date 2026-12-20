@@ -36,7 +36,7 @@ Bok.niva('enkel', {
         // [BILD A1: natriumatom och natriumjon, kloratom och kloridjon, med antal protoner och elektroner och laddningen räknad som protoner minus elektroner, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m5-a1.svg', bredd: 440, hojd: 162, beskrivning: 'Skalmodeller av natriumatom och natriumjon samt kloratom och kloridjon med antal protoner och elektroner. Natriumjonen har laddningen plus ett och kloridjonen minus ett.', bildtext: 'Natriumjonen har en elektron för lite och kloridjonen en för mycket.' },
         { typ: 'rubrik', text: 'Laddningen skrivs uppe till höger' },
-        { typ: 'text', text: 'Laddningen skrivs lite upphöjt efter det kemiska tecknet. Natriumjonen skrivs \\(\\ce{Na+}\\) och kloridjonen \\(\\ce{Cl-}\\). Siffran 1 skrivs inte ut, bara plus eller minus. Är laddningen två skriver man en tvåa före tecknet, som i \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\).' }
+        { typ: 'text', text: 'Laddningen skrivs lite upphöjt efter det kemiska tecknet. Natriumjonen skrivs \\(\\ce{Na+}\\) och kloridjonen \\(\\ce{Cl-}\\)⁠. Siffran 1 skrivs inte ut, bara plus eller minus. Är laddningen två skriver man en tvåa före tecknet, som i \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\)⁠.' }
       ]
     },
     {
@@ -84,7 +84,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Sammansatta joner' },
         { typ: 'text', text: 'En *sammansatt jon* består av flera atomer som sitter ihop. Hela gruppen har en gemensam laddning. Hydroxidjonen \\(\\ce{OH-}\\) består av en syreatom och en väteatom. Minustecknet gäller båda tillsammans. Ammoniumjonen \\(\\ce{NH4+}\\) är en sammansatt jon som är positiv.' },
         { typ: 'rubrik', text: 'Många slutar på -⁠at' },
-        { typ: 'text', text: 'Många sammansatta joner med syre i slutar på -⁠at: nitratjon \\(\\ce{NO3-}\\), sulfatjon \\(\\ce{SO4^2-}\\), karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\). Nitrat, fosfat och ammonium möter du igen i kapitlet om kretslopp och övergödning.' },
+        { typ: 'text', text: 'Många sammansatta joner med syre i slutar på -⁠at: nitratjon \\(\\ce{NO3-}\\)⁠, sulfatjon \\(\\ce{SO4^2-}\\)⁠, karbonatjon \\(\\ce{CO3^2-}\\) och fosfatjon \\(\\ce{PO4^3-}\\)⁠. Nitrat, fosfat och ammonium möter du igen i kapitlet om kretslopp och övergödning.' },
         { typ: 'rubrik', text: 'Plus och minus dras till varandra' },
         { typ: 'text', text: 'Positiva och negativa joner dras till varandra. Det läser du mer om i texten om jonbindning.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
@@ -96,7 +96,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'En jon är en atom som har lämnat eller tagit upp elektroner. Laddningen är protoner minus elektroner.',
-          'Laddningen skrivs upphöjd: \\(\\ce{Na+}\\), \\(\\ce{Cl-}\\), \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\).',
+          'Laddningen skrivs upphöjd: \\(\\ce{Na+}\\)⁠, \\(\\ce{Cl-}\\)⁠, \\(\\ce{Mg^2+}\\) och \\(\\ce{O^2-}\\)⁠.',
           'Natrium lämnar en elektron till klor. Då får båda jonerna fullt yttersta skal, ädelgasstruktur.',
           'Metaller blir positiva joner och icke-metaller negativa. Gruppen i periodiska systemet visar laddningen.',
           'Enkla negativa joner slutar på -⁠id, som kloridjon. Sammansatta joner består av flera atomer, och många slutar på -⁠at.'

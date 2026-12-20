@@ -43,8 +43,8 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Formeln för koksalt är NaCl. Det betyder inte att jonerna sitter ihop två och två. Alla jonerna sitter i det stora mönstret. Formeln visar att det finns lika många natriumjoner som kloridjoner. Ett salt består alltså inte av molekyler.' },
         { typ: 'rubrik', text: 'Plus och minus blir noll' },
         { typ: 'text', text: 'Ett salt är inte laddat. Plus och minus tar ut varandra. Därför bestämmer jonernas laddning hur många joner det behövs av varje sort.' },
-        { typ: 'text', text: 'Kalciumjonen har laddningen plus två. Kloridjonen har minus ett. Det behövs två kloridjoner för att ta ut en kalciumjon. Formeln blir \\(\\ce{CaCl2}\\).' },
-        { typ: 'text', text: 'Natriumjonen har laddningen plus ett. Oxidjonen har minus två. Det behövs två natriumjoner för att ta ut en oxidjon. Formeln blir \\(\\ce{Na2O}\\).' },
+        { typ: 'text', text: 'Kalciumjonen har laddningen plus två. Kloridjonen har minus ett. Det behövs två kloridjoner för att ta ut en kalciumjon. Formeln blir \\(\\ce{CaCl2}\\)⁠.' },
+        { typ: 'text', text: 'Natriumjonen har laddningen plus ett. Oxidjonen har minus två. Det behövs två natriumjoner för att ta ut en oxidjon. Formeln blir \\(\\ce{Na2O}\\)⁠.' },
         // [BILD B2: laddningarna tar ut varandra, en kalciumjon (2+) med två kloridjoner (1− var) ger CaCl₂ och två natriumjoner (1+ var) med en oxidjon (2−) ger Na₂O, summan noll under varje, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m5-b2.svg', bredd: 440, hojd: 142, beskrivning: 'En kalciumjon med laddningen plus två och två kloridjoner med minus ett ger kalciumklorid. Två natriumjoner med plus ett och en oxidjon med minus två ger natriumoxid. Summan blir noll.', bildtext: 'Plus och minus ska bli noll.' },
         { typ: 'text', text: 'Den lilla siffran visar hur många joner det finns av den sorten. Laddningarna skrivs inte ut i saltets formel.' },
@@ -94,7 +94,7 @@ Bok.niva('enkel', {
         { typ: 'punkter', punkter: [
           'Jonbindning är dragningen mellan positiva och negativa joner. Ett ämne med jonbindningar kallas jonförening eller salt.',
           'Jonerna sitter i ett mönster, en jonkristall.',
-          'Formeln för ett salt visar hur många joner det finns av varje sort. Plus och minus tar ut varandra, som i \\(\\ce{CaCl2}\\) och \\(\\ce{Na2O}\\).',
+          'Formeln för ett salt visar hur många joner det finns av varje sort. Plus och minus tar ut varandra, som i \\(\\ce{CaCl2}\\) och \\(\\ce{Na2O}\\)⁠.',
           'Saltets namn börjar med den positiva jonen: natriumklorid.',
           'Salter smälter först vid hög temperatur, är spröda och leder ström när de är smälta eller lösta i vatten.'
         ] },

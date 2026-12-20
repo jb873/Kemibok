@@ -45,8 +45,8 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Ett enda saltkorn innehåller väldigt många joner. Ett salt består alltså inte av molekyler.' },
         { typ: 'rubrik', text: 'Laddningarna tar ut varandra' },
         { typ: 'text', text: 'Trots att ett salt består av laddade partiklar är saltet som helhet oladdat. De positiva och negativa laddningarna tar ut varandra. Därför avgör jonernas laddningar hur många joner av varje sort som behövs.' },
-        { typ: 'text', text: 'I kalciumklorid har kalciumjonen \\(\\ce{Ca^2+}\\) laddningen plus två. Kloridjonen \\(\\ce{Cl-}\\) har laddningen minus ett. Det behövs därför två kloridjoner för varje kalciumjon. Formeln blir \\(\\ce{CaCl2}\\).' },
-        { typ: 'text', text: 'I natriumoxid har natriumjonen \\(\\ce{Na+}\\) laddningen plus ett. Oxidjonen \\(\\ce{O^2-}\\) har laddningen minus två. Det behövs därför två natriumjoner för varje oxidjon. Formeln blir \\(\\ce{Na2O}\\).' },
+        { typ: 'text', text: 'I kalciumklorid har kalciumjonen \\(\\ce{Ca^2+}\\) laddningen plus två. Kloridjonen \\(\\ce{Cl-}\\) har laddningen minus ett. Det behövs därför två kloridjoner för varje kalciumjon. Formeln blir \\(\\ce{CaCl2}\\)⁠.' },
+        { typ: 'text', text: 'I natriumoxid har natriumjonen \\(\\ce{Na+}\\) laddningen plus ett. Oxidjonen \\(\\ce{O^2-}\\) har laddningen minus två. Det behövs därför två natriumjoner för varje oxidjon. Formeln blir \\(\\ce{Na2O}\\)⁠.' },
         // [BILD B2: laddningarna tar ut varandra, en kalciumjon (2+) med två kloridjoner (1− var) ger CaCl₂ och två natriumjoner (1+ var) med en oxidjon (2−) ger Na₂O, summan noll under varje, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m5-b2.svg', bredd: 440, hojd: 142, beskrivning: 'En kalciumjon med laddningen plus två och två kloridjoner med minus ett ger kalciumklorid. Två natriumjoner med plus ett och en oxidjon med minus två ger natriumoxid. Summan blir noll.', bildtext: 'Jonernas laddningar avgör hur många joner av varje sort saltet innehåller.' },
         { typ: 'text', text: 'De små siffrorna visar förhållandet mellan antalet joner. Jonernas laddningar skrivs inte ut i saltets formel.' },

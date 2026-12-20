@@ -35,7 +35,7 @@ Bok.niva('enkel', {
           'De delar på sina två elektroner. Det blir ett elektronpar.',
           'Båda elektronerna räknas till båda atomerna. Nu har varje väteatom två elektroner, som ädelgasen helium.'
         ] },
-        { typ: 'text', text: 'Molekylen skrivs \\(\\ce{H2}\\).' },
+        { typ: 'text', text: 'Molekylen skrivs \\(\\ce{H2}\\)⁠.' },
         { typ: 'rubrik', text: 'Klorgas' },
         { typ: 'text', text: 'Så här bildas en klormolekyl:' },
         { typ: 'numrerad', punkter: [
@@ -43,7 +43,7 @@ Bok.niva('enkel', {
           'Två kloratomer ger en elektron var till ett gemensamt elektronpar.',
           'Varje kloratom har nu sex egna och två gemensamma elektroner. Det blir åtta, som ädelgasen argon.'
         ] },
-        { typ: 'text', text: 'Molekylen skrivs \\(\\ce{Cl2}\\).' },
+        { typ: 'text', text: 'Molekylen skrivs \\(\\ce{Cl2}\\)⁠.' },
         // [BILD C1: två väteatomer bildar vätgasmolekylen och två kloratomer bildar klormolekylen, förlopp: 1. två fria atomer med alla elektroner i det yttersta skalet utritade (väte 1, klor 7), 2. skalen går in i varandra och en elektron från varje atom bildar ett gemensamt elektronpar i överlappet, 3. molekylen där varje atoms yttersta skal visar alla sina elektroner så att det går att räkna till fullt skal (väte: 2, klor: 6 egna + 2 gemensamma = 8), strukturformeln H–H respektive Cl–Cl bredvid. Inre skal ritas tunnare]
         { typ: 'figur', namn: 'bild', bild: 'img/m5-c1.svg', bredd: 440, hojd: 250, beskrivning: 'Två väteatomer och två kloratomer bildar molekyler genom att dela på ett elektronpar. I molekylerna har varje väteatom två elektroner och varje kloratom åtta i yttersta skalet. Strukturformlerna H–H och Cl–Cl står bredvid.', bildtext: 'Det gemensamma paret räknas till båda atomerna. Då blir båda skalen fulla.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: i en kovalent bindning delar två atomer på ett elektronpar, och då får båda fullt yttersta skal.' }

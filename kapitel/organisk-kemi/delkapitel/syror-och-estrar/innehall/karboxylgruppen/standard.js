@@ -36,7 +36,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Namnet slutar på -⁠syra' },
         { typ: 'text', text: 'Namnen bygger på samma stammar som alkanerna och alkoholerna: metan, metanol, metansyra och etan, etanol, etansyra. Sedan följer propansyra och butansyra. Ändelsen -⁠syra visar att ämnet är en organisk syra. Ett annat namn på gruppen är *karboxylsyror|karboxylsyra*, efter karboxylgruppen.' },
         { typ: 'text', text: 'Flera av de enklaste syrorna har äldre namn som används oftare i vardagen. Metansyra kallas myrsyra, etansyra kallas ättiksyra, propansyra kallas propionsyra och butansyra kallas smörsyra. Det är värt att lära sig båda namnen, eftersom du kommer att möta dem om vartannat.' },
-        { typ: 'text', text: 'Ättiksyra har summaformeln \\(\\ce{C2H4O2}\\). Den säger hur många atomer det finns av varje slag, men inte var karboxylgruppen sitter. Därför skrivs organiska syror oftast med kondenserad formel, som \\(\\ce{CH3COOH}\\). Där syns karboxylgruppen sist i formeln.' }
+        { typ: 'text', text: 'Ättiksyra har summaformeln \\(\\ce{C2H4O2}\\)⁠. Den säger hur många atomer det finns av varje slag, men inte var karboxylgruppen sitter. Därför skrivs organiska syror oftast med kondenserad formel, som \\(\\ce{CH3COOH}\\)⁠. Där syns karboxylgruppen sist i formeln.' }
       ]
     },
     {
@@ -59,10 +59,10 @@ Bok.niva('standard', {
       id: 'vatejon', titel: 'Organiska syror lämnar ifrån sig vätejoner',
       block: [
         { typ: 'rubrik', text: 'Väteatomen i karboxylgruppen kan lossna' },
-        { typ: 'text', text: 'I delkapitlet om joner såg du att en atom blir en jon när den lämnar ifrån sig eller tar upp elektroner. En väteatom har bara en elektron. Lämnar den ifrån sig elektronen blir kvar en positiv jon, \\(\\ce{H+}\\). Den kallas *vätejon*.' },
+        { typ: 'text', text: 'I delkapitlet om joner såg du att en atom blir en jon när den lämnar ifrån sig eller tar upp elektroner. En väteatom har bara en elektron. Lämnar den ifrån sig elektronen blir kvar en positiv jon, \\(\\ce{H+}\\)⁠. Den kallas *vätejon*.' },
         { typ: 'text', text: 'Hos en organisk syra är det väteatomen i karboxylgruppens OH-del som kan lossna som vätejon. Elektronen stannar kvar i resten av molekylen. För ättiksyra blir det:' },
         { typ: 'text', text: '\\[\\ce{CH3COOH -> CH3COO- + H+}\\]' },
-        { typ: 'text', text: 'Kvar blir en negativ jon, \\(\\ce{CH3COO-}\\). Den kallas *etanoatjon*, men det äldre namnet *acetatjon* används oftare. Andra organiska syror bildar sina egna negativa joner på samma sätt.' },
+        { typ: 'text', text: 'Kvar blir en negativ jon, \\(\\ce{CH3COO-}\\)⁠. Den kallas *etanoatjon*, men det äldre namnet *acetatjon* används oftare. Andra organiska syror bildar sina egna negativa joner på samma sätt.' },
         // [BILD K4: ny k5-a1, Ättiksyra lämnar en vätejon. Efter förebild i SK s. 132. Ättiksyramolekylen som strukturformel till vänster, med karboxylgruppen inringad. Pil åt höger. Till höger acetatjonen, där syreatomen som förlorat väteatomen har ett minustecken, och bredvid en separat vätejon märkt H⁺ med plustecken. Under: ”ättiksyra”, ”acetatjon”, ”vätejon”. Syret i karboxylgruppen rött som i k5-l2. Alt: ”Ättiksyra delas i en acetatjon med negativ laddning och en vätejon med positiv laddning. Väteatomen som lossnar satt på syret i karboxylgruppen.” Bildtext Standard: ”Väteatomen på karboxylgruppens syre lossnar som vätejon. Elektronen stannar kvar, och resten blir en negativ jon.” Bildtext Enkel: ”Vätejonen lossnar. Resten av molekylen blir en negativ jon.”]
         { typ: 'figur', namn: 'bild', bild: 'img/k5-a1.svg', bredd: 720, hojd: 176, beskrivning: 'Ättiksyra delas i en acetatjon med negativ laddning och en vätejon med positiv laddning. Väteatomen som lossnar satt på syret i karboxylgruppen.', bildtext: 'Väteatomen på karboxylgruppens syre lossnar som vätejon. Elektronen stannar kvar, och resten blir en negativ jon.' },
         { typ: 'rubrik', text: 'Vätejonerna ger den sura smaken' },
@@ -71,7 +71,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Bara en del av molekylerna lämnar sin vätejon' },
         { typ: 'text', text: 'De flesta organiska syror är *svaga syror|svag syra*. Det betyder att bara en liten del av molekylerna lämnar ifrån sig sin vätejon. De flesta molekylerna finns kvar hela i lösningen. I en *stark syra*, som saltsyra, lämnar nästan alla molekyler ifrån sig sin vätejon.' },
         // [BILD K5: befintlig k5-l4, Svag syra i vatten. Ändras: oxoniumjonen märkt H₃O⁺ byts mot en vätejon märkt H⁺. Proportionerna står kvar (tjugo hela molekyler mot en jon av varje slag). Alt och bildtexter: ”oxoniumjon” → ”vätejon”. Bildtext Standard oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l4.svg', bredd: 900, hojd: 400, beskrivning: 'Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en acetatjon och en vätejon.', bildtext: 'I en svag syra är de flesta molekylerna oförändrade vid varje given tidpunkt.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l4.svg', bredd: 790, hojd: 400, beskrivning: 'Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en acetatjon och en vätejon.', bildtext: 'I en svag syra är de flesta molekylerna oförändrade vid varje given tidpunkt.' },
         { typ: 'text', text: 'Svag betyder inte ofarlig. Hur farlig en syra är beror också på hur *koncentrerad* den är, alltså hur mycket syra det finns i lösningen. Vinäger med omkring 5 procent ättiksyra går att äta, men koncentrerad ättiksyra fräter. Det gäller åt andra hållet också. Saltsyra är en stark syra, men den finns utspädd i magsäcken och används i små mängder som tillsats i livsmedel.' },
         { typ: 'text', text: 'I text D möter du acetatjonen igen. Där bildar de negativa jonerna från organiska syror salter, och ett av dem är tvål.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
@@ -85,7 +85,7 @@ Bok.niva('standard', {
           'En organisk syra har en karboxylgrupp, COOH, i änden av kolkedjan. I karboxylgruppen sitter en dubbelbunden syreatom och en hydroxylgrupp på samma kolatom.',
           'Namnen slutar på -⁠syra: metansyra (myrsyra), etansyra (ättiksyra), propansyra (propionsyra), butansyra (smörsyra).',
           'Ättiksyra bildas när etanol reagerar med syre från luften. Så blir vin till vinäger.',
-          'En organisk syra kan lämna ifrån sig väteatomen i karboxylgruppen som en vätejon, \\(\\ce{H+}\\). Kvar blir en negativ jon, till exempel acetatjonen.',
+          'En organisk syra kan lämna ifrån sig väteatomen i karboxylgruppen som en vätejon, \\(\\ce{H+}\\)⁠. Kvar blir en negativ jon, till exempel acetatjonen.',
           'Vätejonerna gör ämnet surt. De flesta organiska syror är svaga syror: bara en liten del av molekylerna lämnar sin vätejon.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -32,11 +32,11 @@ Bok.niva('standard', {
         { typ: 'numrerad', punkter: [
           'Från syrans karboxylgrupp lämnar OH-delen.',
           'Från alkoholens hydroxylgrupp lämnar väteatomen.',
-          'OH och H bildar tillsammans en vattenmolekyl, \\(\\ce{H2O}\\).'
+          'OH och H bildar tillsammans en vattenmolekyl, \\(\\ce{H2O}\\)⁠.'
         ] },
-        { typ: 'text', text: 'När vattnet har lämnat binds syrans kolatom till syreatomen från alkoholen. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs med kondenserad formel \\(\\ce{CH3COOCH2CH3}\\). Den första delen, \\(\\ce{CH3CO}\\), kommer från ättiksyran. Den sista delen, \\(\\ce{OCH2CH3}\\), kommer från etanolen.' },
+        { typ: 'text', text: 'När vattnet har lämnat binds syrans kolatom till syreatomen från alkoholen. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs med kondenserad formel \\(\\ce{CH3COOCH2CH3}\\)⁠. Den första delen, \\(\\ce{CH3CO}\\)⁠, kommer från ättiksyran. Den sista delen, \\(\\ce{OCH2CH3}\\)⁠, kommer från etanolen.' },
         // [BILD K1: befintlig k5-l9, Esterbildningen. Ändras: estern skrivs CH₃COOCH₂CH₃ i stället för CH₃–COO–CH₂–CH₃. Ordreaktionen under bilden skrivs med → i stället för ⇌: ”alkohol + organisk syra → ester + vatten”. ”Titta efter” utgår. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 960, hojd: 720, beskrivning: 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning.', bildtext: 'När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 730, hojd: 625, beskrivning: 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning.', bildtext: 'När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.' },
         { typ: 'text', text: 'Räkna atomerna. Ättiksyra har två kolatomer, fyra väteatomer och två syreatomer. Etanol har två kolatomer, sex väteatomer och en syreatom. Tillsammans blir det fyra kolatomer, tio väteatomer och tre syreatomer. Estern har fyra kolatomer, åtta väteatomer och två syreatomer, och vattnet har resten: två väteatomer och en syreatom.' },
         { typ: 'rubrik', text: 'Svavelsyra gör reaktionen snabbare' },
         { typ: 'text', text: 'Blandar man bara en alkohol och en organisk syra går förestringen långsamt. Därför tillsätter man ofta lite svavelsyra. Svavelsyran är en *katalysator*. Den får reaktionen att gå snabbare utan att själv förbrukas, som katalysatorn du läste om i texten om förbränningen.' }
@@ -67,7 +67,7 @@ Bok.niva('standard', {
         { typ: 'text', text: '\\[\\text{glycerol} + \\text{tre fettsyror} \\rightarrow \\text{fett} + \\text{tre vattenmolekyler}\\]' },
         { typ: 'text', text: 'En vattenmolekyl lämnar för varje esterbindning. Ett fett är alltså en ester med tre esterbindningar. Mer om fetterna kommer i delkapitlet om livets molekyler.' },
         // [BILD K4: befintlig k5-l10, Fettmolekylen. Ändras: ordreaktionen under bilden → ”glycerol + tre fettsyror → fett + tre vattenmolekyler”, och noten om tre vattenmolekyler står kvar. ”Titta efter” utgår. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 960, hojd: 432, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Varje esterbindning bildades genom att en vattenmolekyl lämnade. Tre bindningar betyder tre vattenmolekyler.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 960, hojd: 444, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Varje esterbindning bildades genom att en vattenmolekyl lämnade. Tre bindningar betyder tre vattenmolekyler.' },
         { typ: 'rubrik', text: 'Esterbindningen kan brytas igen' },
         { typ: 'text', text: 'Reaktionen kan också gå åt andra hållet. Med vatten och rätt förutsättningar kan esterbindningen brytas, så att estern delas i en alkohol och en organisk syra igen. Det behövs i text D, där fett blir tvål.' },
         { typ: 'rubrik', text: 'Biodiesel är en ester' },

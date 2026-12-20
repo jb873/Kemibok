@@ -27,7 +27,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: 'Natriumatomens valenselektron sitter ensam i det tredje skalet, långt från kärnan. Innanför den ligger två fulla skal, och de skärmar av mycket av kärnans dragning. Därför lämnar den elektronen atomen lätt.' },
         { typ: 'text', text: 'Natriumjonen har elektronerna 2, 8. Nästa elektron skulle behöva komma från det fulla andra skalet, som ligger mycket närmare kärnan. Där drar kärnans 11 protoner hårt i elektronerna. Det krävs mycket mer energi för att ta bort en elektron därifrån än vad som frigörs i vanliga kemiska reaktioner. Därför stannar natrium vid plus ett. Magnesium har två valenselektroner och stannar på samma sätt vid plus två.' },
         { typ: 'rubrik', text: 'Övergångsmetallerna följer inte gruppregeln' },
-        { typ: 'text', text: 'Regeln att gruppen visar laddningen gäller huvudgrupperna. Övergångsmetallerna i mitten av periodiska systemet kan ofta bilda joner med olika laddning. Järn bildar både \\(\\ce{Fe^2+}\\) och \\(\\ce{Fe^3+}\\), och koppar bildar både \\(\\ce{Cu+}\\) och \\(\\ce{Cu^2+}\\). Järnets grupp, grupp 8, säger alltså inget om vilken laddning jonen får. Vilken jon som bildas beror på vilket ämne järnet reagerar med.' }
+        { typ: 'text', text: 'Regeln att gruppen visar laddningen gäller huvudgrupperna. Övergångsmetallerna i mitten av periodiska systemet kan ofta bilda joner med olika laddning. Järn bildar både \\(\\ce{Fe^2+}\\) och \\(\\ce{Fe^3+}\\)⁠, och koppar bildar både \\(\\ce{Cu+}\\) och \\(\\ce{Cu^2+}\\)⁠. Järnets grupp, grupp 8, säger alltså inget om vilken laddning jonen får. Vilken jon som bildas beror på vilket ämne järnet reagerar med.' }
       ]
     },
     {
@@ -58,7 +58,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Natrium stannar vid plus ett eftersom nästa elektron skulle behöva tas från ett fullt skal nära kärnan. Det kräver mycket mer energi.',
-          'Gruppregeln gäller huvudgrupperna. Övergångsmetaller kan bilda flera joner, till exempel \\(\\ce{Fe^2+}\\) och \\(\\ce{Fe^3+}\\).',
+          'Gruppregeln gäller huvudgrupperna. Övergångsmetaller kan bilda flera joner, till exempel \\(\\ce{Fe^2+}\\) och \\(\\ce{Fe^3+}\\)⁠.',
           'En positiv jon är mindre än sin atom, eftersom det yttersta skalet försvinner. En negativ jon är större, eftersom fler elektroner stöter bort varandra.',
           'Nervsignaler bygger på att natriumjoner och kaliumjoner flyttar sig genom nervcellens yta.'
         ] },

@@ -41,7 +41,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Namnet slutar på -⁠syra' },
         { typ: 'text', text: 'Namnen bygger på samma stammar som förut: metan, metanol, metansyra. Etan, etanol, etansyra. Sedan kommer propansyra och butansyra. Ändelsen -⁠syra visar att det är en organisk syra.' },
         { typ: 'text', text: 'De enklaste syrorna har också äldre namn, som används oftare i vardagen. Metansyra heter myrsyra. Etansyra heter ättiksyra. Propansyra heter propionsyra. Butansyra heter smörsyra. Lär dig båda namnen, för du kommer att möta dem om vartannat.' },
-        { typ: 'text', text: 'Ättiksyra skrivs oftast \\(\\ce{CH3COOH}\\). Då syns karboxylgruppen sist i formeln.' }
+        { typ: 'text', text: 'Ättiksyra skrivs oftast \\(\\ce{CH3COOH}\\)⁠. Då syns karboxylgruppen sist i formeln.' }
       ]
     },
     {
@@ -66,7 +66,7 @@ Bok.niva('enkel', {
       id: 'vatejon', titel: 'Organiska syror lämnar ifrån sig vätejoner',
       block: [
         { typ: 'rubrik', text: 'Vätejonen lossnar' },
-        { typ: 'text', text: 'En väteatom har bara en elektron. Lämnar den ifrån sig elektronen blir den en positiv jon, \\(\\ce{H+}\\). Den kallas *vätejon*. Du minns från delkapitlet om joner att en atom blir en jon när den lämnar ifrån sig elektroner.' },
+        { typ: 'text', text: 'En väteatom har bara en elektron. Lämnar den ifrån sig elektronen blir den en positiv jon, \\(\\ce{H+}\\)⁠. Den kallas *vätejon*. Du minns från delkapitlet om joner att en atom blir en jon när den lämnar ifrån sig elektroner.' },
         { typ: 'text', text: 'I en organisk syra kan väteatomen i karboxylgruppens OH-del lossna som vätejon. Elektronen stannar kvar i resten av molekylen. Därför blir resten en negativ jon. För ättiksyra blir det:' },
         { typ: 'text', text: '\\[\\ce{CH3COOH -> CH3COO- + H+}\\]' },
         { typ: 'text', text: 'Den negativa jonen \\(\\ce{CH3COO-}\\) kallas *acetatjon*. Ett annat namn är *etanoatjon*.' },
@@ -79,7 +79,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'De flesta organiska syror är *svaga syror|svag syra*. Det betyder att bara några få av molekylerna lämnar ifrån sig sin vätejon. De flesta molekylerna finns kvar hela.' },
         { typ: 'text', text: 'I en *stark syra*, som saltsyra, lämnar nästan alla molekyler ifrån sig sin vätejon.' },
         // [BILD K5: befintlig k5-l4, Svag syra i vatten. Ändras som i Standard. Bildtext Enkel: ”oxoniumjon” → ”vätejon”, annars oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l4.svg', bredd: 900, hojd: 400, beskrivning: 'Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en acetatjon och en vätejon.', bildtext: 'Bara en av tjugo molekyler har avgett sin vätejon. Resten är hela.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l4.svg', bredd: 790, hojd: 400, beskrivning: 'Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln: ättiksyra blir en acetatjon och en vätejon.', bildtext: 'Bara en av tjugo molekyler har avgett sin vätejon. Resten är hela.' },
         { typ: 'rubrik', text: 'Svag betyder inte ofarlig' },
         { typ: 'text', text: 'Ordet svag säger hur många molekyler som lämnar sin vätejon. Det säger inte hur farligt ämnet är. Det beror också på hur *koncentrerad* syran är, alltså hur mycket syra det finns i vattnet.' },
         { typ: 'text', text: 'Vinäger har omkring 5 procent ättiksyra, och den kan du äta. Koncentrerad ättiksyra fräter. Saltsyra är en stark syra, men utspädd finns den i magsäcken.' },
@@ -95,7 +95,7 @@ Bok.niva('enkel', {
           'En organisk syra har en karboxylgrupp, COOH, i änden av kolkedjan.',
           'Namnen slutar på -⁠syra. Myrsyra, ättiksyra, propionsyra och smörsyra är de vardagliga namnen på de fyra första.',
           'Ättiksyra bildas när etanol reagerar med syre från luften. Så blir vin till vinäger.',
-          'En organisk syra kan lämna ifrån sig en vätejon, \\(\\ce{H+}\\). Det är vätejonerna som gör ämnet surt.',
+          'En organisk syra kan lämna ifrån sig en vätejon, \\(\\ce{H+}\\)⁠. Det är vätejonerna som gör ämnet surt.',
           'Organiska syror är svaga syror. Bara några få molekyler lämnar sin vätejon.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

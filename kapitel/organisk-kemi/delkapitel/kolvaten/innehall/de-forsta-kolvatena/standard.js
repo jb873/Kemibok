@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'metan', titel: 'Metan är det enklaste kolvätet',
       block: [
         { typ: 'rubrik', text: 'Metan har en enda kolatom' },
-        { typ: 'text', text: 'Metan är det enklaste av alla kolväten. Summaformeln är \\(\\ce{CH4}\\): en kolatom och fyra väteatomer. Något enklare kolväte finns inte, och därför står metan först i alkanserien.' },
+        { typ: 'text', text: 'Metan är det enklaste av alla kolväten. Summaformeln är \\(\\ce{CH4}\\)⁠: en kolatom och fyra väteatomer. Något enklare kolväte finns inte, och därför står metan först i alkanserien.' },
         { typ: 'rubrik', text: 'Metan bildas där syret tagit slut' },
         { typ: 'text', text: 'Metan bildas när organiskt material bryts ner i miljöer med lite eller inget syre. Döda växtdelar, gödsel och annat organiskt material bryts då ner av mikroorganismer på ett sätt som ger metan. Därför kallas gasen ibland *sumpgas*.' },
         { typ: 'text', text: 'Sådana syrefria miljöer finns i kärr, mossar, bottenslam, risfält och soptippar. Bubblor som stiger ur ett gyttjigt kärr innehåller ofta metan. Kolatomerna i den metanen kom en gång från luften, genom fotosyntesen.' },
@@ -42,10 +42,10 @@ Bok.niva('standard', {
       id: 'gasol', titel: 'Etan, propan och butan används som bränslen',
       block: [
         { typ: 'rubrik', text: 'Etan finns i naturgas och används i industrin' },
-        { typ: 'text', text: 'Det näst enklaste kolvätet är etan, \\(\\ce{C2H6}\\). Det finns ofta tillsammans med metan i naturgas.' },
+        { typ: 'text', text: 'Det näst enklaste kolvätet är etan, \\(\\ce{C2H6}\\)⁠. Det finns ofta tillsammans med metan i naturgas.' },
         { typ: 'text', text: 'Etan används sällan som bränsle i vardagen. I stället är det en viktig råvara i industrin, där ämnet byggs om till andra kolföreningar, bland annat eten, som används vid tillverkning av plast. Etan är alltså viktigt inte för att vi eldar med det, utan för att det är en utgångspunkt för annan kemisk industri.' },
         { typ: 'rubrik', text: 'Propan och butan blir gasol' },
-        { typ: 'text', text: 'Efter etan kommer propan, \\(\\ce{C3H8}\\), och butan, \\(\\ce{C4H10}\\). Båda är gaser vid vanligt tryck, men de har en egenskap som gör dem användbara: de övergår till vätska under måttligt tryck.' },
+        { typ: 'text', text: 'Efter etan kommer propan, \\(\\ce{C3H8}\\)⁠, och butan, \\(\\ce{C4H10}\\)⁠. Båda är gaser vid vanligt tryck, men de har en egenskap som gör dem användbara: de övergår till vätska under måttligt tryck.' },
         { typ: 'text', text: 'Det är hela idén med *gasol*, som består av propan, butan eller en blandning. I en gasolbehållare är mycket av innehållet flytande, och därför ryms mycket bränsle i liten volym. Gasol används i grillar, campingkök, gasolvärmare och gasolsvetsar. Gasolen i flaskor är i Sverige nästan bara propan, medan en tändare innehåller butan. I en genomskinlig tändare syns butanen som vätska längst ner och gas ovanför. När ventilen öppnas strömmar gas ut, och ny vätska förångas och ersätter den.' },
         // [BILD B6: befintlig k2-b6, Butan i en tändare. Alt och bildtexter oförändrade]
         { typ: 'figur', namn: 'bild', bild: 'img/k2-b6.svg', bredd: 520, hojd: 340, beskrivning: 'En genomskinlig tändare i genomskärning. Nedre delen är fylld med flytande butan, övre delen med gas. Små pilar vid vätskeytan visar att vätska förångas, och en pil upptill visar gas som strömmar ut genom ventilen.', bildtext: 'Under tryck är butan flytande. När ventilen öppnas strömmar gas ut, och ny vätska förångas för att ersätta den.' },
@@ -81,7 +81,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Metan, \\(\\ce{CH4}\\), bildas där organiskt material bryts ner utan syre. Den kallas sumpgas, gruvgas, naturgas eller biogas beroende på var den kommer ifrån.',
+          'Metan, \\(\\ce{CH4}\\)⁠, bildas där organiskt material bryts ner utan syre. Den kallas sumpgas, gruvgas, naturgas eller biogas beroende på var den kommer ifrån.',
           'Metan är en kraftig växthusgas. Blandad med luft kan den explodera.',
           'Etan är en råvara i industrin. Propan och butan blir gasol, som kan förvaras som vätska under tryck.',
           'Kolväten är energirika. När de brinner fullständigt bildas koldioxid och vatten.',
