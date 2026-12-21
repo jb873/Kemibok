@@ -150,15 +150,18 @@ const L3 = {};
 }
 
 // ---------- L5. Myrsyra och ättiksyra (2.1) ----------
+// Bredden 520 (till 2026-12-21: 860, med 120–140 tomma enheter på var sida). Figuren visas i spaltens bredd, så en
+// smalare figur ger större text på sidan: skalan 493/520 = 0,95 mot 0,57 (Joachim 2026-12-21, k5-l5 såg liten ut).
+const L5 = { W: 520, xm: 90, xa: 326 };
 {
-  const W = 860, HH = 330, y = 130;
+  const W = L5.W, HH = 330, y = 130, XM = L5.xm, XA = L5.xa;
   let ut = '';
-  const m1 = myrsyra(200, y); ut += rita(m1, { tag: 'data-molekyl="myrsyra"' });
-  ut += ellips(200 + DX * 0.5, y - DY * 0.45, DX * 2.1, DY * 1.45, 'data-ring="karboxyl" data-molekyl="myrsyra"');
-  const m2 = etansyra(560, y); ut += rita(m2, { tag: 'data-molekyl="attiksyra"' }) + karboxylRing(m2, m2.c2, 'data-molekyl="attiksyra"');
-  ut += `  <ellipse cx="554" cy="${y}" rx="${DX * 0.92}" ry="${DY * 1.4}" fill="none" stroke="${GRA}" stroke-width="1.2" stroke-dasharray="5 4" data-ring="kolkedja"/>\n` + txt(560 - DX * 0.2, y + DY * 1.4 + 18, 'kolkedja', `font-size="12" font-style="italic" fill="${GRA}"`);
-  ut += txt(220, 232, 'metansyra', 'font-size="17" font-weight="bold"') + txt(220, 254, 'myrsyra · HC' + `<tspan fill="${SYRE}">OOH</tspan>`, 'font-size="15"');
-  ut += txt(583, 232, 'etansyra', 'font-size="17" font-weight="bold"') + txt(583, 254, 'ättiksyra · ' + formelO('CH₃COOH'), 'font-size="15"');
+  const m1 = myrsyra(XM, y); ut += rita(m1, { tag: 'data-molekyl="myrsyra"' });
+  ut += ellips(XM + DX * 0.5, y - DY * 0.45, DX * 2.1, DY * 1.45, 'data-ring="karboxyl" data-molekyl="myrsyra"');
+  const m2 = etansyra(XA, y); ut += rita(m2, { tag: 'data-molekyl="attiksyra"' }) + karboxylRing(m2, m2.c2, 'data-molekyl="attiksyra"');
+  ut += `  <ellipse cx="${XA - 6}" cy="${y}" rx="${DX * 0.92}" ry="${DY * 1.4}" fill="none" stroke="${GRA}" stroke-width="1.2" stroke-dasharray="5 4" data-ring="kolkedja"/>\n` + txt(XA - DX * 0.2, y + DY * 1.4 + 18, 'kolkedja', `font-size="12" font-style="italic" fill="${GRA}"`);
+  ut += txt(XM + 20, 232, 'metansyra', 'font-size="17" font-weight="bold"') + txt(XM + 20, 254, 'myrsyra · HC' + `<tspan fill="${SYRE}">OOH</tspan>`, 'font-size="15"');
+  ut += txt(XA + 23, 232, 'etansyra', 'font-size="17" font-weight="bold"') + txt(XA + 23, 254, 'ättiksyra · ' + formelO('CH₃COOH'), 'font-size="15"');
   ut += txt(W / 2, HH - 14, 'hos myrsyra finns ingen kolkedja alls', 'font-size="14" font-style="italic"');
   skriv('k5-l5.svg', W, HH, 'Myrsyra till vänster med en enda kolatom som helt ligger inom den inringade karboxylgruppen. Ättiksyra till höger där en kolatom ligger utanför ringen', ut);
 }
@@ -687,11 +690,11 @@ const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) 
   kolla('L4 enkelpil', /data-formel="vanster"/.test(s) && /data-formel="hoger"/.test(s) && element(s, e => e['data-pil'] === 'reaktion' && e._tag === 'polygon').length === 1 && !/båda hållen/.test(s), 'reaktionsformeln CH₃COOH → CH₃COO⁻ + H⁺ med enkelpil under bägaren');
 }
 { // L5
-  const s = las('k5-l5.svg'); const m1 = myrsyra(200, 130), ring = element(s, e => e['data-ring'] === 'karboxyl' && e['data-molekyl'] === 'myrsyra')[0];
+  const s = las('k5-l5.svg'); const m1 = myrsyra(L5.xm, 130), ring = element(s, e => e['data-ring'] === 'karboxyl' && e['data-molekyl'] === 'myrsyra')[0];
   const inne = m1.atomer.every(a => ((a.x - +ring.cx) / +ring.rx) ** 2 + ((a.y - +ring.cy) / +ring.ry) ** 2 <= 1);
   const e1 = element(s, x => x['data-molekyl'] === 'myrsyra'), e2 = element(s, x => x['data-molekyl'] === 'attiksyra');
   kolla('L5 myrsyra', fmt(m1) === '1 C, 2 H, 2 O' && inne && e1.filter(x => x['data-bind'] === 'C-H').length === 1 && e1.filter(x => x['data-bind'] === 'O-H').length === 1, `${fmt(m1)}; ringen omfattar alla ${m1.atomer.length} atomer; ett väte på kolet, ett på syret`);
-  const m2 = etansyra(560, 130), ring2 = element(s, e => e['data-ring'] === 'karboxyl' && e['data-molekyl'] === 'attiksyra')[0];
+  const m2 = etansyra(L5.xa, 130), ring2 = element(s, e => e['data-ring'] === 'karboxyl' && e['data-molekyl'] === 'attiksyra')[0];
   const ute = m2.atomer.filter(a => ((a.x - +ring2.cx) / +ring2.rx) ** 2 + ((a.y - +ring2.cy) / +ring2.ry) ** 2 > 1);
   kolla('L5 ättiksyra', fmt(m2) === '2 C, 4 H, 2 O' && ute.length === 4 && ute.filter(a => a.t === 'C').length === 1 && element(s, e => e['data-ring'] === 'kolkedja').length === 1, `${fmt(m2)}; utanför karboxylringen: ${ute.map(a => a.t).join('')} (CH₃), markerad med grå ring`);
 }

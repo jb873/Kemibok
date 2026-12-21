@@ -29,7 +29,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Vissa myror sprutar myrsyra när de försvarar sig. Det svider. Du har kanske hört att brännässlor svider av myrsyra. Men brännhåren innehåller mest andra ämnen. Myrsyra finns bara i liten mängd.' },
         { typ: 'text', text: 'Bönder använder myrsyra när de lagrar gräs som djurfoder. Då ruttnar inte gräset.' },
         // [BILD K1: befintlig k5-l5, Myrsyra och ättiksyra. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l5.svg', bredd: 860, hojd: 277, beskrivning: 'Myrsyra till vänster med en enda kolatom som helt ligger inom den inringade karboxylgruppen. Ättiksyra till höger där en kolatom ligger utanför ringen.', bildtext: 'Myrsyra är bara karboxylgruppen. Ättiksyra har en kolatom till.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l5.svg', bredd: 520, hojd: 277, beskrivning: 'Myrsyra till vänster med en enda kolatom som helt ligger inom den inringade karboxylgruppen. Ättiksyra till höger där en kolatom ligger utanför ringen.', bildtext: 'Myrsyra är bara karboxylgruppen. Ättiksyra har en kolatom till.' },
         { typ: 'rubrik', text: 'Ättiksyra' },
         { typ: 'text', text: 'Etansyra kallas oftast *ättiksyra*. Formeln är \\(\\ce{CH3COOH}\\)⁠. Den har två kolatomer.' },
         { typ: 'text', text: 'Ättiksyra ger vinäger dess sura smak. Vinäger har ungefär 5 procent ättiksyra. *Ättika* har 12 procent och *ättiksprit* 24 procent. Vi lägger in sill, gurka och rödbetor i ättika. Ättiksyra finns också i ketchup och dressing.' },
