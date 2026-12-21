@@ -38,7 +38,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Smörsyra' },
         { typ: 'text', text: 'Butansyra kallas oftast *smörsyra*. Den har fyra kolatomer. Smörsyra luktar illa. Det är den du känner när smör har blivit gammalt, och den finns i svett.' },
         // [BILD K2: ny k5-b1, De fyra första organiska syrorna. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 943, hojd: 606, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 943, hojd: 638, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.' }
       ]
     },
     {

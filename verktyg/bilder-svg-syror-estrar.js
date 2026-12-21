@@ -396,7 +396,7 @@ const NY = {};   // molekyldata för kontrollerna
 // Minst 12 px figurtext på sidan (2026-12-21): samma fem kolumner, raderna 130 höga (bredden bestämmer då skalan, inte
 // maxhöjden) och användningen bruten på tre rader. Kolumnerna så breda som texten i 23 kräver: 943 bred, skala 0,523, 12 px.
 {
-  const KX = [8, 129, 441, 605, 747, 935], W = 943, TOP = 12, RUB = 62, RH = 130, HH = TOP + RUB + 4 * RH + 14, FT = 23;
+  const KX = [8, 129, 441, 605, 747, 935], W = 943, TOP = 12, RUB = 62, RH = 138, HH = TOP + RUB + 4 * RH + 14, FT = 23;
   let ut = rekt(KX[0], TOP, KX[5] - KX[0], RUB, SIGN, 'data-del="rubrikrad"');
   [['antal', 'kolatomer'], ['strukturformel och', 'kondenserad formel'], ['systematiskt', 'namn'], ['vardagligt', 'namn'], ['finns i eller', 'används till']].forEach((r, i) => {
     const x = (KX[i] + KX[i + 1]) / 2; r.forEach((t, k) => { ut += txt(x, TOP + 26 + k * 25, t, `font-size="${FT}" font-weight="bold" fill="#fff"`); }); });
@@ -405,7 +405,7 @@ const NY = {};   // molekyldata för kontrollerna
   const mitt = i => (KX[i] + KX[i + 1]) / 2;
   NY.b1 = [];
   rader.forEach(([n, f, sys, vard, anv], i) => {
-    const r0 = TOP + RUB + i * RH, y = r0 + 62, yt = r0 + RH / 2 + 6;
+    const r0 = TOP + RUB + i * RH, y = r0 + 64, yt = r0 + RH / 2 + 6;
     const m = syraN(n, mitt(1) + 41, y); NY.b1.push({ n, m, f });
     ut += rita(m, { tag: `data-rad="${n}"` }) + karboxylRing(m, m.ck, `data-rad="${n}"`);
     ut += txt(mitt(0), yt, String(n), `font-size="${FT}" font-weight="bold" data-rad="${n}" data-kolumn="1"`) + txt(mitt(1), r0 + RH - 6, formelO(f), `font-size="${FT}" data-rad="${n}" data-kolumn="2" data-formel="kondenserad"`);
