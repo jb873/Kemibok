@@ -1,35 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" role="img" aria-labelledby="t">
   <title id="t">Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden.</title>
-  <g data-genomskarning="land">
-  <path d="M0 118H226L252 130L278.93 156H0Z" fill="#b08a5c" data-del="jord"/>
-  <path d="M0 156H278.93L310 186H440V232H0Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-del="berggrund"/>
-  <path d="M0 118H226L252 130L310 186" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="markyta"/>
-  <path d="M104 118Q130 138 156 118Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-del="sjo"/>
-  <path d="M156 116.5H226L243.33 124.5V127.5L226 120.5H156Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="a"/>
+  <defs>
+    <linearGradient id="h3b3-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h3b3-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h3b3-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h3b3-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h3b3-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h3b3-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h3b3-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h3b3-jord)" data-lager="jord"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h3b3-porer)" data-lager="grundvatten"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h3b3-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
   </g>
-  <g data-genomskarning="hav">
-  <path d="M243.33 126H440V186H310Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="hav"/>
+  <ellipse cx="548" cy="508" rx="64" ry="15" fill="#303030" data-del="fossila"/>
+  <path d="M366 341 L382 314 L406 304 L430 312 L446 341Z" fill="#f6f4ec" stroke="#9fadb2" stroke-width="1.5" data-del="kalksten-vittrar" data-hinder="366 304 446 341"/>
+  <path d="M660 530 H880 V556 H672Z" fill="#f6f4ec" stroke="#c3ced2" stroke-width="1" data-del="kalksten"/>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h3b3-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <path d="M296 178H440V186H310Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="0.8" data-del="sediment"/>
-  <path d="M114 122Q130 131 146 122" fill="none" stroke="#8A8A8A" stroke-width="3" data-del="sediment-sjo"/>
-  <ellipse cx="96" cy="186" rx="62" ry="8" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1" data-del="fossila"/>
-  <path d="M310 186H440V204H319Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" data-del="kalksten"/>
-  <text x="379" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-kalksten="1">kalksten</text>
-  <text x="358" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> döda rester</text>
-  <text x="358" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">begravs</text>
-  <text x="8" y="224" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> fossila bränslen och kalksten bildas</text>
-  <text x="434" y="224" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="end">miljontals år</text>
-  <path d="M8 118L34 84H44L70 118Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-del="vulkan"/>
-  <line x1="39" y1="80" x2="39" y2="57.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="39,50 42.6,57.2 35.4,57.2" fill="#2d4a35" data-pil="1" />
-  <path d="M162 116L172 100L190 96L204 116Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-del="kalksten-vittrar"/>
-  <text x="183" y="88" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">vittrad kalksten</text>
-  <line x1="204" y1="110" x2="239" y2="118.33" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" data-vittring="1"/>
-  <polygon points="246,120 238.16,121.83 239.83,114.83" fill="#2d4a35" data-pil="1" data-vittring="1"/>
-  <text x="8" y="26" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> vulkaner och vittring</text>
-  <polygon points="91.5,178 91.5,54.5 97.5,54.5 87,40 76.5,54.5 82.5,54.5 82.5,178" fill="#5a9668" data-bredd="9" data-genvag="1"/>
-  <rect x="79" y="72" width="16" height="46" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.5" data-del="skorsten"/>
-  <rect x="77" y="68" width="20" height="6" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1" data-del="skorsten"/>
-  <text x="104" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> förbränning</text>
-  <text x="104" y="69" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="start">några årtionden</text>
+  <path d="M660 523 H880 V530 H660Z" fill="#8f9d8c" data-del="doda-rester"/>
+  <path d="M852 388 L852 487.84" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="kol"  data-spets="852 516"/>
+  <polygon points="852,516 835.85,488.84 868.15,488.84" fill="#303030" data-pilspets="1"/>
+  <path d="M852 516 C852 556 830 568 780 568 L660 568 C620 568 610 540 570 540 L220 540 C189.2 540 172.63 534.07 166.64 519.47" fill="none" stroke="#1f1f1f" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="10 7" data-led="2" data-tunn="1" data-langsam="berg" data-amne="kol"  data-spets="164 504"/>
+  <polygon points="164,504 175.74,516.91 157.2,520.07" fill="#1f1f1f" data-pilspets="1"/>
+  <path d="M164 504 L164 150 C164 104 196 82 250 82 L790 82 C834 82 852 110 852 160 L852 351.4" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="kol" data-via="hav" data-spets="852 380"/>
+  <polygon points="852,380 835.85,352.4 868.15,352.4" fill="#303030" data-pilspets="1"/>
+  <path d="M440 336 C470 348 540 350 600 354 L652.7 388.1" fill="none" stroke="#303030" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="vittring" data-amne="kol"  data-spets="668 398"/>
+  <polygon points="668,398 647.7,397.67 659.38,379.62" fill="#303030" data-pilspets="1"/>
+  <path d="M548 494 L548 120.14" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-genvag="1" data-amne="kol"  data-spets="548 92"/>
+  <polygon points="548,92 564.15,119.14 531.85,119.14" fill="#303030" data-pilspets="1"/>
+  <g data-del="kraftverk" data-hinder="504 222 580 340">
+  <rect x="504" y="298" width="76" height="42" fill="#9fadb2"/>
+  <rect x="514" y="310" width="12" height="12" fill="#dde3e5"/>
+  <rect x="560" y="310" width="12" height="12" fill="#dde3e5"/>
+  <rect x="539" y="230" width="18" height="70" fill="#c3ced2"/>
+  <rect x="536" y="222" width="24" height="9" fill="#6b4f35"/>
+  </g>
+  <g data-del="vulkan" data-hinder="96 210 220 340">
+  <path d="M96 341 L148 216 L178 216 L220 341Z" fill="#94714e"/>
+  <path d="M148 216 L154 226 L172 226 L178 216Z" fill="#6b4f35"/>
+  </g>
+  <g data-steg-grupp="1">
+  <circle cx="826" cy="440" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="826" y="447.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="803" y="448" fill="#ffffff" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">döda rester</text>
+  <text x="803" y="475" fill="#ffffff" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">begravs</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="210" cy="582" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="210" y="589.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="233" y="590" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">fossila bränslen och kalksten bildas</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="206" cy="140" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="206" y="147.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="229" y="148" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">vulkaner och vittring</text>
+  </g>
+  <g data-steg-grupp="4">
+  <circle cx="578" cy="160" r="16" fill="#5a9668" data-steg="4"/>
+  <text x="578" y="167.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="601" y="168" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">förbränning</text>
+  <text x="601" y="195" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">några årtionden</text>
+  </g>
+  <text x="700" y="592" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">miljontals år</text>
+  <text x="676" y="549" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kalksten</text>
+  <text x="406" y="268" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">vittrad</text>
+  <text x="406" y="295" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kalksten</text>
 </svg>

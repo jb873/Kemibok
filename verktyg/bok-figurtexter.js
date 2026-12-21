@@ -358,7 +358,7 @@ module.exports = {
   'h3-a1': {
     "standard": "Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.",
     "enkel": "Följ siffrorna. Vattnet går från havet upp i luften, ner som regn och tillbaka till havet.",
-    "alt": "Vattnets kretslopp i sex steg: avdunstning från hav, sjö och träd, kondensation till moln, nederbörd över land, ytvatten i å och sjö, grundvatten i marken och vatten som rinner tillbaka till havet."
+    "alt": "Vattnets kretslopp i sex steg: vatten avdunstar från havet och kondenserar till ett moln, vinden för molnet in över land, nederbörd faller över fjället, ytvatten rinner i bäck, sjö och å, grundvatten rör sig långsamt i marken och vattnet rinner tillbaka till havet."
   },
   'h3-a2': {
     "standard": "Molekylerna har olika fart. En molekyl i ytan som får en tillräckligt hård knuff slits loss och blir gas.",
@@ -404,7 +404,7 @@ module.exports = {
   'h3-c2': {
     "standard": "Bakterier står för de viktigaste stegen: kvävefixering, nitrifikation och denitrifikation. Nitrat kan också sköljas ut med vattnet.",
     "enkel": "Följ siffrorna. Kvävet går från luften via bakterierna till växter och djur, och tillbaka till luften.",
-    "alt": "Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En streckad pil visar nitrat som sköljs ut till vattnet."
+    "alt": "Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet."
   },
   'h3-c3': {
     "standard": "När mer kväve tillförs än skörden och denitrifikationen för bort, läcker överskottet ut med vattnet.",
@@ -428,8 +428,8 @@ module.exports = {
   },
   'h3-d4': {
     "standard": "Människan har gjort fosforns kretslopp till en enkelriktad väg. Slam och urin kan föra en del av fosforn tillbaka till åkrarna.",
-    "enkel": "Siffrorna visar vägen till havet. Den gröna pilen visar vägen tillbaka.",
-    "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin."
+    "enkel": "Siffrorna visar vägen till havet. Den tunnare bågen visar vägen tillbaka.",
+    "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin."
   },
   'm5-a1': {
     "standard": "Laddningen är antalet protoner minus antalet elektroner. Kärnan är densamma i atomen och jonen.",

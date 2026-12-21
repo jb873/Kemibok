@@ -1,44 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 142" width="440" height="142" role="img" aria-labelledby="t">
-  <title id="t">Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin.</title>
-  <g data-steg="1">
-  <text x="36" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">1</text>
-  <text x="36" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >gruva:</text>
-  <text x="36" y="74" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >fosfatmalm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-labelledby="t">
+  <title id="t">Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin.</title>
+  <g data-nod="station-1" data-nodruta="59 48 91 80">
+  <g data-steg-grupp="1">
+  <circle cx="75" cy="64" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="75" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="75" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">gruva:</text>
+  <text x="75" y="129" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">fosfatmalm</text>
   </g>
-  <line x1="48" y1="29" x2="96.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="104,29 96.8,32.6 96.8,25.4" fill="#2d4a35" data-pil="1" />
-  <g data-steg="2">
-  <text x="116" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">2</text>
-  <text x="116" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >konstgödsel</text>
   </g>
-  <line x1="128" y1="29" x2="164.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="172,29 164.8,32.6 164.8,25.4" fill="#2d4a35" data-pil="1" />
-  <g data-steg="3">
-  <text x="184" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">3</text>
-  <text x="184" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >åker</text>
+  <g data-nod="station-2" data-nodruta="206 48 238 80">
+  <g data-steg-grupp="2">
+  <circle cx="222" cy="64" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="222" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="222" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">konstgödsel</text>
   </g>
-  <line x1="196" y1="29" x2="216.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="224,29 216.8,32.6 216.8,25.4" fill="#2d4a35" data-pil="1" />
-  <g data-steg="4">
-  <text x="236" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">4</text>
-  <text x="236" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >mat</text>
   </g>
-  <line x1="248" y1="29" x2="276.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="284,29 276.8,32.6 276.8,25.4" fill="#2d4a35" data-pil="1" />
-  <g data-steg="5">
-  <text x="296" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">5</text>
-  <text x="296" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >avlopp</text>
+  <g data-nod="station-3" data-nodruta="353 48 385 80">
+  <g data-steg-grupp="3">
+  <circle cx="369" cy="64" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="369" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="369" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">åker</text>
   </g>
-  <line x1="308" y1="29" x2="366.8" y2="29" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="374,29 366.8,32.6 366.8,25.4" fill="#2d4a35" data-pil="1" />
-  <g data-steg="6">
-  <text x="386" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#5a9668">6</text>
-  <text x="386" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >sjöar och</text>
-  <text x="386" y="74" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" >hav</text>
   </g>
-  <text x="436" y="96" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" text-anchor="end">förlorad som resurs</text>
-  <path d="M296 66C296 118 184 118 184 74" fill="none" stroke="#5a9668" stroke-width="3" data-tillbaka="1"/>
-  <line x1="184" y1="82" x2="184" y2="78" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-tillbaka="1"/>
-  <polygon points="184,66 190,78 178,78" fill="#5a9668" data-tillbaka="1"/>
-  <text x="240" y="132"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#5a9668">slam och urin tillbaka till åkern</text>
+  <g data-nod="station-4" data-nodruta="500 48 532 80">
+  <g data-steg-grupp="4">
+  <circle cx="516" cy="64" r="16" fill="#5a9668" data-steg="4"/>
+  <text x="516" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="516" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">mat</text>
+  </g>
+  </g>
+  <g data-nod="station-5" data-nodruta="647 48 679 80">
+  <g data-steg-grupp="5">
+  <circle cx="663" cy="64" r="16" fill="#5a9668" data-steg="5"/>
+  <text x="663" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
+  <text x="663" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">avlopp</text>
+  </g>
+  </g>
+  <g data-nod="station-6" data-nodruta="794 48 826 80">
+  <g data-steg-grupp="6">
+  <circle cx="810" cy="64" r="16" fill="#5a9668" data-steg="6"/>
+  <text x="810" y="71.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="6">6</text>
+  <text x="810" y="102" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">sjöar och</text>
+  <text x="810" y="129" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">hav</text>
+  </g>
+  </g>
+  <path d="M99 64 L172.23 64" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="fosfor" data-via="station-2" data-spets="200 64"/>
+  <polygon points="200,64 173.23,80.15 173.23,47.85" fill="#FF8000" data-pilspets="1"/>
+  <path d="M246 64 L319.23 64" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-amne="fosfor" data-via="station-3" data-spets="347 64"/>
+  <polygon points="347,64 320.23,80.15 320.23,47.85" fill="#FF8000" data-pilspets="1"/>
+  <path d="M393 64 L466.23 64" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="fosfor" data-via="station-4" data-spets="494 64"/>
+  <polygon points="494,64 467.23,80.15 467.23,47.85" fill="#FF8000" data-pilspets="1"/>
+  <path d="M540 64 L613.23 64" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="4" data-amne="fosfor" data-via="station-5" data-spets="641 64"/>
+  <polygon points="641,64 614.23,80.15 614.23,47.85" fill="#FF8000" data-pilspets="1"/>
+  <path d="M687 64 L760.23 64" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="5" data-amne="fosfor" data-via="station-6" data-spets="788 64"/>
+  <polygon points="788,64 761.23,80.15 761.23,47.85" fill="#FF8000" data-pilspets="1"/>
+  <text x="874" y="160" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">förlorad som</text>
+  <text x="874" y="187" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">resurs</text>
+  <path d="M663 116 C663 213.76 403.22 219.63 372.05 130.27" fill="none" stroke="#FF8000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="tillbaka" data-amne="fosfor"  data-spets="369 112"/>
+  <polygon points="369,112 382.49,127.52 361.28,131.06" fill="#FF8000" data-pilspets="1"/>
+  <text x="516" y="238" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">slam och urin tillbaka till åkern</text>
 </svg>

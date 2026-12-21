@@ -30,7 +30,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'När nederbörden når marken tar vattnet olika vägar. En del avdunstar igen. En del rinner av på markytan till bäckar, åar och sjöar. Vatten i sjöar och vattendrag kallas *ytvatten*. En del sjunker ner genom marken och fyller hålrummen mellan jordkorn och sprickorna i berget. Det blir *grundvatten*. Grundvattnet rör sig långsamt och kommer fram i källor, sjöar och vattendrag. Växter tar upp vatten från marken med rötterna. Snö och is kan lagra vatten länge innan det smälter.' },
         { typ: 'text', text: 'Både ytvattnet och grundvattnet rinner till sist ut i havet, i bäckar, åar och älvar. Där kan vattnet avdunsta igen, och kretsloppet börjar om.' },
         // [BILD A1: vattnets kretslopp, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 440, hojd: 232, beskrivning: 'Vattnets kretslopp i sex steg: avdunstning från hav, sjö och träd, kondensation till moln, nederbörd över land, ytvatten i å och sjö, grundvatten i marken och vatten som rinner tillbaka till havet.', bildtext: 'Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 880, hojd: 560, beskrivning: 'Vattnets kretslopp i sex steg: vatten avdunstar från havet och kondenserar till ett moln, vinden för molnet in över land, nederbörd faller över fjället, ytvatten rinner i bäck, sjö och å, grundvatten rör sig långsamt i marken och vattnet rinner tillbaka till havet.', bildtext: 'Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.' }
       ]
     },
     {

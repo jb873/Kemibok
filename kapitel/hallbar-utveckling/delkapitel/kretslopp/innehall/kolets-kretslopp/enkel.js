@@ -50,7 +50,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\text{druvsocker} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{vatten} + \\text{energi}\\]' },
         { typ: 'text', text: 'När växter och djur dör tar *nedbrytare|nedbrytare* hand om dem. Det är till exempel bakterier och svampar. De bryter ner det döda, och då bildas också koldioxid. När du eldar ved kommer kolet i veden tillbaka till luften som koldioxid. Trädet tog upp det kolet för inte så länge sedan. Därför hör också det till det korta kretsloppet.' },
         // [BILD B2: kolets snabba kretslopp, återanvänd k1-a10]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-b2.svg', bredd: 440, hojd: 254, beskrivning: 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.', bildtext: 'Växterna tar upp kolet. Djur och nedbrytare släpper ut det igen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-b2.svg', bredd: 880, hojd: 560, beskrivning: 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning.', bildtext: 'Växterna tar upp kolet. Djur och nedbrytare släpper ut det igen.' },
         { typ: 'rubrik', text: 'Havet och luften byter koldioxid' },
         { typ: 'text', text: 'Koldioxid går hela tiden mellan luften och havet, åt båda hållen. När lika mycket går åt båda hållen är det dynamisk jämvikt. Det har du läst om tidigare.' },
         { typ: 'rubrik', text: 'Ett varv tar några år' },
@@ -67,7 +67,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Långsamt tillbaka' },
         { typ: 'text', text: 'Kolet i berget kommer tillbaka mycket långsamt. Kalksten kan vittra, alltså långsamt brytas ner, och kolet följer då med vattnet till havet. Vulkaner släpper ut koldioxid i luften. Men det tar mycket lång tid.' },
         // [BILD B3: det långa kretsloppet och förbränningen av fossila bränslen, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-b3.svg', bredd: 440, hojd: 232, beskrivning: 'Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden.', bildtext: 'Steg 1–3 tar miljontals år. Steg 4, när vi eldar fossila bränslen, går på några årtionden.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-b3.svg', bredd: 880, hojd: 600, beskrivning: 'Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden.', bildtext: 'Steg 1–3 tar miljontals år. Steg 4, när vi eldar fossila bränslen, går på några årtionden.' },
         { typ: 'rubrik', text: 'Vi tar en genväg' },
         { typ: 'text', text: 'När vi eldar kol, olja och naturgas händer något nytt. Kol som har legat i berget i miljontals år blir koldioxid på bara några årtionden. Vi flyttar alltså kol från det långa kretsloppet till det korta, mycket snabbare än naturen gör. Tänk på tillförsel och bortförsel. Det kommer mer koldioxid till luften än växterna och haven hinner ta upp. Därför blir det mer och mer koldioxid i luften.' },
         // [BILD B4: koldioxid i luften, tillförsel större än bortförsel, struktur]

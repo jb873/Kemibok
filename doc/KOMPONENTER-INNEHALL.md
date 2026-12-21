@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-21 (v1.12)
-**Version:** 1.12 (Kemi)
+**Senast uppdaterad:** 2026-12-21 (v1.13)
+**Version:** 1.13 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -1253,6 +1253,53 @@ tidigt delkapitel kan vara rimligt när boken byggts på.
 
 ---
 
+### 9.6 Kretsloppsbilder (v1.13)
+**🎨 ÄMNESEGET**
+
+Bilderna av ett ämnes kretslopp (Hållbar utveckling 3 *Kretslopp*: h3-a1, h3-b2, h3-b3, h3-c2, h3-d1, h3-d3, h3-d4, och
+Organisk kemi 1:s grundfigur k1-a10) ritas i samma stil (Joachim 2026-12-21, arbetsorder HU-D3 kretsloppsbilder):
+
+1. **Kretsloppet är en sammanhängande väg.** Ämnets väg ritas som en tjock pil (cirka 8–9 px i en bild med bredden
+   880) som går runt hela bilden och sluter sig. Den får inte vara utspridd i små separata pilar. Grenar som är en
+   del av vägen, som ån, ritas tunnare i samma färg.
+2. **Vägen har en egen färg per kretslopp:** vatten `#2f6f9f`, kol CPK `#303030`, kväve CPK `#3050F8`, fosfor CPK
+   `#FF8000`. Färgen dämpas bara om den skär sig mot bakgrunden, och i så fall lika för alla. Långsamma flöden, som
+   grundvatten eller sediment som blir berg, ritas tunnare och streckade i en mörkare ton av samma färg (färgen × 0,65;
+   vatten `#1f4f73`).
+3. **Genomskärningslandskap.** Himlen har en svag toning. Fjällen ligger till vänster och har snö på topparna. Låglandet
+   har en sjö, som aldrig får ligga under ett berg. Skogen har både gran och lövträd, med flera tonade kronor. Havet ligger
+   till höger. Marken är lager med korn: jorden, grundvattnet och berggrunden.
+4. **Grundvatten är vattenfyllda porer i jorden, inte en flod.** Det är samma jordmönster med blå ton, med
+   grundvattenytan som en streckad linje. Det rör sig långsamt, och det visas med tunna streckade pilar.
+5. **Det som händer ritas där det händer.** Molnet bildas över havet där avdunstningen slutar. Vinden för molnet i en
+   båge in över land, och det regnar ur ett grått moln över fjället.
+6. **Siffror och etiketter.** Siffrorna står i gröna cirklar (`#5a9668`) med vit siffra. Etiketterna står bredvid
+   cirkeln och får aldrig ligga över en pil, ett träd eller ett moln. Etikettens text är `#2d4a35`, men vit på hav.
+7. **Ingen ruta med ordet ”djur”, inga klubbträd och inga svarta siluetter.** Växter och djur ritas som enkla men
+   riktiga former: ett träd, en ko, en fågel, en svamp och liknande.
+8. **Övrigt.** Solen är `#e8c547`, och typsnitt, sifferstil och mörkgrönt följer resten av boken. Bilden ska fortfarande
+   vara en modell som visar en mekanism, utan dekor som inte bär innehåll.
+
+**Mått och text.** Bilderna är 880 enheter breda (höjd 560, 600 med berggrundens långa väg, h3-d4 utan landskap 290) och
+visas med skalan 0,56 på sidan; texten är 22 enheter, alltså 12,3 px (LEVERANSGUIDE-KEMI-TILLAGG §4). Bilden utan landskap
+(h3-d4, människans väg för fosforn) är en kedja av stationer i samma vägfärg, med en tunnare båge för vägen tillbaka.
+
+**Kod.** Landskapet, organismerna, vägen och kontrollen ligger i `verktyg/lib-kretslopp.js`, som används av både
+`bilder-svg-materia.js` (h3) och `bilder-svg-kolatomen.js` (k1-a10). Landskapet är detsamma i alla bilder med landskap.
+Kontrollen räknas ur den skrivna filen: mått och skala, minsta text × skala ≥ 12 px, stegen 1 … n, vägens färg och bredd,
+sluten slinga eller sammanhängande kedja, ingen ruta med text, inga svarta siluetter, paletten, etiketterna fria från vägen,
+pilspetsarna, organismerna och varandra (bredden uppskattad som 0,55 × teckengrad per tecken), etikettens färg och unika
+`defs`-id med bildens prefix. Kontrollen ”platt” för de övriga h3-bilderna gäller inte kretsloppsbilderna (de har toning
+och kornmönster). De tidigare versionerna finns i git-historiken och i `img/original/`.
+
+**k1-a10 och h3-b2 ritas med samma kod** (`kolSnabb`). Grundfigurens grupper (9.3) har kvar sina id:n: `landskap`,
+`atmosfar`, `vaxt`, `djur`, `mark`, `pilar`, `utpil` och den tomma `geologisk-slinga`. Utpilen är en blek, streckad
+pil från marken under nedbrytarna ner mot berggrunden – början på kolets långsamma väg – utan etikett. h3-b2 har utpilen tom
+(Joachim 2026-12-10). Materias kontroll jämför grupperna i h3-b2 med k1-a10.svg. Fossila bränslens k3-e2 ritas ur den
+gamla grundfiguren i `kolatomen/img/original/k1-a10.svg` och ser ut som förut.
+
+---
+
 ## DEL 10 — Öva-fliken: tre arbetssätt, flipcards och kortsvar
 **🔗 flikrad och flipcards.js / 🎨 arbetssättsväljare, kortsvar, korttyper**
 
@@ -1448,6 +1495,10 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.13 (2026-12-21):** Ny 9.6 Kretsloppsbilder – kretsloppet som en sammanhängande väg i ämnets färg (vatten,
+  kol, kväve, fosfor) i ett genomskärningslandskap, grundvatten som porer, siffror i gröna cirklar och etiketter fria från
+  vägen (Joachim 2026-12-21, arbetsorder HU-D3 kretsloppsbilder). h3-a1, b2, b3, c2, d1, d3, d4 och k1-a10 omritade med
+  `verktyg/lib-kretslopp.js`; de gamla versionerna i `img/original/`.
 - **v1.12 (2026-12-21):** 9.5 – en kondensationsuppställning kan delas i två figurer med egna storlekar (l9/l9b,
   m3/m3b, m7/m7b), så att figurtexten blir minst 12 px på sidan (Joachim 2026-12-21, arbetsorder Kap2-D6 Livets
   molekyler). Det gemensamma bildmåttet 960 × 720 utgår.

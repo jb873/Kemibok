@@ -1,52 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
-  <title id="t">Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En streckad pil visar nitrat som sköljs ut till vattnet.</title>
-  <g data-genomskarning="land">
-  <path d="M0 118H226L252 130L278.93 156H0Z" fill="#b08a5c" data-del="jord"/>
-  <path d="M0 156H278.93L310 186H440V232H0Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-del="berggrund"/>
-  <path d="M0 118H226L252 130L310 186" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="markyta"/>
-  <path d="M104 118Q130 138 156 118Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-del="sjo"/>
-  <path d="M156 116.5H226L243.33 124.5V127.5L226 120.5H156Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t">
+  <title id="t">Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet.</title>
+  <defs>
+    <linearGradient id="h3c2-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h3c2-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h3c2-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h3c2-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h3c2-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h3c2-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h3c2-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h3c2-jord)" data-lager="jord"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h3c2-porer)" data-lager="grundvatten"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h3c2-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
   </g>
-  <g data-genomskarning="hav">
-  <path d="M243.33 126H440V186H310Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="hav"/>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h3c2-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <text x="196" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">kvävgas i luften</text>
-  <line x1="22" y1="30" x2="22" y2="124.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="22,132 18.4,124.8 25.6,124.8" fill="#2d4a35" data-pil="1" />
-  <path d="M56 14L46 36H54L44 58" fill="none" stroke="#2d4a35" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M56 14L46 36H54L44 58" fill="none" stroke="#e8c547" stroke-width="2.5" stroke-linejoin="round" data-del="blixt"/>
-  <line x1="44" y1="62" x2="40.34" y2="109.61" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-pil="1" data-tunn="1"/>
-  <polygon points="40,114 38.14,109.44 42.53,109.78" fill="#2d4a35" data-pil="1" data-tunn="1"/>
-  <text x="8" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> kvävefixering</text>
-  <line x1="26" y1="165" x2="26" y2="140" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
-  <g data-del="vaxt">
-  <line x1="108" y1="118" x2="108" y2="88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <circle cx="99" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
-  <circle cx="117" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
-  <circle cx="108" cy="80" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  <g data-del="planta" data-hinder="320 271 392 340" data-nodruta="320 271 392 376" data-nod="planta">
+  <path d="M356 340 l-15 27 M356 340 l3 33 M356 340 l16.5 24" fill="none" stroke="#f6f4ec" stroke-width="2.7" stroke-linecap="round" data-del="rotter"/>
+  <path d="M356 340 V283" stroke="#6e9458" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="339.5" cy="316" rx="18" ry="9" transform="rotate(-30 339.5 316)" fill="#6e9458"/>
+  <ellipse cx="372.5" cy="304" rx="18" ry="9" transform="rotate(30 372.5 304)" fill="#7fa065"/>
+  <ellipse cx="342.5" cy="289" rx="15" ry="7.5" transform="rotate(-40 342.5 289)" fill="#86a86c"/>
+  <ellipse cx="368" cy="280" rx="13.5" ry="7.5" transform="rotate(40 368 280)" fill="#6e9458"/>
   </g>
-  <line x1="108" y1="136" x2="108" y2="129.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="108,122 111.6,129.2 104.4,129.2" fill="#2d4a35" data-pil="1" />
-  <text x="126" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> växter tar upp</text>
-  <text x="126" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">ammonium och nitrat</text>
-  <rect x="154" y="83" width="52" height="26" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.3" data-del="djur"/>
-  <text x="180" y="101" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">djur</text>
-  <line x1="124" y1="88" x2="144.96" y2="92.49" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="152,94 144.21,96.01 145.71,88.97" fill="#2d4a35" data-pil="1" />
-  <text x="176" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> djur äter växter</text>
-  <line x1="180" y1="110" x2="180" y2="126.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="180,134 176.4,126.8 183.6,126.8" fill="#2d4a35" data-pil="1" />
-  <text x="150" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> nedbrytare:</text>
-  <text x="164" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">ammonium</text>
-  <line x1="180" y1="165" x2="180" y2="140" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
-  <line x1="222" y1="116" x2="281.57" y2="39.68" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
-  <polygon points="286,34 284.41,41.89 278.73,37.46" fill="#2d4a35" data-pil="1" />
-  <text x="292" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="6" ><tspan font-weight="bold" fill="#5a9668">6</tspan> denitrifikation:</text>
-  <text x="306" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">kvävgas</text>
-  <text x="8" y="214" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="5" ><tspan font-weight="bold" fill="#5a9668">5</tspan> nitrifikation: nitrat</text>
-  <line x1="130" y1="202" x2="130" y2="142" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
-  <line x1="196" y1="144" x2="246" y2="144" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="5 4" data-utskoljning="1"/>
-  <line x1="244" y1="142" x2="250.67" y2="146.45" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-utskoljning="1"/>
-  <polygon points="256,150 248.9,149.11 252.45,143.79" fill="#2d4a35" data-utskoljning="1"/>
-  <text x="432" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" font-style="italic">nitrat sköljs ut</text>
+  <g data-del="ko" data-hinder="412.5 273 528.1 341" data-nod="ko">
+  <g transform="translate(472 341) scale(-0.85 0.85)">
+  <path d="M-52 -66 C-62 -58 -62 -40 -60 -26" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M-63 -28 l3 9 l4 -9Z" fill="#6b4f35"/>
+  <rect x="-44" y="-36" width="10" height="36" rx="2" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="-43" y="-6" width="8" height="5" fill="#6b4f35"/>
+  <rect x="-30" y="-36" width="10" height="36" rx="2" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="-29" y="-6" width="8" height="5" fill="#6b4f35"/>
+  <rect x="18" y="-36" width="10" height="36" rx="2" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="19" y="-6" width="8" height="5" fill="#6b4f35"/>
+  <rect x="32" y="-36" width="10" height="36" rx="2" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="33" y="-6" width="8" height="5" fill="#6b4f35"/>
+  <path d="M-20 -32 C-20 -22 -6 -22 -6 -32Z" fill="#b9966f" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="-54" y="-76" width="100" height="46" rx="17" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M-30 -76 C-24 -62 -8 -64 -4 -76Z M8 -56 C16 -66 32 -64 30 -50 C26 -42 12 -42 8 -56Z M-48 -52 C-40 -56 -32 -48 -38 -40 C-44 -36 -50 -42 -48 -52Z" fill="#6b4f35"/>
+  <path d="M36 -74 C48 -72 56 -62 60 -50 L52 -36 C46 -44 40 -46 34 -44Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="translate(60 -30) rotate(-24)">
+  <rect x="-12" y="-24" width="26" height="42" rx="11" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="-13" y="8" width="28" height="16" rx="8" fill="#b9966f" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="-4" cy="16" r="1.8" fill="#2d4a35"/>
+  <circle cx="7" cy="16" r="1.8" fill="#2d4a35"/>
+  <circle cx="7" cy="-10" r="2.4" fill="#2d4a35"/>
+  <path d="M-10 -20 C-22 -24 -28 -20 -26 -14 C-20 -14 -14 -16 -10 -16Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M2 -24 C2 -32 8 -36 12 -34" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  </g>
+  <g data-del="svamp" data-hinder="545 300.6 613.4 342" data-nodruta="519.8 300.6 613.4 383.4" data-nod="svamp">
+  <path d="M568.4 342 C545 352.8 530.6 349.2 521.6 361.8 M573.8 342 C581 356.4 599 354.6 608 367.2 M572 343.8 C568.4 360 577.4 369 570.2 381.6" fill="none" stroke="#f6f4ec" stroke-width="1.6" stroke-linecap="round" data-del="svamptradar"/>
+  <path d="M566.6 342 C567.5 331.2 567.5 322.2 568.4 316.8 L575.6 316.8 C576.5 322.2 576.5 331.2 577.4 342Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
+  <path d="M546.8 318.6 C548.6 300.6 595.4 300.6 597.2 318.6 C584.6 322.2 559.4 322.2 546.8 318.6Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6"/>
+  <circle cx="563" cy="310.5" r="2.7" fill="#f6f4ec"/>
+  <circle cx="580.1" cy="307.8" r="2.16" fill="#f6f4ec"/>
+  <path d="M594.5 342 L595.4 329.4 L599.9 329.4 L600.8 342Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M586.4 331.2 C588.2 318.6 608 318.6 609.8 331.2 C602.6 333 593.6 333 586.4 331.2Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.4"/>
+  </g>
+  <path d="M204 128 C204 208.04 204 301.7 209.27 368.17" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="kvave"  data-spets="212 396"/>
+  <polygon points="212,396 193.29,370.74 225.44,367.58" fill="#3050F8" data-pilspets="1"/>
+  <path d="M212 396 C242.78 425.16 305.05 433.32 337.17 409.87" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-amne="kvave" data-via="planta" data-spets="354 388"/>
+  <polygon points="354,388 350.58,418.92 324.98,399.22" fill="#3050F8" data-pilspets="1"/>
+  <path d="M370 286 C380.85 251.9 416.93 239.42 444.71 252.29" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="kvave" data-via="ko" data-spets="466 270"/>
+  <polygon points="466,270 435.15,265.35 455.81,240.52" fill="#3050F8" data-pilspets="1"/>
+  <path d="M520 316 C527.91 323.91 535.18 333.74 541.81 344.03" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="4" data-amne="kvave" data-via="svamp" data-spets="556 368"/>
+  <polygon points="556,368 528.43,353.12 556.22,336.67" fill="#3050F8" data-pilspets="1"/>
+  <path d="M584 378 C587.87 407.67 602.56 426.52 618.94 432.95" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="5" data-amne="kvave"  data-spets="646 432"/>
+  <polygon points="646,432 620.5,449.06 619.37,416.77" fill="#3050F8" data-pilspets="1"/>
+  <path d="M646 432 C656 340 770 312 776 212 C782 132 724 104 620 104 L260 104 C243.8 104 230.84 105.62 221.48 108.86" fill="none" stroke="#3050F8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="6" data-amne="kvave"  data-spets="204 128"/>
+  <polygon points="204,128 208.89,98.71 232.73,120.49" fill="#3050F8" data-pilspets="1"/>
+  <path d="M620 442 C640.93 458.1 664.45 470.31 688.48 478.64" fill="none" stroke="#3050F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="utskoljning" data-amne="kvave"  data-spets="706 484"/>
+  <polygon points="706,484 686.29,489.21 692.58,468.65" fill="#3050F8" data-pilspets="1"/>
+  <text x="470" y="56" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">kvävgas i luften</text>
+  <text x="686" y="518" fill="#ffffff" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">nitrat sköljs ut</text>
+  <g data-steg-grupp="1">
+  <circle cx="234" cy="196" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="234" y="203.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="257" y="204" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kvävefixering</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="196" cy="452" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="196" y="459.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="173" y="460" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">växter tar upp</text>
+  <text x="173" y="487" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ammonium</text>
+  <text x="173" y="514" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">och nitrat</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="432" cy="214" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="432" y="221.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="455" y="222" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">djur äter växter</text>
+  </g>
+  <g data-steg-grupp="4">
+  <circle cx="552" cy="400" r="16" fill="#5a9668" data-steg="4"/>
+  <text x="552" y="407.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="529" y="408" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nedbrytare:</text>
+  <text x="529" y="435" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ammonium</text>
+  </g>
+  <g data-steg-grupp="5">
+  <circle cx="566" cy="470" r="16" fill="#5a9668" data-steg="5"/>
+  <text x="566" y="477.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
+  <text x="543" y="478" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nitrifikation: nitrat</text>
+  </g>
+  <g data-steg-grupp="6">
+  <circle cx="736" cy="246" r="16" fill="#5a9668" data-steg="6"/>
+  <text x="736" y="253.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="6">6</text>
+  <text x="713" y="254" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">denitrifikation:</text>
+  <text x="713" y="281" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kvävgas</text>
+  </g>
 </svg>

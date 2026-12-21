@@ -37,7 +37,7 @@ Bok.niva('enkel', {
           'Nya växter tar upp fosfaten, och varvet börjar om.'
         ] },
         // [BILD D1: fosfor går runt mellan marken och det levande, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d1.svg', bredd: 440, hojd: 232, beskrivning: 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', bildtext: 'Följ siffrorna. Fosforn går från berget till växter och djur och tillbaka till marken.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d1.svg', bredd: 880, hojd: 560, beskrivning: 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', bildtext: 'Följ siffrorna. Fosforn går från berget till växter och djur och tillbaka till marken.' },
         { typ: 'rubrik', text: 'Fler ämnen från berget' },
         { typ: 'text', text: 'Fosfor är ett *mineralnäringsämne*. Det betyder att växter tar upp det ur marken och att det från början kommer från berget. Kalium, kalcium och magnesium är också mineralnäringsämnen. De går liknande vägar: från berget till marken, genom växter och djur, och till slut med vattnet ut i havet.' }
       ]
@@ -56,7 +56,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Miljontals år på havsbotten' },
         { typ: 'text', text: 'Fosfor som kommer ut i havet sjunker så småningom till botten, med döda djur och små partiklar. Lagren på botten kallas *sediment|sediment*. Med tiden blir sedimenten till berg. Det kan ta miljontals år innan berget lyfts upp till ytan och vittrar igen. Därför är fosforns kretslopp det långsammaste av alla kretslopp i det här delkapitlet.' },
         // [BILD D3: fosforns långa väg via havsbotten och berggrund, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d3.svg', bredd: 440, hojd: 232, beskrivning: 'Fosforns långa väg i fyra steg: fosfor når havet, sjunker till botten som sediment, sedimenten blir berg under miljontals år och berget lyfts upp och vittrar. Ingen pil går genom luften.', bildtext: 'Steg 2 till 4 tar miljontals år. Fosforn kan inte ta vägen genom luften.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d3.svg', bredd: 880, hojd: 600, beskrivning: 'Fosforns långa väg i fyra steg: fosfor når havet, sjunker till botten som sediment, sedimenten blir berg under miljontals år och berget lyfts upp och vittrar. Ingen pil går genom luften.', bildtext: 'Steg 2 till 4 tar miljontals år. Fosforn kan inte ta vägen genom luften.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: fosfor kan inte flytta genom luften, och därför går fosforns kretslopp mycket långsamt.' }
       ]
     },
@@ -70,7 +70,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Vägen tillbaka' },
         { typ: 'text', text: 'Det går att få tillbaka en del av fosforn. I reningsverk tillsätter man ämnen som får fosfaten att bli fasta korn. Kornen sjunker till botten. Det kallas *kemisk fällning*. Det som samlas på botten kallas *slam|slam*. Slam och urin innehåller mycket fosfor. Om de kan spridas på åkrarna utan att skadliga ämnen följer med, kommer fosforn tillbaka till jorden.' },
         // [BILD D4: fosforns väg från gruvan till havet och vägen tillbaka, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d4.svg', bredd: 440, hojd: 142, beskrivning: 'Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin.', bildtext: 'Siffrorna visar vägen till havet. Den gröna pilen visar vägen tillbaka.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d4.svg', bredd: 880, hojd: 290, beskrivning: 'Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin.', bildtext: 'Siffrorna visar vägen till havet. Den tunnare bågen visar vägen tillbaka.' },
         { typ: 'rubrik', text: 'Allt hänger ihop' },
         { typ: 'text', text: 'Nu har du läst om fyra kretslopp: vattnets, kolets, kvävets och fosforns. De hänger ihop. Vattnet bär med sig kol, kväve och fosfor. Och människan har ändrat alla fyra.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

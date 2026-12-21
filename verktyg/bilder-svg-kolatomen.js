@@ -13,6 +13,7 @@
 // Varm gul #e8c547 för ljusenergi/energi i A8–A9 är kemins accentfärg för energi och ljus (KOMPONENTER 9.4, Joachim 2026-09-15). Typsnitt: Georgia-fallback (extern SVG når inte sidans webbfonter).
 // k1-a10 är en grundfigur: delarna ligger i grupper med stabila id:n (atmosfar, vaxt, djur, mark, pilar, utpil) och en
 // tom grupp geologisk-slinga där delkapitel 3 kan lägga till sin del utan att grundfiguren ritas om (KOMPONENTER DEL 9.1).
+// Sedan 2026-12-21 ritas k1-a10 i landskapsstilen med lib-kretslopp.js (KOMPONENTER 9.6), samma kod som h3-b2.
 'use strict';
 const fs = require('fs'), path = require('path');
 const UT = path.join(__dirname, '..', 'kapitel', 'organisk-kemi', 'delkapitel', 'kolatomen', 'img');
@@ -427,29 +428,26 @@ const tunnPil = (x1, y1, x2, y2, farg, bredd = 1.4, extra = '') => {   // smal k
 }
 
 // ---------- A10. Kolets snabba kretslopp – grundfigur med stabila id:n ----------
+// Sedan 2026-12-21 ritad i landskapsstilen (arbetsorder HU-D3, KOMPONENTER 9.6) med kolSnabb i lib-kretslopp.js, samma
+// kod som Hållbar utvecklings h3-b2 (där utan utpilen). Den gamla versionen (800 × 520, cirkel av gröna pilar och ett
+// djur som svart siluett) finns i git-historiken och som img/original/k1-a10.svg. Grupperna har kvar sina id:n:
+// atmosfar, vaxt, djur, mark, pilar, utpil och den tomma geologisk-slinga. Utpilen är nu en blek streckad pil från
+// marken under nedbrytarna ner mot berggrunden: början på kolets långsamma väg, utan etikett.
 {
-  const W = 800, HH = 520;
-  let ut = '';
-  ut += `  <g id="atmosfar">\n  <rect x="200" y="24" width="400" height="64" rx="12" fill="${VATSKA}" stroke="${INK}" stroke-width="1.5"/>\n` + txt(400, 52, 'atmosfären', 'font-size="18" font-weight="bold"') + txt(400, 74, 'koldioxid', 'font-size="14" font-style="italic"') + '  </g>\n';
-  // växt (vänster)
-  ut += `  <g id="vaxt">\n  <path d="M150 330 V230" stroke="${SIGN}" stroke-width="6" stroke-linecap="round" fill="none"/>\n  <path d="M150 280 C110 270 95 240 100 215 C130 220 150 245 150 280Z" fill="${SIGN}" fill-opacity="0.35" stroke="${SIGN}" stroke-width="2.5"/>\n  <path d="M150 255 C190 245 205 215 200 190 C170 195 150 220 150 255Z" fill="${SIGN}" fill-opacity="0.35" stroke="${SIGN}" stroke-width="2.5"/>\n` + txt(150, 356, 'växt', 'font-size="16" font-weight="bold"') + '  </g>\n';
-  // djur (höger): enkel siluett
-  ut += `  <g id="djur">\n  <ellipse cx="640" cy="270" rx="58" ry="30" fill="${INK}"/>\n  <circle cx="700" cy="245" r="18" fill="${INK}"/>\n  <path d="M598 292 V330 M626 296 V330 M654 296 V330 M682 292 V330" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>\n  <path d="M582 262 C560 255 555 275 575 285" stroke="${INK}" stroke-width="4" fill="none" stroke-linecap="round"/>\n` + txt(650, 356, 'djur', 'font-size="16" font-weight="bold"') + '  </g>\n';
-  // mark med nedbrytarruta
-  ut += `  <g id="mark">\n  <rect x="200" y="410" width="400" height="70" rx="8" fill="${GRA}" fill-opacity="0.35" stroke="${GRA}" stroke-width="1"/>\n  <rect x="300" y="422" width="200" height="46" rx="6" fill="${VATE}" stroke="${INK}" stroke-width="1.5"/>\n` + txt(400, 441, 'nedbrytare', 'font-size="15" font-weight="bold"') + txt(400, 460, 'svamp och bakterier', 'font-size="13" font-style="italic"') + '  </g>\n';
-  // pilar
-  ut += '  <g id="pilar">\n';
-  ut += pil(250, 88, 165, 205, SIGN, 3) + txt(170, 140, 'fotosyntes', 'font-size="14" font-style="italic" text-anchor="end"');
-  ut += pil(215, 300, 570, 300, SIGN, 3) + txt(392, 292, 'näringskedja', 'font-size="14" font-style="italic"');
-  ut += pil(215, 220, 300, 92, SIGN, 3) + txt(300, 150, 'cellandning', 'font-size="14" font-style="italic" text-anchor="start"');
-  ut += pil(620, 232, 520, 92, SIGN, 3) + txt(590, 150, 'cellandning', 'font-size="14" font-style="italic" text-anchor="start"');
-  ut += pil(180, 340, 300, 425, SIGN, 3) + pil(620, 340, 500, 425, SIGN, 3);
-  ut += pil(400, 410, 400, 92, SIGN, 3, 'stroke-dasharray="none"') + txt(414, 380, 'nedbrytning', 'font-size="14" font-style="italic" text-anchor="start"');
-  ut += '  </g>\n';
-  // blek streckad pil ut ur cirkeln, nedre högra kanten – utan etikett
-  ut += `  <g id="utpil">\n` + pil(640, 445, 740, 500, SIGN, 3, 'stroke-dasharray="6 6" opacity="0.45"') + '  </g>\n';
-  ut += `  <g id="geologisk-slinga"><!-- reserverad: delkapitel 3 lägger sin del här, i utrymmet nere till höger --></g>\n`;
-  skriv('k1-a10.svg', W, HH, 'En sluten cirkel där kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning. En blek streckad pil pekar ut ur cirkeln', ut);
+  const K = require('./lib-kretslopp.js');
+  const HH = 560;
+  const titel = 'Kolets snabba kretslopp i ett landskap: kol går från atmosfären till växter genom fotosyntes, vidare till djur genom näringskedjan, och tillbaka till atmosfären genom cellandning och nedbrytning. En blek streckad pil går från marken ner mot berggrunden';
+  skriv('k1-a10.svg', K.W, HH, titel, K.kolSnabb('k1a10', { hojd: HH }));
+  // kontroller, räknade ur den skrivna filen
+  const s = fs.readFileSync(path.join(UT, 'k1-a10.svg'), 'utf8');
+  const rader = [], kolla = (ok, t) => { rader.push(`${ok ? 'OK ' : 'FEL'} A10 ${t}`); if (!ok) process.exitCode = 1; };
+  for (const k of K.kontroll(s, { amne: 'kol', steg: 0, slinga: true })) kolla(k.ok, `${k.namn}: ${k.info}`);
+  const id = ['landskap', 'atmosfar', 'vaxt', 'djur', 'mark', 'pilar', 'utpil', 'geologisk-slinga'];
+  kolla(id.every(i => s.includes(`<g id="${i}">`)), `grupperna ${id.join(', ')} finns`);
+  kolla(/<g id="geologisk-slinga"><!--[^>]*--><\/g>/.test(s), 'geologisk-slinga är tom (bara en kommentar)');
+  const up = (s.match(/<g id="utpil">\n([\s\S]*?)\n  <\/g>/) || [])[1] || '';
+  kolla(/stroke-dasharray=/.test(up) && /opacity="0\.45"/.test(up) && /data-langsam="utpil"/.test(up) && !/<text/.test(up), 'utpilen blek (0,45) och streckad, utan etikett');
+  console.log(rader.join('\n'));
 }
 
 console.log(`skrev ${antal} svg → ${path.relative(path.join(__dirname, '..'), UT)}`);

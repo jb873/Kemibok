@@ -57,8 +57,8 @@ const DK = {
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
 // en serie, k1-a1 … k1-a10, för alla tre texterna: där står textens figurer i listan (arbetsordern Kap2-D1-A-C, 2026-12-16;
-// k1-a10 används inte längre i Kolatomen men ligger kvar i img/: Fossila bränslens k3-e2 ritas ur den, och Materias m1-c2
-// och Hållbar utvecklings h3-b2 är kopior av den). Kolväten (k2, arbetsordern Kap2-D2-A-D, 2026-12-18) likadant: serierna
+// k1-a10 används inte längre i Kolatomen men ligger kvar i img/: Fossila bränslens k3-e2 ritas ur den, Materias m1-c2
+// är en kopia av den och Hållbar utvecklings h3-b2 ritas med samma kod, lib-kretslopp.js, sedan 2026-12-21). Kolväten (k2, arbetsordern Kap2-D2-A-D, 2026-12-18) likadant: serierna
 // k2-b1 … b7, c1 … c3 och d1 … d3 följer de gamla avsnitten, inte texterna (text A har b1–b4, text B b5–b7). Fossila bränslen
 // (k3, arbetsordern Kap2-D3-A-E, 2026-12-18) likadant, med en ny indelning: serierna e … j följer de gamla avsnitten och k är
 // text E. k3-e2 (kretsloppen) och k3-j3 (metallerna i näringskedjan) används inte längre men ligger kvar i img/, eftersom

@@ -119,8 +119,10 @@ function ritaStruktur(m, o = {}) {
 }
 
 // ---------- E2. Det långa kretsloppet (1.2) – ur grundfiguren k1-a10.svg ----------
+// Sedan 2026-12-21 (HU-D3) är k1-a10 omritad i landskapsstilen; E2 läser den gamla grundfiguren i kolatomen/img/original/,
+// så att k3-e2 ser ut som förut och verktyget stämmer med den committade filen.
 {
-  const a10 = fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', 'kolatomen', 'img', 'k1-a10.svg'), 'utf8').replace(/\r\n/g, '\n');
+  const a10 = fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', 'kolatomen', 'img', 'original', 'k1-a10.svg'), 'utf8').replace(/\r\n/g, '\n');
   if (!/<g id="geologisk-slinga">/.test(a10)) { throw new Error('k1-a10.svg saknar gruppen geologisk-slinga – rita inte om grundfiguren, säg till'); }
   // utpilen: heldragen, etikett "begravning"; geologisk-slinga: lagerfält med kol/olja/naturgas, pil ner, förbränningspil upp
   const utpilNy = `  <g id="utpil">\n` + pil(640, 445, 740, 505, SIGN, 3) + txt(722, 470, 'begravning', 'font-size="14" font-style="italic" text-anchor="start"') + '  </g>\n';
@@ -596,7 +598,7 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
   kolla('E1 organiskt lager', org.length === 3 && monoton(org.map(o => +o.y)), `gröna lagret i alla tre, allt djupare: y ${org.map(o => o.y).join(' → ')}`);
 }
 { // E2: grundfigurens grupper byte-identiska med A10, slingan inom gruppen, förbränningspilen kraftigast
-  const s = las('k3-e2.svg'), a10 = fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', 'kolatomen', 'img', 'k1-a10.svg'), 'utf8').replace(/\r\n/g, '\n');
+  const s = las('k3-e2.svg'), a10 = fs.readFileSync(path.join(ROT, 'kapitel', 'organisk-kemi', 'delkapitel', 'kolatomen', 'img', 'original', 'k1-a10.svg'), 'utf8').replace(/\r\n/g, '\n');
   const grupp = (t, id) => (t.match(new RegExp(`  <g id="${id}">[\\s\\S]*?  </g>\\n`)) || [''])[0];
   const lika = ['atmosfar', 'vaxt', 'djur', 'mark', 'pilar'].filter(id => grupp(s, id) && grupp(s, id) === grupp(a10, id));
   kolla('E2 grundfigur', lika.length === 5, `grupperna ${lika.join(', ')} byte-identiska med k1-a10.svg; utpil ändrad (heldragen, "begravning"), geologisk-slinga fylld`);

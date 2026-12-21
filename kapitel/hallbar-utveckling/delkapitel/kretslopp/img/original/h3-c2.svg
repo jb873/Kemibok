@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En streckad pil visar nitrat som sköljs ut till vattnet.</title>
+  <g data-genomskarning="land">
+  <path d="M0 118H226L252 130L278.93 156H0Z" fill="#b08a5c" data-del="jord"/>
+  <path d="M0 156H278.93L310 186H440V232H0Z" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-del="berggrund"/>
+  <path d="M0 118H226L252 130L310 186" fill="none" stroke="#2d4a35" stroke-width="2.5" stroke-linejoin="round" data-del="markyta"/>
+  <path d="M104 118Q130 138 156 118Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-del="sjo"/>
+  <path d="M156 116.5H226L243.33 124.5V127.5L226 120.5H156Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="a"/>
+  </g>
+  <g data-genomskarning="hav">
+  <path d="M243.33 126H440V186H310Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-del="hav"/>
+  </g>
+  <text x="196" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">kvävgas i luften</text>
+  <line x1="22" y1="30" x2="22" y2="124.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="22,132 18.4,124.8 25.6,124.8" fill="#2d4a35" data-pil="1" />
+  <path d="M56 14L46 36H54L44 58" fill="none" stroke="#2d4a35" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M56 14L46 36H54L44 58" fill="none" stroke="#e8c547" stroke-width="2.5" stroke-linejoin="round" data-del="blixt"/>
+  <line x1="44" y1="62" x2="40.34" y2="109.61" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" data-pil="1" data-tunn="1"/>
+  <polygon points="40,114 38.14,109.44 42.53,109.78" fill="#2d4a35" data-pil="1" data-tunn="1"/>
+  <text x="8" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1" ><tspan font-weight="bold" fill="#5a9668">1</tspan> kvävefixering</text>
+  <line x1="26" y1="165" x2="26" y2="140" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <g data-del="vaxt">
+  <line x1="108" y1="118" x2="108" y2="88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="99" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  <circle cx="117" cy="90" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  <circle cx="108" cy="80" r="7" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.1" />
+  </g>
+  <line x1="108" y1="136" x2="108" y2="129.2" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="108,122 111.6,129.2 104.4,129.2" fill="#2d4a35" data-pil="1" />
+  <text x="126" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="2" ><tspan font-weight="bold" fill="#5a9668">2</tspan> växter tar upp</text>
+  <text x="126" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">ammonium och nitrat</text>
+  <rect x="154" y="83" width="52" height="26" fill="none" rx="5" stroke="#2d4a35" stroke-width="1.3" data-del="djur"/>
+  <text x="180" y="101" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14">djur</text>
+  <line x1="124" y1="88" x2="144.96" y2="92.49" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="152,94 144.21,96.01 145.71,88.97" fill="#2d4a35" data-pil="1" />
+  <text x="176" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-steg="3" ><tspan font-weight="bold" fill="#5a9668">3</tspan> djur äter växter</text>
+  <line x1="180" y1="110" x2="180" y2="126.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="180,134 176.4,126.8 183.6,126.8" fill="#2d4a35" data-pil="1" />
+  <text x="150" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="4" ><tspan font-weight="bold" fill="#5a9668">4</tspan> nedbrytare:</text>
+  <text x="164" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">ammonium</text>
+  <line x1="180" y1="165" x2="180" y2="140" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <line x1="222" y1="116" x2="281.57" y2="39.68" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="1" />
+  <polygon points="286,34 284.41,41.89 278.73,37.46" fill="#2d4a35" data-pil="1" />
+  <text x="292" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="6" ><tspan font-weight="bold" fill="#5a9668">6</tspan> denitrifikation:</text>
+  <text x="306" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">kvävgas</text>
+  <text x="8" y="214" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="5" ><tspan font-weight="bold" fill="#5a9668">5</tspan> nitrifikation: nitrat</text>
+  <line x1="130" y1="202" x2="130" y2="142" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <line x1="196" y1="144" x2="246" y2="144" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="5 4" data-utskoljning="1"/>
+  <line x1="244" y1="142" x2="250.67" y2="146.45" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-utskoljning="1"/>
+  <polygon points="256,150 248.9,149.11 252.45,143.79" fill="#2d4a35" data-utskoljning="1"/>
+  <text x="432" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" font-style="italic">nitrat sköljs ut</text>
+</svg>

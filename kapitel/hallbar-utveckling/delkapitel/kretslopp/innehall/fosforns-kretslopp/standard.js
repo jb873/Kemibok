@@ -28,7 +28,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Alla organismer behöver fosfor. Fosfor ingår i arvsmassan och i ämnen som cellerna använder för att överföra energi. Hos många djur ingår fosfor dessutom i ben och tänder. Djur får i sig fosfor när de äter växter eller andra djur.' },
         { typ: 'text', text: 'När växter och djur dör bryter nedbrytare ner deras rester. Då kan fosfat frigöras och tas upp av nya växter. En fosforatom från ett visset löv kan på så sätt hamna i ett nytt blad. Samma atom kan gå många varv mellan marken och det levande.' },
         // [BILD D1: fosfor går runt mellan marken och det levande, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d1.svg', bredd: 440, hojd: 232, beskrivning: 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', bildtext: 'Fosfat från berget kan gå många varv mellan marken och det levande.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d1.svg', bredd: 880, hojd: 560, beskrivning: 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', bildtext: 'Fosfat från berget kan gå många varv mellan marken och det levande.' },
         { typ: 'rubrik', text: 'Fosfor är ett exempel på mineralernas kretslopp' },
         { typ: 'text', text: 'Fosfor är ett *mineralnäringsämne*. Det betyder här att växter tar upp det ur marken och att det ytterst kommer från berggrunden. Kalium, kalcium och magnesium är andra exempel. De kan frigöras när berg vittrar, tas upp av växter och föras vidare till djur. En del följer så småningom med vattnet till havet.' }
       ]
@@ -44,7 +44,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Från havsbotten till berg tar det miljontals år' },
         { typ: 'text', text: 'Fosfor som når havet kan tas upp av organismer eller bindas till partiklar. När organismer dör och partiklar sjunker kan fosforn bli en del av *sedimenten|sediment* på botten. Med tiden kan sedimenten omvandlas till berg. Det kan ta miljontals år innan berget lyfts upp, kommer till ytan och vittrar så att fosfat frigörs igen. Vägen genom havsbottnen och berggrunden gör fosforns kretslopp till det långsammaste av dem som beskrivs i delkapitlet.' },
         // [BILD D3: fosforns långa väg via havsbotten och berggrund, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d3.svg', bredd: 440, hojd: 232, beskrivning: 'Fosforns långa väg i fyra steg: fosfor når havet, sjunker till botten som sediment, sedimenten blir berg under miljontals år och berget lyfts upp och vittrar. Ingen pil går genom luften.', bildtext: 'Fosfor som når havet kan bli sediment och berg. Det tar miljontals år innan den kommer upp och vittrar igen.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d3.svg', bredd: 880, hojd: 600, beskrivning: 'Fosforns långa väg i fyra steg: fosfor når havet, sjunker till botten som sediment, sedimenten blir berg under miljontals år och berget lyfts upp och vittrar. Ingen pil går genom luften.', bildtext: 'Fosfor som når havet kan bli sediment och berg. Det tar miljontals år innan den kommer upp och vittrar igen.' }
       ]
     },
     {
@@ -57,7 +57,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'I reningsverk kan man tillsätta ämnen som får löst fosfat att ingå i fasta partiklar. Det kallas *kemisk fällning*. Partiklarna sjunker till botten och avskiljs som en del av *slammet|slam*, det material som samlas upp vid reningen.' },
         { typ: 'text', text: 'Slam och urin innehåller fosfor som kan återföras till odlingsjorden om det kan ske utan att skadliga ämnen följer med. Forskare och reningsverk arbetar också med att utvinna fosfor ur slammet.' },
         // [BILD D4: fosforns väg från gruvan till havet och vägen tillbaka, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-d4.svg', bredd: 440, hojd: 142, beskrivning: 'Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En grön pil går från avloppet tillbaka till åkern med slam och urin.', bildtext: 'Människan har gjort fosforns kretslopp till en enkelriktad väg. Slam och urin kan föra en del av fosforn tillbaka till åkrarna.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-d4.svg', bredd: 880, hojd: 290, beskrivning: 'Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin.', bildtext: 'Människan har gjort fosforns kretslopp till en enkelriktad väg. Slam och urin kan föra en del av fosforn tillbaka till åkrarna.' },
         { typ: 'text', text: 'De fyra kretsloppen hänger ihop. Vattnet för med sig föreningar som innehåller kol, kväve och fosfor, och människans verksamhet har förändrat flödena i alla fyra kretsloppen.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]

@@ -34,7 +34,7 @@ Bok.niva('enkel', {
           'Till sist rinner vattnet ut i havet i åar och älvar. Där börjar resan om.'
         ] },
         // [BILD A1: vattnets kretslopp, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 440, hojd: 232, beskrivning: 'Vattnets kretslopp i sex steg: avdunstning från hav, sjö och träd, kondensation till moln, nederbörd över land, ytvatten i å och sjö, grundvatten i marken och vatten som rinner tillbaka till havet.', bildtext: 'Följ siffrorna. Vattnet går från havet upp i luften, ner som regn och tillbaka till havet.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 880, hojd: 560, beskrivning: 'Vattnets kretslopp i sex steg: vatten avdunstar från havet och kondenserar till ett moln, vinden för molnet in över land, nederbörd faller över fjället, ytvatten rinner i bäck, sjö och å, grundvatten rör sig långsamt i marken och vattnet rinner tillbaka till havet.', bildtext: 'Följ siffrorna. Vattnet går från havet upp i luften, ner som regn och tillbaka till havet.' },
         { typ: 'rubrik', text: 'Vattnet kan stanna på vägen' },
         { typ: 'text', text: 'Ibland stannar vattnet länge på ett ställe. Snö och is kan ligga i många månader innan de smälter. Växterna suger upp vatten med rötterna. Men förr eller senare fortsätter vattnet sin resa.' }
       ]
