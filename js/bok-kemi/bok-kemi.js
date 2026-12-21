@@ -31,9 +31,28 @@
     return redo;
   }
 
+  // Formel + skiljetecken (Joachim 2026-12-20, LEVERANSGUIDE-KEMI-TILLAGG §1): MathJax ritar formeln som ett eget block
+  // (mjx-container), och då bryter webbläsaren raden efter den trots ordskarvstecknet (U+2060) som bokbygget sätter före
+  // tecknet. Efter typsättningen läggs därför formeln och skiljetecknen direkt efter (. , : ;) i ett omslag som inte
+  // bryts (.formel-ihop i bok-kemi.css). Formler på egen rad (display) rörs inte. Sidorna mäts efter detta.
+  var TECKEN = /^\u2060?[.,:;]+/;
+  function hallIhop(el) {
+    var f = el.querySelectorAll('mjx-container:not([display="true"])');
+    for (var i = 0; i < f.length; i++) {
+      var c = f[i], n = c.nextSibling;
+      if (!n || n.nodeType !== 3 || !TECKEN.test(n.data) || (c.parentNode && c.parentNode.classList.contains('formel-ihop'))) continue;
+      var m = TECKEN.exec(n.data)[0], o = document.createElement('span');
+      o.className = 'formel-ihop';
+      c.parentNode.insertBefore(o, c);
+      o.appendChild(c);
+      o.appendChild(document.createTextNode(m));
+      n.data = n.data.slice(m.length);
+    }
+  }
+
   Bok.typsattning(function (el) {
     if (!TEX.test(el.textContent)) return undefined;
-    var r = ko.then(mathjaxRedo).then(function () { return MathJax.typesetPromise([el]); });
+    var r = ko.then(mathjaxRedo).then(function () { return MathJax.typesetPromise([el]); }).then(function () { hallIhop(el); });
     ko = r.catch(function () {});
     return r;
   });
