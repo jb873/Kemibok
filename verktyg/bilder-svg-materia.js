@@ -4394,11 +4394,13 @@ function kylare11(p1, p2, tag = '') {
 const sepInre11 = (cx, top, bot, w) => { const yb = top + (bot - top) * 0.42;
   const v = kub11([cx - 8, top + 14], [cx - 8, top + 30], [cx - w / 2, yb - 26], [cx - w / 2, yb], 12), h = kub11([cx + w / 2, yb], [cx + w / 2, yb - 26], [cx + 8, top + 30], [cx + 8, top + 14], 12);
   return [[cx - 8, top + 4], ...v, [cx - 4, bot - 2], [cx + 4, bot - 2], ...h, [cx + 8, top + 4]]; };
-function separertratt11(cx, top, bot, w, oppen, tag = '') {
+// propp = false (C2 steg 4, 2026-12-21): proppen är avtagen vid avtappningen och ritas inte i halsen – annars bildas ett
+// undertryck i tratten och vätskan rinner dåligt. Den som ritar steget lägger proppen bredvid.
+function separertratt11(cx, top, bot, w, oppen, tag = '', propp = true) {
   const inre = sepInre11(cx, top, bot, w).map(([x, y]) => [x + Math.sign(x - cx) * 1, y]);
   let ut = `  <path d="${vag11(inre)}" fill="none" ${KONTUR11} data-utrustning="separertratt" ${tag}/>\n`;
   ut += `  <path d="M${r2(cx - 4)} ${r2(bot)}V${r2(bot + 30)}M${r2(cx + 4)} ${r2(bot)}V${r2(bot + 30)}" fill="none" ${KONTUR11}/>\n`;
-  ut += rekt(cx - 10, top - 6, 20, 12, GRA, `rx="2" stroke="${INK}" stroke-width="1.2" data-del="propp"`);
+  if (propp) ut += rekt(cx - 10, top - 6, 20, 12, GRA, `rx="2" stroke="${INK}" stroke-width="1.2" data-del="propp"`);
   ut += rekt(cx - 7, bot + 8, 14, 9, GRA, `stroke="${INK}" stroke-width="1.2" data-del="kran"`) +
     (oppen ? rekt(cx - 2, bot + 1, 4, 23, INK, `data-kran="oppen"`) : rekt(cx - 13, bot + 10.5, 26, 4, INK, 'data-kran="stangd"'));
   return ut;
@@ -4609,6 +4611,8 @@ const C1_8 = { X: [74, 220, 366], top: 62, bot: 214, w: 84, ny: 190, rt: 56, rb:
 // Samma separertratt fyra gånger, med en bägare under. 1: färglös opolär vätska överst, blått vatten underst. 2: tratten
 // lutad och skakad (rörelsestreck), vätskorna blandade (blå prickar i det färglösa). 3: två lager igen, det övre blått och
 // det undre nästan färglöst (ljusblått som vatten). 4: kranen öppen, vattnet rinner ner i bägaren, det blå lagret kvar.
+// Steg 4 rättat 2026-12-21 (kompletterande arbetsorder Materia, punkt 4): proppen är avtagen vid avtappningen och ligger
+// bredvid bägaren; i steg 1–3 sitter den i. Tidigare satt proppen kvar i steg 4 (git-historiken).
 const C2_8 = { X: [56, 164, 276, 386], top: 54, bot: 178, w: 66, yta: 84, grans: 124 };
 {
   const { X, top, bot, w, yta, grans } = C2_8, HH = 250, rnd = slump(83);
@@ -4623,12 +4627,12 @@ const C2_8 = { X: [56, 164, 276, 386], top: 54, bot: 178, w: 66, yta: 84, grans:
     if (i === 2) tratt += skikt11(inre, yta, grans, BLA11, 'data-lager="opolart" data-farg="blatt"') + skikt11(inre, grans, 1e4, VATSKA, 'data-lager="vatten" data-farg="ljust"');
     if (i === 3) { const ny = yta + (grans - yta) + 26; tratt += skikt11(inre, ny, 1e4, BLA11, 'data-lager="opolart" data-farg="blatt"'); }
     if (i > 0 && i < 3) tratt += '';
-    tratt += separertratt11(cx, top, bot, w, i === 3);
+    tratt += separertratt11(cx, top, bot, w, i === 3, '', i !== 3);
     if (i === 1) { const c = [cx, (top + bot) / 2]; ut += `  <g transform="rotate(-38 ${c[0]} ${c[1]})" data-lutad="1">\n${tratt}  </g>\n`;
       for (const [dx, dy, l] of [[-46, -38, 12], [-50, -22, 14], [42, 40, 12], [46, 56, 14]]) ut += linje(cx + dx, top + 60 + dy, cx + dx + (dx < 0 ? -l : l), top + 60 + dy - 4, INK, 1.4, 'data-rorelse="1"'); }
     else ut += tratt;
     ut += bagare9(cx, 214, 246, 48, i === 3 ? 226 : null, VATSKA, 'data-bagare="1"');
-    if (i === 3) ut += rinner11(`M${cx} ${bot + 31}V${226}`, 'data-tappas="1"');
+    if (i === 3) ut += rinner11(`M${cx} ${bot + 31}V${226}`, 'data-tappas="1"') + rekt(cx + 30, 234, 20, 12, GRA, `rx="2" stroke="${INK}" stroke-width="1.2" data-del="propp" data-propp="avtagen"`);
     ut += '  </g>\n';
   });
   S11.skriv(F11('c2'), W, HH, 'Fyra steg med en separertratt: en färglös opolär vätska över blått vatten, tratten skakas, den opolära vätskan har blivit blå och vattnet nästan färglöst, och vattnet tappas ut genom kranen.', ut);
@@ -4813,8 +4817,10 @@ const D5_8 = { X: [74, 220, 366] };
       && h2.length === 3 && ordning(2) === 'gul röd blå' && ordning(3) === 'gul röd blå' && spann(h2.map(x => x[1])) < spann(h) && Math.min(...h2.map(x => x[1])) > C1_8.front[1] && Math.min(...h2.map(x => x[1])) > Math.min(...h),
       `pricken ovanför vattenytan i steg 1; uppifrån ${ordning(2)} i steg 2 (tätt, nära startlinjen) och ${ordning(3)} i steg 3, mellan startlinjen och vätskefronten, pricken borta`); }
   { const s = las11('c2'), del = n => (s.split(`data-steg-del="${n}"`)[1] || '').split('data-steg-del=')[0];
-    kolla('m8-C2 extraktionen', /data-lager="opolart" data-farg="ofargat"/.test(del(1)) && /data-lager="vatten" data-farg="blatt"/.test(del(1)) && /data-lutad/.test(del(2)) && /data-rorelse/.test(del(2)) && /data-lager="opolart" data-farg="blatt"/.test(del(3)) && /data-lager="vatten" data-farg="ljust"/.test(del(3)) && /data-kran="oppen"/.test(del(4)) && /data-tappas/.test(del(4)) && !/data-lager="vatten"/.test(del(4)),
-      '1 färglöst över blått; 2 lutad och skakad; 3 det övre blått, det undre ljust; 4 kranen öppen, vattnet ut, det blå kvar'); }
+    kolla('m8-C2 extraktionen', /data-lager="opolart" data-farg="ofargat"/.test(del(1)) && /data-lager="vatten" data-farg="blatt"/.test(del(1)) && /data-lutad/.test(del(2)) && /data-rorelse/.test(del(2)) && /data-lager="opolart" data-farg="blatt"/.test(del(3)) && /data-lager="vatten" data-farg="ljust"/.test(del(3)) && /data-kran="oppen"/.test(del(4)) && /data-tappas/.test(del(4)) && !/data-lager="vatten"/.test(del(4))
+      && /data-del="propp"/.test(del(1)) && /data-del="propp"/.test(del(2)) && /data-del="propp"/.test(del(3)) && !/data-propp="avtagen"/.test(del(1) + del(2) + del(3))
+      && antal(del(4), /data-del="propp"/g) === 1 && /data-propp="avtagen"/.test(del(4)),
+      '1 färglöst över blått; 2 lutad och skakad; 3 det övre blått, det undre ljust; 4 kranen öppen, vattnet ut, det blå kvar; proppen i under steg 1–3, avtagen bredvid bägaren i steg 4'); }
   { const s = las11('d1'); kolla('m8-D1 flockning och fällning', antal(s, /data-lerkorn="fore"/g) === antal(s, /data-lerkorn="flock"/g) && antal(s, /data-lost="1"/g) === 7 && antal(s, /data-fast="1"/g) === 5 && />inget nytt ämne bildas</.test(s) && />kemisk reaktion, nytt ämne</.test(s),
       `flockning: ${M8.d1.fore} lerkorn före och samma antal i flocken; fällning: 7 lösta joner och ett tillsatt ämne blir 5 fasta korn`); }
   { const s = las11('d2'); kolla('m8-D2 vattenverket', antal(s, /data-bassang=/g) === 5 && antal(s, /<line[^>]*data-vattnets-vag/g) === 5 && ['galler', 'flockningsmedel', 'bassäng', 'sandfilter', 'desinfektion'].every(t => s.includes(`</tspan> ${t}<`)), 'fem bassänger i rad, vattnets väg med pilar från sjö till kran'); }

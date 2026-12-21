@@ -91,12 +91,12 @@
   <polygon points="371.22,150 382,176 390,176 400.78,150" fill="#3D6BA8"  data-lager="opolart" data-farg="blatt"/>
   <path d="M377 58L377 68L376.51 71.61L375.15 74.57L373.09 77.04L370.52 79.21L367.6 81.23L364.5 83.29L361.4 85.56L358.48 88.21L355.91 91.41L353.85 95.34L352.49 100.17L352 106.08L381 176L391 176L420 106.08L419.51 100.17L418.15 95.34L416.09 91.41L413.52 88.21L410.6 85.56L407.5 83.29L404.4 81.23L401.48 79.21L398.91 77.04L396.85 74.57L395.49 71.61L395 68L395 58" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="separertratt" />
   <path d="M382 178V208M390 178V208" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="376" y="48" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
   <rect x="379" y="186" width="14" height="9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kran"/>
   <rect x="384" y="179" width="4" height="23" fill="#2d4a35" data-kran="oppen"/>
   <path d="M363 226V240Q363 245 368 245H404Q409 245 409 240V226Z" fill="#a8c4d8" data-del="vatska"/>
   <path d="M362 214V240Q362 246 368 246H404Q410 246 410 240V214" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-bagare="1"/>
   <path d="M386 209V226" fill="none" stroke="#2d4a35" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" data-tappas="1"/>
   <path d="M386 209V226" fill="none" stroke="#a8c4d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-del="strale"/>
+  <rect x="416" y="234" width="20" height="12" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp" data-propp="avtagen"/>
   </g>
 </svg>
