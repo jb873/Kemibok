@@ -1,6 +1,6 @@
 {
   "delkapitel": "kemi-rena-amnen-och-blandningar",
-  "_kommentar": "Elevboken för Avsnitt VII. Rena ämnen och blandningar, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (Joachim, godkänd 2026-12-17), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 4, B 4, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "_kommentar": "Elevboken för Avsnitt VII. Rena ämnen och blandningar, ordagrant ur doc/leveranser/materia-elevbok/Elevbok-Materia-v3.md (Joachim, godkänd 2026-12-21), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 4, B 4, C 2), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
   "avsnitt": [
     {
       "id": "a7_rena-amnen-och-blandningar",

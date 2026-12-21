@@ -1,4 +1,4 @@
-# Flipcards – separationsmetoder, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/separationsmetoder/flipcards-separationsmetoder-v1.md. Ändra källan, inte den här filen.
+# Flipcards – separationsmetoder, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/separationsmetoder/flipcards-separationsmetoder-v2.md. Ändra källan, inte den här filen.
 
 # AVSNITT 1 — Mekaniska metoder
 **11 kort:** 11 begreppskort, 0 modellkort
@@ -87,7 +87,7 @@ F: Kolonn
 S: Ett högt rör där ångan kondenserar och förångas många gånger på vägen upp. Används vid fraktionerad destillation.
 
 # AVSNITT 3 — Kromatografi och extraktion
-**7 kort:** 7 begreppskort, 0 modellkort
+**10 kort:** 10 begreppskort, 0 modellkort
 
 ## Begreppskort — grundläggande
 
@@ -107,6 +107,18 @@ S: En separationsmetod där man använder ett lösningsmedel för att dra ut ett
 F: Separertratt
 S: En tratt med kran som används för att skilja två vätskor som inte blandas.
 
+**Gaskromatografi**
+F: Gaskromatografi
+S: Kromatografi där provet förångas och förs genom ett långt, tunt rör. Ämnena kommer ut vid olika tider och skiljs på så sätt åt.
+
+**Masspektrometri**
+F: Masspektrometri
+S: En metod som känner igen ett ämne. Molekylerna slås sönder, bitarnas massa mäts, och mönstret fungerar som ämnets fingeravtryck.
+
+**GC-MS**
+F: GC-MS
+S: Gaskromatografi och masspektrometri kopplade ihop. Först skiljs ämnena åt, sedan känns de igen. Används vid dopingkontroller, miljöanalyser och kriminalteknik.
+
 ## Begreppskort — fördjupning
 
 **Rf-värde**
@@ -117,9 +129,9 @@ S: Ämnets sträcka delat med vätskans sträcka i ett kromatogram. Samma ämne 
 F: Kolonnkromatografi
 S: Kromatografi där blandningen följer med en vätska ner genom ett rör fyllt med pulver.
 
-**Gaskromatografi**
-F: Gaskromatografi
-S: Kromatografi där provet förångas och följer med en gas genom ett långt, tunt rör.
+**Masspektrum**
+F: Masspektrum
+S: Ett stapeldiagram från en masspektrometer. Staplarna visar hur många joner av varje massa som kom fram. Samma ämne ger alltid samma masspektrum.
 
 # AVSNITT 4 — Vattenverk och reningsverk
 **9 kort:** 9 begreppskort, 0 modellkort

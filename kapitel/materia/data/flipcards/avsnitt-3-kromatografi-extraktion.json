@@ -3,8 +3,8 @@
   "titel": "Kromatografi och extraktion",
   "delkapitel": "separationsmetoder",
   "version": "1.0",
-  "kort_totalt": 7,
-  "_kommentar": "Flipcards för avsnitt 3 (Kromatografi och extraktion), delkapitel Separationsmetoder. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 3 (Kromatografi och extraktion), delkapitel Separationsmetoder. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/separationsmetoder/flipcards.md.",
   "begreppskort": [
     {
       "id": "k3-b1",
@@ -37,23 +37,44 @@
     {
       "id": "k3-b5",
       "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Gaskromatografi",
+      "svar": "Kromatografi där provet förångas och förs genom ett långt, tunt rör. Ämnena kommer ut vid olika tider och skiljs på så sätt åt."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Masspektrometri",
+      "svar": "En metod som känner igen ett ämne. Molekylerna slås sönder, bitarnas massa mäts, och mönstret fungerar som ämnets fingeravtryck."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "GC-MS",
+      "svar": "Gaskromatografi och masspektrometri kopplade ihop. Först skiljs ämnena åt, sedan känns de igen. Används vid dopingkontroller, miljöanalyser och kriminalteknik."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
       "niva": "fordjupning",
       "fraga": "Rf-värde",
       "svar": "Ämnets sträcka delat med vätskans sträcka i ett kromatogram. Samma ämne har samma Rf-värde med samma papper och lösningsmedel."
     },
     {
-      "id": "k3-b6",
+      "id": "k3-b9",
       "type": "begrepp",
       "niva": "fordjupning",
       "fraga": "Kolonnkromatografi",
       "svar": "Kromatografi där blandningen följer med en vätska ner genom ett rör fyllt med pulver."
     },
     {
-      "id": "k3-b7",
+      "id": "k3-b10",
       "type": "begrepp",
       "niva": "fordjupning",
-      "fraga": "Gaskromatografi",
-      "svar": "Kromatografi där provet förångas och följer med en gas genom ett långt, tunt rör."
+      "fraga": "Masspektrum",
+      "svar": "Ett stapeldiagram från en masspektrometer. Staplarna visar hur många joner av varje massa som kom fram. Samma ämne ger alltid samma masspektrum."
     }
   ],
   "modellkort": []

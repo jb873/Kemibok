@@ -8,7 +8,7 @@
 //   node verktyg/bygg-elevbok.js --koll    skriver inget, säger om filerna skiljer sig från källan
 //
 // Källorna (Joachims elevböcker), en per kapitel, med "## N Delkapitel", "### X Text" och frågorna som punkter:
-//   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (godkänd 2026-12-17)
+//   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v3.md (godkänd 2026-12-21; v2 godkänd 2026-12-17)
 //   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md (godkänd 2026-12-21), avsnitten 1 Kolatomen,
 //   2 Kolväten, 3 Fossila bränslen (text A–E), 4 Alkoholer (text A–C), 5 Organiska syror och estrar (text A–D) och 6 Livets
 //   molekyler (text A–F). v4 flyttar
@@ -39,7 +39,7 @@
 const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
 const KAPITEL = [
-  { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md', godkand: '2026-12-17' },
+  { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v3.md', godkand: '2026-12-21' },
   { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md', godkand: '2026-12-21' }
 ];
 const KOLL = process.argv.includes('--koll');
@@ -48,9 +48,18 @@ const MARK = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)\]\*\*(\s*\([^()]*\
 // Arbetsordern Kap2-D4-A-C (Elevbok v4): frågetexten utan markeringarna och utan texten efter dem (”Ny fråga (NP vt15:6).”);
 // allt från den första markeringen till radens slut tas bort. En fråga som fortsätter på en indragen rad (”**[flyttad]** (från
 // Alkoholer, där texten bara tar upp / kemin och hänvisar hit)”) läses som en rad.
-const MARK_TILL_SLUT = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)(?:: [^\]]*)?\]\*\*[\s\S]*$/;
+// Materia v3 (ordern Materia 8C, 2026-12-21): också den daterade formen **[ny 2026-12-21]**.
+const MARK_TILL_SLUT = /\s*\*\*\[(rättad|flyttad|ny|förslag|godkänd)(?:(?:: | \d{4}-)[^\]]*)?\]\*\*[\s\S]*$/;
 const STRYK = [' (Radon tas bara upp kort här, resten i Hållbar utveckling.)', ' (”leds elektrisk i metallbindningar”)',
   ' (Användningen besvaras i text B.)', ' Texten förklarar polymerisationen utförligt med bild, men elevboken frågar inte efter den.'];
+// Frågor som kom till efter att id:na sattes (ordern Materia 8C och elevbok v3, 2026-12-21): de får nästa lediga nummer
+// i sin text, efter de befintliga, var de än står i listan. Så behåller de befintliga frågorna sina id:n (elevernas
+// svar sparas under dem). Frågan känns igen på början av texten; varje rad måste träffa exakt en fråga.
+const SENARE = [
+  ['Materia', 1, 'A', 'Vad händer med energin vid en kemisk reaktion?'],
+  ['Materia', 6, 'D', 'Vad är ett reagens?'],
+  ['Materia', 8, 'C', 'Vad är gaskromatografi och masspektrometri?']
+];
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 let antalTexter = 0, antalFragor = 0, antalDk = 0, skiljer = 0;
 const fel = [], rapport = [];
@@ -100,7 +109,11 @@ for (const d of delkapitel) {
   if (k.titel !== d.titel) fel.push(`delkapitel ${d.nummer}: källan "${k.titel}", delkapitel.js "${d.titel}"`);
   if (k.texter.length !== d.texter.length) fel.push(`delkapitel ${d.nummer}: ${k.texter.length} texter i källan, ${d.texter.length} i delkapitel.js`);
   k.texter.forEach((t, i) => { if (t.titel !== d.texter[i]) fel.push(`${d.nummer}${t.bokstav}: källan "${t.titel}", delkapitel.js "${d.texter[i]}"`); });
-  const fragor = k.texter.flatMap(t => t.fragor.map((fraga, j) => ({ id: `q_d${d.nummer}${t.bokstav.toLowerCase()}_${j + 1}`, typ: 'grund', fraga })));
+  const senare = (t, fraga) => SENARE.some(([kp, n, b, borjan]) => kp === KP.namn && n === d.nummer && b === t.bokstav && fraga.startsWith(borjan));
+  for (const [kp, n, b, borjan] of SENARE) if (kp === KP.namn && n === d.nummer) { const t = k.texter.find(x => x.bokstav === b), antal = t ? t.fragor.filter(f => f.startsWith(borjan)).length : 0;
+    if (antal !== 1) fel.push(`${kp} ${n}${b}: den senare frågan ”${borjan}” träffar ${antal} frågor`); }
+  const fragor = k.texter.flatMap(t => { const bas = t.fragor.filter(f => !senare(t, f)).length; let nr = 0, sen = 0;
+    return t.fragor.map(fraga => ({ id: `q_d${d.nummer}${t.bokstav.toLowerCase()}_${senare(t, fraga) ? bas + ++sen : ++nr}`, typ: 'grund', fraga })); });
   antalTexter += k.texter.length; antalFragor += fragor.length;
   const avsnittId = `a${d.nummer}_${d.mapp}`;
   const data = {

@@ -3,7 +3,7 @@
   "kapitel_titel": "Materia",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Materia. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Materia, energi och förändring 23 + Atomen 25 + Grundämnen, molekyler och kemiska föreningar 20 + Periodiska systemet 19 + Joner och kemiska bindningar 17 + Ämnens egenskaper 33 + Rena ämnen och blandningar 21 + Separationsmetoder 27 = 185.",
+  "kommentar": "Begreppsbank för kapitlet Materia. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Materia, energi och förändring 23 + Atomen 25 + Grundämnen, molekyler och kemiska föreningar 20 + Periodiska systemet 19 + Joner och kemiska bindningar 17 + Ämnens egenskaper 33 + Rena ämnen och blandningar 21 + Separationsmetoder 30 = 188.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -1600,6 +1600,33 @@
       "delkapitel_titel": "Separationsmetoder",
       "term": "separertratt",
       "expertdefinition": "En tratt med kran som används för att skilja två vätskor som inte blandas.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b5",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "gaskromatografi",
+      "expertdefinition": "Kromatografi där provet förångas och förs genom ett långt, tunt rör. Ämnena kommer ut vid olika tider och skiljs på så sätt åt.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b6",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "masspektrometri",
+      "expertdefinition": "En metod som känner igen ett ämne. Molekylerna slås sönder, bitarnas massa mäts, och mönstret fungerar som ämnets fingeravtryck.",
+      "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
+    },
+    {
+      "id": "ks3-b7",
+      "avsnitt": "29",
+      "avsnitt_titel": "Kromatografi och extraktion",
+      "delkapitel_titel": "Separationsmetoder",
+      "term": "gc-ms",
+      "expertdefinition": "Gaskromatografi och masspektrometri kopplade ihop. Först skiljs ämnena åt, sedan känns de igen. Används vid dopingkontroller, miljöanalyser och kriminalteknik.",
       "kallfil": "kapitel/materia/data/flipcards/avsnitt-3-kromatografi-extraktion.json"
     },
     {

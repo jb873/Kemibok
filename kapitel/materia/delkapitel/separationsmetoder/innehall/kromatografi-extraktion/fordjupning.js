@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/separationsmetoder/Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/separationsmetoder/Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -6,11 +6,12 @@ Bok.niva('fordjupning', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Kromatografi kan identifiera ämnen' },
-        { typ: 'text', text: 'Standardtexten visar att kromatografi skiljer färgämnen åt. Här ser vi hur man kan räkna ut ett tal som avslöjar vilket ämne en fläck är, hur kromatografi används för att rena läkemedel och hitta doping, och hur koffeinet tas ur kaffe.' },
+        { typ: 'text', text: 'Standardtexten visar att kromatografi skiljer färgämnen åt och att en masspektrometer känner igen ämnen. Här ser vi hur man kan räkna ut ett tal som avslöjar vilket ämne en fläck är, hur kromatografi används för att rena läkemedel, hur masspektrometern egentligen sorterar bitarna, och hur koffeinet tas ur kaffe.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'vad ett *Rf-värde* är och hur det räknas ut',
-          'hur *kolonnkromatografi* och *gaskromatografi* fungerar i stora drag',
+          'hur *kolonnkromatografi* fungerar i stora drag',
+          'hur en masspektrometer sorterar joner och vad ett *masspektrum* är',
           'hur koffein och doftämnen extraheras'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
@@ -30,12 +31,23 @@ Bok.niva('fordjupning', {
       ]
     },
     {
-      id: 'kolonn', titel: 'Kromatografi finns i många former',
+      id: 'kolonn', titel: 'Kolonnkromatografi renar läkemedel',
       block: [
         { typ: 'rubrik', text: 'Kolonnkromatografi renar läkemedel' },
         { typ: 'text', text: 'I *kolonnkromatografi* fylls ett rör, en kolonn, med ett pulver i stället för papper. Blandningen hälls i överst och följer med en vätska ner genom kolonnen. Ämnena fastnar olika mycket i pulvret och kommer ut i botten vid olika tider. Där samlas de upp var för sig. Så renas till exempel läkemedlet insulin.' },
-        { typ: 'rubrik', text: 'Gaskromatografi används vid dopingprov' },
-        { typ: 'text', text: 'I *gaskromatografi* förångas provet och följer med en gas genom ett mycket långt och tunt rör. Ämnena kommer ut i andra änden vid olika tider och registreras av en detektor. Metoden kan hitta mycket små mängder av ett ämne och används vid dopingprov och miljöanalyser.' }
+        { typ: 'rubrik', text: 'Gasen bärs av helium' },
+        { typ: 'text', text: 'I gaskromatografin, som Standardtexten beskriver, förs provet genom röret av en gas som inte reagerar med något, oftast helium. Röret kan vara tiotals meter långt men tunnare än ett hårstrå, och det ligger hoprullat i en ugn. Tiden det tar för ett ämne att komma igenom är lika för samma ämne varje gång, på samma sätt som Rf-värdet på papper.' }
+      ]
+    },
+    {
+      id: 'masspektrum', titel: 'Masspektrometern sorterar joner',
+      block: [
+        { typ: 'rubrik', text: 'Molekylerna blir joner' },
+        { typ: 'text', text: 'Standardtexten säger att masspektrometern slår sönder molekylerna och mäter bitarnas massa. Det går till så här. Molekylerna träffas av snabba elektroner. Då slås en elektron loss ur molekylen, och den blir en positiv jon, som du läste om i delkapitlet om joner och kemiska bindningar. Energin får också molekylen att gå sönder i mindre bitar, och många av bitarna är också positiva joner.' },
+        { typ: 'rubrik', text: 'Jonerna sorteras efter massa' },
+        { typ: 'text', text: 'Jonerna skickas genom ett elektriskt eller magnetiskt fält. Lätta joner böjs av mer än tunga, så jonerna sorteras efter sin massa. Egentligen sorteras de efter massan delad med laddningen, men de flesta bitarna har laddningen +1. En detektor räknar hur många joner som kommer fram av varje massa.' },
+        { typ: 'rubrik', text: 'Masspektrumet är ämnets fingeravtryck' },
+        { typ: 'text', text: 'Resultatet ritas som ett stapeldiagram, ett *masspektrum*. Varje stapel visar en massa, och höjden visar hur många joner av den massan som kom fram. Den tyngsta stapeln visar ofta hela molekylens massa, och de andra visar bitarna. Ett ämne går alltid sönder på samma sätt, så masspektrumet blir detsamma varje gång. Datorn jämför det med ett bibliotek med hundratusentals kända masspektrum och hittar det som stämmer.' }
       ]
     },
     {
@@ -46,7 +58,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Doftämnen extraheras ur växter' },
         { typ: 'text', text: 'Många doftämnen i parfymer och kryddor är opolära. De extraheras ur blommor, skal och frön med olja eller alkohol. Eftersom lika löser lika drar lösningsmedlet ut doftämnena, medan resten av växten blir kvar.' },
         { typ: 'rubrik', text: 'Den enklare modellen var inte fel' },
-        { typ: 'text', text: 'Standardtexten säger att ämnen vandrar olika långt vid kromatografi och att extraktion drar ut ett ämne med ett lösningsmedel. Det stämmer. Fördjupningen visar hur man kan identifiera ämnen med ett Rf-värde, att kromatografi finns i flera former och hur extraktion används i industrin.' },
+        { typ: 'text', text: 'Standardtexten säger att ämnen vandrar olika långt vid kromatografi, att masspektrometern känner igen ämnen på ett mönster och att extraktion drar ut ett ämne med ett lösningsmedel. Det stämmer. Fördjupningen visar hur man kan identifiera ämnen med ett Rf-värde, att kromatografi finns i flera former, att masspektrumet bygger på joner som sorteras efter massa, och hur extraktion används i industrin.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
@@ -56,7 +68,8 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
           'Rf-värdet är ämnets sträcka delat med vätskans sträcka. Samma ämne har samma Rf-värde med samma papper och lösningsmedel.',
-          'I kolonnkromatografi skiljs ämnen åt i ett rör med pulver, till exempel när insulin renas. Gaskromatografi används vid dopingprov.',
+          'I kolonnkromatografi skiljs ämnen åt i ett rör med pulver, till exempel när insulin renas. I gaskromatografin bärs provet av helium genom ett långt, tunt rör.',
+          'I en masspektrometer blir molekylerna positiva joner som går sönder. Jonerna sorteras efter massa, och masspektrumet blir ämnets fingeravtryck.',
           'Koffein extraheras ur kaffebönor med koldioxid under högt tryck. Doftämnen extraheras ur växter med olja eller alkohol.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

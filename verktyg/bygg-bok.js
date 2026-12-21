@@ -99,7 +99,7 @@ const TEXTER = [
   ['m7', 'c', 'suspension-emulsion', 'Kap1-D7-C-Suspension-och-emulsion-alla-nivaer-v1.md'],
   ['m8', 'a', 'mekaniska-metoder', 'Kap1-D8-A-Mekaniska-metoder-alla-nivaer-v1.md'],
   ['m8', 'b', 'indunstning-destillation', 'Kap1-D8-B-Indunstning-och-destillation-alla-nivaer-v1.md'],
-  ['m8', 'c', 'kromatografi-extraktion', 'Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v1.md'],
+  ['m8', 'c', 'kromatografi-extraktion', 'Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v2.md'],
   ['m8', 'd', 'vattenverk-reningsverk', 'Kap1-D8-D-Vattenverk-och-reningsverk-alla-nivaer-v1.md'],
   ['h1', 'a', 'hallbar-utveckling', 'Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md'],
   ['h1', 'b', 'globala-malen', 'Kap4-D1-B-Globala-malen-alla-nivaer-v1.md'],
@@ -215,11 +215,14 @@ const arFormelrad = s => s.includes(' · ') && /[₀-₉]/.test(s) && s.split(' 
 // En formel i löptexten (\(…\)) direkt följd av skiljetecken (. , : ;) bryts inte mellan formeln och tecknet: samma
 // ordskarvstecken efter formeln. (Joachims order 2026-12-20, Syror och estrar-skärmbilderna punkt 3: punkten efter
 // H₂O ensam på nästa rad.)
+// GC-MS bryts inte efter strecket: samma ordskarvstecken (Joachims order Materia 8C, 2026-12-21). Bara GC-MS; PE-HD och
+// PE-LD (Kolväten) är inte ändrade. Som begrepp (*GC-MS*) får länken grundformen utan ordskarvstecken (*GC-MS|GC-MS*).
 const bindFormel = s => s.replace(/\\\)(?=[.,:;])/g, '\\)⁠');
 const TEX_DEL = /(\\\(.*?\\\)|\\\[.*?\\\])/;
 const bindStreck = s => s.split(TEX_DEL).map((d, k) => k % 2 ? d : d
   .replace(/(^|[\s(”’*])-(?=\p{Ll})/gu, (m, fore, i) => i === 0 && k > 0 ? m : fore + '-⁠')
-  .replace(/(?<![\p{L}\p{N},.\-])(\d(?:,\d)*)-(?=\p{L})/gu, '$1-⁠')).join('');
+  .replace(/(?<![\p{L}\p{N},.\-])(\d(?:,\d)*)-(?=\p{L})/gu, '$1-⁠')
+  .replace(/\*GC-MS\*/g, '*GC-MS|GC-MS*').replace(/(?<![\p{L}\p{N}|])GC-(?=MS(?![\p{L}]))/gu, 'GC-⁠')).join('');
 // omvandlarens norm (rutan "Så bläddrar du") är plattformens text: pilarna där är tangenterna, inga formler
 const arNormrutan = b => b.typ === 'ruta' && b.rubrik === O.RUTA.rubrik;
 function formler(bocker) {

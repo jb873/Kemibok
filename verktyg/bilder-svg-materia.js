@@ -4577,6 +4577,64 @@ const C2_8 = { X: [56, 164, 276, 386], top: 54, bot: 178, w: 66, yta: 84, grans:
   S11.skriv(F11('c2'), W, HH, 'Fyra steg med en separertratt: en färglös opolär vätska över blått vatten, tratten skakas, den opolära vätskan har blivit blå och vattnet nästan färglöst, och vattnet tappas ut genom kranen.', ut);
 }
 
+// ---------- C3. GC-MS i tre steg (förlopp, steg 1–3; arbetsordern Materia 8C v2, 2026-12-21) ----------
+// Tre steg från vänster till höger, som C1 (bredden räcker för 12 px: 14 enheter blir 15,7 px på sidan).
+// 1 gaskromatograf: ett provrör med provet, ångan (förångas) går genom ett glasrör in i ett långt hoprullat rör; ut ur
+// spolens nedre ände (till vänster) kommer tre små moln (gult, rött, blått) efter varandra längs utloppet, märkta "ämnena kommer ut vid
+// olika tider". 2 masspektrometer: det blå molnet går in i en låda där en molekyl (fyra kulor i rad) ritas sönder i
+// bitar (två kulor, en, en). 3 mönster: ett stapeldiagram utan siffror med sex staplar av olika höjd, märkt "ämnets
+// fingeravtryck". Staplarna i det blå ämnets färg: det är det blå ämnets mönster.
+const C3_8 = { X: [74, 220, 366], spole: { x1: 40, x2: 108, y0: 46, dy: 13, n: 5 }, ut: 146, moln: [[GUL, 72], [SYRE, 102], [BLA11, 132]],
+  lada: [166, 84, 108, 80], staplar: [26, 58, 16, 72, 38, 22], bas: 164, sx: 318, sb: 9, sd: 17 };
+{
+  const { X, spole, ut: uy, moln, lada, staplar, bas, sx, sb, sd } = C3_8, HH = 232;
+  const smaMoln = (cx, yb, farg, tag) => { const s = 0.3, x0 = cx - 42 * s;
+    return `  <path d="M${r2(x0)} ${r2(yb)}a${r2(18 * s)} ${r2(18 * s)} 0 0 1 ${r2(22 * s)} ${r2(-26 * s)}a${r2(24 * s)} ${r2(24 * s)} 0 0 1 ${r2(44 * s)} ${r2(-4 * s)}a${r2(18 * s)} ${r2(18 * s)} 0 0 1 ${r2(18 * s)} ${r2(30 * s)}Z" fill="${farg}" stroke="${INK}" stroke-width="1.1" ${tag}/>\n`; };
+  let ut = '';
+  // 1. gaskromatografen
+  ut += `  <g data-steg-del="1">\n` + steg6(X[0], 16, 1, 'gaskromatograf');
+  { const vx = 18, vt = 62, vb = 104, vr = 8, mitt = (spole.x1 + spole.x2) / 2, rx = (spole.x2 - spole.x1) / 2;
+    ut += skikt11(provrorInre11(vx, vt, vb, vr), 88, 1e4, VATSKA, 'data-prov="1"');
+    moln.forEach(([f], k) => { ut += cirkel(vx - 3 + k * 3, 94 + (k % 2) * 4, 1.8, f, 'none', 0, 'data-provprick="1"'); });
+    ut += provror11(vx, vt, vb, vr, 'data-provror="1"') + anga11(vx, 84, 66, 'data-forangas="1"');
+    // glasröret från provröret upp till spolens övre ände
+    ut += glasror11(`M${vx} ${vt + 4}V${spole.y0 - 14}H${spole.x1}V${spole.y0}`, 'data-in="1"');
+    // spolen: ett hoprullat rör, varven som ellipser under varandra
+    for (let i = 0; i < spole.n; i++) { const y = spole.y0 + 8 + i * spole.dy;
+      ut += `  <ellipse cx="${mitt}" cy="${y}" rx="${rx}" ry="7" fill="none" stroke="${INK}" stroke-width="5" data-varv="${i + 1}"/>\n` +
+        `  <ellipse cx="${mitt}" cy="${y}" rx="${rx}" ry="7" fill="none" stroke="${VATE}" stroke-width="2.4"/>\n`; }
+    // utloppet: ner från spolens nedre ände och åt höger mot masspektrometern
+    const ny = spole.y0 + 8 + (spole.n - 1) * spole.dy + 7;
+    ut += glasror11(`M${spole.x1} ${ny - 7}V${uy}H${lada[0] - 2}`, 'data-utlopp="1"');
+    moln.forEach(([f, x], k) => { ut += smaMoln(x, uy + 3, f, `data-moln="${k}"`); });
+    ut += txt(X[0], 190, 'ämnena kommer ut', 'font-size="14" data-etikett="tider"') + txt(X[0], 207, 'vid olika tider', 'font-size="14" data-etikett="tider"'); }
+  ut += '  </g>\n';
+  // 2. masspektrometern: lådan, molekylen hel till vänster, bitarna till höger
+  ut += `  <g data-steg-del="2">\n` + steg6(X[1], 16, 2, 'masspektrometer');
+  { const [lx, ly, lw, lh] = lada, my = ly + lh / 2 - 8;
+    ut += rekt(lx, ly, lw, lh, VATE, `stroke="${INK}" stroke-width="1.8" rx="4" data-lada="1"`);
+    const kula = (x, y, tag) => cirkel(x, y, 5.5, BLA11, INK, 1, tag);
+    let hel = linje(lx + 14, my, lx + 14 + 3 * 11, my, INK, 1.6);
+    for (let i = 0; i < 4; i++) hel += kula(lx + 14 + i * 11, my, 'data-hel="1"');
+    ut += hel + pil6(lx + 54, my, lx + 70, my, 'data-sonder="1"', 1.4);
+    // bitarna: två kulor, en, en
+    ut += linje(lx + 80, my - 20, lx + 91, my - 16, INK, 1.6) + kula(lx + 80, my - 20, 'data-bit="1"') + kula(lx + 91, my - 16, 'data-bit="1"');
+    ut += kula(lx + 94, my + 6, 'data-bit="2"') + kula(lx + 80, my + 24, 'data-bit="3"');
+  }
+  ut += '  </g>\n';
+  // 3. mönstret: stapeldiagram utan siffror
+  ut += `  <g data-steg-del="3">\n` + steg6(X[2], 16, 3, 'mönster');
+  { const ax = sx - 8, bx = sx + staplar.length * sd;
+    staplar.forEach((h, i) => { ut += rekt(sx + i * sd, bas - h, sb, h, BLA11, `stroke="${INK}" stroke-width="0.9" data-stapel="${h}"`); });
+    ut += linje(ax, bas, bx, bas, INK, 1.6, 'data-axel="x"') + linje(ax, bas, ax, bas - 86, INK, 1.6, 'data-axel="y"');
+    ut += txt(X[2], 190, 'ämnets', 'font-size="14" data-etikett="fingeravtryck"') + txt(X[2], 207, 'fingeravtryck', 'font-size="14" data-etikett="fingeravtryck"'); }
+  ut += '  </g>\n';
+  // pilen från lådan till diagrammet
+  ut += pil6(lada[0] + lada[2] + 4, lada[1] + lada[3] / 2, sx - 16, lada[1] + lada[3] / 2, 'data-till="3"');
+  S11.skriv(F11('c3'), W, HH, 'Tre steg: ett prov förångas och går genom ett långt hoprullat rör, där ämnena kommer ut vid olika tider. Varje ämne slås sönder i en masspektrometer och ger ett eget mönster av staplar, som ett fingeravtryck.', ut);
+  M8.c3 = { HH };
+}
+
 // ---------- D1. Flockning och fällning jämförda (struktur) ----------
 // Två kolumner med en ruta vatten överst, en pil ned och en ruta under. Flockning: små lerkorn utspridda → samma korn
 // ihopklumpade i en flock; ”inget nytt ämne bildas”. Fällning: lösta joner (små ringar med laddning) och ett tillsatt
@@ -4719,7 +4777,7 @@ const D5_8 = { X: [74, 220, 366] };
 {
   const las11 = id => S11.las(F11(id)), antal = (t, re) => (t.match(re) || []).length;
   const TILL11 = new Set([INK, SIGN, VATE, GRA, KALK, SYRE, KOL, VATSKA, GUL, VED, KVAVE, JP, JM, SAND10, LERA10, BLOD11, ...Object.values(FARG9), '#ffffff', 'none'].map(s => s.toLowerCase()));
-  const ID11 = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'c1', 'c2', 'd1', 'd2', 'd3', 'd4', 'd5'];
+  const ID11 = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4', 'd5'];
   for (const id of ID11) {
     const s = las11(id), namn = 'm8-' + id.toUpperCase(), vb = s.match(/viewBox="0 0 (\d+) (\d+)"/);
     kolla(`${namn} mått`, +vb[1] === W && +vb[2] <= 250, `${vb[1]} × ${vb[2]}`);
@@ -4730,7 +4788,7 @@ const D5_8 = { X: [74, 220, 366] };
     kolla(`${namn} platt`, !/<image\b/.test(s) && !/<(linearGradient|radialGradient|filter|pattern|clipPath)\b|opacity=/.test(s), 'inga gradienter, filter, urklipp, bilder eller genomskinlighet');
   }
   // förloppen: stegen numrerade 1..n, strukturerna utan nummer
-  for (const [id, n] of [['a2', 3], ['b1', 3], ['b2', 5], ['c1', 3], ['c2', 4], ['d2', 5], ['d3', 5], ['d5', 3]]) { const s = las11(id), st = [...s.matchAll(/data-steg="(\d)"/g)].map(m => +m[1]).sort().join(',');
+  for (const [id, n] of [['a2', 3], ['b1', 3], ['b2', 5], ['c1', 3], ['c2', 4], ['c3', 3], ['d2', 5], ['d3', 5], ['d5', 3]]) { const s = las11(id), st = [...s.matchAll(/data-steg="(\d)"/g)].map(m => +m[1]).sort().join(',');
     kolla(`m8-${id.toUpperCase()} stegen`, st === Array.from({ length: n }, (_, i) => i + 1).join(','), `steg ${st}`); }
   for (const id of ['a1', 'a3', 'b3', 'd1', 'd4']) kolla(`m8-${id.toUpperCase()} struktur utan steg`, !/data-steg="/.test(las11(id)), 'bara namn');
   // utrustningen ritas av samma funktioner
@@ -4760,6 +4818,9 @@ const D5_8 = { X: [74, 220, 366] };
       && /data-del="propp"/.test(del(1)) && /data-del="propp"/.test(del(2)) && /data-del="propp"/.test(del(3)) && !/data-propp="avtagen"/.test(del(1) + del(2) + del(3))
       && antal(del(4), /data-del="propp"/g) === 1 && /data-propp="avtagen"/.test(del(4)),
       '1 färglöst över blått; 2 lutad och skakad; 3 det övre blått, det undre ljust; 4 kranen öppen, vattnet ut, det blå kvar; proppen i under steg 1–3, avtagen bredvid bägaren i steg 4'); }
+  { const s = las11('c3'), del = n => s.split('data-steg-del="' + n + '"')[1].split('data-steg-del=')[0], h = [...s.matchAll(/data-stapel="(\d+)"/g)].map(m => +m[1]);
+    kolla('m8-C3 GC-MS', antal(del(1), /data-varv=/g) === 5 && antal(del(1), /data-moln=/g) === 3 && /data-forangas/.test(del(1)) && antal(del(2), /data-hel=/g) === 4 && antal(del(2), /data-bit=/g) === 4 && h.length === 6 && new Set(h).size === 6 && !/>[^<]*\d[^<]*</.test(del(3).replace(/<tspan[^>]*>\d<\/tspan>/, '')) && />ämnena kommer ut</.test(s) && />fingeravtryck</.test(s),
+      `spolen 5 varv, 3 moln ut, molekylen (4 kulor) i 3 bitar, 6 staplar (${h.join(', ')}) utan siffror`); }
   { const s = las11('d1'); kolla('m8-D1 flockning och fällning', antal(s, /data-lerkorn="fore"/g) === antal(s, /data-lerkorn="flock"/g) && antal(s, /data-lost="1"/g) === 7 && antal(s, /data-fast="1"/g) === 5 && />inget nytt ämne bildas</.test(s) && />kemisk reaktion, nytt ämne</.test(s),
       `flockning: ${M8.d1.fore} lerkorn före och samma antal i flocken; fällning: 7 lösta joner och ett tillsatt ämne blir 5 fasta korn`); }
   { const s = las11('d2'); kolla('m8-D2 vattenverket', antal(s, /data-bassang=/g) === 5 && antal(s, /<line[^>]*data-vattnets-vag/g) === 5 && ['galler', 'flockningsmedel', 'bassäng', 'sandfilter', 'desinfektion'].every(t => s.includes(`</tspan> ${t}<`)), 'fem bassänger i rad, vattnets väg med pilar från sjö till kran'); }

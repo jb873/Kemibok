@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/separationsmetoder/Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/separationsmetoder/Kap1-D8-C-Kromatografi-och-extraktion-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -10,6 +10,7 @@ Bok.niva('standard', {
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'hur *kromatografi* skiljer ämnen åt, och varför ämnena vandrar olika långt',
+          'vad *gaskromatografi* och *masspektrometri* är, och hur de används',
           'hur *extraktion* drar ut ett ämne med ett lösningsmedel',
           'hur ett ämne kan flyttas från en vätska till en annan i en *separertratt*'
         ] },
@@ -38,7 +39,13 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Här har regeln ”lika löser lika” betydelse. Eftersom vatten är polärt löser det många polära ämnen bra. Ett färgämne som inte löser sig i vatten blir kvar vid den ursprungliga pricken. Då kan man använda ett annat lösningsmedel, till exempel sprit.' },
         { typ: 'rubrik', text: 'Kromatografi används för att analysera blandningar' },
         { typ: 'text', text: 'Kromatografi används framför allt för att analysera blandningar på laboratorier. Med noggrannare utrustning kan kemister ta reda på både vilka ämnen ett prov innehåller och hur mycket det finns av varje ämne.' },
-        { typ: 'text', text: 'Vid dopingprov används kromatografi för att upptäcka förbjudna ämnen hos idrottare. Metoden används också för att upptäcka föroreningar i vatten och mark och för att kontrollera vilka färgämnen som finns i livsmedel.' }
+        { typ: 'text', text: 'Vid dopingprov används kromatografi för att upptäcka förbjudna ämnen hos idrottare. Metoden används också för att upptäcka föroreningar i vatten och mark och för att kontrollera vilka färgämnen som finns i livsmedel.' },
+        { typ: 'rubrik', text: 'Gaskromatografi och masspektrometri hittar och känner igen ämnen' },
+        { typ: 'text', text: 'På laboratorier används ofta två metoder tillsammans. Den första är *gaskromatografi*. Den bygger på samma idé som kromatografin på papper, men provet förångas först. Gasen förs sedan genom ett mycket långt och tunt rör. Ämnena i provet fastnar olika mycket i röret och kommer därför ut i andra änden vid olika tider. Gaskromatografin skiljer alltså ämnena åt.' },
+        { typ: 'text', text: 'Den andra metoden är *masspektrometri*. När ett ämne kommer ut ur röret leds det in i en masspektrometer. Där slås molekylerna sönder i mindre bitar, och instrumentet mäter massan på bitarna. Varje ämne går sönder på sitt eget sätt och ger ett eget mönster. Mönstret fungerar som ett fingeravtryck. Genom att jämföra det med mönster från kända ämnen kan kemisterna ta reda på vilket ämne det är. Masspektrometern känner alltså igen ämnena.' },
+        { typ: 'text', text: 'När metoderna kopplas ihop kallas det *GC-⁠MS|GC-MS*. Först skiljer gaskromatografin ämnena åt, och sedan känner masspektrometern igen dem ett i taget. Metoden kan hitta mycket små mängder av ett ämne. Den används vid dopingkontroller, för att hitta gifter och föroreningar i miljön, och inom kriminaltekniken, till exempel för att ta reda på vilken narkotika ett beslag innehåller eller om en brand har startats med bensin.' },
+        // [BILD C3: ny m8-c3, GC-MS. Modell i tre steg från vänster till höger, som punkter under varandra om bredden kräver det (12 px-regeln). 1: ”gaskromatograf”: ett prov förångas och går in i ett långt hoprullat rör; ut kommer tre små moln i olika färg efter varandra, märkta ”ämnena kommer ut vid olika tider”. 2: ”masspektrometer”: ett av molnen går in i en låda där molekylen ritas sönder i några bitar. 3: ”mönster”: ett enkelt stapeldiagram utan siffror med 5–6 staplar av olika höjd, märkt ”ämnets fingeravtryck”. Alt: ”Ett prov förångas och går genom ett långt rör, där ämnena kommer ut vid olika tider. Varje ämne slås sönder i en masspektrometer och ger ett eget mönster av staplar, som ett fingeravtryck.” Bildtext Standard: ”Gaskromatografin skiljer ämnena åt, masspektrometern känner igen dem.” Bildtext Enkel: ”Först sorteras ämnena, sedan känns de igen.”]
+        { typ: 'figur', namn: 'bild', bild: 'img/m8-c3.svg', bredd: 440, hojd: 232, beskrivning: 'Ett prov förångas och går genom ett långt rör, där ämnena kommer ut vid olika tider. Varje ämne slås sönder i en masspektrometer och ger ett eget mönster av staplar, som ett fingeravtryck.', bildtext: 'Gaskromatografin skiljer ämnena åt, masspektrometern känner igen dem.' }
       ]
     },
     {
@@ -81,6 +88,7 @@ Bok.niva('standard', {
           'Vid kromatografi följer ämnena i en blandning med en vätska olika långt på ett papper. Resultatet kallas ett kromatogram.',
           'Ett ämne som löser sig bra i vätskan och fastnar lite på papperet kommer långt. Ett ämne som fastnar mer stannar tidigare.',
           'Kromatografi används främst för analys, till exempel vid dopingprov och kontroll av livsmedel.',
+          'Gaskromatografi skiljer ämnen åt i gasform. Masspektrometri känner igen ett ämne på mönstret när molekylerna slås sönder. Tillsammans kallas metoderna GC-⁠MS och används vid dopingkontroller, miljöanalyser och kriminalteknik.',
           'Vid extraktion drar ett lösningsmedel ut ett ämne ur en blandning, som när man brygger kaffe. Lösningsmedlet väljs efter lika löser lika.',
           'I en separertratt kan ett ämne flyttas från en vätska till en annan som det löser sig bättre i. Lagren tappas sedan ut var för sig.'
         ] },

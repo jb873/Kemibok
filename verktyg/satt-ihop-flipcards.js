@@ -30,7 +30,7 @@ const DK = {
   // avsnitt 1 heter ”Undersöka egenskaper” i leveransen och ”Undersöka ett ämne” på läs-sidan: textens titel gäller
   'amnens-egenskaper': { kalla: 'flipcards-amnens-egenskaper-v1.md', sida: `${MAT}/amnens-egenskaper`, annanRubrik: { 1: 'Undersöka egenskaper' } },
   'rena-amnen-och-blandningar': { kalla: 'flipcards-rena-amnen-och-blandningar-v1.md', sida: `${MAT}/rena-amnen-och-blandningar` },
-  separationsmetoder: { kalla: 'flipcards-separationsmetoder-v1.md', sida: `${MAT}/separationsmetoder` }
+  separationsmetoder: { kalla: 'flipcards-separationsmetoder-v2.md', sida: `${MAT}/separationsmetoder` }
 };
 const NIVA = { grundlaggande: 'grundläggande', fordjupning: 'fördjupning' };
 let fel = 0, skiljer = 0;

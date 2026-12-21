@@ -1,6 +1,6 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
  * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
- * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer); Kap2-D5-A-D (2026-12-20, Organiska syror och estrar).
+ * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer); Kap2-D5-A-D (2026-12-20, Organiska syror och estrar); Materia 8C v2 (2026-12-21, m8-c3).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
  * från Materia D5) har bara "fordjupning" (bildtexten) och "alt" och står bara i Fördjupningen.
@@ -821,6 +821,11 @@ module.exports = {
     "standard": "Färgämnet löser sig bättre i den opolära vätskan och flyttar dit. Lagren tappas ut var för sig.",
     "enkel": "Följ siffrorna. Den blå färgen byter vätska.",
     "alt": "Fyra steg med en separertratt: en färglös opolär vätska över blått vatten, tratten skakas, den opolära vätskan har blivit blå och vattnet nästan färglöst, och vattnet tappas ut genom kranen."
+  },
+  'm8-c3': {
+    "standard": "Gaskromatografin skiljer ämnena åt, masspektrometern känner igen dem.",
+    "enkel": "Först sorteras ämnena, sedan känns de igen.",
+    "alt": "Ett prov förångas och går genom ett långt rör, där ämnena kommer ut vid olika tider. Varje ämne slås sönder i en masspektrometer och ger ett eget mönster av staplar, som ett fingeravtryck."
   },
   'm8-d1': {
     "standard": "Vid flockning klumpar små olösta korn ihop sig. Vid fällning bildas ett nytt fast ämne genom en reaktion.",
