@@ -95,7 +95,7 @@
   <text x="400" y="328.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-steg="2" data-molekyl="vatten">O</text>
   <text x="370" y="350.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-steg="2" data-molekyl="vatten">H</text>
   <text x="430" y="350.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-steg="2" data-molekyl="vatten">H</text>
-  <text x="400" y="370" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <text x="400" y="370" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
   <line x1="466" y1="300" x2="466" y2="248.8" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
   <polygon points="466,240 470.4,248.8 461.6,248.8" fill="#2d4a35" />
   <text x="466" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">lämnar</text>
@@ -141,7 +141,7 @@
   <ellipse cx="480" cy="560" rx="30" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="glykosidbindning" data-steg="3"/>
   <line x1="480" y1="582" x2="480" y2="652" stroke="#5a9668" stroke-width="1.2" stroke-linecap="round" />
   <text x="480" y="668"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#5a9668">glykosidbindning</text>
-  <text x="702" y="565" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">maltos, <tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">12</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">22</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">11</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="702" y="565" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">maltos, <tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">12</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">22</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">11</tspan><tspan dy="-0.21em">​</tspan></text>
   <text x="420" y="698" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="end">två monosackarider</text>
   <text x="540" y="698" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" text-anchor="start">en disackarid + vatten</text>
   <line x1="440" y1="690" x2="520" y2="690" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />

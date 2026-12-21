@@ -27,6 +27,8 @@ ${inneh}</svg>
 const txt = (x, y, t, extra = '') => `  <text x="${r2(x)}" y="${r2(y)}" fill="${INK}" ${/font-size=/.test(extra) ? '' : 'font-size="16"'} ${/text-anchor=/.test(extra) ? '' : 'text-anchor="middle"'} ${FONT} ${extra}>${t}</text>\n`;
 // formel i Unicode → tspans (index/laddning)
 const SUBT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9' }, SUPT = { '⁺': '+', '⁻': '−', '²': '2', '³': '3' };
+// Index/laddning: tspan i 0.7em räknar dy i sin egen storlek (0.35em = 0.245 em i texten, -0.6em = -0.42 em), så tillbaka med
+// -0.245em/0.42em (till 2026-12-21 -0.35em/0.6em, som flyttade resten av raden – Joachims order 2026-12-21).
 const formel = s => {
   let ut = '', kvar = s;
   while (kvar) {
@@ -34,7 +36,7 @@ const formel = s => {
     if (m) {
       const sub = /[₀-₉]/.test(m[1]), t = [...m[1]].map(c => SUBT[c] || SUPT[c]).join('');
       ut += `<tspan font-size="0.7em" dy="${sub ? '0.35em' : '-0.6em'}">${t}</tspan>`; kvar = kvar.slice(m[1].length);
-      const rest = kvar.match(/^[^₀-₉⁺⁻²³]+/); if (rest) { ut += `<tspan dy="${sub ? '-0.35em' : '0.6em'}">${rest[0]}</tspan>`; kvar = kvar.slice(rest[0].length); }
+      const rest = kvar.match(/^[^₀-₉⁺⁻²³]+/); if (rest) { ut += `<tspan dy="${sub ? '-0.245em' : '0.42em'}">${rest[0]}</tspan>`; kvar = kvar.slice(rest[0].length); }
     } else { const rest = kvar.match(/^[^₀-₉⁺⁻²³]+/); ut += rest[0]; kvar = kvar.slice(rest[0].length); }
   }
   return ut;

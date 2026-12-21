@@ -23,10 +23,10 @@
   <line x1="788" y1="96" x2="772.97" y2="96" stroke="#C0392B" stroke-width="1.6" stroke-linecap="round" data-del="ph-pil"/>
   <polygon points="766.57,96 772.97,92.8 772.97,99.2" fill="#C0392B" data-del="ph-pil"/>
   <text x="100" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">svavel i bränslet</text>
-  <text x="272" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">SO<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em"> bildas</tspan></text>
+  <text x="272" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">SO<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em"> bildas</tspan></text>
   <text x="444" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">reagerar med syre</text>
   <text x="444" y="239" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">och vatten</text>
-  <text x="616" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">SO</tspan><tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em"> i nederbörden</tspan></text>
+  <text x="616" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">SO</tspan><tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em"> i nederbörden</tspan></text>
   <text x="788" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold">pH sjunker</text>
   <line x1="154" y1="160" x2="210" y2="160" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="steg"/>
   <polygon points="218,160 210,164 210,156" fill="#2d4a35" data-pil="steg"/>

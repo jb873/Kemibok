@@ -97,7 +97,7 @@
   <text x="400" y="328.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-steg="2" data-molekyl="vatten">O</text>
   <text x="370" y="350.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-steg="2" data-molekyl="vatten">H</text>
   <text x="430" y="350.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-steg="2" data-molekyl="vatten">H</text>
-  <text x="400" y="370" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">O</tspan></text>
+  <text x="400" y="370" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
   <line x1="466" y1="300" x2="466" y2="248.8" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
   <polygon points="466,240 470.4,248.8 461.6,248.8" fill="#2d4a35" />
   <text x="466" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">lämnar</text>

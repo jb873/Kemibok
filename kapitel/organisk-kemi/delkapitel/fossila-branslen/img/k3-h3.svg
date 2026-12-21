@@ -15,7 +15,7 @@
   <text x="190" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">CO<tspan font-size="0.7em" dy="0.3em">2</tspan></text>
   <line x1="228" y1="100" x2="229.66" y2="65.19" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-ut="H₂O" data-laga="bla"/>
   <polygon points="230,58 233.25,65.36 226.06,65.02" fill="#2d4a35" data-ut="H₂O" data-laga="bla"/>
-  <text x="230" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">O</tspan></text>
+  <text x="230" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">O</tspan></text>
   <path d="M610 240 C566 200 570 150 604 100 C614 130 632 140 624 160 C650 180 650 220 610 240 Z" fill="#e8c547" stroke="#2d4a35" stroke-width="2" data-laga="gul"/>
   <rect x="580" y="240" width="60" height="10" fill="#8A8A8A" rx="3"/>
   <text x="610" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">för lite syre</text>

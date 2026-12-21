@@ -63,6 +63,6 @@
   <circle cx="693" cy="42" r="13" fill="#5a9668" stroke="#5a9668" stroke-width="1" />
   <text x="693" y="47"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#ffffff" font-weight="bold">4</text>
   <text x="787.5" y="47" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">Räkna ihop</text>
-  <text x="775.5" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" data-ruta="4">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
+  <text x="775.5" y="142" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" data-ruta="4">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
   <text x="775.5" y="222" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">4 kolatomer, 10 väteatomer</text>
 </svg>

@@ -26,7 +26,9 @@ ${inneh}</svg>
 `;
 const txt = (x, y, t, extra = '') => `  <text x="${r2(x)}" y="${r2(y)}" ${/fill=/.test(extra) ? '' : `fill="${INK}"`} ${/font-size=/.test(extra) ? '' : 'font-size="16"'} ${/text-anchor=/.test(extra) ? '' : 'text-anchor="middle"'} ${FONT} ${extra}>${t}</text>\n`;
 const SUBT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9' };
-const sub = s => s.replace(/([₀-₉]+)([^₀-₉]*)/g, (_, ix, rest) => `<tspan font-size="0.7em" dy="0.3em">${[...ix].map(c => SUBT[c]).join('')}</tspan>` + (rest ? `<tspan dy="-0.3em">${rest}</tspan>` : ''));
+// Index: tspan i 0.7em, så dy="0.3em" där är 0.21 em i textens storlek; tillbaka därför med -0.21em (till 2026-12-21
+// -0.3em, och varje index lyfte resten av raden 0.09 em – Joachims order 2026-12-21, de nedsänkta siffrorna).
+const sub = s => s.replace(/([₀-₉]+)([^₀-₉]*)/g, (_, ix, rest) => `<tspan font-size="0.7em" dy="0.3em">${[...ix].map(c => SUBT[c]).join('')}</tspan>` + (rest ? `<tspan dy="-0.21em">${rest}</tspan>` : ''));
 // formel med OH-delen i syrefärg: "C₂H₅OH" → …<tspan fill=SYRE>OH</tspan>
 const formelOH = s => { const i = s.lastIndexOf('OH'); return i < 0 ? sub(s) : sub(s.slice(0, i)) + `<tspan fill="${SYRE}" data-oh="1">OH</tspan>` + sub(s.slice(i + 2)); };
 const linje = (x1, y1, x2, y2, farg = INK, bredd = 2, extra = '') => `  <line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${farg}" stroke-width="${bredd}" stroke-linecap="round" ${extra}/>\n`;

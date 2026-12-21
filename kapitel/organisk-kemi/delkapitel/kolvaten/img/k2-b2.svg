@@ -27,7 +27,7 @@
   <text x="296" y="182.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#5a9668"  data-atom="H" data-mark="1" data-rad="1">H</text>
   <text x="342" y="148.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-rad="1">H</text>
   <text x="150" y="149" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" text-anchor="end">etan</text>
-  <text x="700" y="149" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">6</tspan></text>
+  <text x="700" y="149" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">6</tspan></text>
   <line x1="263" y1="234" x2="283" y2="234" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-rad="2"/>
   <line x1="309" y1="234" x2="329" y2="234" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-mark="1" data-rad="2"/>
   <line x1="250" y1="223" x2="250" y2="211" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-rad="2"/>
@@ -50,7 +50,7 @@
   <text x="342" y="274.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#5a9668"  data-atom="H" data-mark="1" data-rad="2">H</text>
   <text x="388" y="240.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-rad="2">H</text>
   <text x="150" y="241" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" text-anchor="end">propan</text>
-  <text x="700" y="241" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">8</tspan></text>
+  <text x="700" y="241" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">8</tspan></text>
   <line x1="263" y1="326" x2="283" y2="326" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-rad="3"/>
   <line x1="309" y1="326" x2="329" y2="326" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-rad="3"/>
   <line x1="355" y1="326" x2="375" y2="326" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-mark="1" data-rad="3"/>
@@ -79,5 +79,5 @@
   <text x="388" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#5a9668"  data-atom="H" data-mark="1" data-rad="3">H</text>
   <text x="434" y="332.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-rad="3">H</text>
   <text x="150" y="333" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" text-anchor="end">butan</text>
-  <text x="700" y="333" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
+  <text x="700" y="333" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="end">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
 </svg>

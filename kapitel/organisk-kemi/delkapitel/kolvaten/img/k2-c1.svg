@@ -56,9 +56,9 @@
   <text x="616" y="106.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="isobutan">H</text>
   <line x1="380" y1="30" x2="380" y2="320" stroke="#5a9668" stroke-width="1.2" stroke-linecap="round" data-skiljelinje="1"/>
   <text x="190" y="246"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-etikett="n-butan">n-butan</text>
-  <text x="190" y="280" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-formel="n-butan">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
+  <text x="190" y="280" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-formel="n-butan">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
   <text x="190" y="310" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" data-kokpunkt="n-butan">kokpunkt −0,5 °C</text>
   <text x="570" y="246"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-etikett="isobutan">isobutan</text>
-  <text x="570" y="280" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-formel="isobutan">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
+  <text x="570" y="280" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-formel="isobutan">C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
   <text x="570" y="310" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" data-kokpunkt="isobutan">kokpunkt −12 °C</text>
 </svg>

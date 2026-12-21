@@ -23,7 +23,7 @@
   <text x="450" y="157.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24.7" fill="#5a9668" font-weight="bold" data-atom="R"  data-molekyl="aminosyra">R</text>
   <ellipse cx="363" cy="200" rx="62" ry="52" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="amino"/>
   <ellipse cx="581.1" cy="179.6" rx="96.6" ry="61.2" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl"/>
-  <text x="363" y="278" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">aminogrupp –<tspan fill="#3D6BA8" data-n="1">N</tspan><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="363" y="278" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">aminogrupp –<tspan fill="#3D6BA8" data-n="1">N</tspan><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <text x="363" y="296" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">kan ta upp en vätejon – basisk</text>
   <text x="581.1" y="278" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold">karboxylgrupp –<tspan>C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
   <text x="581.1" y="296" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">kan avge en vätejon – sur</text>

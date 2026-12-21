@@ -29,7 +29,9 @@ ${inneh}</svg>
 const txt = (x, y, t, extra = '') => `  <text x="${r2(x)}" y="${r2(y)}" ${/fill=/.test(extra) ? '' : `fill="${INK}"`} ${/font-size=/.test(extra) ? '' : 'font-size="16"'} ${/text-anchor=/.test(extra) ? '' : 'text-anchor="middle"'} ${FONT} ${extra}>${t}</text>\n`;
 const SUBT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9' };
 // summaformel i Unicode → tspans med nedsänkta index
-const formel = s => s.replace(/([₀-₉]+)([^₀-₉]*)/g, (_, ix, rest) => `<tspan font-size="0.7em" dy="0.3em">${[...ix].map(c => SUBT[c]).join('')}</tspan>` + (rest ? `<tspan dy="-0.3em">${rest}</tspan>` : ''));
+// Index: tspan i 0.7em, så dy="0.3em" där är 0.21 em i textens storlek; tillbaka därför med -0.21em (till 2026-12-21
+// -0.3em, och varje index lyfte resten av raden 0.09 em – Joachims order 2026-12-21, de nedsänkta siffrorna).
+const formel = s => s.replace(/([₀-₉]+)([^₀-₉]*)/g, (_, ix, rest) => `<tspan font-size="0.7em" dy="0.3em">${[...ix].map(c => SUBT[c]).join('')}</tspan>` + (rest ? `<tspan dy="-0.21em">${rest}</tspan>` : ''));
 const linje = (x1, y1, x2, y2, farg = INK, bredd = 2, extra = '') => `  <line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${farg}" stroke-width="${bredd}" stroke-linecap="round" ${extra}/>\n`;
 const cirkel = (x, y, r, fyll, kontur = INK, bredd = 1.2, extra = '') => `  <circle cx="${r2(x)}" cy="${r2(y)}" r="${r}" fill="${fyll}" stroke="${kontur}" stroke-width="${bredd}" ${extra}/>\n`;
 let antal = 0;
@@ -312,7 +314,7 @@ function isobutan(x0, y) {
   ['Serie', 'Ändelse', 'Bindning mellan kolatomerna', 'Allmän formel', 'Exempel, två kolatomer'].forEach((t, i) => { ut += txt(mitt(i), 28, t, `font-size="14" font-style="italic" fill="${SIGN}"`); });
   ut += linje(16, TOP - 8, W - 16, TOP - 8, INK, 1.4);
   // allmän formel: C<sub>n</sub>H<sub>2n+2</sub> med kursivt n
-  const allman = ix => `C<tspan font-size="0.7em" dy="0.3em" font-style="italic">n</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">${ix.replace(/n/g, '<tspan font-style="italic">n</tspan>')}</tspan>`;
+  const allman = ix => `C<tspan font-size="0.7em" dy="0.3em" font-style="italic">n</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">${ix.replace(/n/g, '<tspan font-style="italic">n</tspan>')}</tspan>`;
   const streckMellan = (x1, x2, y, n, tag) => {   // som streck() i A3 (bilder-svg-kolatomen.js): r 6, inset 4 vid fler streck, mellanrum 5 px
     const r = 6, SB = 2.4, inn = n > 1 ? 4 : 0, gap = SB + 5; let s = '';
     for (let k = 0; k < n; k++) { const o = (k - (n - 1) / 2) * gap; s += linje(x1 + r + inn, y + o, x2 - r - inn, y + o, INK, SB, tag); }
@@ -327,7 +329,7 @@ function isobutan(x0, y) {
     ut += txt(mitt(0), y + 6, serie, `font-size="17" ${tag}`) + txt(mitt(1), y + 6, and, `font-size="17" ${tag}`);
     ut += streckMellan(mitt(2) - 34, mitt(2) + 34, y, n, `data-bind="C-C" ${tag}`);
     ut += txt(mitt(3), y + 6, allman(ix), `font-size="20" data-allman="${ix}" ${tag}`);
-    ut += txt(HX - 14, y + 6, namn + ',', `font-size="17" text-anchor="end" ${tag}`) + txt(HX, y + 6, `C<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.75em" dy="0.3em" font-weight="bold">${h}</tspan>`, `font-size="20" text-anchor="start" data-exempel="${namn}" data-h="${h}" ${tag}`);
+    ut += txt(HX - 14, y + 6, namn + ',', `font-size="17" text-anchor="end" ${tag}`) + txt(HX, y + 6, `C<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.75em" dy="0.3em" font-weight="bold">${h}</tspan>`, `font-size="20" text-anchor="start" data-exempel="${namn}" data-h="${h}" ${tag}`);
     if (r < 2) ut += linje(16, TOP + (r + 1) * RH, W - 16, TOP + (r + 1) * RH, INK, 0.8);
   });
   skriv('k2-c3.svg', W, HH, 'En tabell med tre rader för alkaner, alkener och alkyner. Kolumnerna visar namnändelse, bindningen mellan kolatomerna ritad som ett, två eller tre streck, den allmänna formeln, och ett exempel med två kolatomer', ut);

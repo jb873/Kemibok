@@ -45,6 +45,6 @@
   <rect x="457" y="154" width="22" height="22" rx="4" fill="#5a9668" fill-opacity="0.15" stroke="none"/>
   <text x="468" y="170"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#5a9668" font-weight="bold" data-antal="3">3</text>
   <text x="120" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">metan, CH<tspan font-size="0.7em" dy="0.3em">4</tspan></text>
-  <text x="399" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">butan, C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
+  <text x="399" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">butan, C<tspan font-size="0.7em" dy="0.3em">4</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">10</tspan></text>
   <text x="380" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">Grön stomme av kol – grått väte fyller ut de bindningar som blir över.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="t">
   <title id="t">Propan skriven på tre sätt: summaformeln C₃H₈, en strukturformel där tre kolatomer i rad binder åtta väteatomer, och den kondenserade formeln CH₃CH₂CH₃</title>
-  <text x="126.67" y="120" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" data-del="summaformel">C<tspan font-size="0.7em" dy="0.35em">3</tspan><tspan dy="-0.35em">H</tspan><tspan font-size="0.7em" dy="0.35em">8</tspan></text>
+  <text x="126.67" y="120" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" data-del="summaformel">C<tspan font-size="0.7em" dy="0.35em">3</tspan><tspan dy="-0.245em">H</tspan><tspan font-size="0.7em" dy="0.35em">8</tspan></text>
   <line x1="328" y1="104" x2="366" y2="104" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-bind="C-C" data-c="1-2"/>
   <line x1="394" y1="104" x2="432" y2="104" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-bind="C-C" data-c="2-3"/>
   <line x1="314" y1="90" x2="314" y2="68" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-bind="C-H" data-c="1"/>
@@ -22,7 +22,7 @@
   <line x1="460" y1="104" x2="482" y2="104" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-bind="C-H" data-c="3"/>
   <text x="496" y="113" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" data-atom="H" data-c="3">H</text>
   <text x="446" y="113" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" data-atom="C" data-c="3">C</text>
-  <text x="633.33" y="117" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" data-del="kondenserad">CH<tspan font-size="0.7em" dy="0.35em">3</tspan><tspan dy="-0.35em">CH</tspan><tspan font-size="0.7em" dy="0.35em">2</tspan><tspan dy="-0.35em">CH</tspan><tspan font-size="0.7em" dy="0.35em">3</tspan></text>
+  <text x="633.33" y="117" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" data-del="kondenserad">CH<tspan font-size="0.7em" dy="0.35em">3</tspan><tspan dy="-0.245em">CH</tspan><tspan font-size="0.7em" dy="0.35em">2</tspan><tspan dy="-0.245em">CH</tspan><tspan font-size="0.7em" dy="0.35em">3</tspan></text>
   <text x="126.67" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" data-namn="1">summaformel</text>
   <text x="380" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" data-namn="1">strukturformel</text>
   <text x="633.33" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" data-namn="1">kondenserad formel</text>
