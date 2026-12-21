@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v3.md,
+/* 📗 ENKEL – ur doc/leveranser/syror-och-estrar/Kap2-D5-C-Estrar-alla-nivaer-v4.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -38,7 +38,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Svavelsyra hjälper till' },
         { typ: 'text', text: 'Förestringen går långsamt. Därför tillsätter man lite svavelsyra. Svavelsyran är en *katalysator*. Den gör att reaktionen går snabbare, men den förbrukas inte.' },
         // [BILD K1: befintlig k5-l9, Esterbildningen. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 730, hojd: 625, beskrivning: 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning.', bildtext: 'Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9.svg', bredd: 650, hojd: 408, beskrivning: 'Esterbildningen, steg 1 och 2. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar.', bildtext: 'Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.' },
+        // [BILD K7: ny k5-l9b, Esterbildningen steg 3. Som i Standard. Bildtext Enkel: ”Resten av syran och resten av alkoholen sitter ihop. Bindningen mellan dem är esterbindningen.”]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l9b.svg', bredd: 520, hojd: 256, beskrivning: 'Esterbildningen, steg 3. Resten av syran och resten av alkoholen sitter ihop med en esterbindning mellan syrans kolatom och alkoholens syreatom. Under står etyletanoat med sin formel och ordreaktionen alkohol plus organisk syra ger ester plus vatten.', bildtext: 'Resten av syran och resten av alkoholen sitter ihop. Bindningen mellan dem är esterbindningen.' }
       ]
     },
     {
@@ -48,7 +50,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'När du luktar på en banan når molekyler från frukten din näsa. Många av dem är estrar. Estrar med kort kolkedja avdunstar lätt och doftar ofta sött och fruktigt. *Isopentylacetat* doftar banan. *Etylbutanoat* doftar ananas. Den görs av smörsyra, alltså samma syra som luktar illa i gammalt smör.' },
         { typ: 'text', text: 'En riktig frukt innehåller många olika ämnen. Därför luktar en banan mer än banansmaken i godis.' },
         // [BILD K2: befintlig k5-l8, Estrar och deras dofter. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l8.svg', bredd: 860, hojd: 344, beskrivning: 'En tabell med sex estrar, vad deras doft påminner om och var de finns naturligt.', bildtext: 'Varje ester har sin egen doft. En frukt innehåller många av dem.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l8.svg', bredd: 860, hojd: 346, beskrivning: 'En tabell med sex estrar, vad deras doft påminner om och var de finns naturligt.', bildtext: 'Varje ester har sin egen doft. En frukt innehåller många av dem.' },
         { typ: 'rubrik', text: 'Estrar från fabrik' },
         { typ: 'text', text: 'Estrar kan också tillverkas i fabrik. En ester från fabriken är exakt samma ämne som i frukten. På förpackningar står det ibland *naturidentiska aromämnen|naturidentiskt aromämne*. De finns i godis, läsk, glass och parfym.' },
         // [BILD K3: ny k5-c1, Estrar i vardagen. Som i Standard. Bildtext Enkel som i markören i Standard]
@@ -67,13 +69,13 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En vattenmolekyl lämnar för varje fettsyra som binds. Fett är alltså en ester.' },
         { typ: 'text', text: 'Esterbindningen kan också brytas igen. Då delas estern i en alkohol och en syra. Det behövs när man gör tvål av fett, i text D.' },
         // [BILD K4: befintlig k5-l10, Fettmolekylen. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 960, hojd: 444, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Ett fett är glycerol med tre fettsyror. Tre OH-grupper gav tre platser.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l10.svg', bredd: 640, hojd: 371, beskrivning: 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade.', bildtext: 'Ett fett är glycerol med tre fettsyror. Tre OH-grupper gav tre platser.' },
         { typ: 'rubrik', text: 'Biodiesel' },
         { typ: 'text', text: 'Biodiesel kan göras av rapsolja. Den heter RME. Rapsoljan får reagera med metanol, och då bildas nya estrar. RME betyder rapsmetylester.' },
         { typ: 'rubrik', text: 'Nitroglycerin' },
         { typ: 'text', text: 'Nitroglycerin görs av glycerol och *salpetersyra*. Salpetersyra är ingen organisk syra, men den kan ändå bilda estrar. Alla tre OH-grupperna i glycerolen binds till salpetersyran. Tre vattenmolekyler lämnar.' },
         // [BILD K5: ny k5-c2, Nitroglycerin bildas. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-c2.svg', bredd: 860, hojd: 318, beskrivning: 'Glycerol och tre salpetersyramolekyler bildar glyceroltrinitrat och tre vattenmolekyler. Varje OH-grupp i glycerolen bildar en bindning med en salpetersyramolekyl.', bildtext: 'Glycerol och salpetersyra blir nitroglycerin. Tre vattenmolekyler lämnar.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-c2.svg', bredd: 860, hojd: 322, beskrivning: 'Glycerol och tre salpetersyramolekyler bildar glyceroltrinitrat och tre vattenmolekyler. Varje OH-grupp i glycerolen bildar en bindning med en salpetersyramolekyl.', bildtext: 'Glycerol och salpetersyra blir nitroglycerin. Tre vattenmolekyler lämnar.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: en ester bildas när en alkohol och en organisk syra reagerar, och då lämnar en vattenmolekyl. Fett är estrar.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]

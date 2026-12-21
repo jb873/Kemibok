@@ -52,21 +52,23 @@ const ohRing = (m, o, tag = '') => { const a = m.atomer[o]; return ellips(a.x + 
 
 // ---------- L1. Etan, etanol och etansyra (1.1) ----------
 {
-  // Textstorleken på sidan (2026-12-20): pilrubrikerna i 17,5 behöver plats – etansyran flyttad åt höger (770 → 815) och
-  // den andra pilen börjar efter etanolens ring
-  const W = 1000, HH = 330, y = 130, X = [95, 425, 815], PF = 'font-size="17.5" font-style="italic"';
+  // Minst 12 px figurtext på sidan (Joachim 2026-12-21): de tre molekylerna under varandra med pilarna och pilmärkningen
+  // mellan, namnen till höger – hög och smal i stället för bred (till 2026-12-21 i rad, 1000 bred: 8,6 px på sidan).
+  const W = 560, X = 150, Y = [60, 210, 360], TF = 'font-size="17"', NX = X + 3.45 * DX + 34;
   let ut = '';
-  const m1 = etan(X[0], y), m2 = etanol(X[1], y), m3 = etansyra(X[2], y);
+  const m1 = etan(X, Y[0]), m2 = etanol(X, Y[1]), m3 = etansyra(X, Y[2]);
   ut += rita(m1, { tag: 'data-molekyl="etan"' });
   ut += rita(m2, { tag: 'data-molekyl="etanol"' }) + ohRing(m2, m2.o, 'data-molekyl="etanol"');
   ut += rita(m3, { tag: 'data-molekyl="etansyra"' }) + karboxylRing(m3, m3.c2, 'data-molekyl="etansyra"');
-  const under = (x, grupp, namn, f) => txt(x, 218, grupp, `font-size="14" font-style="italic" fill="${SIGN}"`) + txt(x, 246, namn, 'font-size="17" font-weight="bold"') + txt(x, 272, formelO(f), 'font-size="17"');
-  ut += under(X[0] + DX / 2, 'kolväte', 'etan', 'C₂H₆') + under(X[1] + DX / 2, 'alkohol', 'etanol', 'C₂H₅OH') + under(X[2] + DX / 2, 'organisk syra', 'etansyra', 'CH₃COOH');
-  ut += pil(X[0] + 2.2 * DX + 6, y, X[1] - 1.3 * DX - 6, y, INK, 1.6) + txt((X[0] + 2.2 * DX + X[1] - 1.3 * DX) / 2, y - 14, '+ en syreatom', PF);
-  const P2 = X[1] + 3.45 * DX + 8, mitt2 = (P2 + X[2] - 1.3 * DX - 6) / 2;
-  ut += pil(P2, y, X[2] - 1.3 * DX - 6, y, INK, 1.6) + txt(mitt2, y - 34, '+ en syreatom,', PF) + txt(mitt2, y - 12, '− två väteatomer', PF);
-  ut += txt(W / 2, HH - 14, 'samma två kolatomer – det som skiljer är hur mycket syre som sitter på', 'font-size="14" font-style="italic"');
-  skriv('k5-l1.svg', W, HH, 'Tre molekyler i rad med två kolatomer vardera. Etan utan syre, etanol med en OH-grupp inringad, etansyra med en karboxylgrupp inringad där en syreatom är dubbelbunden', ut);
+  const namn = (y, grupp, n, f) => txt(NX, y - 20, grupp, `${TF} font-style="italic" fill="${SIGN}" text-anchor="start"`) + txt(NX, y + 6, n, `${TF} font-weight="bold" text-anchor="start"`) + txt(NX, y + 32, formelO(f), `${TF} text-anchor="start"`);
+  ut += namn(Y[0], 'kolväte', 'etan', 'C₂H₆') + namn(Y[1], 'alkohol', 'etanol', 'C₂H₅OH') + namn(Y[2] + 6, 'organisk syra', 'etansyra', 'CH₃COOH');
+  // pilarna nedåt under kolkedjan, märkningen till höger om pilen
+  const PX = X + DX / 2;
+  ut += pil(PX, Y[0] + 50, PX, Y[1] - 52, INK, 1.8) + txt(PX + 18, (Y[0] + Y[1]) / 2 + 6, '+ en syreatom', `${TF} font-style="italic" text-anchor="start"`);
+  ut += pil(PX, Y[1] + 50, PX, Y[2] - 58, INK, 1.8) + txt(PX + 18, (Y[1] + Y[2]) / 2 - 6, '+ en syreatom,', `${TF} font-style="italic" text-anchor="start"`) + txt(PX + 18, (Y[1] + Y[2]) / 2 + 16, '− två väteatomer', `${TF} font-style="italic" text-anchor="start"`);
+  const HH = Y[2] + 100;
+  ut += txt(W / 2, HH - 8, 'samma två kolatomer – det som skiljer är hur mycket syre som sitter på', `${TF} font-style="italic"`);
+  skriv('k5-l1.svg', W, HH, 'Tre molekyler under varandra med två kolatomer vardera, med pilar mellan. Etan utan syre, etanol med en OH-grupp inringad, etansyra med en karboxylgrupp inringad där en syreatom är dubbelbunden', ut);
 }
 
 // ---------- L2. Karboxylgruppen (1.1) ----------
@@ -77,7 +79,8 @@ const ohRing = (m, o, tag = '') => { const a = m.atomer[o]; return ellips(a.x + 
   m.bond(c, r, 1);
   // "resten av molekylen" som ruta i stället för R-bokstav
   const molSvg = rita(m, { tag: 'data-molekyl="karboxyl"', fontsize: FS * 1.4 }).replace(/<text[^>]*data-atom="R"[^>]*>R<\/text>\n/, '');
-  ut += rekt(x - DX * S - 70, y - 22, 96, 44, VATE, `rx="6" stroke="${GRA}" stroke-width="1.4" data-del="rest"`) + txt(x - DX * S - 22, y - 2, 'resten av', `font-size="12" fill="${GRA}"`) + txt(x - DX * S - 22, y + 13, 'molekylen', `font-size="12" fill="${GRA}"`);
+  // rutan bredare och högre sedan 12 px-kravet (2026-12-21): texten är 18,5 på sidan i stället för 12
+  ut += rekt(x - DX * S - 116, y - 28, 142, 56, VATE, `rx="6" stroke="${GRA}" stroke-width="1.4" data-del="rest"`) + txt(x - DX * S - 45, y - 4, 'resten av', `font-size="12" fill="${GRA}"`) + txt(x - DX * S - 45, y + 18, 'molekylen', `font-size="12" fill="${GRA}"`);
   ut += molSvg;
   ut += ellips(x + DX * S * 0.85, y - DY * S * 0.45, DX * S * 1.45, DY * S * 1.25, 'data-ring="karboxyl"');
   ut += linje(x + 20, y - DY * S - 6, x + 120, y - DY * S - 40, GRA, 1, 'stroke-dasharray="3 3"') + txt(x + 126, y - DY * S - 44, 'dubbelbunden syreatom', 'font-size="13" font-style="italic" text-anchor="start"');
@@ -92,49 +95,57 @@ const L3 = {};
 {
   // etanol + syrgas → ättiksyra + vatten (förebild SK s. 133–134); syrgasens två syreatomer har samma gula markering som
   // den nya syreatomen i ättiksyran och syret i vattnet, så att de kan följas
-  const W = 900, HH = 290, y = 130;
+  // Minst 12 px figurtext på sidan (2026-12-21): två rader i stället för en (900 bred), etanol + syrgas överst, pilen nedåt
+  // med märkningen till höger, ättiksyra + vatten under
+  const W = 420, Y = [70, 330], X0 = 90, TF = 'font-size="17"';
   let ut = '';
   const fran = a => { a.bak = cirkel(a.x, a.y, 15, GUL, 'none', 0, 'fill-opacity="0.6" data-fran="syrgas"'); };
-  const m1 = etanol(70, y); ut += rita(m1, { tag: 'data-molekyl="etanol"' });
-  ut += txt(245, y + 8, '+', 'font-size="22"');
-  const o2 = molekyl(); const oa = o2.atom('O', 280, y), ob = o2.atom('O', 280 + DX, y); o2.bond(oa, ob, 2); fran(o2.atomer[oa]); fran(o2.atomer[ob]);
+  const m1 = etanol(X0, Y[0]); ut += rita(m1, { tag: 'data-molekyl="etanol"' });
+  ut += txt(X0 + 3.95 * DX, Y[0] + 8, '+', 'font-size="22"');
+  const o2 = molekyl(); const oa = o2.atom('O', X0 + 4.75 * DX, Y[0]), ob = o2.atom('O', X0 + 5.75 * DX, Y[0]); o2.bond(oa, ob, 2); fran(o2.atomer[oa]); fran(o2.atomer[ob]);
   ut += rita(o2, { tag: 'data-molekyl="syrgas"' });
-  ut += pil(362, y, 506, y, INK, 2.5) + txt(434, y - 14, 'reagerar med syre', 'font-size="15" font-weight="bold"');
-  const m2 = etansyra(590, y); fran(m2.atomer[m2.od]); ut += rita(m2, { tag: 'data-molekyl="etansyra"' });
-  ut += txt(768, y + 8, '+', 'font-size="22"');
-  const w = molekyl(); const wo = w.atom('O', 830, y - 8); H(w, wo, -30, 22); H(w, wo, 30, 22); fran(w.atomer[wo]);
+  const PX = X0 + 2.6 * DX;
+  ut += pil(PX, Y[0] + 132, PX, Y[1] - 62, INK, 2.5) + txt(PX + 16, (Y[0] + 132 + Y[1] - 62) / 2 + 6, 'reagerar med syre', `${TF} font-weight="bold" text-anchor="start"`);
+  const m2 = etansyra(X0, Y[1]); fran(m2.atomer[m2.od]); ut += rita(m2, { tag: 'data-molekyl="etansyra"' });
+  ut += txt(X0 + 3.95 * DX, Y[1] + 8, '+', 'font-size="22"');
+  const w = molekyl(); const wo = w.atom('O', X0 + 5.25 * DX, Y[1] - 8); H(w, wo, -30, 22); H(w, wo, 30, 22); fran(w.atomer[wo]);
   ut += rita(w, { tag: 'data-molekyl="vatten"' });
-  const under = (x, namn, f, k) => txt(x, 222, namn, `font-size="16" font-weight="bold" data-rad="${k}"`) + txt(x, 248, formelO(f), 'font-size="16"');
-  ut += under(116, 'etanol', 'C₂H₅OH', 'etanol') + under(303, 'syrgas', 'O₂', 'syrgas') + under(636, 'ättiksyra', 'CH₃COOH', 'etansyra') + under(830, 'vatten', 'H₂O', 'vatten');
+  const under = (x, y, namn, f, k) => txt(x, y + 72, namn, `${TF} font-weight="bold" data-rad="${k}"`) + txt(x, y + 98, formelO(f), TF);
+  ut += under(X0 + DX, Y[0], 'etanol', 'C₂H₅OH', 'etanol') + under(X0 + 5.25 * DX, Y[0], 'syrgas', 'O₂', 'syrgas') + under(X0 + DX, Y[1], 'ättiksyra', 'CH₃COOH', 'etansyra') + under(X0 + 5.25 * DX, Y[1], 'vatten', 'H₂O', 'vatten');
+  const HH = Y[1] + 110;
   L3.m = { etanol: m1, syrgas: o2, etansyra: m2, vatten: w };
-  skriv('k5-l3.svg', W, HH, 'Etanol och syrgas till vänster, ättiksyra och vatten till höger. Syreatomerna från syrgasen är markerade och hamnar i ättiksyran och i vattnet.', ut);
+  skriv('k5-l3.svg', W, HH, 'Etanol och syrgas överst, ättiksyra och vatten under, med en pil mellan. Syreatomerna från syrgasen är markerade och hamnar i ättiksyran och i vattnet.', ut);
 }
 
 // ---------- L4. Svag syra i vatten (1.3) ----------
 {
-  // Textstorleken på sidan (Joachim 2026-12-20): bägaren bredare och rutan smalare, så att figuren blir 790 bred och
-  // molekylerna kan ritas i 14 (11 tidigare, 900 bred) – ingen text mindre än i k5-l8 på sidan
-  const W = 790, HH = 440, BX = 30, BY = 40, BW = 500, BH = 300, FM = 14;
+  // Minst 12 px figurtext på sidan (2026-12-21): 680 bred (790 sedan 2026-12-20, 900 dessförinnan), molekylerna i 17 i ett
+  // glest rutnät med små förskjutningar (4 × 6 platser: 20 hela molekyler, jonen, vätejonen och två tomma), rutan smalare med fyra rader
+  const W = 680, HH = 440, BX = 20, BY = 40, BW = 440, BH = 300, FM = 17;
   let ut = '';
   // bägare
   ut += `  <path d="M${BX} ${BY} L${BX} ${BY + BH} Q${BX} ${BY + BH + 18} ${BX + 18} ${BY + BH + 18} L${BX + BW - 18} ${BY + BH + 18} Q${BX + BW} ${BY + BH + 18} ${BX + BW} ${BY + BH} L${BX + BW} ${BY}" fill="none" stroke="${INK}" stroke-width="2.4"/>\n`;
   ut += `  <path d="M${BX + 3} ${BY + 50} L${BX + 3} ${BY + BH} Q${BX + 3} ${BY + BH + 15} ${BX + 18} ${BY + BH + 15} L${BX + BW - 18} ${BY + BH + 15} Q${BX + BW - 3} ${BY + BH + 15} ${BX + BW - 3} ${BY + BH} L${BX + BW - 3} ${BY + 50} Z" fill="${VATSKA}" fill-opacity="0.45" data-del="vatska"/>\n`;
   // små figurer: hel molekyl = CH₃ + inringat COOH; jon = CH₃ + inringat COO⁻; vätejon = H⁺ (till 2026-12-20 oxoniumjon H₃O⁺)
   const hel = (x, y) => `  <g data-part="hel" transform="translate(${x} ${y})">\n    <text x="-21" y="6" font-size="${FM}" fill="${INK}" text-anchor="middle" ${FONT}>${sub('CH₃')}</text>\n    <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="${SIGN}" stroke-width="1"/>\n    <text x="23" y="5" font-size="${FM}" text-anchor="middle" ${FONT}><tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OOH</tspan></text>\n  </g>\n`;
-  const jon = (x, y) => `  <g data-part="jon" transform="translate(${x} ${y})">\n    <text x="-21" y="6" font-size="${FM}" fill="${INK}" text-anchor="middle" ${FONT}>${sub('CH₃')}</text>\n    <ellipse cx="21" cy="0" rx="26" ry="13" fill="none" stroke="${SIGN}" stroke-width="1"/>\n    <text x="21" y="5" font-size="${FM}" text-anchor="middle" ${FONT}><tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OO</tspan><tspan font-size="10" dy="-6">−</tspan></text>\n  </g>\n`;
-  const vatejon = (x, y) => `  <g data-part="vatejon" transform="translate(${x} ${y})">\n    <text x="0" y="5" font-size="${FM}" text-anchor="middle" ${FONT}><tspan fill="${INK}">H</tspan><tspan font-size="10" dy="-6">+</tspan></text>\n  </g>\n`;
-  const pos = [[150, 120], [230, 105], [310, 125], [400, 110], [470, 135], [170, 175], [260, 165], [350, 180], [440, 185], [140, 230], [220, 225], [300, 240], [390, 230], [480, 245], [160, 290], [250, 300], [340, 295], [430, 310], [200, 330], [290, 340]];
-  // platserna från 2026-09-18 (bägaren 90–530), utdragna till den bredare bägaren
-  const px = x => BX + (x - 90) * BW / 440;
-  pos.forEach(([x, y]) => { ut += hel(px(x), y); });
-  ut += jon(478, 276) + vatejon(px(120), 320);   // jonen 2026-12-20 flyttad från (px(490), 290): krockade med molekylen nedanför
+  const jon = (x, y) => `  <g data-part="jon" transform="translate(${x} ${y})">\n    <text x="-21" y="6" font-size="${FM}" fill="${INK}" text-anchor="middle" ${FONT}>${sub('CH₃')}</text>\n    <ellipse cx="21" cy="0" rx="26" ry="13" fill="none" stroke="${SIGN}" stroke-width="1"/>\n    <text x="21" y="5" font-size="${FM}" text-anchor="middle" ${FONT}><tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OO</tspan><tspan font-size="0.7em" dy="-0.45em">−</tspan></text>\n  </g>\n`;
+  const vatejon = (x, y) => `  <g data-part="vatejon" transform="translate(${x} ${y})">\n    <text x="0" y="5" font-size="${FM}" text-anchor="middle" ${FONT}><tspan fill="${INK}">H</tspan><tspan font-size="0.7em" dy="-0.45em">+</tspan></text>\n  </g>\n`;
+  // rutnätet: kolumn c, rad r, förskjutning (dx, dy) så att det inte ser stelt ut; jonen och vätejonen på två av platserna
+  const FX = [0, 10, -8, 6, -12, 4], FY = [0, -6, 5, -3, 7, -5], plats = (c, r) => [BX + 64 + c * 104 + FX[(c + 2 * r) % 6], BY + 78 + r * 40 + FY[(r + c) % 6]];
+  for (let r = 0; r < 6; r++) for (let c = 0; c < 4; c++) {
+    const [x, y] = plats(c, r);
+    if (r === 1 && c === 0) ut += vatejon(x - 10, y);
+    else if (r === 4 && c === 3) ut += jon(x, y);
+    else if (!(r === 5 && (c === 0 || c === 2))) ut += hel(x, y);
+  }
   // förklaringsruta
-  const RX = 548, RW = 228, RM = RX + RW / 2;
-  ut += rekt(RX, 120, RW, 90, VATE, `rx="8" stroke="${INK}" stroke-width="1.2"`) + txt(RM, 156, 'hela molekyler: de flesta', 'font-size="15" font-weight="bold"') + txt(RM, 186, 'joner: några få', 'font-size="15" font-weight="bold"');
-  ut += txt(RM, 238, '20 hela molekyler', `font-size="${FM}" font-style="italic" fill="${GRA}"`) + txt(RM, 258, '1 acetatjon + 1 vätejon', `font-size="${FM}" font-style="italic" fill="${GRA}"`);
+  const RX = 476, RW = 196, RM = RX + RW / 2;
+  ut += rekt(RX, 110, RW, 120, VATE, `rx="8" stroke="${INK}" stroke-width="1.2"`) + txt(RM, 140, 'hela molekyler:', `font-size="${FM}" font-weight="bold"`) + txt(RM, 164, 'de flesta', `font-size="${FM}"`)
+    + txt(RM, 194, 'joner:', `font-size="${FM}" font-weight="bold"`) + txt(RM, 218, 'några få', `font-size="${FM}"`);
+  ut += txt(RM, 260, '20 hela molekyler', `font-size="${FM}" font-style="italic" fill="${GRA}"`) + txt(RM, 284, '1 acetatjon +', `font-size="${FM}" font-style="italic" fill="${GRA}"`) + txt(RM, 306, '1 vätejon', `font-size="${FM}" font-style="italic" fill="${GRA}"`);
   // reaktionsformeln med enkelpil (till 2026-12-20: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ och noten ”går åt båda hållen samtidigt”)
   const fy = 405;
-  ut += txt(220, fy + 6, formelO('CH₃COOH'), 'font-size="20" data-formel="vanster"') + pil(296, fy, 356, fy, INK, 1.8, 'data-pil="reaktion"') + txt(460, fy + 6, formelO('CH₃COO⁻') + ' + H<tspan font-size="0.7em" dy="-0.45em">+</tspan>', 'font-size="20" data-formel="hoger"');
+  ut += txt(150, fy + 6, formelO('CH₃COOH'), 'font-size="20" data-formel="vanster"') + pil(226, fy, 286, fy, INK, 1.8, 'data-pil="reaktion"') + txt(390, fy + 6, formelO('CH₃COO⁻') + ' + H<tspan font-size="0.7em" dy="-0.45em">+</tspan>', 'font-size="20" data-formel="hoger"');
   skriv('k5-l4.svg', W, HH, 'Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln', ut);
 }
 
@@ -154,29 +165,27 @@ const L3 = {};
 
 // ---------- L6. Syrorna efter kedjelängd (2.2) ----------
 {
-  const W = 960, HH = 400, AY = 150, SEG = 12, X = [80, 240, 400, 560, 700];
+  // Minst 12 px figurtext på sidan (2026-12-21): en syra per rad i stället för fem kolumner (960 bred). Strukturen till
+  // vänster med kedjan i full längd (skalavbrottet mellan smörsyra och stearinsyra behövs inte längre), namn och antal
+  // kolatomer, användningen under, tillståndet till höger.
+  const W = 700, Y0 = 40, RAD = 66, SEG = 12, X = 100, TX = 370, TF = 'font-size="17"';
   let ut = '';
   const syror = [['myrsyra', 1, 'vätska', 'myrornas försvar, djurfoder'], ['ättiksyra', 2, 'vätska', 'vinäger, konservering'], ['propionsyra', 3, 'vätska', 'mot mögel'], ['smörsyra', 4, 'vätska', 'härsket smör'], ['stearinsyra', 18, 'fast', 'stearinljus']];
-  // skalan med avbrott mellan 4 och 5
-  ut += linje(40, AY + 60, X[3] + 90, AY + 60, INK, 1.4) + linje(X[4] - 30, AY + 60, W - 30, AY + 60, INK, 1.4);
-  ut += linje(X[3] + 100, AY + 68, X[3] + 110, AY + 52, INK, 1.4, 'data-avbrott="1"') + linje(X[3] + 110, AY + 68, X[3] + 120, AY + 52, INK, 1.4, 'data-avbrott="1"');
   syror.forEach(([namn, n, till, anv], i) => {
-    const x = X[i];
+    const y = Y0 + i * RAD;
     // karboxylgruppen: inringad symbol COOH (identisk i alla fem)
-    // (textstorleken på sidan, Joachim 2026-12-20: COOH 17 i en större ring, texterna 17 och raderna glesare)
-    ut += ellips(x, AY, 36, 18, `data-ring="karboxyl" data-syra="${namn}"`) + txt(x, AY + 6, `<tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OOH</tspan>`, `font-size="17" data-syra="${namn}"`);
+    ut += ellips(X, y, 36, 18, `data-ring="karboxyl" data-syra="${namn}"`) + txt(X, y + 6, `<tspan fill="${INK}">C</tspan><tspan fill="${SYRE}">OOH</tspan>`, `${TF} data-syra="${namn}"`);
     // myrsyran: väteatomen före den inringade karboxylgruppen, H–COOH (Joachim 2026-12-20)
-    if (n === 1) ut += linje(x - 52, AY, x - 36, AY, INK, 1.6, `data-bind="C-H" data-syra="${namn}"`) + txt(x - 61, AY + 6, 'H', `font-size="17" data-atom="H" data-syra="${namn}"`);
-    // kolkedjan som sicksack: n − 1 segment om SEG px (proportion mot kolantalet)
-    let d = `M${x + 36} ${AY}`; for (let k = 1; k < n; k++) { d += ` l${SEG} ${k % 2 ? -8 : 8}`; }
+    if (n === 1) ut += linje(X - 52, y, X - 36, y, INK, 1.6, `data-bind="C-H" data-syra="${namn}"`) + txt(X - 61, y + 6, 'H', `${TF} data-atom="H" data-syra="${namn}"`);
+    // kolkedjan som sicksack: n − 1 segment om SEG (proportion mot kolantalet)
+    let d = `M${X + 36} ${y}`; for (let k = 1; k < n; k++) { d += ` l${SEG} ${k % 2 ? -8 : 8}`; }
     if (n > 1) ut += `  <path d="${d}" fill="none" stroke="${KOL}" stroke-width="2.4" stroke-linejoin="round" data-kedja="${namn}" data-kol="${n}"/>\n`;
-    ut += txt(x, AY + 92, namn, 'font-size="17" font-weight="bold"') + txt(x, AY + 118, `${n} kolatom${n > 1 ? 'er' : ''}`, 'font-size="17"');
-    ut += rekt(x - 40, AY + 130, 80, 26, till === 'fast' ? GRA : VATSKA, `rx="13" data-tillstand="${till}"`) + txt(x, AY + 149, till, `font-size="17" fill="${till === 'fast' ? '#fff' : INK}"`);
-    const rader = anv.length > 18 ? [anv.slice(0, anv.lastIndexOf(' ', 18)), anv.slice(anv.lastIndexOf(' ', 18) + 1)] : [anv];
-    rader.forEach((r, k) => { ut += txt(x, AY + 182 + k * 20, r, 'font-size="17" font-style="italic"'); });
+    ut += txt(TX, y - 3, `<tspan font-weight="bold">${namn}</tspan> · ${n} kolatom${n > 1 ? 'er' : ''}`, `${TF} text-anchor="start"`) + txt(TX, y + 20, anv, `${TF} font-style="italic" text-anchor="start"`);
+    ut += rekt(W - 92, y - 13, 80, 26, till === 'fast' ? GRA : VATSKA, `rx="13" data-tillstand="${till}"`) + txt(W - 52, y + 6, till, `${TF} fill="${till === 'fast' ? '#fff' : INK}"`);
   });
-  ut += txt(W / 2, HH - 4, 'karboxylgruppen är densamma i alla fem', 'font-size="17" font-style="italic"');
-  skriv('k5-l6.svg', W, HH, 'Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre', ut);
+  const HH = Y0 + 4 * RAD + 74;
+  ut += txt(W / 2, HH - 8, 'karboxylgruppen är densamma i alla fem', `${TF} font-style="italic"`);
+  skriv('k5-l6.svg', W, HH, 'Fem organiska syror under varandra efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre', ut);
 }
 
 // ---------- L7. Smörsyra i två sammanhang (2.3) ----------
@@ -218,49 +227,58 @@ const L3 = {};
   skriv('k5-l8.svg', W, HH, 'En tabell med sex estrar, vad deras doft påminner om och var de finns naturligt', ut);
 }
 
-// ---------- L9. Esterbildningen (3.2) – gemensam uppställning med M3 och M7 (lib-kondensation.js) ----------
+// ---------- L9. Esterbildningen (3.2) – delad i två figurer (Joachim 2026-12-21) ----------
+// Minst 12 px figurtext på sidan vid 1366 × 768: de tre stegen under varandra blev för höga för bokens maxhöjd (texten
+// cirka 6–9,6 px). Delad i k5-l9 (steg 1–2) och k5-l9b (steg 3 och ordreaktionen), med var sin markör (K1 och K7 i C).
+// Egna mått, inte längre lib-kondensation.js (M3 och M7 har kvar den gemensamma uppställningen, öppen punkt nr 9);
+// samma delar och färger: gul markering på det som lämnar, vattenrutan, stubbarna, den gröna esterbindningen.
 const L9 = {};
 {
-  const { XS, XA } = KOND;
-  const steg1 = y1 => {
-    const s1 = etansyra(XS, y1), a1 = etanol(XA, y1);
-    // markera syrans OH (o + oh) och alkoholens H på syret med gul fylld cirkel bakom
-    for (const i of [s1.o, s1.oh]) { const at = s1.atomer[i]; at.bak = KOND.lamnar(at, 'syra-OH'); at.mark = 'syra-OH'; }
-    { const at = a1.atomer[a1.oh]; at.bak = KOND.lamnar(at, 'alkohol-H'); at.mark = 'alkohol-H'; }
-    L9.steg1 = { syra: s1, alkohol: a1 };
-    return rita(s1, { tag: 'data-steg="1" data-molekyl="etansyra"' }) + karboxylRing(s1, s1.c2, 'data-steg="1"')
-      + rita(a1, { tag: 'data-steg="1" data-molekyl="etanol"' }) + ohRing(a1, a1.o, 'data-steg="1"')
-      + txt(XS + DX / 2, y1 + 72, 'etansyra', 'font-size="14" font-weight="bold"') + txt(XA + DX / 2, y1 + 72, 'etanol', 'font-size="14" font-weight="bold"');
-  };
-  const steg2 = y2 => {
-    const s2 = etansyra(XS, y2), a2 = etanol(XA, y2);
-    const s2c = s2.atomer[s2.c2], a2o = a2.atomer[a2.o];
-    s2.ta([s2.o, s2.oh]); a2.ta([a2.oh]);
-    L9.steg2 = { syra: s2, alkohol: a2 };
-    return rita(s2, { tag: 'data-steg="2" data-molekyl="etansyra"' }) + stub(s2c.x, s2c.y, DX, 0, 'data-steg="2" data-molekyl="etansyra"')
-      + rita(a2, { tag: 'data-steg="2" data-molekyl="etanol"' }) + stub(a2o.x, a2o.y, DX, 0, 'data-steg="2" data-molekyl="etanol"');
-  };
-  const steg3 = y3 => {
-    const e = ester(300, y3); L9.steg3 = { ester: e };
-    const eb = e.atomer[e.c2], eo = e.atomer[e.o];
-    return rita(e, { tag: 'data-steg="3" data-molekyl="ester"' }) + KOND.bindRing((eb.x + eo.x) / 2, y3, 'esterbindning', 'esterbindning')
-      + txt(300 + 2 * DX, y3 + 100, 'etyletanoat (etylacetat), ' + formelO('CH₃COOCH₂CH₃'), 'font-size="15" font-weight="bold"');
-  };
-  // Textstorleken på sidan (Joachim 2026-12-20): L9 är så hög att bokens maxhöjd (0,45 × sidhöjden) bestämmer skalan, och
-  // texten blev cirka 6 px. Bara k5-l9 ändras nu (M3 och M7 i Livets molekyler har kvar den gemensamma uppställningen, noterat
-  // till Livets molekyler): mallens delar flyttas ihop steg för steg (mellanrummen mellan stegen mindre), figuren beskärs i
-  // sidled, och texten får minst L9_MINSTA (se MINSTA nedan). Delarna i delar()-ordning: 0–2 steg 1, 3–6 steg 2, 7–8 steg 3,
-  // 9–10 ordreaktionen med pilen.
-  const DEL = KOND.delar({ steg1, steg2, steg3, steg2text: 'OH från syran och H från alkoholen bildar vatten', steg3etikett: 'Steg 3 – esterbindningen', reaktion: ['alkohol + organisk syra', 'ester + vatten'], enkelpil: true }).delar;
-  const UPP = [10, 0, 0, 12, 12, 12, 12, 62, 62, 66, 66], VX = 18;   // rubriken för steg 1 upp 10, annars rör karboxylringen den
-  const ut = `  <g transform="translate(-${VX} 0)" data-l9="ihopflyttad">\n` + DEL.map((d, i) => UPP[i] ? `  <g transform="translate(0 -${UPP[i]})">\n${d.s}  </g>\n` : d.s).join('') + '  </g>\n';
-  L9.steg2.vatten = KOND.delar({}).vatten;
-  skriv('k5-l9.svg', 730, KOND.HH - 66, 'Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning', ut);
+  const TF = 17, XS = 110, XA = 470, Y1 = 104, Y2 = 312, W = 650;   // Y1: karboxylringens topp (Y1 − 61) under rubriken
+  const rub = (y, t) => txt(20, y, t, `font-size="${TF}" font-style="italic" fill="${SIGN}" text-anchor="start"`);
+  let ut = rub(30, 'Steg 1 – utgångsämnena');
+  const s1 = etansyra(XS, Y1), a1 = etanol(XA, Y1);
+  for (const i of [s1.o, s1.oh]) { const at = s1.atomer[i]; at.bak = KOND.lamnar(at, 'syra-OH'); at.mark = 'syra-OH'; }
+  { const at = a1.atomer[a1.oh]; at.bak = KOND.lamnar(at, 'alkohol-H'); at.mark = 'alkohol-H'; }
+  L9.steg1 = { syra: s1, alkohol: a1 };
+  ut += rita(s1, { tag: 'data-steg="1" data-molekyl="etansyra"' }) + karboxylRing(s1, s1.c2, 'data-steg="1"')
+    + rita(a1, { tag: 'data-steg="1" data-molekyl="etanol"' }) + ohRing(a1, a1.o, 'data-steg="1"')
+    + txt(XS + DX / 2, Y1 + 74, 'etansyra', `font-size="${TF}" font-weight="bold"`) + txt(XA + DX / 2, Y1 + 74, 'etanol', `font-size="${TF}" font-weight="bold"`);
+  const LX = (XS + 3.45 * DX + XA - DX) / 2;   // mellan syrans ring och alkoholens första väteatom
+  ut += txt(LX, Y1 - 36, 'dessa två lämnar', `font-size="${TF}" font-style="italic" fill="${INK}"`) + linje(LX - 62, Y1 - 28, LX + 62, Y1 - 28, GUL, 3);
+  ut += rub(Y2 - 76, 'Steg 2 – vattnet lämnar');
+  const s2 = etansyra(XS, Y2), a2 = etanol(XA, Y2), s2c = s2.atomer[s2.c2], a2o = a2.atomer[a2.o];
+  s2.ta([s2.o, s2.oh]); a2.ta([a2.oh]);
+  ut += rita(s2, { tag: 'data-steg="2" data-molekyl="etansyra"' }) + stub(s2c.x, s2c.y, DX, 0, 'data-steg="2" data-molekyl="etansyra"')
+    + rita(a2, { tag: 'data-steg="2" data-molekyl="etanol"' }) + stub(a2o.x, a2o.y, DX, 0, 'data-steg="2" data-molekyl="etanol"');
+  // vattenrutan mellan syrans stubbe och alkoholen, pilen ”lämnar” uppåt till höger om rutan
+  const wx = (s2c.x + DX + XA - DX) / 2 - 14, wy = Y2 - 10;
+  const w = molekyl(); const wo = w.atom('O', wx, wy - 8); H(w, wo, -30, 22); H(w, wo, 30, 22);
+  ut += rekt(wx - 62, wy - 48, 124, 100, GUL, 'fill-opacity="0.35" rx="8" data-del="vattenruta"') + rita(w, { tag: 'data-steg="2" data-molekyl="vatten"' })
+    + txt(wx, wy + 42, formelO('H₂O'), `font-size="${TF}" font-weight="bold"`) + pil(wx + 70, wy - 10, wx + 70, wy - 70, INK, 1.8) + txt(wx + 78, wy - 56, 'lämnar', `font-size="${TF}" font-style="italic" text-anchor="start"`);
+  ut += txt(W / 2, Y2 + 86, 'OH från syran och H från alkoholen bildar vatten', `font-size="${TF}" font-style="italic"`);
+  L9.steg2 = { syra: s2, alkohol: a2, vatten: w };
+  skriv('k5-l9.svg', W, Y2 + 100, 'Esterbildningen, steg 1 och 2. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar', ut);
+}
+{
+  const TF = 17, W = 520, Y3 = 96, X0 = 168;   // estern (H vid X0 − DX till X0 + 5 DX) mitt i bilden
+  let ut = txt(20, 30, 'Steg 3 – esterbindningen', `font-size="${TF}" font-style="italic" fill="${SIGN}" text-anchor="start"`);
+  const e = ester(X0, Y3); L9.steg3 = { ester: e };
+  const eb = e.atomer[e.c2], eo = e.atomer[e.o];
+  ut += rita(e, { tag: 'data-steg="3" data-molekyl="ester"' }) + B.ellips((eb.x + eo.x) / 2, Y3, 30, 20, 'data-ring="esterbindning" data-steg="3"')
+    + linje((eb.x + eo.x) / 2, Y3 + 22, (eb.x + eo.x) / 2, Y3 + 52, SIGN, 1.2) + txt((eb.x + eo.x) / 2, Y3 + 70, 'esterbindning', `font-size="${TF}" font-weight="bold" fill="${SIGN}"`);
+  ut += txt(W / 2, Y3 + 108, 'etyletanoat (etylacetat), ' + formelO('CH₃COOCH₂CH₃'), `font-size="${TF}" font-weight="bold"`);
+  const fy = Y3 + 150;
+  ut += txt(W / 2 - 50, fy, 'alkohol + organisk syra', `font-size="${TF}" font-style="italic" text-anchor="end"`) + pil(W / 2 - 38, fy - 6, W / 2 + 38, fy - 6, INK, 1.6, 'data-pil="reaktion"')
+    + txt(W / 2 + 50, fy, 'ester + vatten', `font-size="${TF}" font-style="italic" text-anchor="start"`);
+  skriv('k5-l9b.svg', W, fy + 14, 'Esterbildningen, steg 3. Resten av syran och resten av alkoholen sitter ihop med en esterbindning mellan syrans kolatom och alkoholens syreatom. Under står etyletanoat med sin formel och ordreaktionen alkohol plus organisk syra ger ester plus vatten', ut);
 }
 
 // ---------- L10. Fettmolekylen (3.3) ----------
 {
-  const W = 960, HH = 480, GX = 140, GY0 = 90, GDY = 90;
+  // Minst 12 px figurtext på sidan (2026-12-21): kedjorna 14 per kolatom i stället för 22, glycerolens text och
+  // ordreaktionen i två kolumner under molekylen – 640 bred i stället för 960
+  const W = 640, GX = 110, GY0 = 60, GDY = 80, KS = 14, TF = 'font-size="17"';
   let ut = '';
   // glycerolen: lodrät stam, tre kolatomer, varje med ett O åt höger (esterbundet)
   const g = molekyl(); const cs = [];
@@ -268,9 +286,8 @@ const L9 = {};
   H(g, cs[0], -DX, 0); H(g, cs[0], 0, -DY); H(g, cs[1], -DX, 0); H(g, cs[2], -DX, 0); H(g, cs[2], 0, DY);
   const os = cs.map(c => { const o = g.atom('O', GX + DX, g.atomer[c].y); g.bond(c, o); return o; });
   ut += rita(g, { tag: 'data-molekyl="glycerol"' });
-  ut += txt(GX - 10, GY0 + 3 * GDY - 40 + 60, 'glycerol', 'font-size="15" font-weight="bold"');
-  // radavståndet 16 → 22 (2026-12-20): texten är 17 sedan textstorleken på sidan, raderna gick in i varandra
-  ut += txt(GX - 10, GY0 + 3 * GDY + 46, 'tre hydroxylgrupper,', 'font-size="17" font-style="italic"') + txt(GX - 10, GY0 + 3 * GDY + 68, 'tre platser att binda på', 'font-size="17" font-style="italic"');
+  const TY = GY0 + 2 * GDY + 92;   // texterna under molekylen, under ”tre esterbindningar”
+  ut += txt(GX, TY, 'glycerol', `${TF} font-weight="bold"`) + txt(GX, TY + 24, 'tre hydroxylgrupper,', `${TF} font-style="italic"`) + txt(GX, TY + 48, 'tre platser att binda på', `${TF} font-style="italic"`);
   // tre fettsyror: karboxylkol med =O uppåt, bundet till glycerolens O, sedan sicksackkedja av olika längd
   const langd = [14, 10, 17];
   os.forEach((o, i) => {
@@ -278,13 +295,14 @@ const L9 = {};
     const f = molekyl(); const c = f.atom('C', cx, cy); const od = Odbl(f, c, 0, -DY);
     ut += linje(oa.x + 13, oa.y, cx - 13, cy, SIGN, 3.2, `data-bind="O-C" data-mark="esterbindning" data-fettsyra="${i + 1}"`);
     ut += rita(f, { tag: `data-fettsyra="${i + 1}"` });
-    let d = `M${cx + 14} ${cy}`; for (let k = 0; k < langd[i]; k++) { d += ` l22 ${k % 2 ? 10 : -10}`; }
+    let d = `M${cx + 14} ${cy}`; for (let k = 0; k < langd[i]; k++) { d += ` l${KS} ${k % 2 ? 8 : -8}`; }
     ut += `  <path d="${d}" fill="none" stroke="${KOL}" stroke-width="2.4" stroke-linejoin="round" data-kedja="${i + 1}" data-kol="${langd[i] + 1}"/>\n`;
     ut += ellips((oa.x + cx) / 2, cy - 4, 46, 30, `data-ring="esterbindning" data-fettsyra="${i + 1}"`);
-    ut += txt(cx + 14 + langd[i] * 22 + 8, cy + 5, `fettsyra ${i + 1}`, 'font-size="13" font-style="italic" text-anchor="start"');
+    ut += txt(cx + 14 + langd[i] * KS + 8, cy + 5, `fettsyra ${i + 1}`, `${TF} font-style="italic" text-anchor="start"`);
   });
-  ut += txt(GX + 2 * DX, GY0 + 2 * GDY + 62, 'tre esterbindningar', `font-size="15" font-weight="bold" fill="${SIGN}"`);
-  ut += txt(W / 2, HH - 40, 'glycerol + tre fettsyror → fett + tre vattenmolekyler', 'font-size="15" font-style="italic"') + txt(W / 2, HH - 18, 'tre vattenmolekyler lämnar, en per bindning', `font-size="12" font-style="italic" fill="${GRA}"`);
+  ut += txt(GX + 2 * DX, GY0 + 2 * GDY + 58, 'tre esterbindningar', `${TF} font-weight="bold" fill="${SIGN}"`);
+  const RX = 432, HH = TY + 64;
+  ut += txt(RX, TY + 24, 'glycerol + tre fettsyror → fett + tre vattenmolekyler', `${TF} font-style="italic"`) + txt(RX, TY + 48, 'tre vattenmolekyler lämnar, en per bindning', `${TF} font-style="italic" fill="${GRA}"`);
   skriv('k5-l10.svg', W, HH, 'En fettmolekyl schematiskt. Glycerolen till vänster med tre bindningar ut, och tre fettsyror av olika längd till höger. De tre esterbindningarna är inringade', ut);
 }
 
@@ -363,8 +381,9 @@ const NY = {};   // molekyldata för kontrollerna
   ut += halv(C2, OU, 1) + halv(C2, OR, -1);
   ut += txt(OU.x, OU.y - 20, '½−', 'font-size="15" font-weight="bold" data-laddning="-0.5"') + txt(OR.x, OR.y + 32, '½−', 'font-size="15" font-weight="bold" data-laddning="-0.5"');
   ut += `  <path d="M${OU.x + 12} ${OU.y - 6} C${OU.x + 56} ${OU.y - 26} ${OR.x + 46} ${OR.y - 34} ${OR.x + 14} ${OR.y - 10}" fill="none" stroke="${INK}" stroke-width="1.4" stroke-dasharray="5 4" data-bage="delad"/>\n`;
-  ut += txt(103, 205, 'alkoholjon', 'font-size="16" font-weight="bold"') + txt(103, 229, 'laddningen på en syreatom', 'font-size="14" font-style="italic"');
-  ut += txt(523, 205, 'acetatjon', 'font-size="16" font-weight="bold"') + txt(523, 229, 'laddningen delad på två syreatomer', 'font-size="14" font-style="italic"');
+  // etiketterna x 103 → 150 (2026-12-21): i 17,5 klipptes den kursiva raden i vänsterkanten
+  ut += txt(150, 205, 'alkoholjon', 'font-size="16" font-weight="bold"') + txt(150, 231, 'laddningen på en syreatom', 'font-size="14" font-style="italic"');
+  ut += txt(523, 205, 'acetatjon', 'font-size="16" font-weight="bold"') + txt(523, 231, 'laddningen delad på två syreatomer', 'font-size="14" font-style="italic"');
   NY.a2 = { alkoholjon: m1, acetatjon: m2, c2, ou, or };
   skriv('k5-a2.svg', W, HH, 'Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer.', ut);
 }
@@ -374,22 +393,24 @@ const NY = {};   // molekyldata för kontrollerna
 // som i tabellen k5-l8 (15 i samma bredd, 860), figuren högre.
 // Textstorleken på sidan (Joachim 2026-12-20): figuren är så hög att bokens maxhöjd (0,45 × sidhöjden) bestämmer skalan,
 // så texten blev mindre än i k5-l8. Raderna lägre (137) och texten 17,5, kolumnerna breddade för den.
+// Minst 12 px figurtext på sidan (2026-12-21): samma fem kolumner, raderna 130 höga (bredden bestämmer då skalan, inte
+// maxhöjden) och användningen bruten på tre rader. Kolumnerna så breda som texten i 23 kräver: 943 bred, skala 0,523, 12 px.
 {
-  const KX = [10, 120, 440, 575, 695, 870], W = 880, TOP = 12, RUB = 60, RH = 137, HH = TOP + RUB + 4 * RH + 14, FT = 17.5;
+  const KX = [8, 129, 441, 605, 747, 935], W = 943, TOP = 12, RUB = 62, RH = 130, HH = TOP + RUB + 4 * RH + 14, FT = 23;
   let ut = rekt(KX[0], TOP, KX[5] - KX[0], RUB, SIGN, 'data-del="rubrikrad"');
   [['antal', 'kolatomer'], ['strukturformel och', 'kondenserad formel'], ['systematiskt', 'namn'], ['vardagligt', 'namn'], ['finns i eller', 'används till']].forEach((r, i) => {
-    const x = (KX[i] + KX[i + 1]) / 2; r.forEach((t, k) => { ut += txt(x, TOP + 25 + k * 22, t, `font-size="${FT}" font-weight="bold" fill="#fff"`); }); });
-  const rader = [[1, 'HCOOH', 'metansyra', 'myrsyra', ['myror,', 'konservering av', 'djurfoder']], [2, 'CH₃COOH', 'etansyra', 'ättiksyra', ['vinäger och ättika,', 'inläggning']],
-    [3, 'CH₃CH₂COOH', 'propansyra', 'propionsyra', ['bröd och djurfoder', 'mot mögel']], [4, 'CH₃CH₂CH₂COOH', 'butansyra', 'smörsyra', ['härsket smör']]];
+    const x = (KX[i] + KX[i + 1]) / 2; r.forEach((t, k) => { ut += txt(x, TOP + 26 + k * 25, t, `font-size="${FT}" font-weight="bold" fill="#fff"`); }); });
+  const rader = [[1, 'HCOOH', 'metansyra', 'myrsyra', ['myror,', 'konservering av', 'djurfoder']], [2, 'CH₃COOH', 'etansyra', 'ättiksyra', ['vinäger och', 'ättika,', 'inläggning']],
+    [3, 'CH₃CH₂COOH', 'propansyra', 'propionsyra', ['bröd och', 'djurfoder', 'mot mögel']], [4, 'CH₃CH₂CH₂COOH', 'butansyra', 'smörsyra', ['härsket smör']]];
   const mitt = i => (KX[i] + KX[i + 1]) / 2;
   NY.b1 = [];
   rader.forEach(([n, f, sys, vard, anv], i) => {
-    const r0 = TOP + RUB + i * RH, y = r0 + 64, yt = r0 + RH / 2 + 6;
+    const r0 = TOP + RUB + i * RH, y = r0 + 62, yt = r0 + RH / 2 + 6;
     const m = syraN(n, mitt(1) + 41, y); NY.b1.push({ n, m, f });
     ut += rita(m, { tag: `data-rad="${n}"` }) + karboxylRing(m, m.ck, `data-rad="${n}"`);
-    ut += txt(mitt(0), yt, String(n), `font-size="${FT}" font-weight="bold" data-rad="${n}" data-kolumn="1"`) + txt(mitt(1), r0 + RH - 12, formelO(f), `font-size="${FT}" data-rad="${n}" data-kolumn="2" data-formel="kondenserad"`);
+    ut += txt(mitt(0), yt, String(n), `font-size="${FT}" font-weight="bold" data-rad="${n}" data-kolumn="1"`) + txt(mitt(1), r0 + RH - 6, formelO(f), `font-size="${FT}" data-rad="${n}" data-kolumn="2" data-formel="kondenserad"`);
     ut += txt(mitt(2), yt, sys, `font-size="${FT}" data-rad="${n}" data-kolumn="3"`) + txt(mitt(3), yt, vard, `font-size="${FT}" data-rad="${n}" data-kolumn="4"`);
-    anv.forEach((t, k) => { ut += txt(mitt(4), yt + (k - (anv.length - 1) / 2) * 23, t, `font-size="${FT}" data-rad="${n}" data-kolumn="5"`); });
+    anv.forEach((t, k) => { ut += txt(mitt(4), yt + (k - (anv.length - 1) / 2) * 26, t, `font-size="${FT}" data-rad="${n}" data-kolumn="5"`); });
     ut += linje(KX[0], r0 + RH, KX[5], r0 + RH, INK, 0.8);
   });
   ut += linje(KX[0], TOP, KX[0], TOP + RUB + 4 * RH, INK, 1) + linje(KX[5], TOP, KX[5], TOP + RUB + 4 * RH, INK, 1);
@@ -452,24 +473,27 @@ const NY = {};   // molekyldata för kontrollerna
 
 // ---------- D1. Ett salt av en organisk syra (text D, K1; förebild PK s. 122) ----------
 {
-  const W = 960, HH = 360, y = 110, y2 = 270;
+  // Minst 12 px figurtext på sidan (2026-12-21): två rader i stället för en (960 bred). Överst ättiksyra → acetatjon + H⁺,
+  // pilen nedåt till natriumacetatet under acetatjonen, och koksaltet som jämförelse nere till vänster.
+  const W = 650, y = 80, y2 = 300, TF = 'font-size="17"';
   let ut = '';
   const m1 = etansyra(70, y); ut += rita(m1, { tag: 'data-molekyl="attiksyra"' }) + karboxylRing(m1, m1.c2, 'data-molekyl="attiksyra"');
-  ut += pil(252, y, 342, y, INK, 2.5) + txt(297, y - 14, 'vätejonen lämnar', 'font-size="13" font-style="italic"');
+  ut += pil(252, y, 342, y, INK, 2.5) + txt(297, y - 16, 'vätejonen lämnar', `${TF} font-style="italic"`);
   const m2 = etansyra(420, y); m2.ta([m2.oh]); ut += rita(m2, { tag: 'data-molekyl="acetatjon"' }) + minus(m2.atomer[m2.o], 'data-molekyl="acetatjon"');
-  ut += pil(528, y + 16, 556, y + 46, INK, 1.6) + jonText(572, y + 64, 'H', '+', 'data-molekyl="vatejon"');
-  ut += pil(604, y, 684, y, INK, 2.5);
-  const m3 = etansyra(750, y); m3.ta([m3.oh]); ut += rita(m3, { tag: 'data-molekyl="natriumacetat"' }) + minus(m3.atomer[m3.o], 'data-molekyl="natriumacetat"');
-  const jb = (yy, tag) => linje(866, yy, 898, yy, INK, 1.4, `stroke-dasharray="4 3" data-jonbindning="1" ${tag}`) + txt(882, yy + 30, 'jonbindning', 'font-size="12" font-style="italic"');
-  ut += jb(y, 'data-salt="natriumacetat"') + jonText(926, y, 'Na', '+', 'data-salt="natriumacetat"');
-  ut += txt(116, 200, 'ättiksyra', 'font-size="16" font-weight="bold"') + txt(443, 200, 'acetatjon', 'font-size="16" font-weight="bold"');
-  ut += txt(818, 200, 'natriumacetat, ' + formelO('CH₃COONa'), 'font-size="16" font-weight="bold"');
-  // jämförelsen längst ner, i samma stil och under natriumacetatet
-  ut += linje(700, 232, 945, 232, GRA, 0.8, 'stroke-dasharray="2 4"');
-  ut += jonText(842, y2, 'Cl', '−', 'data-salt="natriumklorid"') + jb(y2, 'data-salt="natriumklorid"') + jonText(926, y2, 'Na', '+', 'data-salt="natriumklorid"');
-  ut += txt(818, y2 + 66, 'natriumklorid, koksalt', 'font-size="16" font-weight="bold"');
+  ut += pil(528, y + 16, 556, y + 46, INK, 1.6) + jonText(574, y + 66, 'H', '+', 'data-molekyl="vatejon"');
+  ut += txt(116, y + 90, 'ättiksyra', `${TF} font-weight="bold"`) + txt(443, y + 90, 'acetatjon', `${TF} font-weight="bold"`);
+  ut += pil(443, y + 108, 443, y2 - 58, INK, 2.5);
+  const m3 = etansyra(420, y2); m3.ta([m3.oh]); ut += rita(m3, { tag: 'data-molekyl="natriumacetat"' }) + minus(m3.atomer[m3.o], 'data-molekyl="natriumacetat"');
+  const jb = (x, yy, tag) => linje(x, yy, x + 32, yy, INK, 1.4, `stroke-dasharray="4 3" data-jonbindning="1" ${tag}`) + txt(x + 16, yy + 30, 'jonbindning', `${TF} font-style="italic"`);
+  ut += jb(536, y2, 'data-salt="natriumacetat"') + jonText(596, y2, 'Na', '+', 'data-salt="natriumacetat"');
+  ut += txt(480, y2 + 90, 'natriumacetat, ' + formelO('CH₃COONa'), `${TF} font-weight="bold"`);
+  // jämförelsen: koksalt till vänster, avskild med en prickad linje
+  ut += linje(300, y2 - 50, 300, y2 + 100, GRA, 0.8, 'stroke-dasharray="2 4"');
+  ut += jonText(110, y2, 'Cl', '−', 'data-salt="natriumklorid"') + jb(126, y2, 'data-salt="natriumklorid"') + jonText(186, y2, 'Na', '+', 'data-salt="natriumklorid"');
+  ut += txt(150, y2 + 90, 'natriumklorid, koksalt', `${TF} font-weight="bold"`);
+  const HH = y2 + 104;
   NY.d1 = { attiksyra: m1, acetatjon: m2, natriumacetat: m3 };
-  skriv('k5-d1.svg', W, HH, 'Ättiksyra lämnar en vätejon och blir acetatjon. Acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.', ut);
+  skriv('k5-d1.svg', W, HH, 'Överst lämnar ättiksyra en vätejon och blir acetatjon. Under hålls acetatjonen och en natriumjon hålls ihop av en jonbindning och bildar natriumacetat, på samma sätt som kloridjonen och natriumjonen i koksalt.', ut);
 }
 
 // ---------- D2. Förtvålning (text D, K2; förebild SK s. 137) ----------
@@ -590,17 +614,20 @@ function utstrackning(s) {
   }
   return [lo, hi];
 }
-// Textstorleken på sidan (Joachim 2026-12-20): ingen text i en k5-figur får bli mindre på sidan än texten i k5-l8 (15 i 860 →
-// 8,6 px i bokens spalt, 493 px vid 1366 × 768). Bilden visas i spaltens bredd, eller mindre om den är så hög att bokens
-// maxhöjd (0,45 × sidhöjden, cirka 315 px) bestämmer. MINSTA: den minsta textstorleken (i figurens enheter) som ger 8,6 px på
-// sidan, uppåt till halv enhet; varje text under den höjs till den (också atombokstäverna, H 16,34). Uppmätt med
-// mätningen i boken 2026-12-20 (alla nivåer, 1366 × 768: minst 8,6 px i alla k5-figurer); b1, l4, l6 och l9 är dessutom
-// omritade, och i l1, l7 och l10 har texter flyttats så att de större texterna inte krockar.
-const MINSTA = { 'k5-l1.svg': 17.5, 'k5-l2.svg': 13.5, 'k5-l3.svg': 16, 'k5-l4.svg': 14, 'k5-l5.svg': 15, 'k5-l6.svg': 17, 'k5-l7.svg': 17, 'k5-l9.svg': 17.5,
-  'k5-l10.svg': 17, 'k5-b1.svg': 17.5, 'k5-c2.svg': 15, 'k5-d1.svg': 17, 'k5-d2.svg': 17.5, 'k5-d5.svg': 17 };
-for (const [f, F] of Object.entries(MINSTA)) {
-  const p = path.join(UT, f), s = fs.readFileSync(p, 'utf8');
-  fs.writeFileSync(p, s.replace(/<text\b[^>]*>/g, t => t.replace(/font-size="([\d.]+)"/, (m, v) => +v < F ? `font-size="${F}"` : m)));
+// Textstorleken på sidan (Joachim 2026-12-21, LEVERANSGUIDE-KEMI-TILLAGG §4): all text i figurerna, också atombokstäverna,
+// minst 12 px på sidan vid 1366 × 768. Bilden visas i spaltens bredd (493 px) eller mindre, om den är så hög att bokens
+// maxhöjd för figurer (0,45 × sidhöjden, 338 px) bestämmer: skalan k = min(493 / bredd, 338 / höjd), med höjden efter
+// beskärningen nedan. Varje text under 12 / k (i figurens enheter, uppåt till halv enhet) höjs till den. Index och
+// laddningar (tspan i 0.7em) är delar av en formel och följer textens storlek. (Till 2026-12-21: MINSTA per figur, mot
+// k5-l8:s 8,6 px.) Uppmätt i boken med $S/fb/mat-figurer.js; spalten och maxhöjden är bokens vid 1366 × 768.
+const SPALT = 493, MAXH = 338, KRAV = 12;
+const MINSTA = {};
+for (const f of fs.readdirSync(UT).filter(f => /^k5-.*\.svg$/.test(f))) {
+  const p = path.join(UT, f), s = fs.readFileSync(p, 'utf8'), m = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
+  const [lo, hi] = utstrackning(s), h = Math.min(+m[2], Math.ceil(hi + MARG)) - Math.max(0, Math.floor(lo - MARG));
+  const F = Math.ceil(2 * KRAV / Math.min(SPALT / +m[1], MAXH / h)) / 2; MINSTA[f] = F;
+  fs.writeFileSync(p, s.replace(/<text\b[^>]*>/g, t => t.replace(/font-size="([\d.]+)"/, (m, v) => +v < F ? `font-size="${F}"` : m))
+    .replace(/<tspan\b[^>]*font-size="(\d[\d.]*)"[^>]*>/g, t => t.replace(/font-size="([\d.]+)"/, (m, v) => +v < F ? `font-size="${F}"` : m)));
 }
 for (const f of fs.readdirSync(UT).filter(f => /^k5-.*\.svg$/.test(f))) {
   const s = fs.readFileSync(path.join(UT, f), 'utf8'), m = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"/);
@@ -618,7 +645,7 @@ const antalAtom = (els, t) => els.filter(e => e['data-atom'] === t).length;
 const fmt = m => { const r = rakna(m); return `${r.C} C, ${r.H} H, ${r.O} O`; };
 const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) === 4 : a.t === 'O' ? bindTal(m, i) === 2 : a.t === 'H' ? bindTal(m, i) === 1 : true));
 { // syre rött och karboxylring i alla bilder där de förekommer
-  const ALLA = [...Array.from({ length: 10 }, (_, i) => `l${i + 1}`), 'a1', 'a2', 'b1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd5', 'd6'];
+  const ALLA = [...Array.from({ length: 10 }, (_, i) => `l${i + 1}`), 'l9b', 'a1', 'a2', 'b1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd5', 'd6'];
   for (const id of ALLA) {
     const s = las(`k5-${id}.svg`);
     const alla = element(s, e => e['data-atom'] === 'O' || e['data-o'] === '1'), roda = alla.filter(e => e.fill === SYRE).length;
@@ -675,7 +702,8 @@ const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) 
   const lika = new Set(ringar.map(e => e.rx + '/' + e.ry + '/' + e.stroke)).size === 1;
   const avbrott = element(s, e => e['data-avbrott']).map(e => +e.x1);
   kolla('L6 kedjor', segs.every(x => x.seg === x.n - 1) && segs.length === 4 && lika, `segment per kolatom: ${segs.map(x => `${x.n} C → ${x.seg}`).join(', ')} (myrsyra 0); fem identiska karboxylringar: ${lika}`);
-  kolla('L6 avbrott', avbrott.length === 2 && avbrott.every(x => x > 560 && x < 700), `avbrottet vid x ${avbrott.join('/')} – mellan position 4 (x 560) och 5 (x 700)`);
+  // sedan 2026-12-21 rader med kedjorna i full längd: inget skalavbrott (till 2026-12-21 mellan position 4 och 5)
+  kolla('L6 inget avbrott', avbrott.length === 0, 'kedjorna i full längd, proportionella mot kolantalet');
   const till = element(s, e => e['data-tillstand']).map(e => e['data-tillstand'] + ':' + e.fill);
   kolla('L6 tillstånd', till.join(' ') === `vätska:${VATSKA} vätska:${VATSKA} vätska:${VATSKA} vätska:${VATSKA} fast:${GRA}`, till.join(' '));
 }
@@ -690,7 +718,7 @@ const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) 
   kolla('L8 tabell', rader === 6 && !/<image/.test(s) && element(s, e => e['data-del'] === 'rubrikrad')[0].fill === SIGN, `${rader} rader, rubrikrad i signaturfärg, inga bilder`);
 }
 { // L9 – den kritiska
-  const s = las('k5-l9.svg');
+  const s = las('k5-l9.svg') + las('k5-l9b.svg');   // sedan 2026-12-21 två figurer: steg 1–2 och steg 3
   const { syra, alkohol } = L9.steg1;
   // vad lämnar syran? de atomer med mark syra-OH: måste vara exakt ett O bundet till karboxylkolet och ett H bundet till det O:et
   const sl = syra.atomer.map((a, i) => ({ a, i })).filter(x => x.a.mark === 'syra-OH');
@@ -718,7 +746,7 @@ const valens = m => m.atomer.every((a, i) => !a || (a.t === 'C' ? bindTal(m, i) 
 }
 { // texterna som arbetsordern 2026-12-20 ändrade i L6, L8 och L10
   const s6 = las('k5-l6.svg'), s8 = las('k5-l8.svg'), s10 = las('k5-l10.svg');
-  kolla('L6 används till', ['myrornas försvar,', 'djurfoder', 'propionsyra', 'mot mögel', 'härsket smör'].every(t => s6.includes(`>${t}<`)) && !/nässlor|propansyra|mögelhämmare|>lukt</.test(s6), 'myrsyra ”myrornas försvar, djurfoder”, propionsyra ”mot mögel”, smörsyra ”härsket smör”; inget om nässlor');
+  kolla('L6 används till', ['myrornas försvar, djurfoder', 'propionsyra', 'mot mögel', 'härsket smör'].every(t => s6.includes(`>${t}<`)) && !/nässlor|propansyra|mögelhämmare|>lukt</.test(s6), 'myrsyra ”myrornas försvar, djurfoder”, propionsyra ”mot mögel”, smörsyra ”härsket smör”; inget om nässlor');
   kolla('L8 isopentylacetat', />Isopentylacetat</.test(s8) && !/>Pentylacetat</.test(s8), 'raden ”Isopentylacetat · banan · banan”');
   kolla('L10 ordreaktion', />glycerol \+ tre fettsyror → fett \+ tre vattenmolekyler</.test(s10) && />tre vattenmolekyler lämnar, en per bindning</.test(s10), 'ordreaktionen med ”tre vattenmolekyler”, noten kvar');
 }

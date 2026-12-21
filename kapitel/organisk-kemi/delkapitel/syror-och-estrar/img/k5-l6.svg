@@ -1,53 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="t">
-  <title id="t">Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre</title>
-<g transform="translate(0 -120)" data-beskuren="120">
-  <line x1="40" y1="210" x2="650" y2="210" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
-  <line x1="670" y1="210" x2="930" y2="210" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
-  <line x1="660" y1="218" x2="670" y2="202" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-avbrott="1"/>
-  <line x1="670" y1="218" x2="680" y2="202" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-avbrott="1"/>
-  <ellipse cx="80" cy="150" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="myrsyra"/>
-  <text x="80" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-syra="myrsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  <line x1="28" y1="150" x2="44" y2="150" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bind="C-H" data-syra="myrsyra"/>
-  <text x="19" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-atom="H" data-syra="myrsyra">H</text>
-  <text x="80" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">myrsyra</text>
-  <text x="80" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">1 kolatom</text>
-  <rect x="40" y="280" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
-  <text x="80" y="299"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35">vätska</text>
-  <text x="80" y="332" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">myrornas försvar,</text>
-  <text x="80" y="352" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">djurfoder</text>
-  <ellipse cx="240" cy="150" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="ättiksyra"/>
-  <text x="240" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-syra="ättiksyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  <path d="M276 150 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="ättiksyra" data-kol="2"/>
-  <text x="240" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">ättiksyra</text>
-  <text x="240" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">2 kolatomer</text>
-  <rect x="200" y="280" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
-  <text x="240" y="299"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35">vätska</text>
-  <text x="240" y="332" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">vinäger,</text>
-  <text x="240" y="352" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">konservering</text>
-  <ellipse cx="400" cy="150" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="propionsyra"/>
-  <text x="400" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-syra="propionsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  <path d="M436 150 l12 -8 l12 8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="propionsyra" data-kol="3"/>
-  <text x="400" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">propionsyra</text>
-  <text x="400" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">3 kolatomer</text>
-  <rect x="360" y="280" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
-  <text x="400" y="299"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35">vätska</text>
-  <text x="400" y="332" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">mot mögel</text>
-  <ellipse cx="560" cy="150" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="smörsyra"/>
-  <text x="560" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-syra="smörsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  <path d="M596 150 l12 -8 l12 8 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="smörsyra" data-kol="4"/>
-  <text x="560" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">smörsyra</text>
-  <text x="560" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">4 kolatomer</text>
-  <rect x="520" y="280" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
-  <text x="560" y="299"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35">vätska</text>
-  <text x="560" y="332" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">härsket smör</text>
-  <ellipse cx="700" cy="150" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="stearinsyra"/>
-  <text x="700" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" data-syra="stearinsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  <path d="M736 150 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="stearinsyra" data-kol="18"/>
-  <text x="700" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">stearinsyra</text>
-  <text x="700" y="268" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">18 kolatomer</text>
-  <rect x="660" y="280" width="80" height="26" fill="#8A8A8A" rx="13" data-tillstand="fast"/>
-  <text x="700" y="299"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#fff">fast</text>
-  <text x="700" y="332" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">stearinljus</text>
-  <text x="480" y="396" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">karboxylgruppen är densamma i alla fem</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 368" width="700" height="368" role="img" aria-labelledby="t">
+  <title id="t">Fem organiska syror under varandra efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre</title>
+<g transform="translate(0 -10)" data-beskuren="10">
+  <ellipse cx="100" cy="40" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="myrsyra"/>
+  <text x="100" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-syra="myrsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <line x1="48" y1="40" x2="64" y2="40" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bind="C-H" data-syra="myrsyra"/>
+  <text x="39" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-atom="H" data-syra="myrsyra">H</text>
+  <text x="370" y="37" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="start"><tspan font-weight="bold">myrsyra</tspan> · 1 kolatom</text>
+  <text x="370" y="60" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="start">myrornas försvar, djurfoder</text>
+  <rect x="608" y="27" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
+  <text x="648" y="46"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35">vätska</text>
+  <ellipse cx="100" cy="106" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="ättiksyra"/>
+  <text x="100" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-syra="ättiksyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <path d="M136 106 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="ättiksyra" data-kol="2"/>
+  <text x="370" y="103" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="start"><tspan font-weight="bold">ättiksyra</tspan> · 2 kolatomer</text>
+  <text x="370" y="126" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="start">vinäger, konservering</text>
+  <rect x="608" y="93" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
+  <text x="648" y="112"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35">vätska</text>
+  <ellipse cx="100" cy="172" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="propionsyra"/>
+  <text x="100" y="178" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-syra="propionsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <path d="M136 172 l12 -8 l12 8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="propionsyra" data-kol="3"/>
+  <text x="370" y="169" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="start"><tspan font-weight="bold">propionsyra</tspan> · 3 kolatomer</text>
+  <text x="370" y="192" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="start">mot mögel</text>
+  <rect x="608" y="159" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
+  <text x="648" y="178"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35">vätska</text>
+  <ellipse cx="100" cy="238" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="smörsyra"/>
+  <text x="100" y="244" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-syra="smörsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <path d="M136 238 l12 -8 l12 8 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="smörsyra" data-kol="4"/>
+  <text x="370" y="235" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="start"><tspan font-weight="bold">smörsyra</tspan> · 4 kolatomer</text>
+  <text x="370" y="258" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="start">härsket smör</text>
+  <rect x="608" y="225" width="80" height="26" fill="#a8c4d8" rx="13" data-tillstand="vätska"/>
+  <text x="648" y="244"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35">vätska</text>
+  <ellipse cx="100" cy="304" rx="36" ry="18" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-syra="stearinsyra"/>
+  <text x="100" y="310" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" data-syra="stearinsyra"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  <path d="M136 304 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8 l12 8 l12 -8" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="stearinsyra" data-kol="18"/>
+  <text x="370" y="301" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="start"><tspan font-weight="bold">stearinsyra</tspan> · 18 kolatomer</text>
+  <text x="370" y="324" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="start">stearinljus</text>
+  <rect x="608" y="291" width="80" height="26" fill="#8A8A8A" rx="13" data-tillstand="fast"/>
+  <text x="648" y="310"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#fff">fast</text>
+  <text x="350" y="370" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic">karboxylgruppen är densamma i alla fem</text>
 </g>
 </svg>

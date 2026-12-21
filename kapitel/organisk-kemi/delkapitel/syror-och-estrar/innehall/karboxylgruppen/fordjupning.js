@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/syror-och-estrar/Kap2-D5-A-Karboxylgruppen-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/syror-och-estrar/Kap2-D5-A-Karboxylgruppen-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -29,7 +29,7 @@ Bok.niva('fordjupning', {
         { typ: 'text', text: 'När en karboxylsyra lämnar sin vätejon finns det två syreatomer bredvid varandra, båda bundna till samma kolatom. Elektronerna kan fördela sig över dem båda. Laddningen sitter då inte på ett ställe, utan som en halv negativ laddning på var och en av de två syreatomerna. Det kallas *resonans*. En jon där laddningen är utspridd är mer stabil, och därför stannar fler av jonerna kvar som joner. Det är det som gör karboxylsyran till en syra.' },
         { typ: 'text', text: 'Det som avgör om reaktionen sker är alltså inte hur molekylen ser ut innan, utan hur stabil jonen är efteråt.' },
         // [BILD K6: ny k5-a2, Laddningen i acetatjonen. Modell, inte foto. Vänster: en alkoholjon (etanol utan väte på syret) med ett helt minustecken på den enda syreatomen. Höger: acetatjonen med de två syreatomerna, där varje syreatom har ”½−” och en streckad båge visar att laddningen delas. Under vänster: ”laddningen på en syreatom”. Under höger: ”laddningen delad på två syreatomer”. Alt: ”Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer.” Bildtext Fördjupning: ”Laddningen i acetatjonen är delad på två syreatomer. Därför är jonen stabil.”]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-a2.svg', bredd: 720, hojd: 198, beskrivning: 'Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer.', bildtext: 'Laddningen i acetatjonen är delad på två syreatomer. Därför är jonen stabil.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-a2.svg', bredd: 720, hojd: 204, beskrivning: 'Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer.', bildtext: 'Laddningen i acetatjonen är delad på två syreatomer. Därför är jonen stabil.' }
       ]
     },
     {

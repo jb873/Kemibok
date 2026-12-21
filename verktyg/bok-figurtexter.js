@@ -1037,10 +1037,16 @@ module.exports = {
     "enkel": "Det sura gör att maten håller längre.",
     "alt": "Glasburkar med inlagd gurka, rödbetor och sill bredvid en flaska ättika."
   },
+  // k5-l9 delad i två 2026-12-21 (minst 12 px figurtext på sidan): l9 steg 1–2, l9b steg 3 (C v4, K1 och K7)
   'k5-l9': {
-    "standard": "När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.",
+    "standard": "Syran lämnar OH och alkoholen lämnar H. Tillsammans blir de en vattenmolekyl.",
     "enkel": "Följ de gula delarna. Syran lämnar OH, alkoholen lämnar H — tillsammans blir det vatten.",
-    "alt": "Esterbildningen i tre steg. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar. Sist sitter molekylerna ihop med en esterbindning."
+    "alt": "Esterbildningen, steg 1 och 2. Först etansyra och etanol med de delar markerade som ska lämna: en OH-grupp från syran och en väteatom från alkoholen. Sedan bildar de tillsammans en vattenmolekyl som lämnar."
+  },
+  'k5-l9b': {
+    "standard": "När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.",
+    "enkel": "Resten av syran och resten av alkoholen sitter ihop. Bindningen mellan dem är esterbindningen.",
+    "alt": "Esterbildningen, steg 3. Resten av syran och resten av alkoholen sitter ihop med en esterbindning mellan syrans kolatom och alkoholens syreatom. Under står etyletanoat med sin formel och ordreaktionen alkohol plus organisk syra ger ester plus vatten."
   },
   'k5-l8': {
     "standard": "Enskilda estrar har tydliga dofter, men en naturlig fruktdoft är alltid en blandning.",

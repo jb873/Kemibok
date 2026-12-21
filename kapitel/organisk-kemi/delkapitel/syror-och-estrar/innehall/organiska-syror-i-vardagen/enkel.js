@@ -38,7 +38,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Smörsyra' },
         { typ: 'text', text: 'Butansyra kallas oftast *smörsyra*. Den har fyra kolatomer. Smörsyra luktar illa. Det är den du känner när smör har blivit gammalt, och den finns i svett.' },
         // [BILD K2: ny k5-b1, De fyra första organiska syrorna. Som i Standard. Bildtext Enkel som i markören i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 880, hojd: 632, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-b1.svg', bredd: 943, hojd: 606, beskrivning: 'Tabell över de fyra första organiska syrorna med formel, namn och användning. Kolkedjan blir en kolatom längre för varje rad, och karboxylgruppen är densamma.', bildtext: 'För varje rad blir kedjan en kolatom längre. Karboxylgruppen är densamma.' }
       ]
     },
     {
@@ -48,7 +48,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Karboxylgruppen ser likadan ut i alla organiska syror. Det som ändras är kolkedjan.' },
         { typ: 'text', text: 'De fyra första syrorna är vätskor. Ju längre kolkedjan är, desto starkare dras molekylerna till varandra. Då blir smältpunkten högre. Syror med tio kolatomer eller fler är fasta.' },
         // [BILD K3: befintlig k5-l6, Syrorna efter kedjelängd. Ändras som i Standard. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k5-l6.svg', bredd: 960, hojd: 280, beskrivning: 'Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre.', bildtext: 'Samma grupp i alla fem. Det är kedjan som växer.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-l6.svg', bredd: 700, hojd: 368, beskrivning: 'Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre.', bildtext: 'Samma grupp i alla fem. Det är kedjan som växer.' },
         { typ: 'rubrik', text: 'Längre kedja, sämre löslighet' },
         { typ: 'text', text: 'De korta syrorna löser sig bra i vatten. Karboxylgruppen dras till vattenmolekylerna. Men kolkedjan är opolär. Lika löser lika. Ju längre kedjan är, desto sämre löser sig syran i vatten. De korta syrorna smakar surt. De långa smakar ingenting.' },
         { typ: 'rubrik', text: 'Fettsyror' },

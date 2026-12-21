@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 318" width="860" height="318" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 322" width="860" height="322" role="img" aria-labelledby="t">
   <title id="t">Glycerol och tre salpetersyramolekyler bildar glyceroltrinitrat och tre vattenmolekyler. Varje OH-grupp i glycerolen bildar en bindning med en salpetersyramolekyl.</title>
-<g transform="translate(0 -27)" data-beskuren="27">
+<g transform="translate(0 -23)" data-beskuren="23">
   <line x1="80" y1="93" x2="80" y2="147" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol"/>
   <line x1="80" y1="173" x2="80" y2="227" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glycerol"/>
   <line x1="67" y1="80" x2="43" y2="80" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="glycerol"/>
@@ -14,47 +14,47 @@
   <line x1="139" y1="160" x2="163" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="glycerol"/>
   <line x1="93" y1="240" x2="113" y2="240" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glycerol"/>
   <line x1="139" y1="240" x2="163" y2="240" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="glycerol"/>
-  <text x="80" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
-  <text x="80" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
-  <text x="80" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
-  <text x="34" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
-  <text x="80" y="52.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
-  <text x="34" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
-  <text x="34" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
-  <text x="80" y="280.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
-  <text x="126" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
+  <text x="80" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
+  <text x="80" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
+  <text x="80" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glycerol">C</text>
+  <text x="34" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
+  <text x="80" y="52.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
+  <text x="34" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
+  <text x="34" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
+  <text x="80" y="280.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glycerol">H</text>
+  <text x="126" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
   <circle cx="172" cy="80" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="172" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
-  <text x="126" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
+  <text x="172" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
+  <text x="126" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
   <circle cx="172" cy="160" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="172" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
-  <text x="126" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
+  <text x="172" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
+  <text x="126" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glycerol">O</text>
   <circle cx="172" cy="240" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="172" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
+  <text x="172" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="glycerol">H</text>
   <ellipse cx="149" cy="80" rx="43.7" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-molekyl="glycerol"/>
   <ellipse cx="149" cy="160" rx="43.7" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-molekyl="glycerol"/>
   <ellipse cx="149" cy="240" rx="43.7" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-molekyl="glycerol"/>
   <line x1="245" y1="80" x2="269" y2="80" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="H-O"   data-molekyl="salpetersyra" data-nr="1"/>
   <circle cx="236" cy="80" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="236" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="1">H</text>
+  <text x="236" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="1">H</text>
   <circle cx="282" cy="80" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="282" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="1">O</text>
+  <text x="282" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="1">O</text>
   <line x1="295" y1="80" x2="312" y2="80" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-N" data-molekyl="salpetersyra"/>
-  <text x="316" y="86.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="316" y="86.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <line x1="245" y1="160" x2="269" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="H-O"   data-molekyl="salpetersyra" data-nr="2"/>
   <circle cx="236" cy="160" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="236" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="2">H</text>
+  <text x="236" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="2">H</text>
   <circle cx="282" cy="160" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="282" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="2">O</text>
+  <text x="282" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="2">O</text>
   <line x1="295" y1="160" x2="312" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-N" data-molekyl="salpetersyra"/>
-  <text x="316" y="166.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="316" y="166.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <line x1="245" y1="240" x2="269" y2="240" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="H-O"   data-molekyl="salpetersyra" data-nr="3"/>
   <circle cx="236" cy="240" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="236" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="3">H</text>
+  <text x="236" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="3">H</text>
   <circle cx="282" cy="240" r="15" fill="#e8c547" stroke="none" stroke-width="0" fill-opacity="0.75" data-lamnar="vatten"/>
-  <text x="282" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="3">O</text>
+  <text x="282" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O" data-mark="lamnar" data-molekyl="salpetersyra" data-nr="3">O</text>
   <line x1="295" y1="240" x2="312" y2="240" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-N" data-molekyl="salpetersyra"/>
-  <text x="316" y="246.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="316" y="246.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="salpetersyra"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <line x1="385" y1="160" x2="465" y2="160" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" />
   <polygon points="475,160 465,165 465,155" fill="#2d4a35" />
   <line x1="560" y1="93" x2="560" y2="147" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="glyceroltrinitrat"/>
@@ -67,47 +67,47 @@
   <line x1="573" y1="80" x2="593" y2="80" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glyceroltrinitrat"/>
   <line x1="573" y1="160" x2="593" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glyceroltrinitrat"/>
   <line x1="573" y1="240" x2="593" y2="240" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="glyceroltrinitrat"/>
-  <text x="560" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
-  <text x="560" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
-  <text x="560" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
-  <text x="514" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
-  <text x="560" y="52.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
-  <text x="514" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
-  <text x="514" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
-  <text x="560" y="280.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
-  <text x="606" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
-  <text x="606" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
-  <text x="606" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
+  <text x="560" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
+  <text x="560" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
+  <text x="560" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="glyceroltrinitrat">C</text>
+  <text x="514" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
+  <text x="560" y="52.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
+  <text x="514" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
+  <text x="514" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
+  <text x="560" y="280.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="glyceroltrinitrat">H</text>
+  <text x="606" y="86.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
+  <text x="606" y="166.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
+  <text x="606" y="246.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="glyceroltrinitrat">O</text>
   <line x1="619" y1="80" x2="640" y2="80" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-N" data-mark="ny-bindning" data-molekyl="glyceroltrinitrat"/>
   <ellipse cx="629.5" cy="80" rx="24" ry="17" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="ny-bindning"/>
-  <text x="644" y="86.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="644" y="86.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <line x1="619" y1="160" x2="640" y2="160" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-N" data-mark="ny-bindning" data-molekyl="glyceroltrinitrat"/>
   <ellipse cx="629.5" cy="160" rx="24" ry="17" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="ny-bindning"/>
-  <text x="644" y="166.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="644" y="166.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <line x1="619" y1="240" x2="640" y2="240" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-N" data-mark="ny-bindning" data-molekyl="glyceroltrinitrat"/>
   <ellipse cx="629.5" cy="240" rx="24" ry="17" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="ny-bindning"/>
-  <text x="644" y="246.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">​</tspan></text>
+  <text x="644" y="246.65" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" text-anchor="start" data-grupp="NO2" data-molekyl="glyceroltrinitrat"><tspan>N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">​</tspan></text>
   <text x="714" y="168" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22">+</text>
   <rect x="742" y="42" width="96" height="232" fill="#e8c547" fill-opacity="0.35" rx="8" data-del="vattenruta"/>
   <line x1="779.52" y1="79.69" x2="767.26" y2="88.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
   <line x1="800.48" y1="79.69" x2="812.74" y2="88.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
-  <text x="790" y="78.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
-  <text x="760" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
-  <text x="820" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="790" y="78.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
+  <text x="760" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="820" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
   <line x1="779.52" y1="159.69" x2="767.26" y2="168.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
   <line x1="800.48" y1="159.69" x2="812.74" y2="168.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
-  <text x="790" y="158.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
-  <text x="760" y="180.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
-  <text x="820" y="180.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="790" y="158.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
+  <text x="760" y="180.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="820" y="180.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
   <line x1="779.52" y1="239.69" x2="767.26" y2="248.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
   <line x1="800.48" y1="239.69" x2="812.74" y2="248.68" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="vatten"/>
-  <text x="790" y="238.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
-  <text x="760" y="260.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
-  <text x="820" y="260.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
-  <text x="103" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glycerol</text>
-  <text x="290" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">salpetersyra</text>
-  <text x="606" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">glyceroltrinitrat</text>
-  <text x="606" y="335" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15">(nitroglycerin)</text>
-  <text x="790" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">vatten</text>
+  <text x="790" y="238.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="vatten">O</text>
+  <text x="760" y="260.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="820" y="260.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2d4a35"  data-atom="H"  data-molekyl="vatten">H</text>
+  <text x="103" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">glycerol</text>
+  <text x="290" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">salpetersyra</text>
+  <text x="606" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">glyceroltrinitrat</text>
+  <text x="606" y="335" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21">(nitroglycerin)</text>
+  <text x="790" y="314" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">vatten</text>
 </g>
 </svg>

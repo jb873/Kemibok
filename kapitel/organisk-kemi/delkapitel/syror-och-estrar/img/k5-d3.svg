@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 253" width="700" height="253" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 254" width="700" height="254" role="img" aria-labelledby="t">
   <title id="t">Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett.</title>
 <g transform="translate(0 -35)" data-beskuren="35">
   <text x="50" y="96.65" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-jon="Na+" >Na<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
@@ -8,7 +8,7 @@
   <text x="104" y="96.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="stearatjon">O</text>
   <text x="150" y="96.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="stearatjon">C</text>
   <text x="150" y="62.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="stearatjon">O</text>
-  <text x="117" y="84" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-molekyl="stearatjon">−</text>
+  <text x="117" y="84" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="bold" data-laddning="-1" data-molekyl="stearatjon">−</text>
   <path d="M164 90 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10 l26 10 l26 -10" fill="none" stroke="#3a3a3a" stroke-width="2.4" stroke-linejoin="round" data-kedja="stearat" data-kol="18"/>
   <line x1="127" y1="120" x2="127" y2="192" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
   <line x1="606" y1="106" x2="606" y2="208" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
@@ -17,7 +17,7 @@
   <circle cx="124" cy="220" r="22" fill="#5a9668" stroke="#2d4a35" stroke-width="1.2" data-huvudet="22"/>
   <text x="124" y="229.24"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28.6" font-weight="bold" fill="#fff">−</text>
   </g>
-  <text x="124" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"><tspan font-weight="bold">hydrofil</tspan>, vattenvänlig, laddad</text>
-  <text x="416" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"><tspan font-weight="bold">hydrofob</tspan>, fettvänlig, opolär</text>
+  <text x="124" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5"><tspan font-weight="bold">hydrofil</tspan>, vattenvänlig, laddad</text>
+  <text x="416" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5"><tspan font-weight="bold">hydrofob</tspan>, fettvänlig, opolär</text>
 </g>
 </svg>

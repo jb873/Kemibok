@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 198" width="720" height="198" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 204" width="720" height="204" role="img" aria-labelledby="t">
   <title id="t">Till vänster en jon från en alkohol, där hela den negativa laddningen sitter på en syreatom. Till höger acetatjonen, där laddningen är delad mellan två syreatomer.</title>
-<g transform="translate(0 -47)" data-beskuren="47">
+<g transform="translate(0 -44)" data-beskuren="44">
   <line x1="93" y1="125" x2="113" y2="125" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="alkoholjon"/>
   <line x1="80" y1="112" x2="80" y2="100" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="alkoholjon"/>
   <line x1="80" y1="138" x2="80" y2="150" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="alkoholjon"/>
@@ -10,34 +10,34 @@
   <line x1="139" y1="125" x2="159" y2="125" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="alkoholjon"/>
   <text x="80" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="alkoholjon">C</text>
   <text x="126" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="alkoholjon">C</text>
-  <text x="80" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
-  <text x="80" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
-  <text x="34" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
-  <text x="126" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
-  <text x="126" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
+  <text x="80" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
+  <text x="80" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
+  <text x="34" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
+  <text x="126" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
+  <text x="126" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="alkoholjon">H</text>
   <text x="172" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="alkoholjon">O</text>
-  <text x="185" y="119" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-laddning="-1" data-molekyl="alkoholjon">−</text>
+  <text x="185" y="119" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-laddning="-1" data-molekyl="alkoholjon">−</text>
   <line x1="513" y1="125" x2="533" y2="125" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="acetatjon"/>
   <line x1="500" y1="112" x2="500" y2="100" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
   <line x1="500" y1="138" x2="500" y2="150" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
   <line x1="487" y1="125" x2="463" y2="125" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="acetatjon"/>
   <text x="500" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="acetatjon">C</text>
   <text x="546" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="acetatjon">C</text>
-  <text x="500" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
-  <text x="500" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
-  <text x="454" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="500" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="500" y="165.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
+  <text x="454" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#2d4a35"  data-atom="H"  data-molekyl="acetatjon">H</text>
   <text x="546" y="97.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="acetatjon">O</text>
   <text x="592" y="131.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="acetatjon">O</text>
   <line x1="542.4" y1="112" x2="542.4" y2="104" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-molekyl="acetatjon"/>
   <line x1="549.6" y1="112" x2="549.6" y2="104" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3" data-bind="C-O" data-halv="1" data-molekyl="acetatjon"/>
   <line x1="559" y1="128.6" x2="579" y2="128.6" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-molekyl="acetatjon"/>
   <line x1="559" y1="121.4" x2="579" y2="121.4" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3" data-bind="C-O" data-halv="1" data-molekyl="acetatjon"/>
-  <text x="546" y="71" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-laddning="-0.5">½−</text>
-  <text x="592" y="157" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-laddning="-0.5">½−</text>
+  <text x="546" y="71" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-laddning="-0.5">½−</text>
+  <text x="592" y="157" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-laddning="-0.5">½−</text>
   <path d="M558 85 C602 65 638 91 606 115" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-dasharray="5 4" data-bage="delad"/>
-  <text x="103" y="205" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">alkoholjon</text>
-  <text x="103" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">laddningen på en syreatom</text>
-  <text x="523" y="205" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">acetatjon</text>
-  <text x="523" y="229" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">laddningen delad på två syreatomer</text>
+  <text x="150" y="205" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold">alkoholjon</text>
+  <text x="150" y="231" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">laddningen på en syreatom</text>
+  <text x="523" y="205" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold">acetatjon</text>
+  <text x="523" y="231" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">laddningen delad på två syreatomer</text>
 </g>
 </svg>

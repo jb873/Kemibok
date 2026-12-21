@@ -1,124 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 400" width="790" height="400" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="t">
   <title id="t">Ett bägarglas med ättiksyra i vatten. Tjugo hela syramolekyler simmar omkring, och bara en har avgett sin vätejon. Bredvid står reaktionsformeln</title>
 <g transform="translate(0 -28)" data-beskuren="28">
-  <path d="M30 40 L30 340 Q30 358 48 358 L512 358 Q530 358 530 340 L530 40" fill="none" stroke="#2d4a35" stroke-width="2.4"/>
-  <path d="M33 90 L33 340 Q33 355 48 355 L512 355 Q527 355 527 340 L527 90 Z" fill="#a8c4d8" fill-opacity="0.45" data-del="vatska"/>
-  <g data-part="hel" transform="translate(98.18181818181819 120)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <path d="M20 40 L20 340 Q20 358 38 358 L442 358 Q460 358 460 340 L460 40" fill="none" stroke="#2d4a35" stroke-width="2.4"/>
+  <path d="M23 90 L23 340 Q23 355 38 355 L442 355 Q457 355 457 340 L457 90 Z" fill="#a8c4d8" fill-opacity="0.45" data-del="vatska"/>
+  <g data-part="hel" transform="translate(84 118)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(189.0909090909091 105)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(198 112)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(280 125)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(284 123)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(382.27272727272725 110)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(402 115)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(461.8181818181818 135)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="vatejon" transform="translate(66 152)">
+    <text x="0" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">H</tspan><tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  </g>
+  <g data-part="hel" transform="translate(194 163)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(120.9090909090909 175)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(280 155)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(223.1818181818182 165)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(400 165)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(325.45454545454544 180)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(72 203)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(427.72727272727275 185)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(192 195)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(86.81818181818181 230)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(292 205)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(177.72727272727272 225)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(406 193)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(268.6363636363636 240)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(84 235)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(370.90909090909093 230)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(198 245)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(473.1818181818182 245)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(284 233)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(109.54545454545455 290)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(402 238)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(211.8181818181818 300)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(76 285)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(314.09090909090907 295)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(194 273)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(416.3636363636364 310)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="hel" transform="translate(280 278)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <g data-part="hel" transform="translate(155 330)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
-    <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  </g>
-  <g data-part="hel" transform="translate(257.27272727272725 340)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
-    <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="23" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
-  </g>
-  <g data-part="jon" transform="translate(478 276)">
-    <text x="-21" y="6" font-size="14" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <g data-part="jon" transform="translate(400 272)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
     <ellipse cx="21" cy="0" rx="26" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
-    <text x="21" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OO</tspan><tspan font-size="10" dy="-6">−</tspan></text>
+    <text x="21" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OO</tspan><tspan font-size="0.7em" dy="-0.45em">−</tspan></text>
   </g>
-  <g data-part="vatejon" transform="translate(64.0909090909091 320)">
-    <text x="0" y="5" font-size="14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">H</tspan><tspan font-size="10" dy="-6">+</tspan></text>
+  <g data-part="hel" transform="translate(192 318)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+    <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
   </g>
-  <rect x="548" y="120" width="228" height="90" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2"/>
-  <text x="662" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">hela molekyler: de flesta</text>
-  <text x="662" y="186" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">joner: några få</text>
-  <text x="662" y="238"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#8A8A8A">20 hela molekyler</text>
-  <text x="662" y="258"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#8A8A8A">1 acetatjon + 1 vätejon</text>
-  <text x="220" y="411" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-formel="vanster"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
-  <line x1="296" y1="405" x2="348.8" y2="405" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="reaktion"/>
-  <polygon points="356,405 348.8,408.6 348.8,401.4" fill="#2d4a35" data-pil="reaktion"/>
-  <text x="460" y="411" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-formel="hoger"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">C</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan font-size="0.7em" dy="-0.45em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.45em">​</tspan> + H<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
+  <g data-part="hel" transform="translate(406 323)">
+    <text x="-21" y="6" font-size="17" fill="#2d4a35" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">CH<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+    <ellipse cx="23" cy="0" rx="28" ry="13" fill="none" stroke="#5a9668" stroke-width="1"/>
+    <text x="23" y="5" font-size="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"><tspan fill="#2d4a35">C</tspan><tspan fill="#C0392B">OOH</tspan></text>
+  </g>
+  <rect x="476" y="110" width="196" height="120" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2"/>
+  <text x="574" y="140" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">hela molekyler:</text>
+  <text x="574" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">de flesta</text>
+  <text x="574" y="194" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">joner:</text>
+  <text x="574" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17">några få</text>
+  <text x="574" y="260"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A">20 hela molekyler</text>
+  <text x="574" y="284"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A">1 acetatjon +</text>
+  <text x="574" y="306"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A">1 vätejon</text>
+  <text x="150" y="411" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-formel="vanster"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.21em">C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
+  <line x1="226" y1="405" x2="278.8" y2="405" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-pil="reaktion"/>
+  <polygon points="286,405 278.8,408.6 278.8,401.4" fill="#2d4a35" data-pil="reaktion"/>
+  <text x="390" y="411" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-formel="hoger"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.21em">C</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan font-size="0.7em" dy="-0.45em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.32em">​</tspan> + H<tspan font-size="0.7em" dy="-0.45em">+</tspan></text>
 </g>
 </svg>

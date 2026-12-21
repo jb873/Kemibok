@@ -1,72 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 274" width="1000" height="274" role="img" aria-labelledby="t">
-  <title id="t">Tre molekyler i rad med två kolatomer vardera. Etan utan syre, etanol med en OH-grupp inringad, etansyra med en karboxylgrupp inringad där en syreatom är dubbelbunden</title>
-<g transform="translate(0 -56)" data-beskuren="56">
-  <line x1="108" y1="130" x2="128" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etan"/>
-  <line x1="95" y1="117" x2="95" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <line x1="95" y1="143" x2="95" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <line x1="82" y1="130" x2="58" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <line x1="141" y1="117" x2="141" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <line x1="141" y1="143" x2="141" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <line x1="154" y1="130" x2="178" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
-  <text x="95" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etan">C</text>
-  <text x="141" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etan">C</text>
-  <text x="95" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <text x="95" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <text x="49" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <text x="141" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <text x="141" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <text x="187" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
-  <line x1="438" y1="130" x2="458" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etanol"/>
-  <line x1="425" y1="117" x2="425" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
-  <line x1="425" y1="143" x2="425" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
-  <line x1="412" y1="130" x2="388" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
-  <line x1="471" y1="117" x2="471" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
-  <line x1="471" y1="143" x2="471" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
-  <line x1="484" y1="130" x2="504" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etanol"/>
-  <line x1="530" y1="130" x2="554" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="etanol"/>
-  <text x="425" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etanol">C</text>
-  <text x="471" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etanol">C</text>
-  <text x="425" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <text x="425" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <text x="379" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <text x="471" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <text x="471" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <text x="517" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etanol">O</text>
-  <text x="563" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
-  <ellipse cx="540" cy="130" rx="43.7" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-molekyl="etanol"/>
-  <line x1="828" y1="130" x2="848" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etansyra"/>
-  <line x1="815" y1="117" x2="815" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
-  <line x1="815" y1="143" x2="815" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
-  <line x1="802" y1="130" x2="778" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
-  <line x1="857.4" y1="117" x2="857.4" y2="109" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
-  <line x1="864.6" y1="117" x2="864.6" y2="109" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
-  <line x1="874" y1="130" x2="894" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
-  <line x1="920" y1="130" x2="944" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="etansyra"/>
-  <text x="815" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etansyra">C</text>
-  <text x="861" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etansyra">C</text>
-  <text x="815" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
-  <text x="815" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
-  <text x="769" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
-  <text x="861" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etansyra">O</text>
-  <text x="907" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etansyra">O</text>
-  <text x="953" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
-  <ellipse cx="907" cy="114.7" rx="66.7" ry="45.9" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-molekyl="etansyra"/>
-  <text x="118" y="218"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" fill="#5a9668">kolväte</text>
-  <text x="118" y="246" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="bold">etan</text>
-  <text x="118" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5"><tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">6</tspan><tspan dy="-0.3em">​</tspan></text>
-  <text x="448" y="218"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" fill="#5a9668">alkohol</text>
-  <text x="448" y="246" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="bold">etanol</text>
-  <text x="448" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5"><tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">H</tspan><tspan font-size="0.7em" dy="0.3em">5</tspan><tspan dy="-0.3em" fill="#C0392B" data-o="1">OH</tspan></text>
-  <text x="838" y="218"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" fill="#5a9668">organisk syra</text>
-  <text x="838" y="246" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="bold">etansyra</text>
-  <text x="838" y="272" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.3em">C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
-  <line x1="202.2" y1="130" x2="352.8" y2="130" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <polygon points="359.2,130 352.8,133.2 352.8,126.8" fill="#2d4a35" />
-  <text x="280.7" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic">+ en syreatom</text>
-  <line x1="591.7" y1="130" x2="742.8" y2="130" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <polygon points="749.2,130 742.8,133.2 742.8,126.8" fill="#2d4a35" />
-  <text x="670.45" y="96" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic">+ en syreatom,</text>
-  <text x="670.45" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic">− två väteatomer</text>
-  <text x="500" y="316" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic">samma två kolatomer – det som skiljer är hur mycket syre som sitter på</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 453" width="560" height="453" role="img" aria-labelledby="t">
+  <title id="t">Tre molekyler under varandra med två kolatomer vardera, med pilar mellan. Etan utan syre, etanol med en OH-grupp inringad, etansyra med en karboxylgrupp inringad där en syreatom är dubbelbunden</title>
+<g transform="translate(0 -7)" data-beskuren="7">
+  <line x1="163" y1="60" x2="183" y2="60" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etan"/>
+  <line x1="150" y1="47" x2="150" y2="35" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <line x1="150" y1="73" x2="150" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <line x1="137" y1="60" x2="113" y2="60" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <line x1="196" y1="47" x2="196" y2="35" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <line x1="196" y1="73" x2="196" y2="85" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <line x1="209" y1="60" x2="233" y2="60" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etan"/>
+  <text x="150" y="66.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etan">C</text>
+  <text x="196" y="66.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etan">C</text>
+  <text x="150" y="32.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <text x="150" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <text x="104" y="66.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <text x="196" y="32.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <text x="196" y="100.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <text x="242" y="66.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etan">H</text>
+  <line x1="163" y1="210" x2="183" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etanol"/>
+  <line x1="150" y1="197" x2="150" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
+  <line x1="150" y1="223" x2="150" y2="235" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
+  <line x1="137" y1="210" x2="113" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
+  <line x1="196" y1="197" x2="196" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
+  <line x1="196" y1="223" x2="196" y2="235" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etanol"/>
+  <line x1="209" y1="210" x2="229" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etanol"/>
+  <line x1="255" y1="210" x2="279" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="etanol"/>
+  <text x="150" y="216.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etanol">C</text>
+  <text x="196" y="216.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etanol">C</text>
+  <text x="150" y="182.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <text x="150" y="250.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <text x="104" y="216.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <text x="196" y="182.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <text x="196" y="250.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <text x="242" y="216.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etanol">O</text>
+  <text x="288" y="216.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etanol">H</text>
+  <ellipse cx="265" cy="210" rx="43.7" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-molekyl="etanol"/>
+  <line x1="163" y1="360" x2="183" y2="360" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"   data-molekyl="etansyra"/>
+  <line x1="150" y1="347" x2="150" y2="335" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
+  <line x1="150" y1="373" x2="150" y2="385" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
+  <line x1="137" y1="360" x2="113" y2="360" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"   data-molekyl="etansyra"/>
+  <line x1="192.4" y1="347" x2="192.4" y2="339" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
+  <line x1="199.6" y1="347" x2="199.6" y2="339" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
+  <line x1="209" y1="360" x2="229" y2="360" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"   data-molekyl="etansyra"/>
+  <line x1="255" y1="360" x2="279" y2="360" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"   data-molekyl="etansyra"/>
+  <text x="150" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etansyra">C</text>
+  <text x="196" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-molekyl="etansyra">C</text>
+  <text x="150" y="332.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
+  <text x="150" y="400.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
+  <text x="104" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
+  <text x="196" y="332.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etansyra">O</text>
+  <text x="242" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-molekyl="etansyra">O</text>
+  <text x="288" y="366.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#2d4a35"  data-atom="H"  data-molekyl="etansyra">H</text>
+  <ellipse cx="242" cy="344.7" rx="66.7" ry="45.9" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="karboxyl" data-molekyl="etansyra"/>
+  <text x="342.7" y="40"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668" text-anchor="start">kolväte</text>
+  <text x="342.7" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">etan</text>
+  <text x="342.7" y="92" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">6</tspan><tspan dy="-0.21em">​</tspan></text>
+  <text x="342.7" y="190"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668" text-anchor="start">alkohol</text>
+  <text x="342.7" y="216" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">etanol</text>
+  <text x="342.7" y="242" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">5</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">OH</tspan></text>
+  <text x="342.7" y="346"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668" text-anchor="start">organisk syra</text>
+  <text x="342.7" y="372" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">etansyra</text>
+  <text x="342.7" y="398" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan>CH</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.21em">C</tspan><tspan fill="#C0392B" data-o="1">OOH</tspan></text>
+  <line x1="173" y1="110" x2="173" y2="150.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <polygon points="173,158 169.4,150.8 176.6,150.8" fill="#2d4a35" />
+  <text x="191" y="141" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">+ en syreatom</text>
+  <line x1="173" y1="260" x2="173" y2="294.8" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <polygon points="173,302 169.4,294.8 176.6,294.8" fill="#2d4a35" />
+  <text x="191" y="279" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">+ en syreatom,</text>
+  <text x="191" y="301" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">− två väteatomer</text>
+  <text x="280" y="452" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">samma två kolatomer – det som skiljer är hur mycket syre som sitter på</text>
 </g>
 </svg>

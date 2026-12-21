@@ -122,9 +122,9 @@ const TEXTER = [
   ['k4', 'k', 'alkoholer-har-en-hydroxylgrupp', 'Kap2-D4-A-Alkoholer-har-en-hydroxylgrupp-alla-nivaer-v3.md', ['k1', 'k2', 'k3', 'k4']],
   ['k4', 'k', 'metanol-och-etanol', 'Kap2-D4-B-Metanol-och-etanol-alla-nivaer-v3.md', ['k5', 'k6', 'k7']],
   ['k4', 'k', 'alkoholer-med-flera-hydroxylgrupper', 'Kap2-D4-C-Alkoholer-med-flera-hydroxylgrupper-alla-nivaer-v3.md', ['k8', 'k9']],
-  ['k5', 'k', 'karboxylgruppen', 'Kap2-D5-A-Karboxylgruppen-alla-nivaer-v2.md', { K1: 'l1', K2: 'l2', K3: 'l3', K4: 'a1', K5: 'l4', K6: 'a2' }],
+  ['k5', 'k', 'karboxylgruppen', 'Kap2-D5-A-Karboxylgruppen-alla-nivaer-v3.md', { K1: 'l1', K2: 'l2', K3: 'l3', K4: 'a1', K5: 'l4', K6: 'a2' }],
   ['k5', 'k', 'organiska-syror-i-vardagen', 'Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v3.md', { K1: 'l5', K2: 'b1', K3: 'l6', K4: 'b2' }],
-  ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v3.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3' }],
+  ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v4.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3', K7: 'l9b' }],
   ['k5', 'k', 'salter-tval-och-tensider', 'Kap2-D5-D-Salter-tval-och-tensider-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5', K6: 'd6' }],
 ];
 
