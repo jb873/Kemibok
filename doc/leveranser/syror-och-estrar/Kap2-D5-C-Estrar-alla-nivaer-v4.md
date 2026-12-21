@@ -1,9 +1,11 @@
 # Kapitel 2 Organisk kemi · Delkapitel 5 Organiska syror och estrar · Text C (avsnitt 3) Estrar · alla nivåer · v4 · 2026-12-21
 # v4: efter Joachims order 2026-12-21 (minst 12 px figurtext på sidan): bild K1 (k5-l9) delad i två figurer, K1 med
-#   steg 1–2 och nya K7 (k5-l9b) med steg 3 och ordreaktionen. K7 står direkt efter K1 i Standard och Enkel. Bildtexterna:
+#   steg 1–2 och nya K7 (k5-l9b) med steg 3 och ordreaktionen. K7 står direkt efter K1 i Enkel. Bildtexterna:
 #   Standards nuvarande (om esterbindningen) går till K7, Enkels nuvarande (om de gula delarna) stannar på K1; nya
 #   bildtexter för K1 Standard (”Syran lämnar OH och alkoholen lämnar H. Tillsammans blir de en vattenmolekyl.”) och
-#   K7 Enkel (i markören). Texten är oförändrad. Annars som v3.
+#   K7 Enkel (i markören). I Standard står K1 efter den numrerade listan med de tre stegen och K7 efter stycket
+#   ”När vattnet har lämnat …”, så att figurerna inte står direkt efter varandra (uppslagsregeln i Chromebook-fönstret).
+#   Texten är oförändrad. Annars som v3.
 # v3: efter Joachims granskning 2026-12-20 (tunna sidor). Enkel: markören för bild K1 (k5-l9) flyttad från efter
 #   stycket ”Sedan sätts resten …” till efter stycket ”Förestringen går långsamt …”, och markören för bild K4 (k5-l10)
 #   från efter stycket ”En vattenmolekyl lämnar för varje fettsyra …” till efter stycket ”Esterbindningen kan också
@@ -78,9 +80,9 @@ När alkoholen och syran sätts ihop lämnar en vattenmolekyl. Det sker i tre st
 2. Från alkoholens hydroxylgrupp lämnar väteatomen.
 3. OH och H bildar tillsammans en vattenmolekyl, H₂O.
 
-När vattnet har lämnat binds syrans kolatom till syreatomen från alkoholen. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs med kondenserad formel CH₃COOCH₂CH₃. Den första delen, CH₃CO, kommer från ättiksyran. Den sista delen, OCH₂CH₃, kommer från etanolen.
-
 [BILD K1: befintlig k5-l9, Esterbildningen. Ändras: estern skrivs CH₃COOCH₂CH₃ i stället för CH₃–COO–CH₂–CH₃. Ordreaktionen under bilden skrivs med → i stället för ⇌: ”alkohol + organisk syra → ester + vatten”. ”Titta efter” utgår. Alt och bildtexter oförändrade]
+
+När vattnet har lämnat binds syrans kolatom till syreatomen från alkoholen. Den nya bindningen kallas *esterbindning*. Etylacetat skrivs med kondenserad formel CH₃COOCH₂CH₃. Den första delen, CH₃CO, kommer från ättiksyran. Den sista delen, OCH₂CH₃, kommer från etanolen.
 
 [BILD K7: ny k5-l9b, Esterbildningen steg 3 (k5-l9 delad i två, Joachim 2026-12-21). Bildtext Standard: ”När vattnet lämnat binds syrans kolatom till alkoholens syreatom. Den kopplingen är esterbindningen.” (flyttad från K1)]
 
