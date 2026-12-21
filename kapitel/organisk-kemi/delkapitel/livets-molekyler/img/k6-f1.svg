@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 228" width="640" height="228" role="img" aria-labelledby="t">
+  <title id="t">En tabell med de fyra fettlösliga vitaminerna A, D, E och K och de nio vattenlösliga, C och åtta B-vitaminer, med vad de gör</title>
+  <rect x="12" y="12" width="616" height="40" fill="#5a9668" data-del="rubrikrad"/>
+  <text x="26" y="38"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff" text-anchor="start">fettlösliga</text>
+  <text x="332" y="38"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff" text-anchor="start">vattenlösliga</text>
+  <text x="26" y="78" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start" data-vitamin="A" data-kolumn="fett"><tspan font-weight="bold">A</tspan>  syn</text>
+  <line x1="12" y1="92" x2="318" y2="92" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <text x="26" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start" data-vitamin="D" data-kolumn="fett"><tspan font-weight="bold">D</tspan>  skelett</text>
+  <line x1="12" y1="132" x2="318" y2="132" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <text x="26" y="158" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start" data-vitamin="E" data-kolumn="fett"><tspan font-weight="bold">E</tspan>  skyddar fettsyror</text>
+  <line x1="12" y1="172" x2="318" y2="172" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <text x="26" y="198" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start" data-vitamin="K" data-kolumn="fett"><tspan font-weight="bold">K</tspan>  blodets levring</text>
+  <line x1="12" y1="212" x2="318" y2="212" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <text x="332" y="78" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start" data-vitamin="C" data-kolumn="vatten"><tspan font-weight="bold">C</tspan>  bindväv, järnupptag</text>
+  <line x1="318" y1="92" x2="628" y2="92" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" />
+  <rect x="330" y="104" width="286" height="112" fill="#5a9668" fill-opacity="0.12" rx="8" stroke="#5a9668" stroke-width="1.6" data-del="b-ruta"/>
+  <text x="473" y="130"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668">hjälper enzymerna</text>
+  <text x="364" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B1" data-kolumn="vatten">B1</text>
+  <text x="432" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B2" data-kolumn="vatten">B2</text>
+  <text x="500" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B3" data-kolumn="vatten">B3</text>
+  <text x="568" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B5" data-kolumn="vatten">B5</text>
+  <text x="364" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B6" data-kolumn="vatten">B6</text>
+  <text x="432" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B7" data-kolumn="vatten">B7</text>
+  <text x="500" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B9" data-kolumn="vatten">B9</text>
+  <text x="568" y="198" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-vitamin="B12" data-kolumn="vatten">B12</text>
+  <line x1="318" y1="12" x2="318" y2="216" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="12" y1="12" x2="12" y2="212" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="628" y1="12" x2="628" y2="216" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,60 @@
+{
+  "avsnitt": 6,
+  "titel": "Vitaminer och mineraler",
+  "delkapitel": "livets-molekyler",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 6 (Vitaminer och mineraler), delkapitel Livets molekyler. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/livets-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k6-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vitamin",
+      "svar": "Ett organiskt ämne som kroppen behöver i små mängder och inte kan tillverka tillräckligt av själv. Det finns 13 vitaminer."
+    },
+    {
+      "id": "k6-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fettlösligt vitamin",
+      "svar": "Ett vitamin som löser sig i fett: A, D, E och K. Kroppen kan lagra dem."
+    },
+    {
+      "id": "k6-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenlösligt vitamin",
+      "svar": "Ett vitamin som löser sig i vatten: C-vitamin och de åtta B-vitaminerna. Överskottet lämnar kroppen med urinen."
+    },
+    {
+      "id": "k6-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Antioxidant",
+      "svar": "Ett ämne som reagerar med fria radikaler innan de hinner skada andra molekyler, till exempel C- och E-vitamin."
+    },
+    {
+      "id": "k6-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mineralämne",
+      "svar": "Ett grundämne som kroppen behöver, ofta som joner, till exempel kalcium, järn, natrium och kalium."
+    },
+    {
+      "id": "k6-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Oparad elektron",
+      "svar": "En ensam elektron som inte sitter i ett par. Den gör en fri radikal mycket reaktiv."
+    },
+    {
+      "id": "k6-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Hem",
+      "svar": "En platt ringstruktur med fyra kväveatomer som håller fast järnjonen i hemoglobinet."
+    }
+  ],
+  "modellkort": []
+}

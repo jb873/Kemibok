@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" aria-labelledby="t">
+  <title id="t">DNA ritat som en vriden stege och som en rak stege. Sidorna är socker och fosfat. Stegpinnarna är kvävebaser i par: A mot T och C mot G</title>
+<g transform="translate(0 -18)" data-beskuren="18">
+  <line x1="134.56" y1="44" x2="112" y2="44" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="44" x2="89.44" y2="44" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="159.82" y1="60" x2="112" y2="60" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="60" x2="64.18" y2="60" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="161.45" y1="76" x2="112" y2="76" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="76" x2="62.55" y2="76" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="138.67" y1="92" x2="112" y2="92" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="92" x2="85.33" y2="92" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="102.72" y1="108" x2="112" y2="108" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="108" x2="121.28" y2="108" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="71.34" y1="124" x2="112" y2="124" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="124" x2="152.66" y2="124" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="60.05" y1="140" x2="112" y2="140" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="140" x2="163.95" y2="140" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="74.41" y1="156" x2="112" y2="156" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="156" x2="149.59" y2="156" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="142.56" y1="188" x2="112" y2="188" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="188" x2="81.44" y2="188" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="162.7" y1="204" x2="112" y2="204" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="204" x2="61.3" y2="204" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="157.79" y1="220" x2="112" y2="220" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="220" x2="66.21" y2="220" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="130.27" y1="236" x2="112" y2="236" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="236" x2="93.73" y2="236" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="93.73" y1="252" x2="112" y2="252" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="252" x2="130.27" y2="252" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="66.21" y1="268" x2="112" y2="268" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="268" x2="157.79" y2="268" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="61.3" y1="284" x2="112" y2="284" stroke="#a8c4d8" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="284" x2="162.7" y2="284" stroke="#e8c547" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="81.44" y1="300" x2="112" y2="300" stroke="#c9a1a1" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <line x1="112" y1="300" x2="142.56" y2="300" stroke="#8A8A8A" stroke-width="5" stroke-linecap="round" data-del="spiralsteg"/>
+  <polyline points="112,34 116.66,36 121.28,38 125.83,40 130.27,42 134.56,44 138.67,46 142.56,48 146.21,50 149.59,52 152.66,54 155.4,56 157.79,58 159.82,60 161.45,62 162.7,64 163.53,66 163.95,68 163.95,70 163.53,72 162.7,74 161.45,76 159.82,78 157.79,80 155.4,82 152.66,84 149.59,86 146.21,88 142.56,90 138.67,92 134.56,94 130.27,96 125.83,98 121.28,100 116.66,102 112,104 107.34,106 102.72,108 98.17,110 93.73,112 89.44,114 85.33,116 81.44,118 77.79,120 74.41,122 71.34,124 68.6,126 66.21,128 64.18,130 62.55,132 61.3,134 60.47,136 60.05,138 60.05,140 60.47,142 61.3,144 62.55,146 64.18,148 66.21,150 68.6,152 71.34,154 74.41,156 77.79,158 81.44,160 85.33,162 89.44,164 93.73,166 98.17,168 102.72,170 107.34,172 112,174 116.66,176 121.28,178 125.83,180 130.27,182 134.56,184 138.67,186 142.56,188 146.21,190 149.59,192 152.66,194 155.4,196 157.79,198 159.82,200 161.45,202 162.7,204 163.53,206 163.95,208 163.95,210 163.53,212 162.7,214 161.45,216 159.82,218 157.79,220 155.4,222 152.66,224 149.59,226 146.21,228 142.56,230 138.67,232 134.56,234 130.27,236 125.83,238 121.28,240 116.66,242 112,244 107.34,246 102.72,248 98.17,250 93.73,252 89.44,254 85.33,256 81.44,258 77.79,260 74.41,262 71.34,264 68.6,266 66.21,268 64.18,270 62.55,272 61.3,274 60.47,276 60.05,278 60.05,280 60.47,282 61.3,284 62.55,286 64.18,288 66.21,290 68.6,292 71.34,294 74.41,296 77.79,298 81.44,300 85.33,302 89.44,304 93.73,306 98.17,308 102.72,310 107.34,312 112,314 116.66,316" fill="none" stroke="#2d4a35" stroke-width="3.4"/>
+  <polyline points="112,34 107.34,36 102.72,38 98.17,40 93.73,42 89.44,44 85.33,46 81.44,48 77.79,50 74.41,52 71.34,54 68.6,56 66.21,58 64.18,60 62.55,62 61.3,64 60.47,66 60.05,68 60.05,70 60.47,72 61.3,74 62.55,76 64.18,78 66.21,80 68.6,82 71.34,84 74.41,86 77.79,88 81.44,90 85.33,92 89.44,94 93.73,96 98.17,98 102.72,100 107.34,102 112,104 116.66,106 121.28,108 125.83,110 130.27,112 134.56,114 138.67,116 142.56,118 146.21,120 149.59,122 152.66,124 155.4,126 157.79,128 159.82,130 161.45,132 162.7,134 163.53,136 163.95,138 163.95,140 163.53,142 162.7,144 161.45,146 159.82,148 157.79,150 155.4,152 152.66,154 149.59,156 146.21,158 142.56,160 138.67,162 134.56,164 130.27,166 125.83,168 121.28,170 116.66,172 112,174 107.34,176 102.72,178 98.17,180 93.73,182 89.44,184 85.33,186 81.44,188 77.79,190 74.41,192 71.34,194 68.6,196 66.21,198 64.18,200 62.55,202 61.3,204 60.47,206 60.05,208 60.05,210 60.47,212 61.3,214 62.55,216 64.18,218 66.21,220 68.6,222 71.34,224 74.41,226 77.79,228 81.44,230 85.33,232 89.44,234 93.73,236 98.17,238 102.72,240 107.34,242 112,244 116.66,246 121.28,248 125.83,250 130.27,252 134.56,254 138.67,256 142.56,258 146.21,260 149.59,262 152.66,264 155.4,266 157.79,268 159.82,270 161.45,272 162.7,274 163.53,276 163.95,278 163.95,280 163.53,282 162.7,284 161.45,286 159.82,288 157.79,290 155.4,292 152.66,294 149.59,296 146.21,298 142.56,300 138.67,302 134.56,304 130.27,306 125.83,308 121.28,310 116.66,312 112,314 107.34,316" fill="none" stroke="#2d4a35" stroke-width="3.4"/>
+  <line x1="196" y1="176" x2="260" y2="176" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round" />
+  <polygon points="268,176 260,180 260,172" fill="#8A8A8A" />
+  <text x="232" y="160"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A">sträckt ut</text>
+  <line x1="352" y1="30" x2="352" y2="310" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <line x1="600" y1="30" x2="600" y2="310" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <rect x="370" y="39" width="106" height="30" fill="#e8c547" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="A" data-steg="1" data-sida="v"/>
+  <text x="423" y="60" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="1" data-sida="v">A</text>
+  <rect x="476" y="39" width="106" height="30" fill="#a8c4d8" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="T" data-steg="1" data-sida="h"/>
+  <text x="529" y="60" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="1" data-sida="h">T</text>
+  <path d="M352 39 L368.17 50.75 L361.99 69.75 L342.01 69.75 L335.83 50.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="1"/>
+  <path d="M600 39 L616.17 50.75 L609.99 69.75 L590.01 69.75 L583.83 50.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="1"/>
+  <circle cx="352" cy="83" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <circle cx="600" cy="83" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <rect x="370" y="97" width="106" height="30" fill="#a8c4d8" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="T" data-steg="2" data-sida="v"/>
+  <text x="423" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="2" data-sida="v">T</text>
+  <rect x="476" y="97" width="106" height="30" fill="#e8c547" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="A" data-steg="2" data-sida="h"/>
+  <text x="529" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="2" data-sida="h">A</text>
+  <path d="M352 97 L368.17 108.75 L361.99 127.75 L342.01 127.75 L335.83 108.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="2"/>
+  <path d="M600 97 L616.17 108.75 L609.99 127.75 L590.01 127.75 L583.83 108.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="2"/>
+  <circle cx="352" cy="141" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <circle cx="600" cy="141" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <rect x="370" y="155" width="106" height="30" fill="#c9a1a1" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="C" data-steg="3" data-sida="v"/>
+  <text x="423" y="176" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="3" data-sida="v">C</text>
+  <rect x="476" y="155" width="106" height="30" fill="#8A8A8A" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="G" data-steg="3" data-sida="h"/>
+  <text x="529" y="176" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="3" data-sida="h">G</text>
+  <path d="M352 155 L368.17 166.75 L361.99 185.75 L342.01 185.75 L335.83 166.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="3"/>
+  <path d="M600 155 L616.17 166.75 L609.99 185.75 L590.01 185.75 L583.83 166.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="3"/>
+  <circle cx="352" cy="199" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <circle cx="600" cy="199" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <rect x="370" y="213" width="106" height="30" fill="#8A8A8A" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="G" data-steg="4" data-sida="v"/>
+  <text x="423" y="234" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="4" data-sida="v">G</text>
+  <rect x="476" y="213" width="106" height="30" fill="#c9a1a1" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="C" data-steg="4" data-sida="h"/>
+  <text x="529" y="234" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="4" data-sida="h">C</text>
+  <path d="M352 213 L368.17 224.75 L361.99 243.75 L342.01 243.75 L335.83 224.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="4"/>
+  <path d="M600 213 L616.17 224.75 L609.99 243.75 L590.01 243.75 L583.83 224.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="4"/>
+  <circle cx="352" cy="257" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <circle cx="600" cy="257" r="9" fill="#FF8000" stroke="#2d4a35" stroke-width="1.4" data-del="fosfat" />
+  <rect x="370" y="271" width="106" height="30" fill="#e8c547" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="A" data-steg="5" data-sida="v"/>
+  <text x="423" y="292" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="5" data-sida="v">A</text>
+  <rect x="476" y="271" width="106" height="30" fill="#a8c4d8" fill-opacity="0.6" rx="4" stroke="#2d4a35" stroke-width="1.3" data-bas="T" data-steg="5" data-sida="h"/>
+  <text x="529" y="292" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-steg="5" data-sida="h">T</text>
+  <path d="M352 271 L368.17 282.75 L361.99 301.75 L342.01 301.75 L335.83 282.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="5"/>
+  <path d="M600 271 L616.17 282.75 L609.99 301.75 L590.01 301.75 L583.83 282.75 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="socker" data-steg="5"/>
+  <text x="326" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="end">socker</text>
+  <text x="326" y="90" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="end">fosfat</text>
+</g>
+</svg>

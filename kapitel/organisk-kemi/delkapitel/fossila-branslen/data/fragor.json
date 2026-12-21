@@ -1,6 +1,6 @@
 {
   "delkapitel": "kemi-fossila-branslen",
-  "_kommentar": "Elevboken för Avsnitt III. Fossila bränslen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v5.md (Joachim, godkänd 2026-12-20), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 2, D 2, E 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "_kommentar": "Elevboken för Avsnitt III. Fossila bränslen, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md (Joachim, godkänd 2026-12-21), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 1, B 2, C 2, D 3, E 3), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
   "avsnitt": [
     {
       "id": "a3_fossila-branslen",
@@ -39,6 +39,11 @@
         },
         {
           "id": "q_d3d_2",
+          "typ": "grund",
+          "fraga": "Vad är en katalysator? Ge ett exempel på hur en katalysator används."
+        },
+        {
+          "id": "q_d3d_3",
           "typ": "grund",
           "fraga": "Vad är växthuseffekten? Vilka är de viktiga växthusgaserna?"
         },

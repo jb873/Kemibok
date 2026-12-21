@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 317" width="680" height="317" role="img" aria-labelledby="t">
+  <title id="t">Ett enzym med en urgröpning som kallas aktivt centrum. En molekyl som passar fäster i urgröpningen, delas i två delar som lossnar, och enzymet är oförändrat efteråt</title>
+<g transform="translate(0 -12)" data-beskuren="12">
+  <path d="M94 160.58 L94 186.58 L130 186.58 L130 160.58 A64 64 0 1 1 94 160.58 Z" fill="#8A8A8A" fill-opacity="0.35" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="enzym" data-steg="1"/>
+  <text x="112" y="312" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">enzym</text>
+  <path d="M322 160.58 L322 186.58 L358 186.58 L358 160.58 A64 64 0 1 1 322 160.58 Z" fill="#8A8A8A" fill-opacity="0.35" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="enzym" data-steg="2"/>
+  <text x="340" y="312" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">enzym</text>
+  <path d="M550 160.58 L550 186.58 L586 186.58 L586 160.58 A64 64 0 1 1 550 160.58 Z" fill="#8A8A8A" fill-opacity="0.35" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-del="enzym" data-steg="3"/>
+  <text x="568" y="312" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">enzym</text>
+  <path d="M112 116.58 L112 70.58 L78 70.58 L78 90.58 L95 90.58 L95 116.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="1"/>
+  <path d="M112 116.58 L112 70.58 L146 70.58 L146 90.58 L129 90.58 L129 116.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="1"/>
+  <text x="112" y="56.58"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668">substrat</text>
+  <text x="112" y="230" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">aktivt</text>
+  <text x="112" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">centrum</text>
+  <line x1="112" y1="212" x2="112" y2="188.58" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <path d="M340 186.58 L340 140.58 L306 140.58 L306 160.58 L323 160.58 L323 186.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="2"/>
+  <path d="M340 186.58 L340 140.58 L374 140.58 L374 160.58 L357 160.58 L357 186.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="2"/>
+  <g transform="translate(-30 -66) rotate(-14 568 160.58338986886366)">
+  <path d="M568 186.58 L568 140.58 L534 140.58 L534 160.58 L551 160.58 L551 186.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="3" data-produkt="1"/>
+  </g>
+  <g transform="translate(30 -66) rotate(14 568 160.58338986886366)">
+  <path d="M568 186.58 L568 140.58 L602 140.58 L602 160.58 L585 160.58 L585 186.58 Z" fill="#5a9668" fill-opacity="0.75" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="substrat" data-steg="3" data-produkt="2"/>
+  </g>
+  <text x="568" y="38"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668">produkter</text>
+  <line x1="194" y1="212" x2="249.2" y2="212" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <polygon points="258,212 249.2,216.4 249.2,207.6" fill="#2d4a35" />
+  <line x1="422" y1="212" x2="477.2" y2="212" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <polygon points="486,212 477.2,216.4 477.2,207.6" fill="#2d4a35" />
+</g>
+</svg>

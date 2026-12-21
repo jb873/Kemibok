@@ -1,0 +1,116 @@
+{
+  "avsnitt": 5,
+  "titel": "DNA",
+  "delkapitel": "livets-molekyler",
+  "version": "1.0",
+  "kort_totalt": 15,
+  "_kommentar": "Flipcards för avsnitt 5 (DNA), delkapitel Livets molekyler. 15 begreppskort + 0 modellkort = 15 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/livets-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k5-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cell",
+      "svar": "Den minsta levande enheten i en organism. Människokroppen består av ett mycket stort antal celler."
+    },
+    {
+      "id": "k5-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cellkärna",
+      "svar": "En avgränsad del av cellen som innehåller nästan allt cellens DNA."
+    },
+    {
+      "id": "k5-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "DNA",
+      "svar": "Deoxiribonukleinsyra. En mycket lång molekyl som innehåller instruktionerna för hur cellerna tillverkar proteiner."
+    },
+    {
+      "id": "k5-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Arvsmassa",
+      "svar": "Ett annat ord för DNA. Ett barn får ungefär hälften av sin arvsmassa från var och en av föräldrarna."
+    },
+    {
+      "id": "k5-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kromosom",
+      "svar": "En lång DNA-molekyl, tätt packad tillsammans med proteiner. Människan har 46 kromosomer i varje vanlig kroppscell."
+    },
+    {
+      "id": "k5-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nukleotid",
+      "svar": "Byggstenen i DNA. Den består av sockret deoxiribos, en fosfatgrupp och en kvävebas."
+    },
+    {
+      "id": "k5-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Deoxiribos",
+      "svar": "Sockret i DNA. Tillsammans med fosfatgrupperna bildar det DNA-kedjans ryggrad."
+    },
+    {
+      "id": "k5-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fosfatgrupp",
+      "svar": "Den del av en nukleotid som innehåller fosfor och syre. Den binder ihop sockermolekylerna i kedjan."
+    },
+    {
+      "id": "k5-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kvävebas",
+      "svar": "Den del av en nukleotid som skiljer nukleotiderna åt: adenin (A), tymin (T), cytosin (C) eller guanin (G)."
+    },
+    {
+      "id": "k5-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Dubbelspiral",
+      "svar": "DNA:s form: två kedjor som är vridna runt varandra, som en vriden stege."
+    },
+    {
+      "id": "k5-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Basparning",
+      "svar": "Att kvävebaserna i de två kedjorna passar ihop på ett bestämt sätt: A mot T och C mot G."
+    },
+    {
+      "id": "k5-b12",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Gen",
+      "svar": "En bit av DNA. Många gener är en ritning till ett protein."
+    },
+    {
+      "id": "k5-b13",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Genetiska koden",
+      "svar": "Sambandet mellan kvävebaserna och aminosyrorna. Tre kvävebaser i rad motsvarar en aminosyra."
+    },
+    {
+      "id": "k5-b14",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Celldelning",
+      "svar": "När en cell delar sig och blir två. DNA kopieras först, så att båda cellerna får samma DNA."
+    },
+    {
+      "id": "k5-b15",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Mutation",
+      "svar": "En förändring i ordningen på kvävebaserna i DNA. Den kan uppstå när kopieringen blir fel eller av UV-ljus och vissa ämnen."
+    }
+  ],
+  "modellkort": []
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 377" width="600" height="377" role="img" aria-labelledby="t">
+  <title id="t">C-vitamin är en liten molekyl med många OH-grupper och löser sig i vatten. A-vitamin är en lång kolvätekedja med en enda OH-grupp och löser sig i fett</title>
+<g transform="translate(0 -27)" data-beskuren="27">
+  <line x1="258.9" y1="76.47" x2="288.04" y2="97.64" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="288.04" y1="97.64" x2="273.51" y2="142.36" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="273.51" y1="142.36" x2="226.49" y2="142.36" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="267.51" y1="135.86" x2="232.49" y2="135.86" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="1"/>
+  <line x1="226.49" y1="142.36" x2="211.96" y2="97.64" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="211.96" y1="97.64" x2="241.1" y2="76.47" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="288.04" y1="97.64" x2="315.62" y2="88.68" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="291.74" y1="89.6" x2="307.91" y2="84.35" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="1"/>
+  <circle cx="326.08" cy="85.28" r="10" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="326.08" y="91.28"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-molekyl="c-vitamin">O</text>
+  <line x1="273.51" y1="142.36" x2="287.62" y2="161.78" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <text x="300.67" y="181.49" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-grupp="OH" data-molekyl="c-vitamin"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <line x1="226.49" y1="142.36" x2="212.38" y2="161.78" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <text x="199.33" y="181.49" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end" data-grupp="OH" data-molekyl="c-vitamin"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <line x1="211.96" y1="97.64" x2="172.01" y2="84.66" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="172.01" y1="84.66" x2="172.01" y2="62.66" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <text x="172.01" y="52.66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="middle" data-grupp="OH" data-molekyl="c-vitamin"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <line x1="172.01" y1="84.66" x2="135.64" y2="105.66" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="135.64" y1="105.66" x2="116.59" y2="94.66" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <text x="102.2" y="94.66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end" data-grupp="OH" data-molekyl="c-vitamin"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <circle cx="250" cy="70" r="10" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="250" y="76"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-molekyl="c-vitamin">O</text>
+  <text x="410" y="96" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">C-vitamin</text>
+  <text x="410" y="120" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">vattenlösligt</text>
+  <line x1="20" y1="202" x2="580" y2="202" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+  <line x1="76" y1="266" x2="105.44" y2="283" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="105.44" y1="283" x2="105.44" y2="317" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="105.44" y1="317" x2="76" y2="334" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="76" y1="334" x2="46.56" y2="317" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="46.56" y1="317" x2="46.56" y2="283" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="46.56" y1="283" x2="76" y2="266" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="98.94" y1="289" x2="98.94" y2="311" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="1"/>
+  <line x1="76" y1="266" x2="56.72" y2="243.02" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-metyl="1"/>
+  <line x1="76" y1="266" x2="95.28" y2="243.02" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-metyl="1"/>
+  <line x1="105.44" y1="317" x2="131.43" y2="332" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-metyl="1"/>
+  <polyline points="105.44,283 134.89,266 164.33,283 193.78,266 223.22,283 252.67,266 282.11,283 311.56,266 341,283 370.45,266" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <line x1="136.84" y1="274.63" x2="155.89" y2="285.63" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="1" />
+  <line x1="195.73" y1="274.63" x2="214.78" y2="285.63" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="3" />
+  <line x1="254.62" y1="274.63" x2="273.67" y2="285.63" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="5" />
+  <line x1="313.51" y1="274.63" x2="332.56" y2="285.63" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="7" />
+  <line x1="193.78" y1="266" x2="193.78" y2="236" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-metyl="1"/>
+  <line x1="311.56" y1="266" x2="311.56" y2="236" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-metyl="1"/>
+  <line x1="370.45" y1="266" x2="387.77" y2="276" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <text x="403.89" y="289" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="middle" data-grupp="OH" data-molekyl="a-vitamin"><tspan fill="#C0392B" data-o="1">OH</tspan></text>
+  <text x="410" y="368" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">A-vitamin</text>
+  <text x="410" y="392" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">fettlösligt</text>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 354" width="580" height="354" role="img" aria-labelledby="t">
+  <title id="t">Tre steg. Först en rad aminosyror. Sedan bildar kedjan en spiral och ett veckat band som hålls ihop av vätebindningar. Sist viks allt ihop till ett klot som låses av en svavelbrygga</title>
+<g transform="translate(0 -20)" data-beskuren="20">
+  <circle cx="40" cy="50" r="13" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="1"/>
+  <line x1="53" y1="50" x2="61" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="74" cy="50" r="13" fill="#e8c547" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="2"/>
+  <line x1="87" y1="50" x2="95" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="108" cy="50" r="13" fill="#5a9668" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="3"/>
+  <line x1="121" y1="50" x2="129" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="142" cy="50" r="13" fill="#c9a1a1" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="4"/>
+  <line x1="155" y1="50" x2="163" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="176" cy="50" r="13" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="5"/>
+  <line x1="189" y1="50" x2="197" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="210" cy="50" r="13" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="6"/>
+  <line x1="223" y1="50" x2="231" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="244" cy="50" r="13" fill="#e8c547" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="7"/>
+  <line x1="257" y1="50" x2="265" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="278" cy="50" r="13" fill="#5a9668" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="8"/>
+  <line x1="291" y1="50" x2="299" y2="50" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-steg="1"/>
+  <circle cx="312" cy="50" r="13" fill="#c9a1a1" stroke="#2d4a35" stroke-width="1.3" data-steg="1" data-kula="9"/>
+  <text x="380" y="46" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">ordning</text>
+  <text x="380" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">aminosyrorna i rad</text>
+  <line x1="170" y1="76" x2="170" y2="96" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="170,104 166,96 174,96" fill="#2d4a35" />
+  <polyline points="36,140 41.32,141.47 46.24,145.73 50.42,152.37 53.56,160.73 55.5,170 56.16,179.27 55.62,187.63 54.04,194.27 51.72,198.53 49,200 46.28,198.53 43.96,194.27 42.38,187.63 41.84,179.27 42.5,170 44.44,160.73 47.58,152.37 51.76,145.73 56.68,141.47 62,140 67.32,141.47 72.24,145.73 76.42,152.37 79.56,160.73 81.5,170 82.16,179.27 81.62,187.63 80.04,194.27 77.72,198.53 75,200 72.28,198.53 69.96,194.27 68.38,187.63 67.84,179.27 68.5,170 70.44,160.73 73.58,152.37 77.76,145.73 82.68,141.47 88,140 93.32,141.47 98.24,145.73 102.42,152.37 105.56,160.73 107.5,170 108.16,179.27 107.62,187.63 106.04,194.27 103.72,198.53 101,200 98.28,198.53 95.96,194.27 94.38,187.63 93.84,179.27 94.5,170 96.44,160.73 99.58,152.37 103.76,145.73 108.68,141.47 114,140 119.32,141.47 124.24,145.73 128.42,152.37 131.56,160.73 133.5,170 134.16,179.27 133.62,187.63 132.04,194.27 129.72,198.53 127,200 124.28,198.53 121.96,194.27 120.38,187.63 119.84,179.27 120.5,170 122.44,160.73 125.58,152.37 129.76,145.73 134.68,141.47 140,140" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" data-steg="2" data-del="spiral"/>
+  <line x1="45" y1="140" x2="53" y2="140" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="spiral"/>
+  <line x1="71" y1="140" x2="79" y2="140" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="spiral"/>
+  <line x1="97" y1="140" x2="105" y2="140" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="spiral"/>
+  <line x1="123" y1="140" x2="131" y2="140" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="spiral"/>
+  <path d="M140 140 C144.67 141.67 160.67 150.83 168 150 C175.33 149.17 178.67 135.83 184 135 C189.33 134.17 194.67 145 200 145 C205.33 145 210.67 135 216 135 C221.33 135 226.67 145 232 145 C237.33 145 242.67 135 248 135 C253.33 135 258.67 145 264 145 C269.33 145 274.67 135 280 135 C285.33 135 290.67 145 296 145 C301.33 145 306.33 134.83 312 135 C317.67 135.17 326.33 142.17 330 146 C333.67 149.83 337 153.83 334 158 C331 162.17 318.33 167.17 312 171 C305.67 174.83 301.33 181 296 181 C290.67 181 285.33 171 280 171 C274.67 171 269.33 181 264 181 C258.67 181 253.33 171 248 171 C242.67 171 237.33 181 232 181 C226.67 181 221.33 171 216 171 C210.67 171 205.33 181 200 181 C194.67 181 189.67 170.17 184 171 C178.33 171.83 169 181.17 166 186 C163 190.83 163 196.5 166 200 C169 203.5 178.33 204.17 184 207 C189.67 209.83 194.67 217 200 217 C205.33 217 210.67 207 216 207 C221.33 207 226.67 217 232 217 C237.33 217 242.67 207 248 207 C253.33 207 258.67 217 264 217 C269.33 217 274.67 207 280 207 C285.33 207 290.67 217 296 217 C301.33 217 309.33 208.67 312 207" fill="none" stroke="#2d4a35" stroke-width="2.6" data-steg="2" data-del="veck"/>
+  <line x1="200" y1="148" x2="200" y2="168" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="200" y1="184" x2="200" y2="204" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="232" y1="148" x2="232" y2="168" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="232" y1="184" x2="232" y2="204" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="264" y1="148" x2="264" y2="168" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="264" y1="184" x2="264" y2="204" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="296" y1="148" x2="296" y2="168" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <line x1="296" y1="184" x2="296" y2="204" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="veck"/>
+  <text x="380" y="160" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">spiral och veck</text>
+  <text x="380" y="182" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">vätebindningar</text>
+  <text x="380" y="204" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">(streckade)</text>
+  <line x1="170" y1="232" x2="170" y2="252" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="170,260 166,252 174,252" fill="#2d4a35" />
+  <path d="M104 324 C103.84 321.71 102.04 314.64 103.07 310.25 C104.1 305.87 106.69 301.17 110.16 297.68 C113.63 294.2 119.06 291.46 123.88 289.35 C128.7 287.25 134.28 286.33 139.1 285.05 C143.92 283.77 148.26 282.89 152.8 281.66 C157.35 280.43 161.57 278.67 166.36 277.66 C171.14 276.65 176.54 275.36 181.54 275.61 C186.54 275.86 192.16 277.02 196.38 279.16 C200.59 281.29 204.22 284.99 206.82 288.4 C209.41 291.81 210.55 296.07 211.96 299.61 C213.37 303.16 213.97 306.43 215.27 309.66 C216.57 312.89 218.4 315.68 219.76 318.97 C221.11 322.26 223.15 325.85 223.42 329.4 C223.7 332.95 223.3 337.1 221.43 340.29 C219.55 343.48 215.84 346.48 212.18 348.52 C208.52 350.55 203.52 351.52 199.47 352.5 C195.43 353.49 191.49 353.63 187.9 354.44 C184.32 355.24 181.41 356.29 177.95 357.33 C174.48 358.38 170.93 360.12 167.11 360.7 C163.3 361.27 158.71 361.69 155.06 360.79 C151.4 359.89 147.63 357.71 145.17 355.3 C142.72 352.88 141.39 349.23 140.31 346.31 C139.23 343.39 139.39 340.33 138.7 337.76 C138.02 335.2 137.32 333.24 136.2 330.94 C135.08 328.65 133 326.52 132 324 C131 321.48 129.74 318.41 130.19 315.82 C130.64 313.24 132.35 310.33 134.7 308.47 C137.05 306.62 141.06 305.44 144.29 304.69 C147.53 303.93 151.24 304.25 154.1 303.96 C156.96 303.67 159.12 303.62 161.46 302.97 C163.79 302.31 165.64 300.91 168.11 300.02 C170.59 299.13 173.57 297.71 176.29 297.61 C179.02 297.51 182.34 298.08 184.46 299.42 C186.57 300.76 188.16 303.43 188.97 305.66 C189.78 307.88 189.26 310.74 189.3 312.78 C189.35 314.82 188.79 316.41 189.24 317.91 C189.68 319.41 190.91 320.33 191.98 321.78 C193.04 323.23 195.08 324.88 195.64 326.59 C196.21 328.3 196.41 330.58 195.39 332.04 C194.37 333.5 191.82 334.82 189.53 335.35 C187.23 335.88 183.88 335.44 181.63 335.24 C179.37 335.05 177.47 334.15 175.98 334.17 C174.49 334.18 173.89 334.63 172.7 335.33 C171.52 336.03 170.37 337.65 168.87 338.34 C167.37 339.04 165.16 339.81 163.71 339.49 C162.26 339.16 160.68 337.8 160.18 336.38 C159.68 334.96 160.21 332.54 160.72 330.97 C161.23 329.41 162.81 327.91 163.24 326.97 C163.67 326.04 163.86 325.87 163.32 325.37 C162.78 324.88 160.55 324.23 160 324" fill="none" stroke="#2d4a35" stroke-width="2.6" data-steg="3" data-del="klot"/>
+  <line x1="152.8" y1="281.66" x2="161.46" y2="302.97" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="form"/>
+  <line x1="155.06" y1="360.79" x2="163.71" y2="339.49" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3" data-vatebindning="form"/>
+  <line x1="222" y1="324" x2="194" y2="324" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="svavelbrygga"/>
+  <circle cx="222" cy="324" r="12" fill="#FFFF30" stroke="#2d4a35" stroke-width="1.3" data-atom="S"/>
+  <text x="222" y="330" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">S</text>
+  <circle cx="194" cy="324" r="12" fill="#FFFF30" stroke="#2d4a35" stroke-width="1.3" data-atom="S"/>
+  <text x="194" y="330" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">S</text>
+  <line x1="236" y1="328" x2="300" y2="336" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <text x="304" y="342" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">svavelbrygga</text>
+  <text x="380" y="300" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">form</text>
+  <text x="380" y="322" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">hela kedjan ihopvikt</text>
+</g>
+</svg>

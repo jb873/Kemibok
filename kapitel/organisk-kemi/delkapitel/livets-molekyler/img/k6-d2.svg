@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 361" width="620" height="361" role="img" aria-labelledby="t">
+  <title id="t">Ett diagram där reaktionen går snabbare när temperaturen stiger, upp till en topp vid kroppstemperatur. Vid högre temperatur faller kurvan brant, eftersom enzymet denatureras</title>
+<g transform="translate(0 -28)" data-beskuren="28">
+  <line x1="90" y1="320" x2="90" y2="48" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="90,40 94,48 86,48" fill="#2d4a35" />
+  <line x1="90" y1="320" x2="582" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="590,320 582,324 582,316" fill="#2d4a35" />
+  <polyline points="90,320 94.8,319.85 99.6,319.47 104.4,318.9 109.2,318.15 114,317.24 118.8,316.16 123.6,314.94 128.4,313.56 133.2,312.04 138,310.38 142.8,308.58 147.6,306.64 152.4,304.57 157.2,302.37 162,300.04 166.8,297.58 171.6,295 176.4,292.29 181.2,289.46 186,286.5 190.8,283.43 195.6,280.23 200.4,276.92 205.2,273.49 210,269.95 214.8,266.29 219.6,262.51 224.4,258.62 229.2,254.62 234,250.5 238.8,246.28 243.6,241.94 248.4,237.5 253.2,232.94 258,228.28 262.8,223.51 267.6,218.63 272.4,213.65 277.2,208.56 282,203.36 286.8,198.06 291.6,192.65 296.4,187.14 301.2,181.53 306,175.81 310.8,169.99 315.6,164.07 320.4,158.05 325.2,151.93 330,145.7 334.8,139.38 339.6,132.95 344.4,126.43 349.2,119.81 354,113.08 358.8,106.26 363.6,99.34 368.4,92.33 373.2,85.21 378,78 382.8,78.5 387.6,80 392.4,82.5 397.2,86 402,90.5 406.8,96 411.6,102.5 416.4,110 421.2,118.5 426,128 430.8,138.5 435.6,150 440.4,162.5 445.2,176 450,190.5 454.8,206 459.6,222.5 464.4,240 469.2,258.5 474,278 478.8,298.5 483.6,320" fill="none" stroke="#5a9668" stroke-width="3.2" stroke-linejoin="round" data-del="kurva"/>
+  <line x1="378" y1="84" x2="378" y2="320" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4" data-del="kroppstemperatur"/>
+  <text x="378" y="344"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A">kroppstemperatur</text>
+  <text x="378" y="62" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">enzymet fungerar bäst</text>
+  <text x="451.6" y="146" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">enzymet</text>
+  <text x="451.6" y="168" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">denatureras</text>
+  <text x="590" y="372" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end">temperatur</text>
+  <text x="0" y="0" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" transform="translate(68 180) rotate(-90)">hur snabbt reaktionen går</text>
+</g>
+</svg>

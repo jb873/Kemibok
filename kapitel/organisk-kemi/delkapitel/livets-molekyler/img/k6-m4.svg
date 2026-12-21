@@ -1,160 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 554" width="700" height="554" role="img" aria-labelledby="t">
   <title id="t">Två kedjor av fyra sockerringar. I den övre är alla ringar vända åt samma håll. I den nedre är varannan ring vänd ett halvt varv, och kedjan blir rakare</title>
-  <path d="M253 120 L234 87.09 L196 87.09 L177 120 L196 152.91 L234 152.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="1"/>
-  <circle cx="234" cy="87.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="234" y="92.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="1">O</text>
-  <line x1="234" y1="156.91" x2="234" y2="172.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1"/>
-  <ellipse cx="234" cy="190.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="234" y="187.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1">O</text>
-  <line x1="234" y1="192.91" x2="234" y2="197.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="234" y="208.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1">H</text>
-  <line x1="196" y1="156.91" x2="196" y2="172.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="196" y="187.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1">O</text>
-  <line x1="196" y1="192.91" x2="196" y2="197.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="196" y="208.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1">H</text>
-  <line x1="173" y1="120" x2="157" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="147" y="125"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1">O</text>
-  <line x1="137" y1="120" x2="132" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="125" y="124"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1">H</text>
-  <line x1="193.2" y1="84.29" x2="184.8" y2="75.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="1"/>
-  <text x="166.6" y="62.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="1">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="257" y1="120" x2="287" y2="116" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
-  <line x1="311" y1="116" x2="341" y2="112" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
-  <text x="299" y="121"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
-  <path d="M421 112 L402 79.09 L364 79.09 L345 112 L364 144.91 L402 144.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="2"/>
-  <circle cx="402" cy="79.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="402" y="84.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="2">O</text>
-  <line x1="402" y1="148.91" x2="402" y2="164.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2"/>
-  <ellipse cx="402" cy="182.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="2"/>
-  <text x="402" y="179.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2">O</text>
-  <line x1="402" y1="184.91" x2="402" y2="189.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2"/>
-  <text x="402" y="200.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2">H</text>
-  <line x1="364" y1="148.91" x2="364" y2="164.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2"/>
-  <text x="364" y="179.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2">O</text>
-  <line x1="364" y1="184.91" x2="364" y2="189.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2"/>
-  <text x="364" y="200.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2">H</text>
-  <line x1="361.2" y1="76.29" x2="352.8" y2="67.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="2"/>
-  <text x="334.6" y="54.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="2">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="425" y1="112" x2="455" y2="112" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
-  <line x1="479" y1="112" x2="509" y2="112" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
-  <text x="467" y="117"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
-  <path d="M589 112 L570 79.09 L532 79.09 L513 112 L532 144.91 L570 144.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="3"/>
-  <circle cx="570" cy="79.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="570" y="84.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="3">O</text>
-  <line x1="570" y1="148.91" x2="570" y2="164.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3"/>
-  <ellipse cx="570" cy="182.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="3"/>
-  <text x="570" y="179.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3">O</text>
-  <line x1="570" y1="184.91" x2="570" y2="189.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3"/>
-  <text x="570" y="200.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3">H</text>
-  <line x1="532" y1="148.91" x2="532" y2="164.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3"/>
-  <text x="532" y="179.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3">O</text>
-  <line x1="532" y1="184.91" x2="532" y2="189.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3"/>
-  <text x="532" y="200.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3">H</text>
-  <line x1="529.2" y1="76.29" x2="520.8" y2="67.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="3"/>
-  <text x="502.6" y="54.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="3">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="593" y1="112" x2="623" y2="116" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
-  <line x1="647" y1="116" x2="677" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
-  <text x="635" y="121"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
-  <path d="M757 120 L738 87.09 L700 87.09 L681 120 L700 152.91 L738 152.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="4"/>
-  <circle cx="738" cy="87.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="738" y="92.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="4">O</text>
-  <line x1="761" y1="120" x2="777" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="787" y="125"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4">O</text>
-  <line x1="797" y1="120" x2="802" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="809" y="124"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4">H</text>
-  <line x1="738" y1="156.91" x2="738" y2="172.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4"/>
-  <ellipse cx="738" cy="190.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="738" y="187.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4">O</text>
-  <line x1="738" y1="192.91" x2="738" y2="197.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="738" y="208.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4">H</text>
-  <line x1="700" y1="156.91" x2="700" y2="172.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="700" y="187.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4">O</text>
-  <line x1="700" y1="192.91" x2="700" y2="197.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="700" y="208.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4">H</text>
-  <line x1="697.2" y1="84.29" x2="688.8" y2="75.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="4"/>
-  <text x="670.6" y="62.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="4">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <path d="M253 320 L234 287.09 L196 287.09 L177 320 L196 352.91 L234 352.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="1"/>
-  <circle cx="234" cy="287.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="234" y="292.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="cellulosa" data-enhet="1">O</text>
-  <line x1="234" y1="356.91" x2="234" y2="372.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <ellipse cx="234" cy="390.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="234" y="387.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1">O</text>
-  <line x1="234" y1="392.91" x2="234" y2="397.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="234" y="408.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1">H</text>
-  <line x1="196" y1="356.91" x2="196" y2="372.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="196" y="387.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1">O</text>
-  <line x1="196" y1="392.91" x2="196" y2="397.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="196" y="408.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1">H</text>
-  <line x1="173" y1="320" x2="157" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="147" y="325"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1">O</text>
-  <line x1="137" y1="320" x2="132" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="125" y="324"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1">H</text>
-  <line x1="193.2" y1="284.29" x2="184.8" y2="275.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="1"/>
-  <text x="166.6" y="262.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="1">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="257" y1="320" x2="287" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
-  <line x1="311" y1="320" x2="341" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
-  <text x="299" y="325"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
-  <path d="M421 320 L402 352.91 L364 352.91 L345 320 L364 287.09 L402 287.09 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="2"/>
-  <circle cx="402" cy="352.91" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="402" y="357.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="ner" data-kedja="cellulosa" data-enhet="2">O</text>
-  <line x1="402" y1="283.09" x2="402" y2="267.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
-  <ellipse cx="402" cy="249.09" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
-  <text x="402" y="262.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2">O</text>
-  <line x1="402" y1="247.09" x2="402" y2="242.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
-  <text x="402" y="239.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2">H</text>
-  <line x1="364" y1="283.09" x2="364" y2="267.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2"/>
-  <text x="364" y="262.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2">O</text>
-  <line x1="364" y1="247.09" x2="364" y2="242.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2"/>
-  <text x="364" y="239.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2">H</text>
-  <line x1="361.2" y1="355.71" x2="352.8" y2="364.11" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="2"/>
-  <text x="334.6" y="387.31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="2">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="425" y1="320" x2="455" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
-  <line x1="479" y1="320" x2="509" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
-  <text x="467" y="325"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
-  <path d="M589 320 L570 287.09 L532 287.09 L513 320 L532 352.91 L570 352.91 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="3"/>
-  <circle cx="570" cy="287.09" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="570" y="292.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="cellulosa" data-enhet="3">O</text>
-  <line x1="570" y1="356.91" x2="570" y2="372.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
-  <ellipse cx="570" cy="390.91" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
-  <text x="570" y="387.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3">O</text>
-  <line x1="570" y1="392.91" x2="570" y2="397.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
-  <text x="570" y="408.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3">H</text>
-  <line x1="532" y1="356.91" x2="532" y2="372.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3"/>
-  <text x="532" y="387.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3">O</text>
-  <line x1="532" y1="392.91" x2="532" y2="397.91" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3"/>
-  <text x="532" y="408.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3">H</text>
-  <line x1="529.2" y1="284.29" x2="520.8" y2="275.89" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="3"/>
-  <text x="502.6" y="262.69" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="3">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <line x1="593" y1="320" x2="623" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
-  <line x1="647" y1="320" x2="677" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
-  <text x="635" y="325"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
-  <path d="M757 320 L738 352.91 L700 352.91 L681 320 L700 287.09 L738 287.09 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="4"/>
-  <circle cx="738" cy="352.91" r="11" fill="#f5f0e4" stroke="none" stroke-width="0" />
-  <text x="738" y="357.91"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="ner" data-kedja="cellulosa" data-enhet="4">O</text>
-  <line x1="761" y1="320" x2="777" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="787" y="325"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4">O</text>
-  <line x1="797" y1="320" x2="802" y2="320" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="809" y="324"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4">H</text>
-  <line x1="738" y1="283.09" x2="738" y2="267.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <ellipse cx="738" cy="249.09" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="738" y="262.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4">O</text>
-  <line x1="738" y1="247.09" x2="738" y2="242.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="738" y="239.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4">H</text>
-  <line x1="700" y1="283.09" x2="700" y2="267.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="700" y="262.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4">O</text>
-  <line x1="700" y1="247.09" x2="700" y2="242.09" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="700" y="239.09"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4">H</text>
-  <line x1="697.2" y1="355.71" x2="688.8" y2="364.11" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="4"/>
-  <text x="670.6" y="387.31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="4">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
-  <text x="24" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start">stärkelse</text>
-  <text x="24" y="130" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">alla ringar</text>
-  <text x="24" y="145" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">åt samma håll</text>
-  <text x="24" y="312" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start">cellulosa</text>
-  <text x="24" y="330" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">varannan</text>
-  <text x="24" y="345" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="start">ring vänd</text>
-  <line x1="319" y1="404" x2="319" y2="440" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
-  <line x1="487" y1="404" x2="487" y2="440" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
-  <line x1="655" y1="404" x2="655" y2="440" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
-  <text x="487" y="458"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#8A8A8A">kedjorna kan ligga tätt</text>
-  <text x="930" y="466"    font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="end" fill="#8A8A8A">röd = ringens syreatom · grön ring = samma OH-grupp i varje ring</text>
+  <path d="M150 128 L129 91.63 L87 91.63 L66 128 L87 164.37 L129 164.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="1"/>
+  <circle cx="129" cy="91.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="129" y="97.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="1">O</text>
+  <line x1="129" y1="168.37" x2="129" y2="186.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1"/>
+  <ellipse cx="129" cy="204.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="129" y="202.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1">O</text>
+  <line x1="129" y1="206.37" x2="129" y2="213.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="129" y="226.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="1">H</text>
+  <line x1="87" y1="168.37" x2="87" y2="186.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="87" y="202.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1">O</text>
+  <line x1="87" y1="206.37" x2="87" y2="213.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="87" y="226.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="1">H</text>
+  <line x1="62" y1="128" x2="44" y2="128" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="34" y="134"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1">O</text>
+  <line x1="24" y1="128" x2="17" y2="128" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="10" y="134"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C4-OH" data-kedja="starkelse" data-enhet="1">H</text>
+  <line x1="84.2" y1="88.83" x2="74.4" y2="79.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="1"/>
+  <text x="54.8" y="65.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="1">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="154" y1="128" x2="176" y2="124" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
+  <line x1="200" y1="124" x2="222" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
+  <text x="188" y="130"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
+  <path d="M310 120 L289 83.63 L247 83.63 L226 120 L247 156.37 L289 156.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="2"/>
+  <circle cx="289" cy="83.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="289" y="89.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="2">O</text>
+  <line x1="289" y1="160.37" x2="289" y2="178.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2"/>
+  <ellipse cx="289" cy="196.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="2"/>
+  <text x="289" y="194.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2">O</text>
+  <line x1="289" y1="198.37" x2="289" y2="205.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2"/>
+  <text x="289" y="218.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="2">H</text>
+  <line x1="247" y1="160.37" x2="247" y2="178.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2"/>
+  <text x="247" y="194.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2">O</text>
+  <line x1="247" y1="198.37" x2="247" y2="205.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2"/>
+  <text x="247" y="218.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="2">H</text>
+  <line x1="244.2" y1="80.83" x2="234.4" y2="71.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="2"/>
+  <text x="214.8" y="57.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="2">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="314" y1="120" x2="336" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
+  <line x1="360" y1="120" x2="382" y2="120" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
+  <text x="348" y="126"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
+  <path d="M470 120 L449 83.63 L407 83.63 L386 120 L407 156.37 L449 156.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="3"/>
+  <circle cx="449" cy="83.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="449" y="89.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="3">O</text>
+  <line x1="449" y1="160.37" x2="449" y2="178.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3"/>
+  <ellipse cx="449" cy="196.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="3"/>
+  <text x="449" y="194.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3">O</text>
+  <line x1="449" y1="198.37" x2="449" y2="205.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3"/>
+  <text x="449" y="218.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="3">H</text>
+  <line x1="407" y1="160.37" x2="407" y2="178.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3"/>
+  <text x="407" y="194.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3">O</text>
+  <line x1="407" y1="198.37" x2="407" y2="205.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3"/>
+  <text x="407" y="218.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="3">H</text>
+  <line x1="404.2" y1="80.83" x2="394.4" y2="71.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="3"/>
+  <text x="374.8" y="57.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="3">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="474" y1="120" x2="496" y2="124" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="starkelse"/>
+  <line x1="520" y1="124" x2="542" y2="128" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="starkelse"/>
+  <text x="508" y="130"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="starkelse">O</text>
+  <path d="M630 128 L609 91.63 L567 91.63 L546 128 L567 164.37 L609 164.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="starkelse" data-enhet="4"/>
+  <circle cx="609" cy="91.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="609" y="97.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="starkelse" data-enhet="4">O</text>
+  <line x1="634" y1="128" x2="652" y2="128" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="662" y="134"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4">O</text>
+  <line x1="672" y1="128" x2="679" y2="128" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="686" y="134"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C1-OH" data-kedja="starkelse" data-enhet="4">H</text>
+  <line x1="609" y1="168.37" x2="609" y2="186.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4"/>
+  <ellipse cx="609" cy="204.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="609" y="202.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4">O</text>
+  <line x1="609" y1="206.37" x2="609" y2="213.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="609" y="226.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="starkelse" data-enhet="4">H</text>
+  <line x1="567" y1="168.37" x2="567" y2="186.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="567" y="202.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4">O</text>
+  <line x1="567" y1="206.37" x2="567" y2="213.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="567" y="226.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="starkelse" data-enhet="4">H</text>
+  <line x1="564.2" y1="88.83" x2="554.4" y2="79.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="4"/>
+  <text x="534.8" y="65.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="starkelse" data-enhet="4">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <path d="M150 378 L129 341.63 L87 341.63 L66 378 L87 414.37 L129 414.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="1"/>
+  <circle cx="129" cy="341.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="129" y="347.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="cellulosa" data-enhet="1">O</text>
+  <line x1="129" y1="418.37" x2="129" y2="436.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <ellipse cx="129" cy="454.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="129" y="452.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1">O</text>
+  <line x1="129" y1="456.37" x2="129" y2="463.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="129" y="476.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="1">H</text>
+  <line x1="87" y1="418.37" x2="87" y2="436.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="87" y="452.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1">O</text>
+  <line x1="87" y1="456.37" x2="87" y2="463.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="87" y="476.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="1">H</text>
+  <line x1="62" y1="378" x2="44" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="34" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1">O</text>
+  <line x1="24" y1="378" x2="17" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="10" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C4-OH" data-kedja="cellulosa" data-enhet="1">H</text>
+  <line x1="84.2" y1="338.83" x2="74.4" y2="329.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="1"/>
+  <text x="54.8" y="315.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="1">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="154" y1="378" x2="176" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
+  <line x1="200" y1="378" x2="222" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
+  <text x="188" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
+  <path d="M310 378 L289 414.37 L247 414.37 L226 378 L247 341.63 L289 341.63 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="2"/>
+  <circle cx="289" cy="414.37" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="289" y="420.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="ner" data-kedja="cellulosa" data-enhet="2">O</text>
+  <line x1="289" y1="337.63" x2="289" y2="319.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
+  <ellipse cx="289" cy="301.63" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
+  <text x="289" y="315.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2">O</text>
+  <line x1="289" y1="299.63" x2="289" y2="292.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2"/>
+  <text x="289" y="291.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="2">H</text>
+  <line x1="247" y1="337.63" x2="247" y2="319.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2"/>
+  <text x="247" y="315.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2">O</text>
+  <line x1="247" y1="299.63" x2="247" y2="292.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2"/>
+  <text x="247" y="291.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="2">H</text>
+  <line x1="244.2" y1="417.17" x2="234.4" y2="426.97" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="2"/>
+  <text x="214.8" y="452.57" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="2">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="314" y1="378" x2="336" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
+  <line x1="360" y1="378" x2="382" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
+  <text x="348" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
+  <path d="M470 378 L449 341.63 L407 341.63 L386 378 L407 414.37 L449 414.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="3"/>
+  <circle cx="449" cy="341.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="449" y="347.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-kedja="cellulosa" data-enhet="3">O</text>
+  <line x1="449" y1="418.37" x2="449" y2="436.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
+  <ellipse cx="449" cy="454.37" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
+  <text x="449" y="452.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3">O</text>
+  <line x1="449" y1="456.37" x2="449" y2="463.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3"/>
+  <text x="449" y="476.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="3">H</text>
+  <line x1="407" y1="418.37" x2="407" y2="436.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3"/>
+  <text x="407" y="452.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3">O</text>
+  <line x1="407" y1="456.37" x2="407" y2="463.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3"/>
+  <text x="407" y="476.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="3">H</text>
+  <line x1="404.2" y1="338.83" x2="394.4" y2="329.03" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="3"/>
+  <text x="374.8" y="315.43" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="3">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="474" y1="378" x2="496" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-kedja="cellulosa"/>
+  <line x1="520" y1="378" x2="542" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-C" data-kedja="cellulosa"/>
+  <text x="508" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-kedja="cellulosa">O</text>
+  <path d="M630 378 L609 414.37 L567 414.37 L546 378 L567 341.63 L609 341.63 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-kedja="cellulosa" data-enhet="4"/>
+  <circle cx="609" cy="414.37" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="609" y="420.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="ner" data-kedja="cellulosa" data-enhet="4">O</text>
+  <line x1="634" y1="378" x2="652" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="662" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4">O</text>
+  <line x1="672" y1="378" x2="679" y2="378" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="686" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C1-OH" data-kedja="cellulosa" data-enhet="4">H</text>
+  <line x1="609" y1="337.63" x2="609" y2="319.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <ellipse cx="609" cy="301.63" rx="26" ry="16" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="hydroxyl" data-gron="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="609" y="315.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4">O</text>
+  <line x1="609" y1="299.63" x2="609" y2="292.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="609" y="291.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-kedja="cellulosa" data-enhet="4">H</text>
+  <line x1="567" y1="337.63" x2="567" y2="319.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="567" y="315.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4">O</text>
+  <line x1="567" y1="299.63" x2="567" y2="292.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="567" y="291.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-kedja="cellulosa" data-enhet="4">H</text>
+  <line x1="564.2" y1="417.17" x2="554.4" y2="426.97" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="4"/>
+  <text x="534.8" y="452.57" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-kedja="cellulosa" data-enhet="4">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <text x="16" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" text-anchor="start">stärkelse</text>
+  <text x="114" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" text-anchor="start">– alla ringar åt samma håll</text>
+  <text x="16" y="256" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" text-anchor="start">cellulosa</text>
+  <text x="114" y="256" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" text-anchor="start">– varannan ring vänd</text>
+  <line x1="188" y1="468" x2="188" y2="490" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
+  <line x1="348" y1="468" x2="348" y2="490" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
+  <line x1="508" y1="468" x2="508" y2="490" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4" data-vatebindning="1"/>
+  <text x="348" y="512"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#8A8A8A">kedjorna kan ligga tätt</text>
+  <text x="350" y="542"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#8A8A8A">röd = ringens syreatom · grön ring = samma OH-grupp i varje ring</text>
 </svg>

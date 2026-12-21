@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 336" width="520" height="336" role="img" aria-labelledby="t">
+  <title id="t">Två glukosringar kopplas ihop, steg 3. Ringarna sitter ihop med en glykosidbindning via en syreatom. Under står maltos med sin formel och ordreaktionen två monosackarider ger en disackarid och vatten</title>
+<g transform="translate(0 -4)" data-beskuren="4">
+  <text x="20" y="30"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668" text-anchor="start">Steg 3 – glykosidbindningen</text>
+  <path d="M214 140 L193 103.63 L151 103.63 L130 140 L151 176.37 L193 176.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-steg="3" data-molekyl="maltos"/>
+  <circle cx="193" cy="103.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="193" y="109.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="193" y1="180.37" x2="193" y2="198.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="193" y="214.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="193" y1="218.37" x2="193" y2="225.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="193" y="238.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="151" y1="180.37" x2="151" y2="198.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="151" y="214.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="151" y1="218.37" x2="151" y2="225.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="151" y="238.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="126" y1="140" x2="108" y2="140" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C4-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="98" y="146"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C4-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="88" y1="140" x2="81" y2="140" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C4-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="74" y="146"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C4-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="151" y1="99.63" x2="151" y2="85.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="151" y="63.63" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-steg="3" data-molekyl="maltos">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <path d="M390 140 L369 103.63 L327 103.63 L306 140 L327 176.37 L369 176.37 Z" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ringform="6" data-steg="3" data-molekyl="maltos"/>
+  <circle cx="369" cy="103.63" r="13" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="369" y="109.63"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#C0392B" data-atom="O" data-ring-o="upp" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="394" y1="140" x2="412" y2="140" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C1-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="422" y="146"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C1-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="432" y1="140" x2="439" y2="140" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C1-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="446" y="146"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C1-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="369" y1="180.37" x2="369" y2="198.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C2-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="369" y="214.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C2-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="369" y1="218.37" x2="369" y2="225.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C2-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="369" y="238.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C2-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="327" y1="180.37" x2="327" y2="198.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-O" data-sub="C3-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="327" y="214.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-sub="C3-OH" data-steg="3" data-molekyl="maltos">O</text>
+  <line x1="327" y1="218.37" x2="327" y2="225.37" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="O-H" data-sub="C3-OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="327" y="238.37"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#2d4a35" data-atom="H" data-sub="C3-OH" data-steg="3" data-molekyl="maltos">H</text>
+  <line x1="327" y1="99.63" x2="327" y2="85.63" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="C-C" data-sub="C5-CH2OH" data-steg="3" data-molekyl="maltos"/>
+  <text x="327" y="63.63" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-grupp="CH2OH" data-sub="C5-CH2OH" data-steg="3" data-molekyl="maltos">CH<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan fill="#C0392B">O</tspan>H</text>
+  <line x1="218" y1="140" x2="248" y2="140" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="C-O" data-mark="glykosidbindning" data-steg="3"/>
+  <line x1="272" y1="140" x2="302" y2="140" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="O-C" data-mark="glykosidbindning" data-steg="3"/>
+  <text x="260" y="146"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-brygga="1" data-steg="3">O</text>
+  <ellipse cx="260" cy="140" rx="30" ry="20" fill="none" stroke="#5a9668" stroke-width="1.4" data-ring="glykosidbindning" data-steg="3"/>
+  <line x1="260" y1="162" x2="260" y2="242" stroke="#5a9668" stroke-width="1.2" stroke-linecap="round" />
+  <text x="260" y="258"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#5a9668">glykosidbindning</text>
+  <text x="260" y="288" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">maltos, <tspan>C</tspan><tspan font-size="0.7em" dy="0.3em">12</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">22</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">11</tspan><tspan dy="-0.21em">​</tspan></text>
+  <text x="210" y="328" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="end">två monosackarider</text>
+  <text x="310" y="328" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">en disackarid + vatten</text>
+  <line x1="222" y1="319" x2="298" y2="319" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="298" y1="319" x2="291" y2="314" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="222" y1="325" x2="298" y2="325" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="222" y1="325" x2="229" y2="330" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+</g>
+</svg>

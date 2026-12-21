@@ -1,0 +1,193 @@
+{
+  "delkapitel": "kemi-livets-molekyler",
+  "_kommentar": "Elevboken för Avsnitt VI. Livets molekyler, ordagrant ur doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md (Joachim, godkänd 2026-12-21), skriven av verktyg/bygg-elevbok.js. Frågorna i textordning (A 10, B 6, C 6, D 5, E 5, F 4), numrerade 1–n, utan rubriker per text. q-id:na är stabila och byts aldrig: q_d<delkapitel><text>_<nr i texten>.",
+  "avsnitt": [
+    {
+      "id": "a6_livets-molekyler",
+      "nummer": 6,
+      "titel": "Livets molekyler",
+      "fragor": [
+        {
+          "id": "q_d6a_1",
+          "typ": "grund",
+          "fraga": "Vilka tre ämnesgrupper delar vi in kolhydraterna i?"
+        },
+        {
+          "id": "q_d6a_2",
+          "typ": "grund",
+          "fraga": "Vad är en monosackarid? Vilka är de tre vanligaste? Vilka egenskaper har de? De har samma summaformel, vad skiljer dem åt?"
+        },
+        {
+          "id": "q_d6a_3",
+          "typ": "grund",
+          "fraga": "Vad är en disackarid? Vilka är de tre vanligaste? Vilka egenskaper har de? Hur bryts en disackarid ned till en monosackarid?"
+        },
+        {
+          "id": "q_d6a_4",
+          "typ": "grund",
+          "fraga": "Vad är en polysackarid? Vilka är de två vanligaste polysackariderna?"
+        },
+        {
+          "id": "q_d6a_5",
+          "typ": "grund",
+          "fraga": "Hur använder växterna polysackariderna?"
+        },
+        {
+          "id": "q_d6a_6",
+          "typ": "grund",
+          "fraga": "Hur använder människan polysackariderna i sin vardag?"
+        },
+        {
+          "id": "q_d6a_7",
+          "typ": "grund",
+          "fraga": "Hur bryter djur ned de längre sockermolekylerna till glukos?"
+        },
+        {
+          "id": "q_d6a_8",
+          "typ": "grund",
+          "fraga": "Varför är det viktigt för oss människor att äta polysackariderna?"
+        },
+        {
+          "id": "q_d6a_9",
+          "typ": "grund",
+          "fraga": "Vad är snabba och långsamma kolhydrater? Hur påverkar de människan?"
+        },
+        {
+          "id": "q_d6a_10",
+          "typ": "grund",
+          "fraga": "Hur kan man visa att ett livsmedel innehåller stärkelse?"
+        },
+        {
+          "id": "q_d6b_1",
+          "typ": "grund",
+          "fraga": "På vilket sätt är fett viktigt för människor och djur?"
+        },
+        {
+          "id": "q_d6b_2",
+          "typ": "grund",
+          "fraga": "Förklara indelningen av fetter i grupperna vegetabiliska och animaliska fetter."
+        },
+        {
+          "id": "q_d6b_3",
+          "typ": "grund",
+          "fraga": "Hur är fetter kemiskt uppbyggda?"
+        },
+        {
+          "id": "q_d6b_4",
+          "typ": "grund",
+          "fraga": "Förklara hur fetter är uppbyggda genom att använda de tre grupperna mättade, omättade och fleromättade fettsyror."
+        },
+        {
+          "id": "q_d6b_5",
+          "typ": "grund",
+          "fraga": "Hur blir flytande olja till fast fett vid härdning?"
+        },
+        {
+          "id": "q_d6b_6",
+          "typ": "grund",
+          "fraga": "Vad är transfetter och omega 3-fetter? På vilket sätt kan de påverka din kropp och hälsa?"
+        },
+        {
+          "id": "q_d6c_1",
+          "typ": "grund",
+          "fraga": "Förklara varför proteiner är viktiga för vår kropp."
+        },
+        {
+          "id": "q_d6c_2",
+          "typ": "grund",
+          "fraga": "Hur byggs proteiner upp? Vad är en aminosyra?"
+        },
+        {
+          "id": "q_d6c_3",
+          "typ": "grund",
+          "fraga": "Förklara skillnaden på essentiella och icke-essentiella aminosyror."
+        },
+        {
+          "id": "q_d6c_4",
+          "typ": "grund",
+          "fraga": "Vilken roll kan proteiner ha i människokroppen?"
+        },
+        {
+          "id": "q_d6c_5",
+          "typ": "grund",
+          "fraga": "Vad är gluten? Var finns gluten och vilka egenskaper har det? Hur kan det påverka människor negativt?"
+        },
+        {
+          "id": "q_d6c_6",
+          "typ": "grund",
+          "fraga": "Vad händer med protein om det utsätts för värme? Vad betyder koagulera? Vad är skillnaden mellan att koagulera och att lösas upp?"
+        },
+        {
+          "id": "q_d6d_1",
+          "typ": "grund",
+          "fraga": "Vad är ett enzym? Vilka är de två funktionerna som enzymer har?"
+        },
+        {
+          "id": "q_d6d_2",
+          "typ": "grund",
+          "fraga": "Hur påverkar temperaturen ett enzym?"
+        },
+        {
+          "id": "q_d6d_3",
+          "typ": "grund",
+          "fraga": "Vilken roll har enzymer i matspjälkningen?"
+        },
+        {
+          "id": "q_d6d_4",
+          "typ": "grund",
+          "fraga": "Vilken roll har enzymer vid cellandning?"
+        },
+        {
+          "id": "q_d6d_5",
+          "typ": "grund",
+          "fraga": "Hur använder vi människor enzymer för att tillverka ämnen?"
+        },
+        {
+          "id": "q_d6e_1",
+          "typ": "grund",
+          "fraga": "Vad är DNA? Vilken roll har det i vår kropp?"
+        },
+        {
+          "id": "q_d6e_2",
+          "typ": "grund",
+          "fraga": "Vilka atomslag bygger upp DNA?"
+        },
+        {
+          "id": "q_d6e_3",
+          "typ": "grund",
+          "fraga": "Vilka är de fyra byggstenarna som bygger upp DNA? Vad kallas dessa fyra byggstenar för?"
+        },
+        {
+          "id": "q_d6e_4",
+          "typ": "grund",
+          "fraga": "Vad är en gen?"
+        },
+        {
+          "id": "q_d6e_5",
+          "typ": "grund",
+          "fraga": "Hur kopieras DNA när en cell delar sig?"
+        },
+        {
+          "id": "q_d6f_1",
+          "typ": "grund",
+          "fraga": "Vilka är de 13 olika vitaminerna? Ge exempel på vilken roll dessa vitaminer har i vår kropp."
+        },
+        {
+          "id": "q_d6f_2",
+          "typ": "grund",
+          "fraga": "Vad är fria radikaler och antioxidanter?"
+        },
+        {
+          "id": "q_d6f_3",
+          "typ": "grund",
+          "fraga": "Vad är mineraler? Vilken roll har de i vår kropp?"
+        },
+        {
+          "id": "q_d6f_4",
+          "typ": "grund",
+          "fraga": "På vilket sätt använder växter mineralämnen?"
+        }
+      ]
+    }
+  ]
+}

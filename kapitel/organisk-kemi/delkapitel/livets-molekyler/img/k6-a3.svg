@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 302" width="600" height="302" role="img" aria-labelledby="t">
+  <title id="t">En kedja av glukosringar vrider sig till en spiral. I spiralens mitt ligger en rad jodatomer</title>
+<g transform="translate(0 -8)" data-beskuren="8">
+  <line x1="164" y1="226" x2="198" y2="193" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <line x1="198" y1="193" x2="232" y2="127" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <line x1="232" y1="127" x2="266" y2="94" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <line x1="368" y1="226" x2="402" y2="193" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <line x1="402" y1="193" x2="436" y2="127" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <line x1="436" y1="127" x2="470" y2="94" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" opacity="0.35"/>
+  <path d="M213 193 L205.5 180.01 L190.5 180.01 L183 193 L190.5 205.99 L205.5 205.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="5" opacity="0.35"/>
+  <path d="M247 127 L239.5 114.01 L224.5 114.01 L217 127 L224.5 139.99 L239.5 139.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="6" opacity="0.35"/>
+  <path d="M417 193 L409.5 180.01 L394.5 180.01 L387 193 L394.5 205.99 L409.5 205.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="11" opacity="0.35"/>
+  <path d="M451 127 L443.5 114.01 L428.5 114.01 L421 127 L428.5 139.99 L443.5 139.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="12" opacity="0.35"/>
+  <circle cx="92" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="92" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="134" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="134" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="176" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="176" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="218" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="218" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="260" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="260" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="302" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="302" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="344" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="344" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="386" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="386" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="428" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="428" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="470" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="470" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <circle cx="512" cy="160" r="13" fill="#940094" stroke="#2d4a35" stroke-width="1" data-atom="I"/>
+  <text x="512" y="166"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#fff">I</text>
+  <line x1="62" y1="94" x2="96" y2="127" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="96" y1="127" x2="130" y2="193" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="130" y1="193" x2="164" y2="226" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="266" y1="94" x2="300" y2="127" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="300" y1="127" x2="334" y2="193" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="334" y1="193" x2="368" y2="226" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="470" y1="94" x2="504" y2="127" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <line x1="504" y1="127" x2="538" y2="193" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-kedja="amylos" />
+  <path d="M77 94 L69.5 81.01 L54.5 81.01 L47 94 L54.5 106.99 L69.5 106.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="1" />
+  <path d="M111 127 L103.5 114.01 L88.5 114.01 L81 127 L88.5 139.99 L103.5 139.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="2" />
+  <path d="M145 193 L137.5 180.01 L122.5 180.01 L115 193 L122.5 205.99 L137.5 205.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="3" />
+  <path d="M179 226 L171.5 213.01 L156.5 213.01 L149 226 L156.5 238.99 L171.5 238.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="4" />
+  <path d="M281 94 L273.5 81.01 L258.5 81.01 L251 94 L258.5 106.99 L273.5 106.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="7" />
+  <path d="M315 127 L307.5 114.01 L292.5 114.01 L285 127 L292.5 139.99 L307.5 139.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="8" />
+  <path d="M349 193 L341.5 180.01 L326.5 180.01 L319 193 L326.5 205.99 L341.5 205.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="9" />
+  <path d="M383 226 L375.5 213.01 L360.5 213.01 L353 226 L360.5 238.99 L375.5 238.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="10" />
+  <path d="M485 94 L477.5 81.01 L462.5 81.01 L455 94 L462.5 106.99 L477.5 106.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="13" />
+  <path d="M519 127 L511.5 114.01 L496.5 114.01 L489 127 L496.5 139.99 L511.5 139.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="14" />
+  <path d="M553 193 L545.5 180.01 L530.5 180.01 L523 193 L530.5 205.99 L545.5 205.99 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-enhet="15" />
+  <text x="300" y="34"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#2d4a35">kedja av glukosringar som en spiral</text>
+  <line x1="260" y1="42" x2="270" y2="75" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <text x="300" y="296"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#940094">jodatomer i spiralens mitt</text>
+  <line x1="306" y1="278" x2="304" y2="175" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+</g>
+</svg>

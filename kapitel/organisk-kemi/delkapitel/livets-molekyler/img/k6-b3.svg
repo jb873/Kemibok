@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 348" width="600" height="348" role="img" aria-labelledby="t">
+  <title id="t">Två fettsyror med en dubbelbindning var. I cis-formen fortsätter kedjan på samma sida och får en knyck. I trans-formen fortsätter den på var sin sida och blir nästan rak</title>
+<g transform="translate(0 -2)" data-beskuren="2">
+  <text x="20" y="28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">cis</text>
+  <text x="56" y="28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">– kedjan fortsätter på samma sida: knyck</text>
+  <polyline points="132,200 156.25,186 180.5,200 204.75,186 228.99,200 253.24,186 277.49,200 301.74,186 301.74,158 325.99,144 325.99,116 350.24,102 350.24,74 374.49,60" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" data-form="cis"/>
+  <line x1="279.44" y1="191.37" x2="293.29" y2="183.37" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-dubbel="6" data-form="cis"/>
+  <line x1="277.49" y1="200" x2="301.74" y2="186" stroke="#5a9668" stroke-width="2.6" stroke-linecap="round" data-form="cis"/>
+  <text x="124" y="206" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end" data-grupp="COOH" data-form="cis"><tspan>H</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan>C</tspan></text>
+  <line x1="277.49" y1="204" x2="277.49" y2="218" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-form="cis"/>
+  <text x="277.49" y="234"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35"  data-atom="H" data-form="cis">H</text>
+  <line x1="305.21" y1="188" x2="317.33" y2="195" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-form="cis"/>
+  <text x="325.99" y="206"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35"  data-atom="H" data-form="cis">H</text>
+  <text x="20" y="254" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start">trans</text>
+  <text x="70" y="254" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="start">– kedjan fortsätter på var sin sida: nästan rak</text>
+  <polyline points="132,318 156.25,304 180.5,318 204.75,304 228.99,318 253.24,304 277.49,318 301.74,304 325.99,318 350.24,304 374.49,318 398.74,304 422.98,318 447.23,304" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" data-form="trans"/>
+  <line x1="279.44" y1="309.37" x2="293.29" y2="301.37" stroke="#5a9668" stroke-width="2.4" stroke-linecap="round" data-dubbel="6" data-form="trans"/>
+  <line x1="277.49" y1="318" x2="301.74" y2="304" stroke="#5a9668" stroke-width="2.6" stroke-linecap="round" data-form="trans"/>
+  <text x="124" y="324" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end" data-grupp="COOH" data-form="trans"><tspan>H</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan>C</tspan></text>
+  <line x1="277.49" y1="322" x2="277.49" y2="336" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-form="trans"/>
+  <text x="277.49" y="352"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35"  data-atom="H" data-form="trans">H</text>
+  <line x1="301.74" y1="300" x2="301.74" y2="286" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-form="trans"/>
+  <text x="301.74" y="282"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35"  data-atom="H" data-form="trans">H</text>
+</g>
+</svg>

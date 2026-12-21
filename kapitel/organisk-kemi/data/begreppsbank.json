@@ -3,7 +3,7 @@
   "kapitel_titel": "Organisk kemi",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 30 + Kolväten 20 + Fossila bränslen 30 + Alkoholer 19 + Organiska syror och estrar 35 + Livets molekyler 35 = 169.",
+  "kommentar": "Begreppsbank för kapitlet Organisk kemi. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Kolatomen 30 + Kolväten 20 + Fossila bränslen 30 + Alkoholer 19 + Organiska syror och estrar 35 + Livets molekyler 62 = 196.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -1218,317 +1218,560 @@
     {
       "id": "kl1-b1",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
       "term": "kolhydrat",
-      "expertdefinition": "Organisk förening av kol, väte och syre, där väte och syre står i förhållandet två till ett.",
+      "expertdefinition": "Ett organiskt ämne av kol, väte och syre, byggt av sockermolekyler. Kolhydrater delas in i monosackarider, disackarider och polysackarider.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b2",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
       "term": "monosackarid",
-      "expertdefinition": "Den enklaste sortens kolhydrat, en enda sockerring.",
+      "expertdefinition": "En enda sockermolekyl, till exempel glukos, fruktos och galaktos. Monosackarider smakar sött och löser sig i vatten.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b3",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "disackarid",
+      "expertdefinition": "Två monosackarider som sitter ihop, till exempel sackaros, laktos och maltos.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b4",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
-      "term": "fruktos",
-      "expertdefinition": "Monosackarid med samma formel som glukos men annan struktur. Ritas oftast som en femhörning.",
+      "term": "polysackarid",
+      "expertdefinition": "Hundratals eller tusentals sockermolekyler i långa kedjor, till exempel stärkelse, cellulosa och glykogen. Polysackarider smakar inte sött.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b5",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
-      "term": "galaktos",
-      "expertdefinition": "Monosackarid med samma formel som glukos. Ingår i laktos.",
+      "term": "fruktos",
+      "expertdefinition": "Fruktsocker. En monosackarid med samma summaformel som glukos, C₆H₁₂O₆, men som bildar en femring. Den sötaste sockerarten.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b6",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
-      "term": "disackarid",
-      "expertdefinition": "Kolhydrat av två sammankopplade sockerringar.",
+      "term": "galaktos",
+      "expertdefinition": "En monosackarid med samma summaformel som glukos. Den finns nästan bara som en del av mjölksockret.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b7",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
       "term": "glykosidbindning",
-      "expertdefinition": "Bindningen mellan två sockerringar.",
+      "expertdefinition": "Bindningen mellan två sockerringar. Den bildas när en OH-grupp och en väteatom lämnar som en vattenmolekyl.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b8",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
       "term": "kondensationsreaktion",
-      "expertdefinition": "Reaktion där två molekyler kopplas ihop och en vattenmolekyl lämnar.",
+      "expertdefinition": "En reaktion där två molekyler kopplas ihop medan en vattenmolekyl lämnar. Esterbindningen, glykosidbindningen och peptidbindningen bildas så.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl1-b9",
       "avsnitt": "20",
-      "avsnitt_titel": "Kolhydrater är byggda av sockerringar",
+      "avsnitt_titel": "Kolhydrater",
       "delkapitel_titel": "Livets molekyler",
       "term": "hydrolys",
-      "expertdefinition": "Reaktion där en bindning bryts med hjälp av en vattenmolekyl. Motsatsen till kondensation.",
+      "expertdefinition": "En reaktion där en vattenmolekyl används för att bryta en bindning. Hydrolysen är kondensationens motsats.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b10",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "sackaros",
+      "expertdefinition": "Vanligt strösocker. En disackarid av glukos och fruktos, från sockerbetor och sockerrör.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b11",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "laktos",
+      "expertdefinition": "Mjölksocker. En disackarid av glukos och galaktos. Mjölk innehåller omkring fem procent laktos.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b12",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "maltos",
+      "expertdefinition": "Maltsocker. En disackarid av två glukosmolekyler. Den bildas när stärkelse bryts ner.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b13",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "glykogen",
+      "expertdefinition": "Djurens lager av glukos, en polysackarid med många förgreningar. Hos människan finns den i levern och musklerna.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
+    },
+    {
+      "id": "kl1-b14",
+      "avsnitt": "20",
+      "avsnitt_titel": "Kolhydrater",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "kostfiber",
+      "expertdefinition": "Cellulosa och andra ämnen i maten som människan inte kan bryta ner. Fibrerna passerar tarmen, gör att maten mättar längre och hjälper tarmen att arbeta.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-1-kolhydrater.json"
     },
     {
       "id": "kl2-b1",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
       "term": "triglycerid",
-      "expertdefinition": "En fettmolekyl: glycerol med tre fettsyror bundna med esterbindningar.",
+      "expertdefinition": "En fettmolekyl: glycerol med tre fettsyror, sammankopplade med tre esterbindningar.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
+    },
+    {
+      "id": "kl2-b2",
+      "avsnitt": "21",
+      "avsnitt_titel": "Fetter",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "mättad fettsyra",
+      "expertdefinition": "En fettsyra med bara enkelbindningar. Kedjan är rak och kan packas tätt, och fettet blir fast.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b3",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "mättad fettsyra",
-      "expertdefinition": "Fettsyra med bara enkelbindningar. Kedjan är rak och packas tätt.",
+      "term": "omättad fettsyra",
+      "expertdefinition": "En fettsyra med minst en dubbelbindning. Kedjan får en knyck och kan inte packas tätt, och fettet blir flytande.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b4",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "omättad fettsyra",
-      "expertdefinition": "Fettsyra med minst en dubbelbindning. Kedjan får en knyck.",
+      "term": "enkelomättad fettsyra",
+      "expertdefinition": "En fettsyra med en dubbelbindning. Olivolja innehåller mest enkelomättade fettsyror.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b5",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "enkelomättad",
-      "expertdefinition": "Fettsyra med en dubbelbindning.",
+      "term": "fleromättad fettsyra",
+      "expertdefinition": "En fettsyra med två eller fler dubbelbindningar. Fiskolja innehåller mycket fleromättade fettsyror.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b6",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "fleromättad",
-      "expertdefinition": "Fettsyra med två eller flera dubbelbindningar.",
+      "term": "vegetabiliskt fett",
+      "expertdefinition": "Fett från växter. Ofta omättat och flytande, men kokosfett är ett undantag.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b7",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "van der waals-krafter",
-      "expertdefinition": "Svaga attraktionskrafter mellan molekyler. Många kontaktpunkter ger tillsammans en stark attraktion.",
+      "term": "animaliskt fett",
+      "expertdefinition": "Fett från djur. Ofta mer mättat och fast, men fiskolja är ett undantag.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b8",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "vegetabiliskt fett",
-      "expertdefinition": "Fett från växtriket. Säger var fettet kommer ifrån, inte hur molekylerna ser ut.",
+      "term": "härdning",
+      "expertdefinition": "En additionsreaktion där väte binds till fettsyrornas dubbelbindningar. Flytande olja blir då fast fett.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl2-b9",
       "avsnitt": "21",
-      "avsnitt_titel": "Fetter är estrar",
+      "avsnitt_titel": "Fetter",
       "delkapitel_titel": "Livets molekyler",
-      "term": "lipas",
-      "expertdefinition": "Enzym som bryter esterbindningarna i fett.",
+      "term": "transfett",
+      "expertdefinition": "Fett med omättade fettsyror som är raka trots dubbelbindningen. Det kan bildas vid ofullständig härdning och ökar risken för hjärt- och kärlsjukdom.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
+    },
+    {
+      "id": "kl2-b10",
+      "avsnitt": "21",
+      "avsnitt_titel": "Fetter",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "omega-3",
+      "expertdefinition": "Fleromättade fettsyror där den första dubbelbindningen sitter vid den tredje kolatomen från kedjans ände. Kroppen kan inte tillverka dem själv.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-2-fetter.json"
     },
     {
       "id": "kl3-b1",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
       "term": "protein",
-      "expertdefinition": "Stor molekyl byggd av aminosyror sammankopplade med peptidbindningar.",
+      "expertdefinition": "Ett organiskt ämne som innehåller kväve och är byggt av aminosyror i långa kedjor. Proteiner är byggnadsmaterial, enzymer, transportmolekyler, antikroppar och hormoner.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b2",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
       "term": "aminosyra",
-      "expertdefinition": "Molekyl med både en karboxylgrupp och en aminogrupp, plus en sidokedja.",
+      "expertdefinition": "Proteinernas byggsten. En molekyl med en karboxylgrupp, en aminogrupp och en sidokedja på samma kolatom. Det finns tjugo i människans proteiner.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b3",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
       "term": "aminogrupp",
-      "expertdefinition": "Gruppen –NH₂. Innehåller kväve och kan ta upp en vätejon, alltså basisk.",
+      "expertdefinition": "Gruppen NH₂, med en kväveatom och två väteatomer. Den sitter i varje aminosyra.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b4",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
       "term": "sidokedja",
-      "expertdefinition": "Den del av aminosyran som skiljer de tjugo aminosyrorna åt. Markeras med R.",
+      "expertdefinition": "Den del av en aminosyra som skiljer den från de andra. Den skrivs ofta med bokstaven R.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b5",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
-      "term": "peptidbindning",
-      "expertdefinition": "Bindningen mellan två aminosyror, mellan karboxylgruppens kolatom och aminogruppens kväveatom.",
+      "term": "essentiell aminosyra",
+      "expertdefinition": "En aminosyra som kroppen inte kan tillverka själv. Nio av de tjugo aminosyrorna är essentiella och måste finnas i maten.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b6",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
-      "term": "polypeptid",
-      "expertdefinition": "En kedja av aminosyror sammankopplade med peptidbindningar.",
+      "term": "peptidbindning",
+      "expertdefinition": "Bindningen mellan två aminosyror. Den bildas när karboxylgruppen och aminogruppen kopplas ihop och en vattenmolekyl lämnar.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b7",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
-      "term": "veckning",
-      "expertdefinition": "Att aminosyrakedjan viks till en bestämd tredimensionell form. Formen avgör funktionen.",
+      "term": "gluten",
+      "expertdefinition": "Proteiner i vete, råg och korn. De bildar ett segt nätverk som gör att degen kan jäsa. Vissa människor tål inte gluten.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b8",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
       "term": "denaturering",
-      "expertdefinition": "Att ett protein förlorar sin veckade form utan att kedjan går sönder.",
+      "expertdefinition": "När ett protein förlorar sin veckade form. Kedjan finns kvar, men proteinet fungerar inte längre.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl3-b9",
       "avsnitt": "22",
-      "avsnitt_titel": "Proteiner är kedjor av aminosyror",
+      "avsnitt_titel": "Proteiner",
       "delkapitel_titel": "Livets molekyler",
-      "term": "kväve",
-      "expertdefinition": "Det atomslag som skiljer proteiner från kolhydrater och fetter.",
+      "term": "koagulera",
+      "expertdefinition": "När proteinkedjor vecklas ut och klumpar ihop sig, till exempel när äggvita steks. Det går oftast inte att ångra.",
       "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-3-proteiner.json"
     },
     {
       "id": "kl4-b1",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "urea",
-      "expertdefinition": "Urinämne, CO(NH₂)₂. Kroppens sätt att göra sig av med kväve från nedbrutna aminosyror.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "enzym",
+      "expertdefinition": "En katalysator i levande organismer. Nästan alla enzymer är proteiner. Ett enzym gör en bestämd reaktion snabbare utan att förbrukas.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b2",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "ammoniak",
-      "expertdefinition": "NH₃. Giftig kväveförening som bildas när aminosyror bryts ner och som levern omvandlar till urea.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "aktivt centrum",
+      "expertdefinition": "Den del av enzymet där substratet fäster. Formen passar substratet, som en nyckel i ett lås.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b3",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "vitamin",
-      "expertdefinition": "Organiskt ämne som kroppen behöver i små mängder men inte kan tillverka tillräckligt av själv.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "substrat",
+      "expertdefinition": "Den molekyl som ett enzym reagerar med.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b4",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "fettlösligt vitamin",
-      "expertdefinition": "Vitamin med stora opolära delar. A, D, E och K. Lagras i lever och fettvävnad.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "matspjälkning",
+      "expertdefinition": "Nedbrytningen av maten till små molekyler, genom hydrolys med hjälp av enzymer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b5",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "vattenlösligt vitamin",
-      "expertdefinition": "Vitamin med många polära grupper. B-vitaminerna och C. Överskott lämnar med urinen.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "amylas",
+      "expertdefinition": "Enzymet som bryter ner stärkelse. Det finns i saliven.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b6",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "mineralämne",
-      "expertdefinition": "Grundämne som kroppen behöver, till exempel kalcium, järn eller zink.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "laktas",
+      "expertdefinition": "Enzymet som bryter ner laktos till glukos och galaktos.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b7",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "kalcium",
-      "expertdefinition": "Mineralämne som i kroppen förekommer som jonen Ca²⁺.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "pepsin",
+      "expertdefinition": "Ett enzym i magsäcken som bryter ner proteiner.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b8",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "järn",
-      "expertdefinition": "Mineralämne som bland annat sitter i hemoglobin och binder syret i blodet.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "lipas",
+      "expertdefinition": "Ett enzym som bryter ner fett till fettsyror och glycerol.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b9",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "jon",
-      "expertdefinition": "Atom eller atomgrupp med elektrisk laddning. Mineralämnen transporteras ofta som joner.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "proteas",
+      "expertdefinition": "Ett enzym som bryter ner proteiner. Proteaser används i tvättmedel.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
     },
     {
       "id": "kl4-b10",
       "avsnitt": "23",
-      "avsnitt_titel": "Kvävet, vitaminerna och mineralerna",
+      "avsnitt_titel": "Enzymer",
       "delkapitel_titel": "Livets molekyler",
-      "term": "grundämne",
-      "expertdefinition": "Ämne som består av en enda sorts atomer och som inte kan brytas ner kemiskt till något enklare.",
-      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-kvavet-vitaminerna-och-mineralerna.json"
+      "term": "löpe",
+      "expertdefinition": "Ett ämne med ett enzym som får mjölkens proteiner att koagulera. Det används när man gör ost.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-4-enzymer.json"
+    },
+    {
+      "id": "kl5-b1",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "cell",
+      "expertdefinition": "Den minsta levande enheten i en organism. Människokroppen består av ett mycket stort antal celler.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b2",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "cellkärna",
+      "expertdefinition": "En avgränsad del av cellen som innehåller nästan allt cellens DNA.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b3",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "dna",
+      "expertdefinition": "Deoxiribonukleinsyra. En mycket lång molekyl som innehåller instruktionerna för hur cellerna tillverkar proteiner.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b4",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "arvsmassa",
+      "expertdefinition": "Ett annat ord för DNA. Ett barn får ungefär hälften av sin arvsmassa från var och en av föräldrarna.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b5",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "kromosom",
+      "expertdefinition": "En lång DNA-molekyl, tätt packad tillsammans med proteiner. Människan har 46 kromosomer i varje vanlig kroppscell.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b6",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "nukleotid",
+      "expertdefinition": "Byggstenen i DNA. Den består av sockret deoxiribos, en fosfatgrupp och en kvävebas.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b7",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "deoxiribos",
+      "expertdefinition": "Sockret i DNA. Tillsammans med fosfatgrupperna bildar det DNA-kedjans ryggrad.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b8",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "fosfatgrupp",
+      "expertdefinition": "Den del av en nukleotid som innehåller fosfor och syre. Den binder ihop sockermolekylerna i kedjan.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b9",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "kvävebas",
+      "expertdefinition": "Den del av en nukleotid som skiljer nukleotiderna åt: adenin (A), tymin (T), cytosin (C) eller guanin (G).",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b10",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "dubbelspiral",
+      "expertdefinition": "DNA:s form: två kedjor som är vridna runt varandra, som en vriden stege.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b11",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "basparning",
+      "expertdefinition": "Att kvävebaserna i de två kedjorna passar ihop på ett bestämt sätt: A mot T och C mot G.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b12",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "gen",
+      "expertdefinition": "En bit av DNA. Många gener är en ritning till ett protein.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b13",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "genetiska koden",
+      "expertdefinition": "Sambandet mellan kvävebaserna och aminosyrorna. Tre kvävebaser i rad motsvarar en aminosyra.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl5-b14",
+      "avsnitt": "24",
+      "avsnitt_titel": "DNA",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "celldelning",
+      "expertdefinition": "När en cell delar sig och blir två. DNA kopieras först, så att båda cellerna får samma DNA.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-5-dna.json"
+    },
+    {
+      "id": "kl6-b1",
+      "avsnitt": "25",
+      "avsnitt_titel": "Vitaminer och mineraler",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "vitamin",
+      "expertdefinition": "Ett organiskt ämne som kroppen behöver i små mängder och inte kan tillverka tillräckligt av själv. Det finns 13 vitaminer.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-6-vitaminer-och-mineraler.json"
+    },
+    {
+      "id": "kl6-b2",
+      "avsnitt": "25",
+      "avsnitt_titel": "Vitaminer och mineraler",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "fettlösligt vitamin",
+      "expertdefinition": "Ett vitamin som löser sig i fett: A, D, E och K. Kroppen kan lagra dem.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-6-vitaminer-och-mineraler.json"
+    },
+    {
+      "id": "kl6-b3",
+      "avsnitt": "25",
+      "avsnitt_titel": "Vitaminer och mineraler",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "vattenlösligt vitamin",
+      "expertdefinition": "Ett vitamin som löser sig i vatten: C-vitamin och de åtta B-vitaminerna. Överskottet lämnar kroppen med urinen.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-6-vitaminer-och-mineraler.json"
+    },
+    {
+      "id": "kl6-b4",
+      "avsnitt": "25",
+      "avsnitt_titel": "Vitaminer och mineraler",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "antioxidant",
+      "expertdefinition": "Ett ämne som reagerar med fria radikaler innan de hinner skada andra molekyler, till exempel C- och E-vitamin.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-6-vitaminer-och-mineraler.json"
+    },
+    {
+      "id": "kl6-b5",
+      "avsnitt": "25",
+      "avsnitt_titel": "Vitaminer och mineraler",
+      "delkapitel_titel": "Livets molekyler",
+      "term": "mineralämne",
+      "expertdefinition": "Ett grundämne som kroppen behöver, ofta som joner, till exempel kalcium, järn, natrium och kalium.",
+      "kallfil": "kapitel/organisk-kemi/data/flipcards/avsnitt-6-vitaminer-och-mineraler.json"
     }
   ]
 }

@@ -1,84 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 425" width="680" height="425" role="img" aria-labelledby="t">
   <title id="t">Till vänster sex raka fettsyrekedjor som ligger tätt packade med många attraktionslinjer mellan sig. Till höger sex kedjor med en knyck var, som inte kan packas lika tätt och har färre attraktionslinjer</title>
-  <rect x="40" y="40" width="430" height="270" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="mattade"/>
-  <path d="M70 84 L92 77 L114 84 L136 77 L158 84 L180 77 L202 84 L224 77 L246 84 L268 77 L290 84 L312 77 L334 84 L356 77 L378 84 L400 77 L422 84" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="1" data-panel="mattade"/>
-  <path d="M70 112 L92 105 L114 112 L136 105 L158 112 L180 105 L202 112 L224 105 L246 112 L268 105 L290 112 L312 105 L334 112 L356 105 L378 112 L400 105 L422 112" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="2" data-panel="mattade"/>
-  <path d="M70 140 L92 133 L114 140 L136 133 L158 140 L180 133 L202 140 L224 133 L246 140 L268 133 L290 140 L312 133 L334 140 L356 133 L378 140 L400 133 L422 140" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="3" data-panel="mattade"/>
-  <path d="M70 168 L92 161 L114 168 L136 161 L158 168 L180 161 L202 168 L224 161 L246 168 L268 161 L290 168 L312 161 L334 168 L356 161 L378 168 L400 161 L422 168" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="4" data-panel="mattade"/>
-  <path d="M70 196 L92 189 L114 196 L136 189 L158 196 L180 189 L202 196 L224 189 L246 196 L268 189 L290 196 L312 189 L334 196 L356 189 L378 196 L400 189 L422 196" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="5" data-panel="mattade"/>
-  <path d="M70 224 L92 217 L114 224 L136 217 L158 224 L180 217 L202 224 L224 217 L246 224 L268 217 L290 224 L312 217 L334 224 L356 217 L378 224 L400 217 L422 224" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="6" data-panel="mattade"/>
-  <line x1="92" y1="81" x2="92" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="136" y1="81" x2="136" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="180" y1="81" x2="180" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="224" y1="81" x2="224" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="268" y1="81" x2="268" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="312" y1="81" x2="312" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="356" y1="81" x2="356" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="400" y1="81" x2="400" y2="101" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="92" y1="109" x2="92" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="136" y1="109" x2="136" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="180" y1="109" x2="180" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="224" y1="109" x2="224" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="268" y1="109" x2="268" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="312" y1="109" x2="312" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="356" y1="109" x2="356" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="400" y1="109" x2="400" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="92" y1="137" x2="92" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="136" y1="137" x2="136" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="180" y1="137" x2="180" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="224" y1="137" x2="224" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="268" y1="137" x2="268" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="312" y1="137" x2="312" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="356" y1="137" x2="356" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="400" y1="137" x2="400" y2="157" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="92" y1="165" x2="92" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="136" y1="165" x2="136" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="180" y1="165" x2="180" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="224" y1="165" x2="224" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="268" y1="165" x2="268" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="312" y1="165" x2="312" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="356" y1="165" x2="356" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="400" y1="165" x2="400" y2="185" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="92" y1="193" x2="92" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="136" y1="193" x2="136" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="180" y1="193" x2="180" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="224" y1="193" x2="224" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="268" y1="193" x2="268" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="312" y1="193" x2="312" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="356" y1="193" x2="356" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <line x1="400" y1="193" x2="400" y2="213" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
-  <rect x="490" y="40" width="430" height="270" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="omattade"/>
-  <line x1="691" y1="66" x2="701" y2="66" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 60 L542 53 L564 60 L586 53 L608 60 L630 53 L652 60 L674 53 L696 60 L719.09 60.28 L737.77 73.84 L760.85 74.12 L779.53 87.68 L802.62 87.96 L821.3 101.52 L844.38 101.8 L863.07 115.36" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="1" data-panel="omattade"/>
-  <line x1="669" y1="88" x2="679" y2="88" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 89 L542 82 L564 89 L586 82 L608 89 L630 82 L652 89 L674 82 L692.68 95.57 L715.77 95.84 L734.45 109.41 L757.53 109.68 L776.21 123.25 L799.3 123.52 L817.98 137.09 L841.07 137.36 L859.75 150.93" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="2" data-panel="omattade"/>
-  <line x1="647" y1="124" x2="657" y2="124" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 118 L542 111 L564 118 L586 111 L608 118 L630 111 L652 118 L675.09 118.28 L693.77 131.84 L716.85 132.12 L735.53 145.68 L758.62 145.96 L777.3 159.52 L800.38 159.8 L819.07 173.36 L842.15 173.64 L860.83 187.2" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="3" data-panel="omattade"/>
-  <line x1="625" y1="146" x2="635" y2="146" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 147 L542 140 L564 147 L586 140 L608 147 L630 140 L648.68 153.57 L671.77 153.84 L690.45 167.41 L713.53 167.68 L732.21 181.25 L755.3 181.52 L773.98 195.09 L797.07 195.36 L815.75 208.93 L838.83 209.2 L857.51 222.77" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="4" data-panel="omattade"/>
-  <line x1="603" y1="182" x2="613" y2="182" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 176 L542 169 L564 176 L586 169 L608 176 L631.09 176.28 L649.77 189.84 L672.85 190.12 L691.53 203.68 L714.62 203.96 L733.3 217.52 L756.38 217.8 L775.07 231.36 L798.15 231.64 L816.83 245.2 L839.92 245.48 L858.6 259.05" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="5" data-panel="omattade"/>
-  <line x1="581" y1="204" x2="591" y2="204" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
-  <path d="M520 205 L542 198 L564 205 L586 198 L604.68 211.57 L627.77 211.84 L646.45 225.41 L669.53 225.68 L688.21 239.25 L711.3 239.52 L729.98 253.09 L753.07 253.36 L771.75 266.93 L794.83 267.2 L813.51 280.77 L836.6 281.05 L855.28 294.61" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="6" data-panel="omattade"/>
-  <line x1="542" y1="57" x2="542" y2="78" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="586" y1="57" x2="586" y2="78" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="630" y1="57" x2="630" y2="78" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="674" y1="57" x2="674" y2="78" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="542" y1="86" x2="542" y2="107" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="586" y1="86" x2="586" y2="107" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="630" y1="86" x2="630" y2="107" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="542" y1="115" x2="542" y2="136" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="586" y1="115" x2="586" y2="136" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="630" y1="115" x2="630" y2="136" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="542" y1="144" x2="542" y2="165" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="586" y1="144" x2="586" y2="165" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="542" y1="173" x2="542" y2="194" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <line x1="586" y1="173" x2="586" y2="194" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
-  <text x="255" y="340" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">mättade</text>
-  <text x="255" y="360" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">raka kedjor, packas tätt</text>
-  <text x="255" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#8A8A8A">fast vid rumstemperatur</text>
-  <text x="705" y="340" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">omättade</text>
-  <text x="705" y="360" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">knyckiga kedjor, packas glest</text>
-  <text x="705" y="384"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#a8c4d8">flytande vid rumstemperatur</text>
-  <text x="480" y="426" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">fler kontaktpunkter betyder starkare attraktion och högre smältpunkt</text>
+<g transform="translate(0 -8)" data-beskuren="8">
+  <rect x="20" y="20" width="310" height="250" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="mattade"/>
+  <path d="M40 62 L62 55 L84 62 L106 55 L128 62 L150 55 L172 62 L194 55 L216 62 L238 55 L260 62 L282 55 L304 62" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="1" data-panel="mattade"/>
+  <path d="M40 88 L62 81 L84 88 L106 81 L128 88 L150 81 L172 88 L194 81 L216 88 L238 81 L260 88 L282 81 L304 88" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="2" data-panel="mattade"/>
+  <path d="M40 114 L62 107 L84 114 L106 107 L128 114 L150 107 L172 114 L194 107 L216 114 L238 107 L260 114 L282 107 L304 114" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="3" data-panel="mattade"/>
+  <path d="M40 140 L62 133 L84 140 L106 133 L128 140 L150 133 L172 140 L194 133 L216 140 L238 133 L260 140 L282 133 L304 140" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="4" data-panel="mattade"/>
+  <path d="M40 166 L62 159 L84 166 L106 159 L128 166 L150 159 L172 166 L194 159 L216 166 L238 159 L260 166 L282 159 L304 166" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="5" data-panel="mattade"/>
+  <path d="M40 192 L62 185 L84 192 L106 185 L128 192 L150 185 L172 192 L194 185 L216 192 L238 185 L260 192 L282 185 L304 192" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="6" data-panel="mattade"/>
+  <line x1="62" y1="59" x2="62" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="106" y1="59" x2="106" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="150" y1="59" x2="150" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="194" y1="59" x2="194" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="238" y1="59" x2="238" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="282" y1="59" x2="282" y2="77" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="62" y1="85" x2="62" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="106" y1="85" x2="106" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="150" y1="85" x2="150" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="194" y1="85" x2="194" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="238" y1="85" x2="238" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="282" y1="85" x2="282" y2="103" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="62" y1="111" x2="62" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="106" y1="111" x2="106" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="150" y1="111" x2="150" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="194" y1="111" x2="194" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="238" y1="111" x2="238" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="282" y1="111" x2="282" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="62" y1="137" x2="62" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="106" y1="137" x2="106" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="150" y1="137" x2="150" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="194" y1="137" x2="194" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="238" y1="137" x2="238" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="282" y1="137" x2="282" y2="155" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="62" y1="163" x2="62" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="106" y1="163" x2="106" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="150" y1="163" x2="150" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="194" y1="163" x2="194" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="238" y1="163" x2="238" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <line x1="282" y1="163" x2="282" y2="181" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="mattade"/>
+  <rect x="350" y="20" width="310" height="250" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="omattade"/>
+  <line x1="519" y1="31" x2="529" y2="31" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 32 L392 25 L414 32 L436 25 L458 32 L480 25 L502 32 L524 25 L541.23 40.36 L564.18 42.94 L581.41 58.3 L604.35 60.88 L621.59 76.25" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="1" data-panel="omattade"/>
+  <line x1="497" y1="65" x2="507" y2="65" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 59 L392 52 L414 59 L436 52 L458 59 L480 52 L502 59 L524.94 61.58 L542.18 76.94 L565.12 79.52 L582.35 94.88 L605.29 97.46 L622.53 112.82" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="2" data-panel="omattade"/>
+  <line x1="475" y1="85" x2="485" y2="85" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 86 L392 79 L414 86 L436 79 L458 86 L480 79 L497.23 94.36 L520.18 96.94 L537.41 112.3 L560.35 114.88 L577.59 130.25 L600.53 132.82 L617.76 148.19" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="3" data-panel="omattade"/>
+  <line x1="453" y1="119" x2="463" y2="119" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 113 L392 106 L414 113 L436 106 L458 113 L480.94 115.58 L498.18 130.94 L521.12 133.52 L538.35 148.88 L561.29 151.46 L578.53 166.82 L601.47 169.4 L618.7 184.77" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="4" data-panel="omattade"/>
+  <line x1="431" y1="139" x2="441" y2="139" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 140 L392 133 L414 140 L436 133 L453.23 148.36 L476.18 150.94 L493.41 166.3 L516.35 168.88 L533.59 184.25 L556.53 186.82 L573.76 202.19 L596.7 204.77 L613.94 220.13" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="5" data-panel="omattade"/>
+  <line x1="409" y1="173" x2="419" y2="173" stroke="#5a9668" stroke-width="2.2" data-dubbel="1" data-panel="omattade"/>
+  <path d="M370 167 L392 160 L414 167 L436.94 169.58 L454.18 184.94 L477.12 187.52 L494.35 202.88 L517.29 205.46 L534.53 220.82 L557.47 223.4 L574.7 238.77 L597.65 241.34 L614.88 256.71" fill="none" stroke="#3a3a3a" stroke-width="2.2" stroke-linejoin="round" data-kedja="6" data-panel="omattade"/>
+  <line x1="392" y1="29" x2="392" y2="48" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="436" y1="29" x2="436" y2="48" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="480" y1="29" x2="480" y2="48" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="392" y1="56" x2="392" y2="75" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="436" y1="56" x2="436" y2="75" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="480" y1="56" x2="480" y2="75" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="392" y1="83" x2="392" y2="102" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="436" y1="83" x2="436" y2="102" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="392" y1="110" x2="392" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="436" y1="110" x2="436" y2="129" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <line x1="392" y1="137" x2="392" y2="156" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" data-vdw="1" data-panel="omattade"/>
+  <text x="175" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">mättade</text>
+  <text x="175" y="324" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">raka kedjor, packas tätt</text>
+  <text x="175" y="348"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#8A8A8A">fast vid rumstemperatur</text>
+  <text x="505" y="300" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">omättade</text>
+  <text x="505" y="324" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">knyckiga kedjor, packas glest</text>
+  <text x="505" y="348"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#a8c4d8">flytande vid rumstemperatur</text>
+  <text x="340" y="392" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">fler kontaktpunkter betyder starkare attraktion</text>
+  <text x="340" y="416" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">och högre smältpunkt</text>
+</g>
 </svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 362" width="620" height="362" role="img" aria-labelledby="t">
+  <title id="t">Ett energidiagram med två kurvor. Båda börjar och slutar på samma nivå, men kurvan utan enzym har en hög topp och kurvan med enzym en mycket lägre topp</title>
+<g transform="translate(0 -18)" data-beskuren="18">
+  <line x1="80" y1="340" x2="80" y2="38" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="80,30 84,38 76,38" fill="#2d4a35" />
+  <line x1="80" y1="340" x2="592" y2="340" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="600,340 592,344 592,336" fill="#2d4a35" />
+  <text x="0" y="0" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" transform="translate(62 185) rotate(-90)">energi</text>
+  <text x="600" y="368" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end">reaktionens förlopp</text>
+  <polyline points="100,220 170,220 174,219.75 178,218.99 182,217.73 186,215.98 190,213.74 194,211.04 198,207.88 202,204.29 206,200.3 210,195.92 214,191.18 218,186.12 222,180.78 226,175.18 230,169.36 234,163.36 238,157.23 242,151.01 246,144.73 250,138.44 254,132.18 258,126 262,119.94 266,114.04 270,108.34 274,102.88 278,97.71 282,92.85 286,88.35 290,84.24 294,80.55 298,77.31 302,74.54 306,72.27 310,70.51 314,69.29 318,68.63 322,68.52 326,68.97 330,70 334,71.6 338,73.76 342,76.49 346,79.76 350,83.57 354,87.9 358,92.72 362,98.03 366,103.78 370,109.94 374,116.5 378,123.41 382,130.63 386,138.13 390,145.87 394,153.8 398,161.88 402,170.06 406,178.3 410,186.56 414,194.79 418,202.93 422,210.95 426,218.8 430,226.44 434,233.81 438,240.89 442,247.62 446,253.97 450,259.9 454,265.38 458,270.37 462,274.86 466,278.8 470,282.17 474,284.97 478,287.16 482,288.73 486,289.68 490,290 580,290" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" data-kurva="utan"/>
+  <polyline points="100,220 170,220 174,219.89 178,219.58 182,219.04 186,218.31 190,217.36 194,216.22 198,214.88 202,213.37 206,211.68 210,209.83 214,207.83 218,205.7 222,203.46 226,201.11 230,198.68 234,196.19 238,193.64 242,191.08 246,188.5 250,185.94 254,183.41 258,180.93 262,178.53 266,176.21 270,174.01 274,171.95 278,170.03 282,168.27 286,166.7 290,165.33 294,164.17 298,163.23 302,162.54 306,162.09 310,161.9 314,161.97 318,162.31 322,162.93 326,163.83 330,165 334,166.45 338,168.18 342,170.17 346,172.43 350,174.95 354,177.72 358,180.72 362,183.95 366,187.39 370,191.03 374,194.85 378,198.83 382,202.95 386,207.2 390,211.54 394,215.97 398,220.46 402,224.99 406,229.53 410,234.06 414,238.56 418,243 422,247.37 426,251.63 430,255.76 434,259.75 438,263.57 442,267.2 446,270.62 450,273.81 454,276.76 458,279.45 462,281.85 466,283.97 470,285.79 474,287.29 478,288.47 482,289.32 486,289.83 490,290 580,290" fill="none" stroke="#5a9668" stroke-width="3.2" stroke-linejoin="round" data-kurva="med"/>
+  <line x1="170" y1="220" x2="470" y2="220" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <line x1="198" y1="68.52" x2="314" y2="68.52" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <line x1="318" y1="161.9" x2="470" y2="161.9" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <line x1="206" y1="220" x2="206" y2="77.72" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-trosk="utan"/>
+  <polygon points="206,70.52 209.6,77.72 202.4,77.72" fill="#2d4a35" data-trosk="utan"/>
+  <line x1="462" y1="220" x2="462" y2="171.1" stroke="#5a9668" stroke-width="1.8" stroke-linecap="round" data-trosk="med"/>
+  <polygon points="462,163.9 465.6,171.1 458.4,171.1" fill="#5a9668" data-trosk="med"/>
+  <text x="322" y="54.52" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">utan enzym</text>
+  <text x="310" y="139.9"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668">med enzym</text>
+  <text x="132" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">substrat</text>
+  <text x="540" y="316" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">produkter</text>
+</g>
+</svg>

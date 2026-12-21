@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 284" width="414" height="284" role="img" aria-labelledby="t">
+  <title id="t">Två baspar. Mellan A och T finns två streckade vätebindningar, mellan C och G tre. A och G är dubbelringar, T och C enkelringar</title>
+<g transform="translate(0 -18)" data-beskuren="18">
+  <line x1="60" y1="30" x2="60" y2="290" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6" data-del="ryggrad"/>
+  <line x1="354.11" y1="30" x2="354.11" y2="290" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6" data-del="ryggrad"/>
+  <line x1="60" y1="86" x2="82" y2="86" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M137.4 104 L103.16 115.12 L82 86 L103.16 56.88 L137.4 68 Z" fill="#e8c547" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="fem" data-par="AT"/>
+  <path d="M199.75 104 L168.58 122 L137.4 104 L137.4 68 L168.58 50 L199.75 68 Z" fill="#e8c547" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="sex" data-par="AT"/>
+  <text x="168.58" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" data-par="AT">A</text>
+  <path d="M332.11 104 L300.93 122 L269.75 104 L269.75 68 L300.93 50 L332.11 68 Z" fill="#a8c4d8" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="sex" data-par="AT"/>
+  <line x1="332.11" y1="86" x2="354.11" y2="86" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <text x="300.93" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" data-par="AT">T</text>
+  <line x1="205.75" y1="77" x2="263.75" y2="77" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" data-vatebindning="AT"/>
+  <line x1="205.75" y1="95" x2="263.75" y2="95" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" data-vatebindning="AT"/>
+  <text x="234.75" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">två vätebindningar</text>
+  <line x1="60" y1="220" x2="82" y2="220" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M144.35 238 L113.18 256 L82 238 L82 202 L113.18 184 L144.35 202 Z" fill="#c9a1a1" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="sex" data-par="CG"/>
+  <text x="113.18" y="228" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" data-par="CG">C</text>
+  <path d="M276.71 238 L245.53 256 L214.35 238 L214.35 202 L245.53 184 L276.71 202 Z" fill="#8A8A8A" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="sex" data-par="CG"/>
+  <path d="M276.71 202 L310.95 190.88 L332.11 220 L310.95 249.12 L276.71 238 Z" fill="#8A8A8A" fill-opacity="0.6" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="fem" data-par="CG"/>
+  <line x1="332.11" y1="220" x2="354.11" y2="220" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <text x="245.53" y="228" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" data-par="CG">G</text>
+  <line x1="150.35" y1="207" x2="208.35" y2="207" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" data-vatebindning="CG"/>
+  <line x1="150.35" y1="220" x2="208.35" y2="220" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" data-vatebindning="CG"/>
+  <line x1="150.35" y1="233" x2="208.35" y2="233" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" data-vatebindning="CG"/>
+  <text x="179.35" y="284" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">tre vätebindningar</text>
+</g>
+</svg>

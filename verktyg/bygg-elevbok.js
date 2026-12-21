@@ -1,18 +1,21 @@
 // bygg-elevbok.js – Elevboken i läs-sidornas delkapitel, som i Fysikboken (Joachim 2026-12-17, alternativ A): Materias åtta
 // delkapitel och Organisk kemis Kolatomen och Kolväten (arbetsordern Kap2-D2-A-D, 2026-12-18, "på samma sätt som för Materia")
 // och Fossila bränslen (arbetsordern Kap2-D3-A-E, 2026-12-18), Alkoholer (arbetsordern Kap2-D4-A-C, 2026-12-19) och
-// Organiska syror och estrar (arbetsordern Kap2-D5-A-D, 2026-12-20).
+// Organiska syror och estrar (arbetsordern Kap2-D5-A-D, 2026-12-20) och Livets molekyler (arbetsordern Kap2-D6-A-F,
+// 2026-12-21).
 //
 //   node verktyg/bygg-elevbok.js           skriver data/fragor.json och elevbok.html i varje delkapitel
 //   node verktyg/bygg-elevbok.js --koll    skriver inget, säger om filerna skiljer sig från källan
 //
 // Källorna (Joachims elevböcker), en per kapitel, med "## N Delkapitel", "### X Text" och frågorna som punkter:
 //   Materia: doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md (godkänd 2026-12-17)
-//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v5.md (godkänd 2026-12-20), avsnitten 1 Kolatomen,
-//   2 Kolväten, 3 Fossila bränslen (text A–E), 4 Alkoholer (text A–C) och 5 Organiska syror och estrar (text A–D). v4 flyttar
+//   Organisk kemi: doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md (godkänd 2026-12-21), avsnitten 1 Kolatomen,
+//   2 Kolväten, 3 Fossila bränslen (text A–E), 4 Alkoholer (text A–C), 5 Organiska syror och estrar (text A–D) och 6 Livets
+//   molekyler (text A–F). v4 flyttar
 //   frågan om etanol som bränsle från Alkoholer till Fossila bränslen E och märker förslagen i Kolatomen och Kolväten
-//   **[godkänd]**; frågetexterna där är oförändrade från v1. v5 lägger till delkapitel 5 och lämnar 1–4 orörda (v1, v3 och v4
-//   i original/). Ett
+//   **[godkänd]**; frågetexterna där är oförändrade från v1. v5 lägger till delkapitel 5 och lämnar 1–4 orörda. v6 lägger
+//   till delkapitel 6 och frågan om katalysatorn i Fossila bränslen D (tre frågor där i stället för två) och lämnar resten
+//   orört; noten under rubriken 6 står före den första texten och läses inte (v1, v3, v4 och v5 i original/). Ett
 //   delkapitel får elevboken när det är en läs-sida (har delkapitel.js); "### Flyttas ut ur Kolatomen" läses inte.
 //
 // Som i Fysikboken (Rörelse och kraft, Fysik/README.md "Elevboken"):
@@ -37,7 +40,7 @@ const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
 const KAPITEL = [
   { mapp: 'materia', namn: 'Materia', kalla: 'doc/leveranser/materia-elevbok/Elevbok-Materia-v2.md', godkand: '2026-12-17' },
-  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v5.md', godkand: '2026-12-20' }
+  { mapp: 'organisk-kemi', namn: 'Organisk kemi', kalla: 'doc/leveranser/organisk-elevbok/Elevbok-Organisk-kemi-v6.md', godkand: '2026-12-21' }
 ];
 const KOLL = process.argv.includes('--koll');
 
@@ -69,7 +72,7 @@ for (const rad of fs.readFileSync(KALLA, 'utf8').replace(/\r/g, '').split('\n'))
   let m;
   if ((m = /^## (\d+) (.+)$/.exec(rad))) { dk = kalla[m[1]] = { titel: m[2].trim(), texter: [] }; text = null; }
   else if (/^## /.test(rad)) { dk = null; text = null; }
-  else if (dk && (m = /^### ([A-E]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
+  else if (dk && (m = /^### ([A-Z]) (.+)$/.exec(rad))) { text = { bokstav: m[1], titel: m[2].trim(), fragor: [] }; dk.texter.push(text); }
   else if (/^### /.test(rad)) text = null;             // en rubrik som inte är en text (Organisk kemi: "Flyttas ut ur Kolatomen")
   else if (text && (m = /^- (.+)$/.exec(rad))) text.fragor.push(m[1]);
   else if (text && text.fragor.length && /^  +\S/.test(rad)) text.fragor[text.fragor.length - 1] += ' ' + rad.trim();

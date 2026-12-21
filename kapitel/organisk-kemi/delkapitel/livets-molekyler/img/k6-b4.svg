@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 181" width="620" height="181" role="img" aria-labelledby="t">
+  <title id="t">En fettsyra med 18 kolatomer och tre dubbelbindningar. Kolatomerna räknas från änden utan karboxylgrupp, och den första dubbelbindningen börjar vid kolatom nummer tre</title>
+<g transform="translate(0 -14)" data-beskuren="14">
+  <polyline points="84,150 109.98,135 135.96,150 161.94,135 187.92,150 213.9,135 239.88,150 265.87,135 291.85,150 317.83,135 343.81,150 369.79,135 395.77,150 421.75,135 447.73,150 473.71,135 499.69,150 525.67,135" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <line x1="293.79" y1="141.37" x2="309.38" y2="132.37" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="8" />
+  <line x1="371.73" y1="143.63" x2="387.32" y2="152.63" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="11" />
+  <line x1="449.68" y1="141.37" x2="465.27" y2="132.37" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-dubbel="14" />
+  <text x="76" y="156" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="end" data-grupp="COOH" ><tspan>H</tspan><tspan fill="#C0392B" data-o="1">OO</tspan><tspan>C</tspan></text>
+  <text x="541.67" y="141"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-omega="1" data-c="18">1</text>
+  <text x="499.69" y="178"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-omega="2" data-c="17">2</text>
+  <text x="473.71" y="123"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-omega="3" data-c="16">3</text>
+  <text x="541.67" y="40"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668">omega-änden</text>
+  <line x1="541.67" y1="50" x2="541.67" y2="114.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="541.67,121 538.47,114.6 544.87,114.6" fill="#5a9668" />
+</g>
+</svg>

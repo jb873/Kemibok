@@ -187,34 +187,14 @@ const AVSNITT_ALKOHOLER = { 1: { slug: 'alkoholer-har-en-hydroxylgrupp', titel: 
 const AVSNITT_SYROR_ESTRAR = { 1: { slug: 'karboxylgruppen', titel: 'Karboxylgruppen' },
   2: { slug: 'organiska-syror-i-vardagen', titel: 'Organiska syror i vardagen' }, 3: { slug: 'estrar', titel: 'Estrar' },
   4: { slug: 'salter-tval-och-tensider', titel: 'Salter, tvål och tensider' } };
-// Organisk kemi 6 "Livets molekyler" (arbetsorder 2026-09-19). Placering enligt bildspecen ("vid N:e rubriken", dk6-bildspecar.md),
-// på alla nivåer efter det stycke som bär bildens innehåll (samma princip som Fossila, Alkoholer och Syror och estrar hade).
-const AVSNITT_LIVETS = {
-  1: { dd: [{ slug: 'laktos', titel: 'Enzymet som skulle ha slutat', ikon: '🥛' }],   // djupdykning från 1.2 (ordern 2026-09-19)
-       bilder: {
-         'k6-m1.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Därför ritas sockerringar förenklat.', enkel: 'Därför ritas sockerringar förenklat.', fordjupning: 'kallar den just **stolformen**.' },
-         'k6-m2.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'eftersom atomerna sitter ihop på olika sätt. De är **isomerer** —', enkel: 'har sex kolatomer, tolv väteatomer och sex syreatomer.', fordjupning: 'eftersom molekylerna hela tiden öppnar och sluter sig.' },
-         'k6-m3.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'tillsammans och bildar **vatten**.', enkel: 'Så här går det till.', fordjupning: 'Svaret är **hur mycket vatten som finns**.' },
-         'k6-m4.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Ringarna hamnar då vända åt samma håll, och kedjan böjer', enkel: 'Uppåt eller nedåt.', fordjupning: 'där båda glukosringarna är vända likadant.' }
-       } },
-  2: { dd: [],
-       bilder: {
-         'k6-m5.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'grupp kan reagera med karboxylgruppen hos en **fettsyra**.', enkel: 'Alkoholen är **glycerol**, och den har **tre hydroxylgrupper**.', fordjupning: 'Den har en karboxylgrupp i ena änden och en lång kolkedja i den' },
-         'k6-m6.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'vrida på**.', enkel: 'Det går inte — knyckarna kommer i vägen.', fordjupning: 'Då fortsätter kedjan nästan rakt, trots' }
-       } },
-  3: { dd: [],
-       bilder: {
-         'k6-m7.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'bildar de **vatten**.', enkel: 'från karboxylgruppen och ett **H** från aminogruppen.', fordjupning: 'än universums ålder att hitta rätt.' },
-         'k6-m8.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Den brukar markeras med bokstaven **R**.', enkel: 'poängen med den.', fordjupning: 'kallas **zwitterjon**, av tyskans ord för tvekönad.' },
-         'k6-m9.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'måste kedjan **vikas** till en bestämd', enkel: 'måste kedjan vikas till en bestämd **tredimensionell form**.', fordjupning: 'varje steg begränsar vad som kan hända härnäst.' },
-         'k6-m10.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'Det är den tredimensionella **formen** som kollapsar.', enkel: 'Kedjan är inte avklippt — den finns kvar, hel.', fordjupning: 'till exakt samma form, med full funktion.' }
-       } },
-  4: { dd: [],
-       bilder: {
-         'k6-m11.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'och varje molekyl innehåller två kväveatomer.', enkel: 'Varje molekyl innehåller **två** kväveatomer.', fordjupning: 'men den här processen kostar.' },
-         'k6-m12.svg': { aktiv: ['enkel', 'standard', 'fordjupning'], standard: 'varierande slag.', enkel: '**Vitaminer** är organiska molekyler av mycket varierande slag.', fordjupning: 'byggda efter deras storlek och laddning.' }
-       } }
-};
+// Organisk kemi 6 Livets molekyler: sedan 2026-12-21 en läs-sida i bokskalet (verktyg/bygg-bok.js, arbetsordern Kap2-D6-A-F),
+// som Organiska syror och estrar, med sex texter i stället för fyra avsnitt. Avsnittssidorna, djupdykningen laktos och deras
+// bilder och ankare är borttagna; bygg-avsnitt.js vägrar bygga dem (lasSida). Kvar är det som flipcards och kapitlets
+// begreppsbank behöver.
+// (flipcards v2 som Kolatomen)
+const AVSNITT_LIVETS = { 1: { slug: 'kolhydrater', titel: 'Kolhydrater' }, 2: { slug: 'fetter', titel: 'Fetter' },
+  3: { slug: 'proteiner', titel: 'Proteiner' }, 4: { slug: 'enzymer', titel: 'Enzymer' }, 5: { slug: 'dna', titel: 'DNA' },
+  6: { slug: 'vitaminer-och-mineraler', titel: 'Vitaminer och mineraler' } };
 // Materia 1–8 (arbetsordern Flipcards Materia 1–8, Joachim 2026-12-19): flipcards med bara begreppskort och kapitlets egen
 // begreppsbank (kapitel/materia/data/), som Organisk kemi. Läs-sidorna finns redan (verktyg/bygg-bok.js); här finns bara det
 // som flipcards och banken behöver. Avsnitt N är text N; slug och titel är textens id och titel i delkapitel.js. Byggfilen
@@ -273,11 +253,13 @@ const DELKAPITEL = {
       'ättiksyra': 'finns redan i Alkoholer avsnitt 2 (kapitlets bank)',
       'glycerol': 'ägs av Alkoholer avsnitt 3 (kapitlets bank), som inför begreppet (Joachim 2026-09-18)' } } },
   'livets-molekyler': { titel: 'Livets molekyler', kapitel: { id: 'organisk-kemi', titel: 'Organisk kemi' }, byggmapp: 'bygg', avsnitt: AVSNITT_LIVETS,
-    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 20–22 (Syror och estrar har fyra avsnitt
-    // sedan 2026-12-20). uteslut: dubbletter inom kapitlet (KEMI-TILLAGG §11).
-    bank: { idPrefix: 'l', avsnittOffset: 19, uteslut: {
-      'glukos': 'finns redan i Kolatomen avsnitt 3 (kapitlets bank, flipcards v2 2026-12-19)',
-      'fettsyra': 'finns redan i Organiska syror och estrar avsnitt 2 (kapitlets bank)' } } },
+    lasSida: 'kapitel/organisk-kemi/delkapitel/livets-molekyler/ (verktyg/bygg-bok.js)',
+    // kapitlets bank delas med de fem tidigare delkapitlen: id-prefix l, avsnitt 20–25 (sex texter sedan 2026-12-21).
+    // Ingen uteslut: flipcards v2 (2026-12-21) har inga kort för begrepp som tidigare delkapitel i kapitlet äger (glukos,
+    // stärkelse, cellulosa, isomer, polymer, monomer, additionsreaktion, fri radikal, fettsyra, karboxylgrupp,
+    // vätebindning, cis och trans, aktiveringsenergi, katalysator, jäsning, cellandning), så dubblettkontrollen inom
+    // kapitlet (KEMI-TILLAGG §11) är ren utan undantag. Glukos och fettsyra, som uteslöts till 2026-12-21, har inget kort här längre.
+    bank: { idPrefix: 'l', avsnittOffset: 19 } },
   'materia-energi': { titel: 'Materia, energi och förändring', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_MATERIA_ENERGI,
     lasSida: 'kapitel/materia/delkapitel/materia-energi-forandring/ (verktyg/bygg-bok.js)',
     bank: { idPrefix: '', avsnittOffset: 0 } },

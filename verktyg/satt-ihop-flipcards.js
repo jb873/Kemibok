@@ -1,7 +1,7 @@
 // satt-ihop-flipcards.js – skriver om flipcards med bara begreppskort (Joachim 2026-12-19) till det format som
 // verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och kapitlets
 // begreppsbank med bygg-flipcards.js, som förut. Gäller Organisk kemi 1–4 (arbetsordern Flipcards Organisk 1–4) och
-// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20).
+// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20) och 6 (arbetsordern Kap2-D6, 2026-12-21).
 //
 //   node verktyg/satt-ihop-flipcards.js          skriver byggfilerna
 //   node verktyg/satt-ihop-flipcards.js --koll   skriver inget; slutkod 1 om en byggfil skiljer sig från källan
@@ -21,6 +21,7 @@ const DK = {
   'fossila-branslen': { kalla: 'flipcards-fossila-branslen-v2.md', sida: `${ORG}/fossila-branslen` },
   alkoholer: { kalla: 'flipcards-alkoholer-v2.md', sida: `${ORG}/alkoholer` },
   'syror-och-estrar': { kalla: 'flipcards-syror-och-estrar-v2.md', sida: `${ORG}/syror-och-estrar` },
+  'livets-molekyler': { kalla: 'flipcards-livets-molekyler-v2.md', sida: `${ORG}/livets-molekyler` },
   'materia-energi': { kalla: 'flipcards-materia-energi-v1.md', sida: `${MAT}/materia-energi-forandring` },
   atomen: { kalla: 'flipcards-atomen-v1.md', sida: `${MAT}/atomen` },
   'grundamnen-molekyler': { kalla: 'flipcards-grundamnen-molekyler-v1.md', sida: `${MAT}/grundamnen-molekyler` },
@@ -56,9 +57,10 @@ for (const [dk, { kalla, sida: sidMapp, annanRubrik = {} }] of Object.entries(DK
     }
   });
   if (avsnitt.length !== texter.length) { console.error(`FEL ${dk}: ${avsnitt.length} avsnitt, ${texter.length} texter`); fel++; }
-  // kortnumren löper 1–n över hela filen
+  // kortnumren löper 1–n över hela filen, eller 1–n i varje avsnitt (Livets molekyler v2, 2026-12-21)
   const nr = [...md.matchAll(/^\*\*(\d+)\. /gm)].map(m => +m[1]);
-  if (nr.some((n, i) => n !== i + 1)) { console.error(`FEL ${dk}: kortnumren löper inte 1–${nr.length}`); fel++; }
+  const perAvsnitt = avsnitt.every(a => [...a[3].matchAll(/^\*\*(\d+)\. /gm)].every((m, i) => +m[1] === i + 1));
+  if (nr.some((n, i) => n !== i + 1) && !perAvsnitt) { console.error(`FEL ${dk}: kortnumren löper inte 1–${nr.length}, varken över filen eller i varje avsnitt`); fel++; }
   // leverantörens kontrollräkning, båda hållen
   for (const r of md.matchAll(/^\| Begreppskort \| (grundlaggande|fordjupning) \|((?: [^|]+ \|)+)$/gm)) {
     const tal = r[2].split('|').map(s => s.replace(/\*/g, '').trim()).filter(Boolean).map(Number), summa = tal.pop();

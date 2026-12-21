@@ -1102,6 +1102,193 @@ module.exports = {
   'k5-d6': {
     "fordjupning": "I micellen pekar svansarna inåt. Där inne kan fett lösas.",
     "alt": "Tvärsnitt av en micell: tensider i en cirkel med de laddade huvudena utåt mot vattnet och svansarna inåt. I mitten en liten fettdroppe."
+  },
+  // Organisk kemi D6 Livets molekyler (arbetsordern Kap2-D6-A-F, 2026-12-21): de befintliga figurerna k6-m1 … m12 med
+  // bildtexterna och beskrivningarna från de gamla avsnittssidorna (2026-09) och ändringarna i källfilernas markörer; m3 och
+  // m7 delade i två (m3b, m7b) som k5-l9, med bildtexterna i markörerna (A v3 K3/K8, C v3 K2/K7). De nya k6-a2 … f4 med
+  // texterna i markörerna. k6-m11 används inte längre. k6-a1, b2, c1 och d4 är AI-foton som Joachim gör (vantar).
+  // Markörerna börjar om på K1 i varje text; kartan markör → fil står i verktyg/bygg-bok.js.
+  'k6-m1': {
+    "standard": "Den förenklade formeln visar det viktigaste — ringens form och var grupperna sitter.",
+    "enkel": "Samma molekyl två gånger. Den högra är lättare att läsa.",
+    "alt": "Glukos ritad på två sätt. Till vänster fullständigt med alla atomer, till höger förenklat som en sexhörning där ett hörn är en röd syreatom och OH-grupper sticker ut."
+  },
+  'k6-m2': {
+    "standard": "Glukos, fruktos och galaktos är isomerer: samma summaformel, olika struktur.",
+    "enkel": "Samma atomer i alla tre. Ändå är det tre olika ämnen.",
+    "alt": "Tre sockerringar. Glukos och galaktos som sexhörningar, fruktos som femhörning. Under alla tre står samma formel C₆H₁₂O₆."
+  },
+  'k6-m3': {
+    "standard": "Den ena ringen lämnar OH och den andra lämnar H. Tillsammans blir de en vattenmolekyl.",
+    "enkel": "Följ de gula delarna. De blir en vattenmolekyl, och ringarna sitter ihop.",
+    "alt": "Två glukosringar kopplas ihop, steg 1 och 2. Först är en OH-grupp i den ena ringen och en väteatom i den andra markerade, sedan bildar de en vattenmolekyl som lämnar."
+  },
+  'k6-m3b': {
+    "standard": "Samma slags reaktion som förestringen: två molekyler kopplas ihop, och en vattenmolekyl lämnar.",
+    "enkel": "Ringarna sitter ihop via en syreatom. Bindningen mellan dem är glykosidbindningen.",
+    "alt": "Två glukosringar kopplas ihop, steg 3. Ringarna sitter ihop med en glykosidbindning via en syreatom. Under står maltos med sin formel och ordreaktionen två monosackarider ger en disackarid och vatten."
+  },
+  'k6-m4': {
+    "standard": "Samma byggsten i båda. I cellulosan är varannan ring vriden, och kedjan blir rak.",
+    "enkel": "Stärkelse och cellulosa är byggda av glukos. Ringarna är vända på olika sätt.",
+    "alt": "Två kedjor av fyra sockerringar. I den övre är alla ringar vända åt samma håll. I den nedre är varannan ring vänd ett halvt varv, och kedjan blir rakare."
+  },
+  'k6-a1': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
+    "standard": "Potatis och bröd innehåller stärkelse och färgas blåsvarta. Sockret ger ingen färg.",
+    "enkel": "Blåsvart betyder stärkelse.",
+    "alt": "Jodlösning på potatis och bröd har blivit blåsvart. På sockerbitarna är jodlösningen brungul."
+  },
+  'k6-a2': {
+    "standard": "Stärkelse bryts ner till maltos och sedan till glukos. Varje bindning bryts med en vattenmolekyl.",
+    "enkel": "Från lång kedja till enskilda glukosmolekyler.",
+    "alt": "En stärkelsekedja av sex glukosringar bryts först till tre maltosmolekyler och sedan till sex glukosmolekyler. Vid varje steg används vatten."
+  },
+  'k6-a3': {
+    "fordjupning": "Jodet lägger sig i amylosens spiral, och då blir färgen blåsvart.",
+    "alt": "En kedja av glukosringar vrider sig till en spiral. I spiralens mitt ligger en rad jodatomer."
+  },
+  'k6-m5': {
+    "standard": "Glyceroldelen är alltid densamma. Det är fettsyrorna som varierar.",
+    "enkel": "Ett fett är glycerol plus tre fettsyror. De tre är sällan lika.",
+    "alt": "En fettmolekyl. Till vänster glycerol med tre bindningar ut, till höger tre fettsyror av olika längd. Den mellersta har en knyck. De tre esterbindningarna är inringade."
+  },
+  'k6-m6': {
+    "standard": "Ju fler kontaktpunkter mellan kedjorna, desto starkare hålls molekylerna ihop och desto högre blir smältpunkten.",
+    "enkel": "Raka kedjor ligger tätt. Knyckiga gör det inte.",
+    "alt": "Till vänster sex raka fettsyrekedjor som ligger tätt packade med många attraktionslinjer mellan sig. Till höger sex kedjor med en knyck var, som inte kan packas lika tätt och har färre attraktionslinjer."
+  },
+  'k6-b2': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
+    "standard": "Smöret och kokosfettet är fasta, olivoljan och fettet i laxen är flytande. Det är fettsyrorna som avgör.",
+    "enkel": "Fasta och flytande fetter, från både växter och djur.",
+    "alt": "Smör, olivolja, kokosfett och lax på ett bord."
+  },
+  'k6-b1': {
+    "standard": "Vid härdning adderas väte till dubbelbindningen. Knycken försvinner, och fettet blir fast.",
+    "enkel": "Väte gör dubbelbindningen till en enkelbindning. Kedjan blir rak.",
+    "alt": "En omättad fettsyra med en dubbelbindning och en knyck reagerar med vätgas. Efteråt är dubbelbindningen en enkelbindning, två väteatomer har tillkommit och kedjan är rak."
+  },
+  'k6-b3': {
+    "fordjupning": "Samma dubbelbindning, två former. Cis ger en knyck, trans en nästan rak kedja.",
+    "alt": "Två fettsyror med en dubbelbindning var. I cis-formen fortsätter kedjan på samma sida och får en knyck. I trans-formen fortsätter den på var sin sida och blir nästan rak."
+  },
+  'k6-b4': {
+    "fordjupning": "Räkna från omega-änden. Första dubbelbindningen vid kolatom 3: omega-3.",
+    "alt": "En fettsyra med 18 kolatomer och tre dubbelbindningar. Kolatomerna räknas från änden utan karboxylgrupp, och den första dubbelbindningen börjar vid kolatom nummer tre."
+  },
+  'k6-m8': {
+    "standard": "Aminosyran har två funktionella grupper samtidigt. Sidokedjan avgör vilken aminosyra det är.",
+    "enkel": "En syragrupp åt ena hållet, en basgrupp åt det andra. Och en ruta som är olika för varje aminosyra.",
+    "alt": "En aminosyra. I mitten en kolatom med fyra bindningar: en aminogrupp till vänster med blå kväveatom, en karboxylgrupp till höger med röda syreatomer, en sidokedja märkt R uppåt och en väteatom nedåt."
+  },
+  'k6-m7': {
+    "standard": "Karboxylgruppen lämnar OH och aminogruppen lämnar H. Tillsammans blir de en vattenmolekyl.",
+    "enkel": "Tredje gången samma sak. OH och H lämnar som vatten, och molekylerna sitter ihop.",
+    "alt": "Två aminosyror kopplas ihop, steg 1 och 2. Den vänstra lämnar en OH-grupp från sin karboxylgrupp och den högra en väteatom från sin aminogrupp. De bildar en vattenmolekyl som lämnar."
+  },
+  'k6-m7b': {
+    "standard": "Karboxylgruppen binder till aminogruppen. Bindningen kallas peptidbindning.",
+    "enkel": "Kolatomen och kväveatomen sitter ihop. Bindningen mellan dem är peptidbindningen.",
+    "alt": "Två aminosyror kopplas ihop, steg 3. Kvar blir en peptidbindning mellan karboxylgruppens kolatom och aminogruppens kväveatom. Under står ordreaktionen aminosyra plus aminosyra ger peptid och vatten."
+  },
+  'k6-m9': {
+    "standard": "Ordningen mellan aminosyrorna bestämmer hur kedjan viks, och veckningen bestämmer funktionen.",
+    "enkel": "Först byggs kedjan. Sedan viks den — och det är formen som gör nytta.",
+    "alt": "Tre steg. Först fem lösa aminosyror, sedan samma fem hopkopplade till en rak kedja, sist kedjan vikt till en tredimensionell form med streckade linjer som visar svaga bindningar mellan delar av kedjan."
+  },
+  'k6-c1': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
+    "standard": "Glutenet gör degen seg och töjbar, så att den kan hålla kvar gasen när brödet jäser.",
+    "enkel": "Gluten gör att degen kan töjas utan att gå sönder.",
+    "alt": "Två händer drar ut en bit deg till en tunn hinna som inte går sönder."
+  },
+  'k6-m10': {
+    "standard": "Vid denaturering bryts inte peptidbindningarna. Det är de svaga bindningarna som håller veckningen som ger vika.",
+    "enkel": "Kedjan är hel i båda bilderna. Det som försvunnit är formen.",
+    "alt": "Till vänster ett veckat protein som fungerar, till höger samma kedja uppveckad och utan form. Kedjan är hel i båda bilderna. En överkryssad pil tillbaka visar att det oftast inte går att ångra."
+  },
+  'k6-c2': {
+    "fordjupning": "Ordning, spiral och veck, och hela formen. Vätebindningar och svavelbryggor håller ihop den.",
+    "alt": "Tre steg. Först en rad aminosyror. Sedan bildar kedjan en spiral och ett veckat band som hålls ihop av vätebindningar. Sist viks allt ihop till ett klot som låses av en svavelbrygga."
+  },
+  'k6-d1': {
+    "standard": "Substratet passar i enzymets aktiva centrum. Produkterna lossnar, och enzymet kan användas igen.",
+    "enkel": "Molekylen passar i enzymet som en nyckel i ett lås. Enzymet finns kvar efteråt.",
+    "alt": "Ett enzym med en urgröpning som kallas aktivt centrum. En molekyl som passar fäster i urgröpningen, delas i två delar som lossnar, och enzymet är oförändrat efteråt."
+  },
+  'k6-d2': {
+    "standard": "Värme gör reaktionen snabbare, tills enzymet denatureras.",
+    "enkel": "Lite värme gör enzymet snabbare. För mycket värme förstör det.",
+    "alt": "Ett diagram där reaktionen går snabbare när temperaturen stiger, upp till en topp vid kroppstemperatur. Vid högre temperatur faller kurvan brant, eftersom enzymet denatureras."
+  },
+  'k6-d3': {
+    "standard": "Samma start och samma slut. I cellandningen frigörs energin i många små steg, ett enzym för varje steg.",
+    "enkel": "Cellandningen är en trappa med många små steg.",
+    "alt": "Två diagram. Vid förbränning går glukos och syrgas i ett enda steg till koldioxid och vatten, och all energi frigörs på en gång. Vid cellandning sker samma sak i en trappa av små steg, med ett enzym i varje steg."
+  },
+  'k6-d4': {
+    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
+    "standard": "Löpets enzym får mjölkens proteiner att koagulera till ostmassa.",
+    "enkel": "Ett enzym gör mjölk till ostmassa.",
+    "alt": "Vit ostmassa skuren i kuber i en gulaktig vätska."
+  },
+  'k6-d5': {
+    "fordjupning": "Enzymet sänker tröskeln, aktiveringsenergin. Start och slut är desamma.",
+    "alt": "Ett energidiagram med två kurvor. Båda börjar och slutar på samma nivå, men kurvan utan enzym har en hög topp och kurvan med enzym en mycket lägre topp."
+  },
+  'k6-e1': {
+    "standard": "DNA finns i cellkärnan, tätt packat i kromosomer.",
+    "enkel": "Cell, cellkärna, kromosom, DNA.",
+    "alt": "Fyra steg där bilden zoomar in: en cell, cellkärnan med kromosomer, en kromosom, och DNA-molekylen som en dubbelspiral."
+  },
+  'k6-e2': {
+    "standard": "Socker, fosfat och kvävebas. Det är bara kvävebasen som skiljer nukleotiderna åt.",
+    "enkel": "En nukleotid har tre delar. Det finns fyra sorter: A, T, C och G.",
+    "alt": "En nukleotid består av en fosfatgrupp, ett socker och en kvävebas. Under visas de fyra sorternas nukleotider, som bara skiljer sig i kvävebasen: A, T, C och G."
+  },
+  'k6-e3': {
+    "standard": "Sidorna är socker och fosfat, stegpinnarna är baspar. A sitter alltid mot T och C mot G.",
+    "enkel": "A passar med T, och C passar med G.",
+    "alt": "DNA ritat som en vriden stege och som en rak stege. Sidorna är socker och fosfat. Stegpinnarna är kvävebaser i par: A mot T och C mot G."
+  },
+  'k6-e4': {
+    "standard": "Tre kvävebaser motsvarar en aminosyra. Genens ordning blir proteinets ordning.",
+    "enkel": "Tre bokstäver i DNA ger en aminosyra.",
+    "alt": "En bit DNA med tolv kvävebaser delas i fyra grupper om tre. Varje grupp motsvarar en aminosyra, och de fyra aminosyrorna kopplas ihop i samma ordning."
+  },
+  'k6-e5': {
+    "standard": "Varje kedja blir mall för en ny. Basparningen gör kopiorna lika.",
+    "enkel": "DNA öppnas som en dragkedja, och två nya likadana DNA byggs.",
+    "alt": "En DNA-stege öppnas som en dragkedja. Längs varje halva byggs en ny halva med rätt baspar. Det blir två likadana stegar, var och en med en gammal och en ny halva."
+  },
+  'k6-e6': {
+    "fordjupning": "A–T har två vätebindningar, C–G tre. Varje par är en stor och en liten bas.",
+    "alt": "Två baspar. Mellan A och T finns två streckade vätebindningar, mellan C och G tre. A och G är dubbelringar, T och C enkelringar."
+  },
+  'k6-f1': {
+    "standard": "Fyra fettlösliga och nio vattenlösliga vitaminer.",
+    "enkel": "13 vitaminer: 4 löser sig i fett och 9 i vatten.",
+    "alt": "En tabell med de fyra fettlösliga vitaminerna A, D, E och K och de nio vattenlösliga, C och åtta B-vitaminer, med vad de gör."
+  },
+  'k6-f2': {
+    "standard": "Antioxidanten reagerar med radikalen först och skyddar andra molekyler.",
+    "enkel": "Antioxidanten tar smällen.",
+    "alt": "Två händelser. Överst träffar en fri radikal en fettsyra, som går sönder. Nederst reagerar radikalen med en antioxidant först, och fettsyran förblir hel."
+  },
+  'k6-f3': {
+    "standard": "Växten tar upp mineralämnena som joner genom rötterna.",
+    "enkel": "Rötterna suger upp joner ur jorden.",
+    "alt": "En växt tar upp nitrat-, fosfat-, kalium- och magnesiumjoner genom rötterna. Kvävet används till proteiner och DNA, fosforn till DNA, magnesiumet till klorofyll och kaliumet till vattenbalansen."
+  },
+  'k6-m12': {
+    "standard": "Stora molekyler som byggs och bryts, och grundämnen som bara måste finnas.",
+    "enkel": "Mineralämnena är de enda som inte är molekyler med kol.",
+    "alt": "En tabell med sex grupper av ämnen. Kolhydrater, fetter, proteiner och DNA byggs av enheter. Vitaminer varierar. Mineralämnen är enskilda atomer och joner utan kol."
+  },
+  'k6-f4': {
+    "fordjupning": "Många OH-grupper: vattenlösligt. Lång kolvätedel: fettlösligt.",
+    "alt": "C-vitamin är en liten molekyl med många OH-grupper och löser sig i vatten. A-vitamin är en lång kolvätekedja med en enda OH-grupp och löser sig i fett."
   }
 };
 

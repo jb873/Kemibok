@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 273" width="680" height="273" role="img" aria-labelledby="t">
+  <title id="t">Två händelser. Överst träffar en fri radikal en fettsyra, som går sönder. Nederst reagerar radikalen med en antioxidant först, och fettsyran förblir hel</title>
+<g transform="translate(0 -30)" data-beskuren="30">
+  <text x="48" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">fri radikal</text>
+  <circle cx="48" cy="92" r="17" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="radikal" data-rad="1"/>
+  <line x1="54" y1="77" x2="72" y2="77" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <line x1="58.5" y1="69.21" x2="67.5" y2="84.79" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <line x1="67.5" y1="69.21" x2="58.5" y2="84.79" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <line x1="80" y1="92" x2="141.2" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <polygon points="150,92 141.2,96.4 141.2,87.6" fill="#2d4a35" />
+  <polyline points="176,81 198,103 220,81 242,103 264,81 286,103 308,81 330,103" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" data-rad="1" data-kedja="del1"/>
+  <g transform="rotate(10 352 81) translate(16 4)">
+  <polyline points="352,81 374,103 396,81 418,103 440,81 462,103 484,81 506,103" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" data-rad="1" data-kedja="del2"/>
+  </g>
+  <text x="349" y="62" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">går av</text>
+  <text x="300" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">fettsyran går sönder</text>
+  <circle cx="48" cy="236" r="17" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="radikal" data-rad="2"/>
+  <line x1="54" y1="221" x2="72" y2="221" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <line x1="58.5" y1="213.21" x2="67.5" y2="228.79" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <line x1="67.5" y1="213.21" x2="58.5" y2="228.79" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="stjarna"/>
+  <text x="84" y="242" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">+</text>
+  <rect x="100" y="216" width="120" height="40" fill="#5a9668" fill-opacity="0.2" rx="20" stroke="#5a9668" stroke-width="1.8" data-del="antioxidant" data-rad="2"/>
+  <text x="160" y="242"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-rad="2">antioxidant</text>
+  <line x1="232" y1="236" x2="277.2" y2="236" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" />
+  <polygon points="286,236 277.2,240.4 277.2,231.6" fill="#2d4a35" />
+  <circle cx="316" cy="236" r="17" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="radikal" data-rad="2" data-efter="1"/>
+  <rect x="344" y="216" width="120" height="40" fill="#5a9668" fill-opacity="0.2" rx="20" stroke="#5a9668" stroke-width="1.8" data-del="antioxidant" data-rad="2" data-efter="1"/>
+  <text x="404" y="242"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-rad="2" data-efter="1">antioxidant</text>
+  <text x="404" y="286" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">båda oskadliga</text>
+  <polyline points="492,225 514,247 536,225 558,247 580,225 602,247 624,225 646,247" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" data-rad="2" data-kedja="hel"/>
+  <text x="568" y="286" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold">fettsyran hel</text>
+</g>
+</svg>

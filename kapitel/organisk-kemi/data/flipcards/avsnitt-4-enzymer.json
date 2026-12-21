@@ -1,0 +1,81 @@
+{
+  "avsnitt": 4,
+  "titel": "Enzymer",
+  "delkapitel": "livets-molekyler",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 4 (Enzymer), delkapitel Livets molekyler. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/livets-molekyler/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Enzym",
+      "svar": "En katalysator i levande organismer. Nästan alla enzymer är proteiner. Ett enzym gör en bestämd reaktion snabbare utan att förbrukas."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Aktivt centrum",
+      "svar": "Den del av enzymet där substratet fäster. Formen passar substratet, som en nyckel i ett lås."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Substrat",
+      "svar": "Den molekyl som ett enzym reagerar med."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Matspjälkning",
+      "svar": "Nedbrytningen av maten till små molekyler, genom hydrolys med hjälp av enzymer."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Amylas",
+      "svar": "Enzymet som bryter ner stärkelse. Det finns i saliven."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Laktas",
+      "svar": "Enzymet som bryter ner laktos till glukos och galaktos."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Pepsin",
+      "svar": "Ett enzym i magsäcken som bryter ner proteiner."
+    },
+    {
+      "id": "k4-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Lipas",
+      "svar": "Ett enzym som bryter ner fett till fettsyror och glycerol."
+    },
+    {
+      "id": "k4-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Proteas",
+      "svar": "Ett enzym som bryter ner proteiner. Proteaser används i tvättmedel."
+    },
+    {
+      "id": "k4-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Löpe",
+      "svar": "Ett ämne med ett enzym som får mjölkens proteiner att koagulera. Det används när man gör ost."
+    }
+  ],
+  "modellkort": []
+}

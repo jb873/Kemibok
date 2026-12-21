@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 387" width="680" height="387" role="img" aria-labelledby="t">
+  <title id="t">En växt tar upp nitrat-, fosfat-, kalium- och magnesiumjoner genom rötterna. Kvävet används till proteiner och DNA, fosforn till DNA, magnesiumet till klorofyll och kaliumet till vattenbalansen</title>
+<g transform="translate(0 -32)" data-beskuren="32">
+  <rect x="14" y="236" width="352" height="170" fill="#8A8A8A" fill-opacity="0.16" rx="6" data-del="jord"/>
+  <line x1="14" y1="236" x2="366" y2="236" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <text x="30" y="262"    font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8A8A8A" text-anchor="start">jord</text>
+  <line x1="176" y1="236" x2="172" y2="300" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="172" y1="300" x2="116" y2="340" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="172" y1="300" x2="184" y2="372" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="176" y1="256" x2="246" y2="300" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="246" y1="300" x2="286" y2="336" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="116" y1="340" x2="72" y2="352" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="184" y1="372" x2="226" y2="392" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="rot"/>
+  <line x1="176" y1="236" x2="176" y2="64" stroke="#5a9668" stroke-width="5" stroke-linecap="round" data-del="stjalk"/>
+  <ellipse cx="138" cy="118" rx="36" ry="14" transform="rotate(-30 138 118)" fill="#5a9668" fill-opacity="0.55" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <ellipse cx="210" cy="78" rx="36" ry="14" transform="rotate(30 210 78)" fill="#5a9668" fill-opacity="0.55" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <ellipse cx="142" cy="176" rx="36" ry="14" transform="rotate(-20 142 176)" fill="#5a9668" fill-opacity="0.55" stroke="#2d4a35" stroke-width="1.2" data-del="blad"/>
+  <text x="56" y="308" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-jon="NO₃⁻"><tspan fill="#3D6BA8" data-n="1">N</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">3</tspan><tspan font-size="0.7em" dy="-0.75em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.32em">​</tspan></text>
+  <line x1="86" y1="302" x2="106.64" y2="329.52" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="110,334 104.4,331.2 108.88,327.84" fill="#2d4a35" />
+  <text x="306" y="278" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-jon="PO₄³⁻"><tspan>P</tspan><tspan fill="#C0392B" data-o="1">O</tspan><tspan font-size="0.7em" dy="0.3em">4</tspan><tspan font-size="0.7em" dy="-0.75em">3</tspan><tspan font-size="0.7em" fill="#C0392B" data-o="1">−</tspan><tspan dy="0.32em">​</tspan></text>
+  <line x1="276" y1="272" x2="255.64" y2="295.75" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="252,300 253.52,293.93 257.77,297.57" fill="#2d4a35" />
+  <text x="112" y="402" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-jon="K⁺"><tspan>K</tspan><tspan font-size="0.7em" dy="-0.45em">+</tspan><tspan dy="0.32em">​</tspan></text>
+  <line x1="82" y1="396" x2="76.87" y2="363.53" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="76,358 79.64,363.09 74.11,363.97" fill="#2d4a35" />
+  <text x="300" y="396" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-jon="Mg²⁺"><tspan>Mg</tspan><tspan font-size="0.7em" dy="-0.45em">2+</tspan><tspan dy="0.32em">​</tspan></text>
+  <line x1="270" y1="390" x2="235.59" y2="391.72" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="230,392 235.45,388.92 235.73,394.52" fill="#2d4a35" />
+  <rect x="412" y="44" width="256" height="44" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.4" data-ruta="kväve"/>
+  <text x="426" y="72" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan font-weight="bold">kväve</tspan> → proteiner och DNA</text>
+  <line x1="182" y1="130" x2="400.62" y2="67.54" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="406,66 401.38,70.23 399.85,64.85" fill="#8A8A8A" />
+  <rect x="412" y="112" width="256" height="44" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.4" data-ruta="fosfor"/>
+  <text x="426" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan font-weight="bold">fosfor</tspan> → DNA</text>
+  <line x1="182" y1="156" x2="400.43" y2="134.55" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="406,134 400.7,137.33 400.15,131.76" fill="#8A8A8A" />
+  <rect x="412" y="180" width="256" height="44" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.4" data-ruta="magnesium"/>
+  <text x="426" y="208" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan font-weight="bold">magnesium</tspan> → klorofyll</text>
+  <line x1="182" y1="182" x2="400.42" y2="201.5" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="406,202 400.17,204.29 400.67,198.71" fill="#8A8A8A" />
+  <rect x="412" y="248" width="256" height="44" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.4" data-ruta="kalium"/>
+  <text x="426" y="276" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="start"><tspan font-weight="bold">kalium</tspan> → vattenbalans</text>
+  <line x1="182" y1="208" x2="400.6" y2="268.51" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" />
+  <polygon points="406,270 399.86,271.2 401.35,265.81" fill="#8A8A8A" />
+</g>
+</svg>

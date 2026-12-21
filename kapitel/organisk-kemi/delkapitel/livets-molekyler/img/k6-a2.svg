@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" role="img" aria-labelledby="t">
+  <title id="t">En stärkelsekedja av sex glukosringar bryts först till tre maltosmolekyler och sedan till sex glukosmolekyler. Vid varje steg används vatten</title>
+<g transform="translate(0 -6)" data-beskuren="6">
+  <line x1="74" y1="78" x2="87" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <line x1="105" y1="78" x2="118" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <text x="96" y="84"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse">O</text>
+  <line x1="166" y1="78" x2="179" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <line x1="197" y1="78" x2="210" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <text x="188" y="84"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse">O</text>
+  <line x1="258" y1="78" x2="271" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <line x1="289" y1="78" x2="302" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <text x="280" y="84"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse">O</text>
+  <line x1="350" y1="78" x2="363" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <line x1="381" y1="78" x2="394" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <text x="372" y="84"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse">O</text>
+  <line x1="442" y1="78" x2="455" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <line x1="473" y1="78" x2="486" y2="78" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="stärkelse"/>
+  <text x="464" y="84"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse">O</text>
+  <path d="M74 78 L62 57.22 L38 57.22 L26 78 L38 98.78 L62 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="62" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="62" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <path d="M166 78 L154 57.22 L130 57.22 L118 78 L130 98.78 L154 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="154" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="154" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <path d="M258 78 L246 57.22 L222 57.22 L210 78 L222 98.78 L246 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="246" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="246" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <path d="M350 78 L338 57.22 L314 57.22 L302 78 L314 98.78 L338 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="338" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="338" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <path d="M442 78 L430 57.22 L406 57.22 L394 78 L406 98.78 L430 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="430" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="430" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <path d="M534 78 L522 57.22 L498 57.22 L486 78 L498 98.78 L522 98.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="stärkelse" />
+  <circle cx="522" cy="57.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="522" y="63.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="stärkelse" >O</text>
+  <text x="188" y="32"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-vatten="1" data-rad="stärkelse"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
+  <line x1="188" y1="38" x2="188" y2="55.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" data-rad="stärkelse"/>
+  <polygon points="188,62 184.8,55.6 191.2,55.6" fill="#5a9668" data-rad="stärkelse"/>
+  <text x="372" y="32"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-vatten="1" data-rad="stärkelse"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
+  <line x1="372" y1="38" x2="372" y2="55.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" data-rad="stärkelse"/>
+  <polygon points="372,62 368.8,55.6 375.2,55.6" fill="#5a9668" data-rad="stärkelse"/>
+  <text x="556" y="84" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-rad="stärkelse">stärkelse</text>
+  <line x1="74" y1="228" x2="87" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <line x1="105" y1="228" x2="118" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <text x="96" y="234"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos">O</text>
+  <line x1="258" y1="228" x2="271" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <line x1="289" y1="228" x2="302" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <text x="280" y="234"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos">O</text>
+  <line x1="442" y1="228" x2="455" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <line x1="473" y1="228" x2="486" y2="228" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-bind="glykosid" data-rad="maltos"/>
+  <text x="464" y="234"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos">O</text>
+  <path d="M74 228 L62 207.22 L38 207.22 L26 228 L38 248.78 L62 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="62" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="62" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <path d="M166 228 L154 207.22 L130 207.22 L118 228 L130 248.78 L154 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="154" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="154" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <path d="M258 228 L246 207.22 L222 207.22 L210 228 L222 248.78 L246 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="246" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="246" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <path d="M350 228 L338 207.22 L314 207.22 L302 228 L314 248.78 L338 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="338" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="338" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <path d="M442 228 L430 207.22 L406 207.22 L394 228 L406 248.78 L430 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="430" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="430" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <path d="M534 228 L522 207.22 L498 207.22 L486 228 L498 248.78 L522 248.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="maltos" />
+  <circle cx="522" cy="207.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="522" y="213.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="maltos" >O</text>
+  <text x="96" y="182"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-vatten="1" data-rad="maltos"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
+  <line x1="96" y1="188" x2="96" y2="205.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" data-rad="maltos"/>
+  <polygon points="96,212 92.8,205.6 99.2,205.6" fill="#5a9668" data-rad="maltos"/>
+  <text x="280" y="182"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-vatten="1" data-rad="maltos"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
+  <line x1="280" y1="188" x2="280" y2="205.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" data-rad="maltos"/>
+  <polygon points="280,212 276.8,205.6 283.2,205.6" fill="#5a9668" data-rad="maltos"/>
+  <text x="464" y="182"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#5a9668" data-vatten="1" data-rad="maltos"><tspan>H</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em" fill="#C0392B" data-o="1">O</tspan></text>
+  <line x1="464" y1="188" x2="464" y2="205.6" stroke="#5a9668" stroke-width="1.6" stroke-linecap="round" data-rad="maltos"/>
+  <polygon points="464,212 460.8,205.6 467.2,205.6" fill="#5a9668" data-rad="maltos"/>
+  <text x="556" y="234" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-rad="maltos">maltos</text>
+  <path d="M74 378 L62 357.22 L38 357.22 L26 378 L38 398.78 L62 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="62" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="62" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <path d="M166 378 L154 357.22 L130 357.22 L118 378 L130 398.78 L154 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="154" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="154" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <path d="M258 378 L246 357.22 L222 357.22 L210 378 L222 398.78 L246 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="246" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="246" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <path d="M350 378 L338 357.22 L314 357.22 L302 378 L314 398.78 L338 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="338" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="338" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <path d="M442 378 L430 357.22 L406 357.22 L394 378 L406 398.78 L430 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="430" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="430" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <path d="M534 378 L522 357.22 L498 357.22 L486 378 L498 398.78 L522 398.78 Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-ring="glukos" data-rad="glukos" />
+  <circle cx="522" cy="357.22" r="9" fill="#f5f0e4" stroke="none" stroke-width="0" />
+  <text x="522" y="363.22"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#C0392B" data-atom="O" data-rad="glukos" >O</text>
+  <text x="556" y="384" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-rad="glukos">glukos</text>
+  <line x1="594" y1="104" x2="594" y2="198" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="594,206 590,198 598,198" fill="#2d4a35" />
+  <text x="582" y="159" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="end">amylas, vatten</text>
+  <line x1="594" y1="254" x2="594" y2="348" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" />
+  <polygon points="594,356 590,348 598,348" fill="#2d4a35" />
+  <text x="582" y="309" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" text-anchor="end">enzym, vatten</text>
+  <text x="330" y="434"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5a9668">en vattenmolekyl går åt för varje bindning som bryts</text>
+</g>
+</svg>

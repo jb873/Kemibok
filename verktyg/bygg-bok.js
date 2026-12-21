@@ -52,6 +52,7 @@ const DK = {
   k3: { mapp: `${ORG}/fossila-branslen`, leverans: 'doc/leveranser/fossila-branslen' },
   k4: { mapp: `${ORG}/alkoholer`, leverans: 'doc/leveranser/alkoholer' },
   k5: { mapp: `${ORG}/syror-och-estrar`, leverans: 'doc/leveranser/syror-och-estrar' },
+  k6: { mapp: `${ORG}/livets-molekyler`, leverans: 'doc/leveranser/livets-molekyler' },
 };
 // [delkapitel, serie, text-id (ordern), källfil, figurerna]
 // Figurerna: utan lista alla bildfiler <delkapitel>-<serie>* i img/. Kolatomen (k1) byggdes med den gamla modellen och har
@@ -66,6 +67,8 @@ const DK = {
 // text B k5–k7 och text C k8–k9.
 // Organiska syror och estrar (k5, arbetsordern Kap2-D5-A-D, 2026-12-20): markörerna börjar om på K1 i varje text och
 // pekar på bildfiler med andra namn (befintliga k5-l1 … l10, nya k5-a1 … d6). Figurlistan är där en karta markör → fil.
+// Livets molekyler (k6, arbetsordern Kap2-D6-A-F, 2026-12-21) likadant: befintliga k6-m1 … m12 (m11 används inte längre men
+// ligger kvar i img/), nya k6-a1 … f4.
 const TEXTER = [
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
@@ -126,6 +129,12 @@ const TEXTER = [
   ['k5', 'k', 'organiska-syror-i-vardagen', 'Kap2-D5-B-Organiska-syror-i-vardagen-alla-nivaer-v3.md', { K1: 'l5', K2: 'b1', K3: 'l6', K4: 'b2' }],
   ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v4.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3', K7: 'l9b' }],
   ['k5', 'k', 'salter-tval-och-tensider', 'Kap2-D5-D-Salter-tval-och-tensider-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5', K6: 'd6' }],
+  ['k6', 'k', 'kolhydrater', 'Kap2-D6-A-Kolhydrater-alla-nivaer-v3.md', { K1: 'm1', K2: 'm2', K3: 'm3', K4: 'm4', K5: 'a1', K6: 'a2', K7: 'a3', K8: 'm3b' }],
+  ['k6', 'k', 'fetter', 'Kap2-D6-B-Fetter-alla-nivaer-v2.md', { K1: 'm5', K2: 'm6', K3: 'b2', K4: 'b1', K5: 'b3', K6: 'b4' }],
+  ['k6', 'k', 'proteiner', 'Kap2-D6-C-Proteiner-alla-nivaer-v3.md', { K1: 'm8', K2: 'm7', K3: 'm9', K4: 'c1', K5: 'm10', K6: 'c2', K7: 'm7b' }],
+  ['k6', 'k', 'enzymer', 'Kap2-D6-D-Enzymer-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5' }],
+  ['k6', 'k', 'dna', 'Kap2-D6-E-DNA-alla-nivaer-v1.md', { K1: 'e1', K2: 'e2', K3: 'e3', K4: 'e4', K5: 'e5', K6: 'e6' }],
+  ['k6', 'k', 'vitaminer-och-mineraler', 'Kap2-D6-F-Vitaminer-och-mineraler-alla-nivaer-v2.md', { K1: 'f1', K2: 'f2', K3: 'f3', K4: 'm12', K5: 'f4' }],
 ];
 
 // Delkapitlets sida: kemins mall, ordagrant i alla delkapitel (som Fysik/mall/delkapitel/index.html, men fyra nivåer
@@ -275,7 +284,9 @@ for (const dk of Object.keys(DK)) skrivFil(`${DK[dk].mapp}/index.html`, MALL);
 let felTotalt = 0;
 for (const [dk, serie, id, kalla, lista] of TEXTER) {
   const fel = [], kallfil = `${DK[dk].leverans}/${kalla}`;
-  const bocker = O.lasAlla(O.delar(fs.readFileSync(path.join(ROT, kallfil), 'utf8')), { fel, vidare: () => false });
+  // kortformen [BILD K1] (samma bild igen, i Enkel; Livets molekyler 2026-12-21) läses som [BILD K1: …], så att figuren hittar den
+  const kalltext = fs.readFileSync(path.join(ROT, kallfil), 'utf8').replace(/^\[BILD ([A-Z]\d+)\](?=\r?$)/gm, '[BILD $1: samma bild som i Standard]');
+  const bocker = O.lasAlla(O.delar(kalltext), { fel, vidare: () => false });
   formler(bocker);
   const tab = figurtabell(dk, serie, fel, lista);
   // varje bildmarkering har en figur och varje figur en markering, i de nivåer figuren hör till
