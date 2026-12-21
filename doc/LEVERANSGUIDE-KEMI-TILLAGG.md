@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-20 (v1.10)
+**Senast uppdaterad:** 2026-12-21 (v1.11)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -66,9 +66,10 @@ bindestrecket i ändelser och namn (-ol, 2-propanol). Källtexten skrivs som van
 (Joachim 2026-12-20). Regeln gäller läs-sidorna som bokbygget gör, i Materia och Organisk kemi. De äldre
 handskrivna sidorna (Syror och baser, Livets molekyler) har den inte.
 
-**Fungerar inte än i webbläsaren (2026-12-20):** formeln ritas som ett eget block, och då bryter webbläsaren
-raden efter formeln trots ordskarvstecknet (C Estrar, Enkel s. 4: punkten efter H₂O står fortfarande ensam).
-Se öppna punkter nr 10.
+**I webbläsaren (2026-12-21):** formeln ritas som ett eget block, och då räcker inte ordskarvstecknet. Kemins
+bokskript (`js/bok-kemi/bok-kemi.js`) lägger därför formeln och skiljetecknet efter den i ett gemensamt element
+(`formel-ihop`, `white-space: nowrap` i `js/bok-kemi/bok-kemi.css`) när formeln har ritats. `js/bok/` är orörd.
+Kontrollerat i C Estrar, Enkel s. 4: H₂O och punkten flyttar till nästa rad tillsammans.
 
 ---
 
@@ -158,6 +159,22 @@ Atomer har **samma färg genom hela boken**, CPK-grund. Tabell i `KOMPONENTER-IN
 Plocka de rader som gäller och klistra in i prompten.
 
 Ingen gemensam promptmall — bilderna promptas individuellt.
+
+### Figurtext: minst 12 px på sidan vid 1366×768
+
+All text i en figur, även atombokstäverna i strukturformler, ska bli **minst 12 px på sidan** vid 1366×768
+(Joachim 2026-12-21). Det som räknas är storleken på skärmen, inte i SVG-filen:
+
+- Bokens spalt är 493 px bred vid 1366×768, och en figur får vara högst 338 px hög (45 % av sidans höjd).
+- Skalan blir k = min(493 / bredd, 338 / höjd), där bredd och höjd är figurens viewBox. Texten på sidan är
+  k × font-size. För 12 px krävs font-size ≥ 12 / k.
+- Nedsänkta och upphöjda tecken (index och laddningar) skrivs i em (0,7em) och räknas inte för sig; de följer
+  texten de sitter i.
+- En bred eller hög figur blir liten på sidan. Ställ hellre delarna under varandra, eller dela figuren i två med var
+  sin markör, än att krympa texten.
+
+Generatorn för Syror och estrar (`verktyg/bilder-svg-syror-estrar.js`) räknar ut kravet för varje figur och höjer
+för liten text till gränsen. Figurerna i övriga Organisk kemi uppfyller inte kravet än; se öppna punkter nr 11.
 
 ---
 
@@ -367,13 +384,18 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 | 6 | `faktaruta` — CSS byggs och verifieras | Kemins enda helt nya komponent. `KOMPONENTER-INNEHALL.md` DEL 4.6. |
 | 7 | Exakt `kallfil`-sökväg i kemis fyra-nivåers struktur | Geografis exempel är skrivet för platt struktur. |
 | 8 | Syror och baser: begreppsbankens förklaring av *katalysator* (försurning avsnitt 3) beskriver bilens katalysator, inte begreppet | Rättas när Syror och baser förs över till bokformatet (Joachim 2026-12-19). |
-| 9 | Livets molekyler: k6-m3 och k6-m7 (kondensationsbilderna) har för liten text på sidan, cirka 6 px | Samma uppställning som k5-l9 hade (`verktyg/lib-kondensation.js`). k5-l9 fick egna mått och större text 2026-12-20; M3 och M7 rättas på samma sätt när Livets molekyler förs över till bokformatet (Joachim 2026-12-20). |
-| 10 | Formel följd av skiljetecken: ordskarvstecknet från bokbygget (§1) hindrar inte radbrytningen, eftersom formeln ritas som ett eget block (C Estrar, Enkel s. 4) | Lösningen kräver ett beslut av Joachim (till exempel att bokmotorn håller ihop formeln och tecknet) – ingen ändring i `js/bok/` utan godkännande. |
+| 9 | Livets molekyler: alla tolv figurer (k6-m1 – k6-m12) har för liten text på sidan, 8 px eller mindre; k6-m3 och k6-m7 (kondensationsbilderna, `verktyg/lib-kondensation.js`) är värst | Rättas mot 12 px-kravet (§4) när Livets molekyler förs över till bokformatet, som k5-l9 (delad i k5-l9 och k5-l9b 2026-12-21). |
+| 10 | ~~Formel följd av skiljetecken bryts i webbläsaren~~ | Löst 2026-12-21 i `js/bok-kemi/bok-kemi.js` (§1). |
+| 11 | Figurer i Organisk kemi under 12 px på sidan (§4), uppmätta 2026-12-21. Kolatomen: k1-a4, a8, a9. Kolväten: k2-b1, b2, b3, b4, b6, b7, c1, c2, c3, d1, d2, d3. Fossila bränslen: k3-e1, e3, f1, f2, f3, g1, g2, h1, h2, h3, j1, j2. Alkoholer: k4-k1 – k4-k9 (alla nio). Livets molekyler: se nr 9 | Minsta text på sidan 5,5–11,4 px; de flesta behöver font-size 18,5–22 i SVG-filen. Ändras inte utan Joachims order. Syror och estrar (k5) uppfyller kravet. |
 
 ---
 
 ## Revisionshistorik
 
+- **v1.11 (2026-12-21):** §1 – formeln och skiljetecknet hålls ihop i webbläsaren av `js/bok-kemi/bok-kemi.js`
+  (öppen punkt nr 10 löst). §4 – nytt krav: all figurtext, även atombokstäverna, minst 12 px på sidan vid 1366×768
+  (Joachim 2026-12-21). Öppna punkter: nr 9 utvidgad till alla figurer i Livets molekyler, ny nr 11 (figurer i Organisk
+  kemi under 12 px).
 - **v1.10 (2026-12-20):** §1 – en formel följd av skiljetecken (. , : ;) bryts inte mellan formeln och tecknet;
   bokbygget håller ihop dem med ett ordskarvstecken, som bindestrecksregeln (Joachim 2026-12-20). Öppna punkter: nr 9
   (k6-m3 och k6-m7 i Livets molekyler har för liten text på sidan, som k5-l9 hade) och nr 10 (ordskarvstecknet räcker
