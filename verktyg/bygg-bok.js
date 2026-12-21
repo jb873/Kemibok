@@ -130,7 +130,7 @@ const TEXTER = [
   ['k5', 'k', 'estrar', 'Kap2-D5-C-Estrar-alla-nivaer-v4.md', { K1: 'l9', K2: 'l8', K3: 'c1', K4: 'l10', K5: 'c2', K6: 'c3', K7: 'l9b' }],
   ['k5', 'k', 'salter-tval-och-tensider', 'Kap2-D5-D-Salter-tval-och-tensider-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5', K6: 'd6' }],
   ['k6', 'k', 'kolhydrater', 'Kap2-D6-A-Kolhydrater-alla-nivaer-v3.md', { K1: 'm1', K2: 'm2', K3: 'm3', K4: 'm4', K5: 'a1', K6: 'a2', K7: 'a3', K8: 'm3b' }],
-  ['k6', 'k', 'fetter', 'Kap2-D6-B-Fetter-alla-nivaer-v2.md', { K1: 'm5', K2: 'm6', K3: 'b2', K4: 'b1', K5: 'b3', K6: 'b4' }],
+  ['k6', 'k', 'fetter', 'Kap2-D6-B-Fetter-alla-nivaer-v3.md', { K1: 'm5', K2: 'm6', K3: 'b2', K4: 'b1', K5: 'b3', K6: 'b4' }],
   ['k6', 'k', 'proteiner', 'Kap2-D6-C-Proteiner-alla-nivaer-v3.md', { K1: 'm8', K2: 'm7', K3: 'm9', K4: 'c1', K5: 'm10', K6: 'c2', K7: 'm7b' }],
   ['k6', 'k', 'enzymer', 'Kap2-D6-D-Enzymer-alla-nivaer-v1.md', { K1: 'd1', K2: 'd2', K3: 'd3', K4: 'd4', K5: 'd5' }],
   ['k6', 'k', 'dna', 'Kap2-D6-E-DNA-alla-nivaer-v1.md', { K1: 'e1', K2: 'e2', K3: 'e3', K4: 'e4', K5: 'e5', K6: 'e6' }],

@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-16 (v1.11)
-**Version:** 1.11 (Kemi)
+**Senast uppdaterad:** 2026-12-21 (v1.12)
+**Version:** 1.12 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -1235,8 +1235,15 @@ utan att någon tidigare bild ändrades).
 
 **Kondensationsbilderna har en gemensam uppställning** (`verktyg/lib-kondensation.js`): esterbindningen (k5-l9),
 glykosidbindningen (k6-m3) och peptidbindningen (k6-m7) ritas i samma tre steg, med samma stegrubriker, samma placering
-(det som lämnar OH till vänster, det som lämnar H till höger), samma vattenruta, samma gula och gröna markeringar och samma
-bildmått (960 × 720). Bara molekylerna skiljer. Ritverktyget jämför de tre filerna programmatiskt vid varje bygge.
+(det som lämnar OH till vänster, det som lämnar H till höger), samma vattenruta och samma gula och gröna markeringar. Bara
+molekylerna skiljer.
+
+**En uppställning kan delas i två figurer med egna storlekar** (v1.12, Joachim 2026-12-21). Ryms inte figurtexten med minst
+12 px på sidan (LEVERANSGUIDE-KEMI-TILLAGG §4) i en enda figur delas uppställningen: den första figuren har steg 1–2, den
+andra (samma namn med b) steg 3 och ordreaktionen. Varje figur har egna mått och en egen markör i texten, och den andra
+markören står efter stycket om steg 3. Så är k5-l9/l9b (Organiska syror och estrar C), k6-m3/m3b (Livets molekyler A) och
+k6-m7/m7b (Livets molekyler C) ritade. Det gemensamma bildmåttet 960 × 720 och den programmatiska jämförelsen av de tre
+filerna gäller inte längre.
 
 **Nivåbundna begrepp kan öppnas i ett senare delkapitel** (Joachim 2026-09-19). *Hydrolys* (Fördjupning i delkapitel 5),
 *vätebindning* (Fördjupning i 4) och *van der Waals-krafter* (Fördjupning i 2) står på Standard i delkapitel 6, eftersom
@@ -1441,6 +1448,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.12 (2026-12-21):** 9.5 – en kondensationsuppställning kan delas i två figurer med egna storlekar (l9/l9b,
+  m3/m3b, m7/m7b), så att figurtexten blir minst 12 px på sidan (Joachim 2026-12-21, arbetsorder Kap2-D6 Livets
+  molekyler). Det gemensamma bildmåttet 960 × 720 utgår.
 - **v1.11 (2026-12-16):** DEL 8.3 – en matematisk formel i ord och tal på egen rad är en formel på egen rad: centrerad,
   vanlig MathJax med orden i `\text{}` och grader som `^{\circ}` (Joachim 2026-12-16, från Materia D6). Standard för
   kommande delkapitel.

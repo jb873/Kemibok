@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/livets-molekyler/Kap2-D6-B-Fetter-alla-nivaer-v2.md,
+/* 📗 ENKEL – ur doc/leveranser/livets-molekyler/Kap2-D6-B-Fetter-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [

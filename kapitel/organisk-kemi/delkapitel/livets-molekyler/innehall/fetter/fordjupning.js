@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/livets-molekyler/Kap2-D6-B-Fetter-alla-nivaer-v2.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/livets-molekyler/Kap2-D6-B-Fetter-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -25,10 +25,10 @@ Bok.niva('fordjupning', {
       id: 'cistrans', titel: 'Knycken beror på vilken sida kedjan fortsätter',
       block: [
         { typ: 'rubrik', text: 'Cis och trans' },
-        { typ: 'text', text: 'En dubbelbindning går inte att vrida på. Därför spelar det roll på vilken sida av dubbelbindningen kedjan fortsätter. Om båda delarna av kedjan sitter på samma sida kallas formen *cis*, och då får kedjan en knyck. Om de sitter på var sin sida kallas formen *trans*, och då fortsätter kedjan nästan rakt, trots dubbelbindningen.' },
-        { typ: 'text', text: 'Nästan alla omättade fettsyror i växter och fisk är cis. Det beror på att enzymerna som bygger fettsyrorna gör dem så. Vid delvis härdning kan en del dubbelbindningar lossna och sluta sig igen, och då kan de hamna i trans-formen. Små mängder transfett bildas också naturligt i magen hos idisslare, och därför finns lite transfett i mjölk och kött från kor och får. EU:s gräns gäller bara det industriellt framställda transfettet.' },
         // [BILD K5: ny k6-b3, Cis och trans. Modell. Två fettsyrekedjor ritade som sicksacklinjer under varandra, med dubbelbindningen markerad i signaturfärg. Den övre (cis) har kedjan på samma sida och en tydlig knyck. Den nedre (trans) har kedjan på var sin sida och är nästan rak. Alt: ”Två fettsyror med en dubbelbindning var. I cis-formen fortsätter kedjan på samma sida och får en knyck. I trans-formen fortsätter den på var sin sida och blir nästan rak.” Bildtext Fördjupning: ”Samma dubbelbindning, två former. Cis ger en knyck, trans en nästan rak kedja.”]
-        { typ: 'figur', namn: 'bild', bild: 'img/k6-b3.svg', bredd: 600, hojd: 348, beskrivning: 'Två fettsyror med en dubbelbindning var. I cis-formen fortsätter kedjan på samma sida och får en knyck. I trans-formen fortsätter den på var sin sida och blir nästan rak.', bildtext: 'Samma dubbelbindning, två former. Cis ger en knyck, trans en nästan rak kedja.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-b3.svg', bredd: 600, hojd: 348, beskrivning: 'Två fettsyror med en dubbelbindning var. I cis-formen fortsätter kedjan på samma sida och får en knyck. I trans-formen fortsätter den på var sin sida och blir nästan rak.', bildtext: 'Samma dubbelbindning, två former. Cis ger en knyck, trans en nästan rak kedja.' },
+        { typ: 'text', text: 'En dubbelbindning går inte att vrida på. Därför spelar det roll på vilken sida av dubbelbindningen kedjan fortsätter. Om båda delarna av kedjan sitter på samma sida kallas formen *cis*, och då får kedjan en knyck. Om de sitter på var sin sida kallas formen *trans*, och då fortsätter kedjan nästan rakt, trots dubbelbindningen.' },
+        { typ: 'text', text: 'Nästan alla omättade fettsyror i växter och fisk är cis. Det beror på att enzymerna som bygger fettsyrorna gör dem så. Vid delvis härdning kan en del dubbelbindningar lossna och sluta sig igen, och då kan de hamna i trans-formen. Små mängder transfett bildas också naturligt i magen hos idisslare, och därför finns lite transfett i mjölk och kött från kor och får. EU:s gräns gäller bara det industriellt framställda transfettet.' }
       ]
     },
     {
