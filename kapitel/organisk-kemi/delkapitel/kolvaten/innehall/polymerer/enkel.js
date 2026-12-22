@@ -31,7 +31,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En ensam länk är liten. Men tusentals likadana länkar kopplade efter varandra blir något långt, böjligt och starkt.' },
         { typ: 'text', text: 'Länkarna är monomererna. Kedjan är polymermolekylen. Varje länk är likadan som alla andra. Det är just upprepningen som gör det till en polymer.' },
         // [BILD D1: befintlig k2-d1, Monomer och polymer. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-d1.svg', bredd: 760, hojd: 270, beskrivning: 'Överst fem likadana fristående enheter med lediga bindningar åt sidorna, märkta monomerer. Under dem samma fem enheter sammankopplade till en kedja som fortsätter åt höger, märkt polymer.', bildtext: 'Många likadana små delar kopplas samman till en enda lång molekyl.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-d1.svg', bredd: 760, hojd: 224, beskrivning: 'Överst fem likadana fristående enheter med lediga bindningar åt sidorna, märkta monomerer. Under dem samma fem enheter sammankopplade till en kedja som fortsätter åt höger, märkt polymer.', bildtext: 'Många likadana små delar kopplas samman till en enda lång molekyl.' },
         { typ: 'rubrik', text: 'Naturen kom först' },
         { typ: 'text', text: 'Polymerer är ingen mänsklig uppfinning. Cellulosa i växternas cellväggar och stärkelse i potatis är polymerer av glukos, samma druvsocker som bildas vid fotosyntesen. Proteiner är polymerer av aminosyror. Mer om dem läser du i delkapitlet om livets molekyler.' },
         { typ: 'rubrik', text: 'Långa molekyler ger sega material' },
@@ -55,7 +55,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Ingen kolatom får fler än fyra bindningar. Varje kolatom har fortfarande exakt fyra. Det enda som ändras är vart de pekar.' },
         { typ: 'text', text: 'Processen kallas *polymerisation*.' },
         // [BILD D2: befintlig k2-d2, Eten polymeriserar. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-d2.svg', bredd: 760, hojd: 400, beskrivning: 'Överst tre etenmolekyler, var och en med en dubbelbindning där det ena strecket är grönt. Under dem samma tre molekyler sammankopplade till en kedja, där de gröna strecken nu sitter mellan molekylerna i stället för inom dem.', bildtext: 'Följ de gröna strecken. De försvinner inte — de flyttar och binder ihop molekylerna.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-d2.svg', bredd: 760, hojd: 380, beskrivning: 'Överst tre etenmolekyler, var och en med en dubbelbindning där det ena strecket är grönt. Under dem samma tre molekyler sammankopplade till en kedja, där de gröna strecken nu sitter mellan molekylerna i stället för inom dem.', bildtext: 'Följ de gröna strecken. De försvinner inte — de flyttar och binder ihop molekylerna.' },
         { typ: 'rubrik', text: 'Dubbelbindningen behövs' },
         { typ: 'text', text: 'Alkanerna är mättade. Alla bindningar är enkla, och alla platser är upptagna av väte. En alkan har ingenting över, och kan därför inte kopplas ihop på det här sättet.' },
         { typ: 'text', text: 'Alkenerna är omättade. Dubbelbindningen kan öppnas, och det är den som gör polymerisationen möjlig. Det är samma sak som händer när eten och vätgas blir etan, som du läste om i förra texten.' },
@@ -74,7 +74,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Polyeten görs av eten. Polypropen görs av propen. Polystyren görs av styren. PVC görs av vinylklorid och skiljer sig från de andra tre, eftersom den också innehåller kloratomer.' },
         { typ: 'text', text: 'Resultatet blir plaster som är helt olika. En är mjuk och böjlig. En annan är styv och hård. En tredje går att dra ut till trådar som kan vävas till tyg.' },
         // [BILD D3: befintlig k2-d3, Fyra vanliga plaster. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-d3.svg', bredd: 760, hojd: 266, beskrivning: 'En tabell med fyra plaster. För varje plast står förkortningen, vilken monomer den tillverkas av, och vad den används till. PVC-raden är markerad och innehåller även klor.', bildtext: 'Fyra vanliga plaster. Det är monomeren som avgör vad plasten blir.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-d3.svg', bredd: 760, hojd: 328, beskrivning: 'En tabell med fyra plaster. För varje plast står förkortningen, vilken monomer den tillverkas av, och vad den används till. PVC-raden är markerad och innehåller även klor.', bildtext: 'Fyra vanliga plaster. Det är monomeren som avgör vad plasten blir.' },
         { typ: 'rubrik', text: 'Plasten går att smälta om' },
         { typ: 'text', text: 'Polyeten, polypropen och polystyren mjuknar när de värms upp. Då går plasten att forma om. När den kyls blir den fast igen. Därför går de här plasterna att smälta ner och göra om till något nytt.' },
         { typ: 'rubrik', text: 'Plast bryts ner långsamt' },

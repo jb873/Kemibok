@@ -37,7 +37,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'En kolatom som sitter mitt i en längre kedja binder åt två håll. Då är bara två bindningar kvar till väte.' },
         { typ: 'text', text: 'Väteatomerna fyller alltså ut det som blir över. Vet du hur kolatomerna sitter, kan du räkna ut hur många väteatomer molekylen har.' },
         // [BILD B1: befintlig k2-b1, Kolstommen och väteatomerna. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-b1.svg', bredd: 760, hojd: 260, beskrivning: 'Metan och butan ritade som strukturformler. Kolatomerna och bindningarna mellan dem är markerade i grönt som en stomme, väteatomerna i grått runt omkring. Vid varje kolatom i butan står hur många väteatomer den bär.', bildtext: 'Kolatomerna bildar stommen. Väteatomerna fyller ut de bindningar som blir över.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-b1.svg', bredd: 760, hojd: 203, beskrivning: 'Metan och butan ritade som strukturformler. Kolatomerna och bindningarna mellan dem är markerade i grönt som en stomme, väteatomerna i grått runt omkring. Vid varje kolatom i butan står hur många väteatomer den bär.', bildtext: 'Kolatomerna bildar stommen. Väteatomerna fyller ut de bindningar som blir över.' },
         { typ: 'rubrik', text: 'Kolväten finns i bränslen' },
         { typ: 'text', text: 'Många bränslen består mest av kolväten. Naturgas är nästan bara metan. Gasol innehåller propan och butan.' },
         { typ: 'text', text: 'Men bensin och diesel är inte ett enda ämne. De är blandningar av många olika kolväten, med olika långa kedjor. Hur blandningarna görs av råolja läser du om i delkapitlet om fossila bränslen.' }
@@ -87,7 +87,7 @@ Bok.niva('enkel', {
           'Räkna ihop. Fyra kolatomer och tio väteatomer ger summaformeln \\(\\ce{C4H10}\\)⁠.'
         ] },
         // [BILD B4: befintlig k2-b4, Så ritar du en strukturformel. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-b4.svg', bredd: 894, hojd: 262, beskrivning: 'Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀.', bildtext: 'Fyra steg från namnet till den färdiga strukturformeln.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-b4.svg', bredd: 520, hojd: 370, beskrivning: 'Fyra numrerade steg för att rita butans strukturformel: först fyra kolatomer, sedan bindningarna, sedan väteatomerna, sist summaformeln C₄H₁₀.', bildtext: 'Fyra steg från namnet till den färdiga strukturformeln.' },
         { typ: 'text', text: 'Metoden fungerar för alla alkaner. Det enda som ändras är hur många kolatomer du börjar med.' },
         { typ: 'rubrik', text: 'Kontrollräkna strecken' },
         { typ: 'text', text: 'Det finns en regel som alltid gäller. Varje kolatom ska ha fyra streck. Varje väteatom ska ha ett. Räkna strecken runt en kolatom i taget. Blir det inte fyra är något fel.' },

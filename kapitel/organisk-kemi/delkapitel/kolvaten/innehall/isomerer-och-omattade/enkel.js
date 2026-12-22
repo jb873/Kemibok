@@ -29,7 +29,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Det ena sättet är en rak kedja: alla fyra kolatomer efter varandra. Den formen kallas n-butan, där n står för normal.' },
         { typ: 'text', text: 'Det andra sättet är en grenad kedja: tre kolatomer på rad, och den fjärde sitter fast på mittenkolatomen som en gren. Den formen kallas isobutan.' },
         // [BILD C1: befintlig k2-c1, n-butan och isobutan. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-c1.svg', bredd: 760, hojd: 340, beskrivning: 'Två strukturformler. Till vänster butan som en rak kedja av fyra kolatomer, till höger som en grenad kedja där den fjärde kolatomen sitter som en gren på mitten. Under båda står summaformeln C₄H₁₀.', bildtext: 'Samma fyra kolatomer och samma tio väteatomer — men två olika ämnen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-c1.svg', bredd: 760, hojd: 314, beskrivning: 'Två strukturformler. Till vänster butan som en rak kedja av fyra kolatomer, till höger som en grenad kedja där den fjärde kolatomen sitter som en gren på mitten. Under båda står summaformeln C₄H₁₀.', bildtext: 'Samma fyra kolatomer och samma tio väteatomer — men två olika ämnen.' },
         { typ: 'rubrik', text: 'Samma formel, olika ämnen' },
         { typ: 'text', text: 'Räkna atomerna i båda molekylerna. Fyra kolatomer i båda. Tio väteatomer i båda. Summaformeln blir alltså \\(\\ce{C4H10}\\) för dem båda.' },
         { typ: 'text', text: 'Men strukturformlerna ser olika ut, eftersom atomerna sitter ihop på olika sätt. Och det räcker för att det ska bli två olika ämnen.' },
@@ -59,7 +59,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Det ger två olika ämnen. Det första heter 1-⁠buten och det andra 2-⁠buten. Siffran visar var dubbelbindningen sitter. Båda har summaformeln \\(\\ce{C4H8}\\)⁠, så de är isomerer.' },
         { typ: 'text', text: 'Samma sak går att göra med en trippelbindning. Då heter ämnena 1-⁠butyn och 2-⁠butyn.' },
         // [BILD C2: befintlig k2-c2, Etan, eten och etyn. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 260, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-c2.svg', bredd: 760, hojd: 208, beskrivning: 'Tre molekyler med två kolatomer vardera. Etan har ett streck mellan kolatomerna och tre väteatomer på var, eten har två streck och två väteatomer, etyn har tre streck och en väteatom. Under varje molekyl står namnet och summaformeln.', bildtext: 'Samma två kolatomer i alla tre. Ju fler streck mellan dem, desto färre väteatomer får plats.' }
       ]
     },
     {
@@ -91,7 +91,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Eten används också för att få frukt att mogna. Bananer plockas omogna och får mogna med eten när de har kommit fram till affären.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: isomerer har samma summaformel men olika strukturformel, och omättade kolväten har dubbel- eller trippelbindningar som kan öppnas så att fler atomer fäster.' },
         // [BILD C3: befintlig k2-c3, Tre serier kolväten. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k2-c3.svg', bredd: 760, hojd: 250, beskrivning: 'En tabell med tre rader för alkaner, alkener och alkyner. Kolumnerna visar namnändelse, bindningen mellan kolatomerna ritad som ett, två eller tre streck, den allmänna formeln, och ett exempel med två kolatomer.', bildtext: 'Tre serier kolväten. Det enda som skiljer dem är bindningen mellan kolatomerna.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k2-c3.svg', bredd: 760, hojd: 266, beskrivning: 'En tabell med tre rader för alkaner, alkener och alkyner. Kolumnerna visar namnändelse, bindningen mellan kolatomerna ritad som ett, två eller tre streck, den allmänna formeln, och ett exempel med två kolatomer.', bildtext: 'Tre serier kolväten. Det enda som skiljer dem är bindningen mellan kolatomerna.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

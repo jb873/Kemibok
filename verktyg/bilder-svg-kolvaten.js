@@ -108,14 +108,14 @@ function modell(n, cx, cy, o = {}) {
   ut += ritaStruktur(m1, { ...stil, tag: 'data-molekyl="metan"' });
   ut += ritaStruktur(m4, { ...stil, tag: 'data-molekyl="butan"' });
   // antal väten per kolatom i butan
-  m4.atomer.filter(a => a.typ === 'C').forEach(c => { const n = m4.atomer.filter(a => a.typ === 'H' && a.c === c.c).length; ut += `  <rect x="${c.x - 11}" y="${c.y + 44}" width="22" height="22" rx="4" fill="${SIGN}" fill-opacity="0.15" stroke="none"/>\n` + txt(c.x, c.y + 60, String(n), `font-size="14" fill="${SIGN}" font-weight="bold" data-antal="${n}"`); });
+  m4.atomer.filter(a => a.typ === 'C').forEach(c => { const n = m4.atomer.filter(a => a.typ === 'H' && a.c === c.c).length; ut += `  <rect x="${c.x - 14}" y="${c.y + 42}" width="28" height="28" rx="4" fill="${SIGN}" fill-opacity="0.15" stroke="none"/>\n` + txt(c.x, c.y + 63, String(n), `font-size="18.5" fill="${SIGN}" font-weight="bold" data-antal="${n}"`); });
   ut += txt(120, 200, 'metan, ' + formel('CH₄'), 'font-size="17"') + txt(330 + 1.5 * DX, 200, 'butan, ' + formel('C₄H₁₀'), 'font-size="17"');
   ut += txt(W / 2, HH - 18, 'Grön stomme av kol – grått väte fyller ut de bindningar som blir över.', 'font-size="17" font-weight="bold"');
   skriv('k2-b1.svg', W, HH, 'Metan och butan som strukturformler. Kolatomerna och strecken mellan dem är gröna, väteatomerna gråa. Under varje kolatom i butan står hur många väteatomer den bär: tre, två, två, tre', ut);
 }
 
 // ---------- B2. Alkanserien som trappa (omritad efter rättelse 2026-09-15, doc/leveranser/kolvaten/rattelse-b2.md) ----------
-// Strukturformlerna ritas med samma rutin och samma värden som B3 (alkan(): DX 46, ritaStruktur(): fontsize 19). Den
+// Strukturformlerna ritas med samma rutin och samma värden som B3 (alkan(): DX 46, ritaStruktur(): fontsize 22, till 2026-12-22 19). Den
 // tillkomna kolatomen, dess två väten och de tre strecken som hör till dem i signaturfärg – ingen ruta, ingen platta.
 // Tre kolumner: namn, strukturformel, summaformel (molekylformel före 2026-12-18). Ingen "+ CH₂", ingen fetad rad. Metanraden utan markering.
 {
@@ -127,7 +127,7 @@ function modell(n, cx, cy, o = {}) {
     const m = alkan(n, x0, y);
     const sista = n - 1;   // den tillkomna kolatomen med sina två väten upp och ner
     const arMark = a => r > 0 && ((a.typ === 'C' && a.c === sista) || (a.typ === 'H' && a.c === sista && a.x === m.atomer[sista].x));
-    ut += ritaStruktur(m, { tag: `data-rad="${r}"`, mark: arMark, fontsize: 19 });
+    ut += ritaStruktur(m, { tag: `data-rad="${r}"`, mark: arMark });
     ut += txt(150, y + 7, namn[r], 'font-size="18" text-anchor="end"');
     ut += txt(W - 60, y + 7, formel(form[r]), 'font-size="22" text-anchor="end"');
   }
@@ -147,7 +147,7 @@ function modell(n, cx, cy, o = {}) {
     ut += txt((KOLX[0] + KOLX[1]) / 2, y + 6, namn[r], 'font-size="18"');
     ut += txt((KOLX[1] + KOLX[2]) / 2, y + 7, formel(form[r]), 'font-size="22"');
     const m = alkan(n, (KOLX[2] + KOLX[3]) / 2 - (n - 1) * DX / 2, y);
-    ut += ritaStruktur(m, { tag: `data-rad="${r}" data-kolumn="struktur"`, fontsize: 19 });
+    ut += ritaStruktur(m, { tag: `data-rad="${r}" data-kolumn="struktur"` });
     ut += modell(n, (KOLX[3] + KOLX[4]) / 2, y, { tag: `data-rad="${r}" data-kolumn="modell"` }).svg;
     if (r < 3) ut += linje(20, TOP + (r + 1) * RH, W - 20, TOP + (r + 1) * RH, INK, 0.8);
   }
@@ -155,24 +155,26 @@ function modell(n, cx, cy, o = {}) {
 }
 
 // ---------- B4. Så ritar du en strukturformel (fyra rutor) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): rutorna står två och två (2 × 2) i stället för fyra i rad, så att
+// figuren blir 520 bred och texten 15 räcker (k = 0,94). Innehållet i rutorna är detsamma.
 {
-  const RB = 205, G = 14, W = 4 * RB + 3 * G + 2 * 16, HH = 262;
+  const RB = 240, RH = 165, G = 16, M = 12, W = 2 * RB + G + 2 * M, HH = 2 * RH + G + 2 * M;
   let ut = '';
   const steg = ['Rita kolatomerna', 'Sätt ut bindningarna', 'Fyll på med väte', 'Räkna ihop'];
   const under = ['butan = fyra kolatomer', 'ett streck mellan varje par', 'fyra streck på varje kolatom', '4 kolatomer, 10 väteatomer'];
   for (let i = 0; i < 4; i++) {
-    const x = 16 + i * (RB + G), cx = x + RB / 2, y = 22;
-    ut += `  <rect x="${x}" y="${y}" width="${RB}" height="${HH - 44}" rx="8" fill="none" stroke="${INK}" stroke-width="1.2" data-ruta="${i + 1}"/>\n`;
+    const x = M + (i % 2) * (RB + G), cx = x + RB / 2, y = M + Math.floor(i / 2) * (RH + G);
+    ut += `  <rect x="${x}" y="${y}" width="${RB}" height="${RH}" rx="8" fill="none" stroke="${INK}" stroke-width="1.2" data-ruta="${i + 1}"/>\n`;
     ut += cirkel(x + 20, y + 20, 13, SIGN, SIGN, 1) + txt(x + 20, y + 25, String(i + 1), 'font-size="15" fill="#ffffff" font-weight="bold"');
     ut += txt(cx + 12, y + 25, steg[i], 'font-size="15" font-weight="bold"');
-    const my = 128, x0 = cx - 1.5 * DX, tag = `data-ruta="${i + 1}"`;
+    const my = y + 88, x0 = cx - 1.5 * DX, tag = `data-ruta="${i + 1}"`;
     // strukturformlerna skalas ner (0.8) kring rutans mitt så att ändvätena ryms i rutan
     const g = inre => `  <g transform="translate(${r2(cx)} ${my}) scale(0.8) translate(${r2(-cx)} ${-my})">\n${inre}  </g>\n`;
     if (i === 0) { const m = alkan(4, x0, my, false); m.bind = []; ut += g(ritaStruktur(m, { tag })); }
     else if (i === 1) { ut += g(ritaStruktur(alkan(4, x0, my, false), { tag })); }
     else if (i === 2) { ut += g(ritaStruktur(alkan(4, x0, my), { tag, mark: a => a.typ === 'H' })); }
     else { ut += txt(cx, my + 14, formel('C₄H₁₀'), `font-size="44" ${tag}`); }
-    ut += txt(cx, HH - 40, under[i], `font-size="${i === 3 ? 15 : 14}" font-style="italic"`);
+    ut += txt(cx, y + RH - 16, under[i], 'font-size="15" font-style="italic"');
   }
   skriv('k2-b4.svg', W, HH, 'Fyra numrerade rutor. Ett: fyra kolatomer i rad. Två: streck mellan dem. Tre: gröna väteatomer på alla lediga platser, tio stycken. Fyra: summaformeln C4H10', ut);
 }
@@ -213,40 +215,43 @@ const tunnPil = (x1, y1, x2, y2, farg, bredd = 1.4, extra = '') => {   // smal k
 // Tio kokpunkter (ordern §4, tabellen), rumstemperaturlinje 20 °C mellan butan och pentan, färgfält gas 1–4 /
 // vätska 5–10 / fast "17 och uppåt" (utan punkt; 18 före 2026-12-18: heptadekan, C₁₇, smälter vid 22 °C). Varje punkt bär data-amne/data-c/data-kp så att värdena läses ur filen.
 const KOKPUNKTER = [['metan', -162], ['etan', -89], ['propan', -42], ['butan', -0.5], ['pentan', 36], ['hexan', 69], ['heptan', 98], ['oktan', 126], ['nonan', 151], ['dekan', 174]];
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 19 (k = 493/780 ger 12,0 px). Siffrorna för antalet kolatomer
+// står under axeln (förut ovanför, där de låg mot metanpunkten), och namnen står i två förskjutna rader, så att de ryms i 19.
 {
-  const W = 780, HH = 400, X0 = 96, DXP = 54, XF = X0 + 10 * DXP + 40, YT = 36, YB = 318, TMIN = -190, TMAX = 200;
+  const F = 19, W = 780, X0 = 134, DXP = 52, XF = X0 + 10 * DXP + 44, YT = 36, YB = 318, TMIN = -190, TMAX = 200;
+  const NY = YB + 23, N1 = YB + 46, N2 = YB + 68, FY = YB + 80, FH = 26, HH = FY + FH + 34;
   const px = i => X0 + (i - 1) * DXP, py = t => YB - (t - TMIN) * (YB - YT) / (TMAX - TMIN);
   const tal = t => String(t).replace('-', '−').replace('.', ',');
+  const fs_ = `font-size="${F}"`;
   let ut = '';
   // färgfält under axeln: gas (grått), vätska (ljusblå), fast (kol, svag)
-  const FY = YB + 30, FH = 24;
-  ut += `  <rect x="${px(1) - 24}" y="${FY}" width="${px(4) - px(1) + 48}" height="${FH}" rx="4" fill="${GRA}" fill-opacity="0.22" stroke="none" data-falt="gas"/>\n` + txt((px(1) + px(4)) / 2, FY + 17, 'gas', 'font-size="13" font-style="italic"');
-  ut += `  <rect x="${px(5) - 24}" y="${FY}" width="${px(10) - px(5) + 48}" height="${FH}" rx="4" fill="${VATSKA}" fill-opacity="0.5" stroke="none" data-falt="vatska"/>\n` + txt((px(5) + px(10)) / 2, FY + 17, 'vätska', 'font-size="13" font-style="italic"');
-  ut += `  <rect x="${XF - 30}" y="${FY}" width="60" height="${FH}" rx="4" fill="${KOL}" fill-opacity="0.22" stroke="none" data-falt="fast"/>\n` + txt(XF, FY + 17, 'fast', 'font-size="13" font-style="italic"');
+  ut += `  <rect x="${px(1) - 26}" y="${FY}" width="${px(4) - px(1) + 52}" height="${FH}" rx="4" fill="${GRA}" fill-opacity="0.22" stroke="none" data-falt="gas"/>\n` + txt((px(1) + px(4)) / 2, FY + 19, 'gas', `${fs_} font-style="italic"`);
+  ut += `  <rect x="${px(5) - 26}" y="${FY}" width="${px(10) - px(5) + 52}" height="${FH}" rx="4" fill="${VATSKA}" fill-opacity="0.5" stroke="none" data-falt="vatska"/>\n` + txt((px(5) + px(10)) / 2, FY + 19, 'vätska', `${fs_} font-style="italic"`);
+  ut += `  <rect x="${XF - 34}" y="${FY}" width="68" height="${FH}" rx="4" fill="${KOL}" fill-opacity="0.22" stroke="none" data-falt="fast"/>\n` + txt(XF, FY + 19, 'fast', `${fs_} font-style="italic"`);
   // axlar, y-skala
   ut += linje(X0 - 40, YB, XF + 34, YB, INK, 1.4) + linje(X0 - 40, YT - 6, X0 - 40, YB, INK, 1.4);
-  for (let t = -150; t <= 150; t += 50) { ut += linje(X0 - 44, py(t), X0 - 40, py(t), INK, 1) + txt(X0 - 48, py(t) + 4, tal(t) + ' °C', 'font-size="11" text-anchor="end"'); }
-  ut += txt(X0 - 40, YT - 14, 'kokpunkt', 'font-size="13" font-style="italic"');
+  for (let t = -150; t <= 150; t += 50) { ut += linje(X0 - 44, py(t), X0 - 40, py(t), INK, 1) + txt(X0 - 48, py(t) + 6, tal(t) + ' °C', `${fs_} text-anchor="end"`); }
+  ut += txt(X0 - 40, YT - 14, 'kokpunkt', `${fs_} font-style="italic"`);
   // avbrott mellan dekan och "17 och uppåt"
   ut += `  <path d="M${px(10) + 30} ${YB + 6} l6 -12 l6 12" fill="none" stroke="${INK}" stroke-width="1.2"/>\n` + `  <path d="M${px(10) + 42} ${YB + 6} l6 -12 l6 12" fill="none" stroke="${INK}" stroke-width="1.2"/>\n`;
   // rumstemperatur 20 °C – streckad linje över hela plottytan
-  ut += linje(X0 - 40, py(20), XF + 34, py(20), INK, 1.2, `stroke-dasharray="6 5" data-rumstemperatur="20"`) + txt(XF + 34, py(20) - 6, 'rumstemperatur 20 °C', 'font-size="12" font-style="italic" text-anchor="end"');
+  ut += linje(X0 - 40, py(20), XF + 34, py(20), INK, 1.2, `stroke-dasharray="6 5" data-rumstemperatur="20"`) + txt(XF + 34, py(20) - 7, 'rumstemperatur 20 °C', `${fs_} font-style="italic" text-anchor="end"`);
   // kurva och punkter
   ut += `  <polyline points="${KOKPUNKTER.map(([, t], i) => `${r2(px(i + 1))},${r2(py(t))}`).join(' ')}" fill="none" stroke="${SIGN}" stroke-width="2.2" stroke-linejoin="round"/>\n`;
   KOKPUNKTER.forEach(([namn, t], i) => {
     const x = px(i + 1), y = py(t);
     ut += cirkel(x, y, 5, SIGN, INK, 1.2, `data-amne="${namn}" data-c="${i + 1}" data-kp="${t}"`);
-    ut += txt(x + (i < 4 ? 10 : 0), y - (i < 4 ? -4 : 11), tal(t), `font-size="11" ${i < 4 ? 'text-anchor="start"' : ''}`);
-    ut += txt(x, YB + 16, namn, 'font-size="12"') + linje(x, YB, x, YB + 4, INK, 1);
-    ut += txt(x, YB - 8, String(i + 1), `font-size="10" fill="${GRA}"`);
+    ut += txt(x + (i < 4 ? 10 : 0), y - (i < 4 ? -6 : 11), tal(t), `${fs_} ${i < 4 ? 'text-anchor="start"' : ''}`);
+    ut += linje(x, YB, x, YB + 4, INK, 1) + txt(x, NY, String(i + 1), `${fs_} fill="${GRA}"`);
+    ut += txt(x, i % 2 ? N2 : N1, namn, fs_);
   });
-  ut += txt(XF, YB + 16, '17 och uppåt', 'font-size="12"') + linje(XF, YB, XF, YB + 4, INK, 1) + txt(XF, YB - 8, '17+', `font-size="10" fill="${GRA}"`);
-  ut += txt((px(1) + XF) / 2, HH - 6, 'antal kolatomer', 'font-size="13" font-style="italic"');
+  ut += linje(XF, YB, XF, YB + 4, INK, 1) + txt(XF, NY, '17+', `${fs_} fill="${GRA}"`) + txt(XF, N1, '17 och uppåt', fs_);
+  ut += txt((px(1) + XF) / 2, HH - 6, 'antal kolatomer', `${fs_} font-style="italic"`);
   skriv('k2-b7.svg', W, HH, 'En kurva som visar kokpunkten för de tio första alkanerna. Kokpunkten stiger stadigt från metan vid minus 162 grader till dekan vid 174 grader. En streckad linje vid 20 grader markerar rumstemperatur. Under axeln visar färgfält att de fyra första är gaser och de följande vätskor, och längst till höger att alkaner med sjutton kolatomer eller fler är fasta', ut);
 }
 
 // ---------- C1. n-butan och isobutan (avsnitt 3, arbetsorder 3 2026-09-15; spec i bildrutan) ----------
-// Samma ritrutin och värden som B3/B4 (alkan()/ritaStruktur(), DX 46, fontsize 19). Isobutan: tre kolatomer i rad och
+// Samma ritrutin och värden som B3/B4 (alkan()/ritaStruktur(), DX 46, fontsize 22, till 2026-12-22 19). Isobutan: tre kolatomer i rad och
 // den fjärde som gren uppåt från MITTENKOLATOMEN (ordern §3), väten 3-1-3 på raden och 3 på grenen.
 function isobutan(x0, y) {
   const atomer = [], bind = [];
@@ -264,8 +269,8 @@ function isobutan(x0, y) {
   const W = 760, HH = 340, K = W / 2, y = 168;
   let ut = '';
   const m1 = alkan(4, K * 0.5 - 1.5 * DX, y), m2 = isobutan(K * 1.5 - DX, y);
-  ut += ritaStruktur(m1, { tag: 'data-molekyl="n-butan"', fontsize: 19 });
-  ut += ritaStruktur(m2, { tag: 'data-molekyl="isobutan"', fontsize: 19 });
+  ut += ritaStruktur(m1, { tag: 'data-molekyl="n-butan"' });
+  ut += ritaStruktur(m2, { tag: 'data-molekyl="isobutan"' });
   ut += linje(K, 30, K, HH - 20, SIGN, 1.2, 'data-skiljelinje="1"');
   // n-butan kokar vid −0,5 °C (0 °C före 2026-12-18, arbetsordern Kap2-D2-A-D), som i text B
   [['n-butan', 'C₄H₁₀', '−0,5 °C', K * 0.5], ['isobutan', 'C₄H₁₀', '−12 °C', K * 1.5]].forEach(([namn, f, kp, x]) => {
@@ -308,10 +313,11 @@ function isobutan(x0, y) {
 // nedsänkta index och kursivt n – MathJax når inte in i en extern SVG; löptextens formler sätts med \(…\)), exempel med två
 // kolatomer där väteantalet 6, 4, 2 är fetare och kolumnen har en tunn lodrät markering i signaturfärg.
 {
-  const KOLX = [0, 130, 230, 380, 540, 760], W = KOLX[5], RH = 64, TOP = 46, HH = TOP + 3 * RH + 12;
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): rubrikerna i 18,5, de långa på två rader (förut en rad i 14).
+  const KOLX = [0, 130, 230, 380, 540, 760], W = KOLX[5], RH = 64, TOP = 68, HH = TOP + 3 * RH + 12;
   let ut = '';
   const mitt = i => (KOLX[i] + KOLX[i + 1]) / 2;
-  ['Serie', 'Ändelse', 'Bindning mellan kolatomerna', 'Allmän formel', 'Exempel, två kolatomer'].forEach((t, i) => { ut += txt(mitt(i), 28, t, `font-size="14" font-style="italic" fill="${SIGN}"`); });
+  ['Serie', 'Ändelse', 'Bindning mellan|kolatomerna', 'Allmän|formel', 'Exempel, två|kolatomer'].forEach((t, i) => { const d = t.split('|'); d.forEach((rad, k) => { ut += txt(mitt(i), d.length === 1 ? 46 : 24 + k * 22, rad, `font-size="18.5" font-style="italic" fill="${SIGN}"`); }); });
   ut += linje(16, TOP - 8, W - 16, TOP - 8, INK, 1.4);
   // allmän formel: C<sub>n</sub>H<sub>2n+2</sub> med kursivt n
   const allman = ix => `C<tspan font-size="0.7em" dy="0.3em" font-style="italic">n</tspan><tspan dy="-0.21em">H</tspan><tspan font-size="0.7em" dy="0.3em">${ix.replace(/n/g, '<tspan font-style="italic">n</tspan>')}</tspan>`;
@@ -405,20 +411,24 @@ function isobutan(x0, y) {
 
 // ---------- D3. Fyra vanliga plaster (avsnitt 4; tabell, ren text) ----------
 {
-  const KOLX = [0, 175, 275, 395, 760], W = KOLX[4], RH = 44, TOP = 46, HH = TOP + 4 * RH + 44;
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5; användningarna bryts efter ett komma när raden blir
+  // längre än 34 tecken, och raderna är 60 höga (förut 44, med användningarna i 14 på en rad).
+  const KOLX = [0, 175, 275, 395, 760], W = KOLX[4], RH = 60, TOP = 46, HH = TOP + 4 * RH + 44, F = 18.5;
+  const bryt = t => t.split(', ').reduce((d, o) => { const s = d[d.length - 1]; if (s && (s + ', ' + o).length <= 34) d[d.length - 1] = s + ', ' + o; else d.push(o); return d; }, []).map((x, i, a) => x + (i < a.length - 1 ? ',' : ''));
   let ut = '';
   const mitt = i => (KOLX[i] + KOLX[i + 1]) / 2;
-  ['Plast', 'Förkortning', 'Monomer', 'Används till'].forEach((t, i) => { ut += txt(i === 3 ? KOLX[3] + 12 : mitt(i), 28, t, `font-size="14" font-style="italic" fill="${SIGN}" ${i === 3 ? 'text-anchor="start"' : ''}`); });
+  ['Plast', 'Förkortning', 'Monomer', 'Används till'].forEach((t, i) => { ut += txt(i === 3 ? KOLX[3] + 12 : mitt(i), 28, t, `font-size="${F}" font-style="italic" fill="${SIGN}" ${i === 3 ? 'text-anchor="start"' : ''}`); });
   ut += linje(16, TOP - 8, W - 16, TOP - 8, INK, 1.4);
   const rader = [['Polyeten', 'PE', 'eten', 'plastpåsar, flaskor, plastfilm, förpackningar'], ['Polypropen', 'PP', 'propen', 'matförpackningar, plastlådor, rep, textilfibrer'], ['Polystyren', 'PS', 'styren', 'engångsprodukter, isolering, skyddsförpackningar'], ['Polyvinylklorid', 'PVC', 'vinylklorid', 'rör, golv, kabelisolering']];
   rader.forEach(([plast, fk, mono, anv], r) => {
     const y = TOP + r * RH + RH / 2, tag = `data-rad="${r + 1}"`;
     if (fk === 'PVC') ut += `  <rect x="16" y="${TOP + r * RH + 3}" width="${W - 32}" height="${RH - 6}" rx="4" fill="${SIGN}" fill-opacity="0.10" stroke="none" data-markering="pvc"/>\n` + linje(19, TOP + r * RH + 4, 19, TOP + (r + 1) * RH - 4, SIGN, 3, 'data-markering="pvc"');
-    ut += txt(mitt(0), y + 6, plast, `font-size="16" data-kolumn="plast" ${tag}`) + txt(mitt(1), y + 6, fk, `font-size="16" data-kolumn="forkortning" ${tag}`) + txt(mitt(2), y + 6, mono, `font-size="16" data-kolumn="monomer" ${tag}`) + txt(KOLX[3] + 12, y + 6, anv, `font-size="14" text-anchor="start" data-kolumn="anvands" ${tag}`);
+    ut += txt(mitt(0), y + 6, plast, `font-size="${F}" data-kolumn="plast" ${tag}`) + txt(mitt(1), y + 6, fk, `font-size="${F}" data-kolumn="forkortning" ${tag}`) + txt(mitt(2), y + 6, mono, `font-size="${F}" data-kolumn="monomer" ${tag}`);
+    const rd = bryt(anv); rd.forEach((t, k) => { ut += txt(KOLX[3] + 12, y + 6 + (k - (rd.length - 1) / 2) * 22, t, `font-size="${F}" text-anchor="start" data-kolumn="anvands" ${tag}`); });
     if (r < 3) ut += linje(16, TOP + (r + 1) * RH, W - 16, TOP + (r + 1) * RH, INK, 0.8);
   });
   ut += linje(16, TOP + 4 * RH, W - 16, TOP + 4 * RH, INK, 1.4);
-  ut += txt(30, TOP + 4 * RH + 26, 'PVC innehåller även klor.', `font-size="13" font-style="italic" fill="${SIGN}" text-anchor="start" data-not="klor"`);
+  ut += txt(30, TOP + 4 * RH + 26, 'PVC innehåller även klor.', `font-size="${F}" font-style="italic" fill="${SIGN}" text-anchor="start" data-not="klor"`);
   skriv('k2-d3.svg', W, HH, 'En tabell med fyra plaster. För varje plast står förkortningen, vilken monomer den tillverkas av, och vad den används till. PVC-raden är markerad och innehåller även klor', ut);
 }
 
@@ -568,5 +578,10 @@ function kolla(namn, villkor, text) { rapport.push(`${villkor ? 'OK ' : 'FEL'} $
   kolla('D3 förkortning', kol('forkortning').join(',') === 'PE,PP,PS,PVC', kol('forkortning').join(', '));
   kolla('D3 PVC markerad', element(s, e => e['data-markering'] === 'pvc').length === 2 && /data-not="klor"[^>]*>PVC innehåller även klor\./.test(s), 'markering (platta + kant i signaturfärg) på rad 4, not under tabellen');
 }
+// Minst 12 px figurtext på sidan vid 1366 × 768 (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11, Joachim 2026-12-22): lib-svg-bokstav.js
+// textKrav höjer för liten text till gränsen och beskär tom yta över och under, som i Syror och estrar och Livets molekyler.
+// Strukturformlerna har teckengraden 22 (väte 0,86 × 22 = 18,9), så att de klarar gränsen utan att höjas för sig.
+const MINSTA = require('./lib-svg-bokstav.js').textKrav(UT, f => /^k2-.*\.svg$/.test(f));
+console.log('minsta font-size för 12 px: ' + Object.entries(MINSTA).map(([f, v]) => f.replace('.svg', '') + ' ' + v).join(', '));
 console.log(`${antal} SVG skrivna till ${path.relative(path.join(__dirname, '..'), UT)}`);
 console.log(rapport.join('\n'));
