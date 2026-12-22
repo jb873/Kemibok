@@ -4,7 +4,7 @@
 > Läses **tillsammans med** huvuddokumentet, aldrig i stället för.
 > Allt som inte står här följer huvuddokumentet oförändrat.
 
-**Senast uppdaterad:** 2026-12-21 (v1.12)
+**Senast uppdaterad:** 2026-12-22 (v1.13)
 **Gäller:** Kemibok
 **Kräver:** `LEVERANSGUIDE-INNEHALL.md` v2.1 + `KOMPONENTER-INNEHALL.md` v1.0 (Kemi)
 
@@ -175,7 +175,9 @@ All text i en figur, även atombokstäverna i strukturformler, ska bli **minst 1
 
 `textKrav` i `verktyg/lib-svg-bokstav.js` räknar ut kravet för varje figur, höjer för liten text till gränsen och
 beskär figuren till innehållet. Generatorerna för Syror och estrar och Livets molekyler anropar den efter sista figuren.
-Figurerna i Kolatomen, Kolväten, Fossila bränslen och Alkoholer uppfyller inte kravet än; se öppna punkter nr 11.
+Sedan 2026-12-22 anropar också generatorerna för Kolatomen, Kolväten, Fossila bränslen och Alkoholer den, och alla figurer i
+Organisk kemi som står i boken uppfyller kravet (öppen punkt nr 11 löst). Figurer med en skalad grupp (`scale(…)`) räknas med
+skalan: textKrav ser bara font-size, så en nerskalad molekyl ritas i full storlek i stället (k2-b4 är skalad 0,8 och klarar ändå 12 px).
 
 ---
 
@@ -387,12 +389,14 @@ Bygg ingenting på gissningar. Rapportera först, invänta godkännande.
 | 8 | Syror och baser: begreppsbankens förklaring av *katalysator* (försurning avsnitt 3) beskriver bilens katalysator, inte begreppet | Rättas när Syror och baser förs över till bokformatet (Joachim 2026-12-19). |
 | 9 | ~~Livets molekyler: alla tolv figurer (k6-m1 – k6-m12) har för liten text på sidan~~ | Löst 2026-12-21 (arbetsordern Kap2-D6-A-F): alla figurer omritade, minsta text på sidan 12,2 px; k6-m3 och k6-m7 delade i två (k6-m3b, k6-m7b), som k5-l9. |
 | 10 | ~~Formel följd av skiljetecken bryts i webbläsaren~~ | Löst 2026-12-21 i `js/bok-kemi/bok-kemi.js` (§1). |
-| 11 | Figurer i Organisk kemi under 12 px på sidan (§4), uppmätta 2026-12-21. Kolatomen: k1-a4, a8, a9. Kolväten: k2-b1, b2, b3, b4, b6, b7, c1, c2, c3, d1, d2, d3. Fossila bränslen: k3-e1, e3, f1, f2, f3, g1, g2, h1, h2, h3, j1, j2. Alkoholer: k4-k1 – k4-k9 (alla nio). | Minsta text på sidan 5,5–11,4 px; de flesta behöver font-size 18,5–22 i SVG-filen. Ändras inte utan Joachims order. Syror och estrar (k5) och Livets molekyler (k6) uppfyller kravet. |
+| 11 | ~~Figurer i Organisk kemi under 12 px på sidan (§4), uppmätta 2026-12-21.~~ Kolatomen: k1-a4, a8, a9. Kolväten: k2-b1, b2, b3, b4, b6, b7, c1, c2, c3, d1, d2, d3. Fossila bränslen: k3-e1, e3, f1, f2, f3, g1, g2, h1, h2, h3, j1, j2. Alkoholer: k4-k1 – k4-k9 (alla nio). | Minsta text på sidan 5,5–11,4 px; de flesta behöver font-size 18,5–22 i SVG-filen. Löst 2026-12-22 (Joachims order): textKrav i alla fyra generatorerna, bokstavsstilens teckengrad 22, och figurer som inte tålde större text omställda (delarna under varandra, två rader text, k2-b4 i 2 × 2, k3-f3 och k4-k8 utan nerskalning). Livets molekyler (k6) uppfyllde kravet redan; k6-m11, k1-a10, k3-e2 och k3-j3 står inte i boken. |
 
 ---
 
 ## Revisionshistorik
 
+- **v1.13 (2026-12-22):** §4 – generatorerna för Kolatomen, Kolväten, Fossila bränslen och Alkoholer anropar också `textKrav`,
+  och figurerna där uppfyller 12 px-kravet. Öppna punkter: nr 11 löst.
 - **v1.12 (2026-12-21):** §4 – beräkningen av 12 px-kravet flyttad till `textKrav` i `verktyg/lib-svg-bokstav.js`, som
   också Livets molekyler använder. Öppna punkter: nr 9 löst (Livets molekyler omritad), nr 11 utan Livets molekyler.
 - **v1.11 (2026-12-21):** §1 – formeln och skiljetecknet hålls ihop i webbläsaren av `js/bok-kemi/bok-kemi.js`

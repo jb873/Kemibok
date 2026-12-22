@@ -7,7 +7,7 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-22 (v1.14)
+**Senast uppdaterad:** 2026-12-22 (v1.15)
 **Version:** 1.14 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
@@ -1214,7 +1214,7 @@ energibalans) – och får inte betyda något annat än värmestrålning.
 
 **Ett ritsätt per delkapitel.** Organisk kemi 2 *Kolväten* använder **bokstavsstil** genomgående: kolatomer som
 bokstaven C, väteatomer som H, bindningar som streck mellan bokstäverna (k2-b1–b4, c1–c2, d2; ritrutinen i
-`verktyg/bilder-svg-kolvaten.js`, DX 46, teckengrad 19). **Cirkelstilen** – fyllda kolcirklar och väteringar med H
+`verktyg/bilder-svg-kolvaten.js`, DX 46, teckengrad 22; 19 till 2026-12-22, då figurtexten skulle bli minst 12 px på sidan, så att väte-H, 0,86 × 22 = 18,9, räcker i en figur 760 bred; samma teckengrad i Fossila bränslen och Alkoholer). **Cirkelstilen** – fyllda kolcirklar och väteringar med H
 (k1-a3) – hör till Organisk kemi 1 *Kolatomen* och används inte i delkapitel 2. Samma molekyl ska inte ritas på två
 sätt inom ett delkapitel; ska en figur återanvändas mellan delkapitlen ritas den om i det mottagande delkapitlets stil
 (C2 etan/eten/etyn, Joachim 2026-09-15). Kulmodeller (k2-b3, modellkolumnen) är en tredje representation och ingen
@@ -1505,6 +1505,8 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.15 (2026-12-22):** 9.5 – bokstavsstilens teckengrad 22 (förut 19) i Kolväten, Fossila bränslen och Alkoholer, så att
+  atombokstäverna blir minst 12 px på sidan (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11).
 - **v1.14 (2026-12-22):** 9.4 – värmestrålning är karminröd `#a8325e`, skild från solljusets `#e8c547` (Joachim
   2026-12-22, arbetsorder Kap4-D4 Miljöproblem; h4-a1 och h4-a2).
 - **v1.13 (2026-12-21):** Ny 9.6 Kretsloppsbilder – kretsloppet som en sammanhängande väg i ämnets färg (vatten,
