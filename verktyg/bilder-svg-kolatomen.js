@@ -370,19 +370,19 @@ const tunnPil = (x1, y1, x2, y2, farg, bredd = 1.4, extra = '') => {   // smal k
   // rötter
   ut += `  <path d="M${SX} 335 C${SX - 20} 360 ${SX - 60} 370 ${SX - 90} 395 M${SX} 335 C${SX + 10} 365 ${SX + 50} 375 ${SX + 70} 400 M${SX} 335 C${SX - 5} 370 ${SX - 15} 385 ${SX - 20} 405 M${SX} 335 C${SX + 25} 350 ${SX + 45} 352 ${SX + 95} 370" stroke="${SIGN}" stroke-width="2.2" fill="none" stroke-linecap="round"/>\n`;
   // stjälk som kontur (två linjer), bruten där glukosrutan sitter så att rutans bakgrund är pappret
-  const BY = 232, BH = 44, BW = 116;
+  const BY = 228, BH = 52, BW = 136;   // (2026-12-22: större för formeln i 19,5, minst 12 px på sidan)
   ut += `  <path d="M${SX - 7} 335 L${SX - 7} ${BY + BH} M${SX + 7} 335 L${SX + 7} ${BY + BH} M${SX - 7} ${BY} L${SX - 7} 150 C${SX - 7} 130 ${SX - 2} 118 ${SX} 108 M${SX + 7} ${BY} L${SX + 7} 150 C${SX + 7} 130 ${SX + 2} 118 ${SX} 108" stroke="${SIGN}" stroke-width="2.2" fill="none" stroke-linecap="round"/>\n`;
   // fyra blad (konturer med svag fyllning): höger nere, vänster (tar emot kolvägen), höger uppe, vänster uppe – inget över glukosrutan
   const blad = (x, y, sida, l) => { const s = sida === 'v' ? -1 : 1; return `  <path d="M${x} ${y} C${x + s * l * 0.35} ${y - l * 0.35} ${x + s * l * 0.85} ${y - l * 0.45} ${x + s * l} ${y - l * 0.25} C${x + s * l * 0.8} ${y + l * 0.05} ${x + s * l * 0.35} ${y + l * 0.08} ${x} ${y}Z M${x} ${y} L${x + s * l * 0.9} ${y - l * 0.2}" stroke="${SIGN}" stroke-width="2.2" fill="${SIGN}" fill-opacity="0.12" stroke-linejoin="round"/>\n`; };
   ut += blad(SX + 7, 320, 'h', 95) + blad(SX - 7, 200, 'v', 105) + blad(SX + 7, 165, 'h', 90) + blad(SX - 7, 138, 'v', 70);
   // glukosruta i stjälken: ingen fyllning (pappret bakom prickarna, som i luften)
-  ut += `  <rect x="${SX - BW / 2}" y="${BY}" width="${BW}" height="${BH}" rx="6" fill="none" stroke="${INK}" stroke-width="1.3" data-ruta="glukos"/>\n` + txt(SX, BY + 17, formel('C₆H₁₂O₆'), 'font-size="15" font-weight="bold"');
+  ut += `  <rect x="${SX - BW / 2}" y="${BY}" width="${BW}" height="${BH}" rx="6" fill="none" stroke="${INK}" stroke-width="1.3" data-ruta="glukos"/>\n` + txt(SX, BY + 21, formel('C₆H₁₂O₆'), 'font-size="15" font-weight="bold"');
   // kolvägen: sex prickar i luften, prickad hjälplinje in i det övre vänstra bladet och ner i stjälken, sex prickar i rutan
   const LX = 118, LY = 92;
   ut += `  <path d="M${LX + 5 * AV + R + 4} ${LY} C300 92 400 120 ${SX - 7 - 95 * 0.7} ${200 - 105 * 0.28} C${SX - 60} 190 ${SX - 30} 205 ${SX} ${BY - 4}" stroke="${GRA}" stroke-width="1.8" stroke-dasharray="1.5 5" stroke-linecap="round" fill="none" data-hjalplinje="kol"/>\n`;
   for (let i = 0; i < 6; i++) ut += `  <circle cx="${LX + i * AV}" cy="${LY}" r="${R}" fill="${KOL}" data-kol="luft"/>\n`;
-  for (let i = 0; i < 6; i++) ut += `  <circle cx="${SX - 2.5 * AV + i * AV}" cy="${BY + 32}" r="${R}" fill="${KOL}" data-kol="glukos"/>\n`;
-  ut += txt(LX + 2.5 * AV, LY - 22, formel('6 CO₂'), 'font-size="18" font-weight="bold"') + txt(LX + 2.5 * AV, LY + 26, 'från luften', 'font-size="13" font-style="italic"');
+  for (let i = 0; i < 6; i++) ut += `  <circle cx="${SX - 2.5 * AV + i * AV}" cy="${BY + 39}" r="${R}" fill="${KOL}" data-kol="glukos"/>\n`;
+  ut += txt(LX + 2.5 * AV, LY - 22, formel('6 CO₂'), 'font-size="18" font-weight="bold"') + txt(LX + 2.5 * AV, LY + 30, 'från luften', 'font-size="13" font-style="italic"');
   // diskreta konturpilar: vatten upp genom stjälken från marken, ljus in uppifrån, syrgas ut från bladet
   ut += tunnPil(SX, 392, SX, 292, VATSKA, 1.4, 'data-pil="vatten"') + txt(SX - 14, 318, formel('6 H₂O'), 'font-size="13" text-anchor="end"');
   ut += tunnPil(SX - 48, 30, SX - 10, 104, GUL, 1.4, 'data-pil="ljus"') + txt(SX - 56, 24, 'ljusenergi', 'font-size="13" font-style="italic"');
@@ -448,6 +448,14 @@ const tunnPil = (x1, y1, x2, y2, farg, bredd = 1.4, extra = '') => {   // smal k
   const up = (s.match(/<g id="utpil">\n([\s\S]*?)\n  <\/g>/) || [])[1] || '';
   kolla(/stroke-dasharray=/.test(up) && /opacity="0\.45"/.test(up) && /data-langsam="utpil"/.test(up) && !/<text/.test(up), 'utpilen blek (0,45) och streckad, utan etikett');
   console.log(rader.join('\n'));
+}
+
+// Minst 12 px figurtext på sidan vid 1366 × 768 (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11, Joachim 2026-12-22): lib-svg-bokstav.js
+// textKrav höjer för liten text till gränsen och beskär tom yta över och under, som i Syror och estrar och Livets molekyler.
+// Bara de tre figurer som låg under 12 px (a4, a8, a9); de andra är orörda. k1-a10 ritas av lib-kretslopp.js (KOMPONENTER 9.6).
+{
+  const MINSTA = require('./lib-svg-bokstav.js').textKrav(UT, f => ['k1-a4.svg', 'k1-a8.svg', 'k1-a9.svg'].includes(f));
+  console.log('minsta font-size för 12 px: ' + Object.entries(MINSTA).map(([f, v]) => f.replace('.svg', '') + ' ' + v).join(', '));
 }
 
 console.log(`skrev ${antal} svg → ${path.relative(path.join(__dirname, '..'), UT)}`);

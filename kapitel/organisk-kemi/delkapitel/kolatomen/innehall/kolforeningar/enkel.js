@@ -79,7 +79,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Tänk dig sex kolatomer. De kan sitta i en rak rad. De kan sitta i en rad med en gren. De kan sitta i en ring.' },
         { typ: 'text', text: 'Det är lika många atomer i alla tre fallen. Ändå är det olika ämnen, med olika egenskaper. Det är alltså inte bara antalet atomer som bestämmer vad ett ämne är, utan också hur de sitter.' },
         // [BILD A4: befintlig k1-a4, Kedja, gren och ring, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a4.svg', bredd: 760, hojd: 250, beskrivning: 'Tre strukturer av sex kolatomer vardera: en rak kedja, en grenad kedja och en ring. Över dem står att det är sex kolatomer i alla tre.', bildtext: 'Alla tre strukturerna har sex kolatomer. Ändå är det olika ämnen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a4.svg', bredd: 760, hojd: 210, beskrivning: 'Tre strukturer av sex kolatomer vardera: en rak kedja, en grenad kedja och en ring. Över dem står att det är sex kolatomer i alla tre.', bildtext: 'Alla tre strukturerna har sex kolatomer. Ändå är det olika ämnen.' },
         { typ: 'rubrik', text: 'Andra atomer kan kopplas på' },
         { typ: 'text', text: 'Till kolkedjan kan man dessutom byta ut väteatomer mot andra atomer. En syreatom här, en kväveatom där. Varje sådan förändring kan ge ämnet nya egenskaper.' },
         { typ: 'rubrik', text: 'Därför finns det så många kolföreningar' },

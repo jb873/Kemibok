@@ -55,7 +55,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Med kemiska formler skrivs reaktionen:' },
         { typ: 'text', text: '\\[\\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + energi}\\]' },
         // [BILD A9: befintlig k1-a9, Cellandningen, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a9.svg', bredd: 800, hojd: 420, beskrivning: 'En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden.', bildtext: 'Cellandningen frigör den energi som lagrades vid fotosyntesen, och kolatomerna återgår till koldioxid.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a9.svg', bredd: 800, hojd: 309, beskrivning: 'En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden.', bildtext: 'Cellandningen frigör den energi som lagrades vid fotosyntesen, och kolatomerna återgår till koldioxid.' },
         { typ: 'rubrik', text: 'Energin skapas inte i cellandningen, den frigörs' },
         { typ: 'text', text: 'Energin fanns lagrad som kemisk energi i glukosmolekylen. När glukosen reagerar med syrgas och nya ämnen bildas frigörs en del av denna energi, och cellen kan använda den. Den kemiska energin minskar alltså vid cellandningen. Det var solljuset som en gång tillförde energin, vid fotosyntesen. Energin skapas inte och försvinner inte. Den omvandlas från en form till en annan, precis som energiprincipen säger.' },
         { typ: 'text', text: 'Samtidigt händer något viktigt med kolatomerna. De sex kolatomer som fanns i glukosmolekylen hamnar i sex koldioxidmolekyler. Kolet kan därefter återvända till atmosfären.' },

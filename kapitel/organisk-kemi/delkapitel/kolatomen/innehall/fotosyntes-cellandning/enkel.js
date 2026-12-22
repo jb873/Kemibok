@@ -68,7 +68,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Med kemiska formler:' },
         { typ: 'text', text: '\\[\\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + energi}\\]' },
         // [BILD A9: befintlig k1-a9, Cellandningen, oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k1-a9.svg', bredd: 800, hojd: 420, beskrivning: 'En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden.', bildtext: 'Vid cellandningen hamnar kolatomerna från sockret i koldioxid igen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k1-a9.svg', bredd: 800, hojd: 309, beskrivning: 'En cell som tar in glukos och syrgas. Ut går koldioxid, vatten och energi. Sex kolatomer följs från glukosen till koldioxiden.', bildtext: 'Vid cellandningen hamnar kolatomerna från sockret i koldioxid igen.' },
         { typ: 'rubrik', text: 'Energin skapas inte, den frigörs' },
         { typ: 'text', text: 'Det är lätt att tro att cellandningen tillverkar energi. Det gör den inte.' },
         { typ: 'text', text: 'Energin fanns redan där, lagrad inuti glukosmolekylen. När molekylen bryts ner och nya ämnen bildas frigörs en del av den energin, och cellen kan använda den. Efteråt finns det alltså mindre energi lagrad i ämnena.' },
