@@ -55,8 +55,8 @@ const vagPil = (x1, y1, x2, y2, farg, bredd = 2, extra = '') => {
 let antal = 0;
 const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil), svg(w, h, titel, inneh)); antal++; };
 
-// ---------- bokstavsstil: rak alkan med n kolatomer (som bilder-svg-kolvaten.js: DX 46, teckengrad 19) ----------
-const DX = 46, DY = 34, HB = 11, HE = 23, FS = 19;
+// ---------- bokstavsstil: rak alkan med n kolatomer (som bilder-svg-kolvaten.js: DX 46, teckengrad 22, till 2026-12-22 19) ----------
+const DX = 46, DY = 34, HB = 11, HE = 23, FS = 22;
 function alkan(n, x0, y) {
   const atomer = [], bind = [];
   for (let i = 0; i < n; i++) atomer.push({ typ: 'C', x: x0 + i * DX, y, c: i });
@@ -87,12 +87,14 @@ function ritaStruktur(m, o = {}) {
 // ================= AVSNITT 1 =================
 // ---------- E1. Från död organism till fossilt bränsle (1.1) ----------
 {
-  const W = 780, HH = 330, PB = 232, G = 22, X0 = 16, YT = 50, HOR = 92, BOT = 250;   // panelbredd, mellanrum, panelernas topp, horisont (vattenyta), panelbotten
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 19 (k = 493/780). Panelerna är högre (botten 290, förut 250), så att
+  // tryck och värme står i den mörka berggrunden under lagret, och bildtexterna står på två rader.
+  const W = 780, PB = 232, G = 22, X0 = 16, YT = 50, HOR = 92, BOT = 290, HH = BOT + 98, F = 19;   // panelbredd, mellanrum, panelernas topp, horisont (vattenyta), panelbotten
   let ut = '';
-  const paneler = [['I dag', 'dött material sjunker till botten'], ['Efter tusentals år', 'sediment täcker materialet'], ['Efter miljontals år', 'kolväten bildas']];
+  const paneler = [['I dag', 'dött material sjunker|till botten'], ['Efter tusentals år', 'sediment täcker|materialet'], ['Efter miljontals år', 'kolväten bildas']];
   paneler.forEach(([rub, etik], i) => {
     const x = X0 + i * (PB + G), tag = `data-panel="${i + 1}"`;
-    ut += txt(x + PB / 2, YT - 12, rub, 'font-size="15" font-weight="bold"');
+    ut += txt(x + PB / 2, YT - 12, rub, `font-size="${F}" font-weight="bold"`);
     ut += rekt(x, YT, PB, HOR - YT, VATSKA, `data-del="vatten" ${tag}`);                                   // vatten ovanför horisonten
     ut += rekt(x, HOR, PB, BOT - HOR, KOL, `data-del="botten" ${tag}`);                                     // botten
     // sedimentlager (panel 2: fyra, panel 3: nio) i toner av grått ovanpå det organiska lagret
@@ -106,15 +108,15 @@ function ritaStruktur(m, o = {}) {
     } else {
       ut += rekt(x, oy, PB, oh, '#1f2a22', `data-del="organiskt" stroke="${SIGN}" stroke-width="1.2" ${tag}`);
       ut += pil(x + 8, oy + oh / 2, x + 44, oy + oh / 2, INK, 2.5, tag) + pil(x + PB - 8, oy + oh / 2, x + PB - 44, oy + oh / 2, INK, 2.5, tag);   // tryck från sidorna
-      ut += txt(x + 26, oy - 6, 'tryck', 'font-size="12" font-weight="bold"') + txt(x + PB - 26, oy - 6, 'tryck', 'font-size="12" font-weight="bold"');
-      ut += `  <path d="M${x + 60} ${oy + oh + 22} q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="${GUL}" stroke-width="2.4" ${tag}/>\n` + txt(x + PB / 2, oy + oh + 40, 'värme', `font-size="12" font-weight="bold" fill="${GUL}"`);
+      ut += txt(x + 32, oy + oh + 24, 'tryck', `font-size="${F}" font-weight="bold" fill="#ffffff"`) + txt(x + PB - 32, oy + oh + 24, 'tryck', `font-size="${F}" font-weight="bold" fill="#ffffff"`);
+      ut += `  <path d="M${x + 56} ${oy + oh + 46} q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="${GUL}" stroke-width="2.4" ${tag}/>\n` + txt(x + PB / 2, oy + oh + 72, 'värme', `font-size="${F}" font-weight="bold" fill="${GUL}"`);
     }
     ut += `  <rect x="${x}" y="${YT}" width="${PB}" height="${BOT - YT}" fill="none" stroke="${INK}" stroke-width="1.4" ${tag}/>\n`;
-    ut += txt(x + PB / 2, BOT + 20, etik, 'font-size="13" font-style="italic"');
+    etik.split('|').forEach((rad, k) => { ut += txt(x + PB / 2, BOT + 24 + k * 22, rad, `font-size="${F}" font-style="italic"`); });
   });
   // gemensam tidsaxel
   ut += pil(X0, HH - 26, W - X0, HH - 26, INK, 1.6);
-  paneler.forEach(([rub], i) => { const x = X0 + i * (PB + G) + PB / 2; ut += linje(x, HH - 32, x, HH - 20, INK, 1.4) + txt(x, HH - 8, rub.toLowerCase(), 'font-size="12"'); });
+  paneler.forEach(([rub], i) => { const x = X0 + i * (PB + G) + PB / 2; ut += linje(x, HH - 32, x, HH - 20, INK, 1.4) + txt(x, HH - 4, rub.toLowerCase(), `font-size="${F}"`); });
   skriv('k3-e1.svg', W, HH, 'Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme', ut);
 }
 
@@ -164,8 +166,10 @@ function ritaStruktur(m, o = {}) {
 
 // ================= AVSNITT 2 =================
 // ---------- F1. Oljefällan (2.1) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5 (k = 493/760). Etiketterna står 10–20 enheter högre, fria
+// från förstoringscirkeln, och bilden är 396 hög (förut 380), så att texten under cirkeln ryms.
 {
-  const W = 760, HH = 380;
+  const W = 760, HH = 396, F = 18.5;
   let ut = '';
   // poröst berg: grått fält med punktering
   ut += rekt(20, 90, 500, 270, GRA, `fill-opacity="0.35" data-del="porost"`);
@@ -179,11 +183,11 @@ function ritaStruktur(m, o = {}) {
   for (let i = 0; i < 14; i++) { ut += cirkel(200 + (i % 7) * 20 + (i > 6 ? 10 : 0), 150 + Math.floor(i / 7) * 10, 1.6, INK, 'none', 0, 'clip-path="url(#lins)"'); }   // glesa prickar i gasen
   // tätt berglager: kupol ovanpå linsen
   ut += `  <path d="M60 300 Q270 60 480 300" fill="none" stroke="#5a5a5a" stroke-width="16" stroke-linecap="round" data-del="tatt"/>\n`;
-  ut += txt(270, 84, 'tätt berglager', 'font-size="13" font-style="italic"');
+  ut += txt(270, 82, 'tätt berglager', `font-size="${F}" font-style="italic"`);
   // etiketter med utpekning
-  [['naturgas', 270, 140, 560, 130], ['olja', 270, 195, 560, 190], ['vatten', 270, 238, 560, 245]].forEach(([n, x1, y1, x2, y2]) => { ut += linje(x1 + 60, y1, x2 - 6, y2, INK, 1) + txt(x2, y2 + 5, n, 'font-size="15" font-weight="bold" text-anchor="start"'); });
+  [['naturgas', 270, 140, 560, 122], ['olja', 270, 195, 560, 174], ['vatten', 270, 238, 560, 224]].forEach(([n, x1, y1, x2, y2]) => { ut += linje(x1 + 60, y1, x2 - 6, y2, INK, 1) + txt(x2, y2 + 6, n, `font-size="${F}" font-weight="bold" text-anchor="start"`); });
   // oljan rör sig uppåt: streckad pil från djupet
-  ut += pil(270, 345, 270, 262, INK, 1.6, 'stroke-dasharray="5 4"') + txt(286, 320, 'oljan rör sig uppåt', 'font-size="12" font-style="italic" text-anchor="start"');
+  ut += pil(270, 345, 270, 262, INK, 1.6, 'stroke-dasharray="5 4"') + txt(284, 322, 'oljan rör sig uppåt', `font-size="${F}" font-style="italic" text-anchor="start"`);
   // detaljförstoring: korn med olja i mellanrummen
   ut += `  <circle cx="650" cy="300" r="62" fill="${VATE}" stroke="${INK}" stroke-width="1.4" data-del="forstoring"/>\n`;
   ut += `  <clipPath id="lupp"><circle cx="650" cy="300" r="61"/></clipPath>\n`;
@@ -191,67 +195,72 @@ function ritaStruktur(m, o = {}) {
   const korn = [[622, 274, 17], [660, 266, 15], [694, 292, 16], [606, 310, 14], [644, 306, 15], [678, 328, 15], [626, 342, 16], [666, 352, 13], [700, 322, 10]];
   korn.forEach(([x, y, r]) => { ut += `  <circle cx="${x}" cy="${y}" r="${r}" fill="${GRA}" stroke="${INK}" stroke-width="1" clip-path="url(#lupp)" data-korn="1"/>\n`; });
   ut += linje(590, 258, 470, 200, INK, 1, 'stroke-dasharray="3 3"');
-  ut += txt(650, 378, 'inga underjordiska sjöar', 'font-size="12" font-style="italic"');
+  ut += txt(650, 388, 'inga underjordiska sjöar', `font-size="${F}" font-style="italic"`);
   skriv('k3-f1.svg', W, HH, 'Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn', ut);
 }
 
 // ---------- F2. Fraktioneringstornet (2.2) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5. Tornet är lägre (botten 440, förut 500) och står längre till
+// vänster, och kedjelängden står längst till höger, så att namnen med kolatomerna på raden under ryms (k = 338/522).
 {
-  const W = 720, HH = 620, TX = 250, TW = 150, TT = 50, TB = 500;
+  const W = 720, TX = 200, TW = 140, TT = 50, TB = 440, HH = TB + 82, F = 18.5, KX = W - 70;
   let ut = '';
   ut += `  <rect x="${TX}" y="${TT}" width="${TW}" height="${TB - TT}" rx="40" fill="${VATE}" stroke="${INK}" stroke-width="2.2" data-del="torn"/>\n`;
   // ugn nedtill
-  ut += rekt(TX + 20, TB + 20, TW - 40, 50, GUL, `rx="6" stroke="${INK}" stroke-width="1.6" data-del="ugn"`) + txt(TX + TW / 2, TB + 50, '400 °C', 'font-size="15" font-weight="bold"');
-  ut += pil(TX + TW / 2, TB + 20, TX + TW / 2, TB - 4, SYRE, 3) + pil(90, TB + 45, TX + 18, TB + 45, INK, 2.5) + txt(88, TB + 32, 'råolja', 'font-size="15" font-weight="bold" text-anchor="end"');
+  ut += rekt(TX + 20, TB + 20, TW - 40, 50, GUL, `rx="6" stroke="${INK}" stroke-width="1.6" data-del="ugn"`) + txt(TX + TW / 2, TB + 51, '400 °C', `font-size="${F}" font-weight="bold"`);
+  ut += pil(TX + TW / 2, TB + 20, TX + TW / 2, TB - 4, SYRE, 3) + pil(90, TB + 45, TX + 18, TB + 45, INK, 2.5) + txt(84, TB + 46, 'råolja', `font-size="${F}" font-weight="bold" text-anchor="end"`);
   // fotogen ungefär 9–16 och diesel ungefär 10–20 kolatomer, som i text B (arbetsordern Kap2-D3-A-E, 2026-12-18; förut 10–16 och
   // 10–22, bokfelet i KD s. 123)
   const fr = [['gaser', '1–4', 25, 1], ['bensin', '5–10', 70, 2], ['fotogen', '9–16', 150, 3], ['diesel', '10–20', 220, 4], ['smörjolja och tjockolja', '20–70', 300, 6], ['asfalt', 'över 70', 380, 9]];
   fr.forEach(([namn, kol, temp, kedja], i) => {
-    const y = TT + 40 + i * ((TB - TT - 70) / (fr.length - 1));
-    if (i < fr.length - 1) ut += linje(TX + 12, y + 32, TX + TW - 12, y + 32, INK, 1.2);   // hylla
-    ut += pil(TX + TW, y, TX + TW + 46, y, INK, 2.2, `data-uttag="${i + 1}"`);
-    ut += txt(TX + TW + 56, y + 5, namn, 'font-size="15" font-weight="bold" text-anchor="start"') + txt(TX + TW + 56, y + 21, `${kol} kolatomer`, 'font-size="12" font-style="italic" text-anchor="start"');
+    const DY = (TB - TT - 60) / (fr.length - 1), y = TT + 36 + i * DY;
+    if (i < fr.length - 1) ut += linje(TX + 12, y + DY / 2, TX + TW - 12, y + DY / 2, INK, 1.2);   // hylla
+    ut += pil(TX + TW, y, TX + TW + 40, y, INK, 2.2, `data-uttag="${i + 1}"`);
+    ut += txt(TX + TW + 50, y + 6, namn, `font-size="${F}" font-weight="bold" text-anchor="start"`) + txt(TX + TW + 50, y + 28, `${kol} kolatomer`, `font-size="${F}" font-style="italic" text-anchor="start"`);
     // kedjelängdsmarkering: sicksack med `kedja` segment
-    let d = `M${TX + TW + 236} ${y + 2}`; for (let k = 1; k <= kedja; k++) d += ` l7 ${k % 2 ? -6 : 6}`;
+    let d = `M${KX} ${y + 2}`; for (let k = 1; k <= kedja; k++) d += ` l7 ${k % 2 ? -6 : 6}`;
     ut += `  <path d="${d}" fill="none" stroke="${KOL}" stroke-width="2" stroke-linejoin="round" data-kedja="${kedja}"/>\n`;
     // temperaturskala till vänster
-    ut += linje(TX - 6, y, TX, y, INK, 1.2) + txt(TX - 12, y + 5, `${temp} °C`, `font-size="12" text-anchor="end" data-temp="${temp}"`);
+    ut += linje(TX - 6, y, TX, y, INK, 1.2) + txt(TX - 12, y + 6, `${temp} °C`, `font-size="${F}" text-anchor="end" data-temp="${temp}"`);
   });
-  ut += txt(TX - 60, TT - 14, 'svalare', 'font-size="12" font-style="italic"') + txt(TX - 60, TB + 8, 'varmare', 'font-size="12" font-style="italic"');
-  ut += pil(TX - 60, TB - 10, TX - 60, TT + 4, GRA, 1.4);
-  ut += txt(TX + TW + 262, TT - 14, 'kedjelängd', 'font-size="12" font-style="italic"');
+  ut += txt(TX - 104, TT - 14, 'svalare', `font-size="${F}" font-style="italic"`) + txt(TX - 104, TB + 14, 'varmare', `font-size="${F}" font-style="italic"`);
+  ut += pil(TX - 104, TB - 10, TX - 104, TT + 4, GRA, 1.4);
+  ut += txt(W - 8, TT - 14, 'kedjelängd', `font-size="${F}" font-style="italic" text-anchor="end"`);
   skriv('k3-f2.svg', W, HH, 'Ett fraktioneringstorn i genomskärning. Råolja värms till 400 grader och leds in nedtill. Uppåt i tornet blir det kallare, och olika fraktioner tas ut på olika nivåer – gaser högst upp, sedan bensin, fotogen, diesel, smörjoljor, och asfalt i botten', ut);
 }
 
 // ---------- F3. Krackning (2.3) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): ingen nerskalning längre (förut scale 0,72 och bredden 900). Kedjorna ritas
+// med 43 mellan kolatomerna (alkan() ger 46, x pressas ihop kring kedjans mitt) och full teckengrad, och de två delarna står
+// trappstegsvis under sin halva av den långa kedjan: bensin till vänster, alken till höger och längre ner. Bredden 760 ger 18,5.
 {
-  const W = 900, HH = 300, DXS = 46;
+  const W = 760, HH = 400, D = 43, CX = W / 2, F = 18.5;
   let ut = '';
-  // övre raden: 16 kolatomer, mindre teckengrad så att raden ryms
-  const skala = 0.72;
-  const g = (inre, cx, cy) => `  <g transform="translate(${r2(cx)} ${cy}) scale(${skala}) translate(${r2(-cx)} ${-cy})">\n${inre}  </g>\n`;
-  const m16 = alkan(16, 450 - 7.5 * DXS, 80);
-  ut += g(ritaStruktur(m16, { tag: 'data-rad="1"' }), 450, 80);
-  ut += txt(450, 24, 'en lång kolvätekedja', 'font-size="15" font-weight="bold"');
+  const kedja = (n, cx, y) => { const m = alkan(n, cx - (n - 1) / 2 * DX, y); m.atomer.forEach(a => { a.x = cx + (a.x - cx) * D / DX; }); return m; };
+  // övre raden: 16 kolatomer
+  const m16 = kedja(16, CX, 90);
+  ut += ritaStruktur(m16, { tag: 'data-rad="1"' });
+  ut += txt(CX, 26, 'en lång kolvätekedja', `font-size="${F}" font-weight="bold"`);
   // brott vid mitten: blixt + etikett
-  ut += `  <path d="M446 96 l6 12 l-8 4 l10 16" fill="none" stroke="${GUL}" stroke-width="3" stroke-linejoin="round" data-del="brott"/>\n` + txt(468, 122, 'värme och katalysator', 'font-size="12" font-style="italic" text-anchor="start"');
-  ut += pil(450, 132, 450, 158, GRA, 2);
-  // nedre raden: 8 + 8, den högra med dubbelbindning i brottänden (första kolatomen), ett väte färre där
-  const mL = alkan(8, 230 - 3.5 * DXS, 210), mR = alkan(8, 670 - 3.5 * DXS, 210);
+  ut += `  <path d="M${CX - 4} 130 l6 12 l-8 4 l10 16" fill="none" stroke="${GUL}" stroke-width="3" stroke-linejoin="round" data-del="brott"/>\n` + txt(CX + 18, 156, 'värme och katalysator', `font-size="${F}" font-style="italic" text-anchor="start"`);
+  ut += pil(CX, 168, CX, 196, GRA, 2);
+  // nedre raderna: 8 + 8, den högra med dubbelbindning i brottänden (första kolatomen), ett väte färre där
+  const XL = 212, YL = 252, XR = W - 212, YR = 350;
+  const mL = kedja(8, XL, YL), mR = kedja(8, XR, YR);
   mR.bind[0].antal = 2; mR.bind[0].farg = SIGN;
   // dubbelbindning i brottänden: kol 0 och 1 bär ett väte färre var (två väten som satt i övre raden sitter nu som H2 – vi visar bara kedjan)
-  for (const c of [0, 1]) { const i = mR.atomer.findIndex(a => a.typ === 'H' && a.c === c && a.y > 210); const ix = mR.bind.findIndex(b => b.typ === 'C-H' && b.b === i); mR.atomer.splice(i, 1); mR.bind.splice(ix, 1); mR.bind.forEach(b => { if (b.b > i) b.b--; }); }
+  for (const c of [0, 1]) { const i = mR.atomer.findIndex(a => a.typ === 'H' && a.c === c && a.y > YR); const ix = mR.bind.findIndex(b => b.typ === 'C-H' && b.b === i); mR.atomer.splice(i, 1); mR.bind.splice(ix, 1); mR.bind.forEach(b => { if (b.b > i) b.b--; }); }
   mR.atomer[0].farg = SIGN; mR.atomer[1].farg = SIGN;
-  ut += g(ritaStruktur(mL, { tag: 'data-rad="2" data-del="vanster"' }), 230, 210) + g(ritaStruktur(mR, { tag: 'data-rad="2" data-del="hoger"' }), 670, 210);
-  ut += txt(230, 268, 'bensin', 'font-size="16" font-weight="bold"') + txt(560, 268, 'alken', `font-size="16" font-weight="bold" fill="${SIGN}"`);
-  ut += linje(560, 250, 560, 232, SIGN, 1.2);
+  ut += ritaStruktur(mL, { tag: 'data-rad="2" data-del="vanster"' }) + ritaStruktur(mR, { tag: 'data-rad="2" data-del="hoger"' });
+  ut += txt(XL + 4.5 * D + 24, YL + 7, 'bensin', `font-size="${F}" font-weight="bold" text-anchor="start"`) + txt(XR - 4.5 * D - 24, YR + 7, 'alken', `font-size="${F}" font-weight="bold" fill="${SIGN}" text-anchor="end"`);
   skriv('k3-f3.svg', W, HH, 'En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning', ut);
 }
 
 // ================= AVSNITT 3 =================
 // ---------- G1. Kolserien (3.1) – trappa med kolhaltsstaplar ----------
 {
-  const W = 760, HH = 420, X0 = 60, SB = 150, SH = 46, YB = 310;   // stegbredd, steghöjd, trappans bas
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5, med mer luft mellan namn, procent, stapel och ålder.
+  const W = 760, HH = 420, X0 = 60, SB = 150, SH = 46, YB = 310, F = 18.5;   // stegbredd, steghöjd, trappans bas
   let ut = '';
   const steg = [['torv', 57.5, '55–60 %', 'pågår nu', false], ['brunkol', 65, '60–70 %', '2–65 milj. år', false], ['stenkol', 82.5, '75–90 %', '300–350 milj. år', false], ['ännu mer förkolnat', 92, 'över 90 %', '', true]];
   const SK = 1.4;   // px per procent i staplarna
@@ -259,75 +268,79 @@ function ritaStruktur(m, o = {}) {
     const x = X0 + i * (SB + 10), y = YB - (i + 1) * SH;
     // steget
     ut += `  <rect x="${x}" y="${y}" width="${SB}" height="${YB - y}" fill="${blek ? 'none' : KOL}" fill-opacity="${blek ? 0 : 0.85 - i * 0.12}" stroke="${INK}" stroke-width="1.4" ${blek ? 'stroke-dasharray="5 4"' : ''} data-steg="${i + 1}"/>\n`;
-    ut += txt(x + SB / 2, y - 74, namn, `font-size="${blek ? 13 : 16}" ${blek ? 'font-style="italic"' : 'font-weight="bold"'} ${blek ? `fill="${GRA}"` : ''}`);
+    ut += txt(x + SB / 2, y - 82, namn, `font-size="${F}" ${blek ? 'font-style="italic"' : 'font-weight="bold"'} ${blek ? `fill="${GRA}"` : ''}`);
     // kolhaltsstapel ovanför steget
-    ut += rekt(x + 20, y - 50, halt * SK, 14, blek ? GRA : SIGN, `rx="3" ${blek ? 'fill-opacity="0.6"' : ''} data-kolhalt="${halt}"`) + txt(x + 20 + halt * SK / 2, y - 56, text, `font-size="11" ${blek ? `fill="${GRA}"` : ''}`);
-    if (alder) ut += txt(x + SB / 2, y - 22, alder, 'font-size="11" font-style="italic"');
-    else ut += txt(x + SB / 2, y - 22, '(Fördjupning)', `font-size="11" font-style="italic" fill="${GRA}"`);
+    ut += rekt(x + 20, y - 50, halt * SK, 14, blek ? GRA : SIGN, `rx="3" ${blek ? 'fill-opacity="0.6"' : ''} data-kolhalt="${halt}"`) + txt(x + 20 + halt * SK / 2, y - 57, text, `font-size="${F}" ${blek ? `fill="${GRA}"` : ''}`);
+    if (alder) ut += txt(x + SB / 2, y - 13, alder, `font-size="${F}" font-style="italic"`);
+    else ut += txt(x + SB / 2, y - 13, '(Fördjupning)', `font-size="${F}" font-style="italic" fill="${GRA}"`);
   });
   ut += linje(X0 - 10, YB, W - 40, YB, INK, 1.4);
-  ut += pil(X0, YB + 34, W - 60, YB + 34, INK, 2) + txt(W / 2, YB + 30, 'mer tryck, mer tid', 'font-size="14" font-style="italic"');
-  ut += pil(X0, YB + 76, W - 60, YB + 76, SIGN, 2) + txt(W / 2, YB + 72, 'mer kol, mindre vatten', 'font-size="14" font-style="italic"');
-  ut += txt(X0 + 4, 24, 'kolhalt (stapel) och ålder', 'font-size="12" font-style="italic" text-anchor="start"');
+  ut += pil(X0, YB + 38, W - 60, YB + 38, INK, 2) + txt(W / 2, YB + 29, 'mer tryck, mer tid', `font-size="${F}" font-style="italic"`);
+  ut += pil(X0, YB + 82, W - 60, YB + 82, SIGN, 2) + txt(W / 2, YB + 73, 'mer kol, mindre vatten', `font-size="${F}" font-style="italic"`);
+  ut += txt(X0 + 4, 24, 'kolhalt (stapel) och ålder', `font-size="${F}" font-style="italic" text-anchor="start"`);
   skriv('k3-g1.svg', W, HH, 'Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt', ut);
 }
 
 // ---------- G2. Från stenkol till järn (3.2) – torrdestillation och masugn ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 19,5 (k = 493/800). Ugnen står 40 längre till höger, så att
+// "ingen luft" ryms till vänster om krysset (på två rader); koldioxidetiketten och "masugn" är flyttade, fria från pilarna.
 {
-  const W = 800, HH = 400;
+  const W = 800, HH = 400, F = 19.5, U = 195;   // U: ugnens mitt
   let ut = '';
-  // vänster: sluten ugn
-  ut += `  <rect x="60" y="130" width="200" height="180" rx="10" fill="${VATE}" stroke="${INK}" stroke-width="2.4" data-del="ugn"/>\n`;
-  ut += `  <rect x="80" y="220" width="160" height="70" rx="6" fill="${KOL}" data-del="stenkol"/>\n` + txt(160, 262, 'stenkol', `font-size="14" fill="${VATE}"`);
-  ut += txt(160, 170, '1000 °C', 'font-size="18" font-weight="bold"') + txt(160, 192, 'utan luft', 'font-size="13" font-style="italic"');
-  // överkryssat luftinlopp
-  ut += linje(20, 250, 56, 250, GRA, 2.5, 'stroke-dasharray="4 4" data-del="luftinlopp-stangt"') + `  <line x1="28" y1="238" x2="48" y2="262" stroke="${SYRE}" stroke-width="3"/>\n  <line x1="48" y1="238" x2="28" y2="262" stroke="${SYRE}" stroke-width="3"/>\n` + txt(38, 280, 'ingen luft', `font-size="11" font-style="italic" fill="${SYRE}"`);
-  // ut: tjära och gaser
-  ut += pil(160, 128, 160, 62, INK, 2.5, 'data-pil="gaser"') + txt(160, 48, 'tjära och gaser', 'font-size="15" font-weight="bold"') + txt(160, 30, 'vätgas, metan och kolmonoxid', 'font-size="12" font-style="italic"');   // kolmonoxid, inte koloxid (arbetsordern Kap2-D3-A-E); vätgas först, som i texten (Joachim 2026-12-18)
-  // koks vidare
-  ut += pil(262, 250, 340, 250, SIGN, 4, 'data-pil="koks"') + txt(300, 238, 'koks', 'font-size="16" font-weight="bold"');
-  ut += txt(160, 340, 'torrdestillation', 'font-size="14" font-style="italic"');
+  // vänster: sluten ugn med stenkol, överkryssat luftinlopp, tjära och gaser ut uppåt, koks vidare
+  ut += `  <rect x="100" y="130" width="190" height="180" rx="10" fill="${VATE}" stroke="${INK}" stroke-width="2.4" data-del="ugn"/>\n`;
+  ut += `  <rect x="117" y="220" width="156" height="70" rx="6" fill="${KOL}" data-del="stenkol"/>\n` + txt(U, 262, 'stenkol', `font-size="${F}" fill="${VATE}"`);
+  ut += txt(U, 172, '1000 °C', `font-size="${F}" font-weight="bold"`) + txt(U, 196, 'utan luft', `font-size="${F}" font-style="italic"`);
+  ut += linje(60, 250, 96, 250, GRA, 2.5, 'stroke-dasharray="4 4" data-del="luftinlopp-stangt"') + `  <line x1="66" y1="238" x2="86" y2="262" stroke="${SYRE}" stroke-width="3"/>\n  <line x1="86" y1="238" x2="66" y2="262" stroke="${SYRE}" stroke-width="3"/>\n` + txt(30, 245, 'ingen', `font-size="${F}" font-style="italic" fill="${SYRE}"`) + txt(30, 267, 'luft', `font-size="${F}" font-style="italic" fill="${SYRE}"`);
+  ut += pil(U, 128, U, 66, INK, 2.5, 'data-pil="gaser"') + txt(U, 54, 'tjära och gaser', `font-size="${F}" font-weight="bold"`) + txt(U, 28, 'vätgas, metan och kolmonoxid', `font-size="${F}" font-style="italic"`);   // kolmonoxid, inte koloxid (arbetsordern Kap2-D3-A-E); vätgas först, som i texten (Joachim 2026-12-18)
+  ut += pil(292, 250, 364, 250, SIGN, 4, 'data-pil="koks"') + txt(326, 238, 'koks', `font-size="${F}" font-weight="bold"`);
+  ut += txt(U, 340, 'torrdestillation', `font-size="${F}" font-style="italic"`);
   // höger: masugn
   ut += `  <path d="M400 80 L500 80 L500 180 L530 260 L530 320 L370 320 L370 260 L400 180 Z" fill="${VATE}" stroke="${INK}" stroke-width="2.4" data-del="masugn"/>\n`;
   ut += `  <rect x="380" y="270" width="140" height="44" fill="${GUL}" data-del="smalta"/>\n`;
-  ut += pil(450, 30, 450, 76, INK, 2.5, 'data-pil="in-topp"') + txt(470, 34, 'järnmalm och koks', 'font-size="14" font-weight="bold" text-anchor="start"');
-  ut += pil(600, 290, 534, 290, VATSKA, 3, 'data-del="luftinlopp"') + txt(610, 295, 'luft', 'font-size="15" font-weight="bold" text-anchor="start"');
-  ut += pil(450, 322, 450, 368, GUL, 3.5, 'data-pil="jarn"') + txt(450, 388, 'smält järn', 'font-size="15" font-weight="bold"');
-  ut += pil(560, 110, 640, 60, GRA, 2.5, 'data-pil="co2"') + txt(650, 56, formel('koldioxid, CO₂'), 'font-size="14" font-weight="bold" text-anchor="start"');
+  ut += pil(450, 30, 450, 76, INK, 2.5, 'data-pil="in-topp"') + txt(470, 36, 'järnmalm och koks', `font-size="${F}" font-weight="bold" text-anchor="start"`);
+  ut += pil(600, 290, 534, 290, VATSKA, 3, 'data-del="luftinlopp"') + txt(610, 296, 'luft', `font-size="${F}" font-weight="bold" text-anchor="start"`);
+  ut += pil(450, 322, 450, 368, GUL, 3.5, 'data-pil="jarn"') + txt(450, 390, 'smält järn', `font-size="${F}" font-weight="bold"`);
+  ut += pil(560, 110, 616, 94, GRA, 2.5, 'data-pil="co2"') + txt(624, 100, formel('koldioxid, CO₂'), `font-size="${F}" font-weight="bold" text-anchor="start"`);
   ut += linje(500, 120, 560, 110, GRA, 2.5);
-  ut += txt(450, 340, 'masugn', 'font-size="14" font-style="italic"');
+  ut += txt(364, 342, 'masugn', `font-size="${F}" font-style="italic" text-anchor="end"`);
   skriv('k3-g2.svg', W, HH, 'Till vänster en sluten ugn där stenkol hettas till 1000 grader utan luft, så att tjära och gaser drivs ut och koks blir kvar. Till höger en masugn där koks och järnmalm går in, luft blåses in nedtill, smält järn kommer ut i botten och koldioxid upptill', ut);
 }
 
 // ================= AVSNITT 4 =================
 // ---------- H1. Naturgasens väg (4.1) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 19,5 (k = 493/800). "kylning till −162 °C" står under havet i den
+// högra rutan (förut tvärs över mittlinjen), och bildtexterna står 28 längre ner.
 {
-  const W = 800, HH = 330, M = 400;
+  const W = 800, HH = 366, M = 400, F = 19.5;
   let ut = '';
   // vänster: schematisk karta med två landmassor och ett hav, rörledning över havsbotten
   ut += rekt(20, 60, 360, 190, VATSKA, 'rx="8" data-del="hav"');
   ut += `  <path d="M20 60 L120 60 Q140 120 100 170 Q80 220 20 250 Z" fill="${GRA}" data-del="land"/>\n  <path d="M380 60 L280 60 Q270 130 300 180 Q330 230 380 250 Z" fill="${GRA}" data-del="land"/>\n`;
   ut += `  <path d="M112 150 Q200 200 292 150" fill="none" stroke="${SIGN}" stroke-width="5" stroke-linecap="round" data-del="rorledning"/>\n`;
-  ut += txt(200, 272, 'rörledning', 'font-size="17" font-weight="bold"') + txt(200, 292, 'går bara mellan två bestämda punkter', 'font-size="12" font-style="italic"');
+  ut += txt(200, 300, 'rörledning', `font-size="${F}" font-weight="bold"`) + txt(200, 324, 'går bara mellan två bestämda punkter', `font-size="${F}" font-style="italic"`);
   // skiljelinje
-  ut += linje(M, 40, M, 300, INK, 1.2);
+  ut += linje(M, 40, M, 330, INK, 1.2);
   // höger: kylanläggning, fartyg, mottagning
   ut += rekt(420, 60, 360, 190, VATSKA, 'rx="8" data-del="hav2"');
   ut += `  <path d="M420 60 L500 60 L500 250 L420 250 Z" fill="${GRA}"/>\n  <path d="M700 60 L780 60 L780 250 L700 250 Z" fill="${GRA}"/>\n`;
   ut += rekt(440, 120, 44, 60, VATE, `stroke="${INK}" stroke-width="1.5" data-del="kylning"`) + `  <path d="M448 120 V100 h8 V120 M468 120 V96 h8 V120" fill="${VATE}" stroke="${INK}" stroke-width="1.5"/>\n`;
-  ut += pil(462, 196, 462, 236, INK, 1.8) + txt(462, 254, 'kylning till −162 °C', 'font-size="11" font-style="italic"');
+  ut += pil(462, 196, 462, 236, INK, 1.8) + txt(424, 272, 'kylning till −162 °C', `font-size="${F}" font-style="italic" text-anchor="start"`);
   // fartyg
   ut += `  <path d="M540 190 L660 190 L645 212 L555 212 Z" fill="${INK}" data-del="fartyg"/>\n  <rect x="566" y="170" width="70" height="20" rx="10" fill="${VATE}" stroke="${INK}" stroke-width="1.5"/>\n`;
   ut += pil(500, 160, 535, 190, GRA, 1.8) + pil(665, 190, 700, 160, GRA, 1.8);
   ut += rekt(716, 120, 44, 60, VATE, `stroke="${INK}" stroke-width="1.5" data-del="mottagning"`) + `  <circle cx="738" cy="110" r="14" fill="${VATE}" stroke="${INK}" stroke-width="1.5"/>\n`;
-  ut += txt(600, 272, 'flytande naturgas', 'font-size="17" font-weight="bold"') + txt(600, 292, 'kan gå vart som helst, men kostar mer', 'font-size="12" font-style="italic"');
-  ut += txt(W / 2, HH - 10, 'en gas tar 600 gånger större plats än samma mängd vätska', 'font-size="13" font-style="italic"');
+  ut += txt(600, 300, 'flytande naturgas', `font-size="${F}" font-weight="bold"`) + txt(600, 324, 'kan gå vart som helst, men kostar mer', `font-size="${F}" font-style="italic"`);
+  ut += txt(W / 2, HH - 8, 'en gas tar 600 gånger större plats än samma mängd vätska', `font-size="${F}" font-style="italic"`);
   skriv('k3-h1.svg', W, HH, 'Till vänster en rörledning över en havsbotten mellan två landmassor. Till höger en anläggning som kyler gasen till minus 162 grader, ett fartyg som fraktar den, och en mottagningsanläggning', ut);
 }
 
 // ---------- H2. Tre bränslen, tre resultat (4.2) – tre reaktioner med färgade C och H ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): bränslets namn står först på raden, och formeln och de två rutorna står bredvid
+// varandra på raden under molekylerna (förut rutorna under varandra längst till höger). Bilden blir 690 bred, och 17 räcker
+// (k = 493/690); molekylerna ritas som förut, 50 längre till höger.
 {
-  const W = 860, HH = 400, RH = 120, TOP = 20;
+  const W = 690, HH = 400, RH = 130, TOP = 10, F = 17, DXM = 50;
   let ut = '';
   // molekyler i bokstavsstil, varje atom med data-atom och färgkodning: C fylld kol-ruta, H väteruta med kontur
   const atom = (x, y, t, tag) => (t === 'C' ? `  <rect x="${x - 12}" y="${y - 12}" width="24" height="24" rx="5" fill="${KOL}" data-atom="C" ${tag}/>\n` + txt(x, y + 6, 'C', `font-size="${FS}" font-weight="bold" fill="${VATE}"`) : t === 'H' ? `  <rect x="${x - 10}" y="${y - 10}" width="20" height="20" rx="5" fill="${VATE}" stroke="${INK}" stroke-width="1.2" data-atom="H" ${tag}/>\n` + txt(x, y + 5, 'H', `font-size="${FS * 0.86}"`) : txt(x, y + 6, t, `font-size="${FS}" font-weight="bold" fill="${SYRE}" data-atom="O" ${tag}`));
@@ -337,8 +350,9 @@ function ritaStruktur(m, o = {}) {
     { br: 'rent kol', formel: 'C + O₂ → CO₂', kol: true, vate: false },
     { br: 'metan', formel: 'CH₄ + 2 O₂ → CO₂ + 2 H₂O', kol: true, vate: true }];
   rader.forEach((r, i) => {
-    const y = TOP + i * RH + 44, tag = `data-rad="${i + 1}"`, tv = `data-rad="${i + 1}" data-sida="in"`, th = `data-rad="${i + 1}" data-sida="ut"`;
-    ut += txt(60, y + 6, r.br, 'font-size="15" font-weight="bold" text-anchor="end"');
+    const y = TOP + i * RH + 50, tag = `data-rad="${i + 1}"`, tv = `data-rad="${i + 1}" data-sida="in"`, th = `data-rad="${i + 1}" data-sida="ut"`;
+    ut += txt(14, y + 6, r.br, `font-size="${F}" font-weight="bold" text-anchor="start"`);
+    const fore = ut; ut = '';
     // vänstra sidan (bränsle + syre) och högra (produkter)
     if (i === 0) {   // 2 H2 + O2 → 2 H2O
       [[100, y], [160, y]].forEach(([x, yy]) => { ut += bond(x - 4, yy, x + 4, yy) + atom(x - 14, yy, 'H', tv) + atom(x + 14, yy, 'H', tv); });
@@ -359,51 +373,55 @@ function ritaStruktur(m, o = {}) {
     }
     // pil mellan sidorna
     ut += pil(i === 0 ? 278 : i === 1 ? 236 : 292, y, i === 0 ? 298 : i === 1 ? 276 : 312, y, INK, 2.2, tag);
-    // reaktionsformel under raden
-    ut += txt(i === 1 ? 250 : 320, y + 52, formel(r.formel), 'font-size="15"');
-    // rutorna till höger
-    const rx = 640;
-    ut += rekt(rx, y - 22, 190, 20, r.kol ? SIGN : 'none', `rx="4" stroke="${INK}" stroke-width="1" ${r.kol ? '' : 'stroke-dasharray="3 3"'} data-ruta="kol" ${tag}`) + txt(rx + 95, y - 8, 'kol → koldioxid', `font-size="12" ${r.kol ? `fill="${VATE}"` : `fill="${GRA}"`}`);
-    ut += rekt(rx, y + 4, 190, 20, r.vate ? SIGN : 'none', `rx="4" stroke="${INK}" stroke-width="1" ${r.vate ? '' : 'stroke-dasharray="3 3"'} data-ruta="vate" ${tag}`) + txt(rx + 95, y + 18, 'väte → vatten', `font-size="12" ${r.vate ? `fill="${VATE}"` : `fill="${GRA}"`}`);
-    if (i < 2) ut += linje(30, TOP + (i + 1) * RH - 4, W - 30, TOP + (i + 1) * RH - 4, INK, 0.8);
+    ut = fore + `  <g transform="translate(${DXM} 0)">\n${ut}  </g>\n`;
+    // reaktionsformel och rutorna på raden under molekylerna
+    ut += txt(110, y + 63, formel(r.formel), `font-size="${F}" text-anchor="start"`);
+    const rx = 392;
+    ut += rekt(rx, y + 46, 140, 24, r.kol ? SIGN : 'none', `rx="4" stroke="${INK}" stroke-width="1" ${r.kol ? '' : 'stroke-dasharray="3 3"'} data-ruta="kol" ${tag}`) + txt(rx + 70, y + 63, 'kol → koldioxid', `font-size="${F}" ${r.kol ? `fill="${VATE}"` : `fill="${GRA}"`}`);
+    ut += rekt(rx + 148, y + 46, 140, 24, r.vate ? SIGN : 'none', `rx="4" stroke="${INK}" stroke-width="1" ${r.vate ? '' : 'stroke-dasharray="3 3"'} data-ruta="vate" ${tag}`) + txt(rx + 218, y + 63, 'väte → vatten', `font-size="${F}" ${r.vate ? `fill="${VATE}"` : `fill="${GRA}"`}`);
+    if (i < 2) ut += linje(14, TOP + (i + 1) * RH - 4, W - 14, TOP + (i + 1) * RH - 4, INK, 0.8);
   });
   skriv('k3-h2.svg', W, HH, 'Tre reaktioner under varandra. Vätgas plus syre ger bara vatten. Kol plus syre ger bara koldioxid. Metan plus syre ger både koldioxid och vatten. Kolatomer och väteatomer är färgmarkerade så att de går att följa', ut);
 }
 
 // ---------- H3. Fullständig och ofullständig förbränning (4.3) – två lågor ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5 (k = 493/760). Syret står på två rader ("syre" / "(gott om)"),
+// och produkterna ovanför lågan står 56 isär (förut 40).
 {
-  const W = 760, HH = 360, K = W / 2;
+  const W = 760, HH = 360, K = W / 2, F = 18.5;
   let ut = '';
   const laga = (cx, farg, tag) => `  <path d="M${cx} 240 C${cx - 44} 200 ${cx - 40} 150 ${cx - 6} 100 C${cx + 4} 130 ${cx + 22} 140 ${cx + 14} 160 C${cx + 40} 180 ${cx + 40} 220 ${cx} 240 Z" fill="${farg}" stroke="${INK}" stroke-width="2" data-laga="${tag}"/>\n`;
   [[K * 0.5 + 40, VATSKA, 'bla', 'gott om syre', 'het', ['CO₂', 'H₂O'], 'syre (gott om)'], [K * 1.5 + 40, GUL, 'gul', 'för lite syre', 'svalare', ['CO', 'sot', 'CO₂'], 'syre (för lite)']].forEach(([cx, farg, tag, etik, temp, ut_, syre]) => {
     ut += laga(cx, farg, tag);
     ut += rekt(cx - 30, 240, 60, 10, GRA, 'rx="3"');   // brännare
-    ut += txt(cx, 268, etik, 'font-size="14" font-style="italic"') + txt(cx + 52, 120, temp, 'font-size="13" font-style="italic"');
-    ut += pil(cx - 110, 245, cx - 40, 245, INK, 2, `data-in="bransle" data-laga="${tag}"`) + txt(cx - 112, 250, 'bränsle', 'font-size="13" font-weight="bold" text-anchor="end"');
-    ut += pil(cx - 110, 215, cx - 44, 228, INK, 2, `data-in="syre" data-laga="${tag}"`) + txt(cx - 112, 212, syre, 'font-size="13" font-weight="bold" text-anchor="end"');
-    ut_.forEach((p, k) => { const x = cx - 40 + k * 40; ut += pil(cx - 10 + k * 8, 100, x, 58, INK, 1.8, `data-ut="${p}" data-laga="${tag}"`) + txt(x, 46, p === 'sot' ? 'sot' : formel(p), 'font-size="14" font-weight="bold"'); });
+    ut += txt(cx, 270, etik, `font-size="${F}" font-style="italic"`) + txt(cx + 52, 120, temp, `font-size="${F}" font-style="italic"`);
+    ut += pil(cx - 110, 245, cx - 40, 245, INK, 2, `data-in="bransle" data-laga="${tag}"`) + txt(cx - 114, 251, 'bränsle', `font-size="${F}" font-weight="bold" text-anchor="end"`);
+    ut += pil(cx - 110, 215, cx - 44, 228, INK, 2, `data-in="syre" data-laga="${tag}"`) + syre.replace(' (', '|(').split('|').map((rad, k) => txt(cx - 114, 196 + k * 21, rad, `font-size="${F}" font-weight="bold" text-anchor="end"`)).join('');
+    ut_.forEach((p, k) => { const x = cx + (k - (ut_.length - 1) / 2) * 56; ut += pil(cx - 10 + k * 8, 100, x, 58, INK, 1.8, `data-ut="${p}" data-laga="${tag}"`) + txt(x, 46, p === 'sot' ? 'sot' : formel(p), `font-size="${F}" font-weight="bold"`); });
     if (tag === 'gul') { [[cx - 20, 80], [cx + 10, 70], [cx + 26, 92], [cx - 4, 62]].forEach(([x, y]) => { ut += cirkel(x, y, 3, KOL, 'none', 0, `data-sot="1" data-laga="${tag}"`); }); }
   });
-  ut += txt(K * 0.5 + 40, 300, 'fullständig förbränning', 'font-size="15" font-weight="bold"') + txt(K * 1.5 + 40, 300, 'ofullständig förbränning', 'font-size="15" font-weight="bold"');
-  ut += linje(60, 318, W - 60, 318, INK, 1) + txt(W / 2, HH - 20, 'samma bränsle, olika mycket syre', 'font-size="15" font-style="italic"');
+  ut += txt(K * 0.5 + 40, 302, 'fullständig förbränning', `font-size="${F}" font-weight="bold"`) + txt(K * 1.5 + 40, 302, 'ofullständig förbränning', `font-size="${F}" font-weight="bold"`);
+  ut += linje(60, 318, W - 60, 318, INK, 1) + txt(W / 2, HH - 18, 'samma bränsle, olika mycket syre', `font-size="${F}" font-style="italic"`);
   skriv('k3-h3.svg', W, HH, 'Två lågor. Den vänstra är blå, har gott om syre och ger koldioxid och vatten. Den högra är gul och sotande, har för lite syre och ger kolmonoxid, sot och koldioxid', ut);
 }
 
 // ================= AVSNITT 5 =================
 // ---------- J1. Växthuseffekten (5.1) – absorption och återutstrålning, ingen kupa ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 19,5 (k = 493/800). "rymden" står mellan värmepilarna, fritt från
+// solstrålarna, "solstrålning passerar" till vänster om strålarna, och texten om växthusgaserna på tre rader inne i bilden.
 {
-  const W = 800, HH = 480, JY = 400;
+  const W = 800, HH = 480, JY = 400, F = 19.5;
   let ut = '';
   // atmosfär som fält utan övre kant: lodrät gradient som tonar ut uppåt
   ut += `  <defs><linearGradient id="atm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${VATSKA}" stop-opacity="0"/><stop offset="0.55" stop-color="${VATSKA}" stop-opacity="0.35"/><stop offset="1" stop-color="${VATSKA}" stop-opacity="0.5"/></linearGradient></defs>\n`;
   ut += rekt(0, 60, W, JY - 60, 'url(#atm)', 'stroke="none" data-del="atmosfar"');
   // jordyta
   ut += `  <path d="M0 ${JY} Q200 ${JY - 14} 400 ${JY} T800 ${JY} L800 ${HH} L0 ${HH} Z" fill="${SIGN}" data-del="jordyta"/>\n` + rekt(0, JY + 40, W, HH - JY - 40, GRA, 'fill-opacity="0.6"');
-  ut += txt(W / 2, HH - 12, 'jordytan värms och strålar ut värme', 'font-size="13" font-style="italic"');
-  ut += txt(60, 30, 'rymden', `font-size="13" font-style="italic" fill="${GRA}" text-anchor="start"`);
+  ut += txt(W / 2, HH - 12, 'jordytan värms och strålar ut värme', `font-size="${F}" font-style="italic"`);
+  ut += txt(560, 34, 'rymden', `font-size="${F}" font-style="italic" fill="${GRA}" text-anchor="start"`);
   // 1. solstrålning in: raka gula pilar, oavbrutna
   [[40, 20, 170, JY - 8], [110, 20, 240, JY - 8], [180, 20, 310, JY - 8]].forEach(([x1, y1, x2, y2]) => { ut += pil(x1, y1, x2, y2, GUL, 3, 'data-stralning="sol"'); });
-  ut += txt(70, 130, 'solstrålning passerar', `font-size="13" font-style="italic" text-anchor="start" fill="${INK}"`);
+  ut += txt(116, 292, 'solstrålning', `font-size="${F}" font-style="italic" text-anchor="end" fill="${INK}"`) + txt(116, 314, 'passerar', `font-size="${F}" font-style="italic" text-anchor="end" fill="${INK}"`);
   // 2. värmestrålning upp: röda vågiga pilar. Två träffar molekyler, två lämnar bilden
   const mol = [[430, 200, 'CO₂'], [640, 250, 'CH₄']];
   ut += vagPil(380, JY - 6, 380, 20, SYRE, 2, 'data-stralning="varme" data-traff="ingen"');   // rakt ut i rymden
@@ -418,13 +436,15 @@ function ritaStruktur(m, o = {}) {
     const ut_ = [[0, -1], [0, 1], [-1, -0.4], [1, 0.5], [0.8, -0.8]];
     ut_.forEach(([dx, dy]) => { const L = 70 + Math.hypot(dx, dy) * 6; const nx = dx / Math.hypot(dx, dy), ny = dy / Math.hypot(dx, dy); ut += vagPil(x + nx * 36, y + ny * 20, x + nx * L, y + ny * L, SYRE, 1.6, `data-ut="1" data-riktning="${dy < 0 ? 'upp' : dy > 0 ? 'ner' : 'sida'}" ${tag}`); });
   });
-  ut += txt(540, 130, 'växthusgaser tar upp värmestrålning', 'font-size="13" font-style="italic" text-anchor="start"') + txt(540, 148, 'och sänder ut den åt alla håll', 'font-size="13" font-style="italic" text-anchor="start"');
+  ['växthusgaser tar upp', 'värmestrålning och sänder', 'ut den åt alla håll'].forEach((t, k) => { ut += txt(492, 88 + k * 22, t, `font-size="${F}" font-style="italic" text-anchor="start"`); });
   skriv('k3-j1.svg', W, HH, 'Solstrålning passerar genom atmosfären och värmer jordytan. Jordytan sänder ut värmestrålning uppåt. En del av den tas upp av växthusgasmolekyler, som sedan sänder ut strålning åt alla håll – en del uppåt mot rymden och en del tillbaka mot jorden. Annan värmestrålning lämnar atmosfären utan att tas upp', ut);
 }
 
 // ---------- J2. Svavlets väg (5.2) – fem steg, pH-skala som i Syror och baser ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): stegen är 140 breda (förut 160), så att bilden blir 788 bred, och
+// etiketterna står på högst tre rader; all text 19,5 (k = 493/788).
 {
-  const W = 900, HH = 310, ST = 160, X0 = 20, CY = 150;
+  const W = 788, HH = 310, ST = 140, X0 = 20, CY = 150, F = 19.5;
   let ut = '';
   const mitt = i => X0 + i * (ST + 12) + ST / 2;
   // steg 1: kolbit med gula prickar
@@ -443,13 +463,13 @@ function ritaStruktur(m, o = {}) {
   ut += `  <defs><linearGradient id="ph" x1="0" x2="1" y1="0" y2="0">${STOPP.map(([ph, f]) => `<stop offset="${r2(ph / 14 * 100)}%" stop-color="${f}"/>`).join('')}</linearGradient></defs>\n`;
   const px0 = mitt(4) - 60, pxw = 120, py = 100;
   ut += `  <rect x="${px0}" y="${py}" width="${pxw}" height="10" rx="2" fill="url(#ph)" stroke="${INK}" stroke-width="1" data-del="ph-skala"/>\n`;
-  [0, 7, 14].forEach(v => { ut += txt(px0 + pxw * v / 14, py + 24, String(v), 'font-size="10"'); });
+  [0, 7, 14].forEach(v => { ut += txt(px0 + pxw * v / 14, py + 26, String(v), `font-size="${F}"`); });
   ut += pil(px0 + pxw * 7 / 14, py - 4, px0 + pxw * 4.5 / 14, py - 4, SYRE, 1.6, 'data-del="ph-pil"');
   // etiketter under stegen
-  [['svavel i bränslet'], [formel('SO₂ bildas')], ['reagerar med syre', 'och vatten'], [formel('H₂SO₄ i nederbörden')], ['pH sjunker']].forEach((rader, i) => { rader.forEach((t, k) => { ut += txt(mitt(i), 222 + k * 17, t, 'font-size="13" font-weight="bold"'); }); });
+  [['svavel i', 'bränslet'], [formel('SO₂ bildas')], ['reagerar med', 'syre och', 'vatten'], [formel('H₂SO₄ i'), 'nederbörden'], ['pH sjunker']].forEach((rader, i) => { rader.forEach((t, k) => { ut += txt(mitt(i), 224 + k * 22, t, `font-size="${F}" font-weight="bold"`); }); });
   // pilar mellan stegen (fyra) och vindpil
   for (let i = 0; i < 4; i++) { ut += pil(mitt(i) + 54, 160, mitt(i + 1) - 54, 160, INK, 2, 'data-pil="steg"'); }
-  ut += pil(mitt(1) - 30, 60, mitt(3) + 30, 60, GRA, 1.4, 'data-pil="vind"') + txt(mitt(2), 48, 'kan spridas hundratals kilometer', `font-size="12" font-style="italic" fill="${GRA}"`);
+  ut += pil(mitt(1) - 30, 60, mitt(3) + 30, 60, GRA, 1.4, 'data-pil="vind"') + txt(mitt(2), 46, 'kan spridas hundratals kilometer', `font-size="${F}" font-style="italic" fill="${GRA}"`);
   skriv('k3-j2.svg', W, HH, 'Fem steg i rad. Svavel i bränslet blir svaveldioxid i skorstenen, sprids med vinden, reagerar i molnet till svavelsyra, faller som surt regn och sänker pH-värdet i en sjö', ut);
 }
 
@@ -715,5 +735,11 @@ const monoton = (a, upp = true) => a.every((v, i) => i === 0 || (upp ? v > a[i -
   kolla('K2 gasen', ['ragas', 'metan', 'koldioxid'].every(n => new RegExp(`data-gas="${n}"`).test(s)), 'rågas in i reningen, metan ut, koldioxid bort');
   kolla('K2 grenen', /data-gren="1"[^>]*>rötrest</.test(s) && /data-gren="1"[^>]*>gödsel på åkern</.test(s), 'rötrest → gödsel på åkern');
 }
+// Minst 12 px figurtext på sidan vid 1366 × 768 (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11, Joachim 2026-12-22): lib-svg-bokstav.js
+// textKrav höjer för liten text till gränsen och beskär tom yta över och under, som i Syror och estrar och Livets molekyler.
+// Bara de tolv figurer som låg under 12 px; e4, k1 och k2 klarade gränsen, och e2 och j3 står inte i boken.
+const UNDER12 = ['e1', 'e3', 'f1', 'f2', 'f3', 'g1', 'g2', 'h1', 'h2', 'h3', 'j1', 'j2'].map(n => `k3-${n}.svg`);
+const MINSTA = require('./lib-svg-bokstav.js').textKrav(UT, f => UNDER12.includes(f));
+console.log('minsta font-size för 12 px: ' + Object.entries(MINSTA).map(([f, v]) => f.replace('.svg', '') + ' ' + v).join(', '));
 console.log(`${antal} SVG skrivna till ${path.relative(ROT, UT)}`);
 console.log(rapport.join('\n'));

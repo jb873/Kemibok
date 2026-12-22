@@ -34,7 +34,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\ce{CH4 + 2 O2 -> CO2 + 2 H2O}\\]' },
         { typ: 'text', text: 'Titta på mönstret. Varje kolatom får två syreatomer och blir koldioxid. Varje par av väteatomer får en syreatom och blir vatten.' },
         // [BILD H2: befintlig k3-h2, Följ atomerna. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-h2.svg', bredd: 860, hojd: 400, beskrivning: 'Tre reaktioner under varandra. Vätgas plus syre ger bara vatten. Kol plus syre ger bara koldioxid. Metan plus syre ger både koldioxid och vatten. Kolatomer och väteatomer är färgmarkerade så att de går att följa.', bildtext: 'Följ atomerna. Kolet blir alltid koldioxid, vätet blir alltid vatten.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-h2.svg', bredd: 690, hojd: 393, beskrivning: 'Tre reaktioner under varandra. Vätgas plus syre ger bara vatten. Kol plus syre ger bara koldioxid. Metan plus syre ger både koldioxid och vatten. Kolatomer och väteatomer är färgmarkerade så att de går att följa.', bildtext: 'Följ atomerna. Kolet blir alltid koldioxid, vätet blir alltid vatten.' },
         { typ: 'rubrik', text: 'Samma regel för allt med kol och väte' },
         { typ: 'text', text: 'Det som gäller metan gäller alla kolväten. Kolatomerna blir koldioxid. Väteatomerna blir vatten.' },
         { typ: 'text', text: 'Samma sak gäller trä, papper, plast, stearinljus och mat. Allt som innehåller kol och väte blir koldioxid och vatten när det brinner med tillräckligt med syre.' },
@@ -55,7 +55,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Fullständig förbränning kräver tillräckligt med syre. Räcker inte syret får inte alla kolatomer två syreatomer var. Då bildas *kolmonoxid*, CO, med bara en syreatom. Eller så reagerar kolet inte alls, och det blir *sot*. Det kallas *ofullständig förbränning*.' },
         { typ: 'text', text: 'Du kan se skillnaden i en låga. En blå låga betyder att det finns gott om syre. En gul låga som sotar betyder att syret inte räcker.' },
         // [BILD H3: befintlig k3-h3, Blå och gul låga. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-h3.svg', bredd: 760, hojd: 360, beskrivning: 'Två lågor. Den vänstra är blå, har gott om syre och ger koldioxid och vatten. Den högra är gul och sotande, har för lite syre och ger kolmonoxid, sot och koldioxid.', bildtext: 'Samma bränsle, men olika mycket syre. Färgen på lågan avslöjar vilket det är.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-h3.svg', bredd: 760, hojd: 340, beskrivning: 'Två lågor. Den vänstra är blå, har gott om syre och ger koldioxid och vatten. Den högra är gul och sotande, har för lite syre och ger kolmonoxid, sot och koldioxid.', bildtext: 'Samma bränsle, men olika mycket syre. Färgen på lågan avslöjar vilket det är.' },
         { typ: 'rubrik', text: 'Kolmonoxid är livsfarlig' },
         { typ: 'text', text: 'Kolmonoxid har ingen färg och ingen lukt. Du kan inte känna den.' },
         { typ: 'text', text: 'I blodet fastnar kolmonoxiden på samma ställe som syret ska sitta, och den sitter kvar mycket hårdare. Då kan blodet inte frakta syre, och man får syrebrist utan att märka något. Därför ska man aldrig använda ett gasolkök inomhus utan att vädra, eller låta en bilmotor gå i ett stängt garage.' },
@@ -72,13 +72,13 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'I luften finns gaser som håller kvar värme, ungefär som ett täcke. De kallas *växthusgaser|växthusgas*. De viktigaste är vattenånga, koldioxid och metan. Utan dem skulle det vara omkring −18 °C på jorden i stället för omkring 15 °C.' },
         { typ: 'text', text: 'När fossila bränslen brinner kommer det ut kol i luften som har varit borta i miljontals år. Då blir det mer koldioxid i luften, och mer värme stannar kvar. Det kallas att *växthuseffekten* förstärks. Mer om det läser du i kapitlet om hållbar utveckling.' },
         // [BILD J1: befintlig k3-j1, Växthuseffekten. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-j1.svg', bredd: 800, hojd: 480, beskrivning: 'Solstrålning passerar genom atmosfären och värmer jordytan. Jordytan sänder ut värmestrålning uppåt. En del av den tas upp av växthusgasmolekyler, som sedan sänder ut strålning åt alla håll — en del uppåt mot rymden och en del tillbaka mot jorden. Annan värmestrålning lämnar atmosfären utan att tas upp.', bildtext: 'Växthusgaserna tar upp värmen och skickar ut den igen åt alla håll. En del kommer tillbaka ner.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-j1.svg', bredd: 800, hojd: 476, beskrivning: 'Solstrålning passerar genom atmosfären och värmer jordytan. Jordytan sänder ut värmestrålning uppåt. En del av den tas upp av växthusgasmolekyler, som sedan sänder ut strålning åt alla håll — en del uppåt mot rymden och en del tillbaka mot jorden. Annan värmestrålning lämnar atmosfären utan att tas upp.', bildtext: 'Växthusgaserna tar upp värmen och skickar ut den igen åt alla håll. En del kommer tillbaka ner.' },
         { typ: 'rubrik', text: 'Svavel blir svaveldioxid' },
         { typ: 'text', text: 'Kol och olja innehåller lite svavel. När bränslet brinner reagerar svavlet med syre och blir svaveldioxid:' },
         { typ: 'text', text: '\\[\\ce{S + O2 -> SO2}\\]' },
         { typ: 'text', text: 'Svaveldioxiden blir till slut svavelsyra i regnet. Då blir regnet surt.' },
         // [BILD J2: befintlig k3-j2, Från svavel till sur sjö. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-j2.svg', bredd: 900, hojd: 310, beskrivning: 'Fem steg i rad. Svavel i bränslet blir svaveldioxid i skorstenen, sprids med vinden, reagerar i molnet till svavelsyra, faller som surt regn och sänker pH-värdet i en sjö.', bildtext: 'Svavlet i bränslet hamnar till slut i en sjö, som syra.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-j2.svg', bredd: 788, hojd: 267, beskrivning: 'Fem steg i rad. Svavel i bränslet blir svaveldioxid i skorstenen, sprids med vinden, reagerar i molnet till svavelsyra, faller som surt regn och sänker pH-värdet i en sjö.', bildtext: 'Svavlet i bränslet hamnar till slut i en sjö, som syra.' },
         { typ: 'rubrik', text: 'Luftens eget kväve reagerar' },
         { typ: 'text', text: 'Luften består mest av kvävgas. När det är mycket varmt, som i en bilmotor, kan kvävet i luften reagera med syre. Då bildas *kväveoxider|kväveoxid*. De gör också regnet surt.' },
         { typ: 'rubrik', text: 'Metaller försvinner inte' },

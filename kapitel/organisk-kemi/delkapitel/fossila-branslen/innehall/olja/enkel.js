@@ -47,7 +47,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'Varje sådan del kallas en *fraktion*.' },
         // [BILD F2: befintlig k3-f2, Fraktioneringstornet. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-f2.svg', bredd: 720, hojd: 620, beskrivning: 'Ett fraktioneringstorn i genomskärning. Råolja värms till 400 grader och leds in nedtill. Uppåt i tornet blir det kallare, och olika fraktioner tas ut på olika nivåer — gaser högst upp, sedan bensin, fotogen, diesel, smörjoljor, och asfalt i botten.', bildtext: 'Ju kortare kolkedja, desto högre upp i tornet hamnar ämnet.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-f2.svg', bredd: 720, hojd: 513, beskrivning: 'Ett fraktioneringstorn i genomskärning. Råolja värms till 400 grader och leds in nedtill. Uppåt i tornet blir det kallare, och olika fraktioner tas ut på olika nivåer — gaser högst upp, sedan bensin, fotogen, diesel, smörjoljor, och asfalt i botten.', bildtext: 'Ju kortare kolkedja, desto högre upp i tornet hamnar ämnet.' },
         { typ: 'rubrik', text: 'Varje fraktion har sin användning' },
         { typ: 'text', text: 'Högst upp i tornet kommer gaserna. Propan och butan blir gasol. Sedan kommer bensin, med ungefär fem till tio kolatomer. Därefter fotogen, som används som flygbränsle. Längre ner kommer dieselolja, med ungefär tio till tjugo kolatomer, och sedan tjockolja och smörjolja. I botten blir det som aldrig förångades kvar. Det blir asfalt till vägar.' },
         { typ: 'text', text: 'Ordningen följer kedjelängden, precis som kokpunkterna i delkapitlet om kolväten.' },
@@ -64,7 +64,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Långa kolvätekedjor värms upp kraftigt, oftast med hjälp av en katalysator. Då slås kedjorna sönder. Ur en lång molekyl blir det kortare molekyler, till exempel bensin. Vad en katalysator är läser du om i texten om förbränningen.' },
         { typ: 'text', text: 'När kedjorna slås sönder bildas också eten, med en dubbelbindning.' },
         // [BILD F3: befintlig k3-f3, Krackning. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-f3.svg', bredd: 900, hojd: 300, beskrivning: 'En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning.', bildtext: 'Vid krackning slås en lång kedja sönder till två kortare.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-f3.svg', bredd: 760, hojd: 400, beskrivning: 'En lång kolvätekedja som delas i två kortare. Den vänstra delen är bensin. I den högra delens brottände har det bildats en dubbelbindning.', bildtext: 'Vid krackning slås en lång kedja sönder till två kortare.' },
         { typ: 'rubrik', text: 'Olja blir också plast' },
         { typ: 'text', text: 'Det mesta av all olja eldas upp. Men ungefär en åttondel blir något annat: plaster, färger, lösningsmedel och läkemedel.' },
         { typ: 'text', text: 'Etenen som blev polyeten i delkapitlet om kolväten kommer ofta härifrån. En plastpåse och en tank bensin kan alltså ha samma ursprung.' },

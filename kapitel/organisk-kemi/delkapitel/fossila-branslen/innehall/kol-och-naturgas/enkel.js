@@ -69,7 +69,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'I stället byggs långa rörledningar. Det andra sättet är att kyla gasen till −162 °C. Då blir den flytande och kan fraktas i fartyg.' },
         { typ: 'text', text: 'Två rörledningar under Östersjön, som heter Nord Stream, byggdes för att föra gas från Ryssland till Tyskland. De sprängdes 2022 och används inte.' },
         // [BILD H1: befintlig k3-h1, Rör eller fartyg. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-h1.svg', bredd: 800, hojd: 330, beskrivning: 'Till vänster en rörledning över en havsbotten mellan två landmassor. Till höger en anläggning som kyler gasen till minus 162 grader, ett fartyg som fraktar den, och en mottagningsanläggning.', bildtext: 'Gas går inte att lasta på vilken båt som helst. Antingen ett rör, eller extrem kyla.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-h1.svg', bredd: 800, hojd: 338, beskrivning: 'Till vänster en rörledning över en havsbotten mellan två landmassor. Till höger en anläggning som kyler gasen till minus 162 grader, ett fartyg som fraktar den, och en mottagningsanläggning.', bildtext: 'Gas går inte att lasta på vilken båt som helst. Antingen ett rör, eller extrem kyla.' },
         { typ: 'rubrik', text: 'Naturgas ger minst koldioxid' },
         { typ: 'text', text: 'Naturgas ger mindre koldioxid än olja och kol när den brinner. Men den är ändå ett fossilt bränsle, och kolet i den kommer från berget. Om metan läcker ut utan att brinna värmer det dessutom jorden mycket.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: kol är ett fast bränsle som kan göras om till koks genom torrdestillation, och naturgas är nästan bara metan som fraktas i rör eller som vätska.' },

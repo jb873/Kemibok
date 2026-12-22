@@ -35,7 +35,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Materialet som blev kvar täcktes efter hand av nya lager av lera, sand och andra sediment. Ju djupare det begravdes, desto högre blev trycket och temperaturen. Under tiotals till hundratals miljoner år omvandlades materialet långsamt. Det blev olja och naturgas, eller torv och sedan kol.' },
         { typ: 'text', text: 'Fossila bränslen bildades alltså inte snabbt. De är resultatet av processer som pågått under miljontals år.' },
         // [BILD E1: befintlig k3-e1, Det begravda materialet. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-e1.svg', bredd: 780, hojd: 330, beskrivning: 'Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme.', bildtext: 'Under miljontals år omvandlades det begravda organiska materialet till kolväten.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-e1.svg', bredd: 780, hojd: 378, beskrivning: 'Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme.', bildtext: 'Under miljontals år omvandlades det begravda organiska materialet till kolväten.' },
         { typ: 'rubrik', text: 'Kolet lämnade kretsloppet för miljontals år' },
         { typ: 'text', text: 'Kolet i de fossila bränslena slutade cirkulera mellan luften och det levande. Det blev liggande i berggrunden, i det långa kretsloppet som du kan läsa om i kapitlet om hållbar utveckling.' },
         { typ: 'text', text: 'Därför är det skillnad på att elda ved och att elda olja. Ett träd tog upp sitt kol ur luften för några årtionden sedan, och när veden brinner går kolet tillbaka dit det kom ifrån. Fossila bränslen tillför i stället luften kol som har varit borta i miljontals år. Vad det betyder kan du läsa om i texten om förbränningen.' }
@@ -53,7 +53,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Olja och gas stannar inte där de bildades. De har lägre densitet än vatten och rör sig långsamt uppåt genom porer och sprickor i berggrunden, tills de når ett lager som är tätt. Där stannar de och samlas i en *oljefälla*. I fällan ligger gasen överst, oljan i mitten och vattnet underst. De har ordnat sig efter densitet.' },
         { typ: 'text', text: 'Det finns inga underjordiska sjöar av olja. Oljan sitter i små hålrum och sprickor i porösa bergarter, ungefär som vatten i en tvättsvamp.' },
         // [BILD F1: befintlig k3-f1, Oljefällan. Bildtext Standard: ”de ordnar sig efter vikt” → ”de ordnar sig efter densitet”. Alt och bildtext Enkel oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-f1.svg', bredd: 760, hojd: 380, beskrivning: 'Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn.', bildtext: 'Oljan rör sig uppåt genom poröst berg tills den stoppas av ett tätt lager.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-f1.svg', bredd: 760, hojd: 396, beskrivning: 'Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn.', bildtext: 'Oljan rör sig uppåt genom poröst berg tills den stoppas av ett tätt lager.' }
       ]
     },
     {
@@ -66,12 +66,12 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Begravdes torven under sediment pressades vatten och andra ämnen ut, och materialet blev allt rikare på kol. Först blev det *brunkol*, och efter mycket längre tid *stenkol*.' },
         { typ: 'text', text: 'De tre bildar alltså en serie. Torkad torv innehåller ungefär 55 till 60 procent kol, brunkol 60 till 70 procent och stenkol 75 till 90 procent. Brunkol är yngre än stenkol, oftast mellan 2 och 65 miljoner år. Ju längre omvandlingen har gått, desto högre är kolhalten och desto mer energi ger bränslet per kilo.' },
         // [BILD G1: befintlig k3-g1, Kolserien. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-g1.svg', bredd: 760, hojd: 420, beskrivning: 'Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt.', bildtext: 'Torv, brunkol och stenkol är inte olika ämnen utan olika långt kommen förkolning.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-g1.svg', bredd: 760, hojd: 408, beskrivning: 'Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt.', bildtext: 'Torv, brunkol och stenkol är inte olika ämnen utan olika långt kommen förkolning.' },
         { typ: 'rubrik', text: 'Alla tre fossila bränslena är ändliga' },
         { typ: 'text', text: 'Fossila bränslen bildas fortfarande. Problemet är hastigheten. Det tar miljontals år att bilda användbara mängder, och vi förbränner dem på några ögonblick. Därför kallas de *ändliga|ändlig* eller icke förnybara.' },
         { typ: 'text', text: 'Det går inte att ange ett år då oljan tar slut. Hur mycket som räknas som möjligt att utvinna ändras när nya fyndigheter hittas och tekniken förbättras. Det viktiga är tidsskillnaden: fossila bränslen bildas på geologisk tid och förbrukas på mänsklig tid.' },
         // [BILD E3: befintlig k3-e3, Tre bränslen, två ursprung. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-e3.svg', bredd: 760, hojd: 274, beskrivning: 'En tabell med olja, naturgas och kol. För varje bränsle står vad det bildades av, var det bildades, och hur stor andel av världens energi det står för, visat som en stapel.', bildtext: 'Olja och naturgas bildades i havet, kol på land — men alla tre av levande organismer.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-e3.svg', bredd: 760, hojd: 264, beskrivning: 'En tabell med olja, naturgas och kol. För varje bränsle står vad det bildades av, var det bildades, och hur stor andel av världens energi det står för, visat som en stapel.', bildtext: 'Olja och naturgas bildades i havet, kol på land — men alla tre av levande organismer.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

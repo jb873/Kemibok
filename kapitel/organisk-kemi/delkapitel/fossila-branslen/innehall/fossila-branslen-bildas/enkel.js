@@ -40,7 +40,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'Fossila bränslen tog alltså längre tid att bli till än vad människan har funnits.' },
         // [BILD E1: befintlig k3-e1, Det begravda materialet. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-e1.svg', bredd: 780, hojd: 330, beskrivning: 'Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme.', bildtext: 'Materialet som inte bröts ner begravdes, och trycket och värmen gjorde resten.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-e1.svg', bredd: 780, hojd: 378, beskrivning: 'Tre bilder i genomskärning av en havsbotten. I den första sjunker dött material till botten. I den andra har sediment lagt sig ovanpå. I den tredje ligger materialet djupt ner och utsätts för tryck och värme.', bildtext: 'Materialet som inte bröts ner begravdes, och trycket och värmen gjorde resten.' },
         { typ: 'rubrik', text: 'Kolet var borta i miljontals år' },
         { typ: 'text', text: 'Kolet i de fossila bränslena har legat stilla i marken i miljontals år. Det har varit borta från luften hela tiden.' },
         { typ: 'text', text: 'Därför är det skillnad på att elda ved och att elda olja. Ett träd tog upp sitt kol ur luften för några årtionden sedan. När veden brinner går kolet tillbaka dit det kom ifrån. När olja brinner kommer det ut kol i luften som har varit borta i miljontals år. Mer om kolets väg läser du i kapitlet om hållbar utveckling.' }
@@ -60,7 +60,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Gasen lägger sig överst, oljan i mitten och vattnet längst ner.' },
         { typ: 'text', text: 'Det finns inga sjöar av olja under marken. Oljan sitter i små hål i berget, ungefär som vatten i en tvättsvamp.' },
         // [BILD F1: befintlig k3-f1, Oljefällan. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-f1.svg', bredd: 760, hojd: 380, beskrivning: 'Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn.', bildtext: 'Gasen överst, oljan i mitten, vattnet underst — de ordnar sig efter densitet.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-f1.svg', bredd: 760, hojd: 396, beskrivning: 'Genomskärning av berggrund. Under ett tätt berglager ligger naturgas överst, olja i mitten och vatten underst. En detaljförstoring visar att oljan sitter i små hålrum mellan bergkorn.', bildtext: 'Gasen överst, oljan i mitten, vattnet underst — de ordnar sig efter densitet.' }
       ]
     },
     {
@@ -74,14 +74,14 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Om torven hamnar djupt ner under sand och lera pressas vattnet ut. Då blir den *brunkol*. Efter ännu längre tid blir brunkolet *stenkol*.' },
         { typ: 'text', text: 'För varje steg blir det mer kol i materialet. Stenkol är det som har kommit längst, och det ger mest energi.' },
         // [BILD G1: befintlig k3-g1, Kolserien. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-g1.svg', bredd: 760, hojd: 420, beskrivning: 'Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt.', bildtext: 'Samma material i olika stadier. Ju längre processen gått, desto mer kol.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-g1.svg', bredd: 760, hojd: 408, beskrivning: 'Fyra steg i en trappa: torv, brunkol, stenkol och ett fjärde ännu mer förkolnat steg. För varje steg visas kolhalten som en stapel, och den ökar uppåt.', bildtext: 'Samma material i olika stadier. Ju längre processen gått, desto mer kol.' },
         { typ: 'rubrik', text: 'Fossila bränslen kan ta slut' },
         { typ: 'text', text: 'Fossila bränslen bildas fortfarande, men väldigt långsamt. Det tar miljontals år. Vi eldar upp dem mycket snabbare.' },
         { typ: 'text', text: 'Därför kallas de *ändliga|ändlig*. Det betyder att de kan ta slut.' },
         { typ: 'text', text: 'Ingen vet exakt när. Man hittar hela tiden nya ställen att utvinna dem. Men de blir aldrig fler i den takt som vi använder dem.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: fossila bränslen bildades av organismer som inte bröts ner, och kolet i dem har varit borta från luften i miljontals år.' },
         // [BILD E3: befintlig k3-e3, Tre bränslen, två ursprung. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k3-e3.svg', bredd: 760, hojd: 274, beskrivning: 'En tabell med olja, naturgas och kol. För varje bränsle står vad det bildades av, var det bildades, och hur stor andel av världens energi det står för, visat som en stapel.', bildtext: 'Tre bränslen, två ursprung. Tillsammans står de för fyra femtedelar av all energi vi använder.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k3-e3.svg', bredd: 760, hojd: 264, beskrivning: 'En tabell med olja, naturgas och kol. För varje bränsle står vad det bildades av, var det bildades, och hur stor andel av världens energi det står för, visat som en stapel.', bildtext: 'Tre bränslen, två ursprung. Tillsammans står de för fyra femtedelar av all energi vi använder.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
