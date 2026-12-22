@@ -2219,7 +2219,8 @@ tillOchFran('b4', 'koldioxid i luften', [['cellandning'], ['nedbrytning'], ['fö
 // luften går ner till plantans rötter (1 kvävefixering), in i växten (2), till kon (3) och till svampen; nedbrytarna gör
 // ammonium (4) i jorden under svampen, och där blir det nitrat (5). Från nitratet går vägen tillbaka in i växten, och en
 // lika tjock väg går upp till luften (6 denitrifikation) och runt till början. Nitratet som sköljs ut är en tunn gren genom
-// grundvattnet till havet. Etiketterna står intill det de beskriver: 1 och 2 vid rötterna, 4 och 5 i jorden vid svampen.
+// grundvattnet till havet. Etiketterna står intill det de beskriver: 1 och 2 vid rötterna, 4 och 5 i jorden vid svampen,
+// 6 till höger om sin pil längs högerkanten (Joachim 2026-12-22).
 {
   const p = 'h3c2', HH = 560, L = K.landskap(p, { hojd: HH, djupJord: true }), V = K.vag('kvave'), { GY } = K.G;
   let ut = K.defs(p) + L.bak + L.hav;
@@ -2230,11 +2231,11 @@ tillOchFran('b4', 'koldioxid i luften', [['cellandning'], ['nedbrytning'], ['fö
   ut += V.del(3, [['M', 540, 300], ['C', 556, 306, 568, 316, 580, 328]], 'data-via="svamp"');
   ut += V.del(4, [['M', N[0], 358], ['L', ...N]]);
   ut += V.del(5, [['M', ...N], ['C', 596, 424, 574, 428, 530, 428], ['L', 432, 428], ['C', 406, 428, 398, 412, 398, 382]], 'data-via="planta" data-sluter="2"');
-  ut += V.parallell(6, [['M', ...N], ['C', 640, 412, 662, 398, 674, 370], ['C', 692, 322, 704, 270, 704, 200], ['C', 704, 130, 664, 104, 584, 104], ['L', 340, 104], ['C', 326, 104, 318, 106, 318, 118]]);
+  ut += V.parallell(6, [['M', ...N], ['C', 640, 412, 662, 398, 670, 370], ['C', 674, 340, 672, 300, 672, 230], ['C', 672, 136, 646, 104, 584, 104], ['L', 340, 104], ['C', 326, 104, 318, 106, 318, 118]]);
   ut += V.gren('utskoljning', [['M', 640, 414], ['C', 656, 446, 690, 470, 726, 480]]);
   ut += K.etikett(470, 56, 'kvävgas i luften', { anchor: 'middle', kursiv: true }) + K.etikett(680, 518, 'nitrat sköljs ut', { vit: true, kursiv: true });
   ut += K.steg(1, 322, 391, 'kvävefixering', 'v') + K.steg(2, 356, 418, ['växter tar upp', 'ammonium och nitrat'], 'v') + K.steg(3, 420, 186, 'djur äter växter')
-    + K.steg(4, 568, 376, ['nedbrytare:', 'ammonium'], 'v') + K.steg(5, 610, 446, 'nitrifikation: nitrat', 'v') + K.steg(6, 678, 214, ['denitrifikation:', 'kvävgas'], 'v');
+    + K.steg(4, 568, 376, ['nedbrytare:', 'ammonium'], 'v') + K.steg(5, 610, 446, 'nitrifikation: nitrat', 'v') + K.steg(6, 778, 222, ['denitrifikation:', 'kvävgas'], 'u');
   skrivK('c2', HH, 'Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet.', ut);
 }
 

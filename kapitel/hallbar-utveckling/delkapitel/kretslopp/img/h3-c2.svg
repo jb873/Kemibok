@@ -81,7 +81,7 @@
   <polygon points="604,412 587.85,385.19 620.15,385.19" fill="#3a4fb0" data-pilspets="1"/>
   <path d="M604 412 C596 424 574 428 530 428 L432 428 C415.62 428 406.38 421.65 401.79 409.45" fill="none" stroke="#3a4fb0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="5" data-amne="kvave" data-via="planta" data-sluter="2" data-spets="398 382"/>
   <polygon points="398,382 417.65,406.25 385.66,410.67" fill="#3a4fb0" data-pilspets="1"/>
-  <path d="M604 412 C640 412 662 398 674 370 C692 322 704 270 704 200 C704 130 664 104 584 104 L340 104 C339.16 104 338.34 104.01 337.55 104.02" fill="none" stroke="#3a4fb0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-parallell="6" data-amne="kvave"  data-spets="318 118"/>
+  <path d="M604 412 C640 412 662 398 670 370 C674 340 672 300 672 230 C672 136 646 104 584 104 L340 104 C339.16 104 338.34 104.01 337.55 104.02" fill="none" stroke="#3a4fb0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-parallell="6" data-amne="kvave"  data-spets="318 118"/>
   <polygon points="318,118 327.34,91.47 346.13,117.74" fill="#3a4fb0" data-pilspets="1"/>
   <path d="M640 414 C653.44 440.88 679.58 462.12 708.94 474.15" fill="none" stroke="#3a4fb0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="utskoljning" data-amne="kvave"  data-spets="726 480"/>
   <polygon points="726,480 706.4,484.64 713.37,464.31" fill="#3a4fb0" data-pilspets="1"/>
@@ -115,9 +115,9 @@
   <text x="587" y="454" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nitrifikation: nitrat</text>
   </g>
   <g data-steg-grupp="6">
-  <circle cx="678" cy="214" r="16" fill="#5a9668" data-steg="6"/>
-  <text x="678" y="221.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="6">6</text>
-  <text x="655" y="222" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">denitrifikation:</text>
-  <text x="655" y="249" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kvävgas</text>
+  <circle cx="778" cy="222" r="16" fill="#5a9668" data-steg="6"/>
+  <text x="778" y="229.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="6">6</text>
+  <text x="778" y="260" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">denitrifikation:</text>
+  <text x="778" y="287" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kvävgas</text>
   </g>
 </svg>
