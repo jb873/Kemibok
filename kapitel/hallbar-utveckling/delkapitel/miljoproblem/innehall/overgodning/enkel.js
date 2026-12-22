@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D4-C-Overgodning-och-avloppsvattnet-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D4-C-Overgodning-och-avloppsvattnet-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -63,10 +63,10 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Reningsverket tar bort det mesta av näringen' },
         { typ: 'text', text: 'När du spolar i toaletten går vattnet till ett reningsverk. Hur reningen går till har du läst om i delkapitlet om separationsmetoder. Reningsverket tar bort nästan all fosfor och en del av kvävet. Det gör att mindre näring kommer ut i sjöar och hav.' },
         { typ: 'text', text: 'Det som blir kvar i reningsverket kallas slam. Slammet får rötas, alltså ruttna, i stora tankar utan syre. Då bildas *biogas*, som bussar och bilar kan köra på. Det som blir kvar kallas *rötslam*. Det innehåller näring och kan användas som gödsel på åkrar. Men slammet kan också innehålla metaller, rester av mediciner och mikroplast. Därför måste det kontrolleras innan det sprids.' },
-        { typ: 'rubrik', text: 'Allt försvinner inte' },
-        { typ: 'text', text: 'Reningsverket kan inte ta bort alla rester av mediciner och hormoner. En del följer med vattnet ut i naturen. Där kan de skada fiskar. Vissa hormoner kan till exempel göra att fiskhanar blir mer lika honor. Därför ska gamla mediciner lämnas på apoteket och aldrig spolas ner i toaletten. Fett och våtservetter ska inte heller spolas ner, för de kan göra stopp i rören.' },
         // [BILD C3: samma bild som i Standard]
         { typ: 'figur', namn: 'bild', bild: 'img/h4-c3.svg', bredd: 440, hojd: 268, beskrivning: 'Avloppsvattnets väg genom reningsverket: vattnet renas med galler och sand, bakterier och kemisk fällning och går ut renat, men läkemedelsrester finns kvar. Slammet rötas utan syre till biogas och rötslam, som ger näring till åkern.', bildtext: 'Vattnet blir renare, men läkemedel finns kvar. Slammet blir biogas och gödsel.' },
+        { typ: 'rubrik', text: 'Allt försvinner inte' },
+        { typ: 'text', text: 'Reningsverket kan inte ta bort alla rester av mediciner och hormoner. En del följer med vattnet ut i naturen. Där kan de skada fiskar. Vissa hormoner kan till exempel göra att fiskhanar blir mer lika honor. Därför ska gamla mediciner lämnas på apoteket och aldrig spolas ner i toaletten. Fett och våtservetter ska inte heller spolas ner, för de kan göra stopp i rören.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

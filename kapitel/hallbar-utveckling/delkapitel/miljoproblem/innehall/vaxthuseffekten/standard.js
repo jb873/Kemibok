@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v2.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -65,9 +65,9 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Fossila bränslen kan ersättas' },
         { typ: 'text', text: 'Utsläppen kan minska med förnybar el, effektivare energianvändning, andra sätt att resa och transportera varor och mat med lägre klimatpåverkan. Vätgas kan också användas som drivmedel. När vätgas reagerar med syrgas bildas bara vatten, men vid förbränning i luft kan även kväveoxider bildas. I dag framställs vätgas främst ur fossilgas, och då bildas koldioxid redan vid tillverkningen. Med elektrolys kan elektricitet dela upp vatten i vätgas och syrgas, och om elen är förnybar blir utsläppen mycket små.' },
         { typ: 'rubrik', text: 'Kol kan lagras under lång tid' },
-        { typ: 'text', text: 'En *kolsänka* tar upp mer kol än den avger. Växande skogar och torvmarker kan vara kolsänkor, och kol kan också lagras i träet i byggnader. Vid till exempel kraftvärmeverk kan koldioxid avskiljas från rökgaserna, transporteras bort och lagras i berggrunden djupt under havsbotten. Metoden kallas *CCS*, efter engelskans carbon capture and storage.' },
         // [BILD A4: ny h4-a4, CCS: koldioxid avskiljs vid ett kraftvärmeverk, transporteras till havs och lagras i berggrunden under havsbotten, förlopp]
         { typ: 'figur', namn: 'bild', bild: 'img/h4-a4.svg', bredd: 880, hojd: 600, beskrivning: 'CCS i fyra steg: koldioxid avskiljs vid ett kraftvärmeverk, leds i rör till havs, pumpas ner och lagras i berggrunden djupt under havsbotten.', bildtext: 'Med CCS fångas koldioxiden vid kraftvärmeverket och lagras djupt under havsbotten i stället för att släppas ut i luften.' },
+        { typ: 'text', text: 'En *kolsänka* tar upp mer kol än den avger. Växande skogar och torvmarker kan vara kolsänkor, och kol kan också lagras i träet i byggnader. Vid till exempel kraftvärmeverk kan koldioxid avskiljas från rökgaserna, transporteras bort och lagras i berggrunden djupt under havsbotten. Metoden kallas *CCS*, efter engelskans carbon capture and storage.' },
         { typ: 'text', text: 'Genom Parisavtalet från 2015 enades världens länder om att hålla uppvärmningen väl under 2 °C, med sikte på 1,5 °C. Olika åtgärder har olika stor effekt. För att värdera dem behöver man jämföra hur mycket de minskar utsläppen och hur länge kolet förblir lagrat.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]

@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-D-Metaller-och-radon-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-D-Metaller-och-radon-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -37,7 +37,8 @@ Bok.niva('standard', {
       id: 'spridning', titel: 'Metaller sprids genom vatten, luft och näringskedjor',
       block: [
         { typ: 'rubrik', text: 'Kvicksilver samlas i rovfiskar' },
-        { typ: 'text', text: 'Surt vatten löser lättare ut många metaller ur marken, och därför kan försurade sjöar och brunnar få högre metallhalter. I sjöarnas bottensediment kan bakterier dessutom omvandla kvicksilver till *metylkvicksilver*. Det är en kemisk förening som lätt tas upp av levande organismer och lagras i deras kroppar. När små vattenlevande djur äts av småfisk förs metylkvicksilvret vidare, och en rovfisk som äter många småfiskar får i sig det metylkvicksilver som har samlats i dem alla. Att halten av ett ämne ökar för varje steg i en näringskedja kallas *biomagnifikation*. Därför kan rovfiskar som gädda och abborre innehålla höga halter av metylkvicksilver. Livsmedelsverket rekommenderar att man begränsar hur ofta man äter vissa insjöfiskar, och särskilt stränga råd gäller för gravida, ammande och kvinnor som planerar att få barn.' },
+        { typ: 'text', text: 'Surt vatten löser lättare ut många metaller ur marken, och därför kan försurade sjöar och brunnar få högre metallhalter. I sjöarnas bottensediment kan bakterier dessutom omvandla kvicksilver till *metylkvicksilver*. Det är en kemisk förening som lätt tas upp av levande organismer och lagras i deras kroppar. När små vattenlevande djur äts av småfisk förs metylkvicksilvret vidare, och en rovfisk som äter många småfiskar får i sig det metylkvicksilver som har samlats i dem alla.' },
+        { typ: 'text', text: 'Att halten av ett ämne ökar för varje steg i en näringskedja kallas *biomagnifikation*. Därför kan rovfiskar som gädda och abborre innehålla höga halter av metylkvicksilver. Livsmedelsverket rekommenderar att man begränsar hur ofta man äter vissa insjöfiskar, och särskilt stränga råd gäller för gravida, ammande och kvinnor som planerar att få barn.' },
         // [BILD D2: ny h4-d2, en näringskedja från plankton via småfisk till abborre och gädda där halten metylkvicksilver ökar för varje steg, förlopp]
         { typ: 'figur', namn: 'bild', bild: 'img/h4-d2.svg', bredd: 440, hojd: 212, beskrivning: 'En näringskedja från plankton via småfisk och abborre till gädda. Under varje djur visar punkterna halten metylkvicksilver, som ökar för varje steg.', bildtext: 'Varje djur äter många av dem i steget före. Därför ökar halten metylkvicksilver för varje steg.' },
         { typ: 'rubrik', text: 'Kadmium och bly kan nå oss genom maten' },
@@ -51,10 +52,10 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Berggrunden påverkar grundvattnet och inomhusluften' },
         { typ: 'text', text: 'Grundvatten renas när det sipprar genom sand och grus, men det kan samtidigt ta upp ämnen från berggrunden, bland annat radon, fluorid, arsenik och uran. Därför bör vattnet i en egen brunn analyseras regelbundet.' },
         { typ: 'text', text: 'Som du läste i delkapitlet om periodiska systemet är *radon* en radioaktiv ädelgas som bildas när uran i berggrunden sönderfaller i flera steg. Eftersom radon nästan aldrig reagerar med andra ämnen kan gasen spridas genom marken och tränga in i hus genom sprickor i grunden. Radon kan också frigöras från brunnsvatten och från *blåbetong*, ett byggmaterial som användes i Sverige från 1929 till slutet av 1970-talet.' },
-        // [BILD D3: ny h4-d3, ett hus i genomskärning där radon kommer in genom grunden och frigörs från brunnsvatten och väggar av blåbetong, struktur]
-        { typ: 'figur', namn: 'bild', bild: 'img/h4-d3.svg', bredd: 880, hojd: 600, beskrivning: 'Ett hus i genomskärning. Radon från uranet i berggrunden kommer in genom sprickor i grunden. Radon frigörs också ur vattnet från brunnen och från väggar av blåbetong.', bildtext: 'Radon kan komma in i huset genom grunden, frigöras ur brunnsvattnet och avges från blåbetong.' },
         { typ: 'rubrik', text: 'Radonhalten kan mätas och sänkas' },
         { typ: 'text', text: 'När radon sönderfaller bildas andra radioaktiva ämnen som kan fastna på dammpartiklar. När vi andas in partiklarna kan de fastna i lungorna, där strålningen kan orsaka lungcancer. Enligt Strålsäkerhetsmyndigheten orsakar radon i bostäder omkring 500 fall av lungcancer varje år i Sverige, och de flesta som drabbas är rökare. Radonhalten mäts i becquerel per kubikmeter luft, Bq/m³, och referensnivån för bostäder är 200 Bq/m³. Halten kan mätas med små dosor under vinterhalvåret. Är den för hög kan den sänkas genom bättre ventilation, genom att täta husgrunden eller med en radonsug, som suger bort luft från marken under huset.' },
+        // [BILD D3: ny h4-d3, ett hus i genomskärning där radon kommer in genom grunden och frigörs från brunnsvatten och väggar av blåbetong, struktur]
+        { typ: 'figur', namn: 'bild', bild: 'img/h4-d3.svg', bredd: 880, hojd: 600, beskrivning: 'Ett hus i genomskärning. Radon från uranet i berggrunden kommer in genom sprickor i grunden. Radon frigörs också ur vattnet från brunnen och från väggar av blåbetong.', bildtext: 'Radon kan komma in i huset genom grunden, frigöras ur brunnsvattnet och avges från blåbetong.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-C-Overgodning-och-avloppsvattnet-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D4-C-Overgodning-och-avloppsvattnet-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -48,12 +48,12 @@ Bok.niva('standard', {
       id: 'reningsverket', titel: 'Reningsverket minskar utsläppen från avloppsvattnet',
       block: [
         { typ: 'rubrik', text: 'Näringsämnena tas om hand och kan återföras till jordbruket' },
+        // [BILD C3: ny h4-c3, avloppsvattnets väg genom reningsverket: renat vatten ut, föroreningar som finns kvar, biogas och näringsämnen som kan återföras till åkern, förlopp]
+        { typ: 'figur', namn: 'bild', bild: 'img/h4-c3.svg', bredd: 440, hojd: 268, beskrivning: 'Avloppsvattnets väg genom reningsverket: vattnet renas med galler och sand, bakterier och kemisk fällning och går ut renat, men läkemedelsrester finns kvar. Slammet rötas utan syre till biogas och rötslam, som ger näring till åkern.', bildtext: 'Reningsverket tar bort det mesta av fosforn och en del av kvävet. Slammet blir biogas och rötslam.' },
         { typ: 'text', text: 'I delkapitlet om separationsmetoder läste du hur avloppsvatten renas. Fosforn tas bort med kemisk fällning, och bakterier hjälper till att ta bort kvävet. Ett viktigt syfte är att minska övergödningen. I svenska reningsverk tas omkring 95 procent eller mer av fosforn bort, medan andelen kväve är lägre och varierar mellan reningsverken.' },
         { typ: 'text', text: 'Slammet från reningen kan rötas i en miljö utan syre. Då bildas *biogas*, som kan användas som fordonsbränsle. Det som återstår kallas *rötslam* och innehåller näringsämnen som kan återföras till åkrarna. Slammet kan dock också innehålla metaller, läkemedelsrester och mikroplast. Därför måste slam som används i jordbruket kontrolleras och klara bland annat gränsvärden för metaller.' },
         { typ: 'rubrik', text: 'Reningsverket kan inte ta bort alla föroreningar' },
         { typ: 'text', text: 'Vanliga reningsverk är inte byggda för att ta bort alla läkemedelsrester och hormoner. En del följer därför med det renade vattnet ut i naturen, där de kan påverka fiskar och andra djur. Vissa hormoner kan till exempel göra att fiskhanar utvecklar honliga egenskaper. Därför ska överblivna läkemedel lämnas till apoteket och inte spolas ner i toaletten. Även annat som spolas ner ställer till problem: fett och våtservetter kan orsaka stopp i avloppsrören, och kemikalier kan störa bakteriernas arbete i reningsverket.' },
-        // [BILD C3: ny h4-c3, avloppsvattnets väg genom reningsverket: renat vatten ut, föroreningar som finns kvar, biogas och näringsämnen som kan återföras till åkern, förlopp]
-        { typ: 'figur', namn: 'bild', bild: 'img/h4-c3.svg', bredd: 440, hojd: 268, beskrivning: 'Avloppsvattnets väg genom reningsverket: vattnet renas med galler och sand, bakterier och kemisk fällning och går ut renat, men läkemedelsrester finns kvar. Slammet rötas utan syre till biogas och rötslam, som ger näring till åkern.', bildtext: 'Reningsverket tar bort det mesta av fosforn och en del av kvävet. Slammet blir biogas och rötslam.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
