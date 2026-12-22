@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" aria-labelledby="t">
+  <title id="t">Klorets slinga i två steg. Överst: en kloratom och en ozonmolekyl bildar klormonoxid och en syremolekyl. Nederst: klormonoxid och en fri syreatom bildar en kloratom och en syremolekyl. Kloratomen kommer tillbaka och kan börja om.</title>
+  <g data-molekyl="Cl" >
+    <circle class="atom" data-atom="Cl" cx="96" cy="150" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="ClO" >
+    <line class="pinne" x1="324.96" y1="150" x2="363.05" y2="150" stroke="#8A8A8A" stroke-width="3.9" stroke-linecap="round"/>
+    <circle class="atom" data-atom="Cl" cx="324.96" cy="150" r="14.95" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="363.05" cy="150" r="12.09" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="96" y="184" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">Cl</text>
+  <text x="344" y="184" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">ClO</text>
+  <path d="M100 128 Q214.6 34.41 329.2 117.75" fill="none" stroke="#6a9e4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="1" data-spets="340 126"/>
+  <polygon points="340,126 325.11,124.76 334.88,111.96" fill="#6a9e4f" data-pilspets="1"/>
+  <path d="M340 198 Q226 268.3 112 205.03" fill="none" stroke="#6a9e4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="2" data-spets="100 198"/>
+  <polygon points="100,198 115.21,197.58 107.07,211.47" fill="#6a9e4f" data-pilspets="1"/>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="150.82" y1="52.53" x2="165.83" y2="61.74" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <line class="pinne" x1="149.18" y1="55.19" x2="164.2" y2="64.4" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <line class="pinne" x1="150" y1="53.86" x2="134.98" y2="63.07" stroke="#8A8A8A" stroke-width="1.95" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="150" cy="53.86" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="165.02" cy="63.07" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="134.98" cy="63.07" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="160" y1="74" x2="166.34" y2="80.34" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="172,86 163.51,83.17 169.17,77.51" fill="#2d4a35" data-pil="1" />
+  <text x="124" y="54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-etikett="1">O<tspan font-size="0.7em" dy="0.3em">3</tspan></text>
+  <line x1="270" y1="86" x2="278.34" y2="77.66" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="284,72 281.17,80.49 275.51,74.83" fill="#2d4a35" data-pil="1" />
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="291.19" y1="58.44" x2="308.81" y2="58.44" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="291.19" y1="61.56" x2="308.81" y2="61.56" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="291.19" cy="60" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="308.81" cy="60" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="322" y="54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">O<tspan font-size="0.7em" dy="0.3em">2</tspan></text>
+  <g data-molekyl="O" >
+    <circle class="atom" data-atom="O" cx="150" cy="244" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="160" y1="230" x2="166.34" y2="223.66" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="172,218 169.17,226.49 163.51,220.83" fill="#2d4a35" data-pil="1" />
+  <text x="136" y="260" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-etikett="1">O</text>
+  <line x1="270" y1="218" x2="278.34" y2="226.34" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="284,232 275.51,229.17 281.17,223.51" fill="#2d4a35" data-pil="1" />
+  <g data-molekyl="O2">
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="291.19" y1="242.44" x2="308.81" y2="242.44" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <line class="pinne" data-bindning="1" data-ordning="2" x1="291.19" y1="245.56" x2="308.81" y2="245.56" stroke="#8A8A8A" stroke-width="1.56" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="291.19" cy="244" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="308.81" cy="244" r="6.05" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="322" y="262" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">O<tspan font-size="0.7em" dy="0.3em">2</tspan></text>
+  <text x="220" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-formel="1" data-etikett="1">Cl + O<tspan font-size="0.7em" dy="0.3em">3</tspan><tspan dy="-0.21em"> → ClO + O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan></text>
+  <text x="220" y="290" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-formel="2" data-etikett="1">ClO + O → Cl + O<tspan font-size="0.7em" dy="0.3em">2</tspan></text>
+  <text x="220" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">kloratomen</text>
+  <text x="220" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">kommer tillbaka</text>
+</svg>

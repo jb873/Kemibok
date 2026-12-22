@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 306" width="440" height="306" role="img" aria-labelledby="t">
+  <title id="t">Tre sätt att återvinna plast, under varandra. Mekanisk återvinning: sortera, tvätta, smälta och forma; kedjorna blir kortare. Kemisk återvinning: kedjorna bryts till monomerer som blir ny plast. Pyrolys: värme utan syre ger olja och gas, korta kolkedjor.</title>
+  <text x="8" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">mekanisk återvinning</text>
+  <text x="8" y="42" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">sortera, tvätta, smälta, forma</text>
+  <g data-kedja="9" >
+    <line x1="14" y1="65" x2="28.3" y2="75" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="28.3" y1="75" x2="42.6" y2="65" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="42.6" y1="65" x2="56.9" y2="75" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="56.9" y1="75" x2="71.2" y2="65" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="71.2" y1="65" x2="85.5" y2="75" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="85.5" y1="75" x2="99.8" y2="65" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="99.8" y1="65" x2="114.1" y2="75" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="114.1" y1="75" x2="128.4" y2="65" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="14" cy="65" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="28.3" cy="75" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="42.6" cy="65" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="56.9" cy="75" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="71.2" cy="65" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="85.5" cy="75" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="99.8" cy="65" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="114.1" cy="75" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="128.4" cy="65" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="142.4" y1="70" x2="162.4" y2="70" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="170.4,70 162.4,74 162.4,66" fill="#2d4a35" data-pil="1" />
+  <g data-kedja="5" >
+    <line x1="182.4" y1="51" x2="196.7" y2="61" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="196.7" y1="61" x2="211" y2="51" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="211" y1="51" x2="225.3" y2="61" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="225.3" y1="61" x2="239.6" y2="51" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="182.4" cy="51" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="196.7" cy="61" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="211" cy="51" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="225.3" cy="61" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="239.6" cy="51" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-kedja="4" >
+    <line x1="192.4" y1="81" x2="206.7" y2="91" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="206.7" y1="91" x2="221" y2="81" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="221" y1="81" x2="235.3" y2="91" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="192.4" cy="81" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="206.7" cy="91" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="221" cy="81" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="235.3" cy="91" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="264.4" y="75" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-style="italic" data-etikett="1">kedjorna blir kortare</text>
+  <line x1="4" y1="104" x2="436" y2="104" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">kemisk återvinning</text>
+  <text x="8" y="144" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">bryta kedjorna, monomerer, ny plast</text>
+  <g data-kedja="9" >
+    <line x1="14" y1="167" x2="28.3" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="28.3" y1="177" x2="42.6" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="42.6" y1="167" x2="56.9" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="56.9" y1="177" x2="71.2" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="71.2" y1="167" x2="85.5" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="85.5" y1="177" x2="99.8" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="99.8" y1="167" x2="114.1" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="114.1" y1="177" x2="128.4" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="14" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="28.3" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="42.6" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="56.9" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="71.2" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="85.5" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="99.8" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="114.1" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="128.4" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="142.4" y1="172" x2="162.4" y2="172" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="170.4,172 162.4,176 162.4,168" fill="#2d4a35" data-pil="1" />
+  <g data-monomer="1" >
+    <line x1="182.4" y1="170" x2="196.7" y2="170" stroke="#8A8A8A" stroke-width="1.92"/>
+    <line x1="182.4" y1="174" x2="196.7" y2="174" stroke="#8A8A8A" stroke-width="1.92"/>
+    <circle class="atom" data-atom="C" cx="182.4" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="196.7" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-monomer="1" >
+    <line x1="216.4" y1="170" x2="230.7" y2="170" stroke="#8A8A8A" stroke-width="1.92"/>
+    <line x1="216.4" y1="174" x2="230.7" y2="174" stroke="#8A8A8A" stroke-width="1.92"/>
+    <circle class="atom" data-atom="C" cx="216.4" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="230.7" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-monomer="1" >
+    <line x1="250.4" y1="170" x2="264.7" y2="170" stroke="#8A8A8A" stroke-width="1.92"/>
+    <line x1="250.4" y1="174" x2="264.7" y2="174" stroke="#8A8A8A" stroke-width="1.92"/>
+    <circle class="atom" data-atom="C" cx="250.4" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="264.7" cy="172" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="278.4" y1="172" x2="292.4" y2="172" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="300.4,172 292.4,176 292.4,168" fill="#2d4a35" data-pil="1" />
+  <g data-kedja="7" >
+    <line x1="312.4" y1="167" x2="326.7" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="326.7" y1="177" x2="341" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="341" y1="167" x2="355.3" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="355.3" y1="177" x2="369.6" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="369.6" y1="167" x2="383.9" y2="177" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="383.9" y1="177" x2="398.2" y2="167" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="312.4" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="326.7" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="341" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="355.3" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="369.6" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="383.9" cy="177" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="398.2" cy="167" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="4" y1="206" x2="436" y2="206" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="226" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">pyrolys</text>
+  <text x="8" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">värme utan syre: olja och gas</text>
+  <g data-kedja="9" >
+    <line x1="14" y1="269" x2="28.3" y2="279" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="28.3" y1="279" x2="42.6" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="42.6" y1="269" x2="56.9" y2="279" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="56.9" y1="279" x2="71.2" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="71.2" y1="269" x2="85.5" y2="279" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="85.5" y1="279" x2="99.8" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="99.8" y1="269" x2="114.1" y2="279" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="114.1" y1="279" x2="128.4" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="14" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="28.3" cy="279" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="42.6" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="56.9" cy="279" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="71.2" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="85.5" cy="279" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="99.8" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="114.1" cy="279" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="128.4" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="142.4" y1="274" x2="162.4" y2="274" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="170.4,274 162.4,278 162.4,270" fill="#2d4a35" data-pil="1" />
+  <g data-kedja="4" >
+    <line x1="182.4" y1="259" x2="196.7" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="196.7" y1="269" x2="211" y2="259" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="211" y1="259" x2="225.3" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="182.4" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="196.7" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="211" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="225.3" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-kedja="3" >
+    <line x1="242.4" y1="259" x2="256.7" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="256.7" y1="269" x2="271" y2="259" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="242.4" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="256.7" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="271" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-kedja="5" >
+    <line x1="292.4" y1="259" x2="306.7" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="306.7" y1="269" x2="321" y2="259" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="321" y1="259" x2="335.3" y2="269" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <line x1="335.3" y1="269" x2="349.6" y2="259" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="292.4" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="306.7" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="321" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="335.3" cy="269" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="349.6" cy="259" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+    <circle class="atom" data-atom="C" cx="188.4" cy="290" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  <g data-kedja="2" >
+    <line x1="222.4" y1="285" x2="236.7" y2="295" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="222.4" cy="285" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="236.7" cy="295" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+    <circle class="atom" data-atom="C" cx="276.4" cy="290" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  <g data-kedja="2" >
+    <line x1="306.4" y1="285" x2="320.7" y2="295" stroke="#8A8A8A" stroke-width="2.75" stroke-linecap="round"/>
+    <circle class="atom" data-atom="C" cx="306.4" cy="285" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="320.7" cy="295" r="5.5" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+</svg>

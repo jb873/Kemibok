@@ -431,6 +431,131 @@ module.exports = {
     "enkel": "Siffrorna visar vägen till havet. Den tunnare bågen visar vägen tillbaka.",
     "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin."
   },
+  // Hållbar utveckling 4 Miljöproblem (arbetsordern Kap4-D4-A-F, 2026-12-22): verktyg/bilder-svg-miljoproblem.js. h4-a1 och
+  // h4-a2 väntar på färgen för värmestrålningen, som Joachim väljer (ordern §2): markörerna står kvar utan figur tills dess.
+  'h4-a1': {
+    "vantar": "Joachim väljer färg för värmestrålningen (ordern Kap4-D4 §2)",
+    "standard": "Jordytan får energi både från solen och från atmosfärens återstrålning. I energibalans går lika mycket energi ut i rymden som kommer in.",
+    "enkel": "Den gula pilen är solljus. De vågiga pilarna är värmestrålning från marken och från luften.",
+    "alt": "Jordens energibalans. Solstrålning når marken, och en del reflekteras av ett moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden."
+  },
+  'h4-a2': {
+    "vantar": "Joachim väljer färg för värmestrålningen (ordern Kap4-D4 §2)",
+    "standard": "Fler växthusgaser gör att mindre värmestrålning når ut i rymden. Jorden blir varmare tills en ny balans uppstår.",
+    "enkel": "Lika mycket solljus i alla tre. I mitten går mindre ut, och därför blir jorden varmare.",
+    "alt": "Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur."
+  },
+  'h4-a3': {
+    "standard": "Uppvärmningen leder till en förändring som i sin tur ökar uppvärmningen. Slingan förstärker sig själv.",
+    "enkel": "Följ pilarna runt. Varje varv blir det lite varmare.",
+    "alt": "Självförstärkning med is som en slinga i fyra steg: mindre snö och is, mer solljus tas upp, högre temperatur och mer is smälter, så att det blir ännu mindre snö och is."
+  },
+  'h4-a4': {
+    "standard": "Med CCS fångas koldioxiden vid kraftvärmeverket och lagras djupt under havsbotten i stället för att släppas ut i luften.",
+    "enkel": "Koldioxiden fångas i skorstenen och pumpas ner i berget under havet.",
+    "alt": "CCS i fyra steg: koldioxid avskiljs vid ett kraftvärmeverk, leds i rör till havs, pumpas ner och lagras i berggrunden djupt under havsbotten."
+  },
+  'h4-b1': {
+    "standard": "UV-strålningen delar syremolekylen. En fri syreatom och en syremolekyl bildar sedan ozon.",
+    "enkel": "Syre med två atomer blir ozon med tre atomer.",
+    "alt": "Ozon bildas i två steg. UV-strålning delar en syremolekyl, O₂, i två fria syreatomer. En fri syreatom och en syremolekyl bildar ozon, O₃."
+  },
+  'h4-b2': {
+    "standard": "Freonerna bryts inte ner nära marken. I stratosfären frigör UV-strålningen kloratomer, och samma kloratom bryter ner ozon om och om igen.",
+    "enkel": "Freonerna stiger högt upp. Där släpper de klor som förstör ozonet.",
+    "alt": "Freoner släpps ut vid marken och stiger under flera år upp till ozonskiktet. Där frigör UV-strålning kloratomer, och samma kloratom bryter ner ozon gång på gång."
+  },
+  'h4-b3': {
+    "standard": "Ozonhålet är inget verkligt hål. Det är ett område över Antarktis där mängden ozon har minskat kraftigt.",
+    "enkel": "Över Antarktis finns mindre ozon än runt omkring.",
+    "alt": "Jorden sedd från sydpolen med Antarktis i mitten. Ozonet är punkter. Över Antarktis är punkterna glesa: det är ozonhålet. Runt omkring är ozonskiktet tätare."
+  },
+  'h4-b4': {
+    "standard": "Kväveoxider och kolväten från trafik och industrier reagerar i solljus och bildar marknära ozon.",
+    "enkel": "Avgaser och solljus ger ozon nära marken. Det är skadligt.",
+    "alt": "Marknära ozon i tre steg: kväveoxider och kolväten från trafik och industrier reagerar i solljus och bildar marknära ozon, som skadar människor, grödor och skog."
+  },
+  'h4-b5': {
+    "fordjupning": "Kloratomen förbrukas i det första steget och bildas tillbaka i det andra. Den är en katalysator.",
+    "alt": "Klorets slinga i två steg. Överst: en kloratom och en ozonmolekyl bildar klormonoxid och en syremolekyl. Nederst: klormonoxid och en fri syreatom bildar en kloratom och en syremolekyl. Kloratomen kommer tillbaka och kan börja om."
+  },
+  'h4-c1': {
+    "standard": "Mer näring ger fler alger. När de döda algerna bryts ner förbrukas syrgas, och vid botten kan det bli syrebrist.",
+    "enkel": "Följ siffrorna från åkern till den döda botten.",
+    "alt": "En sjö i genomskärning i fem steg: kväve och fosfor tillförs från åkern, algerna blommar vid ytan, döda alger sjunker, bakterier bryter ner dem och förbrukar syrgas, och vid botten blir det syrebrist och döda bottnar."
+  },
+  'h4-c2': {
+    "standard": "Kantzonen och våtmarken fångar näring innan den når sjöar och hav.",
+    "enkel": "Kantzonen och våtmarken stoppar en del av näringen.",
+    "alt": "En åker med kantzon, en bäck och en våtmark i tre steg: kantzonen fångar jord, fosfor stannar i våtmarkens sediment och nitrat blir kvävgas som går tillbaka till luften."
+  },
+  'h4-c3': {
+    "standard": "Reningsverket tar bort det mesta av fosforn och en del av kvävet. Slammet blir biogas och rötslam.",
+    "enkel": "Vattnet blir renare, men läkemedel finns kvar. Slammet blir biogas och gödsel.",
+    "alt": "Avloppsvattnets väg genom reningsverket: vattnet renas med galler och sand, bakterier och kemisk fällning och går ut renat, men läkemedelsrester finns kvar. Slammet rötas utan syre till biogas och rötslam, som ger näring till åkern."
+  },
+  'h4-c4': {
+    "fordjupning": "Skiktet hindrar vattnet från att blandas. Bottenvattnet får syre bara när saltvatten strömmar in från Nordsjön.",
+    "alt": "Östersjön i genomskärning. Sötare vatten från älvarna ligger överst och saltare vatten vid botten, med ett skikt emellan. Salt vatten från Nordsjön strömmar in längs botten genom sunden. Syrgas från luften når bara det övre lagret, och vid botten är det syrebrist."
+  },
+  'h4-d1': {
+    "standard": "Metaller lakas ut ur gruvavfallet och kan nå grödorna genom marken och grundvattnet.",
+    "enkel": "Metallerna går från gruvan till maten.",
+    "alt": "Metaller sprids i tre steg: metaller lakas ut ur gruvavfallet, sprids i marken och grundvattnet och tas upp av grödorna på en åker."
+  },
+  'h4-d2': {
+    "standard": "Varje djur äter många av dem i steget före. Därför ökar halten metylkvicksilver för varje steg.",
+    "enkel": "Gäddan har mest kvicksilver, eftersom den har ätit många fiskar.",
+    "alt": "En näringskedja från plankton via småfisk och abborre till gädda. Under varje djur visar punkterna halten metylkvicksilver, som ökar för varje steg."
+  },
+  'h4-d3': {
+    "standard": "Radon kan komma in i huset genom grunden, frigöras ur brunnsvattnet och avges från blåbetong.",
+    "enkel": "Radonet kommer in genom marken, vattnet och väggarna.",
+    "alt": "Ett hus i genomskärning. Radon från uranet i berggrunden kommer in genom sprickor i grunden. Radon frigörs också ur vattnet från brunnen och från väggar av blåbetong."
+  },
+  'h4-d4': {
+    "fordjupning": "Radonet är det enda steget som är en gas, och halveringstiden räcker för att det ska hinna in i ett hus.",
+    "alt": "Radonets sönderfallskedja som punkter under varandra: uran-238, halveringstid 4,5 miljarder år; radium-226, 1 600 år; radon-222, 3,8 dygn; radondöttrar som polonium, minuter; bly-206, stabilt."
+  },
+  'h4-e1': {
+    "standard": "Plasten bryts inte ner till enkla ämnen. Den spricker i allt mindre bitar och blir till slut mikroplast.",
+    "enkel": "Flaskan går sönder i små bitar, men plasten finns kvar.",
+    "alt": "En plastflaska blir mikroplast i tre steg: solljuset gör plasten spröd, vågor och nötning får den att spricka i allt mindre bitar, och till slut blir den mikroplast, mindre än 5 millimeter, som syns i en förstoring."
+  },
+  'h4-e2': {
+    "standard": "Opolära miljögifter samlas på plasten. När djur äter plastbitarna förs gifterna vidare i näringskedjan.",
+    "enkel": "Gifterna fastnar på plasten och följer med när djuren äter.",
+    "alt": "Miljögifter i tre steg: gifterna samlas på en plastbit i havet, ett djurplankton äter plastbiten och en fisk äter djurplanktonet. På plasten är halten av gifter högre än i vattnet."
+  },
+  'h4-e3': {
+    "standard": "Råvaran avgör inte om plasten bryts ner. PLA bryts ner i en industriell kompost, men inte biobaserad polyeten.",
+    "enkel": "Båda kan göras av växter, men bara PLA bryts ner i en kompost.",
+    "alt": "Jämförelse av två bioplaster. Biobaserad polyeten av sockerrör bryts ner mycket långsamt både i havet och i en industriell kompost. PLA av majs eller sockerrör bryts ner mycket långsamt i havet men bryts ner i en industriell kompost."
+  },
+  'h4-e4': {
+    "fordjupning": "Mekanisk återvinning gör kedjorna kortare. Kemisk återvinning går tillbaka till monomererna, och pyrolys ger olja och gas.",
+    "alt": "Tre sätt att återvinna plast, under varandra. Mekanisk återvinning: sortera, tvätta, smälta och forma; kedjorna blir kortare. Kemisk återvinning: kedjorna bryts till monomerer som blir ny plast. Pyrolys: värme utan syre ger olja och gas, korta kolkedjor."
+  },
+  'h4-f1': {
+    "standard": "I en cirkulär ekonomi används produkterna länge, och materialet blir råvara till nya produkter.",
+    "enkel": "Överst blir allt avfall. Nederst går materialet runt igen.",
+    "alt": "Linjär och cirkulär ekonomi. Linjär: råvaror, tillverkning, användning och avfall på en rak linje. Cirkulär: tillverkning, användning, reparera och återanvända, materialåtervinning och tillbaka till tillverkningen i en slinga."
+  },
+  'h4-f2': {
+    "standard": "Avfallstrappan visar i vilken ordning avfall ska förebyggas och tas om hand. Det översta steget sparar mest.",
+    "enkel": "Börja högst upp. Bäst är att inte göra något avfall alls.",
+    "alt": "Avfallstrappan i fem steg uppifrån: förebygga, återanvända, materialåtervinning, energiåtervinning och deponering. Ju högre upp, desto mindre resurser och energi går åt."
+  },
+  'h4-f3': {
+    "standard": "Metallatomerna finns kvar när metallen smälts om. Fibrer och polymerkedjor blir kortare och är svåra att skilja åt.",
+    "enkel": "Metall går lätt att återvinna. Papper, plast och kläder är svårare.",
+    "alt": "Fyra material med förstoringar: en aluminiumburk med metallatomer, ett papper med korta och långa fibrer, en plastflaska med polymerkedjor och ett klädesplagg med blandade fibrer av bomull och polyester."
+  },
+  'h4-f4': {
+    "standard": "En livscykelanalys räknar med energi, vatten och utsläpp i varje steg, från odlingen till avfallet.",
+    "enkel": "Kassen påverkar miljön i alla fem steg.",
+    "alt": "Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp."
+  },
   'm5-a1': {
     "standard": "Laddningen är antalet protoner minus antalet elektroner. Kärnan är densamma i atomen och jonen.",
     "enkel": "Natriumjonen har en elektron för lite och kloridjonen en för mycket.",

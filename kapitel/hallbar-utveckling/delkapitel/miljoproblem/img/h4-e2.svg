@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 206" width="440" height="206" role="img" aria-labelledby="t">
+  <title id="t">Miljögifter i tre steg: gifterna samlas på en plastbit i havet, ett djurplankton äter plastbiten och en fisk äter djurplanktonet. På plasten är halten av gifter högre än i vattnet.</title>
+  <rect x="0" y="8" width="440" height="116" fill="#a8c4d8" data-del="vatten"/>
+  <circle cx="20" cy="28" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <circle cx="150" cy="110" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <circle cx="290" cy="24" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <circle cx="420" cy="100" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <circle cx="126" cy="30" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <circle cx="330" cy="112" r="2.6" fill="#3a3a3a" data-gift="vatten"/>
+  <path d="M98.24 70.3 L69.77 85.07 L53.62 77.74 L50.73 65.81 L61.64 39.42 L88.27 46.9Z" fill="#9b4f96" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-plast="1" />
+  <circle cx="56" cy="58" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="66" cy="52" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="78" cy="56" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="86" cy="66" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="78" cy="76" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="64" cy="78" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="54" cy="70" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="70" cy="66" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="64" cy="62" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <circle cx="76" cy="70" r="2.6" fill="#3a3a3a" data-gift="plast"/>
+  <g data-del="djurplankton" >
+  <path d="M203.6 66 C206.4 49.2 240 49.2 248.4 66 C240 80 206.4 80 203.6 66Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M209.2 57.6 C192.4 29.6 178.4 35.2 170 46.4 M209.2 60.4 C189.6 49.2 175.6 60.4 167.2 71.6 M245.6 68.8 L262.4 80" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="213.4" cy="63.2" r="1.8" fill="#2d4a35"/>
+  </g>
+  <path d="M226.09 67.62 L222.79 71.43 L219.3 69.91 L217.93 65.88 L222 60.41 L226.51 64.32Z" fill="#9b4f96" stroke="#2d4a35" stroke-width="0.8" stroke-linejoin="round" data-plast="1" />
+  <g data-del="fisk" >
+  <path d="M420 66 C396 38.35 352.8 44.57 341.28 66 C352.8 87.43 396 93.65 420 66Z" fill="#7fa065" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M343.2 66 L324 48.72 L324 83.28Z" fill="#7fa065" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="402.72" cy="61.85" r="2" fill="#2d4a35"/>
+  </g>
+  <g data-del="djurplankton" >
+  <path d="M353.2 67 C354.3 60.4 367.5 60.4 370.8 67 C367.5 72.5 354.3 72.5 353.2 67Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M355.4 63.7 C348.8 52.7 343.3 54.9 340 59.3 M355.4 64.8 C347.7 60.4 342.2 64.8 338.9 69.2 M369.7 68.1 L376.3 72.5" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="357.05" cy="65.9" r="1.8" fill="#2d4a35"/>
+  </g>
+  <line x1="104" y1="66" x2="156" y2="66" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="164,66 156,70 156,62" fill="#2d4a35" data-pil="1" />
+  <line x1="258" y1="66" x2="308" y2="66" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="316,66 308,70 308,62" fill="#2d4a35" data-pil="1" />
+  <g data-steg-grupp="1">
+  <circle cx="22" cy="150" r="11" fill="#5a9668" data-steg="1" data-r="11"/>
+  <text x="22" y="155.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="39" y="155" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">gifter samlas</text>
+  <text x="39" y="174" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">på plastbiten</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="168" cy="150" r="11" fill="#5a9668" data-steg="2" data-r="11"/>
+  <text x="168" y="155.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="185" y="155" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">djurplankton</text>
+  <text x="185" y="174" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">äter plasten</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="312" cy="150" r="11" fill="#5a9668" data-steg="3" data-r="11"/>
+  <text x="312" y="155.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="329" y="155" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">en fisk äter</text>
+  <text x="329" y="174" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">planktonet</text>
+  </g>
+</svg>

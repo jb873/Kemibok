@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" aria-labelledby="t">
+  <title id="t">Linjär och cirkulär ekonomi. Linjär: råvaror, tillverkning, användning och avfall på en rak linje. Cirkulär: tillverkning, användning, reparera och återanvända, materialåtervinning och tillbaka till tillverkningen i en slinga.</title>
+  <text x="8" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">linjär ekonomi</text>
+  <text x="8" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">råvaror</text>
+  <line x1="64" y1="59" x2="88" y2="59" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="96,59 88,63 88,55" fill="#2d4a35" data-pil="1" />
+  <text x="104" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">tillverkning</text>
+  <line x1="188" y1="59" x2="212" y2="59" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="220,59 212,63 212,55" fill="#2d4a35" data-pil="1" />
+  <text x="228" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">användning</text>
+  <line x1="314" y1="59" x2="338" y2="59" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="346,59 338,63 338,55" fill="#2d4a35" data-pil="1" />
+  <text x="354" y="64" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">avfall</text>
+  <line x1="4" y1="96" x2="436" y2="96" stroke="#2d4a35" stroke-width="0.8" stroke-linecap="round" data-skiljelinje="1"/>
+  <text x="8" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">cirkulär ekonomi</text>
+  <text x="82" y="215" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">tillverkning</text>
+  <text x="220" y="163" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">användning</text>
+  <text x="358" y="205.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">reparera och</text>
+  <text x="358" y="224.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">återanvända</text>
+  <text x="220" y="277" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">materialåtervinning</text>
+  <path d="M100 194 Q107.2 161.6 156.52 155.12" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-pil="1"  data-spets="168 154"/>
+  <polygon points="168,154 158.19,161.96 156.84,148.09" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M272 154 Q320.6 157.24 339.02 174.91" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-pil="1"  data-spets="346 184"/>
+  <polygon points="346,184 334.1,179.95 345.16,171.46" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M350 236 Q344.96 262.88 317.34 268.59" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-pil="1"  data-spets="306 270"/>
+  <polygon points="306,270 315.49,261.8 317.21,275.63" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M134 270 Q97.88 268.28 86.91 236.98" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-pil="1"  data-spets="84 226"/>
+  <polygon points="84,226 93.39,234.23 79.91,237.79" fill="#2d4a35" data-pilspets="1"/>
+</svg>

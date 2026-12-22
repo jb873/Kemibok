@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t">
+  <title id="t">Freoner släpps ut vid marken och stiger under flera år upp till ozonskiktet. Där frigör UV-strålning kloratomer, och samma kloratom bryter ner ozon gång på gång.</title>
+  <defs>
+    <linearGradient id="h4b2-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h4b2-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h4b2-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h4b2-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h4b2-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h4b2-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h4b2-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h4b2-jord)" data-lager="jord"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h4b2-porer)" data-lager="grundvatten"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h4b2-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
+  </g>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h4b2-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-del="vaxthusgaser">
+  <path d="M136 60 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M136 150 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="200.69" y1="115.68" x2="213.4" y2="123.47" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="199.31" y1="117.93" x2="212.02" y2="125.72" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="200" y1="116.81" x2="187.29" y2="124.6" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="200" cy="116.81" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="212.71" cy="124.6" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="187.29" cy="124.6" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="304.59" y1="69.6" x2="309.32" y2="83.74" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="302.09" y1="70.44" x2="306.81" y2="84.58" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="303.34" y1="70.02" x2="288.6" y2="67.82" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="303.34" cy="70.02" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="308.07" cy="84.16" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="288.6" cy="67.82" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="342.34" y1="131.58" x2="336.88" y2="145.45" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="339.88" y1="130.61" x2="334.42" y2="144.48" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="341.11" y1="131.1" x2="331.24" y2="119.94" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="341.11" cy="131.1" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="335.65" cy="144.97" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="331.24" cy="119.94" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="435.13" y1="83.76" x2="422.03" y2="90.87" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="433.87" y1="81.44" x2="420.77" y2="88.55" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="434.5" y1="82.6" x2="434.11" y2="67.7" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="434.5" cy="82.6" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="421.4" cy="89.71" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="434.11" cy="67.7" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="521.51" y1="84.17" x2="506.91" y2="81.2" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="522.04" y1="81.59" x2="507.43" y2="78.61" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="521.78" y1="82.88" x2="531.05" y2="71.21" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="521.78" cy="82.88" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="507.17" cy="79.91" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="531.05" cy="71.21" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="849.19" y1="133.7" x2="839.91" y2="122.04" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="851.26" y1="132.06" x2="841.98" y2="120.39" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="850.22" y1="132.88" x2="864.83" y2="129.91" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="850.22" cy="132.88" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="840.95" cy="121.21" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="864.83" cy="129.91" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O3" >
+    <line class="pinne" x1="850.18" y1="78.56" x2="850.57" y2="63.66" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="852.82" y1="78.63" x2="853.21" y2="63.73" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
+    <line class="pinne" x1="851.5" y1="78.6" x2="864.6" y2="85.71" stroke="#8A8A8A" stroke-width="1.65" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="851.5" cy="78.6" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="851.89" cy="63.7" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="864.6" cy="85.71" r="5.12" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-del="hus" data-hinder="376 284 430 342" >
+  <rect x="380" y="308" width="46" height="34" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
+  <path d="M376 308 L403 284 L430 308Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="397" y="324" width="12" height="18" fill="#b9966f" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-del="hus" data-hinder="432 288 480 342" >
+  <rect x="436" y="312" width="40" height="30" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
+  <path d="M432 312 L456 288 L480 312Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="450" y="324" width="12" height="18" fill="#b9966f" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <path d="M410 288 C420 240 470 200 500 176 C507.9 169.68 514.55 164.3 520.2 159.48" fill="none" stroke="#6a9e4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-spets="540 140"/>
+  <polygon points="540,140 532.24,170.29 509.59,147.27" fill="#6a9e4f" data-pilspets="1"/>
+  <path d="M72 58 L74 61.26 L76.17 63.46 L78.62 63.94 L81.35 62.67 L84.27 60.27 L87.2 57.76 L89.98 56.23 L92.48 56.39 L94.69 58.32 L96.71 61.46 L98.7 64.8 L100.83 67.25 L103.22 68.06 L105.91 67.07 L108.81 64.8 L111.75 62.23 L114.56 60.46 L117.12 60.29 L119.38 61.93 L121.42 64.92 L123.4 68.31 L125.49 70.99 L127.84 72.12 L130.47 71.42 L133.34 69.32 L136.29 66.72 L139.14 64.74 L141.75 64.25 L144.06 65.59 L146.13 68.4 L148.1 71.8 L150.16 74.68 L152.46 76.12 L155.05 75.74 L157.89 73.82 L160.83 71.23 L163.71 69.07 L166.37 68.27 L168.73 69.3 L170.83 71.9 L172.81 75.27 L174.85 78.32 L177.09 80.06 L179.63 80 L182.43 78.31 L185.37 75.76 L188.27 73.44 L190.98 72.35 L193.39 73.05 L195.53 75.42 L197.52 78.74 L199.53 81.92 L201.73 83.94 L204.22 84.21 L206.98 82.76 L209.91 80.29 L212.83 77.85 L215.58 76.49 L218.05 76.86 L220.23 78.97 L222.23 82.2 L224.23 85.48 L226.38 87.77 L228.82 88.36 L231.53 87.18 L234.44 84.82 L237.38 82.29 L240.17 80.68 L242.69 80.73 L244.92 82.56 L246.95 85.66 L248.93 89.02 L251.04 91.55 L253.42 92.46 L256.09 91.57 L258.98 89.35 L261.93 86.77 L264.75 84.92 L267.33 84.65 L269.6 86.19 L271.65 89.13 L273.63 92.52 L275.71 95.27 L278.04 96.5 L280.66 95.91 L283.52 93.86 L286.47 91.27 L289.33 89.22 L291.95 88.63 L294.28 89.86 L296.36 92.61 L298.34 96 L300.39 98.94 L302.67 100.48 L305.24 100.21 L308.06 98.36 L311.01 95.78 L313.9 93.56 L316.57 92.67 L318.95 93.58 L321.07 96.11 L323.05 99.47 L325.07 102.57 L327.3 104.4 L329.82 104.45 L332.61 102.84 L335.55 100.31 L338.46 97.95 L341.18 96.77 L343.61 97.36 L345.76 99.65 L347.76 102.93 L349.76 106.16 L351.95 108.27 L354.41 108.64 L357.16 107.28 L360.08 104.84 L363.01 102.37 L365.78 100.92 L368.26 101.19 L370.46 103.21 L372.47 106.39 L374.46 109.71 L376.6 112.08 L379.01 112.78 L381.72 111.69 L384.62 109.37 L387.56 106.82 L390.36 105.13 L392.9 105.07 L395.15 106.81 L397.18 109.86 L399.16 113.23 L401.26 115.84 L403.63 116.86 L406.28 116.06 L409.16 113.9 L412.11 111.31 L414.94 109.39 L417.53 109.01 L419.83 110.45 L421.89 113.33 L423.86 116.73 L425.93 119.54 L428.24 120.88 L430.85 120.39 L433.7 118.41 L436.65 115.81 L439.52 113.71 L442.16 113.01 L444.5 114.14 L446.59 116.82 L448.57 120.21 L450.61 123.2 L452.87 124.84 L455.43 124.67 L458.24 122.9 L461.19 120.33 L464.08 118.06 L466.77 117.07 L469.17 117.88 L471.3 120.33 L473.28 123.67 L475.3 126.81 L477.51 128.74 L480.02 128.9 L482.79 127.37 L485.72 124.86 L488.64 122.46 L491.37 121.19 L493.82 121.67 L495.99 123.87 L497.99 127.13 L507.74 128.71" fill="none" stroke="#2d4a35" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72 58 L74 61.26 L76.17 63.46 L78.62 63.94 L81.35 62.67 L84.27 60.27 L87.2 57.76 L89.98 56.23 L92.48 56.39 L94.69 58.32 L96.71 61.46 L98.7 64.8 L100.83 67.25 L103.22 68.06 L105.91 67.07 L108.81 64.8 L111.75 62.23 L114.56 60.46 L117.12 60.29 L119.38 61.93 L121.42 64.92 L123.4 68.31 L125.49 70.99 L127.84 72.12 L130.47 71.42 L133.34 69.32 L136.29 66.72 L139.14 64.74 L141.75 64.25 L144.06 65.59 L146.13 68.4 L148.1 71.8 L150.16 74.68 L152.46 76.12 L155.05 75.74 L157.89 73.82 L160.83 71.23 L163.71 69.07 L166.37 68.27 L168.73 69.3 L170.83 71.9 L172.81 75.27 L174.85 78.32 L177.09 80.06 L179.63 80 L182.43 78.31 L185.37 75.76 L188.27 73.44 L190.98 72.35 L193.39 73.05 L195.53 75.42 L197.52 78.74 L199.53 81.92 L201.73 83.94 L204.22 84.21 L206.98 82.76 L209.91 80.29 L212.83 77.85 L215.58 76.49 L218.05 76.86 L220.23 78.97 L222.23 82.2 L224.23 85.48 L226.38 87.77 L228.82 88.36 L231.53 87.18 L234.44 84.82 L237.38 82.29 L240.17 80.68 L242.69 80.73 L244.92 82.56 L246.95 85.66 L248.93 89.02 L251.04 91.55 L253.42 92.46 L256.09 91.57 L258.98 89.35 L261.93 86.77 L264.75 84.92 L267.33 84.65 L269.6 86.19 L271.65 89.13 L273.63 92.52 L275.71 95.27 L278.04 96.5 L280.66 95.91 L283.52 93.86 L286.47 91.27 L289.33 89.22 L291.95 88.63 L294.28 89.86 L296.36 92.61 L298.34 96 L300.39 98.94 L302.67 100.48 L305.24 100.21 L308.06 98.36 L311.01 95.78 L313.9 93.56 L316.57 92.67 L318.95 93.58 L321.07 96.11 L323.05 99.47 L325.07 102.57 L327.3 104.4 L329.82 104.45 L332.61 102.84 L335.55 100.31 L338.46 97.95 L341.18 96.77 L343.61 97.36 L345.76 99.65 L347.76 102.93 L349.76 106.16 L351.95 108.27 L354.41 108.64 L357.16 107.28 L360.08 104.84 L363.01 102.37 L365.78 100.92 L368.26 101.19 L370.46 103.21 L372.47 106.39 L374.46 109.71 L376.6 112.08 L379.01 112.78 L381.72 111.69 L384.62 109.37 L387.56 106.82 L390.36 105.13 L392.9 105.07 L395.15 106.81 L397.18 109.86 L399.16 113.23 L401.26 115.84 L403.63 116.86 L406.28 116.06 L409.16 113.9 L412.11 111.31 L414.94 109.39 L417.53 109.01 L419.83 110.45 L421.89 113.33 L423.86 116.73 L425.93 119.54 L428.24 120.88 L430.85 120.39 L433.7 118.41 L436.65 115.81 L439.52 113.71 L442.16 113.01 L444.5 114.14 L446.59 116.82 L448.57 120.21 L450.61 123.2 L452.87 124.84 L455.43 124.67 L458.24 122.9 L461.19 120.33 L464.08 118.06 L466.77 117.07 L469.17 117.88 L471.3 120.33 L473.28 123.67 L475.3 126.81 L477.51 128.74 L480.02 128.9 L482.79 127.37 L485.72 124.86 L488.64 122.46 L491.37 121.19 L493.82 121.67 L495.99 123.87 L497.99 127.13 L507.74 128.71" fill="none" stroke="#e8c547" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-uv="1" data-spets="528 132"/>
+  <polygon points="528,132 506.79,140.82 510.67,116.93" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M562 110 C562 64 622 64 622 104 C622 134.4 597.74 142.85 579.07 133.74" fill="none" stroke="#6a9e4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-slinga="1" data-spets="564 120"/>
+  <polygon points="564,120 586.49,124.13 570.18,142.01" fill="#6a9e4f" data-pilspets="1"/>
+  <g data-molekyl="Cl" >
+    <circle class="atom" data-atom="Cl" cx="562" cy="114" r="8.05" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <text x="150" y="140" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">ozonskiktet</text>
+  <text x="250" y="44" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">UV-strålning</text>
+  <text x="480" y="302" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">freoner släpps ut</text>
+  <text x="526" y="228" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">stiger under flera år</text>
+  <text x="560" y="180" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">UV frigör kloratomer</text>
+  <text x="640" y="86" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">samma kloratom</text>
+  <text x="640" y="113" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">bryter ner ozon</text>
+  <text x="640" y="140" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">gång på gång</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 268" width="440" height="268" role="img" aria-labelledby="t">
+  <title id="t">Avloppsvattnets väg genom reningsverket: vattnet renas med galler och sand, bakterier och kemisk fällning och går ut renat, men läkemedelsrester finns kvar. Slammet rötas utan syre till biogas och rötslam, som ger näring till åkern.</title>
+  <g data-ruta="reningsverk">
+  <rect x="128" y="20" width="150" height="86" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="203" y="42" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">reningsverket</text>
+  <text x="203" y="61" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">galler och sand</text>
+  <text x="203" y="80" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">bakterier</text>
+  <text x="203" y="99" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">kemisk fällning</text>
+  </g>
+  <path d="M10 63 L107.44 63" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="in" data-spets="126 63"/>
+  <polygon points="126,63 108.44,73.75 108.44,52.25" fill="#2f6f9f" data-pilspets="1"/>
+  <text x="8" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">avloppsvatten</text>
+  <path d="M280 63 L312 63" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="ut" data-spets="330 63"/>
+  <polygon points="330,63 313,73.75 313,52.25" fill="#2f6f9f" data-pilspets="1"/>
+  <text x="336" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">renat</text>
+  <text x="336" y="77" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">vatten ut</text>
+  <text x="298" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-style="italic" data-etikett="1">läkemedelsrester</text>
+  <text x="298" y="131" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-style="italic" data-etikett="1">finns kvar</text>
+  <path d="M203 108 L203 131.94" fill="none" stroke="#6b4f35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="slam" data-spets="203 150"/>
+  <polygon points="203,150 192.25,132.94 213.75,132.94" fill="#6b4f35" data-pilspets="1"/>
+  <text x="222" y="134" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">slam</text>
+  <g data-ruta="rotkammare">
+  <rect x="128" y="152" width="150" height="48" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.5"/>
+  <text x="203" y="174" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">rötkammare</text>
+  <text x="203" y="193" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">utan syre</text>
+  </g>
+  <path d="M280 176 L312 176" fill="none" stroke="#6b4f35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="biogas" data-spets="330 176"/>
+  <polygon points="330,176 313,186.75 313,165.25" fill="#6b4f35" data-pilspets="1"/>
+  <text x="336" y="172" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">biogas</text>
+  <text x="336" y="191" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">till fordon</text>
+  <path d="M203 202 L203 217.98" fill="none" stroke="#6b4f35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="rotslam" data-spets="203 236"/>
+  <polygon points="203,236 192.25,218.98 213.75,218.98" fill="#6b4f35" data-pilspets="1"/>
+  <text x="203" y="258" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">rötslam: näring till åkern</text>
+</svg>

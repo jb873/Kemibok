@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t">
+  <title id="t">Marknära ozon i tre steg: kväveoxider och kolväten från trafik och industrier reagerar i solljus och bildar marknära ozon, som skadar människor, grödor och skog.</title>
+  <defs>
+    <linearGradient id="h4b4-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h4b4-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h4b4-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h4b4-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h4b4-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h4b4-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h4b4-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h4b4-jord)" data-lager="jord"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h4b4-porer)" data-lager="grundvatten"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h4b4-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
+  </g>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h4b4-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-del="kraftverk" data-hinder="330 222 406 340" >
+  <rect x="330" y="298" width="76" height="42" fill="#9fadb2"/>
+  <rect x="340" y="310" width="12" height="12" fill="#dde3e5"/>
+  <rect x="386" y="310" width="12" height="12" fill="#dde3e5"/>
+  <rect x="365" y="230" width="18" height="70" fill="#c3ced2"/>
+  <rect x="362" y="222" width="24" height="9" fill="#6b4f35"/>
+  </g>
+  <path d="M392 341 H470" stroke="#9fadb2" stroke-width="6" fill="none" data-del="vag"/>
+  <g data-del="bil" data-hinder="400 310 470 340" >
+  <path d="M400 332 V320 L414 320 L422 310 H450 L458 320 H470 V332Z" fill="#dde3e5" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="416" cy="334" r="6" fill="#9fadb2" stroke="#2d4a35" stroke-width="1.6"/>
+  <circle cx="454" cy="334" r="6" fill="#9fadb2" stroke="#2d4a35" stroke-width="1.6"/>
+  </g>
+  <g data-del="manniska" data-hinder="528 278 552 340" >
+  <circle cx="540" cy="286" r="8" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
+  <path d="M531 298 H549 L551 320 H546 L545 340 H541 L540 322 L539 340 H535 L534 320 H529Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+  <g data-del="planta" data-hinder="562.4 298.6 605.6 340" data-nodruta="562.4 298.6 605.6 361.6" >
+  <path d="M584 340 l-9 16.2 M584 340 l1.8 19.8 M584 340 l9.9 14.4" fill="none" stroke="#f6f4ec" stroke-width="1.62" stroke-linecap="round" data-del="rotter"/>
+  <path d="M584 340 V305.8" stroke="#6e9458" stroke-width="2.7" stroke-linecap="round"/>
+  <ellipse cx="574.1" cy="325.6" rx="10.8" ry="5.4" transform="rotate(-30 574.1 325.6)" fill="#6e9458"/>
+  <ellipse cx="593.9" cy="318.4" rx="10.8" ry="5.4" transform="rotate(30 593.9 318.4)" fill="#7fa065"/>
+  <ellipse cx="575.9" cy="309.4" rx="9" ry="4.5" transform="rotate(-40 575.9 309.4)" fill="#86a86c"/>
+  <ellipse cx="591.2" cy="304" rx="8.1" ry="4.5" transform="rotate(40 591.2 304)" fill="#6e9458"/>
+  </g>
+  <g data-del="gran" data-hinder="603.48 274 648.52 348" >
+  <rect x="623.59" y="323.87" width="4.83" height="24.13" fill="#6b4f35"/>
+  <path d="M626 299.74 L648.52 331.91 L603.48 331.91Z" fill="#3f6b48"/>
+  <path d="M626 274 L643.7 307.78 L608.3 307.78Z" fill="#4c7a52"/>
+  </g>
+  <g data-del="lovtrad" data-hinder="656.92 299.86 699.08 360" >
+  <rect x="675.52" y="330.24" width="4.96" height="29.76" fill="#6b4f35"/>
+  <circle cx="669.94" cy="325.28" r="13.02" fill="#7fa065"/>
+  <circle cx="684.82" cy="321.56" r="14.26" fill="#6e9458"/>
+  <circle cx="678" cy="311.64" r="11.78" fill="#86a86c"/>
+  </g>
+  <path d="M369 214 C378.57 193.12 410.09 179.81 469.49 174.07" fill="none" stroke="#5a5a5a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-spets="498 172"/>
+  <polygon points="498,172 471.65,190.1 469.32,157.89" fill="#5a5a5a" data-pilspets="1"/>
+  <path d="M474 316 C482.7 284.68 491.4 242.76 501.42 203.42" fill="none" stroke="#5a5a5a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="bil" data-spets="506 186"/>
+  <polygon points="506,186 512.07,205.19 491.28,199.72" fill="#5a5a5a" data-pilspets="1"/>
+  <path d="M70 56 L481.72 153.76" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 56 L481.72 153.76" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol" data-spets="508 160"/>
+  <polygon points="508,160 479.27,168.39 486.11,139.59" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M520 176 C551 186.85 582 207.31 596.24 235.52" fill="none" stroke="#C0392B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-spets="604 262"/>
+  <polygon points="604,262 581.02,241.02 612.02,231.94" fill="#C0392B" data-pilspets="1"/>
+  <g data-steg-grupp="1">
+  <circle cx="300" cy="160" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="300" y="167.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="277" y="168" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">kväveoxider</text>
+  <text x="277" y="195" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">och kolväten</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="600" cy="118" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="600" y="125.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="623" y="126" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">reagerar</text>
+  <text x="623" y="153" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">i solljus</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="648" cy="196" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="648" y="203.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="671" y="204" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">marknära ozon</text>
+  <text x="671" y="231" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">skadar människor,</text>
+  <text x="671" y="258" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">grödor och skog</text>
+  </g>
+</svg>

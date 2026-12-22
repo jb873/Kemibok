@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" role="img" aria-labelledby="t">
+  <title id="t">Självförstärkning med is som en slinga i fyra steg: mindre snö och is, mer solljus tas upp, högre temperatur och mer is smälter, så att det blir ännu mindre snö och is.</title>
+  <path d="M242.47 60.91 Q299.77 73.43 318.83 114.81" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="1" data-spets="323.14 126.05"/>
+  <polygon points="323.14,126.05 312.43,118.33 325.95,113.15" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M323.14 169.95 Q308.73 216.1 254.33 232.07" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="2" data-spets="242.47 235.09"/>
+  <polygon points="242.47,235.09 251.58,225.3 255.15,239.33" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M197.53 235.09 Q140.23 222.57 121.17 181.19" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="3" data-spets="116.86 169.95"/>
+  <polygon points="116.86,169.95 127.57,177.67 114.05,182.85" fill="#2d4a35" data-pilspets="1"/>
+  <path d="M116.86 126.05 Q131.27 79.9 185.67 63.93" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-pil="1" data-bage="4" data-spets="197.53 60.91"/>
+  <polygon points="197.53,60.91 188.42,70.7 184.85,56.67" fill="#2d4a35" data-pilspets="1"/>
+  <g data-steg-grupp="1">
+  <circle cx="220" cy="56" r="11" fill="#5a9668" data-steg="1" data-r="11"/>
+  <text x="220" y="61.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="220" y="37" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-etikett="1">mindre snö och is</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="330" cy="148" r="11" fill="#5a9668" data-steg="2" data-r="11"/>
+  <text x="330" y="153.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="347" y="153" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">mer solljus</text>
+  <text x="347" y="172" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">tas upp</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="220" cy="240" r="11" fill="#5a9668" data-steg="3" data-r="11"/>
+  <text x="220" y="245.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="220" y="268" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-etikett="1">högre temperatur</text>
+  </g>
+  <g data-steg-grupp="4">
+  <circle cx="110" cy="148" r="11" fill="#5a9668" data-steg="4" data-r="11"/>
+  <text x="110" y="153.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="93" y="153" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-etikett="1">mer is</text>
+  <text x="93" y="172" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-etikett="1">smälter</text>
+  </g>
+  <text x="220" y="153" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">självförstärkning</text>
+</svg>

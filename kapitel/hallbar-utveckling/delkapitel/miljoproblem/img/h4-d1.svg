@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t">
+  <title id="t">Metaller sprids i tre steg: metaller lakas ut ur gruvavfallet, sprids i marken och grundvattnet och tas upp av grödorna på en åker.</title>
+  <defs>
+    <linearGradient id="h4d1-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h4d1-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h4d1-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h4d1-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h4d1-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h4d1-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h4d1-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 530 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 530 H0Z" fill="url(#h4d1-jord)" data-lager="jord"/>
+  <path d="M0 462 C150 458 300 462 420 460 C500 459 570 462 660 484 L660 530 L610 530 H0Z" fill="url(#h4d1-porer)" data-lager="grundvatten"/>
+  <path d="M0 462 C150 458 300 462 420 460 C500 459 570 462 660 484" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h4d1-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
+  </g>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h4d1-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M180 340 V314 C180 300 204 300 204 314 V340Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6" data-del="gruva"/>
+  <path d="M352 341 C362 310 380 298 402 296 C424 298 444 310 456 341Z" fill="#8f9d8c" stroke="#2d4a35" stroke-width="1.6" data-del="gruvavfall" data-hinder="352 296 456 340"/>
+  <circle cx="376" cy="326" r="5" fill="#b9c2b5" stroke="#2d4a35" stroke-width="1"/>
+  <circle cx="398" cy="312" r="5" fill="#b9c2b5" stroke="#2d4a35" stroke-width="1"/>
+  <circle cx="420" cy="328" r="5" fill="#b9c2b5" stroke="#2d4a35" stroke-width="1"/>
+  <circle cx="438" cy="336" r="5" fill="#b9c2b5" stroke="#2d4a35" stroke-width="1"/>
+  <circle cx="388" cy="338" r="5" fill="#b9c2b5" stroke="#2d4a35" stroke-width="1"/>
+  <g data-del="planta" data-hinder="521.6 289.4 574.4 340" data-nodruta="521.6 289.4 574.4 366.4" >
+  <path d="M548 340 l-11 19.8 M548 340 l2.2 24.2 M548 340 l12.1 17.6" fill="none" stroke="#f6f4ec" stroke-width="1.98" stroke-linecap="round" data-del="rotter"/>
+  <path d="M548 340 V298.2" stroke="#6e9458" stroke-width="3.3" stroke-linecap="round"/>
+  <ellipse cx="535.9" cy="322.4" rx="13.2" ry="6.6" transform="rotate(-30 535.9 322.4)" fill="#6e9458"/>
+  <ellipse cx="560.1" cy="313.6" rx="13.2" ry="6.6" transform="rotate(30 560.1 313.6)" fill="#7fa065"/>
+  <ellipse cx="538.1" cy="302.6" rx="11" ry="5.5" transform="rotate(-40 538.1 302.6)" fill="#86a86c"/>
+  <ellipse cx="556.8" cy="296" rx="9.9" ry="5.5" transform="rotate(40 556.8 296)" fill="#6e9458"/>
+  </g>
+  <g data-del="planta" data-hinder="571.6 302.9 612.4 342" data-nodruta="571.6 302.9 612.4 362.4" >
+  <path d="M592 342 l-8.5 15.3 M592 342 l1.7 18.7 M592 342 l9.35 13.6" fill="none" stroke="#f6f4ec" stroke-width="1.53" stroke-linecap="round" data-del="rotter"/>
+  <path d="M592 342 V309.7" stroke="#6e9458" stroke-width="2.55" stroke-linecap="round"/>
+  <ellipse cx="582.65" cy="328.4" rx="10.2" ry="5.1" transform="rotate(-30 582.65 328.4)" fill="#6e9458"/>
+  <ellipse cx="601.35" cy="321.6" rx="10.2" ry="5.1" transform="rotate(30 601.35 321.6)" fill="#7fa065"/>
+  <ellipse cx="584.35" cy="313.1" rx="8.5" ry="4.25" transform="rotate(-40 584.35 313.1)" fill="#86a86c"/>
+  <ellipse cx="598.8" cy="308" rx="7.65" ry="4.25" transform="rotate(40 598.8 308)" fill="#6e9458"/>
+  </g>
+  <path d="M404 348 C404 420 420 480 462 484 L510 484 C540.24 484 549.31 445.9 550.26 398.14" fill="none" stroke="#5a5a5a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-spets="550 370"/>
+  <polygon points="550,370 566.4,397 534.1,397.29" fill="#5a5a5a" data-pilspets="1"/>
+  <text x="160" y="296" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">gruva</text>
+  <g data-steg-grupp="1">
+  <circle cx="350" cy="220" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="350" y="227.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="373" y="228" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">metaller lakas ut</text>
+  <text x="373" y="255" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ur gruvavfallet</text>
+  </g>
+  <g data-steg-grupp="2">
+  <circle cx="280" cy="500" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="280" y="507.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="303" y="508" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">sprids i</text>
+  <text x="303" y="535" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">grundvattnet</text>
+  </g>
+  <g data-steg-grupp="3">
+  <circle cx="640" cy="270" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="640" y="277.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="663" y="278" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">grödor tar upp</text>
+  <text x="663" y="305" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">metallerna</text>
+  </g>
+</svg>

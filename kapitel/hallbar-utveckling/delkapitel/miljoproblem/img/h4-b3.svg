@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" role="img" aria-labelledby="t">
+  <title id="t">Jorden sedd från sydpolen med Antarktis i mitten. Ozonet är punkter. Över Antarktis är punkterna glesa: det är ozonhålet. Runt omkring är ozonskiktet tätare.</title>
+  <circle cx="146" cy="145" r="128" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.6" data-del="jorden"/>
+  <path d="M146 87 L168 91 L190 105 L204 127 L208 153 L198 175 L182 193 L156 201 L130 197 L108 185 L94 167 L98 147 L90 131 L76 115 L62 97 L68 95 L88 109 L110 105 L128 91Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4" data-del="antarktis"/>
+  <circle cx="126" cy="29" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="29" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="158" cy="29" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="174" cy="29" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="102" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="118" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="134" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="150" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="166" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="182" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="198" cy="45" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="94" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="110" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="126" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="158" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="174" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="190" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="206" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="61" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="54" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="102" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="118" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="134" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="150" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="166" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="182" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="198" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="230" cy="77" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="46" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="94" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="190" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="206" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="238" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="254" cy="93" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="38" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="54" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="134" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="182" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="230" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="246" cy="109" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="30" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="46" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="110" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="158" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="206" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="238" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="254" cy="125" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="38" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="54" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="102" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="198" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="230" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="246" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="262" cy="141" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="30" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="46" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="238" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="254" cy="157" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="38" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="54" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="118" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="166" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="230" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="246" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="262" cy="173" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="46" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="94" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="190" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="206" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="238" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="254" cy="189" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="54" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="102" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="118" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="134" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="182" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="198" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="230" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="246" cy="205" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="62" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="78" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="94" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="110" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="126" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="158" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="174" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="190" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="206" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="222" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="238" cy="221" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="70" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="86" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="102" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="118" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="134" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="150" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="166" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="182" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="198" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="214" cy="237" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="94" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="110" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="126" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="142" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="158" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="174" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="190" cy="253" r="2.6" fill="#C0392B" data-ozon="1"/>
+  <circle cx="146" cy="145" r="66" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="6 4" data-del="ozonhalet"/>
+  <text x="146" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">Antarktis</text>
+  <line x1="192.2" y1="98.8" x2="300" y2="62" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="1"/>
+  <text x="304" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">ozonhålet:</text>
+  <text x="304" y="77" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">lite ozon</text>
+  <line x1="250.96" y1="183.4" x2="300" y2="200" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-ledare="1"/>
+  <text x="304" y="196" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">ozonskiktet</text>
+  <text x="304" y="215" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">runt omkring</text>
+  <circle cx="310" cy="262" r="2.6" fill="#C0392B"/>
+  <text x="320" y="267" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">= ozon</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 316" width="440" height="316" role="img" aria-labelledby="t">
+  <title id="t">Fyra material med förstoringar: en aluminiumburk med metallatomer, ett papper med korta och långa fibrer, en plastflaska med polymerkedjor och ett klädesplagg med blandade fibrer av bomull och polyester.</title>
+  <g data-material="aluminiumburk">
+  <rect x="32" y="22" width="36" height="68" rx="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="1.6" data-del="burk"/>
+  <path d="M32 30 H68 M32 82 H68" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="72" y1="46" x2="118" y2="28" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="72" y1="66" x2="118" y2="76" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <circle cx="150" cy="52" r="40" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <circle cx="133.5" cy="23.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="144.5" cy="23.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="155.5" cy="23.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="166.5" cy="23.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="128" cy="33" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="139" cy="33" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="150" cy="33" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="161" cy="33" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="172" cy="33" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="122.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="133.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="144.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="155.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="166.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="177.5" cy="42.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="117" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="128" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="139" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="150" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="161" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="172" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="183" cy="52" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="122.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="133.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="144.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="155.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="166.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="177.5" cy="61.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="128" cy="71" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="139" cy="71" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="150" cy="71" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="161" cy="71" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="172" cy="71" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="133.5" cy="80.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="144.5" cy="80.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="155.5" cy="80.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <circle cx="166.5" cy="80.5" r="5" fill="#BFA6A6" stroke="#2d4a35" stroke-width="0.8" data-atom="Al"/>
+  <text x="110" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">aluminiumburk</text>
+  <text x="110" y="137" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">metallatomer</text>
+  </g>
+  <g data-material="papper">
+  <path d="M246 24 H282 L294 36 V88 H246Z M282 24 V36 H294" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="papper"/>
+  <line x1="292" y1="46" x2="338" y2="28" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="292" y1="66" x2="338" y2="76" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <circle cx="370" cy="52" r="40" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <path d="M340 38 Q380 43 420 60" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M344 56 Q374 45 404 46" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M360 72 Q385 62 410 64" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M342 26 Q364 18 386 22" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M376 32 Q387 34 398 48" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M346 78 Q356 74 366 82" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <path d="M380 52 Q390 55 400 70" fill="none" stroke="#6b4f35" stroke-width="2.6" stroke-linecap="round" data-fiber="papper"/>
+  <text x="330" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">papper</text>
+  <text x="330" y="137" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">korta och långa fibrer</text>
+  </g>
+  <g data-material="plastflaska">
+  <g data-del="flaska" transform="rotate(-90 50 212)" >
+  <path d="M17 204.12 Q17 200.12 21 200.12 H65.76 C73.76 200.12 73.76 206.06 77.76 207.25 H83 V216.75 H77.76 C73.76 217.94 73.76 223.88 65.76 223.88 H21 Q17 223.88 17 219.88Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="81" y="206.06" width="3.96" height="11.88" fill="#9fadb2" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <line x1="72" y1="202" x2="118" y2="184" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="72" y1="222" x2="118" y2="232" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <circle cx="150" cy="208" r="40" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <path d="M118 190 q8 -8 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9b4f96" stroke-width="2.6" stroke-linecap="round" data-kedja-plast="0" transform="translate(0 -2)"/>
+  <path d="M118 202 q8 -8 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9b4f96" stroke-width="2.6" stroke-linecap="round" data-kedja-plast="1" transform="translate(0 2)"/>
+  <path d="M118 214 q8 -8 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9b4f96" stroke-width="2.6" stroke-linecap="round" data-kedja-plast="2" transform="translate(0 -2)"/>
+  <path d="M118 226 q8 -8 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9b4f96" stroke-width="2.6" stroke-linecap="round" data-kedja-plast="3" transform="translate(0 2)"/>
+  <text x="110" y="274" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">plastflaska</text>
+  <text x="110" y="293" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">polymerkedjor</text>
+  </g>
+  <g data-material="klädesplagg">
+  <path d="M258 182 L240 190 L234 208 L246 212 V244 H294 V212 L306 208 L300 190 L282 182 C278 190 262 190 258 182Z" fill="#7fa065" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="troja"/>
+  <line x1="292" y1="202" x2="338" y2="184" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <line x1="292" y1="222" x2="338" y2="232" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <circle cx="370" cy="208" r="40" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <path d="M340 192 Q370 187 400 198" fill="none" stroke="#b9966f" stroke-width="3" stroke-linecap="round" data-fiber="bomull"/>
+  <path d="M342 208 Q370 219 402 214" fill="none" stroke="#9b4f96" stroke-width="3" stroke-linecap="round" data-fiber="polyester"/>
+  <path d="M340 224 Q370 218 398 228" fill="none" stroke="#b9966f" stroke-width="3" stroke-linecap="round" data-fiber="bomull"/>
+  <path d="M346 180 Q370 191 394 186" fill="none" stroke="#9b4f96" stroke-width="3" stroke-linecap="round" data-fiber="polyester"/>
+  <path d="M350 236 Q370 243 392 234" fill="none" stroke="#9b4f96" stroke-width="3" stroke-linecap="round" data-fiber="polyester"/>
+  <text x="330" y="274" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">klädesplagg</text>
+  <text x="330" y="293" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">blandade fibrer</text>
+  </g>
+</svg>
