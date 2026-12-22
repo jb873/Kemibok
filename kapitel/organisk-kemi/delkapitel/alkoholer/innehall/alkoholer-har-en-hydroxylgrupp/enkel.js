@@ -32,7 +32,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Gruppen –OH kallas *hydroxylgrupp* (OH-grupp).' },
         { typ: 'text', text: 'Ta metan, \\(\\ce{CH4}\\)⁠. Byt ut en av de fyra väteatomerna mot en OH-grupp. Nu har du \\(\\ce{CH3OH}\\)⁠, och ämnet är inte längre metan utan metanol. Gör samma sak med etan, \\(\\ce{C2H6}\\)⁠, och du får \\(\\ce{C2H5OH}\\)⁠, alltså etanol. Du kan tänka på en alkohol som två delar som sitter ihop: en *kolvätedel* och en hydroxylgrupp.' },
         // [BILD K1: befintlig k4-k1, En väteatom byts mot en OH-grupp. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k1.svg', bredd: 760, hojd: 300, beskrivning: 'Till vänster metan med fyra väteatomer, varav en är markerad. Till höger metanol, där den markerade väteatomen ersatts av en OH-grupp med syreatomen i rött.', bildtext: 'En enda väteatom byts ut — och ämnet blir något helt annat.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k1.svg', bredd: 760, hojd: 253, beskrivning: 'Till vänster metan med fyra väteatomer, varav en är markerad. Till höger metanol, där den markerade väteatomen ersatts av en OH-grupp med syreatomen i rött.', bildtext: 'En enda väteatom byts ut — och ämnet blir något helt annat.' },
         { typ: 'rubrik', text: 'Hydroxylgrupp är inte samma sak som hydroxidjon' },
         { typ: 'text', text: 'I delkapitlet om joner och kemiska bindningar mötte du hydroxidjonen, \\(\\ce{OH-}\\)⁠. Den har en negativ laddning. Hydroxylgruppen i en alkohol skrivs också OH, men den har ingen laddning. Den sitter fast i molekylen och är en del av den. Samma bokstäver, två olika saker.' },
         { typ: 'rubrik', text: 'Det är gruppen som bestämmer' },
@@ -49,7 +49,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Alkoholerna kan ställas upp i en serie, precis som alkanerna. Namnet är lätt att komma ihåg, eftersom det bygger på alkanen. Metan blir metanol. Etan blir etanol. Propan blir propanol. Butan blir butanol.' },
         { typ: 'text', text: 'Början av namnet visar hur många kolatomer det finns. Slutet, -⁠ol, visar att det finns en hydroxylgrupp. Du känner igen systemet. Ändelsen -⁠an betyder alkan, -⁠en betyder alken, och -⁠ol betyder alkohol.' },
         // [BILD K2: befintlig k4-k2, Alkanerna och alkoholerna. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k2.svg', bredd: 640, hojd: 266, beskrivning: 'En tabell med de fyra första alkanerna till vänster och motsvarande alkoholer till höger. I alkoholnamnen är ändelsen -ol markerad och i formlerna är OH-gruppen markerad i rött.', bildtext: 'Varje alkan har en alkohol som motsvarighet. Namnet är detsamma plus -⁠ol.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k2.svg', bredd: 640, hojd: 263, beskrivning: 'En tabell med de fyra första alkanerna till vänster och motsvarande alkoholer till höger. I alkoholnamnen är ändelsen -ol markerad och i formlerna är OH-gruppen markerad i rött.', bildtext: 'Varje alkan har en alkohol som motsvarighet. Namnet är detsamma plus -⁠ol.' },
         { typ: 'rubrik', text: 'Serien växer som alkanserien' },
         { typ: 'text', text: 'För varje steg i serien tillkommer en kolatom och två väteatomer, precis som hos alkanerna. Regeln kan skrivas:' },
         { typ: 'text', text: '\\[\\mathrm{C}_{n}\\mathrm{H}_{2n+1}\\mathrm{O}\\mathrm{H}\\]' },
@@ -60,7 +60,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\(\\ce{C2H5OH}\\) är den *kondenserade formeln|kondenserad formel*. Den skriver OH-gruppen för sig. Nu syns det att molekylen har en kolvätedel och en OH-grupp.' },
         { typ: 'text', text: 'Strukturformeln visar alla atomer och alla bindningar.' },
         // [BILD K3: befintlig k4-k3, Etanol skriven på olika sätt. Ändras som i Standard. Bildtext Enkel som i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k3.svg', bredd: 780, hojd: 340, beskrivning: 'Etanol visad på tre sätt: summaformeln C₂H₆O, den kondenserade formeln C₂H₅OH, och längst ner den fullständiga strukturformeln utritad med alla atomer.', bildtext: 'Summaformeln räknar atomerna, den kondenserade formeln visar gruppen, och strukturformeln visar allt.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k3.svg', bredd: 780, hojd: 327, beskrivning: 'Etanol visad på tre sätt: summaformeln C₂H₆O, den kondenserade formeln C₂H₅OH, och längst ner den fullständiga strukturformeln utritad med alla atomer.', bildtext: 'Summaformeln räknar atomerna, den kondenserade formeln visar gruppen, och strukturformeln visar allt.' },
         { typ: 'text', text: 'Alla tre är samma molekyl. Skillnaden är hur mycket de visar.' },
         { typ: 'rubrik', text: 'OH-gruppen kan sitta på olika ställen' },
         { typ: 'text', text: 'Alkoholer kan vara isomerer, precis som kolväten. Tänk dig tre kolatomer på rad. OH-gruppen kan sitta på den första kolatomen eller på den i mitten. Det ger två olika ämnen med samma summaformel. De heter 1-⁠propanol och 2-⁠propanol. Siffran visar var OH-gruppen sitter, på samma sätt som siffran i 1-⁠buten visar var dubbelbindningen sitter.' }
@@ -76,7 +76,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'När en vätska kokar får molekylerna så mycket energi att de slits loss från varandra och blir gas. Håller de fast vid varandra hårt behövs hög temperatur.' },
         { typ: 'text', text: 'I ett kolväte är attraktionen mellan molekylerna svag. I en alkohol är den mycket starkare, och det beror på syreatomen. Syret drar hårdare i elektronerna än vätet gör. Därför blir ena änden av OH-gruppen lite negativ och den andra lite positiv, som i en vattenmolekyl. Sådana grupper dras starkt till varandra. Alkoholmolekyler sitter alltså bättre fast vid sina grannar, och därför kokar de vid högre temperatur.' },
         // [BILD K4: befintlig k4-k4, Kokpunkter för alkaner och alkoholer. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k4.svg', bredd: 820, hojd: 430, beskrivning: 'Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över.', bildtext: 'Alla alkanerna är gaser. Alla alkoholerna är vätskor. Skillnaden är en OH-grupp.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k4.svg', bredd: 820, hojd: 373, beskrivning: 'Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över.', bildtext: 'Alla alkanerna är gaser. Alla alkoholerna är vätskor. Skillnaden är en OH-grupp.' },
         { typ: 'rubrik', text: 'Etanol kokar högre än metanol' },
         { typ: 'text', text: 'Metanol och etanol har båda en OH-grupp, men etanol kokar vid högre temperatur. Det beror på kolvätedelen. Etanol har en kolatom mer, och längre molekyler dras starkare till varandra, precis som hos alkanerna. Därför går det att skilja metanol och etanol åt genom destillation.' },
         { typ: 'rubrik', text: 'Alkoholer löser sig i vatten' },

@@ -42,8 +42,8 @@ const pil = (x1, y1, x2, y2, farg = INK, bredd = 2.5, extra = '') => {
 let antal = 0;
 const skriv = (fil, w, h, titel, inneh) => { fs.writeFileSync(path.join(UT, fil), svg(w, h, titel, inneh)); antal++; };
 
-// ---------- bokstavsstil: molekyl som data (atomer {t, x, y}, bindningar {a, b, n}) – DX 46, teckengrad 19 som Kolväten ----------
-const DX = 46, DY = 34, FS = 19, GAP = 7.2;
+// ---------- bokstavsstil: molekyl som data (atomer {t, x, y}, bindningar {a, b, n}) – DX 46, teckengrad 22 som Kolväten (till 2026-12-22 19) ----------
+const DX = 46, DY = 34, FS = 22, GAP = 7.2;
 function molekyl() {
   const m = { atomer: [], bind: [] };
   m.atom = (t, x, y, extra = {}) => { m.atomer.push(Object.assign({ t, x, y }, extra)); return m.atomer.length - 1; };
@@ -125,36 +125,39 @@ const ring = (x, y, r, tag = '') => cirkel(x, y, r, 'none', SIGN, 1.4, `data-rin
 
 // ---------- K4. Kokpunkt: alkan mot alkohol (1.3) ----------
 {
-  const W = 820, HH = 430, Y0 = 250, SK = 0.8, X0 = 70, PAR = 140, SB = 40;   // nollinjen, px per grad
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 20 (k = 493/820). Stapelparen står 125 isär (förut 140), så att
+  // "rumstemperatur 20 °C" står fritt till höger, och bilden är 470 hög, så att "metan" inte når bildtexten.
+  const W = 820, HH = 470, Y0 = 250, SK = 0.8, X0 = 70, PAR = 125, SB = 40, F = 20;   // nollinjen, px per grad
   let ut = '';
   const par = [['metan', -162, 'metanol', 65], ['etan', -89, 'etanol', 78], ['propan', -42, 'propanol', 97], ['butan', -0.5, 'butanol', 118]];
   const tal = v => String(v).replace('-', '−').replace('.', ',');
-  ut += linje(40, Y0 - 20 * SK, W - 40, Y0 - 20 * SK, GRA, 1.4, 'stroke-dasharray="6 5" data-rumstemperatur="20"') + txt(W - 44, Y0 - 20 * SK - 6, 'rumstemperatur 20 °C', `font-size="12" font-style="italic" text-anchor="end" fill="${GRA}"`);
+  ut += linje(40, Y0 - 20 * SK, W - 40, Y0 - 20 * SK, GRA, 1.4, 'stroke-dasharray="6 5" data-rumstemperatur="20"') + txt(W - 44, Y0 - 20 * SK - 7, 'rumstemperatur 20 °C', `font-size="${F}" font-style="italic" text-anchor="end" fill="${GRA}"`);
   par.forEach(([alk, t1, alko, t2], i) => {
     const x = X0 + i * PAR;
-    ut += rekt(x, Y0, SB, -t1 * SK, GRA, `data-alkan="${alk}" data-kp="${t1}"`) + txt(x + SB / 2, Y0 - t1 * SK + 16, tal(t1), 'font-size="12"') + txt(x + SB / 2, Y0 - t1 * SK + 32, alk, 'font-size="13" font-weight="bold"');
-    ut += rekt(x + SB + 8, Y0 - t2 * SK, SB, t2 * SK, SIGN, `data-alkohol="${alko}" data-kp="${t2}"`) + txt(x + SB + 8 + SB / 2, Y0 - t2 * SK - 8, tal(t2), 'font-size="12"') + txt(x + SB + 8 + SB / 2, Y0 - t2 * SK - 24, alko, 'font-size="13" font-weight="bold"');
+    ut += rekt(x, Y0, SB, -t1 * SK, GRA, `data-alkan="${alk}" data-kp="${t1}"`) + txt(x + SB / 2, Y0 - t1 * SK + 20, tal(t1), `font-size="${F}"`) + txt(x + SB / 2, Y0 - t1 * SK + 42, alk, `font-size="${F}" font-weight="bold"`);
+    ut += rekt(x + SB + 8, Y0 - t2 * SK, SB, t2 * SK, SIGN, `data-alkohol="${alko}" data-kp="${t2}"`) + txt(x + SB + 8 + SB / 2, Y0 - t2 * SK - 8, tal(t2), `font-size="${F}"`) + txt(x + SB + 8 + SB / 2, Y0 - t2 * SK - 30, alko, `font-size="${F}" font-weight="bold"`);
   });
-  ut += linje(40, Y0, W - 40, Y0, INK, 2.2, 'data-nollinje="1"') + txt(44, Y0 - 6, '0 °C', 'font-size="12" text-anchor="start"');
-  ut += txt(W / 2, HH - 12, 'kokpunkt: alkan (grå) och alkohol (grön) med lika många kolatomer', 'font-size="13" font-style="italic"');
+  ut += linje(40, Y0, W - 40, Y0, INK, 2.2, 'data-nollinje="1"') + txt(40, Y0 - 7, '0 °C', `font-size="${F}" text-anchor="start"`);
+  ut += txt(W / 2, HH - 10, 'kokpunkt: alkan (grå) och alkohol (grön) med lika många kolatomer', `font-size="${F}" font-style="italic"`);
   skriv('k4-k4.svg', W, HH, 'Fyra stapelpar som jämför kokpunkten hos en alkan och motsvarande alkohol. Alla alkaner ligger under noll grader, alla alkoholer långt över', ut);
 }
 
 // ---------- K5. Metanol bryts ner till myrsyra (2.1) ----------
 {
-  const W = 820, HH = 300, y = 130;
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 20 (k = 493/820); "synnerven och näthinnan" på två rader.
+  const W = 820, HH = 300, y = 130, F = 20;
   let ut = '';
-  ut += rita(metanol(120, y), { tag: 'data-molekyl="metanol"' }) + txt(120, 232, 'metanol, ' + formelOH('CH₃OH'), 'font-size="15" font-weight="bold"');
-  ut += pil(215, y, 300, y, INK, 2.5) + txt(257, y - 14, 'i levern', 'font-size="13" font-style="italic"');
+  ut += rita(metanol(120, y), { tag: 'data-molekyl="metanol"' }) + txt(120, 232, 'metanol, ' + formelOH('CH₃OH'), `font-size="${F}" font-weight="bold"`);
+  ut += pil(215, y, 300, y, INK, 2.5) + txt(257, y - 14, 'i levern', `font-size="${F}" font-style="italic"`);
   // myrsyra HCOOH: H–C(=O)–O–H
   const m = molekyl(); const c = m.atom('C', 400, y); H(m, c, -DX, 0); const o1 = m.atom('O', 400, y - DY); m.bond(c, o1, 2); const o2 = m.atom('O', 400 + DX, y); m.bond(c, o2); const h = m.atom('H', 400 + 2 * DX, y); m.bond(o2, h);
-  ut += rita(m, { tag: 'data-molekyl="myrsyra"' }) + txt(420, 232, 'myrsyra, HCOOH', 'font-size="15" font-weight="bold"');
-  ut += pil(520, y, 600, y, INK, 2.5) + txt(560, y - 14, 'angriper', 'font-size="13" font-style="italic"');
+  ut += rita(m, { tag: 'data-molekyl="myrsyra"' }) + txt(420, 232, 'myrsyra, HCOOH', `font-size="${F}" font-weight="bold"`);
+  ut += pil(520, y, 600, y, INK, 2.5) + txt(560, y - 14, 'angriper', `font-size="${F}" font-style="italic"`);
   // öga med synnerv i signaturfärg
   ut += `  <path d="M640 ${y} Q700 ${y - 46} 760 ${y} Q700 ${y + 46} 640 ${y} Z" fill="${VATE}" stroke="${INK}" stroke-width="2" data-del="oga"/>\n` + cirkel(700, y, 17, VATSKA, INK, 1.6) + cirkel(700, y, 8, KOL, 'none', 0);
   ut += `  <path d="M760 ${y} q20 8 34 30" fill="none" stroke="${SIGN}" stroke-width="5" stroke-linecap="round" data-del="synnerv"/>\n`;
-  ut += txt(700, 232, 'synnerven och näthinnan', 'font-size="15" font-weight="bold"');
-  ut += txt(W / 2, HH - 14, 'metanol och etanol går inte att skilja åt med lukt eller syn', `font-size="14" font-style="italic" fill="${SYRE}"`);
+  ut += txt(706, 232, 'synnerven och', `font-size="${F}" font-weight="bold"`) + txt(706, 254, 'näthinnan', `font-size="${F}" font-weight="bold"`);
+  ut += txt(W / 2, HH - 10, 'metanol och etanol går inte att skilja åt med lukt eller syn', `font-size="${F}" font-style="italic" fill="${SYRE}"`);
   skriv('k4-k5.svg', W, HH, 'Tre steg. Metanolmolekylen, en pil märkt i levern, myrsyramolekylen, och sist ett öga där synnerven är markerad', ut);
 }
 
@@ -178,7 +181,8 @@ const ring = (x, y, r, tag = '') => cirkel(x, y, r, 'none', SIGN, 1.4, `data-rin
 
 // ---------- K7. Etanolens två ändar (2.3) ----------
 {
-  const W = 760, HH = 330, y = 150, x0 = 250;
+  // 2026-12-22 (minst 12 px på sidan, öppen punkt 11): all text 18,5 (k = 493/760); undertexterna på två rader.
+  const W = 760, HH = 352, y = 150, x0 = 250, F = 18.5;
   let ut = '';
   const DEL = x0 + DX + 23;   // mellan andra kolatomen och syreatomen
   ut += rekt(80, 60, DEL - 80, 180, GRA, 'fill-opacity="0.18" rx="8" data-falt="kolvate"') + rekt(DEL, 60, 260, 180, VATSKA, 'fill-opacity="0.3" rx="8" data-falt="hydroxyl"');
@@ -187,31 +191,34 @@ const ring = (x, y, r, tag = '') => cirkel(x, y, r, 'none', SIGN, 1.4, `data-rin
   // vattenmolekyler (V-former) som dras mot hydroxylgruppen
   const vatten = (x, y, v) => `  <path d="M${x - 12} ${y - 8} L${x} ${y} L${x + 12} ${y - 8}" fill="none" stroke="${VATSKA}" stroke-width="3.5" stroke-linecap="round" transform="rotate(${v} ${x} ${y})" data-vatten="1"/>\n`;
   [[440, 80, 200], [470, 200, -30], [420, 230, 40]].forEach(([x, yy, v]) => { ut += vatten(x, yy, v) + linje(x, yy, x0 + 2.4 * DX, y + (yy > y ? 10 : -10), VATSKA, 1.2, 'stroke-dasharray="3 3"'); });
-  ut += txt((80 + DEL) / 2, 270, 'kolvätedel', 'font-size="15" font-weight="bold"') + txt((80 + DEL) / 2, 290, 'löser fett och opolära ämnen', 'font-size="12" font-style="italic"');
-  ut += txt(DEL + 130, 270, 'hydroxylgrupp', 'font-size="15" font-weight="bold"') + txt(DEL + 130, 290, 'löser vatten och polära ämnen', 'font-size="12" font-style="italic"');
-  ut += txt(W / 2, HH - 12, 'det är kombinationen som gör etanol till ett så bra lösningsmedel', 'font-size="13" font-style="italic"');
+  ut += txt((80 + DEL) / 2, 268, 'kolvätedel', `font-size="${F}" font-weight="bold"`) + txt((80 + DEL) / 2, 290, 'löser fett och', `font-size="${F}" font-style="italic"`) + txt((80 + DEL) / 2, 311, 'opolära ämnen', `font-size="${F}" font-style="italic"`);
+  ut += txt(DEL + 130, 268, 'hydroxylgrupp', `font-size="${F}" font-weight="bold"`) + txt(DEL + 130, 290, 'löser vatten och', `font-size="${F}" font-style="italic"`) + txt(DEL + 130, 311, 'polära ämnen', `font-size="${F}" font-style="italic"`);
+  ut += txt(W / 2, HH - 8, 'det är kombinationen som gör etanol till ett så bra lösningsmedel', `font-size="${F}" font-style="italic"`);
   skriv('k4-k7.svg', W, HH, 'En etanolmolekyl delad av en streckad linje. Till vänster kolvätedelen mot grått fält, till höger hydroxylgruppen mot blått fält, med vattenmolekyler som dras mot den', ut);
 }
 
 // ---------- K8. Glykol och iskristallen (3.1) ----------
+// 2026-12-22 (minst 12 px på sidan, öppen punkt 11): glykolmolekylerna ritas i full storlek med teckengraden 23 (förut nerskalade
+// till 0,55, 6,6 px på sidan), tre under varandra och förskjutna åt sidorna, med vattenmolekylerna i luckorna. Rutorna är 290 höga
+// (förut 220), isgittret har åtta rader, och all text är 19,5 (k = 493/800).
 {
-  const W = 800, HH = 360, PB = 360;
+  const W = 800, HH = 424, PB = 360, PT = 40, PH = 290, F = 19.5;
   let ut = '';
   const vatten = (x, y, v, extra = '') => `  <path d="M${r2(x - 10)} ${r2(y - 7)} L${r2(x)} ${r2(y)} L${r2(x + 10)} ${r2(y - 7)}" fill="none" stroke="${VATSKA}" stroke-width="3.2" stroke-linecap="round" transform="rotate(${r2(v)} ${r2(x)} ${r2(y)})" data-vatten="1" ${extra}/>\n`;
   // vänster: hexagonalt gitter
-  ut += rekt(20, 40, PB, 220, VATE, `rx="8" stroke="${INK}" stroke-width="1.2" data-panel="is"`);
+  ut += rekt(20, PT, PB, PH, VATE, `rx="8" stroke="${INK}" stroke-width="1.2" data-panel="is"`);
   const a = 40; let n = 0;
-  for (let rad = 0; rad < 5; rad++) for (let k = 0; k < 8; k++) { const x = 50 + k * a + (rad % 2 ? a / 2 : 0), y = 70 + rad * a * 0.866; if (x < 20 + PB - 20) { ut += vatten(x, y, (rad + k) % 2 ? 180 : 0, 'data-panel="is"'); n++; } }
-  ut += txt(20 + PB / 2, 286, 'is bildas vid 0 °C', 'font-size="15" font-weight="bold"') + txt(20 + PB / 2, 306, 'molekylerna kan ordna sig regelbundet', 'font-size="12" font-style="italic"');
+  for (let rad = 0; rad < 8; rad++) for (let k = 0; k < 8; k++) { const x = 50 + k * a + (rad % 2 ? a / 2 : 0), y = 70 + rad * a * 0.866; if (x < 20 + PB - 20) { ut += vatten(x, y, (rad + k) % 2 ? 180 : 0, 'data-panel="is"'); n++; } }
+  ut += txt(20 + PB / 2, 358, 'is bildas vid 0 °C', `font-size="${F}" font-weight="bold"`) + txt(20 + PB / 2, 382, 'molekylerna kan ordna sig regelbundet', `font-size="${F}" font-style="italic"`);
   // höger: oordnat, tre glykolmolekyler emellan
   const X2 = 420;
-  ut += rekt(X2, 40, PB, 220, VATE, `rx="8" stroke="${INK}" stroke-width="1.2" data-panel="glykol"`);
-  const slump = [[448, 70, 20], [500, 68, 200], [560, 62, 300], [620, 84, 140], [700, 66, 40], [750, 100, 250], [445, 150, 110], [640, 172, 330], [740, 172, 70], [470, 236, 160], [530, 240, 20], [660, 240, 280], [740, 226, 190], [452, 200, 15], [510, 170, 95]];
+  ut += rekt(X2, PT, PB, PH, VATE, `rx="8" stroke="${INK}" stroke-width="1.2" data-panel="glykol"`);
+  const slump = [[700, 70, 20], [748, 98, 200], [714, 126, 300], [440, 160, 140], [490, 152, 40], [452, 212, 250], [504, 220, 110], [698, 252, 330], [752, 262, 70], [716, 306, 160], [762, 314, 95], [448, 112, 15]];
   slump.forEach(([x, y, v]) => { ut += vatten(x, y, v, 'data-panel="glykol"'); });
-  const g = (x0, y) => { const m = glykol(x0, y); return `  <g transform="translate(${x0} ${y}) scale(0.55) translate(${-x0} ${-y})">\n${rita(m, { tag: 'data-glykol="1"' })}  </g>\n`; };
-  ut += g(510, 118) + g(680, 130) + g(590, 204);
-  ut += txt(X2 + PB / 2, 286, 'fryser först långt under 0 °C', 'font-size="15" font-weight="bold"') + txt(X2 + PB / 2, 306, 'glykolen kommer i vägen', 'font-size="12" font-style="italic"');
-  ut += txt(W / 2, HH - 14, 'fryspunktsnedsättning', 'font-size="16" font-weight="bold"');
+  const g = (cx, y) => rita(glykol(cx - DX / 2, y), { tag: 'data-glykol="1"', fontsize: 23 });
+  ut += g(560, 92) + g(645, 185) + g(560, 278);
+  ut += txt(X2 + PB / 2, 358, 'fryser först långt under 0 °C', `font-size="${F}" font-weight="bold"`) + txt(X2 + PB / 2, 382, 'glykolen kommer i vägen', `font-size="${F}" font-style="italic"`);
+  ut += txt(W / 2, HH - 8, 'fryspunktsnedsättning', `font-size="${F}" font-weight="bold"`);
   skriv('k4-k8.svg', W, HH, 'Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts', ut);
 }
 
@@ -307,5 +314,9 @@ const rakna = m => ({ C: m.atomer.filter(a => a.t === 'C').length, H: m.atomer.f
     kolla(`K9 ${namn}`, `${antalAtom(e, 'C')} C + ${antalAtom(e, 'H')} H + ${antalAtom(e, 'O')} O` === vant && perC(m).every(x => x === 4) && perO(m).every(x => x === 2) && ringar === r.O, `${antalAtom(e, 'C')} C + ${antalAtom(e, 'H')} H + ${antalAtom(e, 'O')} O; kolatomer ${perC(m).join('/')} streck, syreatomer ${perO(m).join('/')}; ${ringar} ringmarkering(ar)`);
   }
 }
+// Minst 12 px figurtext på sidan vid 1366 × 768 (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11, Joachim 2026-12-22): lib-svg-bokstav.js
+// textKrav höjer för liten text till gränsen och beskär tom yta över och under, som i Syror och estrar och Livets molekyler.
+const MINSTA = require('./lib-svg-bokstav.js').textKrav(UT, f => /^k4-k\d\.svg$/.test(f));
+console.log('minsta font-size för 12 px: ' + Object.entries(MINSTA).map(([f, v]) => f.replace('.svg', '') + ' ' + v).join(', '));
 console.log(`${antal} SVG skrivna till ${path.relative(ROT, UT)}`);
 console.log(rapport.join('\n'));

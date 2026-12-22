@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" width="800" height="396" role="img" aria-labelledby="t">
   <title id="t">Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts</title>
-  <rect x="20" y="40" width="360" height="220" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="is"/>
+<g transform="translate(0 -28)" data-beskuren="28">
+  <rect x="20" y="40" width="360" height="290" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="is"/>
   <path d="M40 63 L50 70 L60 63" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 50 70)" data-vatten="1" data-panel="is"/>
   <path d="M80 63 L90 70 L100 63" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 90 70)" data-vatten="1" data-panel="is"/>
   <path d="M120 63 L130 70 L140 63" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 130 70)" data-vatten="1" data-panel="is"/>
@@ -41,88 +42,104 @@
   <path d="M240 201.56 L250 208.56 L260 201.56" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 250 208.56)" data-vatten="1" data-panel="is"/>
   <path d="M280 201.56 L290 208.56 L300 201.56" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 290 208.56)" data-vatten="1" data-panel="is"/>
   <path d="M320 201.56 L330 208.56 L340 201.56" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 330 208.56)" data-vatten="1" data-panel="is"/>
-  <text x="200" y="286" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">is bildas vid 0 °C</text>
-  <text x="200" y="306" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">molekylerna kan ordna sig regelbundet</text>
-  <rect x="420" y="40" width="360" height="220" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="glykol"/>
-  <path d="M438 63 L448 70 L458 63" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(20 448 70)" data-vatten="1" data-panel="glykol"/>
-  <path d="M490 61 L500 68 L510 61" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(200 500 68)" data-vatten="1" data-panel="glykol"/>
-  <path d="M550 55 L560 62 L570 55" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(300 560 62)" data-vatten="1" data-panel="glykol"/>
-  <path d="M610 77 L620 84 L630 77" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(140 620 84)" data-vatten="1" data-panel="glykol"/>
-  <path d="M690 59 L700 66 L710 59" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(40 700 66)" data-vatten="1" data-panel="glykol"/>
-  <path d="M740 93 L750 100 L760 93" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(250 750 100)" data-vatten="1" data-panel="glykol"/>
-  <path d="M435 143 L445 150 L455 143" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(110 445 150)" data-vatten="1" data-panel="glykol"/>
-  <path d="M630 165 L640 172 L650 165" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(330 640 172)" data-vatten="1" data-panel="glykol"/>
-  <path d="M730 165 L740 172 L750 165" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(70 740 172)" data-vatten="1" data-panel="glykol"/>
-  <path d="M460 229 L470 236 L480 229" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(160 470 236)" data-vatten="1" data-panel="glykol"/>
-  <path d="M520 233 L530 240 L540 233" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(20 530 240)" data-vatten="1" data-panel="glykol"/>
-  <path d="M650 233 L660 240 L670 233" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(280 660 240)" data-vatten="1" data-panel="glykol"/>
-  <path d="M730 219 L740 226 L750 219" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(190 740 226)" data-vatten="1" data-panel="glykol"/>
-  <path d="M442 193 L452 200 L462 193" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(15 452 200)" data-vatten="1" data-panel="glykol"/>
-  <path d="M500 163 L510 170 L520 163" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(95 510 170)" data-vatten="1" data-panel="glykol"/>
-  <g transform="translate(510 118) scale(0.55) translate(-510 -118)">
-  <line x1="523" y1="118" x2="543" y2="118" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
-  <line x1="510" y1="105" x2="510" y2="93" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="510" y1="131" x2="510" y2="143" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="497" y1="118" x2="477" y2="118" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="451" y1="118" x2="427" y2="118" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <line x1="556" y1="105" x2="556" y2="93" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="556" y1="131" x2="556" y2="143" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="569" y1="118" x2="589" y2="118" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="615" y1="118" x2="639" y2="118" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <text x="510" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="556" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="510" y="90.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="510" y="158.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="464" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="418" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="556" y="90.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="556" y="158.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="602" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="648" y="124.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  </g>
-  <g transform="translate(680 130) scale(0.55) translate(-680 -130)">
-  <line x1="693" y1="130" x2="713" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
-  <line x1="680" y1="117" x2="680" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="680" y1="143" x2="680" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="667" y1="130" x2="647" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="621" y1="130" x2="597" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <line x1="726" y1="117" x2="726" y2="105" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="726" y1="143" x2="726" y2="155" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="739" y1="130" x2="759" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="785" y1="130" x2="809" y2="130" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <text x="680" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="726" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="680" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="680" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="634" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="588" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="726" y="102.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="726" y="170.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="772" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="818" y="136.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  </g>
-  <g transform="translate(590 204) scale(0.55) translate(-590 -204)">
-  <line x1="603" y1="204" x2="623" y2="204" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
-  <line x1="590" y1="191" x2="590" y2="179" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="590" y1="217" x2="590" y2="229" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="577" y1="204" x2="557" y2="204" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="531" y1="204" x2="507" y2="204" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <line x1="636" y1="191" x2="636" y2="179" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="636" y1="217" x2="636" y2="229" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
-  <line x1="649" y1="204" x2="669" y2="204" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
-  <line x1="695" y1="204" x2="719" y2="204" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
-  <text x="590" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="636" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
-  <text x="590" y="176.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="590" y="244.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="544" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="498" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="636" y="176.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="636" y="244.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  <text x="682" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
-  <text x="728" y="210.65"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.34" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
-  </g>
-  <text x="600" y="286" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold">fryser först långt under 0 °C</text>
-  <text x="600" y="306" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic">glykolen kommer i vägen</text>
-  <text x="400" y="346" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">fryspunktsnedsättning</text>
+  <path d="M60 236.2 L70 243.2 L80 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 70 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M100 236.2 L110 243.2 L120 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 110 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M140 236.2 L150 243.2 L160 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 150 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M180 236.2 L190 243.2 L200 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 190 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M220 236.2 L230 243.2 L240 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 230 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M260 236.2 L270 243.2 L280 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 270 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M300 236.2 L310 243.2 L320 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 310 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M340 236.2 L350 243.2 L360 236.2" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 350 243.2)" data-vatten="1" data-panel="is"/>
+  <path d="M40 270.84 L50 277.84 L60 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 50 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M80 270.84 L90 277.84 L100 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 90 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M120 270.84 L130 277.84 L140 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 130 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M160 270.84 L170 277.84 L180 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 170 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M200 270.84 L210 277.84 L220 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 210 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M240 270.84 L250 277.84 L260 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 250 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M280 270.84 L290 277.84 L300 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 290 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M320 270.84 L330 277.84 L340 270.84" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 330 277.84)" data-vatten="1" data-panel="is"/>
+  <path d="M60 305.48 L70 312.48 L80 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 70 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M100 305.48 L110 312.48 L120 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 110 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M140 305.48 L150 312.48 L160 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 150 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M180 305.48 L190 312.48 L200 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 190 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M220 305.48 L230 312.48 L240 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 230 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M260 305.48 L270 312.48 L280 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 270 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M300 305.48 L310 312.48 L320 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(180 310 312.48)" data-vatten="1" data-panel="is"/>
+  <path d="M340 305.48 L350 312.48 L360 305.48" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(0 350 312.48)" data-vatten="1" data-panel="is"/>
+  <text x="200" y="358" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="bold">is bildas vid 0 °C</text>
+  <text x="200" y="382" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-style="italic">molekylerna kan ordna sig regelbundet</text>
+  <rect x="420" y="40" width="360" height="290" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.2" data-panel="glykol"/>
+  <path d="M690 63 L700 70 L710 63" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(20 700 70)" data-vatten="1" data-panel="glykol"/>
+  <path d="M738 91 L748 98 L758 91" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(200 748 98)" data-vatten="1" data-panel="glykol"/>
+  <path d="M704 119 L714 126 L724 119" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(300 714 126)" data-vatten="1" data-panel="glykol"/>
+  <path d="M430 153 L440 160 L450 153" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(140 440 160)" data-vatten="1" data-panel="glykol"/>
+  <path d="M480 145 L490 152 L500 145" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(40 490 152)" data-vatten="1" data-panel="glykol"/>
+  <path d="M442 205 L452 212 L462 205" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(250 452 212)" data-vatten="1" data-panel="glykol"/>
+  <path d="M494 213 L504 220 L514 213" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(110 504 220)" data-vatten="1" data-panel="glykol"/>
+  <path d="M688 245 L698 252 L708 245" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(330 698 252)" data-vatten="1" data-panel="glykol"/>
+  <path d="M742 255 L752 262 L762 255" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(70 752 262)" data-vatten="1" data-panel="glykol"/>
+  <path d="M706 299 L716 306 L726 299" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(160 716 306)" data-vatten="1" data-panel="glykol"/>
+  <path d="M752 307 L762 314 L772 307" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(95 762 314)" data-vatten="1" data-panel="glykol"/>
+  <path d="M438 105 L448 112 L458 105" fill="none" stroke="#a8c4d8" stroke-width="3.2" stroke-linecap="round" transform="rotate(15 448 112)" data-vatten="1" data-panel="glykol"/>
+  <line x1="550" y1="92" x2="570" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
+  <line x1="537" y1="79" x2="537" y2="67" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="537" y1="105" x2="537" y2="117" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="524" y1="92" x2="504" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="478" y1="92" x2="454" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <line x1="583" y1="79" x2="583" y2="67" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="583" y1="105" x2="583" y2="117" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="596" y1="92" x2="616" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="642" y1="92" x2="666" y2="92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <text x="537" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="583" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="537" y="66.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="537" y="134.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="491" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="445" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="583" y="66.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="583" y="134.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="629" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="675" y="100.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <line x1="635" y1="185" x2="655" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
+  <line x1="622" y1="172" x2="622" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="622" y1="198" x2="622" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="609" y1="185" x2="589" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="563" y1="185" x2="539" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <line x1="668" y1="172" x2="668" y2="160" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="668" y1="198" x2="668" y2="210" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="681" y1="185" x2="701" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="727" y1="185" x2="751" y2="185" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <text x="622" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="668" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="622" y="159.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="622" y="227.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="576" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="530" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="668" y="159.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="668" y="227.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="714" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="760" y="193.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <line x1="550" y1="278" x2="570" y2="278" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C"  data-glykol="1"/>
+  <line x1="537" y1="265" x2="537" y2="253" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="537" y1="291" x2="537" y2="303" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="524" y1="278" x2="504" y2="278" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="478" y1="278" x2="454" y2="278" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <line x1="583" y1="265" x2="583" y2="253" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="583" y1="291" x2="583" y2="303" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H"  data-glykol="1"/>
+  <line x1="596" y1="278" x2="616" y2="278" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O"  data-glykol="1"/>
+  <line x1="642" y1="278" x2="666" y2="278" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H"  data-glykol="1"/>
+  <text x="537" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="583" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#2d4a35" font-weight="bold" data-atom="C"  data-glykol="1">C</text>
+  <text x="537" y="252.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="537" y="320.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="491" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="445" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="583" y="252.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="583" y="320.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="629" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#C0392B" font-weight="bold" data-atom="O"  data-glykol="1">O</text>
+  <text x="675" y="286.05"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.78" fill="#2d4a35"  data-atom="H"  data-glykol="1">H</text>
+  <text x="600" y="358" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="bold">fryser först långt under 0 °C</text>
+  <text x="600" y="382" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-style="italic">glykolen kommer i vägen</text>
+  <text x="400" y="416" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="bold">fryspunktsnedsättning</text>
+</g>
 </svg>

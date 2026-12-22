@@ -33,7 +33,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Glykol används i *kylarvätska* i bilar. Vatten är bra på att föra bort värme från motorn, men det fryser vid 0 °C. Då kan motorn gå sönder en kall natt.' },
         { typ: 'text', text: 'För att vatten ska bli is måste vattenmolekylerna ordna sig i ett regelbundet mönster. Glykolmolekylerna lägger sig mellan vattenmolekylerna och kommer i vägen. Då blir det svårare att bilda is, och blandningen fryser först vid en mycket lägre temperatur. Det kallas *fryspunktsnedsättning*. Hälften glykol och hälften vatten fryser först vid ungefär −35 °C.' },
         // [BILD K8: befintlig k4-k8, Glykolen hindrar vattnet från att bli is. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k8.svg', bredd: 800, hojd: 360, beskrivning: 'Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts.', bildtext: 'Glykolen lägger sig i vägen så att vattnet inte kan bli is.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k8.svg', bredd: 800, hojd: 396, beskrivning: 'Till vänster vattenmolekyler ordnade i ett regelbundet mönster som bildar is. Till höger samma molekyler med glykolmolekyler emellan, så att mönstret bryts.', bildtext: 'Glykolen lägger sig i vägen så att vattnet inte kan bli is.' },
         { typ: 'rubrik', text: 'Glykol är giftig' },
         { typ: 'text', text: 'Glykol är giftig, och man kan dö av den. Glykol smakar dessutom sött. Därför kan barn och djur lockas att dricka kylarvätska som runnit ut. I många kylarvätskor används i stället *propandiol*, som fungerar på samma sätt men är mycket mindre giftig.' }
       ]
@@ -71,7 +71,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'OH-grupperna drar inte bara till sig vatten. De drar också molekylerna till varandra. Det syns på kokpunkterna. Etanol kokar vid 78 °C, glykol vid 197 °C och glycerol vid 290 °C. Ju fler OH-grupper, desto hårdare håller molekylerna ihop, och desto högre blir kokpunkten.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: glykol har två OH-grupper och glycerol tre, och ju fler OH-grupper en alkohol har, desto högre blir kokpunkten och desto bättre binder den vatten.' },
         // [BILD K9: befintlig k4-k9, Etanol, glykol och glycerol. Bildtext Enkel oförändrad]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k9.svg', bredd: 940, hojd: 400, beskrivning: 'Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten.', bildtext: 'Fler OH-grupper, högre kokpunkt. Följ ringarna.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k9.svg', bredd: 940, hojd: 349, beskrivning: 'Tre alkoholer i rad — etanol med en OH-grupp, glykol med två och glycerol med tre. Under varje står den skrivna formeln, antalet OH-grupper och kokpunkten.', bildtext: 'Fler OH-grupper, högre kokpunkt. Följ ringarna.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

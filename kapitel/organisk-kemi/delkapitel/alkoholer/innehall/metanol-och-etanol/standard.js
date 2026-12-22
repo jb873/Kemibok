@@ -35,7 +35,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Metanol är giftig' },
         { typ: 'text', text: 'Metanol liknar etanol till utseende och lukt, men är mycket giftigare. Det farligaste är inte metanolen själv utan det som kroppen gör av den. I levern omvandlas metanol till *myrsyra*, och det är myrsyran som är giftig. Metanolförgiftning kan ge synskador och i svåra fall blindhet eller död.' },
         // [BILD K5: befintlig k4-k5, Metanol blir myrsyra i levern. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k5.svg', bredd: 820, hojd: 300, beskrivning: 'Tre steg. Metanolmolekylen, en pil märkt i levern, myrsyramolekylen, och sist ett öga där synnerven är markerad.', bildtext: 'I levern omvandlas metanol till myrsyra, som skadar synnerven och näthinnan.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k5.svg', bredd: 820, hojd: 259, beskrivning: 'Tre steg. Metanolmolekylen, en pil märkt i levern, myrsyramolekylen, och sist ett öga där synnerven är markerad.', bildtext: 'I levern omvandlas metanol till myrsyra, som skadar synnerven och näthinnan.' },
         { typ: 'text', text: 'En särskild fara är att metanol och etanol inte går att skilja åt med syn eller lukt. Två ämnen kan alltså likna varandra och ändå påverka kroppen helt olika.' }
       ]
     },
@@ -47,7 +47,7 @@ Bok.niva('standard', {
         { typ: 'text', text: '\\[\\ce{C6H12O6 -> 2 C2H5OH + 2 CO2}\\]' },
         { typ: 'text', text: 'En glukosmolekyl ger alltså två etanolmolekyler och två koldioxidmolekyler, och energi frigörs.' },
         // [BILD K6: befintlig k4-k6, Jästen omvandlar glukos till etanol och koldioxid. Alt och bildtexter oförändrade]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k6.svg', bredd: 800, hojd: 340, beskrivning: 'En jästcell som tar in en glukosmolekyl och avger två etanolmolekyler, två koldioxidmolekyler och energi. Sex kolatomer följs som mörka prickar från glukosen till produkterna.', bildtext: 'Jästsvampen bryter ner glukos utan syre och bildar etanol och koldioxid.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k6.svg', bredd: 800, hojd: 302, beskrivning: 'En jästcell som tar in en glukosmolekyl och avger två etanolmolekyler, två koldioxidmolekyler och energi. Sex kolatomer följs som mörka prickar från glukosen till produkterna.', bildtext: 'Jästsvampen bryter ner glukos utan syre och bildar etanol och koldioxid.' },
         { typ: 'text', text: 'Du har mött en nedbrytning utan syre förut, när metan bildas i kärr och bottenslam. Där ger andra mikroorganismer en annan slutprodukt. Hos jästen blir det etanol.' },
         { typ: 'rubrik', text: 'Jäsningen används i bakning och i drycker' },
         { typ: 'text', text: 'I en deg är det koldioxiden som behövs. Gasen bildar bubblor som fastnar i degen och får den att jäsa. Etanolen som bildas samtidigt avdunstar till största delen när brödet gräddas. I vin och öl är det tvärtom. Där är etanolen den produkt man är ute efter. Det är samma process med två olika ändamål.' },
@@ -65,7 +65,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Etanol är ett bra lösningsmedel' },
         { typ: 'text', text: 'Etanol är ovanligt användbar som lösningsmedel, eftersom molekylen har två delar med olika egenskaper. Hydroxylgruppen är polär och dras till vatten. Kolvätedelen liknar ett litet kolväte och dras till opolära ämnen. Därför kan etanol lösa både ämnen som löser sig i vatten och ämnen som vatten löser dåligt. Det gör etanol användbar i parfym, färg, lack, rengöringsmedel, handsprit och läkemedel.' },
         // [BILD K7: befintlig k4-k7, Etanolens två delar. Alt och bildtexter oförändrade i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/k4-k7.svg', bredd: 760, hojd: 330, beskrivning: 'En etanolmolekyl delad av en streckad linje. Till vänster kolvätedelen mot grått fält, till höger hydroxylgruppen mot blått fält, med vattenmolekyler som dras mot den.', bildtext: 'Hydroxylgruppen samverkar med vatten, kolvätedelen med opolära ämnen.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/k4-k7.svg', bredd: 760, hojd: 314, beskrivning: 'En etanolmolekyl delad av en streckad linje. Till vänster kolvätedelen mot grått fält, till höger hydroxylgruppen mot blått fält, med vattenmolekyler som dras mot den.', bildtext: 'Hydroxylgruppen samverkar med vatten, kolvätedelen med opolära ämnen.' },
         { typ: 'rubrik', text: 'Teknisk sprit är denaturerad' },
         { typ: 'text', text: 'Etanol som ska användas som rengöringsmedel eller bränsle, till exempel rödsprit, är *denaturerad*. Det betyder att ämnen har tillsatts som smakar illa eller får den som dricker att kräkas, så att spriten inte går att dricka. Rödsprit kallas också T-röd. Den kan dessutom innehålla metanol, och den är därför giftig.' },
         { typ: 'rubrik', text: 'Etanol ger mindre energi än bensin' },
