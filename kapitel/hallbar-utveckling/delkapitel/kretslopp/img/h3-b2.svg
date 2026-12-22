@@ -70,7 +70,7 @@
   </g>
   </g>
   </g>
-  <text x="502" y="378" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" data-etikett="1">djur</text>
+  <text x="474" y="378" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" data-etikett="1">djur</text>
   </g>
   <g id="mark">
   <g data-del="svamp" data-hinder="565 302.6 633.4 344" data-nodruta="539.8 302.6 633.4 385.4" data-nod="svamp">
@@ -82,8 +82,8 @@
   <path d="M614.5 344 L615.4 331.4 L619.9 331.4 L620.8 344Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
   <path d="M606.4 333.2 C608.2 320.6 628 320.6 629.8 333.2 C622.6 335 613.6 335 606.4 333.2Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.4"/>
   </g>
-  <text x="606" y="410" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" data-etikett="1">nedbrytare</text>
-  <text x="606" y="437" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">svamp och bakterier</text>
+  <text x="648" y="378" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" data-etikett="1">nedbrytare</text>
+  <text x="648" y="405" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">svamp och bakterier</text>
   </g>
   <g id="pilar">
   <path d="M268 128 C277.24 158.8 288.85 184.86 305.57 209.82" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="kol" data-via="trad" data-spets="322 232"/>
@@ -92,11 +92,11 @@
   <path d="M410 274 C416.88 274.86 423.39 276.46 429.69 278.8" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-amne="kol" data-via="ko" data-spets="454 292"/>
   <polygon points="454,292 422.86,293.47 438.28,265.08" fill="#303030" data-pilspets="1"/>
   <text x="488" y="234" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">näringskedja</text>
-  <path d="M556 318 C558.58 324.88 561.53 331.39 564.69 337.69" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="kol" data-via="svamp" data-spets="578 362"/>
-  <polygon points="578,362 551,346.32 579.34,330.81" fill="#303030" data-pilspets="1"/>
+  <path d="M556 318 C556.96 320.4 558.04 322.92 559.2 325.49" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="kol" data-via="svamp" data-spets="572 350"/>
+  <polygon points="572,350 545.35,333.85 573.98,318.9" fill="#303030" data-pilspets="1"/>
   <path d="M616 300 C690 298 770 290 782 222 C794 150 740 102 600 100 C480 98 380 98 324 104 C310.74 105.02 299.04 107.08 289.43 110.98" fill="none" stroke="#303030" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="4" data-amne="kol"  data-spets="268 128"/>
   <polygon points="268,128 278.6,98.95 298.69,124.25" fill="#303030" data-pilspets="1"/>
-  <text x="690" y="336" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">nedbrytning</text>
+  <text x="650" y="326" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">nedbrytning</text>
   <path d="M376 200 C380.74 173.14 385.48 150.02 390.22 127.7" fill="none" stroke="#303030" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-gren="cellandning-vaxt" data-amne="kol"  data-spets="394 110"/>
   <polygon points="394,110 400.94,128.96 379.92,124.47" fill="#303030" data-pilspets="1"/>
   <text x="408" y="164" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">cellandning</text>

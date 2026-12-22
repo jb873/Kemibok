@@ -14,10 +14,10 @@
   <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h3d1-berg)" data-nod="fjall" data-hinder-ej="1"/>
   <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
   <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
-  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
-  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h3d1-jord)" data-lager="jord"/>
-  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h3d1-porer)" data-lager="grundvatten"/>
-  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 530 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 530 H0Z" fill="url(#h3d1-jord)" data-lager="jord"/>
+  <path d="M0 462 C150 458 300 462 420 460 C500 459 570 462 660 484 L660 530 L610 530 H0Z" fill="url(#h3d1-porer)" data-lager="grundvatten"/>
+  <path d="M0 462 C150 458 300 462 420 460 C500 459 570 462 660 484" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
   <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
   <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h3d1-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
   <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
@@ -27,26 +27,26 @@
   <path d="M660 376 H880 V530 H660Z" fill="url(#h3d1-hav)" data-hav="660 376 880 530" data-nod="hav"/>
   <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <g data-nod="vaxter" data-nodruta="314 271 428 380">
-  <g data-del="planta" data-hinder="314 271 386 340" data-nodruta="314 271 386 376" >
-  <path d="M350 340 l-15 27 M350 340 l3 33 M350 340 l16.5 24" fill="none" stroke="#f6f4ec" stroke-width="2.7" stroke-linecap="round" data-del="rotter"/>
-  <path d="M350 340 V283" stroke="#6e9458" stroke-width="4.5" stroke-linecap="round"/>
-  <ellipse cx="333.5" cy="316" rx="18" ry="9" transform="rotate(-30 333.5 316)" fill="#6e9458"/>
-  <ellipse cx="366.5" cy="304" rx="18" ry="9" transform="rotate(30 366.5 304)" fill="#7fa065"/>
-  <ellipse cx="336.5" cy="289" rx="15" ry="7.5" transform="rotate(-40 336.5 289)" fill="#86a86c"/>
-  <ellipse cx="362" cy="280" rx="13.5" ry="7.5" transform="rotate(40 362 280)" fill="#6e9458"/>
+  <g data-nod="vaxter" data-nodruta="324 271 462 384">
+  <g data-del="planta" data-hinder="324 271 396 340" data-nodruta="324 271 396 376" >
+  <path d="M360 340 l-15 27 M360 340 l3 33 M360 340 l16.5 24" fill="none" stroke="#f6f4ec" stroke-width="2.7" stroke-linecap="round" data-del="rotter"/>
+  <path d="M360 340 V283" stroke="#6e9458" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="343.5" cy="316" rx="18" ry="9" transform="rotate(-30 343.5 316)" fill="#6e9458"/>
+  <ellipse cx="376.5" cy="304" rx="18" ry="9" transform="rotate(30 376.5 304)" fill="#7fa065"/>
+  <ellipse cx="346.5" cy="289" rx="15" ry="7.5" transform="rotate(-40 346.5 289)" fill="#86a86c"/>
+  <ellipse cx="372" cy="280" rx="13.5" ry="7.5" transform="rotate(40 372 280)" fill="#6e9458"/>
   </g>
-  <g data-del="planta" data-hinder="387.6 300.9 428.4 340" data-nodruta="387.6 300.9 428.4 360.4" >
-  <path d="M408 340 l-8.5 15.3 M408 340 l1.7 18.7 M408 340 l9.35 13.6" fill="none" stroke="#f6f4ec" stroke-width="1.53" stroke-linecap="round" data-del="rotter"/>
-  <path d="M408 340 V307.7" stroke="#6e9458" stroke-width="2.55" stroke-linecap="round"/>
-  <ellipse cx="398.65" cy="326.4" rx="10.2" ry="5.1" transform="rotate(-30 398.65 326.4)" fill="#6e9458"/>
-  <ellipse cx="417.35" cy="319.6" rx="10.2" ry="5.1" transform="rotate(30 417.35 319.6)" fill="#7fa065"/>
-  <ellipse cx="400.35" cy="311.1" rx="8.5" ry="4.25" transform="rotate(-40 400.35 311.1)" fill="#86a86c"/>
-  <ellipse cx="414.8" cy="306" rx="7.65" ry="4.25" transform="rotate(40 414.8 306)" fill="#6e9458"/>
+  <g data-del="planta" data-hinder="419.6 300.9 460.4 340" data-nodruta="419.6 300.9 460.4 360.4" >
+  <path d="M440 340 l-8.5 15.3 M440 340 l1.7 18.7 M440 340 l9.35 13.6" fill="none" stroke="#f6f4ec" stroke-width="1.53" stroke-linecap="round" data-del="rotter"/>
+  <path d="M440 340 V307.7" stroke="#6e9458" stroke-width="2.55" stroke-linecap="round"/>
+  <ellipse cx="430.65" cy="326.4" rx="10.2" ry="5.1" transform="rotate(-30 430.65 326.4)" fill="#6e9458"/>
+  <ellipse cx="449.35" cy="319.6" rx="10.2" ry="5.1" transform="rotate(30 449.35 319.6)" fill="#7fa065"/>
+  <ellipse cx="432.35" cy="311.1" rx="8.5" ry="4.25" transform="rotate(-40 432.35 311.1)" fill="#86a86c"/>
+  <ellipse cx="446.8" cy="306" rx="7.65" ry="4.25" transform="rotate(40 446.8 306)" fill="#6e9458"/>
   </g>
   </g>
-  <g data-del="ko" data-hinder="450.5 273 566.1 341" data-nod="ko">
-  <g transform="translate(510 341) scale(-0.85 0.85)">
+  <g data-del="ko" data-hinder="470.5 273 586.1 341" data-nod="ko">
+  <g transform="translate(530 341) scale(-0.85 0.85)">
   <path d="M-52 -66 C-62 -58 -62 -40 -60 -26" fill="none" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round"/>
   <path d="M-63 -28 l3 9 l4 -9Z" fill="#6b4f35"/>
   <rect x="-44" y="-36" width="10" height="36" rx="2" fill="#f6f4ec" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round"/>
@@ -72,25 +72,23 @@
   </g>
   </g>
   </g>
-  <g data-del="svamp" data-hinder="573 302.6 641.4 344" data-nodruta="547.8 302.6 641.4 385.4" data-nod="svamp">
-  <path d="M596.4 344 C573 354.8 558.6 351.2 549.6 363.8 M601.8 344 C609 358.4 627 356.6 636 369.2 M600 345.8 C596.4 362 605.4 371 598.2 383.6" fill="none" stroke="#f6f4ec" stroke-width="1.6" stroke-linecap="round" data-del="svamptradar"/>
-  <path d="M594.6 344 C595.5 333.2 595.5 324.2 596.4 318.8 L603.6 318.8 C604.5 324.2 604.5 333.2 605.4 344Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
-  <path d="M574.8 320.6 C576.6 302.6 623.4 302.6 625.2 320.6 C612.6 324.2 587.4 324.2 574.8 320.6Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6"/>
-  <circle cx="591" cy="312.5" r="2.7" fill="#f6f4ec"/>
-  <circle cx="608.1" cy="309.8" r="2.16" fill="#f6f4ec"/>
-  <path d="M622.5 344 L623.4 331.4 L627.9 331.4 L628.8 344Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
-  <path d="M614.4 333.2 C616.2 320.6 636 320.6 637.8 333.2 C630.6 335 621.6 335 614.4 333.2Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.4"/>
+  <g data-del="svamp" data-hinder="586.5 304.9 651.1 344" data-nodruta="562.7 304.9 651.1 383.1" data-nod="svamp">
+  <path d="M608.6 344 C586.5 354.2 572.9 350.8 564.4 362.7 M613.7 344 C620.5 357.6 637.5 355.9 646 367.8 M612 345.7 C608.6 361 617.1 369.5 610.3 381.4" fill="none" stroke="#f6f4ec" stroke-width="1.6" stroke-linecap="round" data-del="svamptradar"/>
+  <path d="M606.9 344 C607.75 333.8 607.75 325.3 608.6 320.2 L615.4 320.2 C616.25 325.3 616.25 333.8 617.1 344Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.6"/>
+  <path d="M588.2 321.9 C589.9 304.9 634.1 304.9 635.8 321.9 C623.9 325.3 600.1 325.3 588.2 321.9Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.6"/>
+  <circle cx="603.5" cy="314.25" r="2.55" fill="#f6f4ec"/>
+  <circle cx="619.65" cy="311.7" r="2.04" fill="#f6f4ec"/>
+  <path d="M633.25 344 L634.1 332.1 L638.35 332.1 L639.2 344Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M625.6 333.8 C627.3 321.9 646 321.9 647.7 333.8 C640.9 335.5 632.4 335.5 625.6 333.8Z" fill="#6b4f35" stroke="#2d4a35" stroke-width="1.4"/>
   </g>
-  <path d="M120 176 C150 230 180 300 206 360 C209.48 368.7 213.34 376.64 217.58 383.5" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="fosfor"  data-spets="236 404"/>
-  <polygon points="236,404 206.23,395.04 230.26,373.45" fill="#FF8000" data-pilspets="1"/>
-  <path d="M236 404 C269.66 419.3 310.34 424.07 332.98 406.66" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-amne="fosfor" data-via="vaxter" data-spets="348 384"/>
-  <polygon points="348,384 346.99,414.75 320.07,396.9" fill="#FF8000" data-pilspets="1"/>
-  <path d="M362 280 C376.85 242.05 431.18 231.33 469.95 251.19" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="fosfor" data-via="ko" data-spets="492 268"/>
-  <polygon points="492,268 460.96,264.64 480.54,238.96" fill="#FF8000" data-pilspets="1"/>
-  <path d="M560 318 C564 326 568 334 571.75 342.25" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="4" data-amne="fosfor" data-via="svamp" data-spets="582 368"/>
-  <polygon points="582,368 557.11,349.15 587.12,337.21" fill="#FF8000" data-pilspets="1"/>
-  <path d="M590 392 C560 424 450 424 420 402 C419.56 401.56 419.13 401.12 418.72 400.68" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="5" data-amne="fosfor" data-via="vaxter" data-sluter="3" data-spets="408 376"/>
-  <polygon points="408,376 433.13,393.33 403.5,406.19" fill="#FF8000" data-pilspets="1"/>
+  <path d="M120 176 C150 230 180 290 204 326 C223.92 350.9 270.02 359.27 315.99 363.68" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="1" data-amne="fosfor" data-via="vaxter" data-spets="344 366"/>
+  <polygon points="344,366 315.65,379.86 318.32,347.67" fill="#FF8000" data-pilspets="1"/>
+  <path d="M372 280 C388.5 242.05 444.48 231.33 483.78 251.19" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="2" data-amne="fosfor" data-via="ko" data-spets="506 268"/>
+  <polygon points="506,268 474.83,264.68 494.32,238.92" fill="#FF8000" data-pilspets="1"/>
+  <path d="M572 318 C573.86 321.72 575.72 325.44 577.58 329.16" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="3" data-amne="fosfor" data-via="svamp" data-spets="590 354"/>
+  <polygon points="590,354 563.58,337.28 592.47,322.83" fill="#FF8000" data-pilspets="1"/>
+  <path d="M612 362 C604 376 586 382 560 382 L478 382 C474.4 382 471.1 381.7 468.09 381.11" fill="none" stroke="#FF8000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-led="4" data-amne="fosfor" data-via="vaxter" data-sluter="2" data-spets="446 366"/>
+  <polygon points="446,366 476.38,367.22 458.14,393.88" fill="#FF8000" data-pilspets="1"/>
   <g data-steg-grupp="1">
   <circle cx="36" cy="100" r="16" fill="#5a9668" data-steg="1"/>
   <text x="36" y="107.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
@@ -98,26 +96,26 @@
   <text x="59" y="135" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">fosfat</text>
   </g>
   <g data-steg-grupp="2">
-  <circle cx="230" cy="444" r="16" fill="#5a9668" data-steg="2"/>
-  <text x="230" y="451.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
-  <text x="207" y="452" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">växter tar upp</text>
-  <text x="207" y="479" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">fosfat</text>
+  <circle cx="342" cy="412" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="342" y="419.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="319" y="420" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">växter tar upp</text>
+  <text x="319" y="447" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">fosfat</text>
   </g>
   <g data-steg-grupp="3">
-  <circle cx="380" cy="206" r="16" fill="#5a9668" data-steg="3"/>
-  <text x="380" y="213.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
-  <text x="403" y="214" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">djur äter växter</text>
+  <circle cx="400" cy="206" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="400" y="213.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="423" y="214" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">djur äter växter</text>
   </g>
   <g data-steg-grupp="4">
-  <circle cx="660" cy="270" r="16" fill="#5a9668" data-steg="4"/>
-  <text x="660" y="277.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
-  <text x="683" y="278" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nedbrytare</text>
-  <text x="683" y="305" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">frigör fosfat</text>
+  <circle cx="668" cy="270" r="16" fill="#5a9668" data-steg="4"/>
+  <text x="668" y="277.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="691" y="278" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nedbrytare</text>
+  <text x="691" y="305" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">frigör fosfat</text>
   </g>
   <g data-steg-grupp="5">
-  <circle cx="446" cy="452" r="16" fill="#5a9668" data-steg="5"/>
-  <text x="446" y="459.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
-  <text x="469" y="460" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nya växter tar</text>
-  <text x="469" y="487" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">upp fosfat</text>
+  <circle cx="440" cy="420" r="16" fill="#5a9668" data-steg="5"/>
+  <text x="440" y="427.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
+  <text x="463" y="428" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">nya växter tar</text>
+  <text x="463" y="455" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">upp fosfat</text>
   </g>
 </svg>

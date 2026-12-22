@@ -1262,8 +1262,9 @@ Organisk kemi 1:s grundfigur k1-a10) ritas i samma stil (Joachim 2026-12-21, arb
 1. **Kretsloppet är en sammanhängande väg.** Ämnets väg ritas som en tjock pil (cirka 8–9 px i en bild med bredden
    880) som går runt hela bilden och sluter sig. Den får inte vara utspridd i små separata pilar. Grenar som är en
    del av vägen, som ån, ritas tunnare i samma färg.
-2. **Vägen har en egen färg per kretslopp:** vatten `#2f6f9f`, kol CPK `#303030`, kväve CPK `#3050F8`, fosfor CPK
-   `#FF8000`. Färgen dämpas bara om den skär sig mot bakgrunden, och i så fall lika för alla. Långsamma flöden, som
+2. **Vägen har en egen färg per kretslopp:** vatten `#2f6f9f`, kol CPK `#303030`, kväve `#3a4fb0`, fosfor CPK
+   `#FF8000`. Kvävets blå är CPK:s `#3050F8` dämpad till en mörkare, mindre skarp ton, så att vägen går att följa
+   (Joachim 2026-12-22). Andra färger dämpas bara om de skär sig mot bakgrunden. Långsamma flöden, som
    grundvatten eller sediment som blir berg, ritas tunnare och streckade i en mörkare ton av samma färg (färgen × 0,65;
    vatten `#1f4f73`).
 3. **Genomskärningslandskap.** Himlen har en svag toning. Fjällen ligger till vänster och har snö på topparna. Låglandet
@@ -1280,12 +1281,16 @@ Organisk kemi 1:s grundfigur k1-a10) ritas i samma stil (Joachim 2026-12-21, arb
 8. **Övrigt.** Solen är `#e8c547`, och typsnitt, sifferstil och mörkgrönt följer resten av boken. Bilden ska fortfarande
    vara en modell som visar en mekanism, utan dekor som inte bär innehåll.
 
-**Mått och text.** Bilderna är 880 enheter breda (höjd 560, 600 med berggrundens långa väg, h3-d4 utan landskap 290) och
+**Mått och text.** Bilderna är 880 enheter breda (höjd 560; h3-d3 600, eftersom fosforns väg går genom berggrunden; h3-d4
+utan landskap 290) och
 visas med skalan 0,56 på sidan; texten är 22 enheter, alltså 12,3 px (LEVERANSGUIDE-KEMI-TILLAGG §4). Bilden utan landskap
 (h3-d4, människans väg för fosforn) är en kedja av stationer i samma vägfärg, med en tunnare båge för vägen tillbaka.
 
 **Kod.** Landskapet, organismerna, vägen och kontrollen ligger i `verktyg/lib-kretslopp.js`, som används av både
-`bilder-svg-materia.js` (h3) och `bilder-svg-kolatomen.js` (k1-a10). Landskapet är detsamma i alla bilder med landskap.
+`bilder-svg-materia.js` (h3) och `bilder-svg-kolatomen.js` (k1-a10). Landskapet är detsamma i alla bilder med landskap,
+utom att kvävets och fosforns bilder (h3-c2, h3-d1), där det mesta händer i jorden, har **djupare jord**: grundvattenytan
+och berggrunden ligger 50 enheter längre ner, så att jordlagret rymmer fyra textrader (Joachim 2026-12-22). Där står
+etiketterna intill det de beskriver: kvävefixeringen och upptaget vid rötterna, ammonium och nitrat i jorden vid svampen.
 Kontrollen räknas ur den skrivna filen: mått och skala, minsta text × skala ≥ 12 px, stegen 1 … n, vägens färg och bredd,
 sluten slinga eller sammanhängande kedja, ingen ruta med text, inga svarta siluetter, paletten, etiketterna fria från vägen,
 pilspetsarna, organismerna och varandra (bredden uppskattad som 0,55 × teckengrad per tecken), etikettens färg och unika
@@ -1498,7 +1503,8 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **v1.13 (2026-12-21):** Ny 9.6 Kretsloppsbilder – kretsloppet som en sammanhängande väg i ämnets färg (vatten,
   kol, kväve, fosfor) i ett genomskärningslandskap, grundvatten som porer, siffror i gröna cirklar och etiketter fria från
   vägen (Joachim 2026-12-21, arbetsorder HU-D3 kretsloppsbilder). h3-a1, b2, b3, c2, d1, d3, d4 och k1-a10 omritade med
-  `verktyg/lib-kretslopp.js`; de gamla versionerna i `img/original/`.
+  `verktyg/lib-kretslopp.js`; de gamla versionerna i `img/original/`. Rättad 2026-12-22 efter Joachims svar: kvävets blå
+  dämpad till `#3a4fb0`, djupare jord i h3-c2 och h3-d1, h3-b3 560 hög.
 - **v1.12 (2026-12-21):** 9.5 – en kondensationsuppställning kan delas i två figurer med egna storlekar (l9/l9b,
   m3/m3b, m7/m7b), så att figurtexten blir minst 12 px på sidan (Joachim 2026-12-21, arbetsorder Kap2-D6 Livets
   molekyler). Det gemensamma bildmåttet 960 × 720 utgår.

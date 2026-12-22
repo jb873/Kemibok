@@ -2076,7 +2076,7 @@ const skrivK = (id, h, titel, inneh) => S6.skriv(F6(id), K.W, h, titel, inneh);
     ut += '  </g>\n';
   });
   ut += txt(X[1] + BW / 2, Y0 + BH + 20, 'lättare', 'font-size="15" font-weight="bold" data-lattare="1"');
-  ut += txt(W / 2, HH - 8, `${subH2('H₂O')} 18 u · ${subH2('N₂')} 28 u · ${subH2('O₂')} 32 u`, 'font-size="15" data-massor="1"');
+  ut += txt(W / 2, HH - 8, subH2('H₂O 18 u · N₂ 28 u · O₂ 32 u'), 'font-size="15" data-massor="1"')   // hela raden genom sub: baslinjen tillbaka efter varje index (Joachim 2026-12-22);
   S6.skriv(F6('a3'), W, HH, 'Två rutor med tio molekyler var. Torr luft har kväve- och syremolekyler. Fuktig luft har två vattenmolekyler i stället för en kvävemolekyl och en syremolekyl. Vatten väger 18 u, kväve 28 u och syre 32 u.', ut);
 }
 
@@ -2149,28 +2149,30 @@ const skrivK = (id, h, titel, inneh) => S6.skriv(F6(id), K.W, h, titel, inneh);
 // berggrunden där kalksten och fossila bränslen bildas under miljontals år (2), upp genom vulkanen och genom luften
 // tillbaka till havet (3). Vittrad kalksten förs med ån till havet (en tunnare gren). Förbränningen (4) är genvägen: en
 // lika tjock, heldragen pil från de fossila bränslena rakt upp genom kraftverkets skorsten till luften, på några årtionden.
+// Höjden 560 som de andra landskapsbilderna (Joachim 2026-12-22): steg 2 och "miljontals år" står i berggrunden ovanför
+// den långsamma vägen, som går längst ner.
 {
-  const p = 'h3b3', HH = 600, L = K.landskap(p, { hojd: HH }), V = K.vag('kol'), { GY, HB, KX } = K.G, F = K.F;
+  const p = 'h3b3', HH = 560, L = K.landskap(p, { hojd: HH }), V = K.vag('kol'), { GY, HB, KX } = K.G, F = K.F;
   let ut = K.defs(p) + L.bak;
   // fossila bränslen i berggrunden, kalkstensberget vid ån, kalksten under havsbottnen
-  ut += `  <ellipse cx="548" cy="508" rx="64" ry="15" fill="${K.VAG.kol}" data-del="fossila"/>\n`;
+  ut += `  <ellipse cx="548" cy="500" rx="64" ry="15" fill="${K.VAG.kol}" data-del="fossila"/>\n`;
   ut += `  <path d="M366 341 L382 314 L406 304 L430 312 L446 341Z" fill="${F.ljus}" stroke="${F.regnmoln[1]}" stroke-width="1.5" data-del="kalksten-vittrar" ${K.hind(366, 304, 446, 341)}/>\n`;
-  ut += `  <path d="M${KX} ${HB} H${K.W} V556 H${KX + 12}Z" fill="${F.ljus}" stroke="${F.moln[1]}" stroke-width="1" data-del="kalksten"/>\n`;
+  ut += `  <path d="M${KX} ${HB} H${K.W} V552 H${KX + 12}Z" fill="${F.ljus}" stroke="${F.moln[1]}" stroke-width="1" data-del="kalksten"/>\n`;
   ut += L.hav + `  <path d="M${KX} ${HB - 7} H${K.W} V${HB} H${KX}Z" fill="${F.berg[1]}" data-del="doda-rester"/>\n`;
   // vägen: 1 ner i havet, 2 genom berggrunden (långsam), 3 upp genom vulkanen och genom luften tillbaka till havet
   ut += V.del(1, [['M', 852, 388], ['L', 852, 516]]);
-  ut += V.langsamDel(2, [['M', 852, 516], ['C', 852, 556, 830, 568, 780, 568], ['L', 660, 568], ['C', 620, 568, 610, 540, 570, 540], ['L', 220, 540], ['C', 180, 540, 164, 530, 164, 504]]);
-  ut += V.del(3, [['M', 164, 504], ['L', 164, 150], ['C', 164, 104, 196, 82, 250, 82], ['L', 790, 82], ['C', 834, 82, 852, 110, 852, 160], ['L', 852, 380]], 'data-via="hav"');
+  ut += V.langsamDel(2, [['M', 852, 516], ['C', 852, 546, 836, 556, 800, 556], ['L', 220, 556], ['C', 184, 556, 164, 548, 164, 528]]);
+  ut += V.del(3, [['M', 164, 528], ['L', 164, 150], ['C', 164, 104, 196, 82, 250, 82], ['L', 790, 82], ['C', 834, 82, 852, 110, 852, 160], ['L', 852, 380]], 'data-via="hav"');
   ut += V.gren('vittring', [['M', 440, 336], ['C', 470, 348, 540, 350, 600, 354], ['L', 668, 398]]);
   // 4 förbränning: genvägen genom skorstenen (pilen först, kraftverket ovanpå)
-  ut += V.genvag([['M', 548, 494], ['L', 548, 92]]);
+  ut += V.genvag([['M', 548, 488], ['L', 548, 92]]);
   ut += `  <g data-del="kraftverk" ${K.hind(504, 222, 580, 340)}>\n  <rect x="504" y="298" width="76" height="42" fill="${F.regnmoln[1]}"/>\n  <rect x="514" y="310" width="12" height="12" fill="${F.regnmoln[0]}"/>\n  <rect x="560" y="310" width="12" height="12" fill="${F.regnmoln[0]}"/>\n` +
     `  <rect x="539" y="230" width="18" height="70" fill="${F.moln[1]}"/>\n  <rect x="536" y="222" width="24" height="9" fill="${F.stam}"/>\n  </g>\n`;
   // vulkanen framför fjället (inte över sjön), kratern i toppen
   ut += `  <g data-del="vulkan" ${K.hind(96, 210, 220, 340)}>\n  <path d="M96 341 L148 216 L178 216 L220 341Z" fill="${F.jord[1]}"/>\n  <path d="M148 216 L154 226 L172 226 L178 216Z" fill="${F.stam}"/>\n  </g>\n`;
-  ut += K.steg(1, 826, 440, ['döda rester', 'begravs'], 'v', { vit: true }) + K.steg(2, 210, 582, 'fossila bränslen och kalksten bildas')
+  ut += K.steg(1, 826, 440, ['döda rester', 'begravs'], 'v', { vit: true }) + K.steg(2, 210, 498, ['fossila bränslen och', 'kalksten bildas'])
     + K.steg(3, 206, 140, 'vulkaner och vittring') + K.steg(4, 578, 160, ['förbränning', { t: 'några årtionden', o: { kursiv: true } }]);
-  ut += K.etikett(700, 592, 'miljontals år', { kursiv: true }) + K.etikett(676, 549, 'kalksten') + K.etikett(406, 268, 'vittrad', { anchor: 'middle' }) + K.etikett(406, 295, 'kalksten', { anchor: 'middle' });
+  ut += K.etikett(428, 533, 'miljontals år', { kursiv: true }) + K.etikett(676, 547, 'kalksten') + K.etikett(406, 268, 'vittrad', { anchor: 'middle' }) + K.etikett(406, 295, 'kalksten', { anchor: 'middle' });
   skrivK('b3', HH, 'Det långa kretsloppet i fyra steg: döda rester begravs, fossila bränslen och kalksten bildas under miljontals år, vulkaner och vittring för långsamt tillbaka kolet, och förbränning släpper ut kolet i luften på några årtionden.', ut);
 }
 
@@ -2213,23 +2215,26 @@ tillOchFran('b4', 'koldioxid i luften', [['cellandning'], ['nedbrytning'], ['fö
 }
 
 // ---------- C2. Kvävets kretslopp (förlopp, steg 1–6) ----------
-// Slingan medurs: kvävgas i luften → 1 kvävefixering ner i marken → 2 växten tar upp → 3 kon äter växten → 4 nedbrytarna
-// (svampen) bildar ammonium → 5 nitrifikation i marken → 6 denitrifikation i den blöta marken vid kusten upp till luften.
-// Nitratet som sköljs ut är en tunnare gren genom grundvattnet till havet. En riktig ko, en planta och en svamp.
+// Omritad efter Joachims svar 2026-12-22: en enda slinga utan korsningar, i djupare jord (KOMPONENTER 9.6). Kvävgasen i
+// luften går ner till plantans rötter (1 kvävefixering), in i växten (2), till kon (3) och till svampen; nedbrytarna gör
+// ammonium (4) i jorden under svampen, och där blir det nitrat (5). Från nitratet går vägen tillbaka in i växten, och en
+// lika tjock väg går upp till luften (6 denitrifikation) och runt till början. Nitratet som sköljs ut är en tunn gren genom
+// grundvattnet till havet. Etiketterna står intill det de beskriver: 1 och 2 vid rötterna, 4 och 5 i jorden vid svampen.
 {
-  const p = 'h3c2', HH = 560, L = K.landskap(p, { hojd: HH }), V = K.vag('kvave'), { GY } = K.G;
+  const p = 'h3c2', HH = 560, L = K.landskap(p, { hojd: HH, djupJord: true }), V = K.vag('kvave'), { GY } = K.G;
   let ut = K.defs(p) + L.bak + L.hav;
-  ut += K.planta(356, GY, 1.5, 'data-nod="planta"') + K.ko(472, GY + 1, -1, 0.85, 'data-nod="ko"') + K.svamp(572, GY + 2, 0.9, 'data-nod="svamp"');
-  ut += V.del(1, [['M', 204, 128], ['C', 204, 220, 204, 330, 212, 396]]);
-  ut += V.del(2, [['M', 212, 396], ['C', 250, 432, 336, 436, 354, 388]], 'data-via="planta"');
-  ut += V.del(3, [['M', 370, 286], ['C', 384, 242, 440, 234, 466, 270]], 'data-via="ko"');
-  ut += V.del(4, [['M', 520, 316], ['C', 534, 330, 546, 350, 556, 368]], 'data-via="svamp"');
-  ut += V.del(5, [['M', 584, 378], ['C', 590, 424, 622, 444, 646, 432]]);
-  ut += V.del(6, [['M', 646, 432], ['C', 656, 340, 770, 312, 776, 212], ['C', 782, 132, 724, 104, 620, 104], ['L', 260, 104], ['C', 224, 104, 204, 112, 204, 128]]);
-  ut += V.gren('utskoljning', [['M', 620, 442], ['C', 646, 462, 676, 476, 706, 484]]);
-  ut += K.etikett(470, 56, 'kvävgas i luften', { anchor: 'middle', kursiv: true }) + K.etikett(686, 518, 'nitrat sköljs ut', { vit: true, kursiv: true });
-  ut += K.steg(1, 234, 196, 'kvävefixering') + K.steg(2, 196, 452, ['växter tar upp', 'ammonium', 'och nitrat'], 'v') + K.steg(3, 432, 214, 'djur äter växter')
-    + K.steg(4, 552, 400, ['nedbrytare:', 'ammonium'], 'v') + K.steg(5, 566, 470, 'nitrifikation: nitrat', 'v') + K.steg(6, 736, 246, ['denitrifikation:', 'kvävgas'], 'v');
+  ut += K.planta(372, GY, 1.5, 'data-nod="planta"') + K.ko(488, GY + 1, -1, 0.85, 'data-nod="ko"') + K.svamp(604, GY + 4, 0.9, 'data-nod="svamp"');
+  const N = [604, 412];                                                                             // nitratet i jorden under svampen
+  ut += V.del(1, [['M', 318, 118], ['L', 318, 300], ['C', 318, 340, 330, 360, 352, 368]], 'data-via="planta"');
+  ut += V.del(2, [['M', 384, 278], ['C', 398, 236, 462, 228, 488, 266]], 'data-via="ko"');
+  ut += V.del(3, [['M', 540, 300], ['C', 556, 306, 568, 316, 580, 328]], 'data-via="svamp"');
+  ut += V.del(4, [['M', N[0], 358], ['L', ...N]]);
+  ut += V.del(5, [['M', ...N], ['C', 596, 424, 574, 428, 530, 428], ['L', 432, 428], ['C', 406, 428, 398, 412, 398, 382]], 'data-via="planta" data-sluter="2"');
+  ut += V.parallell(6, [['M', ...N], ['C', 640, 412, 662, 398, 674, 370], ['C', 692, 322, 704, 270, 704, 200], ['C', 704, 130, 664, 104, 584, 104], ['L', 340, 104], ['C', 326, 104, 318, 106, 318, 118]]);
+  ut += V.gren('utskoljning', [['M', 640, 414], ['C', 656, 446, 690, 470, 726, 480]]);
+  ut += K.etikett(470, 56, 'kvävgas i luften', { anchor: 'middle', kursiv: true }) + K.etikett(680, 518, 'nitrat sköljs ut', { vit: true, kursiv: true });
+  ut += K.steg(1, 322, 391, 'kvävefixering', 'v') + K.steg(2, 356, 418, ['växter tar upp', 'ammonium och nitrat'], 'v') + K.steg(3, 420, 186, 'djur äter växter')
+    + K.steg(4, 568, 376, ['nedbrytare:', 'ammonium'], 'v') + K.steg(5, 610, 446, 'nitrifikation: nitrat', 'v') + K.steg(6, 678, 214, ['denitrifikation:', 'kvävgas'], 'v');
   skrivK('c2', HH, 'Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet.', ut);
 }
 
@@ -2238,20 +2243,20 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   'Tillförsel och bortförsel av kväve i en åker. Tillförsel: kvävefixering, konstgödsel, gödsel och nederbörd. Bortförsel: skörd, denitrifikation och läckage. Tillförseln är större, och överskottet läcker ut.');
 
 // ---------- D1. Fosfor går runt mellan marken och det levande (förlopp, steg 1–5) ----------
-// Samma landskap, en kort slinga på land: berget vittrar (1) och fosfatet går genom marken till växten (2); slingan växten
-// → kon (3) → svampen, som frigör fosfat (4) → genom marken till nya växter (5) och tillbaka till växterna.
+// Samma landskap med djupare jord (Joachim 2026-12-22). Berget vittrar (1) och fosfatet följer vattnet nerför fjället och
+// genom sjön till växtens rötter (2); slingan växten → kon (3) → svampen, som frigör fosfat (4) → genom jorden till den nya
+// växtens rötter (5) och tillbaka till växterna. 2 och 5 står i jorden under respektive växts rötter.
 {
-  const p = 'h3d1', HH = 560, L = K.landskap(p, { hojd: HH }), V = K.vag('fosfor'), { GY } = K.G;
+  const p = 'h3d1', HH = 560, L = K.landskap(p, { hojd: HH, djupJord: true }), V = K.vag('fosfor'), { GY } = K.G;
   let ut = K.defs(p) + L.bak + L.hav;
-  ut += `  <g data-nod="vaxter" data-nodruta="314 271 428 380">\n` + K.planta(350, GY, 1.5) + K.planta(408, GY, 0.85) + '  </g>\n';
-  ut += K.ko(510, GY + 1, -1, 0.85, 'data-nod="ko"') + K.svamp(600, GY + 4, 0.9, 'data-nod="svamp"');
-  ut += V.del(1, [['M', 120, 176], ['C', 150, 230, 180, 300, 206, 360], ['C', 214, 380, 224, 396, 236, 404]]);
-  ut += V.del(2, [['M', 236, 404], ['C', 280, 424, 336, 426, 348, 384]], 'data-via="vaxter"');
-  ut += V.del(3, [['M', 362, 280], ['C', 380, 234, 456, 228, 492, 268]], 'data-via="ko"');
-  ut += V.del(4, [['M', 560, 318], ['C', 568, 334, 576, 350, 582, 368]], 'data-via="svamp"');
-  ut += V.del(5, [['M', 590, 392], ['C', 560, 424, 450, 424, 420, 402], ['C', 412, 394, 408, 386, 408, 376]], 'data-via="vaxter" data-sluter="3"');
-  ut += K.steg(1, 36, 100, ['berget vittrar:', 'fosfat']) + K.steg(2, 230, 444, ['växter tar upp', 'fosfat'], 'v') + K.steg(3, 380, 206, 'djur äter växter')
-    + K.steg(4, 660, 270, ['nedbrytare', 'frigör fosfat']) + K.steg(5, 446, 452, ['nya växter tar', 'upp fosfat']);
+  ut += `  <g data-nod="vaxter" data-nodruta="324 271 462 384">\n` + K.planta(360, GY, 1.5) + K.planta(440, GY, 0.85) + '  </g>\n';
+  ut += K.ko(530, GY + 1, -1, 0.85, 'data-nod="ko"') + K.svamp(612, GY + 4, 0.85, 'data-nod="svamp"');
+  ut += V.del(1, [['M', 120, 176], ['C', 150, 230, 180, 290, 204, 326], ['C', 228, 356, 290, 362, 344, 366]], 'data-via="vaxter"');
+  ut += V.del(2, [['M', 372, 280], ['C', 392, 234, 470, 228, 506, 268]], 'data-via="ko"');
+  ut += V.del(3, [['M', 572, 318], ['C', 578, 330, 584, 342, 590, 354]], 'data-via="svamp"');
+  ut += V.del(4, [['M', 612, 362], ['C', 604, 376, 586, 382, 560, 382], ['L', 478, 382], ['C', 462, 382, 452, 376, 446, 366]], 'data-via="vaxter" data-sluter="2"');
+  ut += K.steg(1, 36, 100, ['berget vittrar:', 'fosfat']) + K.steg(2, 342, 412, ['växter tar upp', 'fosfat'], 'v') + K.steg(3, 400, 206, 'djur äter växter')
+    + K.steg(4, 668, 270, ['nedbrytare', 'frigör fosfat']) + K.steg(5, 440, 420, ['nya växter tar', 'upp fosfat']);
   skrivK('d1', HH, 'Fosforns korta varv på land: berget vittrar och fosfat frigörs, växter tar upp fosfat, djur äter växter, nedbrytare frigör fosfat och nya växter tar upp den igen.', ut);
 }
 
@@ -2339,8 +2344,12 @@ tillOchFran('c3', 'kväve i åkern', [['kvävefixering'], ['konstgödsel', true]
   {
     // samma landskap tecken för tecken (utom id-prefixet och himlens höjd) i alla landskapsbilder
     const land = id => (las6(id).match(/<g data-landskap="1">[\s\S]*?\n  <\/g>\n/) || [''])[0].replace(new RegExp(`h3${id}-`, 'g'), 'P-');
-    const lika = ['b2', 'b3', 'c2', 'd1', 'd3'].filter(id => land(id) === land('a1'));
-    kolla('h3 samma landskap', land('a1') && lika.length === 5, `landskapet lika i A1 och ${lika.map(x => x.toUpperCase()).join(', ')}`);
+    // C2 och D1 har djupare jord (Joachim 2026-12-22): lika med varandra, och skiljer sig från A1 bara i grundvattenytan och berggrunden
+    const lika = ['b2', 'b3', 'd3'].filter(id => land(id) === land('a1'));
+    kolla('h3 samma landskap', land('a1') && lika.length === 3, `landskapet lika i A1 och ${lika.map(x => x.toUpperCase()).join(', ')}`);
+    const utanGrund = t => t.split('\n').filter(r => !/data-lager="(berggrund|jord|grundvatten)"|data-del="grundvattenyta"/.test(r)).join('\n');
+    kolla('h3 djupare jord i C2 och D1', land('c2') && land('c2') === land('d1') && land('c2') !== land('a1') && utanGrund(land('c2')) === utanGrund(land('a1')),
+      'C2 och D1 lika; mot A1 skiljer bara jordlagren och grundvattenytan');
     const ids = ['a1', 'b2', 'b3', 'c2', 'd1', 'd3'].map(id => [...las6(id).matchAll(/ id="([^"]+)"/g)].map(m => m[1]).filter(x => !['t', 'landskap', 'atmosfar', 'vaxt', 'djur', 'mark', 'pilar', 'utpil', 'geologisk-slinga'].includes(x))).flat();
     kolla('h3 unika id i defs', ids.length && new Set(ids).size === ids.length, `${ids.length} id, alla med bildens prefix`);
   }

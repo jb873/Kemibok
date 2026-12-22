@@ -3,7 +3,7 @@
 // Stilen bygger på förslag 3 av vattnets kretslopp (h3-a1-forslag-v3.svg):
 //   – ämnets väg är en tjock, sammanhängande pil (8–9 enheter i bredden 880) som går runt bilden och sluter sig; grenar
 //     som hör till vägen ritas tunnare i samma färg, långsamma flöden tunnare och streckade i en mörkare ton
-//   – vägens färg: vatten #2f6f9f, kol #303030, kväve #3050F8, fosfor #FF8000 (CPK, KOMPONENTER 9.1)
+//   – vägens färg: vatten #2f6f9f, kol #303030, kväve #3a4fb0 (CPK:s #3050F8 dämpad, Joachim 2026-12-22), fosfor #FF8000
 //   – genomskärningslandskap: himmel med svag toning, fjäll med snö till vänster, sjö i låglandet (aldrig under ett berg),
 //     hav till höger, marken som lager med korn (jorden, grundvattnet som blå porer under en streckad yta, berggrunden)
 //   – stegen i gröna cirklar (#5a9668) med vit siffra, etiketten bredvid cirkeln, aldrig över en pil, ett träd eller
@@ -20,7 +20,8 @@ const { INK, SIGN, FONT, r2 } = require('./lib-svg-bokstav.js');
 
 const W = 880, H = 600;
 const TEXT = 22, SIFFRA = 22, RAD = 27, CR = 16;       // etikett, siffra i cirkeln, radavstånd, cirkelns radie
-const VAG = { vatten: '#2f6f9f', kol: '#303030', kvave: '#3050F8', fosfor: '#FF8000' };
+// kvävets blå är CPK:s #3050F8 dämpad till en mörkare, mindre skarp ton (Joachim 2026-12-22)
+const VAG = { vatten: '#2f6f9f', kol: '#303030', kvave: '#3a4fb0', fosfor: '#FF8000' };
 // mörkare ton för långsamma flöden: vattnets ur förslaget (#1f4f73), de andra samma färg × 0,65
 const mork = h => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * 0.65).toString(16).padStart(2, '0')).join('');
 const MORK = { vatten: '#1f4f73', kol: mork(VAG.kol), kvave: mork(VAG.kvave), fosfor: mork(VAG.fosfor) };
@@ -37,6 +38,9 @@ const PALETT = new Set([...Object.values(F).flat(), ...Object.values(VAG), ...Ob
 // ---------- landskapets geometri ----------
 // GY markytan i låglandet, SY havsytan, HB havsbotten, BY berggrundens överkant på land, KX kusten (havets vänstra kant).
 const G = { GY: 340, SY: 376, HB: 530, BY: 480, KX: 660, KL: 610, GW: 412 };   // KL: där låglandet slutar och kusten börjar
+// Djupare jord (Joachim 2026-12-22): i kvävets och fosforns bilder (h3-c2, h3-d1), där det mesta händer i jorden, ligger
+// grundvattenytan och berggrunden DJUP enheter längre ner, så att jordlagret rymmer fyra textrader i stället för två.
+const DJUP = 50;
 const FJALL = [[0, 340], [0, 240], [42, 196], [73, 220], [111, 146], [158, 226], [179, 214], [211, 340]];
 const SJO = { x0: 226, x1: 312, botten: 390 };
 const HAV = [G.KX, G.SY, W, G.HB];
@@ -60,7 +64,7 @@ function defs(p) {
 // Himlen och berggrunden går till 603 (största höjden), så att landskapet är tecken för tecken lika i alla höjder.
 // Ger { bak, hav }: bak ritas först, havet efter det som ska ligga under ytan.
 function landskap(p, o = {}) {
-  const { GY, SY, HB, BY, KX, KL, GW } = G;
+  const D = o.djupJord ? DJUP : 0, { GY, SY, HB, KX, KL } = G, BY = G.BY + D, GW = G.GW + D;
   const yta = `M0 ${GY} C150 ${GY - 4} 260 ${GY + 4} 380 ${GY} C460 ${GY - 3} 560 ${GY - 2} ${KL} ${GY + 4} L${KX} ${SY}`;
   const gw = `M0 ${GW} C150 ${GW - 4} 300 ${GW} 420 ${GW - 2} C500 ${GW - 3} 570 ${GW} ${KX} ${GW + 22}`;
   let s = `  <g data-landskap="1">\n`;
@@ -222,18 +226,18 @@ function kolSnabb(p, o = {}) {
   let s = defs(p) + `  <g id="landskap">\n` + L.bak + L.hav + '  </g>\n';
   s += `  <g id="atmosfar">\n` + etikett(470, 44, 'atmosfären', { anchor: 'middle', fet: true }) + etikett(470, 71, 'koldioxid', { anchor: 'middle', kursiv: true }) + '  </g>\n';
   s += `  <g id="vaxt">\n` + lovtrad(362, GY, 1.45, 'data-nod="trad"') + etikett(362, GY + 38, 'växt', { anchor: 'middle', fet: true }) + '  </g>\n';
-  s += `  <g id="djur">\n` + ko(502, GY + 1, -1, 0.9, 'data-nod="ko"') + etikett(502, GY + 38, 'djur', { anchor: 'middle', fet: true }) + '  </g>\n';
-  s += `  <g id="mark">\n` + svamp(592, GY + 4, 0.9, 'data-nod="svamp"') + etikett(606, GY + 70, 'nedbrytare', { anchor: 'end', fet: true }) + etikett(606, GY + 97, 'svamp och bakterier', { anchor: 'end', kursiv: true }) + '  </g>\n';
+  s += `  <g id="djur">\n` + ko(502, GY + 1, -1, 0.9, 'data-nod="ko"') + etikett(474, GY + 38, 'djur', { anchor: 'middle', fet: true }) + '  </g>\n';
+  s += `  <g id="mark">\n` + svamp(592, GY + 4, 0.9, 'data-nod="svamp"') + etikett(648, GY + 38, 'nedbrytare', { anchor: 'end', fet: true }) + etikett(648, GY + 65, 'svamp och bakterier', { anchor: 'end', kursiv: true }) + '  </g>\n';
   s += '  <g id="pilar">\n';
   s += V.del(1, [['M', 268, 128], ['C', 280, 168, 296, 200, 322, 232]], 'data-via="trad"') + etikett(262, 186, 'fotosyntes', { anchor: 'end', kursiv: true });
   s += V.del(2, [['M', 410, 274], ['C', 426, 276, 440, 282, 454, 292]], 'data-via="ko"') + etikett(488, 234, 'näringskedja', { anchor: 'middle', kursiv: true });
-  s += V.del(3, [['M', 556, 318], ['C', 562, 334, 570, 348, 578, 362]], 'data-via="svamp"');
+  s += V.del(3, [['M', 556, 318], ['C', 560, 328, 566, 340, 572, 350]], 'data-via="svamp"');
   s += V.del(4, [['M', 616, 300], ['C', 690, 298, 770, 290, 782, 222], ['C', 794, 150, 740, 102, 600, 100], ['C', 480, 98, 380, 98, 324, 104], ['C', 298, 106, 278, 112, 268, 128]]);
-  s += etikett(690, 336, 'nedbrytning', { anchor: 'start', kursiv: true });
+  s += etikett(650, 326, 'nedbrytning', { anchor: 'start', kursiv: true });
   s += V.gren('cellandning-vaxt', [['M', 376, 200], ['C', 382, 166, 388, 138, 394, 110]]) + etikett(408, 164, 'cellandning', { anchor: 'start', kursiv: true });
   s += V.gren('cellandning-djur', [['M', 554, 282], ['C', 570, 230, 582, 170, 592, 108]]) + etikett(606, 208, 'cellandning', { anchor: 'start', kursiv: true });
   s += '  </g>\n';
-  s += `  <g id="utpil">\n` + (o.utpil === false ? '' : led([['M', 624, GY + 58], ['C', 630, 450, 640, 500, 652, 548]], MORK.kol, LANGSAM, 'data-langsam="utpil" data-amne="kol"', { streck: '10 7', opacitet: 0.45 })) + '  </g>\n';
+  s += `  <g id="utpil">\n` + (o.utpil === false ? '' : led([['M', 640, GY + 76], ['C', 644, 460, 648, 504, 652, 548]], MORK.kol, LANGSAM, 'data-langsam="utpil" data-amne="kol"', { streck: '10 7', opacitet: 0.45 })) + '  </g>\n';
   s += `  <g id="geologisk-slinga"><!-- reserverad: delkapitel 3 lägger sin del här, i berggrunden under utpilen --></g>\n`;
   return s;
 }
@@ -323,5 +327,5 @@ function kontroll(s, o) {
   return ut;
 }
 
-module.exports = { W, H, G, F, VAG, MORK, PALETT, TEXT, SIFFRA, RAD, CR, BRED, GREN, LANGSAM, markyta, defs, landskap, gran, lovtrad, planta, ko, svamp, moln, hind,
+module.exports = { W, H, G, DJUP, F, VAG, MORK, PALETT, TEXT, SIFFRA, RAD, CR, BRED, GREN, LANGSAM, markyta, defs, landskap, gran, lovtrad, planta, ko, svamp, moln, hind,
   led, vag, etikett, steg, kolSnabb, kontroll, sampla };

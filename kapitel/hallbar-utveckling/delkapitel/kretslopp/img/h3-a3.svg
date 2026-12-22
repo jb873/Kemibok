@@ -146,5 +146,5 @@
   </g>
   </g>
   <text x="330" y="206" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-lattare="1">lättare</text>
-  <text x="220" y="224" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-massor="1">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.3em">O</tspan> 18 u · N<tspan font-size="0.7em" dy="0.3em">2</tspan> 28 u · O<tspan font-size="0.7em" dy="0.3em">2</tspan> 32 u</text>
+  <text x="220" y="224" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-massor="1">H<tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em">O 18 u · N</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em"> 28 u · O</tspan><tspan font-size="0.7em" dy="0.3em">2</tspan><tspan dy="-0.21em"> 32 u</tspan></text>
 </svg>
