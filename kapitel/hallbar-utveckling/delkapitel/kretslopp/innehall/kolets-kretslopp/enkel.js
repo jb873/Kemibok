@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -23,19 +23,19 @@ Bok.niva('enkel', {
     {
       id: 'kollager', titel: 'Kolatomerna finns i luften, haven, det levande och berggrunden',
       block: [
-        { typ: 'rubrik', text: 'Var finns kolet?' },
+        { typ: 'rubrik', text: 'Kolet finns på många platser' },
         { typ: 'text', text: 'En plats där kol finns sparat kallas ett *kollager*. Det finns kol på många ställen:' },
         { typ: 'numrerad', punkter: [
           'I luften, som koldioxid.',
           'I haven, som koldioxid som har löst sig i vattnet.',
           'I allt som lever, alltså växter, djur och människor.',
-          'I marken, i döda växtdelar och i *humus*. Humus är den mörka jord som bildas när rester av växter och djur bryts ner.',
+          'I marken, i döda växtdelar och i *humus*. Humus är den mörka jord som bildas när rester av växter och djur bryts ner. Mossar och andra torvmarker har mycket kol, eftersom växtdelarna där nästan inte bryts ner.',
           'I berggrunden, i kalksten och i kol, olja och naturgas.'
         ] },
         // [BILD B1: kolets kollager i det korta och det långa kretsloppet, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h3-b1.svg', bredd: 440, hojd: 242, beskrivning: 'Två grupper av kollager. Det korta kretsloppet: luften, haven, det levande och marken. Det långa kretsloppet: kalksten och fossila bränslen.', bildtext: 'Här finns kolet. Överst det som flyttar fort, underst det som ligger stilla länge.' },
         { typ: 'rubrik', text: 'Två kretslopp' },
-        { typ: 'text', text: 'Kolatomerna försvinner aldrig. Det säger materiaprincipen. De flyttar mellan lagren. När kolet flyttar mellan luften, haven och det levande går det fort. Det kallas det *korta kretsloppet|kolets korta kretslopp*. När kolet flyttar in i berget eller ut ur berget går det mycket långsamt. Det kallas det *långa kretsloppet|kolets långa kretslopp*.' }
+        { typ: 'text', text: 'Kolatomerna försvinner aldrig. Det säger materiaprincipen. De flyttar mellan lagren. När kolet flyttar mellan luften, haven och det levande går det fort. Det kallas det *korta kretsloppet|kolets korta kretslopp*. När kolet flyttar in i berget eller ut ur berget går det mycket långsamt. Det kallas det *långa kretsloppet|kolets långa kretslopp*. Kolatomerna går runt och används igen. Energin gör inte det. Den kommer från solen och blir till slut värme.' }
       ]
     },
     {

@@ -2014,8 +2014,10 @@ const skrivK = (id, h, titel, inneh) => S6.skriv(F6(id), K.W, h, titel, inneh);
 // avdunstningen slutar, vinden för det i en båge in över land och det regnar ur ett grått moln över fjället. Ytvattnet
 // (bäcken, sjön och ån) är en tunnare del av vägen ut i havet; vatten tränger ner i marken och grundvattnet rör sig
 // långsamt mot havet (tunna streckade pilar i den mörkare tonen). Huvudvägen: havet → molnet → regnmolnet → fjället → havet.
+// Höjden 530 (regelrundan HU-D1–D3, 2026-12-22): 30 enheter berggrund under havsbottnen bort, så att Enkels kolonstycke
+// "… Resan går så här:" ryms på sidan med figuren under rubriken "Vattnets resa" (ingen tunn sida).
 {
-  const p = 'h3a1', HH = 560, L = K.landskap(p, { hojd: HH }), V = K.vag('vatten'), { GY } = K.G;
+  const p = 'h3a1', HH = 530, L = K.landskap(p, { hojd: HH }), V = K.vag('vatten'), { GY } = K.G;
   let ut = K.defs(p) + L.bak;
   ut += K.gran(436, GY, 80) + K.lovtrad(480, GY - 1, 0.9) + K.gran(524, GY + 1, 80);
   ut += K.moln(34, 66, 1.15, true);

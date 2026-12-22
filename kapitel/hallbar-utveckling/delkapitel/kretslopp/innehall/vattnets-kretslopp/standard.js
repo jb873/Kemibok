@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D3-A-Vattnets-kretslopp-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D3-A-Vattnets-kretslopp-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -25,12 +25,13 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Vatten avdunstar, kondenserar och faller som nederbörd' },
         { typ: 'text', text: 'Ett *kretslopp* är ett förlopp där ett ämne hela tiden förflyttas och återkommer. I vattnets kretslopp rör sig vatten mellan hav, sjöar, mark, luft och levande organismer. Solen ger den energi som driver kretsloppet.' },
+        { typ: 'text', text: 'Nästan allt vatten på jorden, omkring 97 procent, är saltvatten i haven. Bara knappt 3 procent är sötvatten, och det mesta av det är bundet som is i glaciärer och inlandsisar. Det sötvatten som finns i sjöar, vattendrag och grundvatten är alltså en mycket liten del av allt vatten, och det är ett skäl till att vattnet behöver användas sparsamt.' },
         { typ: 'text', text: 'Vatten avdunstar från hav, sjöar och fuktig mark. Växter avger också vattenånga genom bladen. När fuktig luft stiger och kyls av kan vattenångan kondensera och bilda små droppar i moln. Vattnet faller så småningom som *nederbörd*, till exempel regn eller snö.' },
         { typ: 'rubrik', text: 'Nederbörden tar sig tillbaka till havet' },
         { typ: 'text', text: 'När nederbörden når marken tar vattnet olika vägar. En del avdunstar igen. En del rinner av på markytan till bäckar, åar och sjöar. Vatten i sjöar och vattendrag kallas *ytvatten*. En del sjunker ner genom marken och fyller hålrummen mellan jordkorn och sprickorna i berget. Det blir *grundvatten*. Grundvattnet rör sig långsamt och kommer fram i källor, sjöar och vattendrag. Växter tar upp vatten från marken med rötterna. Snö och is kan lagra vatten länge innan det smälter.' },
         { typ: 'text', text: 'Både ytvattnet och grundvattnet rinner till sist ut i havet, i bäckar, åar och älvar. Där kan vattnet avdunsta igen, och kretsloppet börjar om.' },
         // [BILD A1: vattnets kretslopp, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 880, hojd: 560, beskrivning: 'Vattnets kretslopp i sex steg: vatten avdunstar från havet och kondenserar till ett moln, vinden för molnet in över land, nederbörd faller över fjället, ytvatten rinner i bäck, sjö och å, grundvatten rör sig långsamt i marken och vattnet rinner tillbaka till havet.', bildtext: 'Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-a1.svg', bredd: 880, hojd: 530, beskrivning: 'Vattnets kretslopp i sex steg: vatten avdunstar från havet och kondenserar till ett moln, vinden för molnet in över land, nederbörd faller över fjället, ytvatten rinner i bäck, sjö och å, grundvatten rör sig långsamt i marken och vattnet rinner tillbaka till havet.', bildtext: 'Vattnet avdunstar, kondenserar till moln och faller som nederbörd. Som ytvatten och grundvatten rinner det tillbaka till havet.' }
       ]
     },
     {
@@ -52,7 +53,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Varm och fuktig luft stiger' },
         { typ: 'text', text: '*Densitet* är massa per volym. När luft värms rör sig molekylerna snabbare. Om luften kan breda ut sig ökar avståndet mellan molekylerna och samma mängd luft tar större plats. Då blir densiteten lägre. Den varmare luften kan därför stiga i den kallare luften runt omkring.' },
-        { typ: 'text', text: 'Vid samma temperatur och tryck har fuktig luft lägre densitet än torr luft. En vattenmolekyl har massan 18 u. En kvävemolekyl har massan 28 u och en syremolekyl 32 u. När lättare vattenmolekyler ersätter en del av kväve- och syremolekylerna blir massan mindre i samma volym luft.' },
+        { typ: 'text', text: 'Vid samma temperatur och tryck har fuktig luft lägre densitet än torr luft. En vattenmolekyl har massan 18 u. En kvävemolekyl har massan 28 u och en syremolekyl 32 u. När vattenmolekyler med mindre massa ersätter en del av kväve- och syremolekylerna blir massan mindre i samma volym luft.' },
         // [BILD A3: torr och fuktig luft i samma volym, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h3-a3.svg', bredd: 440, hojd: 232, beskrivning: 'Två rutor med tio molekyler var. Torr luft har kväve- och syremolekyler. Fuktig luft har två vattenmolekyler i stället för en kvävemolekyl och en syremolekyl. Vatten väger 18 u, kväve 28 u och syre 32 u.', bildtext: 'Lika många molekyler i samma volym. När lätta vattenmolekyler ersätter kväve och syre blir luften lättare.' },
         { typ: 'text', text: 'När luften stiger breder den ut sig och kyls av. Vattenmolekylerna i luften rör sig då långsammare i genomsnitt. Om luften kyls tillräckligt kan vattenmolekyler samlas i små droppar. När vattenånga på det sättet övergår till flytande vatten kallas det *kondensation*. Så kan ett moln bildas. Om dropparna växer och blir tillräckligt stora faller de som regn.' },

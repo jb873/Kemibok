@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D1-B-Globala-malen-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D1-B-Globala-malen-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -66,7 +66,7 @@ Bok.niva('standard', {
           'År 2015 enades FN:s medlemsländer om Agenda 2030, med 17 globala mål som ska nås till år 2030. Målen gäller alla länder.',
           'Målen omfattar alla tre dimensionerna av hållbar utveckling, och arbetet med ett mål kan hjälpa eller försvåra ett annat.',
           'Kemin hänger ihop med många mål, till exempel genom analyser av gifter, vattenrening, batterier, återvinning, växthusgaser och övergödning.',
-          'Målen kan användas för att granska en produkt eller ett beslut: vilka mål hjälper det, och vilka försvårar det?'
+          'Målen kan användas för att granska en produkt eller ett beslut, genom att se vilka mål det hjälper och vilka det försvårar.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

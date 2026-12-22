@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D2-A-Resurser-och-spridning-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D2-A-Resurser-och-spridning-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -6,7 +6,7 @@ Bok.niva('enkel', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Sex principer hjälper oss att analysera miljöproblem' },
-        { typ: 'text', text: 'När forskare undersöker ett miljöproblem ställer de ofta samma sorters frågor. Hur mycket finns det av ämnet? Vart tar det vägen? Hur länge stannar det? Frågorna kan samlas i sex principer: resurser, spridning, halt, tid, jämvikt och egenskaper. I den här texten lär du dig de två första.' },
+        { typ: 'text', text: 'När forskare undersöker ett miljöproblem undersöker de ofta samma saker: hur mycket som finns av ämnet, vart det tar vägen och hur länge det stannar. Det kan samlas i sex principer: resurser, spridning, halt, tid, jämvikt och egenskaper. I den här texten lär du dig de två första.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'skillnaden mellan *förnybara resurser|förnybar resurs* och *ändliga resurser|ändlig resurs*',
@@ -41,9 +41,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Atomerna finns alltid kvar' },
         { typ: 'text', text: 'Du har lärt dig *materiaprincipen*: atomer försvinner aldrig, och nya atomer bildas inte. Tänk på kopparn i en sladd eller i en mobil. När mobilen går sönder finns kopparatomerna kvar. Därför kan koppar användas igen och igen, till exempel i en ny sladd.' },
         { typ: 'rubrik', text: 'Utspridd koppar är svår att få tillbaka' },
-        { typ: 'text', text: 'Att ta vara på material i gamla saker och använda dem igen kallas *återvinning*. I en sladd sitter kopparn samlad i mitten. Den är lätt att få loss. Men tänk dig att samma mängd koppar i stället finns i små bitar i hundra olika saker. Då måste alla sakerna samlas in och sorteras, och kopparn måste skiljas från plast och andra metaller. Det blir mycket mer arbete och kostar mer pengar.' },
         // [BILD A2: samma koppar samlad i en kabel eller utspridd i många produkter, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h2-a2.svg', bredd: 440, hojd: 226, beskrivning: 'Till vänster en kabel med tolv kopparatomer samlade i ledaren. Till höger sex små produkter med två kopparatomer i varje. Båda innehåller lika mycket koppar.', bildtext: 'Lika mycket koppar. Till vänster samlad, till höger utspridd i många saker.' },
+        { typ: 'text', text: 'Att ta vara på material i gamla saker och använda dem igen kallas *återvinning*. I en sladd sitter kopparn samlad i mitten. Den är lätt att få loss. Men tänk dig att samma mängd koppar i stället finns i små bitar i hundra olika saker. Då måste alla sakerna samlas in och sorteras, och kopparn måste skiljas från plast och andra metaller. Det blir mycket mer arbete och kostar mer pengar.' },
         { typ: 'rubrik', text: 'När ämnet har spridits i naturen' },
         { typ: 'text', text: 'Om ett ämne har spridits ut i naturen är det ännu svårare. Atomerna finns kvar, men de är så utspridda att det inte går att samla ihop dem. Ämnet är då förlorat som resurs. Därför behöver vi veta hur ämnen sprids.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: atomerna försvinner aldrig, men när ett ämne har spridits ut kan vi inte få tillbaka det.' }

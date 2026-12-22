@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D2-B-Halt-och-tid-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D2-B-Halt-och-tid-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -6,7 +6,7 @@ Bok.niva('enkel', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Följderna av ett utsläpp beror på halten och tiden' },
-        { typ: 'text', text: 'Ett ämne har spridits ut i naturen. Är det farligt? Det beror på två saker. Den ena är hur mycket av ämnet som finns på platsen. Den andra är hur länge ämnet stannar och hur lång tid det tar innan något händer. Det är principerna halt och tid.' },
+        { typ: 'text', text: 'När ett ämne har spridits ut i naturen beror det på två saker om det är farligt. Den ena är hur mycket av ämnet som finns på platsen. Den andra är hur länge ämnet stannar och hur lång tid det tar innan något händer. Det är principerna halt och tid.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'vad *halt* är och hur den anges i *procent*, *promille*, *ppm* och mg/l',
@@ -23,7 +23,7 @@ Bok.niva('enkel', {
     {
       id: 'halt', titel: 'Halten avgör hur skadligt ett ämne är',
       block: [
-        { typ: 'rubrik', text: 'Vad är halt?' },
+        { typ: 'rubrik', text: 'Halt är hur mycket som finns av ett ämne' },
         { typ: 'text', text: '*Halt* betyder hur mycket av ett ämne som finns i en viss mängd luft, vatten eller något annat. Ett annat ord för samma sak är koncentration. Hur farligt ett ämne är beror på halten.' },
         { typ: 'rubrik', text: 'Lagom är bra, för mycket är skadligt' },
         { typ: 'text', text: 'Växter behöver kväve och fosfor för att växa. Därför gödslar bönder åkrarna. Men om för mycket kväve och fosfor rinner ut i en sjö, växer algerna för mycket. Vattnet blir grumligt och grönt. Det kallas *övergödning*. Samma ämnen kan alltså vara bra i en låg halt och skadliga i en hög halt.' },

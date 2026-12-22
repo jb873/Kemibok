@@ -1,4 +1,4 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/hallbar-utveckling/Kap4-D3-A-Vattnets-kretslopp-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/hallbar-utveckling/Kap4-D3-A-Vattnets-kretslopp-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
@@ -28,7 +28,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Isen är ett öppet nätverk' },
         { typ: 'text', text: 'När vatten fryser binder varje vattenmolekyl till fyra grannar med vätebindningar. Det bildar ett regelbundet nätverk med sexkantiga hålrum. Hålrummen gör att isen tar mer plats än vattnet. I flytande vatten bryts och bildas vätebindningarna hela tiden, och molekylerna kan packas tätare.' },
         { typ: 'rubrik', text: 'Därför är bottnen 4 °C' },
-        { typ: 'text', text: 'Flytande vatten har störst densitet vid ungefär 4 °C. När en sjö kyls av på hösten sjunker vatten som har den temperaturen till botten. Vatten som är kallare än 4 °C är lättare och stannar vid ytan, där det till slut fryser. Därför har vattnet vid bottnen av en djup sjö ofta en temperatur på ungefär 4 °C hela vintern.' }
+        { typ: 'text', text: 'Flytande vatten har störst densitet vid ungefär 4 °C. När en sjö kyls av på hösten sjunker vatten som har den temperaturen till botten. Vatten som är kallare än 4 °C har lägre densitet och stannar vid ytan, där det till slut fryser. Därför har vattnet vid bottnen av en djup sjö ofta en temperatur på ungefär 4 °C hela vintern.' }
       ]
     },
     {

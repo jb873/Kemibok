@@ -1,11 +1,11 @@
-/* 📕 FÖRDJUPNING – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md,
+/* 📕 FÖRDJUPNING – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('fordjupning', {
   avsnitt: [
     {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
-        { typ: 'rubrik', text: 'Hur vet vi var den nya koldioxiden kommer ifrån?' },
+        { typ: 'rubrik', text: 'Kolatomerna visar var den nya koldioxiden kommer ifrån' },
         { typ: 'text', text: 'Standardtexten säger att den ökande halten koldioxid kommer från fossila bränslen. Det är inte bara en slutsats av räkningar. Kolatomerna själva bär ett spår av var de kommer ifrån. Här ser vi hur forskare läser det spåret, och vilken roll havet spelar.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [

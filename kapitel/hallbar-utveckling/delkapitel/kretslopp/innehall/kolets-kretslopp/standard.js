@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D3-B-Kolets-kretslopp-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [
@@ -24,10 +24,10 @@ Bok.niva('standard', {
       id: 'kollager', titel: 'Kolatomerna finns i luften, haven, det levande och berggrunden',
       block: [
         { typ: 'rubrik', text: 'Kolet lagras på olika platser' },
-        { typ: 'text', text: 'Platser där kol finns lagrat kallas *kollager*. I luften finns kol bland annat i koldioxid. I haven finns kol bland annat som löst koldioxid. Kol finns också i allt levande och i marken, både i döda växtdelar och i *humus*, som bildas när rester av växter och djur bryts ner. I berggrunden finns stora kollager i kalksten och i kol, olja och naturgas.' },
+        { typ: 'text', text: 'Platser där kol finns lagrat kallas *kollager*. I luften finns kol bland annat i koldioxid. I haven finns kol bland annat som löst koldioxid. Kol finns också i allt levande och i marken, både i döda växtdelar och i *humus*, som bildas när rester av växter och djur bryts ner. I berggrunden finns stora kollager i kalksten och i kol, olja och naturgas. Torvmarker, som mossar, är också stora kollager. Där bryts döda växtdelar ner mycket långsamt, eftersom marken är blöt och nästan saknar syre. Om en torvmark dikas ut börjar torven brytas ner, och då blir den i stället en källa till koldioxid.' },
         // [BILD B1: kolets kollager i det korta och det långa kretsloppet, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h3-b1.svg', bredd: 440, hojd: 242, beskrivning: 'Två grupper av kollager. Det korta kretsloppet: luften, haven, det levande och marken. Det långa kretsloppet: kalksten och fossila bränslen.', bildtext: 'Kolet finns i kollager. Mellan de övre lagren flyttar kolet på år och årtionden, till och från berggrunden på miljontals år.' },
-        { typ: 'text', text: 'Enligt materiaprincipen försvinner inga kolatomer vid kemiska reaktioner. De kan flytta mellan kollagren och ingå i olika kemiska föreningar på vägen. När en växt tar upp koldioxid från luften kan en kolatom som ingick i koldioxiden senare bli en del av ett blad eller en rot. Sådana förflyttningar hör till det *korta kretsloppet|kolets korta kretslopp*. Förflyttningar till och från berggrunden hör till det *långa kretsloppet|kolets långa kretslopp*.' }
+        { typ: 'text', text: 'Enligt materiaprincipen försvinner inga kolatomer vid kemiska reaktioner. De kan flytta mellan kollagren och ingå i olika kemiska föreningar på vägen. När en växt tar upp koldioxid från luften kan en kolatom som ingick i koldioxiden senare bli en del av ett blad eller en rot. Sådana förflyttningar hör till det *korta kretsloppet|kolets korta kretslopp*. Förflyttningar till och från berggrunden hör till det *långa kretsloppet|kolets långa kretslopp*. Kolet går alltså i kretslopp, men det gör inte energin. Energin kommer från solen, binds i fotosyntesen och avges till slut som värme, medan samma kolatomer används om och om igen.' }
       ]
     },
     {

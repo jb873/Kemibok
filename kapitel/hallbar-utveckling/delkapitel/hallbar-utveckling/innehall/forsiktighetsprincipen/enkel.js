@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-C-Forsiktighetsprincipen-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -26,7 +26,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Var försiktig redan när du misstänker en risk' },
         { typ: 'text', text: '*Försiktighetsprincipen* betyder att man ska förhindra skador på människor och natur, även om forskarna inte är säkra på hur farligt något är. Om det finns skäl att tro att ett ämne kan skada, ska man göra något redan då. Man ska alltså inte vänta på att allt är bevisat.' },
         { typ: 'text', text: 'Det man gör kallas en *försiktighetsåtgärd*. Ett exempel är att släppa ut mindre av ett ämne medan forskarna undersöker det.' },
-        { typ: 'rubrik', text: 'Varför ska man inte vänta?' },
+        { typ: 'rubrik', text: 'Det kan vara för sent att vänta på bevis' },
         { typ: 'text', text: 'Det kan ta många år att bevisa att ett ämne är farligt. En sjukdom kan komma långsamt, kanske efter tjugo eller trettio år. Under tiden kan ämnet spridas över stora områden. Om man väntar tills allt är bevisat kan det vara för sent. Då har skadan redan hänt, och den kan vara svår att laga.' },
         // [BILD C1: att vänta på bevis eller agera i tid, förlopp med numrerade steg]
         { typ: 'figur', namn: 'bild', bild: 'img/h1-c1.svg', bredd: 440, hojd: 212, beskrivning: 'Två tidslinjer. Utan försiktighet: misstanke, ämnet används och sprids i många år, sedan bevis och förbud. Med försiktighet: misstanke, försiktighetsåtgärd direkt, forskningen fortsätter.', bildtext: 'Överst väntar man på bevis, och under tiden sprids ämnet. Underst är man försiktig direkt.' },

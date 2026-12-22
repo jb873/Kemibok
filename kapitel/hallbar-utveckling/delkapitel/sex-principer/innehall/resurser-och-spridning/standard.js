@@ -1,4 +1,4 @@
-/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D2-A-Resurser-och-spridning-alla-nivaer-v1.md,
+/* 📘 STANDARD – ur doc/leveranser/hallbar-utveckling/Kap4-D2-A-Resurser-och-spridning-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('standard', {
   avsnitt: [

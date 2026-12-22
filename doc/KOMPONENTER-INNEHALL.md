@@ -1286,7 +1286,8 @@ Organisk kemi 1:s grundfigur k1-a10) ritas i samma stil (Joachim 2026-12-21, arb
 8. **Övrigt.** Solen är `#e8c547`, och typsnitt, sifferstil och mörkgrönt följer resten av boken. Bilden ska fortfarande
    vara en modell som visar en mekanism, utan dekor som inte bär innehåll.
 
-**Mått och text.** Bilderna är 880 enheter breda (höjd 560; h3-d3 600, eftersom fosforns väg går genom berggrunden; h3-d4
+**Mått och text.** Bilderna är 880 enheter breda (höjd 560; h3-a1 530, med kortare berggrund under havsbottnen, så att
+Vattnets kretslopp i Enkel inte får en tunn sida (regelrundan HU-D1–D3, 2026-12-22); h3-d3 600, eftersom fosforns väg går genom berggrunden; h3-d4
 utan landskap 290) och
 visas med skalan 0,56 på sidan; texten är 22 enheter, alltså 12,3 px (LEVERANSGUIDE-KEMI-TILLAGG §4). Bilden utan landskap
 (h3-d4, människans väg för fosforn) är en kedja av stationer i samma vägfärg, med en tunnare båge för vägen tillbaka.

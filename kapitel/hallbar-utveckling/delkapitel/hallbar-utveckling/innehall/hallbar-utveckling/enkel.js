@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-A-Hallbar-utveckling-alla-nivaer-v3.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -23,9 +23,9 @@ Bok.niva('enkel', {
     {
       id: 'framtiden', titel: 'Hållbar utveckling handlar om framtida generationer',
       block: [
-        { typ: 'rubrik', text: 'Vad betyder hållbar utveckling?' },
+        { typ: 'rubrik', text: 'Hållbar utveckling handlar om dem som kommer efter oss' },
         { typ: 'text', text: '*Hållbar utveckling* betyder att vi ska kunna leva bra i dag, utan att förstöra för dem som kommer efter oss. Våra barn och barnbarn ska också kunna leva bra. Det vi gör i dag får alltså inte ta bort deras möjligheter i framtiden.' },
-        { typ: 'rubrik', text: 'Var kommer ordet ifrån?' },
+        { typ: 'rubrik', text: 'Ordet blev känt genom en rapport från FN' },
         { typ: 'text', text: 'Uttrycket blev känt genom en rapport från FN år 1987. Rapporten heter ”Vår gemensamma framtid”, men den kallas ofta Brundtlandrapporten. Det är efter Gro Harlem Brundtland, som ledde arbetet. Hon var då statsminister i Norge.' },
         { typ: 'rubrik', text: 'Exemplet med brunnen' },
         { typ: 'text', text: 'Tänk dig en brunn som ger vatten till många familjer. Vattnet kommer från grundvattnet i marken, och regn fyller långsamt på det. Om familjerna tar upp mer vatten än regnet fyller på, sjunker grundvattnet. Det märks inte direkt, och i början räcker vattnet. Men efter många år kan brunnen bli tom. Då drabbas både familjerna och deras barnbarn. Hur mycket vi använder i dag avgör alltså hur mycket som finns kvar sedan.' },
@@ -45,9 +45,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Social hållbarhet: människor' },
         { typ: 'text', text: '*Social hållbarhet* handlar om människor. Alla ska kunna ha god hälsa, gå i skolan, känna sig trygga och leva under rättvisa villkor. På ett jobb kan det betyda att man får en lön som går att leva på, och att man inte skadas på arbetet.' },
         { typ: 'rubrik', text: 'Alla tre måste fungera samtidigt' },
-        { typ: 'text', text: 'De tre dimensionerna går in i varandra. En lösning är bara hållbar om den fungerar för naturen, för ekonomin och för människorna på samma gång. Tänk dig att en fabrik stängs för att skydda miljön, men att alla som jobbade där förlorar sitt arbete. Då är det bra för naturen, men inte för människorna. Därför måste man hitta en lösning som fungerar för alla tre.' },
         // [BILD A2: hållbar utvecklings tre dimensioner, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h1-a2.svg', bredd: 440, hojd: 248, beskrivning: 'Tre cirklar som går in i varandra: ekologisk, ekonomisk och social. Där alla tre möts står hållbar utveckling.', bildtext: 'Hållbar utveckling finns i mitten, där naturen, ekonomin och människorna möts.' },
+        { typ: 'text', text: 'De tre dimensionerna går in i varandra. En lösning är bara hållbar om den fungerar för naturen, för ekonomin och för människorna på samma gång. Tänk dig att en fabrik stängs för att skydda miljön, men att alla som jobbade där förlorar sitt arbete. Då är det bra för naturen, men inte för människorna. Därför måste man hitta en lösning som fungerar för alla tre.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: något är hållbart bara om det fungerar för naturen, ekonomin och människorna samtidigt.' }
       ]
     },

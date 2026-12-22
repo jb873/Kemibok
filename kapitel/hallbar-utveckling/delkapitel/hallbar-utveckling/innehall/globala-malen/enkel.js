@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-B-Globala-malen-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D1-B-Globala-malen-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -6,7 +6,7 @@ Bok.niva('enkel', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'De globala målen pekar ut vad världen behöver arbeta med' },
-        { typ: 'text', text: 'Du har läst att hållbar utveckling handlar om naturen, ekonomin och människorna. Men hur vet länderna vad de ska göra? År 2015 bestämde världens länder tillsammans vad som är viktigast. Det blev 17 mål. I den här texten får du veta vad målen är, och hur kemin hjälper till att nå dem.' },
+        { typ: 'text', text: 'Du har läst att hållbar utveckling handlar om naturen, ekonomin och människorna. För att länderna ska veta vad de ska göra behövs gemensamma mål. År 2015 bestämde världens länder tillsammans vad som är viktigast. Det blev 17 mål. I den här texten får du veta vad målen är, och hur kemin hjälper till att nå dem.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'vad *Agenda 2030* och de *globala målen|globalt mål* är',
@@ -61,7 +61,7 @@ Bok.niva('enkel', {
         // [BILD B3: mobiltelefonen och de globala målen, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h1-b3.svg', bredd: 440, hojd: 242, beskrivning: 'En mobiltelefon och fyra rader. Metallerna hör till mål 12. Energin till mål 7 och 13. Gifter i vattendrag till mål 3 och 6. Löner och säkerhet till mål 8.', bildtext: 'Metaller, energi, gifter och arbete: varje del hör till olika mål.' },
         { typ: 'rubrik', text: 'Målen hjälper oss att ställa frågor' },
-        { typ: 'text', text: 'En mobil som går att laga kan användas längre, och då behövs färre nya råvaror. Målen kan alltså hjälpa dig att granska en sak eller ett beslut. Du kan fråga dig: vilka mål hjälper det här, och vilka gör det svårare att nå?' },
+        { typ: 'text', text: 'En mobil som går att laga kan användas längre, och då behövs färre nya råvaror. Målen kan alltså hjälpa dig att granska en sak eller ett beslut. Du kan undersöka vilka mål det hjälper och vilka det gör svårare att nå.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v2.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -37,6 +37,8 @@ Bok.niva('enkel', {
       id: 'marken', titel: 'Bakterier för kvävet runt i marken',
       block: [
         { typ: 'rubrik', text: 'Kvävets resa' },
+        // [BILD C2: kvävets kretslopp, förlopp med numrerade steg]
+        { typ: 'figur', namn: 'bild', bild: 'img/h3-c2.svg', bredd: 880, hojd: 560, beskrivning: 'Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet.', bildtext: 'Följ siffrorna. Kvävet går från luften via bakterierna till växter och djur, och tillbaka till luften.' },
         { typ: 'text', text: 'Kvävet går runt i flera steg:' },
         { typ: 'numrerad', punkter: [
           'Bakterier gör om kvävgas från luften till ammonium. Det är kvävefixering.',
@@ -46,8 +48,6 @@ Bok.niva('enkel', {
           'Andra bakterier gör om ammonium till nitrat. Det kräver syre och kallas *nitrifikation*.',
           'Där det finns lite syre, till exempel i blöt mark, gör vissa bakterier om nitrat till kvävgas. Den går ut i luften. Det kallas *denitrifikation*. Nu är kretsloppet slutet.'
         ] },
-        // [BILD C2: kvävets kretslopp, förlopp med numrerade steg]
-        { typ: 'figur', namn: 'bild', bild: 'img/h3-c2.svg', bredd: 880, hojd: 560, beskrivning: 'Kvävets kretslopp i sex steg: kvävefixering, växter tar upp ammonium och nitrat, djur äter växter, nedbrytare bildar ammonium, nitrifikation ger nitrat och denitrifikation ger kvävgas. En tunnare gren visar nitrat som sköljs ut till havet.', bildtext: 'Följ siffrorna. Kvävet går från luften via bakterierna till växter och djur, och tillbaka till luften.' },
         { typ: 'rubrik', text: 'Nitrat följer med vattnet' },
         { typ: 'text', text: 'Nitrat löser sig mycket lätt i vatten. Om växterna inte hinner ta upp nitratet kan regnet skölja med det ner i grundvattnet eller ut i bäckar, sjöar och hav. Det är ett exempel på principen om egenskaper: ett ämne som löser sig i vatten sprids med vattnet.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: kvävet går runt mellan luften, marken, vattnet och det levande, och det är bakterier som sköter de viktigaste stegen.' }
