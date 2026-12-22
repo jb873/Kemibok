@@ -112,7 +112,7 @@ const TEXTER = [
   ['h3', 'c', 'kvavets-kretslopp', 'Kap4-D3-C-Kvavets-kretslopp-alla-nivaer-v1.md'],
   ['h3', 'd', 'fosforns-kretslopp', 'Kap4-D3-D-Fosforns-kretslopp-alla-nivaer-v1.md'],
   // Miljöproblem (h4, arbetsordern Kap4-D4-A-F, 2026-12-22): markören A1 pekar på h4-a1 osv.
-  ['h4', 'a', 'vaxthuseffekten', 'Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v3.md'],
+  ['h4', 'a', 'vaxthuseffekten', 'Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v4.md'],
   ['h4', 'b', 'ozonskiktet', 'Kap4-D4-B-Ozonskiktet-alla-nivaer-v1.md'],
   ['h4', 'c', 'overgodning', 'Kap4-D4-C-Overgodning-och-avloppsvattnet-alla-nivaer-v2.md'],
   ['h4', 'd', 'metaller-och-radon', 'Kap4-D4-D-Metaller-och-radon-alla-nivaer-v2.md'],

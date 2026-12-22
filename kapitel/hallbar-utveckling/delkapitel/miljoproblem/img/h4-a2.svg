@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" role="img" aria-labelledby="t">
+  <title id="t">Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur.</title>
+  <g data-lage="1">
+  <rect x="0" y="160" width="540" height="32" fill="#a88560"/>
+  <path d="M0 160 H540" stroke="#5f8a4e" stroke-width="5" fill="none"/>
+  <g data-del="vaxthusgaser">
+  <path d="M0 52 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M0 92 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  </g>
+  <path d="M30 14 L106.5 134.7" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 14 L106.5 134.7" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol-1" data-spets="120 156"/>
+  <polygon points="120,156 94.53,143.47 119.54,127.62" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M290 156 L293.21 153.56 L294.92 151.11 L294.33 148.67 L291.71 146.22 L288.29 143.78 L285.67 141.33 L285.08 138.89 L286.79 136.44 L290 134 L293.21 131.56 L294.92 129.11 L294.33 126.67 L291.71 124.22 L288.29 121.78 L285.67 119.33 L285.08 116.89 L286.79 114.44 L290 112 L290 102" fill="none" stroke="#a8325e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-gren="upp-1" data-x="290" data-spets="290 72"/>
+  <polygon points="290,72 307.5,101 272.5,101" fill="#a8325e" data-pilspets="1"/>
+  <path d="M370 72 L367.3 74.44 L365.45 76.87 L365.05 79.31 L366.22 81.75 L368.59 84.18 L371.41 86.62 L373.78 89.05 L374.95 91.49 L374.55 93.93 L372.7 96.36 L370 98.8 L367.3 101.24 L365.45 103.67 L365.05 106.11 L366.22 108.55 L368.59 110.98 L371.41 113.42 L373.78 115.85 L374.95 118.29 L374.55 120.73 L372.7 123.16 L370 125.6 L370 135.48" fill="none" stroke="#a8325e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-gren="ned-1" data-x="370" data-spets="370 156"/>
+  <polygon points="370,156 357.9,136.48 382.1,136.48" fill="#a8325e" data-pilspets="1"/>
+  <path d="M450 72 L452 69.6 L453.46 67.2 L454 64.8 L453.46 62.4 L452 60 L450 57.6 L448 55.2 L446.54 52.8 L446 50.4 L446.54 48 L448 45.6 L450 43.2 L450 33.34" fill="none" stroke="#a8325e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="ut-1" data-x="450" data-spets="450 8"/>
+  <polygon points="450,8 464.8,32.34 435.2,32.34" fill="#a8325e" data-pilspets="1"/>
+  <text x="470" y="34" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ut i rymden</text>
+  <text x="272" y="128" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">från marken</text>
+  <text x="388" y="128" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">tillbaka</text>
+  <g data-steg-grupp="1">
+  <circle cx="580" cy="70" r="16" fill="#5a9668" data-steg="1"/>
+  <text x="580" y="77.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="603" y="78" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">naturlig balans</text>
+  <text x="603" y="105" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">in = ut</text>
+  </g>
+  </g>
+  <g data-lage="2">
+  <path d="M0 200 H880" stroke="#2d4a35" stroke-width="1" fill="none" data-skiljelinje="1"/>
+  <rect x="0" y="360" width="540" height="32" fill="#a88560"/>
+  <path d="M0 360 H540" stroke="#5f8a4e" stroke-width="5" fill="none"/>
+  <g data-del="vaxthusgaser">
+  <path d="M0 252 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M0 292 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  </g>
+  <path d="M30 214 L106.5 334.7" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 214 L106.5 334.7" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol-2" data-spets="120 356"/>
+  <polygon points="120,356 94.53,343.47 119.54,327.62" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M290 356 L293.21 353.56 L294.92 351.11 L294.33 348.67 L291.71 346.22 L288.29 343.78 L285.67 341.33 L285.08 338.89 L286.79 336.44 L290 334 L293.21 331.56 L294.92 329.11 L294.33 326.67 L291.71 324.22 L288.29 321.78 L285.67 319.33 L285.08 316.89 L286.79 314.44 L290 312 L290 302" fill="none" stroke="#a8325e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-gren="upp-2" data-x="290" data-spets="290 272"/>
+  <polygon points="290,272 307.5,301 272.5,301" fill="#a8325e" data-pilspets="1"/>
+  <path d="M370 272 L366.79 274.44 L365.08 276.89 L365.67 279.33 L368.29 281.78 L371.71 284.22 L374.33 286.67 L374.92 289.11 L373.21 291.56 L370 294 L366.79 296.44 L365.08 298.89 L365.67 301.33 L368.29 303.78 L371.71 306.22 L374.33 308.67 L374.92 311.11 L373.21 313.56 L370 316 L370 326" fill="none" stroke="#a8325e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-gren="ned-2" data-x="370" data-spets="370 356"/>
+  <polygon points="370,356 352.5,327 387.5,327" fill="#a8325e" data-pilspets="1"/>
+  <path d="M450 272 L452.83 269.6 L454 267.2 L452.83 264.8 L450 262.4 L447.17 260 L446 257.6 L447.17 255.2 L450 252.8 L452.83 250.4 L454 248 L452.83 245.6 L450 243.2 L447.17 240.8 L446 238.4 L447.17 236 L450 233.6 L450 223.62" fill="none" stroke="#a8325e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-gren="ut-2" data-x="450" data-spets="450 208"/>
+  <polygon points="450,208 459.4,222.62 440.6,222.62" fill="#a8325e" data-pilspets="1"/>
+  <g data-steg-grupp="2">
+  <circle cx="580" cy="270" r="16" fill="#5a9668" data-steg="2"/>
+  <text x="580" y="277.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="603" y="278" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">mer växthusgaser:</text>
+  <text x="603" y="305" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">mindre ut, in > ut</text>
+  </g>
+  </g>
+  <g data-lage="3">
+  <path d="M0 400 H880" stroke="#2d4a35" stroke-width="1" fill="none" data-skiljelinje="1"/>
+  <rect x="0" y="560" width="540" height="32" fill="#a88560"/>
+  <path d="M0 560 H540" stroke="#5f8a4e" stroke-width="5" fill="none"/>
+  <g data-del="vaxthusgaser">
+  <path d="M0 452 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M0 492 H540" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  </g>
+  <path d="M30 414 L106.5 534.7" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 414 L106.5 534.7" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol-3" data-spets="120 556"/>
+  <polygon points="120,556 94.53,543.47 119.54,527.62" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M290 556 L292.17 553.54 L293.91 551.09 L294.87 548.63 L294.87 546.17 L293.91 543.71 L292.17 541.26 L290 538.8 L287.83 536.34 L286.09 533.89 L285.13 531.43 L285.13 528.97 L286.09 526.51 L287.83 524.06 L290 521.6 L290 511.68" fill="none" stroke="#a8325e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" data-gren="upp-3" data-x="290" data-spets="290 472"/>
+  <polygon points="290,472 312.9,510.68 267.1,510.68" fill="#a8325e" data-pilspets="1"/>
+  <path d="M370 472 L366.46 474.45 L365 476.9 L366.46 479.35 L370 481.8 L373.54 484.25 L375 486.7 L373.54 489.15 L370 491.6 L366.46 494.05 L365 496.5 L366.46 498.95 L370 501.4 L373.54 503.85 L375 506.3 L373.54 508.75 L370 511.2 L370 521.06" fill="none" stroke="#a8325e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-gren="ned-3" data-x="370" data-spets="370 556"/>
+  <polygon points="370,556 349.8,522.06 390.2,522.06" fill="#a8325e" data-pilspets="1"/>
+  <path d="M450 472 L452 469.6 L453.46 467.2 L454 464.8 L453.46 462.4 L452 460 L450 457.6 L448 455.2 L446.54 452.8 L446 450.4 L446.54 448 L448 445.6 L450 443.2 L450 433.34" fill="none" stroke="#a8325e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="ut-3" data-x="450" data-spets="450 408"/>
+  <polygon points="450,408 464.8,432.34 435.2,432.34" fill="#a8325e" data-pilspets="1"/>
+  <g data-steg-grupp="3">
+  <circle cx="580" cy="470" r="16" fill="#5a9668" data-steg="3"/>
+  <text x="580" y="477.6" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="603" y="478" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ny balans: in = ut</text>
+  <text x="603" y="505" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">högre temperatur</text>
+  </g>
+  </g>
+</svg>

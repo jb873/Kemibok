@@ -73,7 +73,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'I varje steg räknar man hur mycket energi och vatten som går åt och hur mycket som släpps ut. Olika växthusgaser räknas om till hur mycket koldioxid de motsvarar. Det kallas *koldioxidekvivalenter|koldioxidekvivalent*.' },
         // [BILD F4: samma bild som i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/h4-f4.svg', bredd: 440, hojd: 300, beskrivning: 'Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp.', bildtext: 'Kassen påverkar miljön i alla fem steg.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/h4-f4.svg', bredd: 440, hojd: 290, beskrivning: 'Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp.', bildtext: 'Kassen påverkar miljön i alla fem steg.' },
         { typ: 'rubrik', text: 'Tygkassen och plastpåsen' },
         { typ: 'text', text: 'En tygkasse kräver mer resurser att tillverka än en plastpåse. Den blir bättre för miljön först när den har använts många gånger. Resultatet av en livscykelanalys beror på vad man räknar med. Därför är det bra att ta reda på vem som har gjort den. Ett företag som säljer en vara kan vilja att resultatet ser bra ut.' },
         { typ: 'text', text: 'Om vi använder saker längre och sprider mindre blir alla miljöproblemen i det här kapitlet mindre: växthuseffekten, övergödningen, metallerna och plasten.' },

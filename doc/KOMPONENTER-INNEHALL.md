@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-21 (v1.13)
-**Version:** 1.13 (Kemi)
+**Senast uppdaterad:** 2026-12-22 (v1.14)
+**Version:** 1.14 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -1202,6 +1202,11 @@ cellandningen). Den är inte en ämnesfärg (svavel har CPK-gult `#FFFF30`, som 
 atommodeller) och får inte betyda något annat än energi/ljus. Pilar och fält i den färgen får konturer i
 `#2d4a35` som allt annat.
 
+**Värmestrålning är karminröd `#a8325e`** (v1.14, Joachim 2026-12-22, arbetsorder Kap4-D4 Miljöproblem). Värmestrålningen
+från jordytan och atmosfären har en egen färg, skild från solljusets `#e8c547`, så att eleven ser skillnaden mellan ljuset
+som kommer in och värmen som strålar ut. Den ritas som vågiga pilar utan kontur – första gången i h4-a1 och h4-a2 (jordens
+energibalans) – och får inte betyda något annat än värmestrålning.
+
 ---
 
 ### 9.5 Ritsätt för molekyler och allmänna formler i SVG (v1.5)
@@ -1500,6 +1505,8 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.14 (2026-12-22):** 9.4 – värmestrålning är karminröd `#a8325e`, skild från solljusets `#e8c547` (Joachim
+  2026-12-22, arbetsorder Kap4-D4 Miljöproblem; h4-a1 och h4-a2).
 - **v1.13 (2026-12-21):** Ny 9.6 Kretsloppsbilder – kretsloppet som en sammanhängande väg i ämnets färg (vatten,
   kol, kväve, fosfor) i ett genomskärningslandskap, grundvatten som porer, siffror i gröna cirklar och etiketter fria från
   vägen (Joachim 2026-12-21, arbetsorder HU-D3 kretsloppsbilder). h3-a1, b2, b3, c2, d1, d3, d4 och k1-a10 omritade med

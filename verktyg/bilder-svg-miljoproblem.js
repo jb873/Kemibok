@@ -1,9 +1,8 @@
 // bilder-svg-miljoproblem.js – SVG-bilderna till kapitel 4 Hållbar utveckling och kretslopp, delkapitel 4 "Miljöproblem",
 // texterna A–F (arbetsordern Kap4-D4-Miljoproblem-A-F, 2026-12-22). Kör: node verktyg/bilder-svg-miljoproblem.js
-// Förslagen till värmestrålningens färg (h4-a1, h4-a2): node verktyg/bilder-svg-miljoproblem.js --forslag=<mapp>
 //
-//   h4-a1  Jordens energibalans (landskap)          VÄNTAR    h4-d1  Metaller sprids från gruvan (landskap, förlopp 1–4)
-//   h4-a2  Tre lägen under varandra (förlopp 1–3)    VÄNTAR    h4-d2  Biomagnifikation i en näringskedja (förlopp)
+//   h4-a1  Jordens energibalans (landskap)                    h4-d1  Metaller sprids från gruvan (landskap, förlopp 1–4)
+//   h4-a2  Tre lägen under varandra (förlopp 1–3)              h4-d2  Biomagnifikation i en näringskedja (förlopp)
 //   h4-a3  Självförstärkning med is (slinga 1–4)                h4-d3  Radon i ett hus (landskap, struktur)
 //   h4-a4  CCS (landskap, förlopp 1–4)                          h4-d4  Radonets sönderfallskedja (Fördjupning)
 //   h4-b1  Ozon bildas (förlopp 1–3)                            h4-e1  Flaskan blir mikroplast (landskap, förlopp 1–4)
@@ -22,7 +21,7 @@
 //   – de övriga 440 enheter breda, texten 15 enheter; skalan min(493 / 440, 338 / höjd) ger minst 12 px upp till höjden 422
 // Färger: text #2d4a35, signaturfärg #5a9668 (stegen), solljus, UV och energi #e8c547 med kontur (9.4), atomerna som i
 // Materia (atommodeller.js: syre #C0392B, klor #6a9e4f, kol #3a3a3a), vatten #a8c4d8, vägarnas färger ur lib-kretslopp.js.
-// Värmestrålningen i a1 och a2 har ingen färg än (ordern §2): bilderna skrivs bara som förslag i två färger, utanför img/.
+// Värmestrålningen i a1 och a2 är karminröd #a8325e, vågiga pilar (Joachim 2026-12-22, KOMPONENTER 9.4).
 'use strict';
 const path = require('path'), fs = require('fs');
 const B = require('./lib-svg-bokstav.js');
@@ -31,14 +30,13 @@ const AM = require('./atommodeller.js');
 const K = require('./lib-kretslopp.js');
 const UT = path.join(__dirname, '..', 'kapitel', 'hallbar-utveckling', 'delkapitel', 'miljoproblem', 'img');
 const S = skrivare(UT), FIL = id => `h4-${id}.svg`;
-const FORSLAG = (process.argv.find(a => a.startsWith('--forslag=')) || '').slice(10);
 const W2 = 440, FS = 15, RAD2 = 19, W = K.W, F = K.F;
 const rad = g => g * Math.PI / 180;
 const mork = h => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * 0.65).toString(16).padStart(2, '0')).join('');
 const H4 = {};   // lägen och tal som kontrollen sist behöver
 
-// Färger som inte fanns i boken (egna val, rapporterade): värmestrålningens två förslag, plasten, metallerna
-const VARME = { alt1: '#d9663a', alt2: '#a8325e' };
+// Färger som inte fanns i boken: värmestrålningen (Joachims val 2026-12-22, KOMPONENTER 9.4), plasten och metallerna (egna val)
+const VARME = '#a8325e';
 const PLAST = '#9b4f96', METALL = '#5a5a5a', KLOR = AM.ATOMFARG.Cl, SYREF = AM.ATOMFARG.O;
 
 // ---------- gemensamma ritdelar ----------
@@ -120,40 +118,44 @@ function fisk(x, y, l, v = 1, fyll = F.ljus, tag = '') {
 
 // ---------- A1. Jordens energibalans (landskap, struktur) ----------
 // Solen i landskapets hörn är i rymden; atmosfärens växthusgaser är ett band mellan två streckade linjer. Solstrålningen
-// (gul, rak) når marken, och en del reflekteras av ett moln ut i rymden. Värmestrålningen (vågig, i förslagets färg) går
-// från marken upp i bandet; därifrån går en del tillbaka mot marken (återstrålning) och en del ut i rymden.
+// (gul, rak) når marken, och en del reflekteras av ett moln ut i rymden. Värmestrålningen (vågig, karminröd) går från
+// marken upp i bandet; därifrån går en del tillbaka mot marken (återstrålning) och en del ut i rymden. Ordningen från
+// vänster (Joachim 2026-12-22): solstrålning in → jordens utstrålning upp → återstrålning ner → ut i rymden.
 const BAND = [92, 142];
 function bandet(p, x0 = 0, x1 = W, y = BAND) {
   return `  <g data-del="vaxthusgaser">\n` + [y[0], y[1]].map(v => `  <path d="M${x0} ${v} H${x1}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>\n`).join('') + '  </g>\n';
 }
-function a1(varme) {
-  const p = 'h4a1', HH = 560, L = K.landskap(p), { GY } = K.G;
+{
+  const p = 'h4a1', HH = 560, L = K.landskap(p), { GY } = K.G, UPP = 524, NED = 604, UTX = 690;
   let ut = K.defs(p) + L.bak + L.hav + bandet(p);
   ut += K.moln(372, 176, 0.9);
   // solstrålningen: till marken och till molnet, som reflekterar en del ut i rymden
   ut += gulRak(64, 62, 352, 334, 'data-gren="sol-in"');
   ut += gulRak(70, 50, 392, 184, 'data-gren="sol-moln"') + gulRak(430, 176, 400, 14, 'data-gren="reflekteras"');
-  // värmestrålningen
-  ut += vagLed(600, GY - 4, 600, 120, varme, 8, 'data-gren="utstralning"');
-  ut += vagLed(520, 120, 520, GY - 4, varme, 8, 'data-gren="aterstralning"');
-  ut += vagLed(690, 120, 690, 12, varme, 8, 'data-gren="ut-i-rymden"');
+  // värmestrålningen: upp från marken, ner mot marken, ut i rymden
+  ut += vagLed(UPP, GY - 4, UPP, 120, VARME, 8, `data-gren="utstralning" data-x="${UPP}"`);
+  ut += vagLed(NED, 120, NED, GY - 4, VARME, 8, `data-gren="aterstralning" data-x="${NED}"`);
+  ut += vagLed(UTX, 120, UTX, 12, VARME, 8, `data-gren="ut-i-rymden" data-x="${UTX}"`);
   ut += K.etikett(230, 34, 'rymden', { fet: true, anchor: 'middle' }) + K.etikett(870, 126, 'växthusgaser', { anchor: 'end', kursiv: true });
   ut += K.etikett(288, 262, 'solstrålning') + K.etikett(386, 66, 'reflekteras', { anchor: 'end' });
-  ut += K.etikett(616, 272, 'jordens') + K.etikett(616, 299, 'utstrålning') + K.etikett(504, 302, 'återstrålning', { anchor: 'end' });
-  ut += K.etikett(708, 56, 'ut i rymden');
-  return { HH, ut, titel: 'Jordens energibalans. Solstrålning når marken, och en del reflekteras av moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden.' };
+  ut += K.etikett(UPP - 16, 300, 'jordens', { anchor: 'end' }) + K.etikett(UPP - 16, 327, 'utstrålning', { anchor: 'end' });
+  ut += K.etikett(NED + 18, 300, 'återstrålning');
+  ut += K.etikett(UTX + 18, 56, 'ut i rymden');
+  H4.a1 = { upp: UPP, ned: NED, ut: UTX };
+  S.skriv(FIL('a1'), W, HH, 'Jordens energibalans. Solstrålning når marken, och en del reflekteras av ett moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden.', ut);
 }
 
 // ---------- A2. Tre lägen under varandra (förlopp, steg 1–3) ----------
-// Tre band: samma solstrålning in i alla tre; värmestrålningens pilar i olika bredd: upp från marken, tillbaka mot marken
-// och ut i rymden. 1 balans: ut lika bred som in. 2 fler växthusgaser: mer tillbaka, mindre ut. 3 ny balans: marken varmare
-// (bredare pil upp), ut lika bred som in igen.
-function a2(varme) {
-  const HH = 600, PH = 200;
+// Tre band: samma solstrålning in i alla tre; värmestrålningens pilar i olika bredd, i samma ordning som i A1 (Joachim
+// 2026-12-22): upp från marken till vänster, tillbaka mot marken till höger om den, ut i rymden längst till höger.
+// 1 balans: ut lika bred som in. 2 fler växthusgaser: mer tillbaka, mindre ut. 3 ny balans: marken varmare (bredare pil
+// upp), ut lika bred som in igen.
+{
+  const HH = 600, PH = 200, UPP = 290, NED = 370, UTX = 450;
   const LAGE = [
-    { upp: 10, ned: 6, ut: 8, rader: ['naturlig balans', 'in = ut'], tal: '' },
-    { upp: 10, ned: 10, ut: 4, rader: ['mer växthusgaser:', 'mindre ut, in > ut'], tal: '' },
-    { upp: 14, ned: 12, ut: 8, rader: ['ny balans: in = ut', 'högre temperatur'], tal: '' }];
+    { upp: 10, ned: 6, ut: 8, rader: ['naturlig balans', 'in = ut'] },
+    { upp: 10, ned: 10, ut: 4, rader: ['mer växthusgaser:', 'mindre ut, in > ut'] },
+    { upp: 14, ned: 12, ut: 8, rader: ['ny balans: in = ut', 'högre temperatur'] }];
   let ut = '';
   LAGE.forEach((l, i) => {
     const y0 = i * PH, gy = y0 + 160;
@@ -162,14 +164,15 @@ function a2(varme) {
     ut += `  <rect x="0" y="${gy}" width="540" height="${PH - 168}" fill="${F.jord[0]}"/>\n  <path d="M0 ${gy} H540" stroke="${F.gras}" stroke-width="5" fill="none"/>\n`;
     ut += bandet('', 0, 540, [y0 + 52, y0 + 92]);
     ut += gulRak(30, y0 + 14, 120, gy - 4, `data-gren="sol-${i + 1}"`, 8);
-    ut += vagLed(330, gy - 4, 330, y0 + 72, varme, l.upp, `data-gren="upp-${i + 1}"`, 5, 26);
-    ut += vagLed(250, y0 + 72, 250, gy - 4, varme, l.ned, `data-gren="ned-${i + 1}"`, 5, 26);
-    ut += vagLed(420, y0 + 72, 420, y0 + 8, varme, l.ut, `data-gren="ut-${i + 1}"`, 4, 22);
-    if (!i) ut += K.etikett(440, 34, 'ut i rymden') + K.etikett(236, 138, 'tillbaka', { anchor: 'end' }) + K.etikett(350, 138, 'från marken');
+    ut += vagLed(UPP, gy - 4, UPP, y0 + 72, VARME, l.upp, `data-gren="upp-${i + 1}" data-x="${UPP}"`, 5, 26);
+    ut += vagLed(NED, y0 + 72, NED, gy - 4, VARME, l.ned, `data-gren="ned-${i + 1}" data-x="${NED}"`, 5, 26);
+    ut += vagLed(UTX, y0 + 72, UTX, y0 + 8, VARME, l.ut, `data-gren="ut-${i + 1}" data-x="${UTX}"`, 4, 22);
+    if (!i) ut += K.etikett(UTX + 20, 34, 'ut i rymden') + K.etikett(UPP - 18, 128, 'från marken', { anchor: 'end' }) + K.etikett(NED + 18, 128, 'tillbaka');
     ut += K.steg(i + 1, 580, y0 + 70, l.rader, 'h');
     ut += '  </g>\n';
   });
-  return { HH, ut, titel: 'Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur.' };
+  H4.a2 = { upp: UPP, ned: NED, ut: UTX };
+  S.skriv(FIL('a2'), W, HH, 'Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur.', ut);
 }
 
 // ---------- A3. Självförstärkning med is (slinga, steg 1–4) ----------
@@ -241,7 +244,7 @@ function hus(x, yb, b = 46, h = 34, tag = '') {
 }
 {
   const p = 'h4b2', HH = 560, L = K.landskap(p), { GY } = K.G, OZ = [60, 150];
-  let ut = K.defs(p) + L.bak + L.hav + bandet(p, 136, W, OZ);
+  let ut = K.defs(p) + L.bak + L.hav + bandet(p, 150, W, OZ);
   [[200, 122], [300, 74], [336, 132], [430, 80], [520, 78], [852, 128], [856, 76]].forEach(([x, y], i) => { ut += ozon(x, y, 5.5, i * 40); });
   ut += hus(380, GY + 2) + hus(436, GY + 2, 40, 30);
   ut += K.led([['M', 410, 288], ['C', 420, 240, 470, 200, 500, 176], ['C', 520, 160, 532, 150, 540, 140]], KLOR, 9, 'data-led="1"');
@@ -250,7 +253,7 @@ function hus(x, yb, b = 46, h = 34, tag = '') {
   const c = [592, 104], rr = 30;
   ut += K.led([['M', c[0] - rr, c[1] + 6], ['C', c[0] - rr, c[1] - 40, c[0] + rr, c[1] - 40, c[0] + rr, c[1]], ['C', c[0] + rr, c[1] + 40, c[0] - 12, c[1] + 42, c[0] - rr + 2, c[1] + 16]], KLOR, 6, 'data-led="2" data-slinga="1"');
   ut += klorAtom(c[0] - rr, c[1] + 10, 7);
-  ut += K.etikett(150, 140, 'ozonskiktet', { kursiv: true }) + K.etikett(250, 44, 'UV-strålning');
+  ut += K.etikett(142, 112, 'ozonskiktet', { kursiv: true, anchor: 'end' }) + K.etikett(250, 44, 'UV-strålning');
   ut += K.etikett(480, 302, 'freoner släpps ut') + K.etikett(526, 228, 'stiger under flera år') + K.etikett(560, 180, 'UV frigör kloratomer');
   ut += K.etikett(640, 86, 'samma kloratom') + K.etikett(640, 113, 'bryter ner ozon') + K.etikett(640, 140, 'gång på gång');
   S.skriv(FIL('b2'), W, HH, 'Freoner släpps ut vid marken och stiger under flera år upp till ozonskiktet. Där frigör UV-strålning kloratomer, och samma kloratom bryter ner ozon gång på gång.', ut);
@@ -695,30 +698,27 @@ function monomer(x, y, tag = '', s = 5.5) {
 }
 
 // ---------- F4. Tygkassens livscykel (förlopp, steg 1–5) ----------
-// Stegen under varandra; i tre kolumner till höger det som räknas i varje steg: energi (gul pil in), vatten (droppe)
-// och utsläpp (grå pil ut).
+// De fem stegen under varandra och en rad under (Joachim 2026-12-22: inga kolumner med ikoner).
 {
-  const HH = 300, Y0 = 62, DY = 50, KX = [282, 340, 404];
+  const HH = 290, Y0 = 26, DY = 50;
   const STEG = ['bomullsodling', 'tillverkning', 'transport', 'användning', 'avfall'];
-  let ut = t2(KX[0], 26, 'energi', 'font-style="italic"') + t2(KX[1], 26, 'vatten', 'font-style="italic"') + t2(KX[2], 26, 'utsläpp', 'font-style="italic"');
+  let ut = '';
   STEG.forEach((t, i) => {
     const y = Y0 + i * DY;
     ut += steg2(i + 1, 22, y, [t], 'h');
     if (i < STEG.length - 1) ut += pil2(22, y + CR2 + 2, 22, y + DY - CR2 - 3);
-    ut += gulRak(KX[0] - 14, y, KX[0] + 12, y, `data-energi="${i + 1}"`, 4);
-    ut += `  <path d="M${KX[1]} ${y - 11} q-8 12 0 17 q8 -5 0 -17Z" fill="${VATSKA}" stroke="${INK}" stroke-width="1.2" data-vatten="${i + 1}"/>\n`;
-    ut += pil2(KX[2], y + 8, KX[2], y - 12, `data-utslapp="${i + 1}"`, GRA, 3);
   });
+  ut += t2(11, Y0 + 4 * DY + 48, 'I varje steg räknas energi, vatten och utsläpp.', 'text-anchor="start"');
   S.skriv(FIL('f4'), W2, HH, 'Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp.', ut);
 }
 
 // ======================================================================================================================
 // Kontroll, räknad ur de skrivna filerna: mått och 12 px (LEVERANSGUIDE-KEMI-TILLAGG §4), paletten, etiketterna fria från
-// vägar, pilar, hinder och varandra (lib-kretslopp), och att alla 23 bilder utom a1 och a2 finns.
+// vägar, pilar, hinder och varandra (lib-kretslopp), att alla 25 bilder finns och ordningen på värmestrålningens pilar.
 // ======================================================================================================================
 const kontroll = [], kolla = (namn, ok, info) => kontroll.push({ namn, ok: !!ok, info });
-const ALLA = ['a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4'];
-const PAL = new Set([...K.PALETT, INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, GUL, PLAST, METALL, KLOR, SYREF, mork(GRA), '#8a8a8a', '#bfa6a6', '#ffffff', 'none', ...Object.values(AM.ATOMFARG)].map(x => x.toLowerCase()));
+const ALLA = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4'];
+const PAL = new Set([...K.PALETT, INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, GUL, VARME, PLAST, METALL, KLOR, SYREF, mork(GRA), '#8a8a8a', '#bfa6a6', '#ffffff', 'none', ...Object.values(AM.ATOMFARG)].map(x => x.toLowerCase()));
 const MINSTA = {};
 function prova(namn, s) {
   const vb = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), w = +vb[1], h = +vb[2], k = Math.min(493 / w, 338 / h);
@@ -732,16 +732,16 @@ function prova(namn, s) {
   kolla(`${namn} etiketterna fria`, fri.ok, fri.info);
 }
 for (const id of ALLA) { const fil = path.join(UT, FIL(id)); kolla(`h4-${id} finns`, fs.existsSync(fil), FIL(id)); if (fs.existsSync(fil)) prova('h4-' + id, S.las(FIL(id))); }
-kolla('h4-a1 och h4-a2 väntar', !fs.existsSync(path.join(UT, FIL('a1'))) && !fs.existsSync(path.join(UT, FIL('a2'))), 'värmestrålningens färg väljs av Joachim (ordern §2); bara förslag med --forslag');
+for (const id of ['a1', 'a2']) {
+  // ordningen från vänster (Joachim 2026-12-22): sol in, upp från marken, ner mot marken, ut i rymden – ur filen
+  const s = S.las(FIL(id)), x = g => +(s.match(new RegExp('data-gren="' + g + '" data-x="([0-9.]+)"')) || [])[1];
+  const [upp, ned, utx] = id === 'a1' ? [x('utstralning'), x('aterstralning'), x('ut-i-rymden')] : [x('upp-1'), x('ned-1'), x('ut-1')];
+  kolla(`h4-${id} ordningen: upp, ner, ut i rymden`, upp < ned && ned < utx, `upp ${upp}, ner ${ned}, ut ${utx}`);
+  kolla(`h4-${id} värmestrålningen karminröd`, s.includes(`stroke="${VARME}"`) && !/#d9663a/i.test(s), VARME);
+}
 {
   const b3 = H4.b3; kolla('h4-B3 glesare ozon över Antarktis', b3.nHal * 4 < b3.n, `${b3.n} punkter, ${b3.nHal} inne i hålet`);
   kolla('h4-D2 halten ökar för varje steg', H4.d2.every((n, i) => !i || n > H4.d2[i - 1]), H4.d2.join(' < '));
-}
-
-// ---------- förslagen till värmestrålningens färg (a1, a2): bara med --forslag, aldrig i img/ ----------
-if (FORSLAG) {
-  const SF = skrivare(FORSLAG);
-  for (const [alt, farg] of Object.entries(VARME)) for (const [id, fn] of [['a1', a1], ['a2', a2]]) { const r = fn(farg); SF.skriv(`h4-${id}-${alt}.svg`, W, r.HH, r.titel, r.ut); }
 }
 
 const fel = kontroll.filter(x => !x.ok);

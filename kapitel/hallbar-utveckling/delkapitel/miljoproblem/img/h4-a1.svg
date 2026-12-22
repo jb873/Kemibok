@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t">
+  <title id="t">Jordens energibalans. Solstrålning når marken, och en del reflekteras av ett moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden.</title>
+  <defs>
+    <linearGradient id="h4a1-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eef3"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+    <linearGradient id="h4a1-hav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbfd4"/><stop offset="1" stop-color="#6f9bb8"/></linearGradient>
+    <linearGradient id="h4a1-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c2b5"/><stop offset="1" stop-color="#8f9d8c"/></linearGradient>
+    <pattern id="h4a1-jord" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#a88560"/><circle cx="4" cy="4" r="1.5" fill="#94714e"/><circle cx="12" cy="9" r="1.7" fill="#b9966f"/></pattern>
+    <pattern id="h4a1-porer" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#8aa9b8"/><circle cx="4" cy="4" r="1.8" fill="#b39a76"/><circle cx="12" cy="9" r="2" fill="#a88c68"/></pattern>
+  </defs>
+  <g data-landskap="1">
+  <rect width="880" height="603" fill="url(#h4a1-himmel)"/>
+  <circle cx="40" cy="40" r="29" fill="#f3dc8a" opacity="0.45"/>
+  <circle cx="40" cy="40" r="20" fill="#e8c547" data-del="sol"/>
+  <path d="M0 340 L0 240 L42 196 L73 220 L111 146 L158 226 L179 214 L211 340Z" fill="url(#h4a1-berg)" data-nod="fjall" data-hinder-ej="1"/>
+  <path d="M94 167 L111 146 L129 169 L119 166 L111 173 L103 166Z" fill="#fff"/>
+  <path d="M32 206 L42 196 L54 208 L47 205 L42 211Z" fill="#fff"/>
+  <path d="M0 480 H610 L660 530 H880 V603 H0Z" fill="#d6d2c8" data-lager="berggrund"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376 L660 530 L610 480 H0Z" fill="url(#h4a1-jord)" data-lager="jord"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434 L660 530 L610 480 H0Z" fill="url(#h4a1-porer)" data-lager="grundvatten"/>
+  <path d="M0 412 C150 408 300 412 420 410 C500 409 570 412 660 434" fill="none" stroke="#1f4f73" stroke-width="1.5" stroke-dasharray="6 5" data-del="grundvattenyta"/>
+  <path d="M0 340 C150 336 260 344 380 340 C460 337 560 338 610 344 L660 376" fill="none" stroke="#5f8a4e" stroke-width="5" stroke-linecap="round" data-del="markyta"/>
+  <path d="M226 341 C246 390 292 390 312 340 C272 338 266 338 226 341Z" fill="url(#h4a1-hav)" stroke="#6f9bb8" stroke-width="1" data-del="sjo"/>
+  <path d="M196 318 C206 330 214 338 226 341" fill="none" stroke="#7fa8c2" stroke-width="4" stroke-linecap="round" data-del="back"/>
+  <path d="M312 340 C420 338 540 340 610 345 L658 376" fill="none" stroke="#7fa8c2" stroke-width="5" stroke-linecap="round" data-del="a"/>
+  </g>
+  <g data-landskap="hav">
+  <path d="M660 376 H880 V530 H660Z" fill="url(#h4a1-hav)" data-hav="660 376 880 530" data-nod="hav"/>
+  <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-del="vaxthusgaser">
+  <path d="M0 92 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M0 142 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  </g>
+  <path d="M390 235.4 C375.6 235.4 368.4 222.8 377.4 212 C373.8 195.8 393.6 186.8 406.2 195.8 C413.4 177.8 444 176 453 194 C467.4 185 489 195.8 485.4 212 C501.6 213.8 503.4 235.4 485.4 235.4Z" fill="#ffffff" stroke="#c3ced2" stroke-width="1.5" data-del="moln" data-nod="moln" data-hinder="368.4 176 503.4 235.4" />
+  <path d="M64 62 L333.28 316.32" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 62 L333.28 316.32" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol-in" data-spets="352 334"/>
+  <polygon points="352,334 323.84,327.77 344.17,306.25" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M70 50 L367.85 173.95" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 50 L367.85 173.95" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="sol-moln" data-spets="392 184"/>
+  <polygon points="392,184 363.09,188 374.46,160.67" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M430 176 L404.65 39.11" fill="none" stroke="#2d4a35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430 176 L404.65 39.11" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="reflekteras" data-spets="400 14"/>
+  <polygon points="400,14 419.02,35.43 389.92,40.82" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
+  <path d="M524 336 L526.96 333.52 L529.15 331.05 L530 328.57 L529.28 326.09 L527.18 323.62 L524.26 321.14 L521.26 318.66 L518.98 316.19 L518.01 313.71 L518.6 311.23 L520.6 308.76 L523.48 306.28 L526.5 303.8 L528.87 301.33 L529.97 298.85 L529.51 296.37 L527.61 293.9 L524.77 291.42 L521.73 288.94 L519.29 286.47 L518.07 283.99 L518.4 281.51 L520.19 279.04 L522.97 276.56 L526.03 274.08 L528.55 271.61 L529.89 269.13 L529.69 266.65 L528.01 264.18 L525.28 261.7 L522.22 259.22 L519.62 256.75 L518.17 254.27 L518.23 251.79 L519.8 249.32 L522.47 246.84 L525.53 244.36 L528.2 241.88 L529.77 239.41 L529.83 236.93 L528.38 234.45 L525.78 231.98 L522.72 229.5 L519.99 227.02 L518.31 224.55 L518.11 222.07 L519.45 219.59 L521.97 217.12 L525.03 214.64 L527.81 212.16 L529.6 209.69 L529.93 207.21 L528.71 204.73 L526.27 202.26 L523.23 199.78 L520.39 197.3 L518.49 194.83 L518.03 192.35 L519.13 189.87 L521.5 187.4 L524.52 184.92 L527.4 182.44 L529.4 179.97 L529.99 177.49 L529.02 175.01 L526.74 172.54 L523.74 170.06 L520.82 167.58 L518.72 165.11 L518 162.63 L518.85 160.15 L521.04 157.68 L524 155.2 L524 145.34" fill="none" stroke="#a8325e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="utstralning" data-x="524" data-spets="524 120"/>
+  <polygon points="524,120 538.8,144.34 509.2,144.34" fill="#a8325e" data-pilspets="1"/>
+  <path d="M604 120 L601.04 122.48 L598.85 124.95 L598 127.43 L598.72 129.91 L600.82 132.38 L603.74 134.86 L606.74 137.34 L609.02 139.81 L609.99 142.29 L609.4 144.77 L607.4 147.24 L604.52 149.72 L601.5 152.2 L599.13 154.67 L598.03 157.15 L598.49 159.63 L600.39 162.1 L603.23 164.58 L606.27 167.06 L608.71 169.53 L609.93 172.01 L609.6 174.49 L607.81 176.96 L605.03 179.44 L601.97 181.92 L599.45 184.39 L598.11 186.87 L598.31 189.35 L599.99 191.82 L602.72 194.3 L605.78 196.78 L608.38 199.25 L609.83 201.73 L609.77 204.21 L608.2 206.68 L605.53 209.16 L602.47 211.64 L599.8 214.12 L598.23 216.59 L598.17 219.07 L599.62 221.55 L602.22 224.02 L605.28 226.5 L608.01 228.98 L609.69 231.45 L609.89 233.93 L608.55 236.41 L606.03 238.88 L602.97 241.36 L600.19 243.84 L598.4 246.31 L598.07 248.79 L599.29 251.27 L601.73 253.74 L604.77 256.22 L607.61 258.7 L609.51 261.17 L609.97 263.65 L608.87 266.13 L606.5 268.6 L603.48 271.08 L600.6 273.56 L598.6 276.03 L598.01 278.51 L598.98 280.99 L601.26 283.46 L604.26 285.94 L607.18 288.42 L609.28 290.89 L610 293.37 L609.15 295.85 L606.96 298.32 L604 300.8 L604 310.66" fill="none" stroke="#a8325e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="aterstralning" data-x="604" data-spets="604 336"/>
+  <polygon points="604,336 589.2,311.66 618.8,311.66" fill="#a8325e" data-pilspets="1"/>
+  <path d="M690 120 L692.44 117.57 L694.46 115.15 L695.71 112.72 L695.97 110.29 L695.2 107.87 L693.53 105.44 L691.25 103.01 L688.75 100.59 L686.47 98.16 L684.8 95.73 L684.03 93.31 L684.29 90.88 L685.54 88.45 L687.56 86.03 L690 83.6 L692.44 81.17 L694.46 78.75 L695.71 76.32 L695.97 73.89 L695.2 71.47 L693.53 69.04 L691.25 66.61 L688.75 64.19 L686.47 61.76 L684.8 59.33 L684.03 56.91 L684.29 54.48 L685.54 52.05 L687.56 49.63 L690 47.2 L690 37.34" fill="none" stroke="#a8325e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-gren="ut-i-rymden" data-x="690" data-spets="690 12"/>
+  <polygon points="690,12 704.8,36.34 675.2,36.34" fill="#a8325e" data-pilspets="1"/>
+  <text x="230" y="34" fill="#2d4a35" font-size="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" data-etikett="1">rymden</text>
+  <text x="870" y="126" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">växthusgaser</text>
+  <text x="288" y="262" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">solstrålning</text>
+  <text x="386" y="66" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">reflekteras</text>
+  <text x="508" y="300" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">jordens</text>
+  <text x="508" y="327" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">utstrålning</text>
+  <text x="622" y="300" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">återstrålning</text>
+  <text x="708" y="56" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">ut i rymden</text>
+</svg>

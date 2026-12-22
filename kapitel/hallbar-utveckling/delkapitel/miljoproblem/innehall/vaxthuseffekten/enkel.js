@@ -1,4 +1,4 @@
-/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v3.md,
+/* 📗 ENKEL – ur doc/leveranser/hallbar-utveckling/Kap4-D4-A-Vaxthuseffekten-och-klimatet-alla-nivaer-v4.md,
  * omvandlad av verktyg/bygg-bok.js (js/bok/omvandlare.js). Ändra källan och bygg om, inte den här filen. */
 Bok.niva('enkel', {
   avsnitt: [
@@ -39,6 +39,7 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'Marken får alltså värme både från solen och från luften. Därför blir jorden varmare. Det kallas den *naturliga växthuseffekten|naturlig växthuseffekt*.' },
         // [BILD A1: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/h4-a1.svg', bredd: 880, hojd: 560, beskrivning: 'Jordens energibalans. Solstrålning når marken, och en del reflekteras av ett moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden.', bildtext: 'Den gula pilen är solljus. De vågiga pilarna är värmestrålning från marken och från luften.' },
         { typ: 'rubrik', text: 'In och ut måste vara lika' },
         { typ: 'text', text: 'I De sex principerna läste du om tillförsel och bortförsel. Om lika mycket kommer in som går ut är mängden oförändrad. Samma sak gäller energin på jorden. När jorden skickar ut lika mycket energi i rymden som den får från solen är det *energibalans*. Då är temperaturen jämn.' },
         { typ: 'text', text: 'Växthusgaserna gör att värmen åker fram och tillbaka mellan marken och luften innan den kommer ut i rymden. Därför måste jorden vara varmare för att lika mycket ska komma ut. Utan växthusgaser skulle det vara ungefär −18 °C på jorden i medeltal. Med dem är det ungefär +15 °C. Utan den naturliga växthuseffekten skulle vi inte kunna leva här.' }
@@ -51,6 +52,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Människorna släpper ut mer växthusgaser. Då fångar luften mer av jordens värmestrålning. Mer värme går tillbaka till marken, och mindre kommer ut i rymden. Från solen kommer lika mycket energi som förut. Det kommer alltså in mer än det går ut. Då blir jorden varmare, särskilt haven.' },
         { typ: 'text', text: 'När jorden blir varmare strålar den ut mer. Till slut kan det bli balans igen, men vid en högre temperatur. Det kallas den *förstärkta växthuseffekten|förstärkt växthuseffekt*. Jorden är nu ungefär 1,3 °C varmare än för 150 år sedan.' },
         // [BILD A2: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/h4-a2.svg', bredd: 880, hojd: 600, beskrivning: 'Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur.', bildtext: 'Lika mycket solljus i alla tre. I mitten går mindre ut, och därför blir jorden varmare.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: växthusgaserna gör att mindre värme kommer ut i rymden, och därför blir jorden varmare tills det blir en ny balans.' },
         { typ: 'rubrik', text: 'Gaserna kommer från det vi gör' },
         { typ: 'punkter', punkter: [

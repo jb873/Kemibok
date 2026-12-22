@@ -28,8 +28,8 @@
   <path d="M682 390 q10 -4 20 0 t20 0 M762 402 q10 -4 20 0 t20 0 M842 392 q10 -4 20 0 t20 0" fill="none" stroke="#e8f1f6" stroke-width="2" stroke-linecap="round"/>
   </g>
   <g data-del="vaxthusgaser">
-  <path d="M136 60 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
-  <path d="M136 150 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M150 60 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
+  <path d="M150 150 H880" stroke="#2d4a35" stroke-width="1.6" stroke-dasharray="8 6" fill="none"/>
   </g>
   <g data-molekyl="O3" >
     <line class="pinne" x1="200.69" y1="115.68" x2="213.4" y2="123.47" stroke="#8A8A8A" stroke-width="1.32" stroke-linecap="round"/>
@@ -107,7 +107,7 @@
   <g data-molekyl="Cl" >
     <circle class="atom" data-atom="Cl" cx="562" cy="114" r="8.05" fill="#6a9e4f" stroke="#2d4a35" stroke-width="1.2"/>
   </g>
-  <text x="150" y="140" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">ozonskiktet</text>
+  <text x="142" y="112" fill="#2d4a35" font-size="22" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" data-etikett="1">ozonskiktet</text>
   <text x="250" y="44" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">UV-strålning</text>
   <text x="480" y="302" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">freoner släpps ut</text>
   <text x="526" y="228" fill="#2d4a35" font-size="22" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" data-etikett="1">stiger under flera år</text>

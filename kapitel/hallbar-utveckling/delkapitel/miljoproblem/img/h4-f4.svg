@@ -1,69 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" role="img" aria-labelledby="t">
   <title id="t">Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp.</title>
-  <text x="282" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">energi</text>
-  <text x="340" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">vatten</text>
-  <text x="404" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">utsläpp</text>
   <g data-steg-grupp="1">
-  <circle cx="22" cy="62" r="11" fill="#5a9668" data-steg="1" data-r="11"/>
-  <text x="22" y="67.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
-  <text x="39" y="67" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">bomullsodling</text>
+  <circle cx="22" cy="26" r="11" fill="#5a9668" data-steg="1" data-r="11"/>
+  <text x="22" y="31.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="1">1</text>
+  <text x="39" y="31" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">bomullsodling</text>
   </g>
-  <line x1="22" y1="75" x2="22" y2="90" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
-  <polygon points="22,98 18,90 26,90" fill="#2d4a35" data-pil="1" />
-  <path d="M268 62 L278.4 62" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M268 62 L278.4 62" fill="none" stroke="#e8c547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-energi="1" data-spets="294 62"/>
-  <polygon points="294,62 279.4,71.4 279.4,52.6" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
-  <path d="M340 51 q-8 12 0 17 q8 -5 0 -17Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-vatten="1"/>
-  <line x1="404" y1="70" x2="404" y2="62" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-pil="1" data-utslapp="1"/>
-  <polygon points="404,50 410,62 398,62" fill="#8A8A8A" data-pil="1" data-utslapp="1"/>
+  <line x1="22" y1="39" x2="22" y2="54" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="22,62 18,54 26,54" fill="#2d4a35" data-pil="1" />
   <g data-steg-grupp="2">
-  <circle cx="22" cy="112" r="11" fill="#5a9668" data-steg="2" data-r="11"/>
-  <text x="22" y="117.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
-  <text x="39" y="117" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">tillverkning</text>
+  <circle cx="22" cy="76" r="11" fill="#5a9668" data-steg="2" data-r="11"/>
+  <text x="22" y="81.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="2">2</text>
+  <text x="39" y="81" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">tillverkning</text>
   </g>
-  <line x1="22" y1="125" x2="22" y2="140" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
-  <polygon points="22,148 18,140 26,140" fill="#2d4a35" data-pil="1" />
-  <path d="M268 112 L278.4 112" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M268 112 L278.4 112" fill="none" stroke="#e8c547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-energi="2" data-spets="294 112"/>
-  <polygon points="294,112 279.4,121.4 279.4,102.6" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
-  <path d="M340 101 q-8 12 0 17 q8 -5 0 -17Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-vatten="2"/>
-  <line x1="404" y1="120" x2="404" y2="112" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-pil="1" data-utslapp="2"/>
-  <polygon points="404,100 410,112 398,112" fill="#8A8A8A" data-pil="1" data-utslapp="2"/>
+  <line x1="22" y1="89" x2="22" y2="104" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="22,112 18,104 26,104" fill="#2d4a35" data-pil="1" />
   <g data-steg-grupp="3">
-  <circle cx="22" cy="162" r="11" fill="#5a9668" data-steg="3" data-r="11"/>
-  <text x="22" y="167.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
-  <text x="39" y="167" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">transport</text>
+  <circle cx="22" cy="126" r="11" fill="#5a9668" data-steg="3" data-r="11"/>
+  <text x="22" y="131.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="3">3</text>
+  <text x="39" y="131" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">transport</text>
   </g>
-  <line x1="22" y1="175" x2="22" y2="190" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
-  <polygon points="22,198 18,190 26,190" fill="#2d4a35" data-pil="1" />
-  <path d="M268 162 L278.4 162" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M268 162 L278.4 162" fill="none" stroke="#e8c547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-energi="3" data-spets="294 162"/>
-  <polygon points="294,162 279.4,171.4 279.4,152.6" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
-  <path d="M340 151 q-8 12 0 17 q8 -5 0 -17Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-vatten="3"/>
-  <line x1="404" y1="170" x2="404" y2="162" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-pil="1" data-utslapp="3"/>
-  <polygon points="404,150 410,162 398,162" fill="#8A8A8A" data-pil="1" data-utslapp="3"/>
+  <line x1="22" y1="139" x2="22" y2="154" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="22,162 18,154 26,154" fill="#2d4a35" data-pil="1" />
   <g data-steg-grupp="4">
-  <circle cx="22" cy="212" r="11" fill="#5a9668" data-steg="4" data-r="11"/>
-  <text x="22" y="217.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
-  <text x="39" y="217" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">användning</text>
+  <circle cx="22" cy="176" r="11" fill="#5a9668" data-steg="4" data-r="11"/>
+  <text x="22" y="181.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="4">4</text>
+  <text x="39" y="181" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">användning</text>
   </g>
-  <line x1="22" y1="225" x2="22" y2="240" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
-  <polygon points="22,248 18,240 26,240" fill="#2d4a35" data-pil="1" />
-  <path d="M268 212 L278.4 212" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M268 212 L278.4 212" fill="none" stroke="#e8c547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-energi="4" data-spets="294 212"/>
-  <polygon points="294,212 279.4,221.4 279.4,202.6" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
-  <path d="M340 201 q-8 12 0 17 q8 -5 0 -17Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-vatten="4"/>
-  <line x1="404" y1="220" x2="404" y2="212" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-pil="1" data-utslapp="4"/>
-  <polygon points="404,200 410,212 398,212" fill="#8A8A8A" data-pil="1" data-utslapp="4"/>
+  <line x1="22" y1="189" x2="22" y2="204" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1" />
+  <polygon points="22,212 18,204 26,204" fill="#2d4a35" data-pil="1" />
   <g data-steg-grupp="5">
-  <circle cx="22" cy="262" r="11" fill="#5a9668" data-steg="5" data-r="11"/>
-  <text x="22" y="267.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
-  <text x="39" y="267" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">avfall</text>
+  <circle cx="22" cy="226" r="11" fill="#5a9668" data-steg="5" data-r="11"/>
+  <text x="22" y="231.3" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" data-siffra="5">5</text>
+  <text x="39" y="231" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">avfall</text>
   </g>
-  <path d="M268 262 L278.4 262" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M268 262 L278.4 262" fill="none" stroke="#e8c547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-energi="5" data-spets="294 262"/>
-  <polygon points="294,262 279.4,271.4 279.4,252.6" fill="#e8c547" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-pilspets="1"/>
-  <path d="M340 251 q-8 12 0 17 q8 -5 0 -17Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.2" data-vatten="5"/>
-  <line x1="404" y1="270" x2="404" y2="262" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-pil="1" data-utslapp="5"/>
-  <polygon points="404,250 410,262 398,262" fill="#8A8A8A" data-pil="1" data-utslapp="5"/>
+  <text x="11" y="274" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">I varje steg räknas energi, vatten och utsläpp.</text>
 </svg>

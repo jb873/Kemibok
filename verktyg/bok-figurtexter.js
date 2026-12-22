@@ -431,16 +431,14 @@ module.exports = {
     "enkel": "Siffrorna visar vägen till havet. Den tunnare bågen visar vägen tillbaka.",
     "alt": "Fosforns väg i sex steg: gruva, konstgödsel, åker, mat, avlopp och sjöar och hav. En tunnare båge går från avloppet tillbaka till åkern med slam och urin."
   },
-  // Hållbar utveckling 4 Miljöproblem (arbetsordern Kap4-D4-A-F, 2026-12-22): verktyg/bilder-svg-miljoproblem.js. h4-a1 och
-  // h4-a2 väntar på färgen för värmestrålningen, som Joachim väljer (ordern §2): markörerna står kvar utan figur tills dess.
+  // Hållbar utveckling 4 Miljöproblem (arbetsordern Kap4-D4-A-F, 2026-12-22): verktyg/bilder-svg-miljoproblem.js. Värmestrålningen
+  // i h4-a1 och h4-a2 är karminröd (Joachim 2026-12-22, KOMPONENTER 9.4).
   'h4-a1': {
-    "vantar": "Joachim väljer färg för värmestrålningen (ordern Kap4-D4 §2)",
     "standard": "Jordytan får energi både från solen och från atmosfärens återstrålning. I energibalans går lika mycket energi ut i rymden som kommer in.",
     "enkel": "Den gula pilen är solljus. De vågiga pilarna är värmestrålning från marken och från luften.",
     "alt": "Jordens energibalans. Solstrålning når marken, och en del reflekteras av ett moln ut i rymden. Marken sänder ut värmestrålning som tas upp av växthusgaserna i atmosfären. Atmosfären strålar en del tillbaka mot marken och en del ut i rymden."
   },
   'h4-a2': {
-    "vantar": "Joachim väljer färg för värmestrålningen (ordern Kap4-D4 §2)",
     "standard": "Fler växthusgaser gör att mindre värmestrålning når ut i rymden. Jorden blir varmare tills en ny balans uppstår.",
     "enkel": "Lika mycket solljus i alla tre. I mitten går mindre ut, och därför blir jorden varmare.",
     "alt": "Tre lägen under varandra med lika mycket solstrålning in. 1: naturlig balans, lika mycket ut som in. 2: fler växthusgaser, mer värmestrålning tillbaka mot marken och mindre ut i rymden. 3: ny balans vid högre temperatur."
