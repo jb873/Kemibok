@@ -550,8 +550,8 @@ module.exports = {
     "alt": "Fyra material med förstoringar: en aluminiumburk med metallatomer, ett papper med korta och långa fibrer, en plastflaska med polymerkedjor och ett klädesplagg med blandade fibrer av bomull och polyester."
   },
   'h4-f4': {
-    "standard": "En livscykelanalys räknar med energi, vatten och utsläpp i varje steg, från odlingen till avfallet.",
-    "enkel": "Kassen påverkar miljön i alla fem steg.",
+    "standard": "En tygkasse följs från bomullsodlingen till avfallet. Miljöpåverkan från alla steg räknas ihop.",
+    "enkel": "En tygkasse följs från bomullsodlingen till avfallet. Miljöpåverkan från alla steg räknas ihop.",
     "alt": "Tygkassens livscykel i fem steg under varandra: bomullsodling, tillverkning, transport, användning och avfall. I varje steg räknas energi, vatten och utsläpp."
   },
   'm5-a1': {
