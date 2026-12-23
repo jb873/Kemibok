@@ -8,7 +8,7 @@
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
 **Senast uppdaterad:** 2026-12-22 (v1.15)
-**Version:** 1.14 (Kemi)
+**Version:** 1.15 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
