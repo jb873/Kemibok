@@ -173,17 +173,17 @@ Om det inte står någon siffra framför en formel betyder det en molekyl.
 ## Formelmassan visar att massan är densamma före och efter (numrerad, id: formelmassa)
 
 ### Lägg ihop atomernas massor
-*Formelmassan|formelmassa* är vad en molekyl väger. Man får den genom att lägga ihop massan för alla atomer i formeln. Vi räknar med hela tal: väte väger 1 u, kol 12 u och syre 16 u.
+*Formelmassan|formelmassa* är en molekyls massa. Man får den genom att lägga ihop massan för alla atomer i formeln. Vi räknar med hela tal: väte har massan 1 u, kol 12 u och syre 16 u.
 
 ### Tre exempel
 Vatten, H₂O, har två väteatomer och en syreatom: 1 + 1 + 16 = 18 u. Koldioxid, CO₂, har en kolatom och två syreatomer: 12 + 16 + 16 = 44 u. Syrgas, O₂, har två syreatomer: 16 + 16 = 32 u.
 
-### Väg före och efter
+### Räkna massan före och efter
 Ta formeln för vatten igen:
 
 2 H₂ + O₂ → 2 H₂O
 
-Före pilen finns två vätgasmolekyler, som väger 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.
+Före pilen finns två vätgasmolekyler, med massan 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.
 
 [BILD D3: massan före och efter är lika, struktur]
 
@@ -196,7 +196,7 @@ Massan blir lika stor eftersom det är samma atomer före och efter. De har bara
 - En reaktionsformel kan skrivas med formler i stället för ord. Varje ord byts mot sin formel.
 - En balanserad formel har lika många atomer av varje sort på båda sidor. Skriv stora siffror framför, ändra aldrig de små.
 - Vid väte och syre sätter man 2 framför vätgasen och vattnet. När metan brinner sätter man 2 framför syrgasen och vattnet.
-- Formelmassan är atomernas massor tillsammans. Vatten väger 18 u. Massan är lika stor före och efter.
+- Formelmassan är atomernas massor tillsammans. Vatten har formelmassan 18 u. Massan är lika stor före och efter.
 
 ==========================================================================================
 # 📕 FÖRDJUPNING

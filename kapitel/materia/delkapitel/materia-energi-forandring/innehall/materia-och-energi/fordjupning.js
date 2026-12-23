@@ -41,7 +41,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Massan och energin hänger ihop' },
         { typ: 'text', text: 'Standardtexten säger att massan är lika stor före och efter en kemisk reaktion. För all mätning du någonsin kommer att göra i skolan stämmer det. Men helt exakt är det inte.' },
-        { typ: 'text', text: 'Albert Einstein visade att energi och massa hänger ihop. När ett ämne avger energi, till exempel som värme och ljus, minskar dess massa en aning. När veden brinner och värmer rummet väger koldioxiden, vattenångan och askan därför lite mindre än veden och syret gjorde. Skillnaden är ungefär en tiomiljarddel av massan. Ingen våg i världen kan väga så noga på en brasa.' },
+        { typ: 'text', text: 'Albert Einstein visade att energi och massa hänger ihop. När ett ämne avger energi, till exempel som värme och ljus, minskar dess massa en aning. När veden brinner och värmer rummet har koldioxiden, vattenångan och askan därför lite mindre massa än veden och syret hade. Skillnaden är ungefär en tiomiljarddel av massan. Ingen våg i världen kan väga så noga på en brasa.' },
         { typ: 'rubrik', text: 'I kärnreaktioner blir skillnaden stor' },
         { typ: 'text', text: 'I *kärnreaktioner|kärnreaktion* är det annorlunda. Där är det atomkärnorna som förändras, och nya atomslag bildas. Det sker i solen och i kärnkraftverk. Där blir från knappt en tusendel till under en hundradel av massan till energi. Det är därför så lite bränsle ger så mycket energi.' },
         { typ: 'rubrik', text: 'Materiaprincipen gäller för kemiska reaktioner' },

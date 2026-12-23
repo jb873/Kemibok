@@ -34,8 +34,8 @@ Bok.niva('enkel', {
         { typ: 'figur', namn: 'bild', bild: 'img/m2-a1.svg', bredd: 440, hojd: 212, beskrivning: 'Modell av en litiumatom. I mitten en liten kärna med tre röda protoner märkta med plus och fyra grå neutroner utan tecken. Runt kärnan två banor med blå elektroner märkta med minus — två på den inre banan och en på den yttre. Kärnan är mycket liten jämfört med atomen som helhet.', bildtext: 'En litiumatom. Kärnan i mitten innehåller protoner och neutroner. Elektronerna finns runt omkring.' },
         { typ: 'rubrik', text: 'Plus, minus och ingenting' },
         { typ: 'text', text: 'Protonerna och elektronerna har elektrisk laddning. Protonerna är positiva, och vi skriver det med ett plustecken. Elektronerna är negativa, och de skrivs med ett minustecken. Neutronerna har ingen laddning alls. De är neutrala, och det är därifrån namnet kommer.' },
-        { typ: 'rubrik', text: 'Nästan allt väger i kärnan' },
-        { typ: 'text', text: 'En proton och en neutron väger ungefär lika mycket. En elektron väger nästan ingenting. Det skulle behövas ungefär två tusen elektroner för att väga lika mycket som en enda proton. Därför finns nästan hela atomens massa i den lilla kärnan.' }
+        { typ: 'rubrik', text: 'Nästan all massa finns i kärnan' },
+        { typ: 'text', text: 'En proton och en neutron har ungefär lika stor massa. En elektron har nästan ingen massa alls. Det skulle behövas ungefär två tusen elektroner för att få lika stor massa som en enda proton. Därför finns nästan hela atomens massa i den lilla kärnan.' }
       ]
     },
     {

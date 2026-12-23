@@ -5,7 +5,7 @@ Bok.niva('standard', {
     {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
-        { typ: 'rubrik', text: 'Två kolatomer kan väga olika mycket' },
+        { typ: 'rubrik', text: 'Två kolatomer kan ha olika massa' },
         { typ: 'text', text: 'Alla kolatomer har 6 protoner i kärnan. Antalet neutroner kan däremot variera, så två kolatomer kan ha olika massa trots att de tillhör samma atomslag.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
@@ -25,12 +25,12 @@ Bok.niva('standard', {
     {
       id: 'masstalet', titel: 'En atoms massa räknas i protoner och neutroner',
       block: [
-        { typ: 'rubrik', text: 'Atomer vägs i enheten u' },
-        { typ: 'text', text: 'Atomer har så liten massa att det är opraktiskt att ange den i gram. Därför använder vi en särskild enhet som kallas *atommassenhet* och skrivs u. En proton och en neutron väger vardera ungefär 1 u.' },
-        { typ: 'text', text: 'Nästan hela atomens massa finns i kärnan, där protonerna och neutronerna finns. Elektronerna bidrar också till atomens massa, men var och en väger så lite att vi bortser från deras massa när vi räknar ungefärligt i hela atommassenheter.' },
+        { typ: 'rubrik', text: 'Atomers massa anges i enheten u' },
+        { typ: 'text', text: 'Atomer har så liten massa att det är opraktiskt att ange den i gram. Därför använder vi en särskild enhet som kallas *atommassenhet* och skrivs u. En proton och en neutron har vardera massan ungefär 1 u.' },
+        { typ: 'text', text: 'Nästan hela atomens massa finns i kärnan, där protonerna och neutronerna finns. Elektronerna bidrar också till atomens massa, men var och en har så liten massa att vi bortser från deras massa när vi räknar ungefärligt i hela atommassenheter.' },
         { typ: 'rubrik', text: 'Masstalet är protoner plus neutroner' },
         { typ: 'text', text: 'Summan av antalet protoner och antalet neutroner i atomkärnan kallas *masstalet|masstal*. När vi vill tala om vilken variant av ett atomslag vi menar skriver vi masstalet efter namnet, med ett bindestreck emellan. Masstalet anger hur många partiklar som finns i kärnan och ger samtidigt en ungefärlig uppgift om atomens massa i u.' },
-        { typ: 'text', text: 'En kolatom med 6 protoner och 6 neutroner har masstalet 12. Den kallas kol-12 och väger ungefär 12 u. En syreatom med 8 protoner och 8 neutroner har masstalet 16. Den kallas syre-16 och väger ungefär 16 u. En atom av vanligt väte har 1 proton och 0 neutroner. Den kallas väte-1 och väger ungefär 1 u.' },
+        { typ: 'text', text: 'En kolatom med 6 protoner och 6 neutroner har masstalet 12. Den kallas kol-12 och har massan ungefär 12 u. En syreatom med 8 protoner och 8 neutroner har masstalet 16. Den kallas syre-16 och har massan ungefär 16 u. En atom av vanligt väte har 1 proton och 0 neutroner. Den kallas väte-1 och har massan ungefär 1 u.' },
         // [BILD C1: kärnorna i kol-12, syre-16 och väte-1, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c1.svg', bredd: 440, hojd: 160, beskrivning: 'Tre atomkärnor. Kol-12 med 6 protoner och 6 neutroner. Syre-16 med 8 protoner och 8 neutroner. Väte-1 med en proton och ingen neutron.', bildtext: 'Masstalet är antalet protoner plus antalet neutroner i kärnan. Det ger också atomens massa i u, ungefär.' }
       ]
@@ -39,7 +39,7 @@ Bok.niva('standard', {
       id: 'isotoper', titel: 'Isotoper har olika många neutroner',
       block: [
         { typ: 'rubrik', text: 'Kol-14 har två neutroner mer än kol-12' },
-        { typ: 'text', text: 'Det finns också kolatomer med 8 neutroner. Med 6 protoner och 8 neutroner blir masstalet 14. Den varianten kallas kol-14. Både kol-12 och kol-14 har 6 protoner och därmed atomnummer 6. Hela atomer av båda varianterna har också 6 elektroner. Kol-12 har 6 neutroner och väger ungefär 12 u. Kol-14 har 8 neutroner och väger ungefär 14 u.' },
+        { typ: 'text', text: 'Det finns också kolatomer med 8 neutroner. Med 6 protoner och 8 neutroner blir masstalet 14. Den varianten kallas kol-14. Både kol-12 och kol-14 har 6 protoner och därmed atomnummer 6. Hela atomer av båda varianterna har också 6 elektroner. Kol-12 har 6 neutroner och har massan ungefär 12 u. Kol-14 har 8 neutroner och har massan ungefär 14 u.' },
         // [BILD C2: kol-12 och kol-14 jämförda, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c2.svg', bredd: 440, hojd: 228, beskrivning: 'Två kolatomer. Båda har 6 protoner och 6 elektroner. Kol-12 har 6 neutroner och masstalet 12. Kol-14 har 8 neutroner och masstalet 14. Skillnaden är markerad.', bildtext: 'Kol-12 och kol-14 har lika många protoner och elektroner. Kol-14 har två neutroner mer och därför masstalet 14.' },
         { typ: 'text', text: 'Varianter av samma atomslag med olika många neutroner kallas *isotoper|isotop*. Kol har också en isotop med 7 neutroner. Den kallas kol-13 eftersom kärnan innehåller sammanlagt 13 protoner och neutroner.' },
@@ -54,7 +54,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Samma protoner och elektroner ger samma kemi' },
         { typ: 'text', text: 'Kol-14 har 6 protoner och tillhör därför atomslaget kol. En atom av kol-14 har lika många elektroner som en atom av kol-12, och elektronerna är fördelade på samma sätt. Därför kan kol-14 delta i samma slags kemiska reaktioner som kol-12. Båda kan till exempel reagera med syre och bilda koldioxid.' },
-        { typ: 'text', text: 'Tungt väte kan bilda vatten tillsammans med syre, precis som vanligt väte. En viss mängd vatten som innehåller tungt väte väger lite mer än motsvarande mängd vatten med vanligt väte. Det är fortfarande vatten.' },
+        { typ: 'text', text: 'Tungt väte kan bilda vatten tillsammans med syre, precis som vanligt väte. En viss mängd vatten som innehåller tungt väte har lite större massa än motsvarande mängd vatten med vanligt väte. Det är fortfarande vatten.' },
         // [BILD C3: vätets tre isotoper, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c3.svg', bredd: 440, hojd: 160, beskrivning: 'Tre väteatomer, var och en med en elektron. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil.', bildtext: 'Alla tre har en proton och en elektron och är därför väte. De skiljer sig bara i antalet neutroner. Tritium är instabilt.' },
         { typ: 'rubrik', text: 'Isotoperna finns blandade i naturen' },
@@ -68,7 +68,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Atomers massa anges i atommassenheten u. En proton och en neutron väger vardera ungefär 1 u.',
+          'Atomers massa anges i atommassenheten u. En proton och en neutron har vardera massan ungefär 1 u.',
           'Masstalet är antalet protoner plus antalet neutroner: kol-12 har 6 + 6, syre-16 har 8 + 8 och väte-1 har 1 + 0.',
           'Isotoper är atomer av samma atomslag med olika många neutroner, till exempel kol-12 och kol-14. Antalet neutroner är masstalet minus atomnumret.',
           'Isotoper av samma atomslag har lika många protoner och elektroner och reagerar därför på samma sätt.',

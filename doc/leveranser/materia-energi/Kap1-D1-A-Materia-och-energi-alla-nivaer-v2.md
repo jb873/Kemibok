@@ -76,7 +76,7 @@ När ved brinner verkar en stor del av veden försvinna. Vid förbränningen rea
 
 [BILD A3: atomerna före och efter förbränningen, numrerade steg]
 
-Stålull visar samma sak från andra hållet. Stålull är tunna trådar av järn. När stålull brinner reagerar järnet med syre från luften, och syret binds in i det nya ämne som bildas. Det som blir kvar väger därför mer än stålullen gjorde från början. Den extra massan kommer från syret. Eftersom atomerna aldrig försvinner kan samma atomer gå runt i naturens kretslopp om och om igen.
+Stålull visar samma sak från andra hållet. Stålull är tunna trådar av järn. När stålull brinner reagerar järnet med syre från luften, och syret binds in i det nya ämne som bildas. Det som blir kvar har därför större massa än stålullen hade från början. Den extra massan kommer från syret. Eftersom atomerna aldrig försvinner kan samma atomer gå runt i naturens kretslopp om och om igen.
 
 ## Sammanfattning (onumrerad)
 
@@ -105,7 +105,7 @@ Det här lär du dig:
 ## Materia är allt som har massa och tar plats (numrerad, id: materia)
 
 ### Vad är materia?
-Allt som har massa och tar plats kallas *materia*. *Massa* är ett mått på hur mycket det finns av något, och den kan vi mäta med en våg. I vardagen säger vi att något väger ett kilo, och då menar vi dess massa. En sten är materia. Du kan hålla den i handen, den tar plats där, och du kan lägga den på en våg och se hur mycket den väger. Vattnet i ett glas är också materia, och det är din kropp också.
+Allt som har massa och tar plats kallas *materia*. *Massa* är ett mått på hur mycket det finns av något, och den kan vi mäta med en våg. I vardagen säger vi att något väger ett kilo, och då menar vi dess massa. En sten är materia. Du kan hålla den i handen, den tar plats där, och du kan lägga den på en våg och se vilken massa den har. Vattnet i ett glas är också materia, och det är din kropp också.
 
 ### Är luft materia?
 Luften går inte att se, men den är också materia. Blås upp en ballong, så fylls den av luft. Det visar att luften tar plats. Luften har dessutom massa. När du håller i ballongen märks det knappt, men massan finns där ändå.
@@ -159,10 +159,10 @@ När ved brinner ser det ut som att nästan allt försvinner. Kvar blir bara lit
 
 [BILD A3: atomerna före och efter förbränningen, numrerade steg]
 
-Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då väger allt i behållaren lika mycket efter förbränningen som före.
+Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då är massan av allt i behållaren lika stor efter förbränningen som före.
 
 ### Stålull blir tyngre när den brinner
-Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför väger det mer efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.
+Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.
 
 ## Sammanfattning (onumrerad)
 
@@ -212,7 +212,7 @@ Standardnivåns lista över energiformer är inte fel. Den sorterar energin efte
 ### Massan och energin hänger ihop
 Standardtexten säger att massan är lika stor före och efter en kemisk reaktion. För all mätning du någonsin kommer att göra i skolan stämmer det. Men helt exakt är det inte.
 
-Albert Einstein visade att energi och massa hänger ihop. När ett ämne avger energi, till exempel som värme och ljus, minskar dess massa en aning. När veden brinner och värmer rummet väger koldioxiden, vattenångan och askan därför lite mindre än veden och syret gjorde. Skillnaden är ungefär en tiomiljarddel av massan. Ingen våg i världen kan väga så noga på en brasa.
+Albert Einstein visade att energi och massa hänger ihop. När ett ämne avger energi, till exempel som värme och ljus, minskar dess massa en aning. När veden brinner och värmer rummet har koldioxiden, vattenångan och askan därför lite mindre massa än veden och syret hade. Skillnaden är ungefär en tiomiljarddel av massan. Ingen våg i världen kan väga så noga på en brasa.
 
 ### I kärnreaktioner blir skillnaden stor
 I *kärnreaktioner|kärnreaktion* är det annorlunda. Där är det atomkärnorna som förändras, och nya atomslag bildas. Det sker i solen och i kärnkraftverk. Där blir från knappt en tusendel till under en hundradel av massan till energi. Det är därför så lite bränsle ger så mycket energi.

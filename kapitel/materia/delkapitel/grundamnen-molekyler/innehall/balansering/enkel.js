@@ -67,13 +67,13 @@ Bok.niva('enkel', {
       id: 'formelmassa', titel: 'Formelmassan visar att massan är densamma före och efter',
       block: [
         { typ: 'rubrik', text: 'Lägg ihop atomernas massor' },
-        { typ: 'text', text: '*Formelmassan|formelmassa* är vad en molekyl väger. Man får den genom att lägga ihop massan för alla atomer i formeln. Vi räknar med hela tal: väte väger 1 u, kol 12 u och syre 16 u.' },
+        { typ: 'text', text: '*Formelmassan|formelmassa* är en molekyls massa. Man får den genom att lägga ihop massan för alla atomer i formeln. Vi räknar med hela tal: väte har massan 1 u, kol 12 u och syre 16 u.' },
         { typ: 'rubrik', text: 'Tre exempel' },
         { typ: 'text', text: 'Vatten, \\(\\ce{H2O}\\)⁠, har två väteatomer och en syreatom: 1 + 1 + 16 = 18 u. Koldioxid, \\(\\ce{CO2}\\)⁠, har en kolatom och två syreatomer: 12 + 16 + 16 = 44 u. Syrgas, \\(\\ce{O2}\\)⁠, har två syreatomer: 16 + 16 = 32 u.' },
-        { typ: 'rubrik', text: 'Väg före och efter' },
+        { typ: 'rubrik', text: 'Räkna massan före och efter' },
         { typ: 'text', text: 'Ta formeln för vatten igen:' },
         { typ: 'text', text: '\\[\\ce{2 H2 + O2 -> 2 H2O}\\]' },
-        { typ: 'text', text: 'Före pilen finns två vätgasmolekyler, som väger 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.' },
+        { typ: 'text', text: 'Före pilen finns två vätgasmolekyler, med massan 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.' },
         // [BILD D3: massan före och efter är lika, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m3-d3.svg', bredd: 440, hojd: 196, beskrivning: 'En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u.', bildtext: 'Vågen väger jämnt. 36 u före och 36 u efter.' },
         { typ: 'rubrik', text: 'Det är materiaprincipen i siffror' },
@@ -89,7 +89,7 @@ Bok.niva('enkel', {
           'En reaktionsformel kan skrivas med formler i stället för ord. Varje ord byts mot sin formel.',
           'En balanserad formel har lika många atomer av varje sort på båda sidor. Skriv stora siffror framför, ändra aldrig de små.',
           'Vid väte och syre sätter man 2 framför vätgasen och vattnet. När metan brinner sätter man 2 framför syrgasen och vattnet.',
-          'Formelmassan är atomernas massor tillsammans. Vatten väger 18 u. Massan är lika stor före och efter.'
+          'Formelmassan är atomernas massor tillsammans. Vatten har formelmassan 18 u. Massan är lika stor före och efter.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

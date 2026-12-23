@@ -97,7 +97,7 @@ Varje atomslag har en egen kemisk beteckning. Väte skrivs H, syre O, kol C och 
 ### Det viktigaste
 - En atom har en atomkärna med protoner och neutroner, och elektroner runt kärnan. De tre kallas elementarpartiklar.
 - Protonerna är positiva, elektronerna negativa och neutronerna neutrala. Lika laddningar repellerar, olika attraherar. En stark kraft inne i kärnan håller ihop protonerna och neutronerna.
-- Kärnan är mycket liten jämfört med atomen, men nästan hela massan finns där. En elektron väger ungefär en tvåtusendel av en proton.
+- Kärnan är mycket liten jämfört med atomen, men nästan hela massan finns där. En elektron har ungefär en tvåtusendel av en protons massa.
 - Antalet protoner, atomnumret, bestämmer atomslaget. En hel atom har lika många elektroner som protoner och är neutral.
 
 ==========================================================================================
@@ -132,8 +132,8 @@ En atom består av en *atomkärna* och *elektroner|elektron*. I kärnan finns tv
 ### Plus, minus och ingenting
 Protonerna och elektronerna har elektrisk laddning. Protonerna är positiva, och vi skriver det med ett plustecken. Elektronerna är negativa, och de skrivs med ett minustecken. Neutronerna har ingen laddning alls. De är neutrala, och det är därifrån namnet kommer.
 
-### Nästan allt väger i kärnan
-En proton och en neutron väger ungefär lika mycket. En elektron väger nästan ingenting. Det skulle behövas ungefär två tusen elektroner för att väga lika mycket som en enda proton. Därför finns nästan hela atomens massa i den lilla kärnan.
+### Nästan all massa finns i kärnan
+En proton och en neutron har ungefär lika stor massa. En elektron har nästan ingen massa alls. Det skulle behövas ungefär två tusen elektroner för att få lika stor massa som en enda proton. Därför finns nästan hela atomens massa i den lilla kärnan.
 
 ## Laddningarna håller ihop atomen (numrerad, id: laddningarna)
 

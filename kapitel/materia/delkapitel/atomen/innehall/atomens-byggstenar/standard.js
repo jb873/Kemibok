@@ -77,7 +77,7 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'En atom har en atomkärna med protoner och neutroner, och elektroner runt kärnan. De tre kallas elementarpartiklar.',
           'Protonerna är positiva, elektronerna negativa och neutronerna neutrala. Lika laddningar repellerar, olika attraherar. En stark kraft inne i kärnan håller ihop protonerna och neutronerna.',
-          'Kärnan är mycket liten jämfört med atomen, men nästan hela massan finns där. En elektron väger ungefär en tvåtusendel av en proton.',
+          'Kärnan är mycket liten jämfört med atomen, men nästan hela massan finns där. En elektron har ungefär en tvåtusendel av en protons massa.',
           'Antalet protoner, atomnumret, bestämmer atomslaget. En hel atom har lika många elektroner som protoner och är neutral.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }

@@ -194,7 +194,7 @@ När Mendelejev gjorde sin tabell 1869 fanns det ingen grupp 18. Ingen visste at
 
 Det här lär du dig:
 - att helium upptäcktes i solen innan det hittades på jorden
-- att argon upptäcktes för att kväve vägde för mycket
+- att argon upptäcktes för att kväve hade för stor massa
 - att xenon kan bilda föreningar, och vad det säger om modellen med fullt skal
 
 ## Ädelgaserna upptäcktes med andra metoder (numrerad, id: upptackten)
@@ -203,7 +203,7 @@ Det här lär du dig:
 När solljus delas upp i sina färger syns smala mörka eller ljusa linjer. Varje atomslag ger sina egna linjer, som ett fingeravtryck. År 1868 såg astronomer en gul linje i ljuset från solen som inget känt atomslag gav. De drog slutsatsen att solen innehöll ett okänt grundämne och kallade det helium, efter grekiskans helios, sol. Först 1895 hittades helium på jorden, i ett uranhaltigt mineral.
 
 ### Argon gömde sig i kvävet
-På 1890-talet märkte den brittiske fysikern Lord Rayleigh att kväve som hade tagits ur luften vägde lite mer än kväve som hade framställts genom en kemisk reaktion. Skillnaden var bara ungefär en halv procent. Tillsammans med kemisten William Ramsay visade han att luftens kväve var blandat med en okänd gas. Det var argon. Båda fick Nobelpris 1904, Rayleigh i fysik och Ramsay i kemi. En liten skillnad i en noggrann mätning ledde alltså till ett helt nytt grundämne, och snart hittade Ramsay också neon, krypton och xenon.
+På 1890-talet märkte den brittiske fysikern Lord Rayleigh att kväve som hade tagits ur luften hade lite större massa än kväve som hade framställts genom en kemisk reaktion. Skillnaden var bara ungefär en halv procent. Tillsammans med kemisten William Ramsay visade han att luftens kväve var blandat med en okänd gas. Det var argon. Båda fick Nobelpris 1904, Rayleigh i fysik och Ramsay i kemi. En liten skillnad i en noggrann mätning ledde alltså till ett helt nytt grundämne, och snart hittade Ramsay också neon, krypton och xenon.
 
 ## Även ädelgaser kan reagera (numrerad, id: reagera)
 
@@ -221,5 +221,5 @@ Standardtexten säger att ädelgaserna nästan aldrig reagerar, eftersom de har 
 ### Det viktigaste
 - Ädelgaserna fanns inte i Mendelejevs tabell 1869, eftersom de nästan inte bildar några föreningar.
 - Helium upptäcktes 1868 som en okänd linje i solljuset och hittades på jorden först 1895.
-- Argon upptäcktes för att kväve ur luften vägde lite mer än framställt kväve. Rayleigh och Ramsay fick Nobelpris 1904.
+- Argon upptäcktes för att kväve ur luften hade lite större massa än framställt kväve. Rayleigh och Ramsay fick Nobelpris 1904.
 - Xenon reagerade första gången 1962. Xenon och krypton kan bilda föreningar med fluor, eftersom deras yttersta elektroner hålls svagare än i helium.

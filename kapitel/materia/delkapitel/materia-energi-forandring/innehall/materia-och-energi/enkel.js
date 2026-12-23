@@ -25,7 +25,7 @@ Bok.niva('enkel', {
       id: 'materia', titel: 'Materia är allt som har massa och tar plats',
       block: [
         { typ: 'rubrik', text: 'Vad är materia?' },
-        { typ: 'text', text: 'Allt som har massa och tar plats kallas *materia*. *Massa* är ett mått på hur mycket det finns av något, och den kan vi mäta med en våg. I vardagen säger vi att något väger ett kilo, och då menar vi dess massa. En sten är materia. Du kan hålla den i handen, den tar plats där, och du kan lägga den på en våg och se hur mycket den väger. Vattnet i ett glas är också materia, och det är din kropp också.' },
+        { typ: 'text', text: 'Allt som har massa och tar plats kallas *materia*. *Massa* är ett mått på hur mycket det finns av något, och den kan vi mäta med en våg. I vardagen säger vi att något väger ett kilo, och då menar vi dess massa. En sten är materia. Du kan hålla den i handen, den tar plats där, och du kan lägga den på en våg och se vilken massa den har. Vattnet i ett glas är också materia, och det är din kropp också.' },
         { typ: 'rubrik', text: 'Är luft materia?' },
         { typ: 'text', text: 'Luften går inte att se, men den är också materia. Blås upp en ballong, så fylls den av luft. Det visar att luften tar plats. Luften har dessutom massa. När du håller i ballongen märks det knappt, men massan finns där ändå.' },
         { typ: 'rubrik', text: 'Ljus, ljud och värme är inte materia' },
@@ -73,9 +73,9 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'När ved brinner ser det ut som att nästan allt försvinner. Kvar blir bara lite aska. Men det som händer är att veden reagerar med syre från luften. Många av atomerna som fanns i veden och i syret hamnar i två gaser, koldioxid och vattenånga. Gaserna stiger upp i luften och syns inte. Men gaserna har massa, precis som luften i ballongen. Resten av atomerna finns kvar i askan.' },
         // [BILD A3: atomerna före och efter förbränningen, numrerade steg]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-a3.svg', bredd: 440, hojd: 248, beskrivning: 'Två rutor. Före: en bit ved med kol-, väte- och syreatomer och tre askkorn, samt två par av syreatomer från luften. Efter: två grupper koldioxid, två grupper vatten och tre askkorn. En pil märkt förbränning med gula linjer för ljus och värme går mellan rutorna. Under båda rutorna står samma antal: kol 2, väte 4, syre 6, askkorn 3.', bildtext: 'Räkna atomerna. Det finns lika många före som efter förbränningen. De har bara bytt plats.' },
-        { typ: 'text', text: 'Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då väger allt i behållaren lika mycket efter förbränningen som före.' },
+        { typ: 'text', text: 'Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då är massan av allt i behållaren lika stor efter förbränningen som före.' },
         { typ: 'rubrik', text: 'Stålull blir tyngre när den brinner' },
-        { typ: 'text', text: 'Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför väger det mer efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.' },
+        { typ: 'text', text: 'Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

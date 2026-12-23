@@ -5,8 +5,8 @@ Bok.niva('enkel', {
     {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
-        { typ: 'rubrik', text: 'Två kolatomer kan väga olika mycket' },
-        { typ: 'text', text: 'Du vet att alla kolatomer har 6 protoner. Det är ju antalet protoner som gör en atom till kol. Men antalet neutroner i kärnan kan vara olika. Därför kan två kolatomer väga olika mycket, fast båda är kol. I den här texten får du se hur det hänger ihop.' },
+        { typ: 'rubrik', text: 'Två kolatomer kan ha olika massa' },
+        { typ: 'text', text: 'Du vet att alla kolatomer har 6 protoner. Det är ju antalet protoner som gör en atom till kol. Men antalet neutroner i kärnan kan vara olika. Därför kan två kolatomer ha olika massa, fast båda är kol. I den här texten får du se hur det hänger ihop.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'hur man räknar en atoms massa i *atommassenheten|atommassenhet* u',
@@ -25,12 +25,12 @@ Bok.niva('enkel', {
     {
       id: 'masstalet', titel: 'En atoms massa räknas i protoner och neutroner',
       block: [
-        { typ: 'rubrik', text: 'Atomer väger nästan ingenting' },
-        { typ: 'text', text: 'En atom är så lätt att det inte går att väga den på en vanlig våg. Att skriva dess massa i gram skulle ge ett tal med väldigt många nollor efter kommat. Därför har forskarna hittat på en egen enhet för atomer. Den heter *atommassenhet* och skrivs u.' },
-        { typ: 'rubrik', text: 'En proton eller en neutron väger 1 u' },
-        { typ: 'text', text: 'En proton väger ungefär 1 u. En neutron väger också ungefär 1 u. En elektron väger så lite att vi inte räknar med den alls. Därför räknar vi bara partiklarna i kärnan när vi räknar ut hur mycket en atom väger.' },
+        { typ: 'rubrik', text: 'Atomer har nästan ingen massa' },
+        { typ: 'text', text: 'En atom har så liten massa att det inte går att väga den på en vanlig våg. Att skriva dess massa i gram skulle ge ett tal med väldigt många nollor efter kommat. Därför har forskarna hittat på en egen enhet för atomer. Den heter *atommassenhet* och skrivs u.' },
+        { typ: 'rubrik', text: 'En proton eller en neutron har massan 1 u' },
+        { typ: 'text', text: 'En proton har massan ungefär 1 u. En neutron har också massan ungefär 1 u. En elektron har så liten massa att vi inte räknar med den alls. Därför räknar vi bara partiklarna i kärnan när vi räknar ut en atoms massa.' },
         { typ: 'rubrik', text: 'Räkna ihop kärnans partiklar' },
-        { typ: 'text', text: 'Om man lägger ihop protonerna och neutronerna i kärnan får man atomens *masstal|masstal*. Masstalet skrivs efter atomslagets namn, med ett bindestreck. Titta på tre exempel. Kol har 6 protoner och 6 neutroner. 6 + 6 = 12, så den heter kol-12 och väger ungefär 12 u. Syre har 8 protoner och 8 neutroner. 8 + 8 = 16, så den heter syre-16 och väger ungefär 16 u. Vanligt väte har 1 proton och ingen neutron alls. 1 + 0 = 1, så den heter väte-1 och väger ungefär 1 u.' },
+        { typ: 'text', text: 'Om man lägger ihop protonerna och neutronerna i kärnan får man atomens *masstal|masstal*. Masstalet skrivs efter atomslagets namn, med ett bindestreck. Titta på tre exempel. Kol har 6 protoner och 6 neutroner. 6 + 6 = 12, så den heter kol-12 och har massan ungefär 12 u. Syre har 8 protoner och 8 neutroner. 8 + 8 = 16, så den heter syre-16 och har massan ungefär 16 u. Vanligt väte har 1 proton och ingen neutron alls. 1 + 0 = 1, så den heter väte-1 och har massan ungefär 1 u.' },
         // [BILD C1: kärnorna i kol-12, syre-16 och väte-1, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c1.svg', bredd: 440, hojd: 160, beskrivning: 'Tre atomkärnor. Kol-12 med 6 protoner och 6 neutroner. Syre-16 med 8 protoner och 8 neutroner. Väte-1 med en proton och ingen neutron.', bildtext: 'Räkna partiklarna i varje kärna. Summan är masstalet, som står efter namnet.' }
       ]
@@ -41,7 +41,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Det finns kol med fler neutroner' },
         { typ: 'text', text: 'De flesta kolatomer har 6 neutroner. Men det finns också kolatomer som har 8 neutroner. Räkna ut masstalet: 6 protoner + 8 neutroner = 14. Den sortens kol heter därför kol-14.' },
         { typ: 'rubrik', text: 'Jämför kol-12 och kol-14' },
-        { typ: 'text', text: 'Lägg de två kolatomerna bredvid varandra. Båda har 6 protoner, och därför är båda kol. Båda har 6 elektroner. Det enda som skiljer är neutronerna: kol-12 har 6 och kol-14 har 8. Därför väger kol-14 lite mer, ungefär 14 u i stället för 12 u.' },
+        { typ: 'text', text: 'Lägg de två kolatomerna bredvid varandra. Båda har 6 protoner, och därför är båda kol. Båda har 6 elektroner. Det enda som skiljer är neutronerna: kol-12 har 6 och kol-14 har 8. Därför har kol-14 lite större massa, ungefär 14 u i stället för 12 u.' },
         // [BILD C2: kol-12 och kol-14 jämförda, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c2.svg', bredd: 440, hojd: 228, beskrivning: 'Två kolatomer. Båda har 6 protoner och 6 elektroner. Kol-12 har 6 neutroner och masstalet 12. Kol-14 har 8 neutroner och masstalet 14. Skillnaden är markerad.', bildtext: 'Samma antal protoner och elektroner, alltså samma atomslag. Bara neutronerna skiljer.' },
         { typ: 'text', text: 'Atomer av samma atomslag som har olika många neutroner kallas *isotoper|isotop*. Kol-12 och kol-14 är alltså isotoper av kol. Det finns också en tredje sort, kol-13, som har 7 neutroner.' },
@@ -75,7 +75,7 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Det viktigaste' },
         { typ: 'punkter', punkter: [
-          'Atomer vägs i enheten u. En proton och en neutron väger ungefär 1 u var.',
+          'Atomers massa anges i enheten u. En proton och en neutron har massan ungefär 1 u var.',
           'Masstalet är protonerna plus neutronerna: kol-12 är 6 + 6, syre-16 är 8 + 8 och väte-1 är 1 + 0.',
           'Isotoper är atomer av samma atomslag med olika många neutroner, som kol-12 och kol-14. Antalet neutroner är masstalet minus atomnumret.',
           'Isotoper reagerar på samma sätt, eftersom de har lika många protoner och elektroner.',
