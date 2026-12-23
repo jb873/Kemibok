@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="t">
+  <title id="t">En diskmedelsmolekyl med en vattenvänlig och en fettvänlig del, och en fettdroppe i vatten omgiven av sådana molekyler med den fettvänliga delen in i fettet</title>
+  <text x="92" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-rubrik="molekyl">diskmedelsmolekyl</text>
+  <g data-diskmedel="1" data-huvud="72,104" data-svansslut="129.2,104" data-forstorad="1">
+  <path d="M87.6 104L98 110.24L108.4 97.76L118.8 110.24L129.2 104" fill="none" stroke="#2d4a35" stroke-width="2.58" stroke-linejoin="round" stroke-linecap="round" data-svans="41.6"/>
+  <circle cx="72" cy="104" r="15.6" fill="#5a9668" stroke="#2d4a35" stroke-width="1.61" data-huvudet="15.6" data-forstorad="1"/>
+  </g>
+  <line x1="108.4" y1="93.2" x2="108.4" y2="76" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="svans"/>
+  <text x="108.4" y="68" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-del="fettvanlig">fettvänlig del</text>
+  <line x1="72" y1="122.6" x2="72" y2="138" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="huvud"/>
+  <text x="72" y="156" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-del="vattenvanlig">vattenvänlig del</text>
+  <rect x="186" y="8" width="246" height="202" fill="#a8c4d8" rx="8" stroke="#2d4a35" stroke-width="1.6" data-del="vatten"/>
+  <circle cx="309" cy="110" r="50" fill="#ecd98c" stroke="#2d4a35" stroke-width="1.4" data-del="fettdroppe"/>
+  <text x="309" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fett">fett</text>
+  <text x="400" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="vatten">vatten</text>
+  <g data-diskmedel="1" data-huvud="365,110" data-svansslut="343,110" data-runt="1" data-ruta="droppe" data-enhet="m1">
+  <path d="M359 110L355 107.6L351 112.4L347 107.6L343 110" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="365" cy="110" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="359.45,134.3" data-svansslut="339.63,124.75" data-runt="1" data-ruta="droppe" data-enhet="m2">
+  <path d="M354.05 131.69L351.49 127.8L345.8 130.39L344.28 124.33L339.63 124.75" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="359.45" cy="134.3" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="343.92,153.78" data-svansslut="330.2,136.58" data-runt="1" data-ruta="droppe" data-enhet="m3">
+  <path d="M340.17 149.09L339.56 144.47L333.31 144.33L334.57 138.21L330.2 136.58" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="343.92" cy="153.78" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="321.46,164.6" data-svansslut="316.57,143.15" data-runt="1" data-ruta="droppe" data-enhet="m4">
+  <path d="M320.13 158.75L321.58 154.31L316.01 151.48L319.8 146.51L316.57 143.15" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="321.46" cy="164.6" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="296.54,164.6" data-svansslut="301.43,143.15" data-runt="1" data-ruta="droppe" data-enhet="m5">
+  <path d="M297.87 158.75L301.1 155.38L297.31 150.41L302.88 147.58L301.43 143.15" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="296.54" cy="164.6" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="274.08,153.78" data-svansslut="287.8,136.58" data-runt="1" data-ruta="droppe" data-enhet="m6">
+  <path d="M277.83 149.09L282.2 147.46L280.94 141.34L287.18 141.21L287.8 136.58" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="274.08" cy="153.78" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="258.55,134.3" data-svansslut="278.37,124.75" data-runt="1" data-ruta="droppe" data-enhet="m7">
+  <path d="M263.95 131.69L268.6 132.12L270.12 126.06L275.8 128.65L278.37 124.75" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="258.55" cy="134.3" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="253,110" data-svansslut="275,110" data-runt="1" data-ruta="droppe" data-enhet="m8">
+  <path d="M259 110L263 112.4L267 107.6L271 112.4L275 110" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="253" cy="110" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="258.55,85.7" data-svansslut="278.37,95.25" data-runt="1" data-ruta="droppe" data-enhet="m9">
+  <path d="M263.95 88.31L266.51 92.2L272.2 89.61L273.72 95.67L278.37 95.25" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="258.55" cy="85.7" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="274.08,66.22" data-svansslut="287.8,83.42" data-runt="1" data-ruta="droppe" data-enhet="m10">
+  <path d="M277.83 70.91L278.44 75.53L284.69 75.67L283.43 81.79L287.8 83.42" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="274.08" cy="66.22" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="296.54,55.4" data-svansslut="301.43,76.85" data-runt="1" data-ruta="droppe" data-enhet="m11">
+  <path d="M297.87 61.25L296.42 65.69L301.99 68.52L298.2 73.49L301.43 76.85" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="296.54" cy="55.4" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="321.46,55.4" data-svansslut="316.57,76.85" data-runt="1" data-ruta="droppe" data-enhet="m12">
+  <path d="M320.13 61.25L316.9 64.62L320.69 69.59L315.12 72.42L316.57 76.85" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="321.46" cy="55.4" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="343.92,66.22" data-svansslut="330.2,83.42" data-runt="1" data-ruta="droppe" data-enhet="m13">
+  <path d="M340.17 70.91L335.8 72.54L337.06 78.66L330.82 78.79L330.2 83.42" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="343.92" cy="66.22" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+  <g data-diskmedel="1" data-huvud="359.45,85.7" data-svansslut="339.63,95.25" data-runt="1" data-ruta="droppe" data-enhet="m14">
+  <path d="M354.05 88.31L349.4 87.88L347.88 93.94L342.2 91.35L339.63 95.25" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-svans="16"/>
+  <circle cx="359.45" cy="85.7" r="6" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-huvudet="6" data-runt="1" data-ruta="droppe" />
+  </g>
+</svg>

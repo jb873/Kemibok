@@ -1,0 +1,315 @@
+#!/usr/bin/env node
+/* plugg-uppgifter.js – för in övningsböckerna (doc/leveranser/plugg/Ovningsbok-Materia-<n>-….md) i temasidornas
+ * Uppgifter-bok, kapitel/plugg/<tema>/innehall/ovningar.js (arbetsordern Plugg-Materia 2026-12-23). Byggt som
+ * Samhällsbokens verktyg/md-till-uppgifter.js och uppgifter-gemensamt.js: samma övningsblock ({typ: 'uppgift'},
+ * js/bok-plugg/README.md, Övningar), samma skrivmodell och AI-mall per öppen uppgift. Bara läsningen av källan är
+ * kemins, eftersom övningsböckernas form är en annan.
+ *
+ *   node verktyg/plugg-uppgifter.js                      skriver båda böckerna
+ *   node verktyg/plugg-uppgifter.js --koll               skriver inget, säger till om en bok inte stämmer med källan
+ *   node verktyg/plugg-uppgifter.js --utan-skrivmodell   PROV, committas aldrig: de öppna uppgifterna får en markerad
+ *                                                        platshållare i stället för skrivmodellen och AI-mallen
+ *   node verktyg/plugg-uppgifter.js --np <mapp>          också NP-uppgifterna: <mapp>/NP-Materia-<n>.md, avskriften ur
+ *                                                        mappen NP Kemi (samma form som övningsböckerna, med en rad
+ *                                                        "Källa: …" först och bedömningsanvisningens nivåbeskrivningar).
+ *                                                        Avskriften ligger inte i repot, som i Samhällsboken (md-till-np.js).
+ *                                                        Bilderna är ritade efter provet ("Modellen ritad efter …").
+ *
+ * Eleven ser aldrig bedömningen (Joachims beslut 2026-12-23): ingen nivå, inga belägg, inget facit. Bedömningen används
+ * bara som ribba i AI-mallen ("Vad ett mycket välutvecklat svar visar"), som A-kriteriet i Samhällsboken.
+ *
+ * Källans form (en uppgift):
+ *   ## Uppgift <n> · <titel>          ett avsnitt (ny sida per uppgift); Typ ur översiktens tabell styr slaget
+ *   stycke                            uppgiftens text, ordagrant (*ord* är kursiv och blir vanlig text, som i Samhällsboken)
+ *   1. … / - A. …                     de två listorna i en para ihop-uppgift, eller flervalets alternativ (- A. …)
+ *   a) … / b) …                       deluppgifterna
+ *   [BILD Ö1-x: beskrivning]          uppgiftens bild (slag 'bild'), bara om filen finns i temats bilder/ (o1-x.svg)
+ *   **Bedömning** / **Bedömning a**   bedömningen: "- E: …", "- C: …", "- A: …", "- Facit: 1E, 2A …", "- Inget belägg: …"
+ * Slagen (Typ i översikten):
+ *   flerval, flerval med bild         → 'flerval': en rad, frågan och alternativen (- A. … eller bokstäverna A–D i bilden)
+ *   para ihop                         → 'matchning': raderna är listan A–E, begreppen listan 1–5; facit "1E" = rad E,
+ *                                       begrepp 1. Används ett alternativ två gånger (Ö2-5) → 'kryss' med A–C som kolumner
+ *   para ihop i två grupper (Ö1-10)   → a 'matchning', b 'kryss' (SARSKILT nedan)
+ *   lucktext med ordbank (Ö1-3, v2)   → 'lucktext': "Ordbank: a · b · …", meningen med "[lucka N]" (en rad per lucka, som
+ *                                       Samhällsbokens "en rad med två luckor blir två rader"), facit under **Rätt svar**:
+ *                                       "- a och b, i valfri ordning." ger luckorna samma olika (valfri ordning, inte samma
+ *                                       begrepp två gånger). **Återkoppling efter svar** visas inte: Samhällsbokens lucktext
+ *                                       visar bara ✓/✗ och antal rätt. Raden "Typ: …" är en anteckning och förs inte in.
+ *   flerval … och förklara (Ö2-13)    → a 'flerval', b 'oppen'
+ *   allt annat                        → 'oppen': skrivmodellens avsnitt efter Typ (MODELL nedan), prompten ifylld
+ * Stoppar om något inte stämmer. */
+'use strict';
+const fs = require('fs'), path = require('path');
+const { ROT, LEV, TEMAN, mappAv, slugg } = require('./plugg-teman.js');
+
+const ARG = process.argv.slice(2), KOLL = ARG.includes('--koll'), PROV = ARG.includes('--utan-skrivmodell');
+const MODELLFIL = path.join(LEV, 'skrivmodell-kemi.md'), MALLFIL = path.join(LEV, 'ai-mall-kemi.txt');
+const PLATSHALLARE = '[klistras in av eleven]';
+const HJALP = 'Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.';   // Samhällsbokens rad
+const BILDKALLA = 'Bild: Kemiboken';
+// NP-bilder som inte ritas om: dekor (personer, broschyren) och rutorna i para ihop, vars text står i övningsblocket
+const UTELAMNADE = new Set(['NP-vt13-3', 'NP-vt15-8', 'NP-vt19-5', 'NP-vt16-3', 'NP-vt17-6']);
+
+const fel = [], kolla = (v, t) => { if (!v) fel.push(t); };
+
+// Motorns märkning (Samhällsbokens stil och ren): **fet** blir *fet*, *kursiv* blir vanlig text
+const stil = s => s.replace(/\*\*(.+?)\*\*/g, '\u0000$1\u0001').replace(/\*(.+?)\*/g, '$1').replace(/[\u0000\u0001]/g, '*').trim();
+const ren = s => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1').trim();
+
+// Skrivmodellens avsnitt efter uppgiftens Typ. Namnen är avsnittens rubriker i skrivmodell-kemi.md.
+const MODELL = {
+  'förklara': ['Förklara'], 'förklara med skalmodell': ['Förklara'], 'förklara metod och begränsning': ['Förklara'],
+  'kort svar': ['Förklara'], 'resonera': ['Resonera'], 'hypotes och planera': ['Hypotes', 'Planera'], 'planera': ['Planera'],
+  'utvärdera': ['Utvärdera'], 'räkna och förklara': ['Räkna', 'Förklara'], 'flerval med kromatogram och förklara': ['Förklara'],
+  'beskriv': ['Förklara'], 'jämför': ['Förklara'], 'flerval och förklara': ['Förklara'],   // NP-uppgifternas typer
+};
+// Uppgifter med två delar av olika slag (temats mapp → uppgiftens nummer)
+const SARSKILT = {
+  'materia-1': { 10: { b: { slag: 'kryss', kolumner: ['Grundämne', 'Kemisk förening'],
+    facit: f => { const m = f.match(/grundämnen ([\d och,]+); föreningar ([\d och,]+)/); return m && [m[1], m[2]].map(x => x.match(/\d/g).map(Number)); } } } },
+};
+
+/* Skrivmodellen: avsnitten "**Rubrik** (vad)" med punkter och underpunkter (Samhällsbokens lasModell) */
+function lasModell(md) {
+  const modell = [];
+  for (const rad of md.replace(/\r\n/g, '\n').split('\n')) {
+    const rubrik = rad.match(/^\*\*(.+?)\*\*\s*(\(.*\))?\s*$/);
+    if (rubrik) { modell.push({ rubrik: rubrik[1], vad: rubrik[2] ? rubrik[2].slice(1, -1) : null, punkter: [] }); continue; }
+    const p = rad.match(/^(\s*)- (.+)$/);
+    if (p && modell.length) {
+      const lista = modell[modell.length - 1].punkter;
+      if (p[1].length && lista.length) lista[lista.length - 1].under.push(p[2]); else lista.push({ text: p[2], under: [] });
+    }
+  }
+  return modell;
+}
+const tillBok = delar => delar.map(d => ({ rubrik: d.rubrik, vad: d.vad,
+  punkter: d.punkter.map(p => Object.assign({ text: stil(p.text) }, p.under.length ? { under: p.under.map(stil) } : {})) }));
+const tillPrompt = delar => delar.map(d => [d.rubrik + (d.vad ? ` (${d.vad})` : ''),
+  ...d.punkter.flatMap(p => [`- ${ren(p.text)}`, ...p.under.map(x => `  - ${ren(x)}`)])].join('\n')).join('\n\n');
+
+let MODELLEN = null, MALL = null;
+if (fs.existsSync(MODELLFIL) && fs.existsSync(MALLFIL)) {
+  MODELLEN = lasModell(fs.readFileSync(MODELLFIL, 'utf8'));
+  MALL = fs.readFileSync(MALLFIL, 'utf8').replace(/\r\n/g, '\n').trim();
+  kolla(['[uppgiftens text]', '[A-kriteriet]', '[skrivmodellen]', PLATSHALLARE].every(p => MALL.includes(p)), `${path.basename(MALLFIL)}: en platshållare saknas`);
+} else if (PROV) {
+  MODELLEN = ['Förklara', 'Resonera', 'Hypotes', 'Planera', 'Utvärdera', 'Räkna'].map(r => ({ rubrik: r, vad: 'PROV – skrivmodellen kommer', punkter: [
+    { text: 'Platshållare: kemichatten skriver skrivmodellen.', under: [] }] }));
+  MALL = 'PROV – AI-mallen kommer.\n\n[uppgiftens text]\n\n[A-kriteriet]\n\n[skrivmodellen]\n\n' + PLATSHALLARE;
+} else {
+  console.error(`STOPP: skrivmodellen och AI-mallen saknas (${path.relative(ROT, MODELLFIL)}, ${path.relative(ROT, MALLFIL)}).\n` +
+    'Kemichatten skriver dem. Prova utan dem: --utan-skrivmodell (committas aldrig).');
+  process.exit(1);
+}
+
+function oppen(id, nr, text, kriterium, typ) {
+  const namn = MODELL[typ];
+  kolla(namn, `uppgift ${nr}: ingen skrivmodell för typen ”${typ}”`);
+  const delar = (namn || []).map(r => MODELLEN.find(d => d.rubrik === r)).filter(Boolean);
+  // Räkna är valfritt (kemichatten väljer om räkneuppgifterna får ett eget avsnitt): saknas det räcker Förklara
+  kolla(namn && delar.length === namn.filter(r => r !== 'Räkna' || MODELLEN.some(d => d.rubrik === 'Räkna')).length,
+    `uppgift ${nr}: skrivmodellen saknar ett av avsnitten ${(namn || []).join(', ')}`);
+  const prompt = MALL.replace('[uppgiftens text]', () => text).replace('[A-kriteriet]', () => kriterium).replace('[skrivmodellen]', () => tillPrompt(delar));
+  kolla(!/\[(uppgiftens text|A-kriteriet|skrivmodellen)\]/.test(prompt) && prompt.split(PLATSHALLARE).length === 2, `uppgift ${nr}: prompten blev inte ifylld`);
+  return { typ: 'uppgift', id, slag: 'oppen', skrivmodell: tillBok(delar), prompt, platshallare: PLATSHALLARE, hjalp: HJALP, till: 'uppslag' };
+}
+
+// Bedömningen: rader per nivå, facit och punkterna som räknas. Delad bedömning (**Bedömning a** …) ger en per del.
+function lasBedomning(text) {
+  const delar = {};
+  for (const bit of text.split(/^\*\*Bedömning( [a-z])?\*\*.*$/m).reduce((a, x, i, all) => (i % 2 ? a.push([x ? x.trim() : '', all[i + 1]]) : 0, a), [])) {
+    const [del, kropp] = bit, nivaer = {}, punkter = [];
+    let facit = null, iPunkter = false;
+    const facitAlla = [];
+    for (const r of kropp.split('\n')) {
+      let m;
+      if ((m = r.match(/^- (E|C|A): (.+)$/))) { nivaer[m[1]] = m[2].trim(); iPunkter = false; }
+      else if ((m = r.match(/^- Facit( [a-z])?: (.+)$/))) { facit = facit || m[2].trim(); facitAlla.push(m[2].trim()); }
+      else if ((m = r.match(/^- Facit [a-zåäö]+: (.+)$/))) facitAlla.push(m[1].trim());   // "Facit användning: …" (NP vt16:3)
+      else if (/^- Punkter som räknas:/.test(r)) iPunkter = true;
+      else if (iPunkter && (m = r.match(/^\s+- (.+)$/))) punkter.push(m[1].trim());
+    }
+    delar[del] = { nivaer, facit, facitAlla, punkter };
+  }
+  return delar;
+}
+// Ribban: den högsta nivån som finns. "som C, …" tar med C-raden, och punkterna som räknas står under.
+function ribba(b) {
+  const n = b.nivaer, hogst = n.A ? 'A' : n.C ? 'C' : 'E';
+  const rader = [];
+  if (hogst === 'A' && /^som C\b/.test(n.A) && n.C) rader.push(ren(n.C));
+  rader.push(ren(n[hogst]));
+  if (b.punkter.length) rader.push(...b.punkter.map(p => '- ' + ren(p)));
+  return rader.join('\n');
+}
+
+function bild(t, kod, beskrivning, kalla = BILDKALLA) {
+  const fil = `bilder/${kod.toLowerCase().replace('ö', 'o').replace(':', '-')}.svg`, abs = path.join(mappAv(t), fil);
+  if (!fs.existsSync(abs)) return null;
+  const vb = fs.readFileSync(abs, 'utf8').match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
+  kolla(vb, `${fil}: ingen viewBox`);
+  return { typ: 'uppgift', id: `${kod}-bild`, slag: 'bild', bild: { fil, bredd: vb ? Math.round(+vb[1]) : 0, hojd: vb ? Math.round(+vb[2]) : 0, beskrivning, kalla } };
+}
+
+const bokstav = s => s.charCodeAt(0) - 65;
+
+function bygg(t, bok) {
+  const md = fs.readFileSync(bok.kalla, 'utf8').replace(/\r\n/g, '\n').replace(/^\s*<!--[\s\S]*?-->\s*$/gm, '');
+  // Översiktens tabell: Nr → Typ
+  const typer = {};
+  for (const r of md.split('\n')) { const m = r.match(/^\| (\d+) \| [^|]+ \| [^|]+ \| ([^|]+) \|/); if (m) typer[+m[1]] = m[2].trim(); }
+  const bitar = md.split(/\n## Uppgift (\d+) · (.+)\n/).slice(1), uppgifter = [];
+  for (let i = 0; i < bitar.length; i += 3) uppgifter.push({ nr: +bitar[i], titel: bitar[i + 1].trim(), kropp: bitar[i + 2].split(/\n---\s*(\n|$)/)[0] });
+  kolla(uppgifter.every((u, k) => u.nr === k + 1), `${path.basename(bok.kalla)}: uppgifterna är inte numrerade 1, 2, 3 …`);
+  const prefix = `kemi-plugg-${bok.np ? 'np-' : ''}${t.mapp.replace('materia-', 'm')}`, avsnitt = [], saknadeBilder = [], bedomText = [];
+  const raknat = {};
+
+  for (const u of uppgifter) {
+    const typ = typer[u.nr];
+    kolla(typ, `uppgift ${u.nr}: ingen Typ i översikten`);
+    const ib = u.kropp.search(/^\*\*(Bedömning|Rätt svar)/m);
+    kolla(ib > 0, `uppgift ${u.nr}: ingen bedömning`);
+    const elev = u.kropp.slice(0, ib), bed = lasBedomning(u.kropp.slice(ib));
+    bedomText.push(u.kropp.slice(ib));
+    const id = `${prefix}-u${u.nr}`, block = [], stycken = elev.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+    const numrerad = [], bokstaver = [], listor = [], deluppg = [], prompt = [];
+    let ordbank = null, luckrad = null;
+    let fraga = null, kallrad = null;
+    for (const s of stycken) {
+      const rader = s.split('\n').map(x => x.trim());
+      let m;
+      if (/^Typ: /.test(s)) continue;                                        // anteckning, inte elevtext
+      if ((m = s.match(/^Ordbank: (.+)$/))) { ordbank = m[1].split(' · ').map(x => x.trim()); continue; }
+      if (/\[lucka \d+\]/.test(s)) { luckrad = rader.join(' '); continue; }
+      if (bok.np && (m = s.match(/^Källa: (.+)$/))) { kallrad = m[1].trim(); block.push({ typ: 'text', text: s }); }
+      else if ((m = s.match(/^\[BILD ((?:Ö|NP-)[\w:-]+): (.+)\]$/))) {
+        const b = bild(t, m[1], m[2], bok.np ? `Modellen ritad efter ${(kallrad || '').replace(/^NP kemi /, 'nationella provet i kemi ')}` : BILDKALLA);
+        if (b) block.push(b); else if (!UTELAMNADE.has(m[1])) saknadeBilder.push(m[1]);
+      } else if (rader.every(x => /^\d+\. /.test(x))) numrerad.push(...rader.map(x => x.replace(/^\d+\. /, '')));
+      // en lista med bokstäver (- A. …, i NP också - X. …): varje lista för sig, med sina egna bokstäver
+      else if (rader.every(x => /^- [A-Z]\. /.test(x))) listor.push({ bokstaver: rader.map(x => x[2]), texter: rader.map(x => x.replace(/^- [A-Z]\. /, '')) });
+      else if (/^[a-z]\) /.test(s)) { deluppg.push(s); block.push({ typ: 'text', text: stil(s.split('\n').join(' ')), del: s[0] }); prompt.push(ren(s)); }
+      // en fråga som punkt (NP vt19:9: "- Ett av lösningsmedlen … Vilket?", "- Använd molekylmodellerna …"): en deluppgift
+      else if (rader.length === 1 && /^- /.test(s)) { const d = String.fromCharCode(97 + deluppg.length); deluppg.push(s);
+        block.push({ typ: 'text', text: stil(s.slice(2)), del: d }); prompt.push(ren(s)); }
+      // kolumnrubrikerna i en para ihop-uppgift ("Upptäckter", "Beskrivningar"): listorna står i övningsblocket
+      else if (/^para ihop/.test(typ) && /^[A-ZÅÄÖ][a-zåäö]+$/.test(s)) continue;
+      else { block.push({ typ: 'text', text: stil(rader.join(' ')) }); prompt.push(ren(rader.join(' '))); fraga = block[block.length - 1]; }
+    }
+    if (listor.length) bokstaver.push(...listor[0].texter);
+    // Listorna står i övningsblocket, inte som text. I den öppna uppgiften står alternativen i prompten.
+    const listPrompt = [...numrerad.map((x, k) => `${k + 1}. ${ren(x)}`), ...listor.flatMap(l => l.texter.map((x, k) => `${l.bokstaver[k]}. ${ren(x)}`))];
+    const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
+    const sarskilt = (SARSKILT[t.mapp] || {})[u.nr];
+    let slag;
+
+    if (/^lucktext/.test(typ)) {
+      const ratt = ((u.kropp.slice(ib).split(/^\*\*Rätt svar\*\*$/m)[1] || '').match(/^- (.+)$/m) || [])[1] || '';
+      const m = ratt.match(/^(.+?)(, i valfri ordning)?\./), svar = m ? m[1].split(' och ').map(x => x.trim()) : [];
+      const delar = (luckrad || '').split(/\[lucka \d+\]/);
+      kolla(ordbank && luckrad, `uppgift ${u.nr}: ordbanken eller meningen med luckor saknas`);
+      kolla(svar.length === delar.length - 1, `uppgift ${u.nr}: ${delar.length - 1} luckor men ${svar.length} svar`);
+      svar.forEach(x => kolla(ordbank && ordbank.includes(x), `uppgift ${u.nr}: facit ”${x}” står inte i ordbanken`));
+      const valfri = !!(m && m[2]);
+      block.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: ordbank || [], rader: svar.map((x, k) => Object.assign(
+        { fore: stil(delar[k].trim()), efter: k === svar.length - 1 ? stil(delar[k + 1].trim()) : '', svar: valfri ? svar.slice() : [x] },
+        valfri ? { olika: 'a' } : {})) });
+      slag = 'lucktext';
+    } else if (/^flerval/.test(typ)) {
+      // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen
+      const del = deluppg.length ? block.find(b => b.del === 'a') : fraga;
+      kolla(del, `uppgift ${u.nr}: hittar inte flervalets fråga`);
+      const alt = bokstaver.length ? bokstaver.map((x, k) => `${String.fromCharCode(65 + k)}. ${x}`)
+        : (() => { const m = [del, ...block].map(b => (b.text || '').match(/([A-E])\*{0,2}\s?–\s?\*{0,2}([A-E])/)).find(Boolean); return m ? Array.from({ length: bokstav(m[2]) - bokstav(m[1]) + 1 }, (_, k) => String.fromCharCode(65 + bokstav(m[1]) + k)) : []; })();
+      const b0 = bed[''] || bed.a || {}, f = ((b0.nivaer || {}).E || '').match(/(?:^|: )([A-E])\.$/);
+      kolla(alt.length >= 2, `uppgift ${u.nr}: flervalet har färre än två alternativ`);
+      kolla(f, `uppgift ${u.nr}: hittar inte flervalets facit i E-raden`);
+      const rad = { text: del.text, alternativ: alt.map(stil), svar: f ? bokstav(f[1]) : -1 };
+      // frågan står i flervalets rad, inte två gånger: blocket med frågan tas bort och flervalet står där det stod
+      const i = block.indexOf(del);
+      block.splice(i, 1, { typ: 'uppgift', id: deluppg.length ? `${id}-a` : id, slag: 'flerval', rader: [rad] });
+      if (deluppg.length > 1) {
+        const ib2 = block.findIndex(b => b.del === 'b');
+        const b = block[ib2];
+        const rb = bed.b || Object.assign({}, b0, { nivaer: Object.fromEntries(Object.entries(b0.nivaer).filter(([k]) => k !== 'E')) });
+        block.splice(ib2 + 1, 0, oppen(`${id}-b`, u.nr, fullPrompt(), ribba(rb), typ));
+        slag = 'flerval+oppen';
+      } else slag = 'flerval';
+    } else if (/^para ihop/.test(typ)) {
+      const b0 = bed[''];
+      const parAv = (fs, l) => { const m = (fs || '').match(/((?:\d[A-Z](?:, )?)+)/); return m ? m[1].split(', ').map(x => [+x[0] - 1, l.bokstaver.indexOf(x[1])]) : []; };
+      const par = parAv(b0.facit, listor[0] || { bokstaver: [] });
+      // provets exempel ("En korrekt kombination är: 1:B:X", NP vt16:3): exempelraden står ifylld och räknas inte
+      const ex = elev.match(/(\d):([A-Z])(?::([A-Z]))?\b/);
+      const extra = listor.slice(1).map((l, k) => { const p = parAv(b0.facitAlla[k + 1], l);
+        kolla(p.length === numrerad.length, `uppgift ${u.nr}: facit för lista ${k + 2} har ${p.length} par`);
+        return { typ: 'uppgift', id: `${id}-${k + 2}`, slag: 'matchning', alternativ: numrerad.map(stil),
+          rader: l.texter.map((x, j) => Object.assign({ etikett: `${l.bokstaver[j]}.`, text: stil(x), svar: (p.find(q => q[1] === j) || [-1])[0] },
+            ex && ex[3] === l.bokstaver[j] ? { exempel: true } : {})) }; });
+      kolla(par.length === numrerad.length && numrerad.length, `uppgift ${u.nr}: facit har ${par.length} par men listan ${numrerad.length} rader`);
+      const dubbel = new Set(par.map(p => p[1])).size < par.length;
+      const parBlock = dubbel
+        // ett alternativ två gånger: kolumn-kryss, raderna 1–4 och kolumnerna A–C
+        ? { typ: 'uppgift', id: sarskilt ? `${id}-a` : id, slag: 'kryss', kolumner: bokstaver.map(stil),
+            rader: numrerad.map((x, k) => ({ etikett: `${k + 1}.`, text: stil(x), svar: (par.find(p => p[0] === k) || [])[1] })) }
+        : { typ: 'uppgift', id: sarskilt ? `${id}-a` : id, slag: 'matchning', alternativ: numrerad.map(stil),
+            rader: bokstaver.map((x, k) => Object.assign({ etikett: `${listor[0].bokstaver[k]}.`, text: stil(x), svar: (par.find(p => p[1] === k) || [-1])[0] },
+              ex && ex[2] === listor[0].bokstaver[k] ? { exempel: true } : {})) };
+      if (!dubbel) kolla(parBlock.rader.length === numrerad.length, `uppgift ${u.nr}: listan A–${String.fromCharCode(64 + bokstaver.length)} och listan 1–${numrerad.length} är inte lika långa`);
+      // paret står där a) står, eller sist i texten
+      const ia = block.findIndex(b => b.del === 'a');
+      block.splice(ia >= 0 ? ia + 1 : block.length, 0, parBlock, ...extra);
+      slag = dubbel ? 'kryss' : 'matchning';
+      if (sarskilt && sarskilt.b) {
+        const g = sarskilt.b.facit(b0.facit);
+        kolla(g, `uppgift ${u.nr}: hittar inte facit b`);
+        const ib2 = block.findIndex(b => b.del === 'b');
+        block.splice(ib2 + 1, 0, { typ: 'uppgift', id: `${id}-b`, slag: 'kryss', kolumner: sarskilt.b.kolumner,
+          rader: numrerad.map((x, k) => ({ etikett: `${k + 1}.`, text: stil(x), svar: g ? g.findIndex(l => l.includes(k + 1)) : -1 })) });
+        slag += '+kryss';
+      }
+    } else {
+      // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
+      const delarna = Object.keys(bed);
+      const kriterium = delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
+      block.push(oppen(id, u.nr, fullPrompt(), kriterium, typ));
+      slag = 'oppen';
+    }
+    // Bilden står före övningsblocket (flervalets bilder A–D, kromatogrammet), som på NP: i källan står den efter frågan
+    const forst = block.findIndex(b => b.typ === 'uppgift' && b.slag !== 'bild');
+    for (let k = block.length - 1; k > forst; k--) if (block[k].slag === 'bild') block.splice(forst, 0, ...block.splice(k, 1));
+    for (const b of block) delete b.del;
+    for (const b of block) if (b.typ === 'uppgift' && b.rader) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));
+    raknat[slag] = (raknat[slag] || 0) + 1;
+    avsnitt.push(Object.assign({ id: `uppgift-${u.nr}`, titel: u.titel }, /^(flerval|kryss)$/.test(slag) ? { till: 'vanster' } : {}, { block }));
+  }
+
+  // Bedömningen står aldrig i boken utanför prompten: ingen rad ur den (de första 40 tecknen) i boken utan prompterna
+  const json = JSON.stringify({ avsnitt }, null, 1), utanPrompt = JSON.stringify({ avsnitt }, (k, v) => k === 'prompt' ? undefined : v);
+  bedomText.join('\n').split('\n').map(r => r.replace(/^\s*- (?:[ECA]|Inget belägg|Facit(?: [a-z])?): /, '').trim()).filter(r => r.length > 30)
+    .forEach(r => kolla(!utanPrompt.includes(r.slice(0, 40)), `bedömningen står i boken: ”${r.slice(0, 40)}…”`));
+  return { uppgifter: uppgifter.length, avsnitt, json, raknat, saknadeBilder };
+}
+
+const iNp = ARG.indexOf('--np'), NPMAPP = iNp >= 0 ? ARG[iNp + 1] : null;
+const bocker = t => [{ kalla: path.join(LEV, t.ova), namn: 'doc/leveranser/plugg/' + t.ova, ut: 'ovningar.js' }]
+  .concat(NPMAPP ? [{ kalla: path.join(NPMAPP, `NP-Materia-${t.nummer}.md`), namn: `NP-Materia-${t.nummer}.md (avskrift ur NP Kemi, ligger inte i repot)`, ut: 'nationella-prov.js', np: true }] : []);
+const utfall = [];
+for (const t of TEMAN) for (const bok of bocker(t)) {
+  const r = bygg(t, bok), ut = path.join(mappAv(t), 'innehall', bok.ut), rel = path.relative(ROT, ut).replace(/\\/g, '/');
+  const text = `/* GENERERAD av verktyg/plugg-uppgifter.js ur ${bok.namn} – skriv inte i den här filen för hand.
+ * Uppgifter-boken till temat: övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar). Facit står
+ * här (rättningen sker i webbläsaren; det är övningar, inte prov) men ritas aldrig. Bedömningen står bara i prompterna. */
+Bok.niva('repetitionsbok', ${r.json});
+`;
+  if (KOLL) {
+    const nu = fs.existsSync(ut) ? fs.readFileSync(ut, 'utf8').replace(/\r\n/g, '\n') : null;
+    kolla(nu === text, `${rel} stämmer inte med källan (kör node verktyg/plugg-uppgifter.js)`);
+  } else if (!fel.length) fs.writeFileSync(ut, text);
+  utfall.push(`${t.mapp}: ${r.uppgifter} uppgifter (${Object.entries(r.raknat).map(([k, v]) => `${k} ${v}`).join(', ')})` +
+    (r.saknadeBilder.length ? `; bilderna saknas än: ${r.saknadeBilder.join(', ')}` : '') + ` → ${rel}`);
+}
+console.log(utfall.join('\n'));
+if (fel.length) { console.error('RÖTT\n  ' + fel.join('\n  ')); process.exitCode = 1; }
+else console.log(KOLL ? 'GRÖNT övningsböckerna stämmer med källorna' : PROV ? 'Skrivet (PROV utan skrivmodell – committas inte).' : 'Skrivet.');

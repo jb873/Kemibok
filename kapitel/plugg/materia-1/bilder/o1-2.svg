@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180" width="440" height="180" role="img" aria-labelledby="t">
+  <title id="t">En porslinsskål med grå stålull på en våg som visar 10,0 g, och samma skål med mörk stålull på vågen som visar 11,4 g</title>
+  <g data-panel="fore">
+  <text x="100" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">Före</text>
+  <path d="M109.18 66.41Q73.96 70.16 94.12 59.47Q114.29 48.78 109.74 59.46Q105.2 70.14 91.71 64.36Q78.22 58.58 105.78 58.23Q133.33 57.88 105.21 63.95Q77.09 70.02 83.53 62.6Q89.97 55.18 109.33 59.98Q128.69 64.79 92.6 64.22Q56.52 63.66 86.95 55.88Q117.39 48.09 108.04 61.07Q98.68 74.04 90.92 65.83Q83.16 57.62 108.78 58.29Q134.41 58.97 105.73 63.88Q77.04 68.8 83.56 58.62Q90.07 48.45 106.27 57.62Q122.46 66.79 92.32 62.3Q62.18 57.8 92.35 55.12Q122.53 52.44 112.72 61.09Q102.91 69.75 94.3 62.12Q85.7 54.5 109.16 60.27Q132.62 66.05 100.19 66.73Q67.76 67.4 89.14 61.1Q110.52 54.8 112.62 63.41Q114.73 72.02 90.48 64.73Q66.22 57.45 95.31 57.13Q124.4 56.82 107.39 63.9Q90.37 70.98 86.7 60.9Q83.03 50.82 109.51 57.81Q135.98 64.79 102.33 63.2Q68.68 61.61 95.06 56.33Q121.45 51.06 111.85 63.88Q102.25 76.7 88.86 67.66" fill="none" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" data-stalull="gra"/>
+  <path d="M40 70Q44 106 100 106Q156 106 160 70Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="skal"/>
+  <rect x="76" y="104" width="48" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-del="skalfot"/>
+  <rect x="30" y="110" width="140" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="vagplatta"/>
+  <rect x="20" y="116" width="160" height="56" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-del="vag"/>
+  <rect x="54" y="128" width="92" height="30" fill="none" rx="3" stroke="#2d4a35" stroke-width="1.3" data-del="display"/>
+  <text x="100" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-massa="10,0">10,0 g</text>
+  </g>
+  <g data-panel="efter">
+  <text x="340" y="26" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">Efter</text>
+  <path d="M349.18 66.41Q313.96 70.16 334.12 59.47Q354.29 48.78 349.74 59.46Q345.2 70.14 331.71 64.36Q318.22 58.58 345.78 58.23Q373.33 57.88 345.21 63.95Q317.09 70.02 323.53 62.6Q329.97 55.18 349.33 59.98Q368.69 64.79 332.6 64.22Q296.52 63.66 326.95 55.88Q357.39 48.09 348.04 61.07Q338.68 74.04 330.92 65.83Q323.16 57.62 348.78 58.29Q374.41 58.97 345.73 63.88Q317.04 68.8 323.56 58.62Q330.07 48.45 346.27 57.62Q362.46 66.79 332.32 62.3Q302.18 57.8 332.35 55.12Q362.53 52.44 352.72 61.09Q342.91 69.75 334.3 62.12Q325.7 54.5 349.16 60.27Q372.62 66.05 340.19 66.73Q307.76 67.4 329.14 61.1Q350.52 54.8 352.62 63.41Q354.73 72.02 330.48 64.73Q306.22 57.45 335.31 57.13Q364.4 56.82 347.39 63.9Q330.37 70.98 326.7 60.9Q323.03 50.82 349.51 57.81Q375.98 64.79 342.33 63.2Q308.68 61.61 335.06 56.33Q361.45 51.06 351.85 63.88Q342.25 76.7 328.86 67.66" fill="none" stroke="#3a3a3a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" data-stalull="mork"/>
+  <path d="M280 70Q284 106 340 106Q396 106 400 70Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="skal"/>
+  <rect x="316" y="104" width="48" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-del="skalfot"/>
+  <rect x="270" y="110" width="140" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="vagplatta"/>
+  <rect x="260" y="116" width="160" height="56" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-del="vag"/>
+  <rect x="294" y="128" width="92" height="30" fill="none" rx="3" stroke="#2d4a35" stroke-width="1.3" data-del="display"/>
+  <text x="340" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-massa="11,4">11,4 g</text>
+  </g>
+  <line x1="194" y1="88" x2="236" y2="88" stroke="#2d4a35" stroke-width="2.5" stroke-linecap="round" data-del="pil"/>
+  <polygon points="246,88 236,93 236,83" fill="#2d4a35" data-del="pil"/>
+</svg>

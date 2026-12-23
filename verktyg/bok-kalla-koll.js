@@ -1,5 +1,7 @@
-// bok-kalla-koll.js – grinden för kopian av bokskalet: varje fil i js/bok/ har md5 som i js/bok/KALLA.md, och mappen har
+// bok-kalla-koll.js – grinden för kopiorna av bokskalet: varje fil i js/bok/ har md5 som i js/bok/KALLA.md, och mappen har
 // inga andra filer än de som står där (utom KALLA.md själv och licenserna). Kopian ändras aldrig här (KALLA.md).
+// Samma prov för js/bok-plugg/, kopian av Samhällsbokens bokskal som bara Plugg inför slutprov använder (Joachim
+// 2026-12-23, js/bok-plugg/KALLA.md).
 //
 //   node verktyg/bok-kalla-koll.js             slutkod 0 om kopian är orörd, annars 1 och filerna som skiljer
 //   node verktyg/bok-kalla-koll.js --negativ   prövar att grinden fäller: en ändrad, en saknad och en extra fil
@@ -7,6 +9,7 @@
 'use strict';
 const fs = require('fs'), path = require('path'), os = require('os'), crypto = require('crypto');
 const ROT = path.join(__dirname, '..'), BOK = path.join(ROT, 'js', 'bok');
+const KOPIOR = ['bok', 'bok-plugg'];
 
 // Summan för filen som den ligger i git: textfilerna med LF (git kan checka ut dem med CRLF), typsnitten byte för byte.
 const BINAR = /\.(ttf|otf|woff2?)$/i;
@@ -55,7 +58,9 @@ if (process.argv.includes('--negativ')) {
   }
   process.exitCode = ok ? 0 : 1;
 } else {
-  const fel = prova(BOK);
-  if (fel.length) { console.log('RÖTT  js/bok/ skiljer sig från KALLA.md:\n  ' + fel.join('\n  ')); process.exitCode = 1; }
-  else console.log(`GRÖNT js/bok/ är orörd: ${tabell(fs.readFileSync(path.join(BOK, 'KALLA.md'), 'utf8')).length} filer med md5 som i KALLA.md`);
+  for (const namn of KOPIOR) {
+    const mapp = path.join(ROT, 'js', namn), fel = prova(mapp);
+    if (fel.length) { console.log(`RÖTT  js/${namn}/ skiljer sig från KALLA.md:\n  ` + fel.join('\n  ')); process.exitCode = 1; }
+    else console.log(`GRÖNT js/${namn}/ är orörd: ${tabell(fs.readFileSync(path.join(mapp, 'KALLA.md'), 'utf8')).length} filer med md5 som i KALLA.md`);
+  }
 }

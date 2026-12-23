@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" width="440" height="224" role="img" aria-labelledby="t">
+  <title id="t">Koppar som lager av positiva metalljoner med fria elektroner emellan, och koksalt som ett mönster av omväxlande natriumjoner och kloridjoner</title>
+  <rect x="8" y="6" width="262" height="100" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="koppar"/>
+  <rect x="8" y="118" width="262" height="100" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="koksalt"/>
+  <circle cx="47.61" cy="42.89" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e1"/>
+  <circle cx="111.56" cy="40.07" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e2"/>
+  <circle cx="139.52" cy="41.74" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e3"/>
+  <circle cx="166.28" cy="40.91" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e4"/>
+  <circle cx="230.8" cy="42.03" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e5"/>
+  <circle cx="79.33" cy="71.65" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e6"/>
+  <circle cx="139.64" cy="71.96" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e7"/>
+  <circle cx="199.91" cy="71.04" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-ruta="koppar" data-enhet="e8"/>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-0" data-lager="0">
+  <circle cx="34" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M29.4 26H38.6M34 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-1" data-lager="0">
+  <circle cx="64" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M59.4 26H68.6M64 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-2" data-lager="0">
+  <circle cx="94" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M89.4 26H98.6M94 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-3" data-lager="0">
+  <circle cx="124" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 26H128.6M124 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-4" data-lager="0">
+  <circle cx="154" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M149.4 26H158.6M154 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-5" data-lager="0">
+  <circle cx="184" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M179.4 26H188.6M184 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-6" data-lager="0">
+  <circle cx="214" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M209.4 26H218.6M214 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j0-7" data-lager="0">
+  <circle cx="244" cy="26" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M239.4 26H248.6M244 21.4V30.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-0" data-lager="1">
+  <circle cx="34" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M29.4 56H38.6M34 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-1" data-lager="1">
+  <circle cx="64" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M59.4 56H68.6M64 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-2" data-lager="1">
+  <circle cx="94" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M89.4 56H98.6M94 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-3" data-lager="1">
+  <circle cx="124" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 56H128.6M124 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-4" data-lager="1">
+  <circle cx="154" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M149.4 56H158.6M154 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-5" data-lager="1">
+  <circle cx="184" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M179.4 56H188.6M184 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-6" data-lager="1">
+  <circle cx="214" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M209.4 56H218.6M214 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j1-7" data-lager="1">
+  <circle cx="244" cy="56" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M239.4 56H248.6M244 51.4V60.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-0" data-lager="2">
+  <circle cx="34" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M29.4 86H38.6M34 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-1" data-lager="2">
+  <circle cx="64" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M59.4 86H68.6M64 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-2" data-lager="2">
+  <circle cx="94" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M89.4 86H98.6M94 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-3" data-lager="2">
+  <circle cx="124" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.4 86H128.6M124 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-4" data-lager="2">
+  <circle cx="154" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M149.4 86H158.6M154 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-5" data-lager="2">
+  <circle cx="184" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M179.4 86H188.6M184 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-6" data-lager="2">
+  <circle cx="214" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M209.4 86H218.6M214 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koppar" data-enhet="j2-7" data-lager="2">
+  <circle cx="244" cy="86" r="10" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M239.4 86H248.6M244 81.4V90.6" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j0-0" data-rad="0" data-kol="0">
+  <circle cx="41" cy="140" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M37.32 140H44.68M41 136.32V143.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j0-1" data-rad="0" data-kol="1">
+  <circle cx="69" cy="140" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M63.94 140H74.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j0-2" data-rad="0" data-kol="2">
+  <circle cx="97" cy="140" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M93.32 140H100.68M97 136.32V143.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j0-3" data-rad="0" data-kol="3">
+  <circle cx="125" cy="140" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.94 140H130.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j0-4" data-rad="0" data-kol="4">
+  <circle cx="153" cy="140" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M149.32 140H156.68M153 136.32V143.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j0-5" data-rad="0" data-kol="5">
+  <circle cx="181" cy="140" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M175.94 140H186.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j0-6" data-rad="0" data-kol="6">
+  <circle cx="209" cy="140" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M205.32 140H212.68M209 136.32V143.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j0-7" data-rad="0" data-kol="7">
+  <circle cx="237" cy="140" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M231.94 140H242.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j1-0" data-rad="1" data-kol="0">
+  <circle cx="41" cy="168" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M35.94 168H46.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j1-1" data-rad="1" data-kol="1">
+  <circle cx="69" cy="168" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M65.32 168H72.68M69 164.32V171.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j1-2" data-rad="1" data-kol="2">
+  <circle cx="97" cy="168" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M91.94 168H102.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j1-3" data-rad="1" data-kol="3">
+  <circle cx="125" cy="168" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M121.32 168H128.68M125 164.32V171.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j1-4" data-rad="1" data-kol="4">
+  <circle cx="153" cy="168" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M147.94 168H158.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j1-5" data-rad="1" data-kol="5">
+  <circle cx="181" cy="168" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M177.32 168H184.68M181 164.32V171.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j1-6" data-rad="1" data-kol="6">
+  <circle cx="209" cy="168" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M203.94 168H214.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j1-7" data-rad="1" data-kol="7">
+  <circle cx="237" cy="168" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M233.32 168H240.68M237 164.32V171.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j2-0" data-rad="2" data-kol="0">
+  <circle cx="41" cy="196" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M37.32 196H44.68M41 192.32V199.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j2-1" data-rad="2" data-kol="1">
+  <circle cx="69" cy="196" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M63.94 196H74.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j2-2" data-rad="2" data-kol="2">
+  <circle cx="97" cy="196" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M93.32 196H100.68M97 192.32V199.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j2-3" data-rad="2" data-kol="3">
+  <circle cx="125" cy="196" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M119.94 196H130.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j2-4" data-rad="2" data-kol="4">
+  <circle cx="153" cy="196" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M149.32 196H156.68M153 192.32V199.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j2-5" data-rad="2" data-kol="5">
+  <circle cx="181" cy="196" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M175.94 196H186.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="koksalt" data-enhet="j2-6" data-rad="2" data-kol="6">
+  <circle cx="209" cy="196" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M205.32 196H212.68M209 192.32V199.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="koksalt" data-enhet="j2-7" data-rad="2" data-kol="7">
+  <circle cx="237" cy="196" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M231.94 196H242.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <text x="286" y="32" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start" data-namn="koppar">koppar</text>
+  <g data-jon="+" data-forklaring="1">
+  <circle cx="295" cy="58" r="9" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M290.86 58H299.14M295 53.86V62.14" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <text x="310" y="63" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">metalljon</text>
+  <circle cx="295" cy="84" r="3.2" fill="#5a9668" stroke="#2d4a35" stroke-width="0.6" data-fri="1" data-forklaring="1"/>
+  <text x="310" y="89" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">fri elektron</text>
+  <text x="286" y="144" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" text-anchor="start" data-namn="koksalt">koksalt</text>
+  <g data-jon="+" data-forklaring="1">
+  <circle cx="295" cy="170" r="8" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M291.32 170H298.68M295 166.32V173.68" stroke="#2d4a35" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <text x="310" y="175" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">natriumjon</text>
+  <g data-jon="−" data-forklaring="1">
+  <circle cx="295" cy="198" r="11" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.2" class="jon"/>
+  <path d="M289.94 198H300.06" stroke="#2d4a35" stroke-width="1.87" stroke-linecap="round"/>
+  </g>
+  <text x="310" y="203" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">kloridjon</text>
+</svg>

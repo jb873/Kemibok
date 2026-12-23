@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="440" height="246" role="img" aria-labelledby="t">
+  <title id="t">Faktaruta: en bägare med en blandning av natriumklorid och stearin i pulverform, en modell av en natriumkloridkristall av natriumjoner och kloridjoner, och en modell av en stearinmolekyl</title>
+  <rect x="2" y="2" width="436" height="242" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="faktaruta"/>
+  <text x="14" y="24" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-rubrik="fakta">Fakta</text>
+  <text x="112" y="64" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="blandning">Blandning av natriumklorid</text>
+  <text x="112" y="81" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="blandning">och stearin i ett kärl.</text>
+  <path d="M80 92Q78 88 74 87M80 92V146Q80 152 86 152H138Q144 152 144 146V92" fill="none" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" data-del="bagare"/>
+  <path d="M82 150V136Q90 124 100 128Q108 118 118 124Q128 120 134 128Q140 128 142 134V150Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-del="pulver"/>
+  <text x="318" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="kristall">Förenklad modell av</text>
+  <text x="318" y="39" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="kristall">en natriumkloridkristall.</text>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j0-0" data-rad="0" data-kol="0">
+  <circle cx="231" cy="67.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M228.24 67.75H233.76M231 64.99V70.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j0-1" data-rad="0" data-kol="1">
+  <circle cx="248.5" cy="67.75" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M244.59 67.75H252.41" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j0-2" data-rad="0" data-kol="2">
+  <circle cx="266" cy="67.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M263.24 67.75H268.76M266 64.99V70.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j0-3" data-rad="0" data-kol="3">
+  <circle cx="283.5" cy="67.75" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M279.59 67.75H287.41" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j0-4" data-rad="0" data-kol="4">
+  <circle cx="301" cy="67.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M298.24 67.75H303.76M301 64.99V70.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j1-0" data-rad="1" data-kol="0">
+  <circle cx="231" cy="85.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M227.09 85.25H234.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j1-1" data-rad="1" data-kol="1">
+  <circle cx="248.5" cy="85.25" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M245.74 85.25H251.26M248.5 82.49V88.01" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j1-2" data-rad="1" data-kol="2">
+  <circle cx="266" cy="85.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M262.09 85.25H269.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j1-3" data-rad="1" data-kol="3">
+  <circle cx="283.5" cy="85.25" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M280.74 85.25H286.26M283.5 82.49V88.01" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j1-4" data-rad="1" data-kol="4">
+  <circle cx="301" cy="85.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M297.09 85.25H304.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j2-0" data-rad="2" data-kol="0">
+  <circle cx="231" cy="102.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M228.24 102.75H233.76M231 99.99V105.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j2-1" data-rad="2" data-kol="1">
+  <circle cx="248.5" cy="102.75" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M244.59 102.75H252.41" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j2-2" data-rad="2" data-kol="2">
+  <circle cx="266" cy="102.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M263.24 102.75H268.76M266 99.99V105.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j2-3" data-rad="2" data-kol="3">
+  <circle cx="283.5" cy="102.75" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M279.59 102.75H287.41" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j2-4" data-rad="2" data-kol="4">
+  <circle cx="301" cy="102.75" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M298.24 102.75H303.76M301 99.99V105.51" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j3-0" data-rad="3" data-kol="0">
+  <circle cx="231" cy="120.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M227.09 120.25H234.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j3-1" data-rad="3" data-kol="1">
+  <circle cx="248.5" cy="120.25" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M245.74 120.25H251.26M248.5 117.49V123.01" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j3-2" data-rad="3" data-kol="2">
+  <circle cx="266" cy="120.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M262.09 120.25H269.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-ruta="kristall" data-enhet="j3-3" data-rad="3" data-kol="3">
+  <circle cx="283.5" cy="120.25" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M280.74 120.25H286.26M283.5 117.49V123.01" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="−" data-ruta="kristall" data-enhet="j3-4" data-rad="3" data-kol="4">
+  <circle cx="301" cy="120.25" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M297.09 120.25H304.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g data-jon="+" data-forklaring="1">
+  <circle cx="326" cy="76" r="6" fill="#e8d6a6" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M323.24 76H328.76M326 73.24V78.76" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <text x="338" y="81" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">= Natriumjon</text>
+  <g data-jon="−" data-forklaring="1">
+  <circle cx="326" cy="102" r="8.5" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" class="jon"/>
+  <path d="M322.09 102H329.91" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <text x="338" y="107" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">= Kloridjon</text>
+  <text x="300" y="150" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="stearin">Förenklad modell av</text>
+  <text x="300" y="167" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="stearin">en stearinmolekyl.</text>
+  <g data-molekyl="stearin" data-ruta="stearin" data-enhet="stearin">
+  <line x1="158.8" y1="205" x2="158.8" y2="190" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" data-bind="0-1-2"/>
+  <line x1="161.2" y1="205" x2="161.2" y2="190" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" data-bind="0-1-2"/>
+  <line x1="160" y1="205" x2="147" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="0-2-1"/>
+  <line x1="147" y1="219" x2="137" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="2-3-1"/>
+  <line x1="160" y1="205" x2="175.4" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="0-4-1"/>
+  <line x1="175.4" y1="219" x2="180.57" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="4-5-1"/>
+  <line x1="175.4" y1="219" x2="170.23" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="4-6-1"/>
+  <line x1="175.4" y1="219" x2="190.8" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="4-7-1"/>
+  <line x1="190.8" y1="205" x2="185.63" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="7-8-1"/>
+  <line x1="190.8" y1="205" x2="195.97" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="7-9-1"/>
+  <line x1="190.8" y1="205" x2="206.2" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="7-10-1"/>
+  <line x1="206.2" y1="219" x2="211.37" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="10-11-1"/>
+  <line x1="206.2" y1="219" x2="201.03" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="10-12-1"/>
+  <line x1="206.2" y1="219" x2="221.6" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="10-13-1"/>
+  <line x1="221.6" y1="205" x2="216.43" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="13-14-1"/>
+  <line x1="221.6" y1="205" x2="226.77" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="13-15-1"/>
+  <line x1="221.6" y1="205" x2="237" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="13-16-1"/>
+  <line x1="237" y1="219" x2="242.17" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="16-17-1"/>
+  <line x1="237" y1="219" x2="231.83" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="16-18-1"/>
+  <line x1="237" y1="219" x2="252.4" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="16-19-1"/>
+  <line x1="252.4" y1="205" x2="247.23" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="19-20-1"/>
+  <line x1="252.4" y1="205" x2="257.57" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="19-21-1"/>
+  <line x1="252.4" y1="205" x2="267.8" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="19-22-1"/>
+  <line x1="267.8" y1="219" x2="272.97" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="22-23-1"/>
+  <line x1="267.8" y1="219" x2="262.63" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="22-24-1"/>
+  <line x1="267.8" y1="219" x2="283.2" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="22-25-1"/>
+  <line x1="283.2" y1="205" x2="278.03" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="25-26-1"/>
+  <line x1="283.2" y1="205" x2="288.37" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="25-27-1"/>
+  <line x1="283.2" y1="205" x2="298.6" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="25-28-1"/>
+  <line x1="298.6" y1="219" x2="303.77" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="28-29-1"/>
+  <line x1="298.6" y1="219" x2="293.43" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="28-30-1"/>
+  <line x1="298.6" y1="219" x2="314" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="28-31-1"/>
+  <line x1="314" y1="205" x2="308.83" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="31-32-1"/>
+  <line x1="314" y1="205" x2="319.17" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="31-33-1"/>
+  <line x1="314" y1="205" x2="329.4" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="31-34-1"/>
+  <line x1="329.4" y1="219" x2="334.57" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="34-35-1"/>
+  <line x1="329.4" y1="219" x2="324.23" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="34-36-1"/>
+  <line x1="329.4" y1="219" x2="344.8" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="34-37-1"/>
+  <line x1="344.8" y1="205" x2="339.63" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="37-38-1"/>
+  <line x1="344.8" y1="205" x2="349.97" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="37-39-1"/>
+  <line x1="344.8" y1="205" x2="360.2" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="37-40-1"/>
+  <line x1="360.2" y1="219" x2="365.37" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="40-41-1"/>
+  <line x1="360.2" y1="219" x2="355.03" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="40-42-1"/>
+  <line x1="360.2" y1="219" x2="375.6" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="40-43-1"/>
+  <line x1="375.6" y1="205" x2="370.43" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="43-44-1"/>
+  <line x1="375.6" y1="205" x2="380.77" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="43-45-1"/>
+  <line x1="375.6" y1="205" x2="391" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="43-46-1"/>
+  <line x1="391" y1="219" x2="396.17" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="46-47-1"/>
+  <line x1="391" y1="219" x2="385.83" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="46-48-1"/>
+  <line x1="391" y1="219" x2="406.4" y2="205" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="46-49-1"/>
+  <line x1="406.4" y1="205" x2="401.23" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="49-50-1"/>
+  <line x1="406.4" y1="205" x2="411.57" y2="197.03" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="49-51-1"/>
+  <line x1="406.4" y1="205" x2="421.8" y2="219" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="49-52-1"/>
+  <line x1="421.8" y1="219" x2="426.97" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="52-53-1"/>
+  <line x1="421.8" y1="219" x2="416.63" y2="226.97" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="52-54-1"/>
+  <line x1="421.8" y1="219" x2="431.09" y2="217.02" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-bind="52-55-1"/>
+  <circle cx="160" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="0"/>
+  <circle cx="160" cy="190" r="4.1" fill="#C0392B" stroke="#2d4a35" stroke-width="0.8" data-atom="O" data-i="1"/>
+  <circle cx="147" cy="219" r="4.1" fill="#C0392B" stroke="#2d4a35" stroke-width="0.8" data-atom="O" data-i="2"/>
+  <circle cx="137" cy="219" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="3"/>
+  <circle cx="175.4" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="4"/>
+  <circle cx="180.57" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="5"/>
+  <circle cx="170.23" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="6"/>
+  <circle cx="190.8" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="7"/>
+  <circle cx="185.63" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="8"/>
+  <circle cx="195.97" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="9"/>
+  <circle cx="206.2" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="10"/>
+  <circle cx="211.37" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="11"/>
+  <circle cx="201.03" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="12"/>
+  <circle cx="221.6" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="13"/>
+  <circle cx="216.43" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="14"/>
+  <circle cx="226.77" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="15"/>
+  <circle cx="237" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="16"/>
+  <circle cx="242.17" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="17"/>
+  <circle cx="231.83" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="18"/>
+  <circle cx="252.4" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="19"/>
+  <circle cx="247.23" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="20"/>
+  <circle cx="257.57" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="21"/>
+  <circle cx="267.8" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="22"/>
+  <circle cx="272.97" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="23"/>
+  <circle cx="262.63" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="24"/>
+  <circle cx="283.2" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="25"/>
+  <circle cx="278.03" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="26"/>
+  <circle cx="288.37" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="27"/>
+  <circle cx="298.6" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="28"/>
+  <circle cx="303.77" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="29"/>
+  <circle cx="293.43" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="30"/>
+  <circle cx="314" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="31"/>
+  <circle cx="308.83" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="32"/>
+  <circle cx="319.17" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="33"/>
+  <circle cx="329.4" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="34"/>
+  <circle cx="334.57" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="35"/>
+  <circle cx="324.23" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="36"/>
+  <circle cx="344.8" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="37"/>
+  <circle cx="339.63" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="38"/>
+  <circle cx="349.97" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="39"/>
+  <circle cx="360.2" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="40"/>
+  <circle cx="365.37" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="41"/>
+  <circle cx="355.03" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="42"/>
+  <circle cx="375.6" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="43"/>
+  <circle cx="370.43" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="44"/>
+  <circle cx="380.77" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="45"/>
+  <circle cx="391" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="46"/>
+  <circle cx="396.17" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="47"/>
+  <circle cx="385.83" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="48"/>
+  <circle cx="406.4" cy="205" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="49"/>
+  <circle cx="401.23" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="50"/>
+  <circle cx="411.57" cy="197.03" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="51"/>
+  <circle cx="421.8" cy="219" r="4.3" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-atom="C" data-i="52"/>
+  <circle cx="426.97" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="53"/>
+  <circle cx="416.63" cy="226.97" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="54"/>
+  <circle cx="431.09" cy="217.02" r="2.9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-atom="H" data-i="55"/>
+  </g>
+  <circle cx="18" cy="187" r="5.8" fill="#3a3a3a" stroke="#2d4a35" stroke-width="0.8" data-forklaring="C"/>
+  <text x="30" y="192" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">= Kolatom</text>
+  <circle cx="18" cy="207" r="4.4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-forklaring="H"/>
+  <text x="30" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">= Väteatom</text>
+  <circle cx="18" cy="227" r="5.6" fill="#C0392B" stroke="#2d4a35" stroke-width="0.8" data-forklaring="O"/>
+  <text x="30" y="232" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">= Syreatom</text>
+  <line x1="126" y1="133" x2="218.25" y2="106" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="linje-kristall"/>
+  <line x1="110" y1="140" x2="150" y2="182" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="linje-stearin"/>
+</svg>

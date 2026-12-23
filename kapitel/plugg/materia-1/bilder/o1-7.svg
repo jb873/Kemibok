@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" width="440" height="238" role="img" aria-labelledby="t">
+  <title id="t">Skalmodeller av en natriumatom (11 protoner, elektronerna 2, 8, 1) och en neonatom (10 protoner, elektronerna 2, 8)</title>
+  <g data-atomslag="Natrium" data-skal="2,8,1" aria-label="natriumatom">
+    <circle class="bana" cx="112" cy="99" r="40" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="112" cy="99" r="62" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="112" cy="99" r="84" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="88.6" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="neutron" cx="135.4" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="135.4" cy="90.89" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M132.8 90.89H138M135.4 88.29V93.49" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="88.6" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="93.28" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M90.68 99H95.88M93.28 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="102.64" cy="115.21" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="121.36" cy="115.21" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M118.76 115.21H123.96M121.36 112.61V117.81" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="130.72" cy="99" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="121.36" cy="82.79" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M118.76 82.79H123.96M121.36 80.19V85.39" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="102.64" cy="82.79" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="97.96" cy="107.11" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M95.36 107.11H100.56M97.96 104.51V109.71" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="126.04" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="126.04" cy="90.89" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M123.44 90.89H128.64M126.04 88.29V93.49" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="97.96" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="112" cy="115.21" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M109.4 115.21H114.6M112 112.61V117.81" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="112" cy="82.79" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="102.64" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M100.04 99H105.24M102.64 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="107.32" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="116.68" cy="107.11" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M114.08 107.11H119.28M116.68 104.51V109.71" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="121.36" cy="99" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="116.68" cy="90.89" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M114.08 90.89H119.28M116.68 88.29V93.49" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="107.32" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="112" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M109.4 99H114.6M112 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="40" cx="112" cy="59" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M108.75 59H115.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="40" cx="112" cy="139" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M108.75 139H115.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="135.73" cy="41.72" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M132.48 41.72H138.98" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="169.28" cy="75.27" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M166.03 75.27H172.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="169.28" cy="122.73" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M166.03 122.73H172.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="135.73" cy="156.28" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M132.48 156.28H138.98" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="88.27" cy="156.28" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M85.02 156.28H91.52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="54.72" cy="122.73" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M51.47 122.73H57.97" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="54.72" cy="75.27" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M51.47 75.27H57.97" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="88.27" cy="41.72" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M85.02 41.72H91.52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="84" cx="112" cy="15" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M108.75 15H115.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="112" y="213.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-under="Natrium"><tspan font-weight="bold">Natrium</tspan> 2, 8, 1</text>
+  <text x="112" y="232.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Natrium">11 protoner</text>
+  <g data-atomslag="Neon" data-skal="2,8" aria-label="neonatom">
+    <circle class="bana" cx="328" cy="99" r="40" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="bana" cx="328" cy="99" r="62" fill="none" stroke="#2d4a35" stroke-width="3"/>
+    <circle class="neutron" cx="304.6" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="309.28" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M306.68 99H311.88M309.28 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="318.64" cy="115.21" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="337.36" cy="115.21" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M334.76 115.21H339.96M337.36 112.61V117.81" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="346.72" cy="99" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="337.36" cy="82.79" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M334.76 82.79H339.96M337.36 80.19V85.39" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="318.64" cy="82.79" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="313.96" cy="107.11" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M311.36 107.11H316.56M313.96 104.51V109.71" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="342.04" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="342.04" cy="90.89" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M339.44 90.89H344.64M342.04 88.29V93.49" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="313.96" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="328" cy="115.21" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M325.4 115.21H330.6M328 112.61V117.81" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="328" cy="82.79" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="318.64" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M316.04 99H321.24M318.64 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="323.32" cy="107.11" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="332.68" cy="107.11" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M330.08 107.11H335.28M332.68 104.51V109.71" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="337.36" cy="99" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="332.68" cy="90.89" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M330.08 90.89H335.28M332.68 88.29V93.49" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="323.32" cy="90.89" r="5.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="328" cy="99" r="5.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M325.4 99H330.6M328 96.4V101.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="40" cx="328" cy="59" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M324.75 59H331.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="40" cx="328" cy="139" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M324.75 139H331.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="351.73" cy="41.72" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M348.48 41.72H354.98" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="385.28" cy="75.27" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M382.03 75.27H388.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="385.28" cy="122.73" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M382.03 122.73H388.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="351.73" cy="156.28" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M348.48 156.28H354.98" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="304.27" cy="156.28" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M301.02 156.28H307.52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="270.72" cy="122.73" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M267.47 122.73H273.97" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="270.72" cy="75.27" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M267.47 75.27H273.97" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="62" cx="304.27" cy="41.72" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M301.02 41.72H307.52" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="328" y="213.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-under="Neon"><tspan font-weight="bold">Neon</tspan> 2, 8</text>
+  <text x="328" y="232.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-under="Neon">10 protoner</text>
+</svg>

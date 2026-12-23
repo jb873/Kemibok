@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 234" width="440" height="234" role="img" aria-labelledby="t">
+  <title id="t">Kromatogram med fyra kolumner: pennorna A, B och C och den okända pennan X, med färgade fläckar på olika höjd över startlinjen</title>
+  <rect x="40" y="10" width="300" height="216" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-del="papper"/>
+  <line x1="48" y1="190" x2="332" y2="190" stroke="#8A8A8A" stroke-width="1.4" stroke-linecap="round" data-startlinje="1"/>
+  <text x="348" y="195" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">startlinje</text>
+  <g data-kolumn="A">
+  <ellipse cx="77.5" cy="58" rx="9" ry="6.5" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="58"/>
+  <text x="77.5" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  </g>
+  <g data-kolumn="B">
+  <ellipse cx="152.5" cy="160" rx="9" ry="6.5" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="gul" data-hojd="160"/>
+  <ellipse cx="152.5" cy="58" rx="9" ry="6.5" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="58"/>
+  <text x="152.5" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  </g>
+  <g data-kolumn="C">
+  <ellipse cx="227.5" cy="116" rx="9" ry="6.5" fill="#C0392B" stroke="#2d4a35" stroke-width="0.6" data-flack="rod" data-hojd="116"/>
+  <text x="227.5" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  </g>
+  <g data-kolumn="X">
+  <ellipse cx="302.5" cy="160" rx="9" ry="6.5" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="gul" data-hojd="160"/>
+  <ellipse cx="302.5" cy="58" rx="9" ry="6.5" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="58"/>
+  <text x="302.5" y="216" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="X">X</text>
+  </g>
+</svg>

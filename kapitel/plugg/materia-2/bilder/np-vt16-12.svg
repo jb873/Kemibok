@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 256" width="440" height="256" role="img" aria-labelledby="t">
+  <title id="t">Faktaruta Kemisk rening i fyra steg: avloppsvatten med fosfatjoner, ett vattenprov hälls i en bägare, järnklorid tillsätts, och en fällning bildas och sjunker till botten</title>
+  <rect x="2" y="2" width="436" height="252" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="faktaruta"/>
+  <text x="14" y="24" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" text-anchor="start" data-rubrik="fakta">Fakta</text>
+  <text x="14" y="42" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="start" data-rubrik="rening">Kemisk rening</text>
+  <g data-steg="1">
+  <rect x="10" y="48" width="192" height="90" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.2" data-ruta-steg="1"/>
+  <text x="18" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">Avloppsvatten</text>
+  <text x="18" y="85" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">som innehåller</text>
+  <text x="18" y="102" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">fosfatjoner.</text>
+  <path d="M144 128L188 128L181.7 114L150.3 114Z" fill="#d9bf8c" data-vatska="steg1"/>
+  <path d="M162 68L162 88L144 128L188 128L170 88L170 68" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="kolv-steg1"/>
+  </g>
+  <g data-steg="2">
+  <rect x="238" y="48" width="192" height="90" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.2" data-ruta-steg="2"/>
+  <text x="246" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">Vattenprov från</text>
+  <text x="246" y="85" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">avloppsvatten.</text>
+  <rect x="397" y="120" width="28" height="7" fill="#d9bf8c" data-vatska="steg2"/>
+  <path d="M393 92L396 96V125Q396 128 399 128H423Q426 128 426 125V94" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="bagare-steg2"/>
+  <path d="M388.25 84.52L387.04 87.13L357.37 86.01L362.85 74.27Z" fill="#d9bf8c" data-vatska="steg2-kolv"/>
+  <path d="M401.22 87.39L389.47 81.91L369.54 59.91L357.37 86.01L387.04 87.13L398.78 92.61" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="kolv-steg2-kolv"/>
+  <line x1="401" y1="92" x2="402" y2="119" stroke="#d9bf8c" stroke-width="2.2" stroke-linecap="round" data-del="strale"/>
+  </g>
+  <g data-steg="3">
+  <rect x="10" y="158" width="192" height="90" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.2" data-ruta-steg="3"/>
+  <text x="18" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">Järnklorid</text>
+  <text x="18" y="195" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">tillsätts i</text>
+  <text x="18" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">vattenprov.</text>
+  <rect x="149" y="218" width="34" height="19" fill="#d9bf8c" data-vatska="steg3"/>
+  <path d="M145 200L148 204V235Q148 238 151 238H181Q184 238 184 235V202" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="bagare-steg3"/>
+  <rect x="164" y="172" width="4" height="22" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="pipett"/>
+  <path d="M164 194L166 199L168 194" fill="none" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="pipettspets"/>
+  <ellipse cx="166" cy="168" rx="5" ry="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="gummiblasa"/>
+  <circle cx="166" cy="207" r="1.8" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-del="droppe"/>
+  </g>
+  <g data-steg="4">
+  <rect x="238" y="158" width="192" height="90" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.2" data-ruta-steg="4"/>
+  <text x="246" y="178" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">Fällning i fast</text>
+  <text x="246" y="195" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">form bildas och</text>
+  <text x="246" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">sjunker till</text>
+  <text x="246" y="229" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg-text="1">botten.</text>
+  <rect x="377" y="212" width="34" height="25" fill="#a8c4d8" data-vatska="steg4"/>
+  <path d="M373 192L376 196V235Q376 238 379 238H409Q412 238 412 235V194" fill="none" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="bagare-steg4"/>
+  <path d="M377 237V232Q385 229 394 231Q403 229 411 232V237Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-del="fallning"/>
+  </g>
+  <line x1="206" y1="93" x2="226" y2="93" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="1-2"/>
+  <polygon points="234,93 226,97 226,89" fill="#2d4a35" data-pil="1-2"/>
+  <path d="M334 140V148H106" fill="none" stroke="#2d4a35" stroke-width="2" stroke-linejoin="round" data-pil="2-3"/>
+  <line x1="106" y1="148" x2="106" y2="148" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="2-3"/>
+  <polygon points="106,156 102,148 110,148" fill="#2d4a35" data-pil="2-3"/>
+  <line x1="206" y1="203" x2="226" y2="203" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-pil="3-4"/>
+  <polygon points="234,203 226,207 226,199" fill="#2d4a35" data-pil="3-4"/>
+</svg>

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-labelledby="t">
+  <title id="t">Tre atommodeller med årtal: Thompsons modell (1904), Rutherfords modell (1909) och Bohrs modell (1913)</title>
+  <text x="8" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" text-anchor="start">År</text>
+  <text x="76" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-ar="1904">1904</text>
+  <text x="146" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16">→</text>
+  <text x="220" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-ar="1909">1909</text>
+  <text x="293" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16">→</text>
+  <text x="366" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-ar="1913">1913</text>
+  <g data-modell="thomson">
+  <circle cx="72" cy="100" r="64" fill="none" stroke="#2d4a35" stroke-width="1.6" data-del="atom"/>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p1">
+  <circle cx="49.11" cy="58.46" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M45.71 58.46H52.51M49.11 55.06V61.86" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p2">
+  <circle cx="85.99" cy="53.38" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M82.59 53.38H89.39M85.99 49.98V56.78" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p3">
+  <circle cx="109.3" cy="65.67" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M105.9 65.67H112.7M109.3 62.27V69.07" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p4">
+  <circle cx="27.92" cy="76.26" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M24.52 76.26H31.32M27.92 72.86V79.66" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p5">
+  <circle cx="108.03" cy="84.74" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M104.63 84.74H111.43M108.03 81.34V88.14" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p6">
+  <circle cx="58.86" cy="101.27" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M55.46 101.27H62.26M58.86 97.87V104.67" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p7">
+  <circle cx="32.58" cy="113.14" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M29.18 113.14H35.98M32.58 109.74V116.54" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p8">
+  <circle cx="106.75" cy="113.14" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M103.35 113.14H110.15M106.75 109.74V116.54" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p9">
+  <circle cx="83.44" cy="127.55" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M80.04 127.55H86.84M83.44 124.15V130.95" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p10">
+  <circle cx="52.5" cy="147.47" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M49.1 147.47H55.9M52.5 144.07V150.87" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="+" data-ruta="thomson" data-enhet="p11">
+  <circle cx="94.89" cy="143.66" r="6.8" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="proton"/>
+  <path d="M91.49 143.66H98.29M94.89 140.26V147.06" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e1">
+  <circle cx="66.07" cy="50.83" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M62.67 50.83H69.47" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e2">
+  <circle cx="60.13" cy="77.54" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M56.73 77.54H63.53" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e3">
+  <circle cx="84.29" cy="74.15" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M80.89 74.15H87.69" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e4">
+  <circle cx="41.91" cy="90.68" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M38.51 90.68H45.31" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e5">
+  <circle cx="22.83" cy="95.76" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M19.43 95.76H26.23" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e6">
+  <circle cx="121.59" cy="100.85" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M118.19 100.85H124.99" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e7">
+  <circle cx="85.99" cy="105.51" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M82.59 105.51H89.39" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e8">
+  <circle cx="54.62" cy="119.92" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M51.22 119.92H58.02" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e9">
+  <circle cx="37.25" cy="130.52" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M33.85 130.52H40.65" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e10">
+  <circle cx="111.84" cy="132.64" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M108.44 132.64H115.24" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="thomson" data-enhet="e11">
+  <circle cx="71.58" cy="147.47" r="6.8" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M68.18 147.47H74.98" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g data-modell="rutherford">
+  <path d="M220 162L218.63 161.87L217.26 161.47L215.9 160.81L214.56 159.89L213.25 158.71L211.96 157.28L210.71 155.61L209.5 153.69L208.33 151.55L207.22 149.19L206.15 146.61L205.15 143.84L204.21 140.88L203.34 137.74L202.54 134.45L201.81 131L201.17 127.42L200.6 123.73L200.11 119.93L199.72 116.05L199.4 112.1L199.18 108.09L199.04 104.05L199 100L199.04 95.95L199.18 91.91L199.4 87.9L199.72 83.95L200.11 80.07L200.6 76.27L201.17 72.58L201.81 69L202.54 65.55L203.34 62.26L204.21 59.12L205.15 56.16L206.15 53.39L207.22 50.81L208.33 48.45L209.5 46.31L210.71 44.39L211.96 42.72L213.25 41.29L214.56 40.11L215.9 39.19L217.26 38.53L218.63 38.13L220 38L221.37 38.13L222.74 38.53L224.1 39.19L225.44 40.11L226.75 41.29L228.04 42.72L229.29 44.39L230.5 46.31L231.67 48.45L232.78 50.81L233.85 53.39L234.85 56.16L235.79 59.12L236.66 62.26L237.46 65.55L238.19 69L238.83 72.58L239.4 76.27L239.89 80.07L240.28 83.95L240.6 87.9L240.82 91.91L240.96 95.95L241 100L240.96 104.05L240.82 108.09L240.6 112.1L240.28 116.05L239.89 119.93L239.4 123.73L238.83 127.42L238.19 131L237.46 134.45L236.66 137.74L235.79 140.88L234.85 143.84L233.85 146.61L232.78 149.19L231.67 151.55L230.5 153.69L229.29 155.61L228.04 157.28L226.75 158.71L225.44 159.89L224.1 160.81L222.74 161.47L221.37 161.87Z" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ellips="1"/>
+  <path d="M274.74 129.11L273.98 130.26L272.99 131.28L271.77 132.17L270.33 132.91L268.67 133.52L266.8 133.99L264.74 134.31L262.48 134.48L260.04 134.5L257.43 134.38L254.66 134.11L251.74 133.69L248.68 133.13L245.5 132.43L242.22 131.59L238.83 130.61L235.37 129.5L231.84 128.27L228.26 126.91L224.65 125.44L221.01 123.86L217.37 122.18L213.74 120.41L210.14 118.54L206.58 116.6L203.08 114.58L199.65 112.51L196.31 110.38L193.07 108.2L189.94 105.99L186.95 103.76L184.09 101.5L181.39 99.25L178.85 96.99L176.49 94.75L174.32 92.53L172.34 90.34L170.57 88.2L169.01 86.1L167.66 84.06L166.54 82.1L165.65 80.2L164.99 78.4L164.57 76.68L164.39 75.07L164.44 73.56L164.73 72.17L165.26 70.89L166.02 69.74L167.01 68.72L168.23 67.83L169.67 67.09L171.33 66.48L173.2 66.01L175.26 65.69L177.52 65.52L179.96 65.5L182.57 65.62L185.34 65.89L188.26 66.31L191.32 66.87L194.5 67.57L197.78 68.41L201.17 69.39L204.63 70.5L208.16 71.73L211.74 73.09L215.35 74.56L218.99 76.14L222.63 77.82L226.26 79.59L229.86 81.46L233.42 83.4L236.92 85.42L240.35 87.49L243.69 89.62L246.93 91.8L250.06 94.01L253.05 96.24L255.91 98.5L258.61 100.75L261.15 103.01L263.51 105.25L265.68 107.47L267.66 109.66L269.43 111.8L270.99 113.9L272.34 115.94L273.46 117.9L274.35 119.8L275.01 121.6L275.43 123.32L275.61 124.93L275.56 126.44L275.27 127.83Z" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ellips="2"/>
+  <path d="M274.74 70.89L275.27 72.17L275.56 73.56L275.61 75.07L275.43 76.68L275.01 78.4L274.35 80.2L273.46 82.1L272.34 84.06L270.99 86.1L269.43 88.2L267.66 90.34L265.68 92.53L263.51 94.75L261.15 96.99L258.61 99.25L255.91 101.5L253.05 103.76L250.06 105.99L246.93 108.2L243.69 110.38L240.35 112.51L236.92 114.58L233.42 116.6L229.86 118.54L226.26 120.41L222.63 122.18L218.99 123.86L215.35 125.44L211.74 126.91L208.16 128.27L204.63 129.5L201.17 130.61L197.78 131.59L194.5 132.43L191.32 133.13L188.26 133.69L185.34 134.11L182.57 134.38L179.96 134.5L177.52 134.48L175.26 134.31L173.2 133.99L171.33 133.52L169.67 132.91L168.23 132.17L167.01 131.28L166.02 130.26L165.26 129.11L164.73 127.83L164.44 126.44L164.39 124.93L164.57 123.32L164.99 121.6L165.65 119.8L166.54 117.9L167.66 115.94L169.01 113.9L170.57 111.8L172.34 109.66L174.32 107.47L176.49 105.25L178.85 103.01L181.39 100.75L184.09 98.5L186.95 96.24L189.94 94.01L193.07 91.8L196.31 89.62L199.65 87.49L203.08 85.42L206.58 83.4L210.14 81.46L213.74 79.59L217.37 77.82L221.01 76.14L224.65 74.56L228.26 73.09L231.84 71.73L235.37 70.5L238.83 69.39L242.22 68.41L245.5 67.57L248.68 66.87L251.74 66.31L254.66 65.89L257.43 65.62L260.04 65.5L262.48 65.52L264.74 65.69L266.8 66.01L268.67 66.48L270.33 67.09L271.77 67.83L272.99 68.72L273.98 69.74Z" fill="none" stroke="#2d4a35" stroke-width="1.5" data-ellips="3"/>
+  <circle cx="220" cy="100" r="17" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="karna" data-ruta="rutherford" data-enhet="karna"/>
+  <text x="220" y="105"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#fff" data-karna="11+">11+</text>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e1" data-ellipsnr="1">
+  <circle cx="215.63" cy="160.65" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M212.48 160.65H218.78" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e2" data-ellipsnr="1">
+  <circle cx="204.89" cy="56.93" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M201.74 56.93H208.04" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e3" data-ellipsnr="1">
+  <circle cx="233.78" cy="53.21" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M230.63 53.21H236.93" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e4" data-ellipsnr="1">
+  <circle cx="238" cy="131.93" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M234.85 131.93H241.15" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e5" data-ellipsnr="2">
+  <circle cx="270.73" cy="132.73" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M267.58 132.73H273.88" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e6" data-ellipsnr="2">
+  <circle cx="174.32" cy="92.53" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M171.17 92.53H177.47" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e7" data-ellipsnr="2">
+  <circle cx="180.81" cy="65.52" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M177.66 65.52H183.96" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e8" data-ellipsnr="2">
+  <circle cx="259.48" cy="101.51" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M256.33 101.51H262.63" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e9" data-ellipsnr="3">
+  <circle cx="197.56" cy="131.65" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M194.41 131.65H200.71" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e10" data-ellipsnr="3">
+  <circle cx="167.66" cy="115.94" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M164.51 115.94H170.81" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="rutherford" data-enhet="e11" data-ellipsnr="3">
+  <circle cx="268.07" cy="66.31" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M264.92 66.31H271.22" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g data-modell="bohr">
+  <circle cx="366" cy="100" r="29" fill="none" stroke="#2d4a35" stroke-width="1.5" data-skal="1"/>
+  <circle cx="366" cy="100" r="45" fill="none" stroke="#2d4a35" stroke-width="1.5" data-skal="2"/>
+  <circle cx="366" cy="100" r="61" fill="none" stroke="#2d4a35" stroke-width="1.5" data-skal="3"/>
+  <circle cx="366" cy="100" r="17" fill="#C64B3A" stroke="#fff" stroke-width="1.3" class="karna" data-ruta="bohr" data-enhet="karna"/>
+  <text x="366" y="105"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#fff" data-karna="11+">11+</text>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e1" data-skalnr="1">
+  <circle cx="382.63" cy="76.24" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M379.48 76.24H385.78" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e2" data-skalnr="1">
+  <circle cx="349.37" cy="123.76" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M346.22 123.76H352.52" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e3" data-skalnr="2">
+  <circle cx="383.22" cy="58.43" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M380.07 58.43H386.37" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e4" data-skalnr="2">
+  <circle cx="407.57" cy="82.78" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M404.42 82.78H410.72" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e5" data-skalnr="2">
+  <circle cx="407.57" cy="117.22" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M404.42 117.22H410.72" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e6" data-skalnr="2">
+  <circle cx="383.22" cy="141.57" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M380.07 141.57H386.37" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e7" data-skalnr="2">
+  <circle cx="348.78" cy="141.57" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M345.63 141.57H351.93" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e8" data-skalnr="2">
+  <circle cx="324.43" cy="117.22" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M321.28 117.22H327.58" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e9" data-skalnr="2">
+  <circle cx="324.43" cy="82.78" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M321.28 82.78H327.58" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e10" data-skalnr="2">
+  <circle cx="348.78" cy="58.43" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M345.63 58.43H351.93" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g data-partikel="−" data-ruta="bohr" data-enhet="e11" data-skalnr="3">
+  <circle cx="376.59" cy="39.93" r="6.3" fill="#3D6BA8" stroke="#fff" stroke-width="1.3" class="elektron"/>
+  <path d="M373.44 39.93H379.74" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="72" y="188" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="thomson">Thompsons modell</text>
+  <text x="220" y="188" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="rutherford">Rutherfords modell</text>
+  <text x="366" y="188" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="bohr">Bohrs modell</text>
+</svg>
