@@ -6,7 +6,7 @@ Bok.niva('enkel', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Två vita pulver kan skiljas åt' },
-        { typ: 'text', text: 'Tänk dig två burkar med vitt pulver. I den ena finns salt och i den andra socker. De ser likadana ut. Smaka får du inte göra i en laborationssal. För att ta reda på vilket som är vilket gör du i stället en undersökning.' },
+        { typ: 'text', text: 'Tänk dig två burkar med vitt pulver. I den ena finns salt och i den andra socker. De ser likadana ut. Smaka får du inte göra i en laborationssal. För att ta reda på vilket som är vilket gör du i stället en undersökning. Mer om hypoteser, planering och slutsatser finns i kapitlet Vetenskapligt arbete.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'vad ett *naturvetenskapligt arbetssätt* är, och vad en *frågeställning* och en *hypotes* är',

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" role="img" aria-labelledby="t">
+  <title id="t">Två krukor. Till vänster en liten pilplanta vid försökets början, med plantans massa 2 kilogram och jordens 90 kilogram. Till höger ett stort träd efter fem år, med trädets massa 72 kilogram och jorden 60 gram mindre.</title>
+  <text x="110" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >försökets början</text>
+  <text x="330" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >efter fem år</text>
+  <line x1="220" y1="8" x2="220" y2="300" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="delare"/>
+  <g data-kruka="1">
+  <path d="M54 176L68 234H152L166 176Z" fill="#C88033" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="kruka"/>
+  <rect x="58" y="174" width="104" height="12" fill="#a88560" stroke="#2d4a35" stroke-width="1.2" data-del="jord"/>
+  <g data-del="planta" data-hinder="88.4 132.6 131.6 174" data-nodruta="88.4 132.6 131.6 195.6" >
+  <path d="M110 174 l-9 16.2 M110 174 l1.8 19.8 M110 174 l9.9 14.4" fill="none" stroke="#f6f4ec" stroke-width="1.62" stroke-linecap="round" data-del="rotter"/>
+  <path d="M110 174 V139.8" stroke="#6e9458" stroke-width="2.7" stroke-linecap="round"/>
+  <ellipse cx="100.1" cy="159.6" rx="10.8" ry="5.4" transform="rotate(-30 100.1 159.6)" fill="#6e9458"/>
+  <ellipse cx="119.9" cy="152.4" rx="10.8" ry="5.4" transform="rotate(30 119.9 152.4)" fill="#7fa065"/>
+  <ellipse cx="101.9" cy="143.4" rx="9" ry="4.5" transform="rotate(-40 101.9 143.4)" fill="#86a86c"/>
+  <ellipse cx="117.2" cy="138" rx="8.1" ry="4.5" transform="rotate(40 117.2 138)" fill="#6e9458"/>
+  </g>
+  </g>
+  <g data-kruka="2">
+  <path d="M274 176L288 234H372L386 176Z" fill="#C88033" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="kruka"/>
+  <rect x="278" y="174" width="104" height="12" fill="#a88560" stroke="#2d4a35" stroke-width="1.2" data-del="jord"/>
+  <g data-del="lovtrad" data-hinder="280.7 33.35 379.3 174" >
+  <rect x="324.2" y="104.4" width="11.6" height="69.6" fill="#6b4f35"/>
+  <circle cx="311.15" cy="92.8" r="30.45" fill="#7fa065"/>
+  <circle cx="345.95" cy="84.1" r="33.35" fill="#6e9458"/>
+  <circle cx="330" cy="60.9" r="27.55" fill="#86a86c"/>
+  </g>
+  </g>
+  <text x="110" y="258" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >plantans massa: 2 kg</text>
+  <text x="110" y="277" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >jordens massa: 90 kg</text>
+  <text x="330" y="258" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >trädets massa: 72 kg</text>
+  <text x="330" y="277" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >jorden: 60 g mindre</text>
+</svg>

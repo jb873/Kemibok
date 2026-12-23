@@ -6,7 +6,7 @@ Bok.niva('fordjupning', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'En bra undersökning går att lita på' },
-        { typ: 'text', text: 'Standardtexten visar hur en undersökning byggs upp. Här ser vi vad som gör en hypotes användbar, hur man ser till att det är rätt sak som ger resultatet, och varför man gör om mätningar.' },
+        { typ: 'text', text: 'Standardtexten visar hur en undersökning byggs upp. Här ser vi vad som gör en hypotes användbar, hur man ser till att det är rätt sak som ger resultatet, och varför man gör om mätningar. Hur man formulerar en hypotes, planerar en undersökning och drar slutsatser går du igenom mer grundligt i kapitlet Vetenskapligt arbete.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'varför en hypotes måste kunna motsägas',

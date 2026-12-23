@@ -1,0 +1,39 @@
+{
+  "avsnitt": 3,
+  "titel": "Att skriva en argumenterande text",
+  "delkapitel": "granska-och-argumentera",
+  "version": "1.0",
+  "kort_totalt": 4,
+  "_kommentar": "Flipcards för avsnitt 3 (Att skriva en argumenterande text), delkapitel Granska och argumentera. 4 begreppskort + 0 modellkort = 4 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/granska-och-argumentera/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Argumenterande text",
+      "svar": "En text där man tar ställning i en fråga och stöder sin åsikt med argument."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ställningstagande",
+      "svar": "Den uppfattning man väljer att argumentera för. Den står i början av texten."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Motargument",
+      "svar": "Ett argument för den andra sidan, som man tar upp och bemöter."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Perspektiv",
+      "svar": "Ett sätt att se på en fråga. Argument kan sorteras efter tre perspektiv: ekologiskt, ekonomiskt och socialt."
+    }
+  ],
+  "modellkort": []
+}

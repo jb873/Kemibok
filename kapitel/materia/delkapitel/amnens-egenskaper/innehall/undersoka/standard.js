@@ -6,7 +6,7 @@ Bok.niva('standard', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Två vita pulver kan skiljas åt' },
-        { typ: 'text', text: 'Koksalt och socker är båda vita och löser sig i vatten. Ändå går det att skilja dem åt utan att smaka på dem. Genom att undersöka ämnenas egenskaper kan man ta reda på vilket ämne som är vilket.' },
+        { typ: 'text', text: 'Koksalt och socker är båda vita och löser sig i vatten. Ändå går det att skilja dem åt utan att smaka på dem. Genom att undersöka ämnenas egenskaper kan man ta reda på vilket ämne som är vilket. Hur man formulerar en hypotes, planerar en undersökning och drar slutsatser går du igenom mer grundligt i kapitlet Vetenskapligt arbete.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'vad ett *naturvetenskapligt arbetssätt* är, och vad en *frågeställning* och en *hypotes* är',

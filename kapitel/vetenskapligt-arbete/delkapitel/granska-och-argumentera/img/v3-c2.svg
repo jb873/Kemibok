@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-labelledby="t">
+  <title id="t">Textens fyra delar under varandra: ställningstagande, argument, motargument och bemötande, och avslutning, med en kort förklaring till varje del.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="ställningstagande">ställningstagande</text>
+  <text x="24" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >den uppfattning man har valt</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="65" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="70" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="argument">argument</text>
+  <text x="24" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >fakta och förklaringar som stöder ställningstagandet</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="113" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="motargument och bemötande">motargument och bemötande</text>
+  <text x="24" y="136" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >en annan uppfattning och ett svar på den</text>
+  </g>
+  <g data-punktrad="4">
+  <circle cx="12" cy="161" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="166" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="avslutning">avslutning</text>
+  <text x="24" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >återkommer till ställningstagandet</text>
+  </g>
+</svg>

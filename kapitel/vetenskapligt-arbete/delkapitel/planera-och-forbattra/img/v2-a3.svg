@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" width="440" height="262" role="img" aria-labelledby="t">
+  <title id="t">Två förstoringar av vatten under varandra. I det kalla vattnet har vattenmolekylerna korta pilar och rör sig långsamt. I det varma vattnet har de långa pilar och rör sig snabbare.</title>
+  <g data-vatten="kallt" data-pil="9">
+  <rect x="128" y="8" width="304" height="112" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <circle cx="146.65" cy="37.4" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="158.9" cy="26.2" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="157.11" cy="36.55" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="174.09" y1="30.56" x2="177.67" y2="29.29" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="182.57,27.56 178.54,31.75 176.81,26.84" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="228.19" cy="43.01" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="212" cy="46.71" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="218.67" cy="38.59" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="232.88" y1="27.55" x2="235.88" y2="25.21" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="239.98,22.02 237.47,27.27 234.28,23.16" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="275.73" cy="34.1" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="290.47" cy="41.74" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="280.14" cy="43.63" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="295.52" y1="34.27" x2="298.77" y2="32.3" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="303.21,29.6 300.12,34.52 297.42,30.08" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="342.78" cy="45.75" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="326.73" cy="50.01" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="333.11" cy="41.67" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="322.14" y1="27.4" x2="319.83" y2="24.38" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="316.66,20.26 321.89,22.8 317.76,25.97" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="389.44" cy="34.02" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="403.49" cy="42.87" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="393.03" cy="43.88" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="399.83" y1="27.21" x2="401.26" y2="23.7" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="403.23,18.88 403.67,24.68 398.85,22.71" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="170.54" cy="86.31" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="164.88" cy="101.93" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="161.67" cy="91.93" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="157.04" y1="74.54" x2="156.06" y2="70.86" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="154.72,65.84 158.57,70.2 153.55,71.53" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="226.08" cy="82.39" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="227.58" cy="98.93" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="220.43" cy="91.24" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="202.53" y1="89.29" x2="198.76" y2="88.88" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="193.59,88.32 199.04,86.3 198.48,91.47" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="285.59" cy="98.11" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="269.12" cy="100.18" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="276.56" cy="92.77" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="290.82" y1="81.79" x2="293.83" y2="79.47" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="297.95,76.3 295.42,81.53 292.24,77.41" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="345.76" cy="93.06" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="331.9" cy="102.2" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="335.29" cy="92.26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="352.47" y1="86.9" x2="356.1" y2="85.77" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="361.06,84.22 356.87,88.25 355.32,83.29" fill="#2d4a35" data-rorelse="9"/>
+  <circle cx="393.71" cy="96.91" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="394.62" cy="80.33" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="400.58" cy="88.97" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="407.18" y1="72.22" x2="408.58" y2="68.69" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="9"/>
+  <polygon points="410.49,63.85 411,69.64 406.16,67.74" fill="#2d4a35" data-rorelse="9"/>
+  </g>
+  <text x="4" y="60" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >kallt</text>
+  <text x="4" y="79" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >vatten</text>
+  <g data-vatten="varmt" data-pil="22">
+  <rect x="128" y="142" width="304" height="112" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.6" data-del="forstoring"/>
+  <circle cx="164.54" cy="162.08" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="173.68" cy="175.94" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="163.74" cy="172.55" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="172.77" y1="188.12" x2="181.19" y2="202.65" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="183.8,207.15 178.94,203.96 183.44,201.35" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="211.66" cy="164.39" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="227.38" cy="169.75" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="217.44" cy="173.15" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="201.95" y1="182.32" x2="187.5" y2="190.88" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="183.02,193.53 186.17,188.64 188.82,193.12" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="276.01" cy="164.94" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="286.08" cy="178.14" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="275.93" cy="175.44" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="259.03" y1="169.26" x2="243.25" y2="163.49" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="238.36,161.71 244.14,161.05 242.36,165.94" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="332.62" cy="174.09" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="340.81" cy="159.65" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="342.31" cy="170.04" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="324.33" y1="171.02" x2="307.56" y2="171.93" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="302.37,172.21 307.42,169.33 307.7,174.53" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="400.53" cy="186.28" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="387.87" cy="175.54" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="398.36" cy="176.01" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="382.58" y1="167.36" x2="367.84" y2="159.29" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="363.28,156.79 369.09,157.01 366.59,161.57" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="166.49" cy="212.58" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="165.35" cy="229.15" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="159.51" cy="220.42" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="151.84" y1="204.14" x2="144.68" y2="188.94" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="142.47,184.23 147.04,187.83 142.33,190.05" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="227.19" cy="221.32" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="218.72" cy="235.6" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="217.42" cy="225.18" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="235.25" y1="222.68" x2="251.89" y2="220.35" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="257.04,219.63 252.25,222.93 251.53,217.78" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="270.91" cy="224.28" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="286.52" cy="218.63" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="280.9" cy="227.5" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="285.71" y1="210.15" x2="290.19" y2="193.96" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="291.58,188.95 292.7,194.66 287.69,193.27" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="326.22" cy="215.94" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="342.72" cy="214.05" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="335.2" cy="221.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="345.21" y1="206.42" x2="354.55" y2="192.46" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="357.44,188.14 356.71,193.9 352.38,191.01" fill="#2d4a35" data-rorelse="22"/>
+  <circle cx="407.96" cy="217.66" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="400.92" cy="232.7" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="398.62" cy="222.46" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <line x1="385.59" y1="210.03" x2="373.44" y2="198.44" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-rorelse="22"/>
+  <polygon points="369.67,194.85 375.23,196.56 371.64,200.32" fill="#2d4a35" data-rorelse="22"/>
+  </g>
+  <text x="4" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >varmt</text>
+  <text x="4" y="213" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >vatten</text>
+</svg>

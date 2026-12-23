@@ -214,6 +214,9 @@ const AVSNITT_HU_HALLBAR = { 1: { slug: 'hallbar-utveckling', titel: 'Hållbar u
 const AVSNITT_HU_SEX_PRINCIPER = { 1: { slug: 'resurser-och-spridning', titel: 'Resurser och spridning' }, 2: { slug: 'halt-och-tid', titel: 'Halt och tid' }, 3: { slug: 'jamvikt-och-egenskaper', titel: 'Jämvikt och egenskaper' } };
 const AVSNITT_HU_KRETSLOPP = { 1: { slug: 'vattnets-kretslopp', titel: 'Vattnets kretslopp' }, 2: { slug: 'kolets-kretslopp', titel: 'Kolets kretslopp' }, 3: { slug: 'kvavets-kretslopp', titel: 'Kvävets kretslopp' }, 4: { slug: 'fosforns-kretslopp', titel: 'Fosforns kretslopp' } };
 const AVSNITT_HU_MILJOPROBLEM = { 1: { slug: 'vaxthuseffekten', titel: 'Växthuseffekten och klimatet' }, 2: { slug: 'ozonskiktet', titel: 'Ozonskiktet' }, 3: { slug: 'overgodning', titel: 'Övergödning och avloppsvattnet' }, 4: { slug: 'metaller-och-radon', titel: 'Metaller och radon' }, 5: { slug: 'plast-i-miljon', titel: 'Plast i miljön' }, 6: { slug: 'atervinning', titel: 'Återvinning och livscykelanalys' } };
+const AVSNITT_VA_NATURVETENSKAP = { 1: { slug: 'ny-kunskap', titel: 'Hur ny kunskap växer fram' }, 2: { slug: 'pseudovetenskap', titel: 'Naturvetenskap och pseudovetenskap' } };
+const AVSNITT_VA_PLANERA = { 1: { slug: 'fraga-och-hypotes', titel: 'Från fråga till hypotes' }, 2: { slug: 'planering', titel: 'En planering som går att lita på' }, 3: { slug: 'resultat-och-slutsats', titel: 'Från resultat till slutsats' }, 4: { slug: 'felkallor', titel: 'Felkällor och förbättringar' } };
+const AVSNITT_VA_GRANSKA = { 1: { slug: 'kallkritik', titel: 'Källkritik' }, 2: { slug: 'sakliga-argument', titel: 'Sakliga argument' }, 3: { slug: 'argumenterande-text', titel: 'Att skriva en argumenterande text' } };
 
 const DELKAPITEL = {
   // bank: id-prefix och avsnittsoffset i kapitlets begreppsbank (en fil per kapitel; id/avsnitt unika över delkapitlen)
@@ -302,6 +305,17 @@ const DELKAPITEL = {
     bank: { idPrefix: 'k', avsnittOffset: 6 } },
   'miljoproblem': { titel: 'Miljöproblem', kapitel: { id: 'hallbar-utveckling', titel: 'Hållbar utveckling och kretslopp' }, byggmapp: 'bygg', avsnitt: AVSNITT_HU_MILJOPROBLEM,
     lasSida: 'kapitel/hallbar-utveckling/delkapitel/miljoproblem/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 'm', avsnittOffset: 10 } }
+    bank: { idPrefix: 'm', avsnittOffset: 10 } },
+  'vad-ar-naturvetenskap': { titel: 'Vad är naturvetenskap?', kapitel: { id: 'vetenskapligt-arbete', titel: 'Vetenskapligt arbete' }, byggmapp: 'bygg', avsnitt: AVSNITT_VA_NATURVETENSKAP,
+    lasSida: 'kapitel/vetenskapligt-arbete/delkapitel/vad-ar-naturvetenskap/ (verktyg/bygg-bok.js)',
+    // kapitlets bank (Vetenskapligt arbete D1–D3, arbetsordern Vetenskapligt-arbete-kapitel §5, 2026-12-23): id-prefix och
+    // avsnitt löpande över delkapitlen. Kortfilerna har ett kort per begrepp i kapitlet, där det först förklaras: ingen uteslut.
+    bank: { idPrefix: '', avsnittOffset: 0 } },
+  'planera-och-forbattra': { titel: 'Planera och förbättra en undersökning', kapitel: { id: 'vetenskapligt-arbete', titel: 'Vetenskapligt arbete' }, byggmapp: 'bygg', avsnitt: AVSNITT_VA_PLANERA,
+    lasSida: 'kapitel/vetenskapligt-arbete/delkapitel/planera-och-forbattra/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'p', avsnittOffset: 2 } },
+  'granska-och-argumentera': { titel: 'Granska och argumentera', kapitel: { id: 'vetenskapligt-arbete', titel: 'Vetenskapligt arbete' }, byggmapp: 'bygg', avsnitt: AVSNITT_VA_GRANSKA,
+    lasSida: 'kapitel/vetenskapligt-arbete/delkapitel/granska-och-argumentera/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'g', avsnittOffset: 6 } }
 };
 module.exports = { DELKAPITEL };

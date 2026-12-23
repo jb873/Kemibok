@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" role="img" aria-labelledby="t">
+  <title id="t">Påståendet kommunen borde byta ut gummigranulatet överst, och under det fyra punkter. För: mindre spridning av mikroplast. För: mindre plast som samlas i naturen. Emot: kostnaden för bytet. Emot: risken för sämre spelegenskaper med ett annat material.</title>
+  <rect x="4" y="4" width="432" height="34" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.3" data-pastaende="1"/>
+  <text x="220" y="27" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >”Kommunen borde byta ut gummigranulatet.”</text>
+  <g data-punktrad="1">
+  <circle cx="12" cy="63" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="för">för</text>
+  <text x="84" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >mindre spridning av mikroplast</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="99" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="104" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="för">för</text>
+  <text x="84" y="104" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >mindre plast som samlas i naturen</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="135" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="emot">emot</text>
+  <text x="84" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >kostnaden för bytet</text>
+  </g>
+  <g data-punktrad="4">
+  <circle cx="12" cy="171" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="emot">emot</text>
+  <text x="84" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >risken för sämre spelegenskaper</text>
+  <text x="84" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >med ett annat material</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" width="440" height="238" role="img" aria-labelledby="t">
+  <title id="t">Tre provrör med jodlösning. Det okända provet och det positiva kontrollprovet med potatismjöl har blivit blåsvarta. Det negativa kontrollprovet med rent vatten har kvar jodlösningens gulbruna färg.</title>
+<g transform="translate(0 -6)" data-beskuren="6">
+  <g data-prov="1" data-farg="blasvart">
+  <path d="M60 74V137A14 14 0 0 0 88 137V74Z" fill="#1e2433" data-del="vatska"/>
+  <path d="M59 20V137A15 15 0 0 0 89 137V20" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-utrustning="provror" />
+  <path d="M56 18H62M86 18H92" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="74" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >okänt prov</text>
+  <g data-prov="2" data-farg="blasvart">
+  <path d="M206 74V137A14 14 0 0 0 234 137V74Z" fill="#1e2433" data-del="vatska"/>
+  <path d="M205 20V137A15 15 0 0 0 235 137V20" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-utrustning="provror" />
+  <path d="M202 18H208M232 18H238" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >positivt</text>
+  <text x="220" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >kontrollprov</text>
+  <text x="220" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >potatismjöl</text>
+  <g data-prov="3" data-farg="oforandrad">
+  <path d="M352 74V137A14 14 0 0 0 380 137V74Z" fill="#b5762a" data-del="vatska"/>
+  <path d="M351 20V137A15 15 0 0 0 381 137V20" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-utrustning="provror" />
+  <path d="M348 18H354M378 18H384" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="366" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >negativt</text>
+  <text x="366" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >kontrollprov</text>
+  <text x="366" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >rent vatten</text>
+  <text x="74" y="230" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >blir blåsvart</text>
+  <text x="220" y="230" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >blir blåsvart</text>
+  <text x="366" y="230" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >ändrar inte färg</text>
+</g>
+</svg>

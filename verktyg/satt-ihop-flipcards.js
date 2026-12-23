@@ -2,7 +2,8 @@
 // verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och kapitlets
 // begreppsbank med bygg-flipcards.js, som förut. Gäller Organisk kemi 1–4 (arbetsordern Flipcards Organisk 1–4) och
 // Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20) och 6 (arbetsordern Kap2-D6, 2026-12-21),
-// och Hållbar utveckling 1–4 (arbetsordern HU-flipcards och begreppsbank, 2026-12-22).
+// och Hållbar utveckling 1–4 (arbetsordern HU-flipcards och begreppsbank, 2026-12-22),
+// och Vetenskapligt arbete 1–3 (arbetsordern Vetenskapligt-arbete-kapitel §5, 2026-12-23).
 //
 //   node verktyg/satt-ihop-flipcards.js          skriver byggfilerna
 //   node verktyg/satt-ihop-flipcards.js --koll   skriver inget; slutkod 1 om en byggfil skiljer sig från källan
@@ -15,7 +16,8 @@ const fs = require('fs'), path = require('path');
 const ROT = path.join(__dirname, '..');
 const KOLL = process.argv.includes('--koll');
 // delkapitel (= mappen i doc/leveranser/) → källfilen och läs-sidans mapp
-const ORG = 'kapitel/organisk-kemi/delkapitel', MAT = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel';
+const ORG = 'kapitel/organisk-kemi/delkapitel', MAT = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel',
+  VA = 'kapitel/vetenskapligt-arbete/delkapitel';
 const DK = {
   kolatomen: { kalla: 'flipcards-kolatomen-v2.md', sida: `${ORG}/kolatomen` },
   kolvaten: { kalla: 'flipcards-kolvaten-v2.md', sida: `${ORG}/kolvaten` },
@@ -35,7 +37,10 @@ const DK = {
   'hallbar-utveckling': { kalla: 'flipcards-hu-hallbar-utveckling-v1.md', sida: `${HU}/hallbar-utveckling` },
   'sex-principer': { kalla: 'flipcards-hu-sex-principer-v1.md', sida: `${HU}/sex-principer` },
   'kretslopp': { kalla: 'flipcards-hu-kretslopp-v1.md', sida: `${HU}/kretslopp` },
-  'miljoproblem': { kalla: 'flipcards-hu-miljoproblem-v1.md', sida: `${HU}/miljoproblem` }
+  'miljoproblem': { kalla: 'flipcards-hu-miljoproblem-v1.md', sida: `${HU}/miljoproblem` },
+  'vad-ar-naturvetenskap': { kalla: 'flipcards-va-vad-ar-naturvetenskap-v1.md', sida: `${VA}/vad-ar-naturvetenskap` },
+  'planera-och-forbattra': { kalla: 'flipcards-va-planera-och-forbattra-v1.md', sida: `${VA}/planera-och-forbattra` },
+  'granska-och-argumentera': { kalla: 'flipcards-va-granska-och-argumentera-v1.md', sida: `${VA}/granska-och-argumentera` }
 };
 const NIVA = { grundlaggande: 'grundläggande', fordjupning: 'fördjupning' };
 let fel = 0, skiljer = 0;
@@ -44,7 +49,9 @@ for (const [dk, { kalla, sida: sidMapp, annanRubrik = {} }] of Object.entries(DK
   // texternas titlar i delkapitlets sida
   const sida = fs.readFileSync(path.join(ROT, sidMapp, 'delkapitel.js'), 'utf8');
   const texter = [...sida.replace(/^[\s\S]*?texter: \[/, '').replace(/\n  \],[\s\S]*$/, '').matchAll(/\{ id: '([^']+)', titel: '([^']+)'/g)].map(m => ({ id: m[1], titel: m[2] }));
-  const avsnitt = [...md.matchAll(/^# Avsnitt (\d+) — ([^\n]+)\n([\s\S]*?)(?=^# Avsnitt |(?![\s\S]))/gm)];
+  // avsnitten heter ”# Avsnitt N — rubrik” eller ”# Text A — rubrik” (Vetenskapligt arbete 2026-12-23: bokstaven är textens, A = 1)
+  const avsnitt = [...md.matchAll(/^# (?:Avsnitt (\d+)|Text ([A-Z])) — ([^\n]+)\n([\s\S]*?)(?=^# Avsnitt |^# Text [A-Z] — |(?![\s\S]))/gm)]
+    .map(m => [m[0], m[1] || String(m[2].charCodeAt(0) - 64), m[3], m[4]]);
   const rakna = {}, ut = [`# Flipcards – ${dk}, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/${dk}/${kalla}. Ändra källan, inte den här filen.`, ''];
   avsnitt.forEach((a, i) => {
     const N = +a[1], rubrik = a[2].trim();
@@ -62,10 +69,12 @@ for (const [dk, { kalla, sida: sidMapp, annanRubrik = {} }] of Object.entries(DK
     }
   });
   if (avsnitt.length !== texter.length) { console.error(`FEL ${dk}: ${avsnitt.length} avsnitt, ${texter.length} texter`); fel++; }
-  // kortnumren löper 1–n över hela filen, eller 1–n i varje avsnitt (Livets molekyler v2, 2026-12-21)
+  // kortnumren löper 1–n över hela filen, eller 1–n i varje avsnitt (Livets molekyler v2, 2026-12-21), eller 1–n i varje
+  // nivå i varje avsnitt (Vetenskapligt arbete, 2026-12-23)
   const nr = [...md.matchAll(/^\*\*(\d+)\. /gm)].map(m => +m[1]);
   const perAvsnitt = avsnitt.every(a => [...a[3].matchAll(/^\*\*(\d+)\. /gm)].every((m, i) => +m[1] === i + 1));
-  if (nr.some((n, i) => n !== i + 1) && !perAvsnitt) { console.error(`FEL ${dk}: kortnumren löper inte 1–${nr.length}, varken över filen eller i varje avsnitt`); fel++; }
+  const perNiva = avsnitt.every(a => [...a[3].matchAll(/^## Begreppskort, [a-z]+\n([\s\S]*?)(?=^## |^---|(?![\s\S]))/gm)].every(d => [...d[1].matchAll(/^\*\*(\d+)\. /gm)].every((m, i) => +m[1] === i + 1)));
+  if (nr.some((n, i) => n !== i + 1) && !perAvsnitt && !perNiva) { console.error(`FEL ${dk}: kortnumren löper inte 1–${nr.length}, varken över filen, i varje avsnitt eller i varje nivå`); fel++; }
   // leverantörens kontrollräkning, båda hållen
   for (const r of md.matchAll(/^\| Begreppskort \| (grundlaggande|fordjupning) \|((?: [^|]+ \|)+)$/gm)) {
     const tal = r[2].split('|').map(s => s.replace(/\*/g, '').trim()).filter(Boolean).map(Number), summa = tal.pop();

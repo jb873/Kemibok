@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 100" width="440" height="100" role="img" aria-labelledby="t">
+  <title id="t">Tre sorters argument under varandra. Naturvetenskap: spridning av mikroplast. Ekonomi: kostnaden för att byta material. Värdering: barns möjlighet att spela fotboll året runt.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="naturvetenskap">naturvetenskap</text>
+  <text x="160" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >spridning av mikroplast</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="39" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="ekonomi">ekonomi</text>
+  <text x="160" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >kostnaden för att byta material</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="61" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="värdering">värdering</text>
+  <text x="160" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >barns möjlighet att spela fotboll</text>
+  <text x="160" y="84" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >året runt</text>
+  </g>
+</svg>

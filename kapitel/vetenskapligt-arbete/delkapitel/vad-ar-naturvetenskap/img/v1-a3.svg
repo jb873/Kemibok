@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-labelledby="t">
+  <title id="t">Tre atommodeller under varandra. Daltons atom är en massiv grå kula. Thomsons atom är en kula med positiv laddning och blå elektroner utspridda i den. Bohrs atom har en liten kärna med elektroner i två skal runt omkring.</title>
+  <g data-modell="dalton">
+  <circle cx="56" cy="40" r="32" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.6" />
+  </g>
+  <g data-modell="thomson">
+  <circle cx="56" cy="116" r="34" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.6" />
+  <path d="M34 108H42M38 104V112" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+  <path d="M58 92H66M62 88V96" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+  <path d="M74 122H82M78 118V126" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+  <path d="M60 140H68M64 136V144" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+  <path d="M30 132H38M34 128V136" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+  <path d="M54 116H62M58 112V120" stroke="#C64B3A" stroke-width="2" stroke-linecap="round" data-plus="1"/>
+    <circle class="elektron" data-bana="0" cx="50" cy="98" r="6" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M47 98H53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="75" cy="107" r="6" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M72 107H78" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="37" cy="117" r="6" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M34 117H40" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="67" cy="133" r="6" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M64 133H70" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="47" cy="141" r="6" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M44 141H50" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-modell="bohr">
+    <circle class="bana" cx="56" cy="194" r="19" fill="none" stroke="#2d4a35" stroke-width="1.8"/>
+    <circle class="bana" cx="56" cy="194" r="36" fill="none" stroke="#2d4a35" stroke-width="1.8"/>
+    <circle class="neutron" cx="48.44" cy="194" r="4.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="neutron" cx="52.22" cy="200.55" r="4.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="59.78" cy="200.55" r="4.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M57.68 200.55H61.88M59.78 198.45V202.65" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="63.56" cy="194" r="4.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="59.78" cy="187.45" r="4.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M57.68 187.45H61.88M59.78 185.35V189.55" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="neutron" cx="52.22" cy="187.45" r="4.2" fill="#8A8A8A" stroke="#fff" stroke-width="1.5"/>
+    <circle class="proton" cx="56" cy="194" r="4.2" fill="#C64B3A" stroke="#fff" stroke-width="1.5"/>
+    <path d="M53.9 194H58.1M56 191.9V196.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="19" cx="37" cy="194" r="5.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M34.25 194H39.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="19" cx="75" cy="194" r="5.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M72.25 194H77.75" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="36" cx="81.46" cy="168.54" r="5.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M78.71 168.54H84.21" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="36" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-ordning="1">Dalton, början av 1800-talet</text>
+  <text x="120" y="55" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >en massiv kula utan inre delar</text>
+  <text x="120" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-ordning="2">Thomson, 1897</text>
+  <text x="120" y="131" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >elektroner i en positiv massa</text>
+  <text x="120" y="190" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-ordning="3">Bohr, 1913</text>
+  <text x="120" y="209" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >en kärna med elektroner i skal</text>
+</svg>

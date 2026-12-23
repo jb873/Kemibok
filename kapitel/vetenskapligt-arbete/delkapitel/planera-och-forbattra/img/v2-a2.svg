@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 140" width="440" height="140" role="img" aria-labelledby="t">
+  <title id="t">Hypotesen i två delar. Förväntat resultat: jag tror att tabletten löses snabbare i varmt vatten. Motivering: eftersom partiklarna i varmt vatten rör sig snabbare.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="förväntat resultat">förväntat resultat</text>
+  <text x="24" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >”Jag tror att tabletten löses snabbare</text>
+  <text x="24" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >i varmt vatten,</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="83" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="motivering">motivering</text>
+  <text x="24" y="106" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" ><tspan font-weight="bold">eftersom</tspan> partiklarna i varmt vatten</text>
+  <text x="24" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >rör sig snabbare.”</text>
+  </g>
+</svg>

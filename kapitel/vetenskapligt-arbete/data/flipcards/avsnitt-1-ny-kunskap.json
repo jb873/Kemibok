@@ -1,0 +1,88 @@
+{
+  "avsnitt": 1,
+  "titel": "Hur ny kunskap växer fram",
+  "delkapitel": "vad-ar-naturvetenskap",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 1 (Hur ny kunskap växer fram), delkapitel Vad är naturvetenskap?. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/vad-ar-naturvetenskap/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Naturvetenskap",
+      "svar": "Kunskap om naturen som bygger på observationer och undersökningar, och som prövas och granskas av andra."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Erfarenhet",
+      "svar": "Kunskap som människor har fått genom att göra något många gånger och se vad som fungerar, utan att kunna förklara varför."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Observation",
+      "svar": "Något man ser, hör, känner eller mäter, utan att förklara det."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Experiment",
+      "svar": "En undersökning där man ändrar något på ett planerat sätt för att pröva en förklaring."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Hypotes",
+      "svar": "Ett motiverat svar på en fråga, som bygger på det man redan vet och som går att pröva."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Slutsats",
+      "svar": "Svaret på frågan, som man kommer fram till utifrån resultatet."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Belägg",
+      "svar": "Observationer och mätningar som stöder eller motsäger en förklaring."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Teori",
+      "svar": "En förklaring som har prövats många gånger, har stöd av många belägg och har granskats av andra forskare."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Modell",
+      "svar": "En förenklad bild av något som är för litet, för stort eller för krångligt för att se direkt, till exempel en atommodell."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Granskning",
+      "svar": "När andra forskare kontrollerar en undersökning innan resultatet räknas som ny kunskap."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Flogistonteorin",
+      "svar": "En äldre teori om att brännbara ämnen innehåller flogiston, som lämnar ämnet när det brinner. Den ersattes av Lavoisiers förklaring att syre förenas med ämnet."
+    }
+  ],
+  "modellkort": []
+}

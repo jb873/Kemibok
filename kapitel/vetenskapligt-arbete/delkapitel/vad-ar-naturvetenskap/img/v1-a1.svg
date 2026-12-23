@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Marken i genomskärning med en trattformad grop full av ved under ett lager jord och torv. Tjäran rinner ner genom gropens botten till ett kärl.</title>
+<g transform="translate(0 -12)" data-beskuren="12">
+  <rect x="0" y="92" width="258" height="160" fill="#b9966f" data-del="mark"/>
+  <line x1="0" y1="92" x2="258" y2="92" stroke="#5f8a4e" stroke-width="3" stroke-linecap="round" data-del="markyta"/>
+  <path d="M28 92L124 196H140L236 92Z" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.6" stroke-linejoin="round" data-del="grop"/>
+  <line x1="45.08" y1="104" x2="122" y2="113" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="218.92" y1="104" x2="142" y2="113" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="57.08" y1="117" x2="122" y2="126" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="206.92" y1="117" x2="142" y2="126" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="69.08" y1="130" x2="122" y2="139" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="194.92" y1="130" x2="142" y2="139" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="81.08" y1="143" x2="122" y2="152" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="182.92" y1="143" x2="142" y2="152" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="93.08" y1="156" x2="122" y2="165" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="170.92" y1="156" x2="142" y2="165" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="105.08" y1="169" x2="122" y2="178" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="158.92" y1="169" x2="142" y2="178" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="117.08" y1="182" x2="122" y2="191" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <line x1="146.92" y1="182" x2="142" y2="191" stroke="#6b4f35" stroke-width="1.3" stroke-linecap="round" data-ved="1"/>
+  <path d="M16 92Q72 48 132 48Q192 48 248 92Z" fill="#94714e" stroke="#2d4a35" stroke-width="1.4" data-del="tacke"/>
+  <path d="M22 88Q72 46 132 46Q192 46 242 88" fill="none" stroke="#5f8a4e" stroke-width="3" data-del="torv"/>
+  <path d="M132 46C122.76 46 123.2 33.9 132 24C140.8 33.9 141.24 46 132 46Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="98" y="210" width="68" height="46" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-del="kammare"/>
+  <rect x="128" y="194" width="8" height="22" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="ror"/>
+  <path d="M110 224V248Q110 254 116 254H148Q154 254 154 248V224" fill="#C88033" stroke="#2d4a35" stroke-width="1.5" data-del="kar"/>
+  <rect x="112" y="240" width="40" height="12" fill="#3a3a3a" data-del="tjara"/>
+  <path d="M132 218Q135.5 223 132 225Q128.5 223 132 218Z" fill="#3a3a3a" data-droppe="1"/>
+  <path d="M132 228Q135.5 233 132 235Q128.5 233 132 228Z" fill="#3a3a3a" data-droppe="1"/>
+  <text x="268" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="1"><tspan font-weight="bold" fill="#5a9668">1</tspan> trä hettas upp</text>
+  <text x="282" y="57" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >under jord och torv</text>
+  <line x1="264" y1="48" x2="208" y2="66" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="268" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="2"><tspan font-weight="bold" fill="#5a9668">2</tspan> tjäran rinner ner</text>
+  <text x="282" y="157" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >mot gropens botten</text>
+  <line x1="264" y1="146" x2="144" y2="182" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="268" y="222" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-steg="3"><tspan font-weight="bold" fill="#5a9668">3</tspan> tjäran samlas</text>
+  <text x="282" y="239" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >i ett kärl</text>
+  <line x1="264" y1="228" x2="156" y2="244" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+</g>
+</svg>

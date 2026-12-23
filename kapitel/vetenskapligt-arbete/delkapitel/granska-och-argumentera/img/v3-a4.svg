@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 152" width="440" height="152" role="img" aria-labelledby="t">
+  <title id="t">Tre kontroller under varandra. Finns källorna: leta upp artiklarna som texten hänvisar till. Säger källorna det som påstås: läs vad källan själv skriver. Stöder oberoende källor uppgiften: jämför med andra undersökningar.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="finns källorna">finns källorna</text>
+  <text x="24" y="40" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >leta upp artiklarna som texten hänvisar till</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="65" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="70" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="säger källorna det som påstås">säger källorna det som påstås</text>
+  <text x="24" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >läs vad källan själv skriver</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="113" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="118" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="stöder oberoende källor uppgiften">stöder oberoende källor uppgiften</text>
+  <text x="24" y="136" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >jämför med andra undersökningar</text>
+  </g>
+</svg>

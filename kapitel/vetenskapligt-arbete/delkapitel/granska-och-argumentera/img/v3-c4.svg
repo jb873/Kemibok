@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 98" width="440" height="98" role="img" aria-labelledby="t">
+  <title id="t">Tre perspektiv under varandra med ett argument var. Ekologiskt: mikroplast sprids och blir kvar. Ekonomiskt: bytet kostar pengar. Socialt: planen ska kunna användas många timmar.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="ekologiskt">ekologiskt</text>
+  <text x="132" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >mikroplast sprids och blir kvar</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="47" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="ekonomiskt">ekonomiskt</text>
+  <text x="132" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >bytet kostar pengar</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="77" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="socialt">socialt</text>
+  <text x="132" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >planen ska kunna användas många timmar</text>
+  </g>
+</svg>

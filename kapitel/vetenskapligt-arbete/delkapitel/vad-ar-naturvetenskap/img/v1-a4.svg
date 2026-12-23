@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 209" width="440" height="209" role="img" aria-labelledby="t">
+  <title id="t">Två förklaringar under varandra. Överst lämnar gula prickar för flogiston en metallbit, och massan borde minska. Under sitter röda syreatomer på metallbitens yta, och massan ökar.</title>
+  <g data-forklaring="flogiston">
+  <polygon points="28,52.6 41.6,46 62,49.3 81.04,46 96,57 92.6,74.6 82.4,90 62,86.7 42.96,90 28,77.9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-metall="1"/>
+  <circle cx="42" cy="32" r="4" fill="#e8c547" stroke="#2d4a35" stroke-width="0.9" data-flogiston="1"/>
+  <circle cx="66" cy="22" r="4" fill="#e8c547" stroke="#2d4a35" stroke-width="0.9" data-flogiston="1"/>
+  <circle cx="84" cy="34" r="4" fill="#e8c547" stroke="#2d4a35" stroke-width="0.9" data-flogiston="1"/>
+  <circle cx="54" cy="10" r="4" fill="#e8c547" stroke="#2d4a35" stroke-width="0.9" data-flogiston="1"/>
+  <circle cx="76" cy="4" r="4" fill="#e8c547" stroke="#2d4a35" stroke-width="0.9" data-flogiston="1"/>
+  </g>
+  <g data-forklaring="syre">
+  <polygon points="28,152.6 41.6,146 62,149.3 81.04,146 96,157 92.6,174.6 82.4,190 62,186.7 42.96,190 28,177.9" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-metall="1"/>
+  <circle cx="32" cy="152" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="50" cy="142" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="74" cy="144" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="94" cy="158" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="92" cy="182" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="68" cy="190" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="42" cy="188" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  <circle cx="26" cy="174" r="7" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-atom="O"/>
+  </g>
+  <text x="130" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >flogistonteorin</text>
+  <text x="130" y="63" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >flogiston lämnar metallen</text>
+  <text x="130" y="81" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >massan borde minska</text>
+  <text x="130" y="154" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >förklaringen med syre</text>
+  <text x="130" y="173" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >syre förenas med metallen</text>
+  <text x="130" y="191" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >massan ökar</text>
+</svg>

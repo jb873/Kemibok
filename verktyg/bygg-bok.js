@@ -34,8 +34,11 @@ const N = require('./lib-notation.js');
 const FIG = require('./bok-figurtexter.js');
 const KOLL = process.argv.includes('--koll');
 
-const MATERIA = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel', ORG = 'kapitel/organisk-kemi/delkapitel';
+const VA = 'kapitel/vetenskapligt-arbete/delkapitel', MATERIA = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel', ORG = 'kapitel/organisk-kemi/delkapitel';
 const DK = {
+  v1: { mapp: `${VA}/vad-ar-naturvetenskap`, leverans: 'doc/leveranser/vetenskapligt-arbete' },
+  v2: { mapp: `${VA}/planera-och-forbattra`, leverans: 'doc/leveranser/vetenskapligt-arbete' },
+  v3: { mapp: `${VA}/granska-och-argumentera`, leverans: 'doc/leveranser/vetenskapligt-arbete' },
   m1: { mapp: `${MATERIA}/materia-energi-forandring`, leverans: 'doc/leveranser/materia-energi' },
   m2: { mapp: `${MATERIA}/atomen`, leverans: 'doc/leveranser/atomen' },
   m3: { mapp: `${MATERIA}/grundamnen-molekyler`, leverans: 'doc/leveranser/grundamnen-molekyler' },
@@ -71,6 +74,16 @@ const DK = {
 // Livets molekyler (k6, arbetsordern Kap2-D6-A-F, 2026-12-21) likadant: befintliga k6-m1 … m12 (m11 används inte längre men
 // ligger kvar i img/), nya k6-a1 … f4.
 const TEXTER = [
+  // Vetenskapligt arbete (v1–v3, arbetsordern Vetenskapligt arbete 2026-12-23): markören A1 pekar på v1-a1 osv.
+  ['v1', 'a', 'ny-kunskap', 'Kap0-D1-A-Hur-ny-kunskap-vaxer-fram-alla-nivaer-v1.md'],
+  ['v1', 'b', 'pseudovetenskap', 'Kap0-D1-B-Naturvetenskap-och-pseudovetenskap-alla-nivaer-v1.md'],
+  ['v2', 'a', 'fraga-och-hypotes', 'Kap0-D2-A-Fran-fraga-till-hypotes-alla-nivaer-v1.md'],
+  ['v2', 'b', 'planering', 'Kap0-D2-B-En-planering-som-gar-att-lita-pa-alla-nivaer-v1.md'],
+  ['v2', 'c', 'resultat-och-slutsats', 'Kap0-D2-C-Fran-resultat-till-slutsats-alla-nivaer-v1.md'],
+  ['v2', 'd', 'felkallor', 'Kap0-D2-D-Felkallor-och-forbattringar-alla-nivaer-v1.md'],
+  ['v3', 'a', 'kallkritik', 'Kap0-D3-A-Kallkritik-alla-nivaer-v1.md'],
+  ['v3', 'b', 'sakliga-argument', 'Kap0-D3-B-Sakliga-argument-alla-nivaer-v1.md'],
+  ['v3', 'c', 'argumenterande-text', 'Kap0-D3-C-Att-skriva-en-argumenterande-text-alla-nivaer-v1.md'],
   ['m1', 'a', 'materia-och-energi', 'Kap1-D1-A-Materia-och-energi-alla-nivaer-v2.md'],
   ['m1', 'b', 'fysikalisk-eller-kemisk', 'Kap1-D1-B-Fysikalisk-eller-kemisk-alla-nivaer-v2.md'],
   ['m1', 'c', 'reaktionsformler', 'Kap1-D1-C-Reaktionsformler-alla-nivaer-v2.md'],
@@ -283,6 +296,19 @@ function figurtabell(dk, serie, fel, lista) {
   }).filter(Boolean);
 }
 
+// markdown-tabell (| … |-rader, Vetenskapligt arbete D2 C 2026-12-23) → bokskalets tabellblock (b-tabell i js/bok/bok.css):
+// omvandlaren läser raderna som ett radblock, och här blir det rubriker och rader. Kolumnernas antal måste stämma.
+function tabeller(bocker, fel) {
+  const celler = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+  for (const [n, avs] of Object.entries(bocker)) for (const a of avs) a.block.forEach((b, i) => {
+    if (b.typ !== 'rader' || !b.rader.every(r => r.trim().startsWith('|'))) return;
+    if (b.rader.length < 3 || !/^\|?[\s:|-]+\|?$/.test(b.rader[1])) { fel.push(`${n}, ”${a.titel}”: tabellen saknar rubrikrad och |---|-rad`); return; }
+    const rubriker = celler(b.rader[0]), rader = b.rader.slice(2).map(celler);
+    if (rader.some(r => r.length !== rubriker.length)) fel.push(`${n}, ”${a.titel}”: tabellens rader har inte lika många kolumner som rubriken`);
+    a.block[i] = { typ: 'tabell', rubriker, rader };
+  });
+}
+
 // ---------- bygget ----------
 let skillnader = 0, skrivna = 0, raka = 0, vantar = 0;
 const alla = [];
@@ -299,6 +325,7 @@ for (const [dk, serie, id, kalla, lista] of TEXTER) {
   const kalltext = fs.readFileSync(path.join(ROT, kallfil), 'utf8').replace(/^\[BILD ([A-Z]\d+)\](?=\r?$)/gm, '[BILD $1: samma bild som i Standard]');
   const bocker = O.lasAlla(O.delar(kalltext), { fel, vidare: () => false });
   formler(bocker);
+  tabeller(bocker, fel);
   const tab = figurtabell(dk, serie, fel, lista);
   // varje bildmarkering har en figur och varje figur en markering, i de nivåer figuren hör till
   for (const n of ['standard', 'enkel', 'fordjupning']) {

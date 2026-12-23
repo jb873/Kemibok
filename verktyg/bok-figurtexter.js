@@ -1,5 +1,5 @@
 /* bok-figurtexter.js – bildtexterna (Standard, Enkel) och beskrivningen (alt) för figurerna i kemins böcker, per bildfil
- * (prefixet är delkapitlet: m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
+ * (prefixet är delkapitlet: v1–v3 Vetenskapligt arbete, m1–m8 Materia, h1–h3 Hållbar utveckling, k1–k3 Organisk kemi; KOMPONENTER DEL 0). Läses av verktyg/bygg-bok.js.
  * Ur arbetsordrarna (som inte committas): Kap1-D1-A (2026-12-07), Kap1-D1-B-C (2026-12-08); Kap1-D1-v2 (2026-12-11, A2 brasan); Kap1-D2-A-D (2026-12-08); Kap1-D3-A-D (2026-12-08); Kap1-D4-A-D (2026-12-14); Kap1-D5-A-D (2026-12-15); Kap1-D6-A-D (2026-12-16); Kap1-D7-A-C (2026-12-16); Kap1-D8-A-D (2026-12-16); Kap4-D1-A-C (2026-12-09); Kap4-D2-A-C (2026-12-09); Kap4-D3-A-D (2026-12-09); Kap2-D1-A-C (2026-12-16, Kolatomen); Kap2-D2-A-D (2026-12-18, Kolväten); Kap2-D3-A-E (2026-12-18, Fossila bränslen); Kap2-D4-A-C (2026-12-19, Alkoholer); Kap2-D5-A-D (2026-12-20, Organiska syror och estrar); Materia 8C v2 (2026-12-21, m8-c3).
  * Där Joachim beslutat något senare står det i "beslut". Texterna står med Unicode-formler som i ordrarna; bygg-bok.js gör
  * bildtexterna till \ce{} och låter beskrivningen (aria-label) stå kvar. En modellbild i Fördjupningen (KOMPONENTER DEL 3.4,
@@ -1410,6 +1410,182 @@ module.exports = {
   'k6-f4': {
     "fordjupning": "Många OH-grupper: vattenlösligt. Lång kolvätedel: fettlösligt.",
     "alt": "C-vitamin är en liten molekyl med många OH-grupper och löser sig i vatten. A-vitamin är en lång kolvätekedja med en enda OH-grupp och löser sig i fett."
+  },
+  // Vetenskapligt arbete (arbetsordern Vetenskapligt-arbete-kapitel, 2026-12-23): bildtexterna skrivna av Code, alt ur figurernas titel
+  'v1-a1': {
+    "standard": "Veden hettas upp med lite luft, så att den inte brinner upp. Tjäran rinner då ut ur veden och samlas under gropen.",
+    "enkel": "Veden blir varm under jorden. Då rinner tjära ut och samlas i ett kärl.",
+    "alt": "Marken i genomskärning med en trattformad grop full av ved under ett lager jord och torv. Tjäran rinner ner genom gropens botten till ett kärl."
+  },
+  'v1-a2': {
+    "standard": "Trädet ökade i massa med ungefär 70 kg, men jorden minskade bara med omkring 60 gram. Massan kunde alltså inte komma från jorden.",
+    "enkel": "Trädets massa ökade mycket, men jordens massa minskade nästan inte alls. Trädet byggdes inte av jord.",
+    "alt": "Två krukor. Till vänster en liten pilplanta vid försökets början, med plantans massa 2 kilogram och jordens 90 kilogram. Till höger ett stort träd efter fem år, med trädets massa 72 kilogram och jorden 60 gram mindre."
+  },
+  'v1-a3': {
+    "standard": "Atommodellen har ändrats när forskarna har fått nya kunskaper. Varje modell förklarade det man kunde mäta på sin tid.",
+    "enkel": "Modellen av atomen har ändrats flera gånger, när forskarna har lärt sig mer.",
+    "alt": "Tre atommodeller under varandra. Daltons atom är en massiv grå kula. Thomsons atom är en kula med positiv laddning och blå elektroner utspridda i den. Bohrs atom har en liten kärna med elektroner i två skal runt omkring."
+  },
+  'v1-a4': {
+    "fordjupning": "Flogistonteorin kunde inte förklara att metallen fick större massa. Förklaringen med syre kunde det.",
+    "alt": "Två förklaringar under varandra. Överst lämnar gula prickar för flogiston en metallbit, och massan borde minska. Under sitter röda syreatomer på metallbitens yta, och massan ökar."
+  },
+  'v1-b1': {
+    "standard": "När två forskare gör samma undersökning på var sitt ställe och får liknande resultat blir resultatet mer trovärdigt.",
+    "enkel": "Två forskare gör samma sak på olika ställen. De får nästan samma resultat.",
+    "alt": "Två laboratorier bredvid varandra. I båda står en forskare vid en våg med en likadan bägare. Vågen visar 12,4 gram i det ena laboratoriet och 12,3 gram i det andra."
+  },
+  'v1-b2': {
+    "standard": "Naturvetenskap går att pröva och ändras efter nya belägg. Pseudovetenskap går inte att motsäga.",
+    "enkel": "Naturvetenskap går att pröva. Pseudovetenskap går inte att pröva.",
+    "alt": "Två listor under varandra. Naturvetenskap: går att pröva, bygger på undersökningar, upprepas och granskas, ändras efter nya belägg. Pseudovetenskap: går inte att motsäga, bygger på enskilda berättelser, misslyckanden förklaras bort, kräver att man tror på det."
+  },
+  'v1-b3': {
+    "standard": "Bara några av rören har vatten. Den som håller slagrutan ska avgöra vilka, utan att veta svaret i förväg.",
+    "enkel": "Några rör har vatten och några är tomma. Kan slagrutan visa vilka?",
+    "alt": "Marken i genomskärning med tio rör i rad. Fem av rören är fyllda med vatten och fem är tomma. Ovanför går en person med en slagruta."
+  },
+  'v1-b4': {
+    "fordjupning": "Ren gissning ger oftast omkring 5 rätt. Sju eller fler rätt händer ungefär var sjätte gång.",
+    "alt": "Stapeldiagram över hur ofta ren gissning ger 0 till 10 rätt av 10. Flest gånger blir det 5 rätt, ungefär 25 procent. Staplarna för 7, 8, 9 och 10 rätt är markerade och blir tillsammans 17 procent."
+  },
+  'v2-a1': {
+    "standard": "Bara vattnets temperatur skiljer. Glasen, vattenmängden och tabletterna är likadana.",
+    "enkel": "Glasen och tabletterna är likadana. Bara vattnets temperatur är olika.",
+    "alt": "Två likadana glas med lika mycket vatten, kallt till vänster och varmt till höger, där ånga stiger. Bredvid varje glas ligger en brustablett av samma sort."
+  },
+  'v2-a2': {
+    "standard": "Hypotesen säger vilket resultat du väntar dig, och motiveringen efter ”eftersom” säger varför.",
+    "enkel": "Först står vad du tror. Efter ”eftersom” står varför du tror det.",
+    "alt": "Hypotesen i två delar. Förväntat resultat: jag tror att tabletten löses snabbare i varmt vatten. Motivering: eftersom partiklarna i varmt vatten rör sig snabbare."
+  },
+  'v2-a3': {
+    "standard": "I varmt vatten rör sig partiklarna snabbare. Pilarnas längd visar hur snabbt de rör sig.",
+    "enkel": "Partiklarna rör sig snabbare i varmt vatten. Långa pilar betyder snabb rörelse.",
+    "alt": "Två förstoringar av vatten under varandra. I det kalla vattnet har vattenmolekylerna korta pilar och rör sig långsamt. I det varma vattnet har de långa pilar och rör sig snabbare."
+  },
+  'v2-a4': {
+    "fordjupning": "En krossad tablett har större yta mot vattnet, så fler partiklar kan reagera på en gång.",
+    "alt": "Två glas med vatten under varandra. I det övre ligger en hel tablett, och bara dess utsida är markerad. I det nedre ligger samma tablett krossad i många små bitar, och alla bitarnas ytor är markerade."
+  },
+  'v2-b1': {
+    "standard": "Den oberoende variabeln ändrar du, den beroende variabeln mäter du och de kontrollerade variablerna håller du lika.",
+    "enkel": "En sak ändrar du, en sak mäter du och resten håller du lika.",
+    "alt": "Tre sorters variabler under varandra. Oberoende variabel: vattnets temperatur. Beroende variabel: tiden tills tabletten har löst sig. Kontrollerade variabler: vattenmängd, tablettsort, glas och omrörning."
+  },
+  'v2-b2': {
+    "standard": "Mätglaset har tätare skala än bägaren och mäter volymen noggrannare. Läs av med ögonen i samma höjd som vätskeytan.",
+    "enkel": "Mätglaset mäter noggrannare än bägaren. Titta på vattenytan rakt från sidan.",
+    "alt": "En bred bägare med grov skala och ett smalt mätglas med tät skala, båda med 200 milliliter vatten. En förstoring av mätglaset visar vattenytan, som buktar lite nedåt i mitten, och ett öga i samma höjd som ytan."
+  },
+  'v2-b3': {
+    "standard": "De nio faropiktogrammen visar vilka faror en produkt har.",
+    "enkel": "Symbolerna varnar för olika faror.",
+    "alt": "De nio faropiktogrammen, röda romber med svarta symboler: explosivt, brandfarligt, oxiderande, gas under tryck, frätande, akut giftigt, skadligt eller irriterande, allvarlig hälsofara och miljöfarligt."
+  },
+  'v2-b4': {
+    "fordjupning": "Kontrollproven visar att jodlösningen fungerar. Först då går det att lita på det okända provet.",
+    "alt": "Tre provrör med jodlösning. Det okända provet och det positiva kontrollprovet med potatismjöl har blivit blåsvarta. Det negativa kontrollprovet med rent vatten har kvar jodlösningens gulbruna färg."
+  },
+  'v2-b5': {
+    "fordjupning": "Massan minskar när koldioxiden lämnar glaset, snabbt i början och långsamt mot slutet.",
+    "alt": "Ett glas med vatten och en brustablett som bubblar står på en våg som visar 254,2 gram. Bredvid står en tabell där massan har lästs av var 15:e sekund, från 254,6 gram vid start till 253,8 gram efter 60 sekunder."
+  },
+  'v2-c1': {
+    "standard": "I ett stapeldiagram syns skillnaden direkt: det tog mindre än hälften så lång tid i det varma vattnet.",
+    "enkel": "Stapeln för varmt vatten är mycket lägre. Det gick fortare i varmt vatten.",
+    "alt": "Stapeldiagram med vattnets temperatur på den vågräta axeln och medeltiden i sekunder på den lodräta, som börjar vid noll. Stapeln för 10 grader når 98 sekunder och stapeln för 50 grader når 38 sekunder."
+  },
+  'v2-c2': {
+    "standard": "Resultatet är det du mätte. Tolkningen förklarar vad resultatet betyder.",
+    "enkel": "Resultatet är det du mätte. Tolkningen säger vad det betyder.",
+    "alt": "Två punkter under varandra. Resultat: medeltiden var 98 sekunder vid 10 grader och 38 sekunder vid 50 grader. Tolkning: tabletten löstes mer än dubbelt så snabbt i det varma vattnet."
+  },
+  'v2-c3': {
+    "standard": "Försöket visar vad som hände. Förklaringen med partiklarna kommer från kunskaper i kemi.",
+    "enkel": "Försöket visar vad som hände. Förklaringen säger varför.",
+    "alt": "Två punkter under varandra. Försöket visade att tabletten löstes snabbare i varmt vatten. Förklaringen är att partiklarna rör sig snabbare och krockar oftare."
+  },
+  'v2-c4': {
+    "fordjupning": "Linjen visar sambandet: ju varmare vatten, desto kortare tid, men skillnaden blir allt mindre.",
+    "alt": "Linjediagram med vattnets temperatur på den vågräta axeln och medeltiden i sekunder på den lodräta, som börjar vid noll. Fem punkter: 98 sekunder vid 10 grader, 72 vid 20, 55 vid 30, 45 vid 40 och 38 vid 50. Linjen sjunker allt långsammare."
+  },
+  'v2-d1': {
+    "standard": "Felkällor kan finnas både i utrustningen och i sättet att göra undersökningen.",
+    "enkel": "Det här kan göra att resultatet blir lite fel.",
+    "alt": "Tre felkällor under varandra, var och en med en liten bild. Ett glas med en termometer: vattnet svalnar. Ett glas med några bubblor kvar: svårt att se när tabletten är löst. Tabletter bredvid sitt rör: de har tagit upp fukt."
+  },
+  'v2-d2': {
+    "standard": "En förbättring ska minska en bestämd felkälla, och motiveringen förklarar hur.",
+    "enkel": "Först felet, sedan hur det påverkar, hur du gör bättre och varför det hjälper.",
+    "alt": "Fyra punkter under varandra. Felkälla: vattnet svalnar. Påverkan: tiden kan bli för lång. Förbättring: använd ett vattenbad. Motivering: temperaturen hålls jämn under försöket."
+  },
+  'v2-d3': {
+    "standard": "Två grupper fick liknande resultat. Det gör resultatet mer tillförlitligt.",
+    "enkel": "Båda grupperna fick nästan samma tider.",
+    "alt": "Två gruppers medeltider under varandra. Grupp 1: 98 sekunder i kallt och 38 sekunder i varmt vatten. Grupp 2: 101 sekunder i kallt och 40 sekunder i varmt vatten."
+  },
+  'v2-d4': {
+    "fordjupning": "Ett systematiskt fel drar åt samma håll varje gång. Ett slumpfel jämnas ut i medelvärdet.",
+    "alt": "Två punkter under varandra. Systematiskt fel: vattnet svalnar, tiden blir alltid för lång, och det hjälper inte med fler försök. Slumpfel: tidtagningen varierar åt båda hållen och jämnas ut med fler försök."
+  },
+  'v3-a1': {
+    "standard": "Webbsidan är påhittad. Vem står bakom den, och vad vill avsändaren?",
+    "enkel": "En påhittad webbsida som vill sälja en tvättboll.",
+    "alt": "En påhittad webbsida. Överst står Tvättbollen – tvätta kemikaliefritt. Bredvid en bild av tvättbollen står att forskning visar att den tar bort 99 procent av smutsen. Under finns en bild av en glad familj, två kundomdömen med fem stjärnor och en köpknapp."
+  },
+  'v3-a2': {
+    "standard": "Ett kundomdöme visar vad någon tycker. En undersökning visar vad som har mätts.",
+    "enkel": "Ett omdöme är vad någon tycker. En undersökning är något som har mätts.",
+    "alt": "Två punkter under varandra. Ett kundomdöme: mina kläder blev renare än någonsin. En undersökning: två likadant nedsmutsade tygbitar tvättas, den ena med tvättboll och den andra med bara vatten."
+  },
+  'v3-a3': {
+    "standard": "De fem perspektiven hjälper dig att bedöma hur trovärdig en källa är.",
+    "enkel": "Fem saker att kontrollera när du granskar en källa.",
+    "alt": "Fem perspektiv under varandra med exempel från tvättbollssidan. Avsändare: företaget som säljer tvättbollen. Syfte: att sälja tvättbollen. Källhänvisningar: ingen hänvisning till forskningen. Tidpunkt: inget datum på sidan. Oberoende källor: inga andra undersökningar nämns."
+  },
+  'v3-a4': {
+    "fordjupning": "En AI-text kan låta säker och ändå vara fel. Kontrollera källorna och jämför med oberoende källor.",
+    "alt": "Tre kontroller under varandra. Finns källorna: leta upp artiklarna som texten hänvisar till. Säger källorna det som påstås: läs vad källan själv skriver. Stöder oberoende källor uppgiften: jämför med andra undersökningar."
+  },
+  'v3-b1': {
+    "standard": "Samma påstående kan ha argument både för och emot.",
+    "enkel": "Det finns skäl både för och emot.",
+    "alt": "Påståendet kommunen borde byta ut gummigranulatet överst, och under det fyra punkter. För: mindre spridning av mikroplast. För: mindre plast som samlas i naturen. Emot: kostnaden för bytet. Emot: risken för sämre spelegenskaper med ett annat material."
+  },
+  'v3-b2': {
+    "standard": "Argument kan bygga på naturvetenskap, ekonomi eller värderingar.",
+    "enkel": "Argument kan handla om naturen, om pengar eller om vad man tycker är viktigt.",
+    "alt": "Tre sorters argument under varandra. Naturvetenskap: spridning av mikroplast. Ekonomi: kostnaden för att byta material. Värdering: barns möjlighet att spela fotboll året runt."
+  },
+  'v3-b3': {
+    "standard": "Ett osakligt uttryck förklarar ingenting. Ett sakligt bemötande går att pröva.",
+    "enkel": "Ett sakligt svar går att undersöka.",
+    "alt": "Två punkter under varandra. Osakligt: den där giftiga gummimattan måste bort. Sakligt: en undersökning av dikena runt planen kan visa hur mycket granulat som har spridits."
+  },
+  'v3-b4': {
+    "fordjupning": "Tre vanliga tankefel. Ett enstaka exempel, ett samband eller ett känt namn räcker inte som belägg.",
+    "alt": "Tre tankefel under varandra. Ett enstaka exempel: förra vintern var kall. Samband som orsak: mer mikroplast nära orter med många planer. Fel expert: en känd idrottare uttalar sig om kemikalier."
+  },
+  'v3-c1': {
+    "standard": "Uppgifterna i faktabladet kan sorteras i argument för och emot ett byte.",
+    "enkel": "Sortera uppgifterna i för och emot.",
+    "alt": "Uppgifterna från faktabladet i två grupper under varandra. För att byta material: spridningen av mikroplast minskar, mindre svårnedbrytbar plast hamnar i naturen, konstgräsplanen kan behållas. Emot: det kostar pengar, och kork och sand kan ge sämre spelegenskaper."
+  },
+  'v3-c2': {
+    "standard": "En argumenterande text kan byggas upp av fyra delar.",
+    "enkel": "Texten har fyra delar.",
+    "alt": "Textens fyra delar under varandra: ställningstagande, argument, motargument och bemötande, och avslutning, med en kort förklaring till varje del."
+  },
+  'v3-c3': {
+    "standard": "Bemötandet medger nackdelen och förklarar med ett sakskäl varför miljöargumentet har större betydelse.",
+    "enkel": "Du tar upp en nackdel och svarar på den.",
+    "alt": "Två punkter under varandra. Motargument: bytet kostar pengar. Bemötande: mikroplast som har spridits går inte att samla in igen och finns kvar länge."
+  },
+  'v3-c4': {
+    "fordjupning": "Samma fråga kan ses ur ett ekologiskt, ett ekonomiskt och ett socialt perspektiv.",
+    "alt": "Tre perspektiv under varandra med ett argument var. Ekologiskt: mikroplast sprids och blir kvar. Ekonomiskt: bytet kostar pengar. Socialt: planen ska kunna användas många timmar."
   }
 };
 

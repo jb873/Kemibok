@@ -1,0 +1,32 @@
+{
+  "avsnitt": 1,
+  "titel": "Från fråga till hypotes",
+  "delkapitel": "planera-och-forbattra",
+  "version": "1.0",
+  "kort_totalt": 3,
+  "_kommentar": "Flipcards för avsnitt 1 (Från fråga till hypotes), delkapitel Planera och förbättra en undersökning. 3 begreppskort + 0 modellkort = 3 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Frågeställning",
+      "svar": "Den fråga som en undersökning ska besvara. Svaret måste gå att mäta eller observera."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Motivering",
+      "svar": "Delen av en hypotes efter ”eftersom”, som förklarar varför man väntar sig resultatet."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Samband",
+      "svar": "När en sak ändras på ett bestämt sätt med en annan, till exempel ”ju varmare, desto snabbare”. Ett samband visar inte säkert att den ena saken orsakar den andra."
+    }
+  ],
+  "modellkort": []
+}

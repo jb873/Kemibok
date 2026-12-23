@@ -1,0 +1,88 @@
+{
+  "avsnitt": 2,
+  "titel": "Sakliga argument",
+  "delkapitel": "granska-och-argumentera",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 2 (Sakliga argument), delkapitel Granska och argumentera. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/granska-och-argumentera/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Påstående",
+      "svar": "Något som säger hur något är eller borde vara."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Argument",
+      "svar": "Ett skäl som stöder eller talar emot ett påstående."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sakligt argument",
+      "svar": "Ett argument som bygger på uppgifter som går att kontrollera."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Naturvetenskapligt argument",
+      "svar": "Ett argument som bygger på fakta om ämnen, material och miljö."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ekonomiskt argument",
+      "svar": "Ett argument som handlar om kostnader eller besparingar."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Värdering",
+      "svar": "En uppfattning om vad som är önskvärt eller viktigt."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Osakligt argument",
+      "svar": "Ett argument som bygger på överdrifter, känslor eller påståenden utan stöd."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Känsloladdade ord",
+      "svar": "Ord som ska väcka starka känslor i stället för att förklara."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Personangrepp",
+      "svar": "När man angriper den som framför ett argument i stället för argumentet."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Gummigranulat",
+      "svar": "Små gummikorn mellan grässtråna på konstgräsplaner. En del av dem sprids ut i naturen som mikroplast."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Orsak",
+      "svar": "Det som gör att något annat händer. Att två saker förekommer samtidigt visar inte att den ena är orsaken till den andra."
+    }
+  ],
+  "modellkort": []
+}

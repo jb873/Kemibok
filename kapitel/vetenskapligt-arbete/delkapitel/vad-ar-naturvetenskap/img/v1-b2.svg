@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Två listor under varandra. Naturvetenskap: går att pröva, bygger på undersökningar, upprepas och granskas, ändras efter nya belägg. Pseudovetenskap: går inte att motsäga, bygger på enskilda berättelser, misslyckanden förklaras bort, kräver att man tror på det.</title>
+  <text x="4" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rubrik="1">naturvetenskap</text>
+  <g data-punktrad="1">
+  <circle cx="12" cy="39" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >går att pröva</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="61" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >bygger på undersökningar</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="83" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >upprepas och granskas</text>
+  </g>
+  <g data-punktrad="4">
+  <circle cx="12" cy="105" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="110" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >ändras efter nya belägg</text>
+  </g>
+  <text x="4" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rubrik="1">pseudovetenskap</text>
+  <g data-punktrad="1">
+  <circle cx="12" cy="163" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="168" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >går inte att motsäga</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="185" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="190" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >bygger på enskilda berättelser</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="207" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="212" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >misslyckanden förklaras bort</text>
+  </g>
+  <g data-punktrad="4">
+  <circle cx="12" cy="229" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="234" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >kräver att man tror på det</text>
+  </g>
+</svg>

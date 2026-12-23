@@ -1,0 +1,88 @@
+{
+  "avsnitt": 2,
+  "titel": "En planering som går att lita på",
+  "delkapitel": "planera-och-forbattra",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 2 (En planering som går att lita på), delkapitel Planera och förbättra en undersökning. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Variabel",
+      "svar": "Något som kan ändras eller variera i en undersökning."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Oberoende variabel",
+      "svar": "Det som man själv ändrar i en undersökning."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Beroende variabel",
+      "svar": "Det som man mäter i en undersökning."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kontrollerad variabel",
+      "svar": "Något som kan påverka resultatet och som därför hålls lika i alla försök."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Materiallista",
+      "svar": "En lista över all utrustning och alla ämnen som behövs, med mängder."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metod",
+      "svar": "En beskrivning av hur en undersökning görs, så tydlig att någon annan kan göra likadant."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Riskbedömning",
+      "svar": "Att i förväg ta reda på vilka risker som finns och hur man skyddar sig."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemikalie",
+      "svar": "Alla kemiska ämnen och blandningar, också de som finns hemma."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Faropiktogram",
+      "svar": "En symbol på en förpackning som visar hur produkten är farlig. Det finns nio faropiktogram."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kontrollprov",
+      "svar": "Ett prov där svaret redan är känt. Ett positivt kontrollprov ska ge utslag och ett negativt ska inte göra det."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Mätserie",
+      "svar": "Flera mätningar med jämna mellanrum under samma försök."
+    }
+  ],
+  "modellkort": []
+}

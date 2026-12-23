@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 272" width="440" height="272" role="img" aria-labelledby="t">
+  <title id="t">Stapeldiagram över hur ofta ren gissning ger 0 till 10 rätt av 10. Flest gånger blir det 5 rätt, ungefär 25 procent. Staplarna för 7, 8, 9 och 10 rätt är markerade och blir tillsammans 17 procent.</title>
+  <text x="20" y="16" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-axel="y">sannolikhet (%)</text>
+  <line x1="50" y1="26" x2="50" y2="224" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round" data-axel="y"/>
+  <line x1="50" y1="224" x2="430" y2="224" stroke="#2d4a35" stroke-width="1.5" stroke-linecap="round" data-axel="x"/>
+  <line x1="45" y1="224" x2="50" y2="224" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="229" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="0">0</text>
+  <line x1="45" y1="189" x2="50" y2="189" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="194" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="5">5</text>
+  <line x1="45" y1="154" x2="50" y2="154" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="159" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="10">10</text>
+  <line x1="45" y1="119" x2="50" y2="119" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="15">15</text>
+  <line x1="45" y1="84" x2="50" y2="84" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="89" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="20">20</text>
+  <line x1="45" y1="49" x2="50" y2="49" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <text x="42" y="54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="25">25</text>
+  <rect x="61" y="223.32" width="22" height="0.68" fill="#5a9668"  data-stapel="0" data-varde="0.1"/>
+  <text x="72" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >0</text>
+  <rect x="95" y="217.16" width="22" height="6.84" fill="#5a9668"  data-stapel="1" data-varde="0.98"/>
+  <text x="106" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >1</text>
+  <rect x="129" y="193.24" width="22" height="30.76" fill="#5a9668"  data-stapel="2" data-varde="4.39"/>
+  <text x="140" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >2</text>
+  <rect x="163" y="141.97" width="22" height="82.03" fill="#5a9668"  data-stapel="3" data-varde="11.72"/>
+  <text x="174" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >3</text>
+  <rect x="197" y="80.45" width="22" height="143.55" fill="#5a9668"  data-stapel="4" data-varde="20.51"/>
+  <text x="208" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >4</text>
+  <rect x="231" y="51.73" width="22" height="172.27" fill="#5a9668"  data-stapel="5" data-varde="24.61"/>
+  <text x="242" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >5</text>
+  <rect x="265" y="80.45" width="22" height="143.55" fill="#5a9668"  data-stapel="6" data-varde="20.51"/>
+  <text x="276" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >6</text>
+  <rect x="299" y="141.97" width="22" height="82.03" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" data-markerad="1" data-stapel="7" data-varde="11.72"/>
+  <text x="310" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >7</text>
+  <rect x="333" y="193.24" width="22" height="30.76" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" data-markerad="1" data-stapel="8" data-varde="4.39"/>
+  <text x="344" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >8</text>
+  <rect x="367" y="217.16" width="22" height="6.84" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" data-markerad="1" data-stapel="9" data-varde="0.98"/>
+  <text x="378" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >9</text>
+  <rect x="401" y="223.32" width="22" height="0.68" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2" data-markerad="1" data-stapel="10" data-varde="0.1"/>
+  <text x="412" y="243" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >10</text>
+  <text x="240" y="266" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" data-axel="x">antal rätt av 10</text>
+  <rect x="282" y="44" width="14" height="14" fill="#e8c547" stroke="#2d4a35" stroke-width="1.2"/>
+  <text x="302" y="56" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >7 eller fler rätt:</text>
+  <text x="302" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-summa="17.19">17 % av gångerna</text>
+</svg>

@@ -26,7 +26,7 @@
 ## Inledning (onumrerad)
 
 ### Två vita pulver kan skiljas åt
-Koksalt och socker är båda vita och löser sig i vatten. Ändå går det att skilja dem åt utan att smaka på dem. Genom att undersöka ämnenas egenskaper kan man ta reda på vilket ämne som är vilket.
+Koksalt och socker är båda vita och löser sig i vatten. Ändå går det att skilja dem åt utan att smaka på dem. Genom att undersöka ämnenas egenskaper kan man ta reda på vilket ämne som är vilket. Hur man formulerar en hypotes, planerar en undersökning och drar slutsatser går du igenom mer grundligt i kapitlet Vetenskapligt arbete.
 
 Det här lär du dig:
 - vad ett *naturvetenskapligt arbetssätt* är, och vad en *frågeställning* och en *hypotes* är
@@ -123,7 +123,7 @@ Samma naturvetenskapliga arbetssätt används när kemister i laboratorier analy
 ## Inledning (onumrerad)
 
 ### Två vita pulver kan skiljas åt
-Tänk dig två burkar med vitt pulver. I den ena finns salt och i den andra socker. De ser likadana ut. Smaka får du inte göra i en laborationssal. För att ta reda på vilket som är vilket gör du i stället en undersökning.
+Tänk dig två burkar med vitt pulver. I den ena finns salt och i den andra socker. De ser likadana ut. Smaka får du inte göra i en laborationssal. För att ta reda på vilket som är vilket gör du i stället en undersökning. Mer om hypoteser, planering och slutsatser finns i kapitlet Vetenskapligt arbete.
 
 Det här lär du dig:
 - vad ett *naturvetenskapligt arbetssätt* är, och vad en *frågeställning* och en *hypotes* är
@@ -217,7 +217,7 @@ Kemister i laboratorier arbetar på samma sätt när de undersöker dricksvatten
 ## Inledning (onumrerad)
 
 ### En bra undersökning går att lita på
-Standardtexten visar hur en undersökning byggs upp. Här ser vi vad som gör en hypotes användbar, hur man ser till att det är rätt sak som ger resultatet, och varför man gör om mätningar.
+Standardtexten visar hur en undersökning byggs upp. Här ser vi vad som gör en hypotes användbar, hur man ser till att det är rätt sak som ger resultatet, och varför man gör om mätningar. Hur man formulerar en hypotes, planerar en undersökning och drar slutsatser går du igenom mer grundligt i kapitlet Vetenskapligt arbete.
 
 Det här lär du dig:
 - varför en hypotes måste kunna motsägas

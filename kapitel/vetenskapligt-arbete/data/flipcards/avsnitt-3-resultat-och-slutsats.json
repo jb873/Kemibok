@@ -1,0 +1,81 @@
+{
+  "avsnitt": 3,
+  "titel": "Från resultat till slutsats",
+  "delkapitel": "planera-och-forbattra",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 3 (Från resultat till slutsats), delkapitel Planera och förbättra en undersökning. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Resultat",
+      "svar": "Det man såg och mätte i en undersökning, inget mer."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tabell",
+      "svar": "Mätvärden ordnade i rader och kolumner så att de blir lätta att jämföra."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tabellhuvud",
+      "svar": "Den översta raden i en tabell, som säger vad varje kolumn visar och i vilken enhet."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Medelvärde",
+      "svar": "Summan av mätvärdena delad med antalet mätvärden."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Diagram",
+      "svar": "En bild som visar mätvärden. Axlarna har rubrik och enhet."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stapeldiagram",
+      "svar": "Ett diagram där staplarnas höjd visar värdena. Det passar när man jämför några få grupper."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tolkning",
+      "svar": "Vad resultatet betyder, till exempel om det stöder eller motsäger hypotesen."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Spridning",
+      "svar": "Skillnaden mellan det största och det minsta mätvärdet. En liten spridning gör resultatet säkrare."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Avvikande mätvärde",
+      "svar": "Ett mätvärde som skiljer sig mycket från de andra. Det stryks inte utan skäl."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Linjediagram",
+      "svar": "Ett diagram där punkterna förbinds med en linje. Det passar när den oberoende variabeln har många mätbara värden."
+    }
+  ],
+  "modellkort": []
+}

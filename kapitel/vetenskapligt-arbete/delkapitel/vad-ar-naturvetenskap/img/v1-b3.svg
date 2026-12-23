@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" width="440" height="262" role="img" aria-labelledby="t">
+  <title id="t">Marken i genomskärning med tio rör i rad. Fem av rören är fyllda med vatten och fem är tomma. Ovanför går en person med en slagruta.</title>
+  <rect x="0" y="132" width="440" height="86" fill="#b9966f" data-del="mark"/>
+  <line x1="0" y1="132" x2="440" y2="132" stroke="#5f8a4e" stroke-width="3" stroke-linecap="round" data-del="markyta"/>
+  <circle cx="40" cy="186" r="12" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2.2" data-ror="vatten"/>
+  <circle cx="80" cy="186" r="12" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2.2" data-ror="tomt"/>
+  <circle cx="120" cy="186" r="12" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2.2" data-ror="tomt"/>
+  <circle cx="160" cy="186" r="12" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2.2" data-ror="vatten"/>
+  <circle cx="200" cy="186" r="12" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2.2" data-ror="vatten"/>
+  <circle cx="240" cy="186" r="12" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2.2" data-ror="tomt"/>
+  <circle cx="280" cy="186" r="12" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2.2" data-ror="vatten"/>
+  <circle cx="320" cy="186" r="12" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2.2" data-ror="tomt"/>
+  <circle cx="360" cy="186" r="12" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2.2" data-ror="tomt"/>
+  <circle cx="400" cy="186" r="12" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2.2" data-ror="vatten"/>
+  <g data-person="1">
+  <path d="M111 90L109 132M129 90L131 132" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round"/>
+  <path d="M98 96V50Q98 36 112 36H128Q142 36 142 50V96Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="120" cy="21" r="13" fill="#b9966f" stroke="#2d4a35" stroke-width="1.5" data-huvud="1"/>
+  </g>
+  <path d="M106 70L154 82M134 66L154 82L196 74" fill="none" stroke="#b08a5c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-del="slagruta"/>
+  <text x="250" y="70" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >slagruta</text>
+  <line x1="246" y1="66" x2="200" y2="72" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <circle cx="22" cy="246" r="9" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.8" />
+  <text x="38" y="251" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >rör med vatten</text>
+  <circle cx="212" cy="246" r="9" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" />
+  <text x="228" y="251" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >tomt rör</text>
+</svg>

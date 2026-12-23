@@ -1,0 +1,53 @@
+{
+  "avsnitt": 4,
+  "titel": "Felkällor och förbättringar",
+  "delkapitel": "planera-och-forbattra",
+  "version": "1.0",
+  "kort_totalt": 6,
+  "_kommentar": "Flipcards för avsnitt 4 (Felkällor och förbättringar), delkapitel Planera och förbättra en undersökning. 6 begreppskort + 0 modellkort = 6 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Felkälla",
+      "svar": "Något i en undersökning som kan ha påverkat resultatet utan att det var meningen."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förbättring",
+      "svar": "En ändring av metoden som minskar en felkälla."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tillförlitlig",
+      "svar": "Ett resultat är tillförlitligt när man kan lita på att det inte beror på slumpen eller på felkällor."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenbad",
+      "svar": "Ett större kärl med vatten som håller en jämn temperatur runt ett mindre kärl."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Systematiskt fel",
+      "svar": "Ett fel som alltid påverkar resultatet åt samma håll. Fler försök hjälper inte, metoden måste ändras."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Slumpfel",
+      "svar": "Ett fel som varierar åt båda hållen. Det jämnas ut i medelvärdet när man gör fler försök."
+    }
+  ],
+  "modellkort": []
+}

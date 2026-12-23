@@ -1,0 +1,60 @@
+{
+  "avsnitt": 2,
+  "titel": "Naturvetenskap och pseudovetenskap",
+  "delkapitel": "vad-ar-naturvetenskap",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 2 (Naturvetenskap och pseudovetenskap), delkapitel Vad är naturvetenskap?. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/vad-ar-naturvetenskap/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Pseudovetenskap",
+      "svar": "Något som ser vetenskapligt ut men som inte går att pröva eller som inte klarar prövningar."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Astrologi",
+      "svar": "Tron att stjärnornas och planeternas läge när man föds påverkar ens personlighet och framtid. Den har inte stöd i undersökningar."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Slagruta",
+      "svar": "En klyka av trä eller metall som sägs kunna visa var det finns vatten i marken. I prövningar har den inte gett bättre resultat än slumpen."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Upprepbarhet",
+      "svar": "Att andra kan göra samma undersökning och få ett liknande resultat."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Blindtest",
+      "svar": "Ett försök där den som bedömer inte vet vilket prov som är vilket, så att förväntningar inte kan påverka resultatet."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Placeboeffekt",
+      "svar": "När en person känner sig bättre av en behandling utan verksam substans, därför att personen tror att den hjälper."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Dubbelblindtest",
+      "svar": "Ett försök där varken försökspersonerna eller försöksledarna vet vem som får den riktiga behandlingen."
+    }
+  ],
+  "modellkort": []
+}

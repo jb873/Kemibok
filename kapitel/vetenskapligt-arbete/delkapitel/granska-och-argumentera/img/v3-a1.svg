@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 308" width="440" height="308" role="img" aria-labelledby="t">
+  <title id="t">En påhittad webbsida. Överst står Tvättbollen – tvätta kemikaliefritt. Bredvid en bild av tvättbollen står att forskning visar att den tar bort 99 procent av smutsen. Under finns en bild av en glad familj, två kundomdömen med fem stjärnor och en köpknapp.</title>
+  <rect x="4" y="4" width="432" height="300" fill="#ffffff" rx="8" stroke="#2d4a35" stroke-width="1.6" data-del="fonster"/>
+  <rect x="4" y="4" width="432" height="30" fill="#f5f0e4" rx="8" stroke="#2d4a35" stroke-width="1.6"/>
+  <rect x="5" y="24" width="430" height="10" fill="#f5f0e4" />
+  <line x1="4" y1="34" x2="436" y2="34" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <rect x="60" y="10" width="320" height="18" fill="#ffffff" rx="9" stroke="#2d4a35" stroke-width="1"/>
+  <text x="220" y="24" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="middle" data-adress="1">www.tvattbollen.exempel</text>
+  <text x="220" y="62" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="17" text-anchor="middle" font-weight="bold" >Tvättbollen – tvätta kemikaliefritt!</text>
+  <circle cx="76" cy="120" r="34" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1.6" data-del="tvattboll"/>
+  <circle cx="100" cy="120" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="95.42" cy="134.11" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="83.42" cy="142.83" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="68.58" cy="142.83" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="56.58" cy="134.11" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="52" cy="120" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="56.58" cy="105.89" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="68.58" cy="97.17" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="83.42" cy="97.17" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="95.42" cy="105.89" r="4" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <circle cx="76" cy="120" r="5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.9" />
+  <text x="136" y="104" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" text-anchor="start" font-weight="bold" data-pastaende="1">Forskning visar att tvättbollen</text>
+  <text x="136" y="126" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="16" text-anchor="start" font-weight="bold" data-pastaende="1">tar bort 99 % av smutsen!</text>
+  <rect x="20" y="172" width="170" height="84" fill="#e4eef3" stroke="#2d4a35" stroke-width="1.2" data-del="familjebild"/>
+  <path d="M38 256Q39.6 228 62 228Q84.4 228 86 256Z" fill="#6e9458" stroke="#2d4a35" stroke-width="1.1"/>
+  <circle cx="62" cy="206" r="16" fill="#b9966f" stroke="#2d4a35" stroke-width="1.2" />
+  <path d="M54.8 210Q62 217.2 69.2 210" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-leende="1"/>
+  <path d="M78.5 256Q80.2 223 104 223Q127.8 223 129.5 256Z" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.1"/>
+  <circle cx="104" cy="200" r="17" fill="#b9966f" stroke="#2d4a35" stroke-width="1.2" />
+  <path d="M96.35 204.25Q104 211.9 111.65 204.25" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-leende="1"/>
+  <path d="M128 256Q129.2 232 146 232Q162.8 232 164 256Z" fill="#C0392B" stroke="#2d4a35" stroke-width="1.1"/>
+  <circle cx="146" cy="214" r="12" fill="#b9966f" stroke="#2d4a35" stroke-width="1.2" />
+  <path d="M140.6 217Q146 222.4 151.4 217" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-leende="1"/>
+  <g data-kundomdome="1">
+  <polygon points="214,173.5 215.65,177.73 220.18,177.99 216.66,180.87 217.82,185.26 214,182.8 210.18,185.26 211.34,180.87 207.82,177.99 212.35,177.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="229,173.5 230.65,177.73 235.18,177.99 231.66,180.87 232.82,185.26 229,182.8 225.18,185.26 226.34,180.87 222.82,177.99 227.35,177.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="244,173.5 245.65,177.73 250.18,177.99 246.66,180.87 247.82,185.26 244,182.8 240.18,185.26 241.34,180.87 237.82,177.99 242.35,177.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="259,173.5 260.65,177.73 265.18,177.99 261.66,180.87 262.82,185.26 259,182.8 255.18,185.26 256.34,180.87 252.82,177.99 257.35,177.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="274,173.5 275.65,177.73 280.18,177.99 276.66,180.87 277.82,185.26 274,182.8 270.18,185.26 271.34,180.87 267.82,177.99 272.35,177.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <text x="206" y="204" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >”Renare än någonsin!” – Anna</text>
+  </g>
+  <g data-kundomdome="2">
+  <polygon points="214,219.5 215.65,223.73 220.18,223.99 216.66,226.87 217.82,231.26 214,228.8 210.18,231.26 211.34,226.87 207.82,223.99 212.35,223.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="229,219.5 230.65,223.73 235.18,223.99 231.66,226.87 232.82,231.26 229,228.8 225.18,231.26 226.34,226.87 222.82,223.99 227.35,223.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="244,219.5 245.65,223.73 250.18,223.99 246.66,226.87 247.82,231.26 244,228.8 240.18,231.26 241.34,226.87 237.82,223.99 242.35,223.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="259,219.5 260.65,223.73 265.18,223.99 261.66,226.87 262.82,231.26 259,228.8 255.18,231.26 256.34,226.87 252.82,223.99 257.35,223.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <polygon points="274,219.5 275.65,223.73 280.18,223.99 276.66,226.87 277.82,231.26 274,228.8 270.18,231.26 271.34,226.87 267.82,223.99 272.35,223.73" fill="#e8c547" stroke="#2d4a35" stroke-width="0.8"/>
+  <text x="206" y="250" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >”Bästa köpet i år!” – Johan</text>
+  </g>
+  <rect x="140" y="266" width="160" height="30" fill="#5a9668" rx="15" stroke="#2d4a35" stroke-width="1.2" data-del="kopknapp"/>
+  <text x="220" y="286"    font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#ffffff" >Köp nu – 249 kr</text>
+</svg>

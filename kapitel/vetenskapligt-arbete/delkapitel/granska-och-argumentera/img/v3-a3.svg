@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 158" width="440" height="158" role="img" aria-labelledby="t">
+  <title id="t">Fem perspektiv under varandra med exempel från tvättbollssidan. Avsändare: företaget som säljer tvättbollen. Syfte: att sälja tvättbollen. Källhänvisningar: ingen hänvisning till forskningen. Tidpunkt: inget datum på sidan. Oberoende källor: inga andra undersökningar nämns.</title>
+  <g data-punktrad="1">
+  <circle cx="12" cy="17" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="avsändare">avsändare</text>
+  <text x="172" y="22" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >företaget som säljer tvättbollen</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="47" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="syfte">syfte</text>
+  <text x="172" y="52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >att sälja tvättbollen</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="77" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="källhänvisningar">källhänvisningar</text>
+  <text x="172" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >ingen hänvisning till forskningen</text>
+  </g>
+  <g data-punktrad="4">
+  <circle cx="12" cy="107" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="4"/>
+  <text x="24" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="tidpunkt">tidpunkt</text>
+  <text x="172" y="112" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >inget datum på sidan</text>
+  </g>
+  <g data-punktrad="5">
+  <circle cx="12" cy="137" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="5"/>
+  <text x="24" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-namn="oberoende källor">oberoende källor</text>
+  <text x="172" y="142" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >inga andra undersökningar nämns</text>
+  </g>
+</svg>

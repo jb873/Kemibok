@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-labelledby="t">
+  <title id="t">Uppgifterna från faktabladet i två grupper under varandra. För att byta material: spridningen av mikroplast minskar, mindre svårnedbrytbar plast hamnar i naturen, konstgräsplanen kan behållas. Emot: det kostar pengar, och kork och sand kan ge sämre spelegenskaper.</title>
+  <text x="4" y="18" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rubrik="1">för att byta material</text>
+  <g data-punktrad="1">
+  <circle cx="12" cy="39" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="44" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >spridningen av mikroplast minskar</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="61" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >mindre svårnedbrytbar plast hamnar i naturen</text>
+  </g>
+  <g data-punktrad="3">
+  <circle cx="12" cy="83" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="3"/>
+  <text x="24" y="88" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >konstgräsplanen kan behållas och användas</text>
+  <text x="24" y="106" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >många timmar</text>
+  </g>
+  <text x="4" y="138" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-rubrik="1">emot att byta material</text>
+  <g data-punktrad="1">
+  <circle cx="12" cy="159" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="1"/>
+  <text x="24" y="164" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >det kostar pengar att ta bort granulatet</text>
+  <text x="24" y="182" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >och köpa nytt material</text>
+  </g>
+  <g data-punktrad="2">
+  <circle cx="12" cy="199" r="4" fill="#5a9668" stroke="#2d4a35" stroke-width="0.8" data-punkt="2"/>
+  <text x="24" y="204" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >kork och sand kan ge sämre spelegenskaper</text>
+  </g>
+</svg>

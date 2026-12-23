@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 242" width="440" height="242" role="img" aria-labelledby="t">
+  <title id="t">Två glas med vatten under varandra. I det övre ligger en hel tablett, och bara dess utsida är markerad. I det nedre ligger samma tablett krossad i många små bitar, och alla bitarnas ytor är markerade.</title>
+<g transform="translate(0 -4)" data-beskuren="4">
+  <g data-tablett-form="hel">
+  <path d="M16 34V104Q16 109 21 109H119Q124 109 124 104V34Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M15 16V104Q15 110 21 110H119Q125 110 125 104V16" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M44 94H96V105H44Z" fill="#f5f0e4"/>
+  <path d="M44 94H96V105H44Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M44 94H96V105H44Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  </g>
+  <text x="150" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >hel tablett</text>
+  <text x="150" y="77" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >liten yta mot vattnet</text>
+  <g data-tablett-form="krossad">
+  <path d="M16 152V222Q16 227 21 227H119Q124 227 124 222V152Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M15 134V222Q15 228 21 228H119Q125 228 125 222V134" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M25.86 212.56L38.21 210.7L36.97 221.81L26.48 220.58Z" fill="#f5f0e4"/>
+  <path d="M25.86 212.56L38.21 210.7L36.97 221.81L26.48 220.58Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M25.86 212.56L38.21 210.7L36.97 221.81L26.48 220.58Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M47.61 212.12L58.58 210.47L57.49 220.35L48.16 219.25Z" fill="#f5f0e4"/>
+  <path d="M47.61 212.12L58.58 210.47L57.49 220.35L48.16 219.25Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M47.61 212.12L58.58 210.47L57.49 220.35L48.16 219.25Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M65.73 212.56L77.06 210.86L75.93 221.05L66.3 219.92Z" fill="#f5f0e4"/>
+  <path d="M65.73 212.56L77.06 210.86L75.93 221.05L66.3 219.92Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M65.73 212.56L77.06 210.86L75.93 221.05L66.3 219.92Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M86 212.85L96.38 211.3L95.34 220.63L86.52 219.6Z" fill="#f5f0e4"/>
+  <path d="M86 212.85L96.38 211.3L95.34 220.63L86.52 219.6Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M86 212.85L96.38 211.3L95.34 220.63L86.52 219.6Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M105.06 212.3L115.53 210.73L114.48 220.15L105.58 219.11Z" fill="#f5f0e4"/>
+  <path d="M105.06 212.3L115.53 210.73L114.48 220.15L105.58 219.11Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M105.06 212.3L115.53 210.73L114.48 220.15L105.58 219.11Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M27.46 198.46L38.75 196.77L37.62 206.93L28.03 205.8Z" fill="#f5f0e4"/>
+  <path d="M27.46 198.46L38.75 196.77L37.62 206.93L28.03 205.8Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M27.46 198.46L38.75 196.77L37.62 206.93L28.03 205.8Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M46.59 197.34L57.19 195.75L56.13 205.28L47.12 204.22Z" fill="#f5f0e4"/>
+  <path d="M46.59 197.34L57.19 195.75L56.13 205.28L47.12 204.22Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M46.59 197.34L57.19 195.75L56.13 205.28L47.12 204.22Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M67.46 199L77.81 197.45L76.77 206.76L67.98 205.72Z" fill="#f5f0e4"/>
+  <path d="M67.46 199L77.81 197.45L76.77 206.76L67.98 205.72Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M67.46 199L77.81 197.45L76.77 206.76L67.98 205.72Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M83.81 198.46L95.12 196.76L93.99 206.94L84.37 205.81Z" fill="#f5f0e4"/>
+  <path d="M83.81 198.46L95.12 196.76L93.99 206.94L84.37 205.81Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M83.81 198.46L95.12 196.76L93.99 206.94L84.37 205.81Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  <path d="M104.19 198.58L116.38 196.76L115.16 207.73L104.8 206.51Z" fill="#f5f0e4"/>
+  <path d="M104.19 198.58L116.38 196.76L115.16 207.73L104.8 206.51Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" data-bit="1"/>
+  <path d="M104.19 198.58L116.38 196.76L115.16 207.73L104.8 206.51Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" data-bit="1"/>
+  </g>
+  <text x="150" y="176" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" >krossad tablett</text>
+  <text x="150" y="195" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >stor yta mot vattnet</text>
+  <rect x="150" y="228" width="22" height="10" fill="#f5f0e4" />
+  <path d="M150 228H172V238H150Z" fill="none" stroke="#2d4a35" stroke-width="5" stroke-linejoin="round" />
+  <path d="M150 228H172V238H150Z" fill="none" stroke="#e8c547" stroke-width="3" stroke-linejoin="round" data-yta="1" />
+  <text x="182" y="238" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" >ytan mot vattnet</text>
+</g>
+</svg>
