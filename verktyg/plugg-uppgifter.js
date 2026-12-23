@@ -43,7 +43,7 @@ const fs = require('fs'), path = require('path');
 const { ROT, LEV, TEMAN, mappAv, slugg } = require('./plugg-teman.js');
 
 const ARG = process.argv.slice(2), KOLL = ARG.includes('--koll'), PROV = ARG.includes('--utan-skrivmodell');
-const MODELLFIL = path.join(LEV, 'skrivmodell-kemi.md'), MALLFIL = path.join(LEV, 'ai-mall-kemi.txt');
+const MODELLFIL = path.join(LEV, 'Plugg-Kemi-skrivmodell-v1.md'), MALLFIL = path.join(LEV, 'ai-mall-kemi.txt');   // Samhällsbokens mall med de två ändringarna i Plugg-Kemi-AI-mall-andringar-v1.md
 const PLATSHALLARE = '[klistras in av eleven]';
 const HJALP = 'Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.';   // Samhällsbokens rad
 const BILDKALLA = 'Bild: Kemiboken';
