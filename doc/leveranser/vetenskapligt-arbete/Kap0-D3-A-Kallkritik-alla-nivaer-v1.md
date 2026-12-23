@@ -33,7 +33,9 @@ Med *syftet|syfte* menas varför informationen har tagits fram, till exempel fö
 ## Uppgifter behöver stöd i undersökningar som går att kontrollera (numrerad, id: belagg)
 
 ### En källhänvisning gör det möjligt att kontrollera uppgifterna
-En *källhänvisning* talar om varifrån en uppgift kommer, så att andra kan hitta den ursprungliga undersökningen och granska hur den gjordes. Utan en hänvisning går det inte att kontrollera vilken sorts smuts som användes, hur renheten mättes eller om tvättbollen jämfördes med en tvätt med bara vatten. Bilder på glada familjer och citat från nöjda kunder är inga vetenskapliga belägg för att tvättbollen fungerar. Kundernas berättelser visar vad några personer tycker, medan en undersökning visar vad som faktiskt har mätts. Vetenskapliga artiklar granskas vanligtvis av andra forskare innan de publiceras, men reklam och inlägg på sociala medier granskas sällan på det sättet.
+En *källhänvisning* talar om varifrån en uppgift kommer, så att andra kan hitta den ursprungliga undersökningen och granska hur den gjordes. Utan en hänvisning går det inte att kontrollera vilken sorts smuts som användes, hur renheten mättes eller om tvättbollen jämfördes med en tvätt med bara vatten.
+
+Bilder på glada familjer och citat från nöjda kunder är inga vetenskapliga belägg för att tvättbollen fungerar. Kundernas berättelser visar vad några personer tycker, medan en undersökning visar vad som faktiskt har mätts. Vetenskapliga artiklar granskas vanligtvis av andra forskare innan de publiceras, men reklam och inlägg på sociala medier granskas sällan på det sättet.
 
 [BILD A2: ny v3-a2, två punkter under varandra: ett kundomdöme om tvättbollen; en undersökning där två likadant nedsmutsade tygbitar tvättas, den ena med tvättboll och den andra med bara vatten, jämförelse]
 

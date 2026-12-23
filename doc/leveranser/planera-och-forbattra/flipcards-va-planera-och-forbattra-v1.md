@@ -7,19 +7,19 @@ Nya flipcards för kapitlet. Samma upplägg som Materia, Organisk kemi och Håll
 
 Korten bygger på begreppen som är markerade i de godkända texterna (alla v1). Förklaringarna följer textens ord.
 
-**Ett kort per begrepp i kapitlet**, där begreppet först förklaras (Joachim 2026-12-20). Hypotes och slutsats har kort i delkapitel 1. Partikelmodellen nämns i D2-A men har sitt kort i Materia och får inget kort här. Samband står också i D3-B Fördjupning men har sitt kort i D2-A.
+**Ett kort per begrepp i kapitlet**, där begreppet först förklaras (Joachim 2026-12-20). Hypotes och slutsats har kort i delkapitel 1. Partikelmodell har sitt kort i D2-A (Joachim 2026-12-23: Materia har inget sådant kort). Samband står också i D3-B Fördjupning men har sitt kort i D2-A.
 
-30 kort: 3 + 11 + 10 + 6.
+31 kort: 4 + 11 + 10 + 6.
 
 ## Kontrollräkning, båda hållen
 
 | Typ | Nivå | Text A | Text B | Text C | Text D | Summa |
 |---|---|---|---|---|---|---|
-| Begreppskort | grundlaggande | 2 | 9 | 7 | 4 | **22** |
+| Begreppskort | grundlaggande | 3 | 9 | 7 | 4 | **23** |
 | Begreppskort | fordjupning | 1 | 2 | 3 | 2 | **8** |
-| **Summa** | | **3** | **11** | **10** | **6** | **30** |
+| **Summa** | | **4** | **11** | **10** | **6** | **31** |
 
-**Till begreppsbanken:** de 22 grundläggande korten.
+**Till begreppsbanken:** de 23 grundläggande korten.
 
 ---
 
@@ -32,6 +32,9 @@ Den fråga som en undersökning ska besvara. Svaret måste gå att mäta eller o
 
 **2. Motivering**
 Delen av en hypotes efter ”eftersom”, som förklarar varför man väntar sig resultatet.
+
+**3. Partikelmodell**
+Ett sätt att förklara ämnens egenskaper och förändringar med att allt består av mycket små partiklar som hela tiden rör sig.
 
 ## Begreppskort, fordjupning
 

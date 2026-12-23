@@ -23,7 +23,9 @@ Det här lär du dig:
 ## Felkällor kan påverka resultatet (numrerad, id: felkallor)
 
 ### Felkällor finns även i noggranna undersökningar
-En *felkälla* är något i undersökningen som kan ha påverkat resultatet utan att det var meningen, och den kan finnas både i utrustningen och i sättet att göra undersökningen. I försöket mättes det varma vattnets temperatur till 50 °C, men medan försöket förbereddes och genomfördes svalnade vattnet, så under en del av försöket kan temperaturen ha varit lägre. En annan felkälla är att det är svårt att avgöra precis när tabletten har löst sig och det har slutat bubbla. Några enstaka bubblor kan finnas kvar när tabletten inte längre syns, och olika personer kan därför stoppa tidtagaruret vid olika tillfällen. Även tabletterna kan påverka resultatet. Om några av dem har legat framme en längre tid kan de ha tagit upp fukt från luften, och då kan ämnena i dem redan ha börjat reagera innan försöket startade.
+En *felkälla* är något i undersökningen som kan ha påverkat resultatet utan att det var meningen, och den kan finnas både i utrustningen och i sättet att göra undersökningen. I försöket mättes det varma vattnets temperatur till 50 °C, men medan försöket förbereddes och genomfördes svalnade vattnet, så under en del av försöket kan temperaturen ha varit lägre. En annan felkälla är att det är svårt att avgöra precis när tabletten har löst sig och det har slutat bubbla. Några enstaka bubblor kan finnas kvar när tabletten inte längre syns, och olika personer kan därför stoppa tidtagaruret vid olika tillfällen.
+
+Även tabletterna kan påverka resultatet. Om några av dem har legat framme en längre tid kan de ha tagit upp fukt från luften, och då kan ämnena i dem redan ha börjat reagera innan försöket startade.
 
 [BILD D1: ny v2-d1, tre felkällor som punkter under varandra, var och en med en liten bild: en termometer i ett glas där temperaturen sjunker; ett glas där några bubblor finns kvar fast tabletten inte syns; brustabletter som ligger utanför sin förpackning, struktur]
 

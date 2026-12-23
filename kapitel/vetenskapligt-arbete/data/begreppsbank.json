@@ -3,7 +3,7 @@
   "kapitel_titel": "Vetenskapligt arbete",
   "version": 3,
   "skapad": "2026-09-13",
-  "kommentar": "Begreppsbank för kapitlet Vetenskapligt arbete. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Vad är naturvetenskap? 15 + Planera och förbättra en undersökning 22 + Granska och argumentera 21 = 58.",
+  "kommentar": "Begreppsbank för kapitlet Vetenskapligt arbete. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Vad är naturvetenskap? 15 + Planera och förbättra en undersökning 23 + Granska och argumentera 21 = 59.",
   "upplasning": {
     "min_ord": 8,
     "anvand_nyckelord": false
@@ -160,6 +160,15 @@
       "delkapitel_titel": "Planera och förbättra en undersökning",
       "term": "motivering",
       "expertdefinition": "Delen av en hypotes efter ”eftersom”, som förklarar varför man väntar sig resultatet.",
+      "kallfil": "kapitel/vetenskapligt-arbete/data/flipcards/avsnitt-1-fraga-och-hypotes.json"
+    },
+    {
+      "id": "kp1-b3",
+      "avsnitt": "3",
+      "avsnitt_titel": "Från fråga till hypotes",
+      "delkapitel_titel": "Planera och förbättra en undersökning",
+      "term": "partikelmodell",
+      "expertdefinition": "Ett sätt att förklara ämnens egenskaper och förändringar med att allt består av mycket små partiklar som hela tiden rör sig.",
       "kallfil": "kapitel/vetenskapligt-arbete/data/flipcards/avsnitt-1-fraga-och-hypotes.json"
     },
     {

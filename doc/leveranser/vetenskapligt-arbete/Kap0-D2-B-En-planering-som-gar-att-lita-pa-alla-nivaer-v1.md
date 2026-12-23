@@ -38,7 +38,9 @@ En *materiallista* räknar upp all utrustning och alla ämnen som behövs för u
 [BILD B2: ny v2-b2, en bägare och ett mätglas med samma volym vatten, och en förstoring som visar hur vattenytan läses av med ögonen i samma höjd, jämförelse]
 
 ### En tydlig metod beskriver försöket steg för steg
-Undersökningens *metod* beskriver hur försöket ska genomföras. Beskrivningen ska vara så tydlig att någon annan kan följa den och få ett resultat som går att jämföra med det första. En planering för brustablettförsöket kan se ut så här:
+Undersökningens *metod* beskriver hur försöket ska genomföras. Beskrivningen ska vara så tydlig att någon annan kan följa den och få ett resultat som går att jämföra med det första.
+
+En planering för brustablettförsöket kan se ut så här:
 
 1. Mät upp 200 ml kallt vatten (omkring 10 °C) och 200 ml varmt vatten (omkring 50 °C) med mätglaset och häll vattnet i var sitt glas.
 2. Mät temperaturen i det första glaset med termometern och anteckna den.
@@ -123,7 +125,9 @@ Bestäm i förväg när tabletten räknas som ”löst”. Annars stoppar olika 
 En *riskbedömning* betyder att du tänker igenom vad som kan gå fel innan du börjar. I det här försöket kan varmt vatten bränna huden, och ett glas kan gå sönder. Ställ glasen stadigt och var försiktig med det varma vattnet. Ha alltid skyddsglasögon i labbsalen.
 
 ### Faropiktogram varnar
-En *kemikalie* är alla ämnen och blandningar, också de som finns hemma. På farliga produkter sitter *faropiktogram*. Det är symboler som visar hur produkten är farlig. Det finns nio olika. De kan visa att något brinner lätt, fräter eller är giftigt. Diskmedel och tändvätska kan ha faropiktogram. Häll aldrig kemikalier i vasken om inte läraren säger att det går bra.
+En *kemikalie* är alla ämnen och blandningar, också de som finns hemma. På farliga produkter sitter *faropiktogram*. Det är symboler som visar hur produkten är farlig. Det finns nio olika. De kan visa att något brinner lätt, fräter eller är giftigt. Diskmedel och tändvätska kan ha faropiktogram.
+
+Häll aldrig kemikalier i vasken om inte läraren säger att det går bra.
 
 [BILD B3]
 

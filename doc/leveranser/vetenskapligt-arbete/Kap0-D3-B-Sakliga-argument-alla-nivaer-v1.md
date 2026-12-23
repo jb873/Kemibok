@@ -33,7 +33,9 @@ Ett *sakligt argument* bygger på uppgifter som går att kontrollera genom obser
 ## Olika sorters argument har betydelse för ett beslut (numrerad, id: sorters-argument)
 
 ### Naturvetenskapliga argument handlar om hur naturen fungerar
-När en kommun fattar ett beslut tar den hänsyn till flera sorters argument. De kan bygga på kunskaper från olika ämnen, men också på vad människor tycker är viktigt. Ett *naturvetenskapligt argument* bygger på fakta om till exempel ämnen, material och miljö. Att gummigranulat kan följa med regnvatten och bli kvar länge i naturen är ett sådant argument. Ett *ekonomiskt argument* handlar om kostnader eller besparingar, till exempel att kommunen måste betala för att ta bort det gamla materialet och köpa in ett nytt. Ett argument kan också bygga på en *värdering*, alltså en uppfattning om vad som är önskvärt eller viktigt, som att alla barn i kommunen ska kunna spela fotboll året runt. Alla tre sorterna kan ha betydelse för kommunens beslut, men i kemi är det förmågan att använda naturvetenskapliga argument som prövas.
+När en kommun fattar ett beslut tar den hänsyn till flera sorters argument. De kan bygga på kunskaper från olika ämnen, men också på vad människor tycker är viktigt. Ett *naturvetenskapligt argument* bygger på fakta om till exempel ämnen, material och miljö. Att gummigranulat kan följa med regnvatten och bli kvar länge i naturen är ett sådant argument.
+
+Ett *ekonomiskt argument* handlar om kostnader eller besparingar, till exempel att kommunen måste betala för att ta bort det gamla materialet och köpa in ett nytt. Ett argument kan också bygga på en *värdering*, alltså en uppfattning om vad som är önskvärt eller viktigt, som att alla barn i kommunen ska kunna spela fotboll året runt. Alla tre sorterna kan ha betydelse för kommunens beslut, men i kemi är det förmågan att använda naturvetenskapliga argument som prövas.
 
 [BILD B2: ny v3-b2, tre punkter under varandra med exempel från fotbollsplanen: naturvetenskap – spridning av mikroplast; ekonomi – kostnaden för att byta material; värdering – barns möjlighet att spela fotboll året runt, struktur]
 

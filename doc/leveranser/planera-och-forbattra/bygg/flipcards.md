@@ -1,7 +1,7 @@
 # Flipcards – planera-och-forbattra, sammansatt av verktyg/satt-ihop-flipcards.js ur doc/leveranser/planera-och-forbattra/flipcards-va-planera-och-forbattra-v1.md. Ändra källan, inte den här filen.
 
 # AVSNITT 1 — Från fråga till hypotes
-**3 kort:** 3 begreppskort, 0 modellkort
+**4 kort:** 4 begreppskort, 0 modellkort
 
 ## Begreppskort — grundläggande
 
@@ -12,6 +12,10 @@ S: Den fråga som en undersökning ska besvara. Svaret måste gå att mäta elle
 **Motivering**
 F: Motivering
 S: Delen av en hypotes efter ”eftersom”, som förklarar varför man väntar sig resultatet.
+
+**Partikelmodell**
+F: Partikelmodell
+S: Ett sätt att förklara ämnens egenskaper och förändringar med att allt består av mycket små partiklar som hela tiden rör sig.
 
 ## Begreppskort — fördjupning
 

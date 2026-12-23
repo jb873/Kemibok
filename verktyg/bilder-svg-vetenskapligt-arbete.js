@@ -264,7 +264,7 @@ const BINOM = [...Array(11)].map((_, k) => { let c = 1; for (let i = 0; i < k; i
 
 // ---------- v2-a1 Två glas med kallt och varmt vatten och var sin tablett (jämförelse) ----------
 {
-  const id = 'v2-a1', X = [96, 300], TOP = 70, BOT = 186;
+  const id = 'v2-a1', X = [96, 300], TOP = 60, BOT = 186;   // högre glas: sidan med figuren minst 40 % i mobilen (2026-12-23)
   let ut = linje(10, BOT, 430, BOT, INK, 1.4, 'data-del="bord"');
   X.forEach((cx, i) => {
     ut += `  <g data-glas="${i ? 'varmt' : 'kallt'}">\n` + glas(cx, TOP, BOT, 84, TOP + 22) + tablett(cx + 82, BOT - 12) + '  </g>\n';
@@ -563,7 +563,7 @@ const C4_DATA = [[10, 98], [20, 72], [30, 55], [40, 45], [50, 38]];
   const id = 'v3-b1';
   let ut = rekt(4, 4, 432, 34, VATE, `rx="6" stroke="${INK}" stroke-width="1.3" data-pastaende="1"`) + T(id, 220, 27, '”Kommunen borde byta ut gummigranulatet.”', 15, { fet: true, ank: 'middle' });
   const p = punktfigur(id, [{ namn: 'för', text: ['mindre spridning av mikroplast'] }, { namn: 'för', text: ['mindre plast som samlas i naturen'] },
-    { namn: 'emot', text: ['kostnaden för bytet'] }, { namn: 'emot', text: ['risken för sämre spelegenskaper', 'med ett annat material'] }], { y0: 68, kol: 84, mellan: 18 });   // luftigare: sidan med figuren minst 40 % (2026-12-23)
+    { namn: 'emot', text: ['kostnaden för bytet'] }, { namn: 'emot', text: ['risken för sämre spelegenskaper', 'med ett annat material'] }], { y0: 70, kol: 84, mellan: 28 });   // luftigare: sidan med figuren minst 40 %, också i mobilen (2026-12-23)
   skriv(id, p.y, 'Påståendet kommunen borde byta ut gummigranulatet överst, och under det fyra punkter. För: mindre spridning av mikroplast. För: mindre plast som samlas i naturen. Emot: kostnaden för bytet. Emot: risken för sämre spelegenskaper med ett annat material.', ut + p.ut);
 }
 

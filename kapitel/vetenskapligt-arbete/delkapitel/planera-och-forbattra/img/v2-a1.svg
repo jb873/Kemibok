@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 204" width="440" height="204" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
   <title id="t">Två likadana glas med lika mycket vatten, kallt till vänster och varmt till höger, där ånga stiger. Bredvid varje glas ligger en brustablett av samma sort.</title>
-<g transform="translate(0 -12)" data-beskuren="12">
+<g transform="translate(0 -2)" data-beskuren="2">
   <line x1="10" y1="186" x2="430" y2="186" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-del="bord"/>
   <g data-glas="kallt">
-  <path d="M56.43 92L62.56 185H129.44L135.57 92Z" fill="#a8c4d8" data-del="vatska"/>
-  <path d="M54 70L61.56 186H130.44L138 70" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="glas" />
+  <path d="M56.32 82L62.56 185H129.44L135.68 82Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M54 60L61.56 186H130.44L138 60" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="glas" />
   <path d="M162 174V180A16 5 0 0 0 194 180V174" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-tablett="1" />
   <ellipse cx="178" cy="174" rx="16" ry="5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
   </g>
   <text x="96" y="210" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >kallt vatten</text>
   <g data-glas="varmt">
-  <path d="M260.43 92L266.56 185H333.44L339.57 92Z" fill="#a8c4d8" data-del="vatska"/>
-  <path d="M258 70L265.56 186H334.44L342 70" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="glas" />
+  <path d="M260.32 82L266.56 185H333.44L339.68 82Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M258 60L265.56 186H334.44L342 60" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="glas" />
   <path d="M366 174V180A16 5 0 0 0 398 180V174" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-tablett="1" />
   <ellipse cx="382" cy="174" rx="16" ry="5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
   </g>
-  <path d="M282 62L283.15 60.42L284.12 58.83L284.77 57.25L285 55.67L284.77 54.08L284.12 52.5L283.15 50.92L282 49.33L280.85 47.75L279.88 46.17L279.23 44.58L279 43L279.23 41.42L279.88 39.83L280.85 38.25L282 36.67L283.15 35.08L284.12 33.5L284.77 31.92L285 30.33L284.77 28.75L284.12 27.17L283.15 25.58L282 24" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
-  <path d="M300 62L301.15 60.42L302.12 58.83L302.77 57.25L303 55.67L302.77 54.08L302.12 52.5L301.15 50.92L300 49.33L298.85 47.75L297.88 46.17L297.23 44.58L297 43L297.23 41.42L297.88 39.83L298.85 38.25L300 36.67L301.15 35.08L302.12 33.5L302.77 31.92L303 30.33L302.77 28.75L302.12 27.17L301.15 25.58L300 24" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
-  <path d="M318 62L319.15 60.42L320.12 58.83L320.77 57.25L321 55.67L320.77 54.08L320.12 52.5L319.15 50.92L318 49.33L316.85 47.75L315.88 46.17L315.23 44.58L315 43L315.23 41.42L315.88 39.83L316.85 38.25L318 36.67L319.15 35.08L320.12 33.5L320.77 31.92L321 30.33L320.77 28.75L320.12 27.17L319.15 25.58L318 24" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  <path d="M282 52L283.15 50.42L284.12 48.83L284.77 47.25L285 45.67L284.77 44.08L284.12 42.5L283.15 40.92L282 39.33L280.85 37.75L279.88 36.17L279.23 34.58L279 33L279.23 31.42L279.88 29.83L280.85 28.25L282 26.67L283.15 25.08L284.12 23.5L284.77 21.92L285 20.33L284.77 18.75L284.12 17.17L283.15 15.58L282 14" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  <path d="M300 52L301.15 50.42L302.12 48.83L302.77 47.25L303 45.67L302.77 44.08L302.12 42.5L301.15 40.92L300 39.33L298.85 37.75L297.88 36.17L297.23 34.58L297 33L297.23 31.42L297.88 29.83L298.85 28.25L300 26.67L301.15 25.08L302.12 23.5L302.77 21.92L303 20.33L302.77 18.75L302.12 17.17L301.15 15.58L300 14" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  <path d="M318 52L319.15 50.42L320.12 48.83L320.77 47.25L321 45.67L320.77 44.08L320.12 42.5L319.15 40.92L318 39.33L316.85 37.75L315.88 36.17L315.23 34.58L315 33L315.23 31.42L315.88 29.83L316.85 28.25L318 26.67L319.15 25.08L320.12 23.5L320.77 21.92L321 20.33L320.77 18.75L320.12 17.17L319.15 15.58L318 14" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
   <text x="300" y="210" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-weight="bold" >varmt vatten</text>
   <text x="382" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="middle" >brustablett</text>
   <line x1="382" y1="147" x2="382" y2="166" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>

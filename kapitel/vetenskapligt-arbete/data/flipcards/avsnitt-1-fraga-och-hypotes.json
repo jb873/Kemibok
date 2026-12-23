@@ -3,8 +3,8 @@
   "titel": "Från fråga till hypotes",
   "delkapitel": "planera-och-forbattra",
   "version": "1.0",
-  "kort_totalt": 3,
-  "_kommentar": "Flipcards för avsnitt 1 (Från fråga till hypotes), delkapitel Planera och förbättra en undersökning. 3 begreppskort + 0 modellkort = 3 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
+  "kort_totalt": 4,
+  "_kommentar": "Flipcards för avsnitt 1 (Från fråga till hypotes), delkapitel Planera och förbättra en undersökning. 4 begreppskort + 0 modellkort = 4 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/planera-och-forbattra/flipcards.md.",
   "begreppskort": [
     {
       "id": "k1-b1",
@@ -22,6 +22,13 @@
     },
     {
       "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Partikelmodell",
+      "svar": "Ett sätt att förklara ämnens egenskaper och förändringar med att allt består av mycket små partiklar som hela tiden rör sig."
+    },
+    {
+      "id": "k1-b4",
       "type": "begrepp",
       "niva": "fordjupning",
       "fraga": "Samband",

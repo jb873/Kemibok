@@ -23,7 +23,9 @@ Det här lär du dig:
 ## Resultatet redovisas så att det går att jämföra (numrerad, id: resultat)
 
 ### En tabell ger överblick över mätvärdena
-*Resultatet|resultat* av en undersökning är det man såg och mätte, och när man redovisar det väntar man därför med att förklara varför det blev som det blev. I undersökningen med brustabletterna gjordes tre försök med kallt vatten och tre med varmt vatten. Om alla temperaturer och tider skrivs efter varandra i löpande text blir det svårt att få överblick. En *tabell* ordnar mätvärdena i rader och kolumner så att de blir lättare att jämföra. Den översta raden kallas *tabellhuvud* och talar om vad varje kolumn innehåller och vilken enhet som används. Så här kan resultatet av undersökningen se ut:
+*Resultatet|resultat* av en undersökning är det man såg och mätte, och när man redovisar det väntar man därför med att förklara varför det blev som det blev. I undersökningen med brustabletterna gjordes tre försök med kallt vatten och tre med varmt vatten. Om alla temperaturer och tider skrivs efter varandra i löpande text blir det svårt att få överblick.
+
+En *tabell* ordnar mätvärdena i rader och kolumner så att de blir lättare att jämföra. Den översta raden kallas *tabellhuvud* och talar om vad varje kolumn innehåller och vilken enhet som används. Så här kan resultatet av undersökningen se ut:
 
 | Vattnets temperatur (°C) | Försök 1 (s) | Försök 2 (s) | Försök 3 (s) | Medelvärde (s) |
 |---|---:|---:|---:|---:|

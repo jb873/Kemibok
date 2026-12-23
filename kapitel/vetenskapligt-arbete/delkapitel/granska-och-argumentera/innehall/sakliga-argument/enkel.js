@@ -31,7 +31,7 @@ Bok.niva('enkel', {
           'Emot: det kostar mycket pengar att byta.'
         ] },
         // [BILD B1: samma bild som i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/v3-b1.svg', bredd: 440, hojd: 210, beskrivning: 'Påståendet kommunen borde byta ut gummigranulatet överst, och under det fyra punkter. För: mindre spridning av mikroplast. För: mindre plast som samlas i naturen. Emot: kostnaden för bytet. Emot: risken för sämre spelegenskaper med ett annat material.', bildtext: 'Det finns skäl både för och emot.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/v3-b1.svg', bredd: 440, hojd: 242, beskrivning: 'Påståendet kommunen borde byta ut gummigranulatet överst, och under det fyra punkter. För: mindre spridning av mikroplast. För: mindre plast som samlas i naturen. Emot: kostnaden för bytet. Emot: risken för sämre spelegenskaper med ett annat material.', bildtext: 'Det finns skäl både för och emot.' },
         { typ: 'rubrik', text: 'Ett bra argument förklarar i flera led' },
         { typ: 'text', text: 'Ett *sakligt argument* bygger på fakta som går att kontrollera. Det blir starkare om du förklarar steg för steg:' },
         { typ: 'numrerad', punkter: [

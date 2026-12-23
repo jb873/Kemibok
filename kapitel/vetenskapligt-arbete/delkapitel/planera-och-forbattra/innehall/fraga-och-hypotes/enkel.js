@@ -30,7 +30,7 @@ Bok.niva('enkel', {
           '”Löses en brustablett snabbare i varmt vatten än i kallt vatten?” Den går att undersöka, för man kan mäta tiden med en klocka.'
         ] },
         // [BILD A1: samma bild som i Standard]
-        { typ: 'figur', namn: 'bild', bild: 'img/v2-a1.svg', bredd: 440, hojd: 204, beskrivning: 'Två likadana glas med lika mycket vatten, kallt till vänster och varmt till höger, där ånga stiger. Bredvid varje glas ligger en brustablett av samma sort.', bildtext: 'Glasen och tabletterna är likadana. Bara vattnets temperatur är olika.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/v2-a1.svg', bredd: 440, hojd: 214, beskrivning: 'Två likadana glas med lika mycket vatten, kallt till vänster och varmt till höger, där ånga stiger. Bredvid varje glas ligger en brustablett av samma sort.', bildtext: 'Glasen och tabletterna är likadana. Bara vattnets temperatur är olika.' },
         { typ: 'rubrik', text: 'Frågan säger vad som ska ändras och mätas' },
         { typ: 'text', text: 'I frågan om brustabletten är det vattnets temperatur som ändras. Det som mäts är tiden tills tabletten har löst sig. Tabletterna måste vara av samma sort. Annars vet man inte om det är vattnet eller tabletten som gör skillnaden. Mer om det läser du i nästa text. Frågeställningen är det man vill veta. Hypotesen, som kommer nu, är det man tror att svaret blir.' }
       ]

@@ -40,7 +40,8 @@ Bok.niva('standard', {
         // [BILD B2: ny v2-b2, en bägare och ett mätglas med samma volym vatten, och en förstoring som visar hur vattenytan läses av med ögonen i samma höjd, jämförelse]
         { typ: 'figur', namn: 'bild', bild: 'img/v2-b2.svg', bredd: 440, hojd: 240, beskrivning: 'En bred bägare med grov skala och ett smalt mätglas med tät skala, båda med 200 milliliter vatten. En förstoring av mätglaset visar vattenytan, som buktar lite nedåt i mitten, och ett öga i samma höjd som ytan.', bildtext: 'Mätglaset har tätare skala än bägaren och mäter volymen noggrannare. Läs av med ögonen i samma höjd som vätskeytan.' },
         { typ: 'rubrik', text: 'En tydlig metod beskriver försöket steg för steg' },
-        { typ: 'text', text: 'Undersökningens *metod* beskriver hur försöket ska genomföras. Beskrivningen ska vara så tydlig att någon annan kan följa den och få ett resultat som går att jämföra med det första. En planering för brustablettförsöket kan se ut så här:' },
+        { typ: 'text', text: 'Undersökningens *metod* beskriver hur försöket ska genomföras. Beskrivningen ska vara så tydlig att någon annan kan följa den och få ett resultat som går att jämföra med det första.' },
+        { typ: 'text', text: 'En planering för brustablettförsöket kan se ut så här:' },
         { typ: 'numrerad', punkter: [
           'Mät upp 200 ml kallt vatten (omkring 10 °C) och 200 ml varmt vatten (omkring 50 °C) med mätglaset och häll vattnet i var sitt glas.',
           'Mät temperaturen i det första glaset med termometern och anteckna den.',

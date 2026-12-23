@@ -63,7 +63,8 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Tänk på riskerna först' },
         { typ: 'text', text: 'En *riskbedömning* betyder att du tänker igenom vad som kan gå fel innan du börjar. I det här försöket kan varmt vatten bränna huden, och ett glas kan gå sönder. Ställ glasen stadigt och var försiktig med det varma vattnet. Ha alltid skyddsglasögon i labbsalen.' },
         { typ: 'rubrik', text: 'Faropiktogram varnar' },
-        { typ: 'text', text: 'En *kemikalie* är alla ämnen och blandningar, också de som finns hemma. På farliga produkter sitter *faropiktogram*. Det är symboler som visar hur produkten är farlig. Det finns nio olika. De kan visa att något brinner lätt, fräter eller är giftigt. Diskmedel och tändvätska kan ha faropiktogram. Häll aldrig kemikalier i vasken om inte läraren säger att det går bra.' },
+        { typ: 'text', text: 'En *kemikalie* är alla ämnen och blandningar, också de som finns hemma. På farliga produkter sitter *faropiktogram*. Det är symboler som visar hur produkten är farlig. Det finns nio olika. De kan visa att något brinner lätt, fräter eller är giftigt. Diskmedel och tändvätska kan ha faropiktogram.' },
+        { typ: 'text', text: 'Häll aldrig kemikalier i vasken om inte läraren säger att det går bra.' },
         // [BILD B3: samma bild som i Standard]
         { typ: 'figur', namn: 'bild', bild: 'img/v2-b3.svg', bredd: 440, hojd: 370, beskrivning: 'De nio faropiktogrammen, röda romber med svarta symboler: explosivt, brandfarligt, oxiderande, gas under tryck, frätande, akut giftigt, skadligt eller irriterande, allvarlig hälsofara och miljöfarligt.', bildtext: 'Symbolerna varnar för olika faror.' },
         { typ: 'text', text: 'Nu kommer det viktigaste i hela texten: ändra bara en sak, håll allt annat lika, skriv bestämda mängder och gör flera försök.' },
