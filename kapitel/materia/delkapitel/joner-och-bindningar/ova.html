@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!-- Öva för Avsnitt V. Joner och kemiska bindningar: byggverktygen (js/byggverktyg/) med delkapitlets uppdrag i data/.
+     Fliken Öva på delkapitlets sida öppnar sidan inbäddad (?embed=1): då visas bara övningarna. Inget sparas.
+     Skriven av verktyg/bygg-ova.js – ändra där. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Öva – Joner och kemiska bindningar</title>
+<script>
+  // Inbäddad (fliken Öva): bara övningarna – klassen sätts innan sidan ritas
+  if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.classList.add('inbaddad');
+</script>
+<link rel="stylesheet" href="../../../../js/bok/bok.css">
+<link rel="stylesheet" href="../../../../js/bok-kemi/bok-kemi.css">
+<link rel="stylesheet" href="../../../../css/byggverktyg.css">
+</head>
+<body>
+<header class="hero-banner">
+  <div class="hero-inner">
+    <nav class="brodsmulor" aria-label="Brödsmulor">
+      <a href="../../../../index.html">Kemi</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../../index.html">Materia</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="index.html"><span class="nr">5</span>. Joner och kemiska bindningar</a><span class="skiljare" aria-hidden="true">›</span>
+      <span class="aktuell" aria-current="page">Öva</span>
+    </nav>
+    <span class="avsnitt-label">Avsnitt V</span>
+    <h1>Öva</h1>
+    <p class="subtitel">— Joner och kemiska bindningar —</p>
+  </div>
+</header>
+<main class="sida ova-sida">
+  <section class="ova-del" aria-label="Atombyggaren">
+    <div class="atombyggaren" data-uppdrag="data/atombyggaren.json"></div>
+  </section>
+  <p class="footnote">Kemi · Materia</p>
+</main>
+<script src="../../../../js/byggverktyg/atombyggaren-logik.js"></script>
+<script src="../../../../js/byggverktyg/atombyggaren.js"></script>
+</body>
+</html>

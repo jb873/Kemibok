@@ -1,0 +1,117 @@
+{
+  "verktyg": "atombyggaren",
+  "delkapitel": "M4",
+  "laddning": false,
+  "besked": {},
+  "uppdrag": [
+    {
+      "id": "m4-2-1", "delkapitel": "M4", "fardighet": 2, "typ": "atom",
+      "text": "Bygg en syreatom. Hur många skal har den, och hur många valenselektroner? Jämför med syres period och grupp.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "neutral": true } }],
+      "besked": { "neutral": "Grupp 16 betyder sex valenselektroner." },
+      "facit": "Syre (2, 6) har 2 skal och 6 valenselektroner. Syre står i period 2 och grupp 16.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 8, "e": [2, 5] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m4-2-2", "delkapitel": "M4", "fardighet": 2, "typ": "atom",
+      "text": "Bygg en natriumatom. I vilken period och grupp står natrium?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 11, "neutral": true } }],
+      "besked": { "neutral": "Perioden visar hur många skal som har elektroner." },
+      "facit": "Natrium (2, 8, 1) har 3 skal och 1 valenselektron. Natrium står i period 3 och grupp 1.",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 11, "n": 12, "e": [2, 8] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m4-2-3", "delkapitel": "M4", "fardighet": 2, "typ": "atom",
+      "text": "Bygg en kloratom. Hur ser du i periodiska systemet att den har sju valenselektroner?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 17, "neutral": true } }],
+      "facit": "Klor (2, 8, 7) har 7 valenselektroner. Klor står i grupp 17, och den sista siffran i gruppnumret visar antalet valenselektroner.",
+      "facitLage": [{ "p": 17, "n": 18, "e": [2, 8, 7] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 17, "n": 18, "e": [2, 8, 6] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m4-3-1", "delkapitel": "M4", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en atom med elektronerna 2, 8, 6. Var i periodiska systemet står den, och vilket atomslag är det?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "skal": [2, 8, 6], "neutral": true } }],
+      "facit": "Det är svavel (S), atomnummer 16. Tre skal ger period 3, och sex valenselektroner ger grupp 16.",
+      "facitLage": [{ "p": 16, "n": 16, "e": [2, 8, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 8, "e": [2, 8, 6] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m4-3-2", "delkapitel": "M4", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en atom med ett skal som är fullt. Var står den?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "skal": [2], "neutral": true } }],
+      "besked": { "skal": "Atomen ska bara ha ett skal, och det ska vara fullt. K-skalet är fullt med 2 elektroner." },
+      "facit": "Det är helium (He), 2. Helium står i period 1 och grupp 18.",
+      "facitLage": [{ "p": 2, "n": 2, "e": [2] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 1, "n": 0, "e": [1] }, "kod": "skal" }]
+    },
+    {
+      "id": "m4-3-3", "delkapitel": "M4", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en atom som står i period 2 och grupp 1.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 3, "neutral": true } }],
+      "besked": { "p": "Perioden visar hur många skal som har elektroner." },
+      "facit": "Det är litium (Li): 2, 1. Två skal ger period 2, och en valenselektron ger grupp 1.",
+      "facitLage": [{ "p": 3, "n": 4, "e": [2, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 11, "n": 12, "e": [2, 8, 1] }, "kod": "p" }]
+    },
+    {
+      "id": "m4-6-1", "delkapitel": "M4", "fardighet": 6, "typ": "atom",
+      "text": "Bygg litium, natrium och kalium. Vad har de gemensamt?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg litium.", "villkor": { "p": 3, "neutral": true }, "ratt": "Det är litium, 2, 1. Bygg nu natrium." },
+        { "text": "Bygg natrium.", "villkor": { "p": 11, "neutral": true }, "ratt": "Det är natrium, 2, 8, 1. Bygg nu kalium." },
+        { "text": "Bygg kalium.", "villkor": { "p": 19, "neutral": true } }
+      ],
+      "facit": "Litium (2, 1), natrium (2, 8, 1) och kalium (2, 8, 8, 1) har alla en valenselektron. De står i grupp 1, alkalimetallerna.",
+      "facitLage": [{ "p": 3, "n": 4, "e": [2, 1] }, { "p": 11, "n": 12, "e": [2, 8, 1] }, { "p": 19, "n": 20, "e": [2, 8, 8, 1] }],
+      "vanligaFel": [{ "steg": 2, "lage": { "p": 19, "n": 20, "e": [2, 8, 9] }, "kod": "M-fullt" }]
+    },
+    {
+      "id": "m4-6-2", "delkapitel": "M4", "fardighet": 6, "typ": "atom",
+      "text": "Bygg fluor och klor. Hur många elektroner saknas för fullt yttersta skal?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg fluor.", "villkor": { "p": 9, "neutral": true }, "ratt": "Det är fluor, 2, 7. Bygg nu klor." },
+        { "text": "Bygg klor.", "villkor": { "p": 17, "neutral": true } }
+      ],
+      "facit": "Fluor (2, 7) och klor (2, 8, 7) har sju valenselektroner. Båda saknar en elektron för fullt yttersta skal.",
+      "facitLage": [{ "p": 9, "n": 10, "e": [2, 7] }, { "p": 17, "n": 18, "e": [2, 8, 7] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 9, "n": 10, "e": [2, 8] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m4-14-1", "delkapitel": "M4", "fardighet": 14, "typ": "atom",
+      "text": "Bygg neon och natrium. Vilken har fullt yttersta skal?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg neon.", "villkor": { "p": 10, "neutral": true }, "ratt": "Det är neon, 2, 8. Bygg nu natrium." },
+        { "text": "Bygg natrium.", "villkor": { "p": 11, "neutral": true } }
+      ],
+      "facit": "Neon (2, 8) har fullt yttersta skal. Natrium (2, 8, 1) har bara en elektron i sitt yttersta skal.",
+      "facitLage": [{ "p": 10, "n": 10, "e": [2, 8] }, { "p": 11, "n": 12, "e": [2, 8, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 10, "n": 10, "e": [2, 7, 1] }, "kod": "inre-forst" }]
+    },
+    {
+      "id": "m4-14-2", "delkapitel": "M4", "fardighet": 14, "typ": "atom",
+      "text": "Bygg helium, neon och argon. Hur många valenselektroner har var och en?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg helium.", "villkor": { "p": 2, "neutral": true }, "ratt": "Det är helium, 2. Bygg nu neon.",
+          "besked": { "neutral": "Helium har bara ett skal, och det är fullt med två elektroner." } },
+        { "text": "Bygg neon.", "villkor": { "p": 10, "neutral": true }, "ratt": "Det är neon, 2, 8. Bygg nu argon." },
+        { "text": "Bygg argon.", "villkor": { "p": 18, "neutral": true } }
+      ],
+      "facit": "Helium har 2 valenselektroner, neon och argon har 8. Alla tre har fullt yttersta skal.",
+      "facitLage": [{ "p": 2, "n": 2, "e": [2] }, { "p": 10, "n": 10, "e": [2, 8] }, { "p": 18, "n": 22, "e": [2, 8, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 2, "n": 2, "e": [2, 6] }, "kod": "neutral" }]
+    }
+  ]
+}

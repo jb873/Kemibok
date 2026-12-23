@@ -1,0 +1,101 @@
+{
+  "verktyg": "atombyggaren",
+  "delkapitel": "M5",
+  "laddning": true,
+  "besked": {},
+  "uppdrag": [
+    {
+      "id": "m5-2-1", "delkapitel": "M5", "fardighet": 2, "typ": "jon",
+      "text": "Bygg en kloratom. Lägg till en elektron. Vilken laddning har partikeln nu?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg en kloratom.", "villkor": { "p": 17, "neutral": true }, "ratt": "Det är klor, 2, 8, 7. Lägg nu till en elektron." },
+        { "text": "Lägg till en elektron.", "villkor": { "p": 17, "laddning": -1 } }
+      ],
+      "besked": { "p": "Du har ändrat antalet protoner. Då är det ett annat atomslag, inte en jon." },
+      "facit": "Partikeln har 17 protoner och 18 elektroner. Laddningen är 17 − 18 = −1, alltså 1−. Det är en kloridjon, Cl⁻.",
+      "facitLage": [{ "p": 17, "n": 18, "e": [2, 8, 7] }, { "p": 17, "n": 18, "e": [2, 8, 8] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 18, "n": 18, "e": [2, 8, 8] }, "kod": "p" }]
+    },
+    {
+      "id": "m5-2-2", "delkapitel": "M5", "fardighet": 2, "typ": "jon",
+      "text": "Bygg en jon med 12 protoner och 10 elektroner. Vilken jon är det?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 12, "e": 10 } }],
+      "besked": { "e": "Laddningen är protoner minus elektroner." },
+      "facit": "12 protoner och 10 elektroner (2, 8) ger laddningen 12 − 10 = 2, alltså 2+. Det är en magnesiumjon, Mg²⁺.",
+      "facitLage": [{ "p": 12, "n": 12, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 12, "n": 12, "e": [2, 8, 2] }, "kod": "e" }]
+    },
+    {
+      "id": "m5-3-1", "delkapitel": "M5", "fardighet": 3, "typ": "jon",
+      "text": "Bygg en natriumatom. Gör om den till en natriumjon.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg en natriumatom.", "villkor": { "p": 11, "neutral": true }, "ratt": "Det är natrium, 2, 8, 1. Gör nu om atomen till en natriumjon." },
+        { "text": "Gör om atomen till en natriumjon.", "villkor": { "p": 11, "laddning": 1, "karnaOrord": true } }
+      ],
+      "besked": { "laddning-upp": "Natrium lämnar elektroner, det tar inte upp några." },
+      "facit": "Natriumjonen Na⁺ har 11 protoner och 10 elektroner (2, 8). Laddningen är 1+.",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }, { "p": 11, "n": 12, "e": [2, 8] }],
+      "vanligaFel": [
+        { "steg": 1, "lage": { "p": 11, "n": 12, "e": [2, 8, 2] }, "kod": "laddning-upp" },
+        { "steg": 1, "lage": { "p": 10, "n": 12, "e": [2, 8] }, "kod": "karna", "karna": { "p": 11, "n": 12 } }
+      ]
+    },
+    {
+      "id": "m5-3-2", "delkapitel": "M5", "fardighet": 3, "typ": "jon",
+      "text": "Bygg en oxidjon.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "laddning": -2 } }],
+      "besked": { "p": "Du har ändrat antalet protoner. Då är det ett annat atomslag, inte en jon." },
+      "facit": "Oxidjonen O²⁻ har 8 protoner och 10 elektroner (2, 8). Laddningen är 2−.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 10, "n": 10, "e": [2, 8] }, "kod": "p" }]
+    },
+    {
+      "id": "m5-3-3", "delkapitel": "M5", "fardighet": 3, "typ": "jon",
+      "text": "Bygg Al³⁺. Vilken ädelgas har samma elektronfördelning?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 13, "laddning": 3 } }],
+      "besked": { "p": "Kärnan ändras inte när en jon bildas. Aluminium har 13 protoner." },
+      "facit": "Al³⁺ har 13 protoner och 10 elektroner (2, 8). Neon har samma elektronfördelning.",
+      "facitLage": [{ "p": 13, "n": 14, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 13, "n": 14, "e": [2, 8, 1] }, "kod": "laddning" }]
+    },
+    {
+      "id": "m5-5-1", "delkapitel": "M5", "fardighet": 5, "typ": "jon",
+      "text": "Bygg Na⁺ och Ne. Jämför elektronfördelningen.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg Na⁺.", "villkor": { "p": 11, "laddning": 1 }, "ratt": "Det är Na⁺, 2, 8. Bygg nu en neonatom." },
+        { "text": "Bygg Ne.", "villkor": { "p": 10, "neutral": true } }
+      ],
+      "facit": "Na⁺ och Ne har samma elektronfördelning, 2, 8. Kärnorna är olika: natrium har 11 protoner och neon 10.",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8] }, { "p": 10, "n": 10, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 11, "n": 12, "e": [2, 8, 1] }, "kod": "laddning" }]
+    },
+    {
+      "id": "m5-5-2", "delkapitel": "M5", "fardighet": 5, "typ": "jon",
+      "text": "Bygg F⁻. Vilken ädelgas liknar den?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 9, "laddning": -1 } }],
+      "facit": "F⁻ har 9 protoner och 10 elektroner (2, 8). Den liknar neon, som har samma elektronfördelning.",
+      "facitLage": [{ "p": 9, "n": 10, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 9, "n": 10, "e": [2, 7] }, "kod": "laddning" }]
+    },
+    {
+      "id": "m5-18-1", "delkapitel": "M5", "fardighet": 18, "typ": "jon",
+      "text": "Fördjupning: Bygg Na och Na⁺. Vilken är minst, och varför?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg Na.", "villkor": { "p": 11, "neutral": true }, "ratt": "Det är en natriumatom, 2, 8, 1. Gör nu om den till Na⁺." },
+        { "text": "Bygg Na⁺.", "villkor": { "p": 11, "laddning": 1, "karnaOrord": true } }
+      ],
+      "besked": { "laddning-upp": "Natrium lämnar elektroner, det tar inte upp några." },
+      "facit": "Na⁺ är minst. Jonen har lämnat sitt yttersta skal och har bara två skal kvar (2, 8), medan atomen har tre (2, 8, 1).",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }, { "p": 11, "n": 12, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 11, "n": 12, "e": [2, 8, 2] }, "kod": "laddning-upp" }]
+    }
+  ]
+}

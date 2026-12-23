@@ -1,0 +1,213 @@
+{
+  "verktyg": "atombyggaren",
+  "delkapitel": "M2",
+  "laddning": false,
+  "besked": {},
+  "uppdrag": [
+    {
+      "id": "m2-3-1", "delkapitel": "M2", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en atom med atomnummer 6. Vilket atomslag blev det?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 6, "neutral": true } }],
+      "besked": { "p": "Atomslaget bestäms av antalet protoner, inte av neutronerna." },
+      "facit": "Atomnummer 6 betyder 6 protoner. Det är kol (C), med elektronerna 2, 4.",
+      "facitLage": [{ "p": 6, "n": 6, "e": [2, 4] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 0, "n": 6, "e": [2, 4] }, "kod": "p" }]
+    },
+    {
+      "id": "m2-3-2", "delkapitel": "M2", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en hel syreatom. Ta reda på atomnumret i periodiska systemet först.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "n": [8, 9, 10], "neutral": true } }],
+      "besked": { "p": "Atomslaget bestäms av antalet protoner, inte av neutronerna.",
+        "n": "En hel syreatom har neutroner i kärnan. Den vanligaste syreatomen har 8." },
+      "facit": "Syre har atomnummer 8: 8 protoner och 8 elektroner, fördelade 2, 6. Den vanligaste syreatomen har 8 neutroner.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 8, "e": [2, 5] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m2-3-3", "delkapitel": "M2", "fardighet": 3, "typ": "atom",
+      "text": "Bygg en natriumatom. Hur många elektroner behöver du för att atomen ska bli neutral?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 11, "neutral": true } }],
+      "besked": { "p": "Atomslaget bestäms av antalet protoner, inte av neutronerna." },
+      "facit": "Natrium har 11 protoner och behöver 11 elektroner: 2, 8, 1.",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 11, "n": 12, "e": [2, 8] }, "kod": "neutral" }]
+    },
+    {
+      "id": "m2-4-1", "delkapitel": "M2", "fardighet": 4, "typ": "masstal", "visa": "karna",
+      "text": "Här är en kärna med 8 protoner och 8 neutroner. Vilket masstal har atomen? Tryck på Kontrollera när du har räknat.",
+      "start": { "p": 8, "n": 8, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "n": 8 } }],
+      "besked": { "p": "Behåll kärnan som den är: 8 protoner och 8 neutroner.",
+        "n": "Behåll kärnan som den är: 8 protoner och 8 neutroner." },
+      "facit": "Masstalet är 8 + 8 = 16. Det är syre-16.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 16, "e": [] }, "kod": "n" }]
+    },
+    {
+      "id": "m2-4-2", "delkapitel": "M2", "fardighet": 4, "typ": "isotop",
+      "text": "Bygg kol-12.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 6, "A": 12 } }],
+      "facit": "Kol-12 har 6 protoner och 6 neutroner: 6 + 6 = 12.",
+      "facitLage": [{ "p": 6, "n": 6, "e": [2, 4] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 6, "n": 0, "e": [2, 4] }, "kod": "A" }]
+    },
+    {
+      "id": "m2-4-3", "delkapitel": "M2", "fardighet": 4, "typ": "isotop",
+      "text": "Bygg en heliumatom med masstalet 4.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 2, "A": 4, "neutral": true } }],
+      "facit": "Helium har 2 protoner och 2 neutroner (2 + 2 = 4) och 2 elektroner i K-skalet.",
+      "facitLage": [{ "p": 2, "n": 2, "e": [2] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 2, "n": 0, "e": [2] }, "kod": "A" }]
+    },
+    {
+      "id": "m2-4-4", "delkapitel": "M2", "fardighet": 4, "typ": "isotop",
+      "text": "Bygg syre-18. Hur många neutroner behövde du?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "A": 18 } }],
+      "facit": "Syre-18 har 8 protoner och 18 − 8 = 10 neutroner.",
+      "facitLage": [{ "p": 8, "n": 10, "e": [2, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 18, "e": [2, 6] }, "kod": "A" }]
+    },
+    {
+      "id": "m2-5-1", "delkapitel": "M2", "fardighet": 5, "typ": "isotop",
+      "text": "Bygg kol-12. Ändra kärnan så att det blir kol-14.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg kol-12.", "villkor": { "p": 6, "A": 12 }, "ratt": "Det är kol-12. Ändra nu kärnan så att det blir kol-14." },
+        { "text": "Ändra kärnan så att det blir kol-14.", "villkor": { "p": 6, "A": 14 } }
+      ],
+      "besked": { "p": "Du har ändrat antalet protoner. Då är det inte längre samma atomslag." },
+      "facit": "Kol-14 har 6 protoner och 8 neutroner. Det är samma atomslag med två neutroner till.",
+      "facitLage": [{ "p": 6, "n": 6, "e": [] }, { "p": 6, "n": 8, "e": [] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 8, "n": 6, "e": [] }, "kod": "p" }]
+    },
+    {
+      "id": "m2-5-2", "delkapitel": "M2", "fardighet": 5, "typ": "isotop",
+      "text": "Bygg väte-1, väte-2 och väte-3. Vad är lika och vad skiljer?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg väte-1.", "villkor": { "p": 1, "A": 1 }, "ratt": "Det är väte-1. Bygg nu väte-2." },
+        { "text": "Bygg väte-2.", "villkor": { "p": 1, "A": 2 }, "ratt": "Det är väte-2. Bygg nu väte-3." },
+        { "text": "Bygg väte-3.", "villkor": { "p": 1, "A": 3 } }
+      ],
+      "besked": { "p": "Du har ändrat antalet protoner. Då är det inte längre samma atomslag." },
+      "facit": "Alla tre har 1 proton och är väte. De skiljer sig i antalet neutroner: 0, 1 och 2.",
+      "facitLage": [{ "p": 1, "n": 0, "e": [1] }, { "p": 1, "n": 1, "e": [1] }, { "p": 1, "n": 2, "e": [1] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 2, "n": 0, "e": [1] }, "kod": "p" }]
+    },
+    {
+      "id": "m2-5-3", "delkapitel": "M2", "fardighet": 5, "typ": "isotop",
+      "text": "Här är kol-14. Ändra kärnan så att det blir ett annat atomslag men samma masstal.",
+      "start": { "p": 6, "n": 8, "e": [] },
+      "steg": [{ "villkor": { "inteP": 6, "A": 14 } }],
+      "besked": { "p-samma": "Det är fortfarande kol, eftersom antalet protoner är detsamma. Ändra antalet protoner.",
+        "A": "Masstalet ska fortfarande vara 14. Masstalet är protoner plus neutroner." },
+      "facit": "Till exempel kväve-14, med 7 protoner och 7 neutroner. Ett annat antal protoner ger ett annat atomslag.",
+      "facitLage": [{ "p": 7, "n": 7, "e": [] }],
+      "vanligaFel": [
+        { "steg": 0, "lage": { "p": 6, "n": 9, "e": [] }, "kod": "p-samma" },
+        { "steg": 0, "lage": { "p": 7, "n": 8, "e": [] }, "kod": "A" }
+      ]
+    },
+    {
+      "id": "m2-7-1", "delkapitel": "M2", "fardighet": 7, "typ": "skal",
+      "text": "Fyll skalen kring en kärna med 8 protoner.",
+      "start": { "p": 8, "n": 8, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "neutral": true } }],
+      "facit": "Åtta elektroner: 2 i K-skalet och 6 i L-skalet (2, 6).",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 8, "e": [3, 5] }, "kod": "K-fullt" }]
+    },
+    {
+      "id": "m2-7-2", "delkapitel": "M2", "fardighet": 7, "typ": "skal",
+      "text": "Fyll skalen kring en kärna med 13 protoner.",
+      "start": { "p": 13, "n": 14, "e": [] },
+      "steg": [{ "villkor": { "p": 13, "neutral": true } }],
+      "facit": "Tretton elektroner: 2 i K-skalet, 8 i L-skalet och 3 i M-skalet (2, 8, 3).",
+      "facitLage": [{ "p": 13, "n": 14, "e": [2, 8, 3] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 13, "n": 14, "e": [2, 9, 2] }, "kod": "L-fullt" }]
+    },
+    {
+      "id": "m2-7-3", "delkapitel": "M2", "fardighet": 7, "typ": "skal",
+      "text": "Bygg kalium (atomnummer 19). I vilket skal hamnar den sista elektronen?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 19, "neutral": true } }],
+      "facit": "Kalium har fördelningen 2, 8, 8, 1. Den sista elektronen hamnar i N-skalet.",
+      "facitLage": [{ "p": 19, "n": 20, "e": [2, 8, 8, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 19, "n": 20, "e": [2, 8, 9] }, "kod": "M-fullt" }]
+    },
+    {
+      "id": "m2-8-1", "delkapitel": "M2", "fardighet": 8, "typ": "atom",
+      "text": "Bygg natrium. Hur många valenselektroner har atomen, och vilket skal är valensskal?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 11, "neutral": true } }],
+      "facit": "Natrium (2, 8, 1) har 1 valenselektron. Valensskalet är M-skalet.",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 11, "n": 12, "e": [2, 7, 2] }, "kod": "inre-forst" }]
+    },
+    {
+      "id": "m2-8-2", "delkapitel": "M2", "fardighet": 8, "typ": "atom",
+      "text": "Bygg en atom som har 6 valenselektroner i L-skalet. Vilket atomslag blev det?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "skal": [2, 6], "neutral": true } }],
+      "besked": { "skal": "Räkna elektronerna i L-skalet. Där ska det finnas 6, och atomen ska vara neutral." },
+      "facit": "Det är syre (O), atomnummer 8: 2, 6.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 6] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 6, "n": 6, "e": [2, 4] }, "kod": "skal" }]
+    },
+    {
+      "id": "m2-8-3", "delkapitel": "M2", "fardighet": 8, "typ": "atom",
+      "text": "Bygg en atom med fullt valensskal i L-skalet.",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "skal": [2, 8], "neutral": true } }],
+      "besked": { "skal": "L-skalet är fullt först när det har 8 elektroner, och atomen ska vara neutral." },
+      "facit": "Det är neon (Ne): 2, 8. L-skalet är fullt med 8 elektroner.",
+      "facitLage": [{ "p": 10, "n": 10, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 9, "n": 10, "e": [2, 7] }, "kod": "skal" }]
+    },
+    {
+      "id": "m2-9-1", "delkapitel": "M2", "fardighet": 9, "typ": "atom",
+      "text": "Bygg natrium. Ta bort valenselektronen. Vilket skal är nu ytterst, och är det fullt?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg natrium.", "villkor": { "p": 11, "neutral": true }, "ratt": "Det är natrium, 2, 8, 1. Ta nu bort valenselektronen." },
+        { "text": "Ta bort valenselektronen.", "villkor": { "p": 11, "skal": [2, 8] } }
+      ],
+      "besked": { "skal": "Valenselektronen är den som ligger i det yttersta skalet, M-skalet." },
+      "facit": "Nu är L-skalet ytterst, och det är fullt med 8 elektroner (2, 8).",
+      "facitLage": [{ "p": 11, "n": 12, "e": [2, 8, 1] }, { "p": 11, "n": 12, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 11, "n": 12, "e": [2, 7, 1] }, "kod": "inre-forst" }]
+    },
+    {
+      "id": "m2-9-2", "delkapitel": "M2", "fardighet": 9, "typ": "atom",
+      "text": "Bygg syre. Lägg till elektroner tills valensskalet är fullt. Hur många behövdes?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg syre.", "villkor": { "p": 8, "neutral": true }, "ratt": "Det är syre, 2, 6. Lägg nu till elektroner tills valensskalet är fullt." },
+        { "text": "Lägg till elektroner tills valensskalet är fullt.", "villkor": { "p": 8, "skal": [2, 8] } }
+      ],
+      "besked": { "skal": "Valensskalet är L-skalet. Det är fullt med 8 elektroner." },
+      "facit": "Det behövdes 2 elektroner. Nu är L-skalet fullt: 2, 8.",
+      "facitLage": [{ "p": 8, "n": 8, "e": [2, 6] }, { "p": 8, "n": 8, "e": [2, 8] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 8, "n": 8, "e": [2, 6, 2] }, "kod": "inre-forst" }]
+    },
+    {
+      "id": "m2-11-1", "delkapitel": "M2", "fardighet": 11, "typ": "sonderfall", "visa": "karna",
+      "text": "Bygg kärnan i kol-14 (6 protoner, 8 neutroner). Gör som vid sönderfallet: byt en neutron mot en proton. Vilket atomslag och vilket masstal har kärnan nu?",
+      "start": { "p": 0, "n": 0, "e": [] },
+      "steg": [
+        { "text": "Bygg kärnan i kol-14.", "villkor": { "p": 6, "n": 8 }, "ratt": "Det är kärnan i kol-14. Byt nu en neutron mot en proton." },
+        { "text": "Byt en neutron mot en proton.", "villkor": { "p": 7, "n": 7 } }
+      ],
+      "besked": { "n": "Vid sönderfallet blir en neutron en proton. Det blir alltså en neutron färre och en proton fler." },
+      "facit": "Kärnan har nu 7 protoner och 7 neutroner. Det är kväve-14, och masstalet är fortfarande 14.",
+      "facitLage": [{ "p": 6, "n": 8, "e": [] }, { "p": 7, "n": 7, "e": [] }],
+      "vanligaFel": [{ "steg": 1, "lage": { "p": 7, "n": 8, "e": [] }, "kod": "n" }]
+    }
+  ]
+}

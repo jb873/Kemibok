@@ -1,0 +1,79 @@
+/* byggverktyg.css – byggverktygen i fliken Öva (js/byggverktyg/), först Atombyggaren (arbetsorder Byggverktyg 2026-12-23).
+ *
+ * Laddas efter js/bok/bok.css och js/bok-kemi/bok-kemi.css, och använder deras variabler: papperet, bläcket, kemins
+ * patina (--accent) och guldet för text (--accent-2-mork). Uppställningen följer skisserna: en mörk list med verktygets
+ * namn och läget, under den tre fält (vänster panel, atomen med beskedet, avläsningen). Utöver bokens palett finns
+ * bara ordens färger: fel #a8325e, och partiklarnas färger i atommodellerna (protonens röda på knapparna).
+ * Text minst 12 px vid 1366 × 768 (§4); knappar och skal minst 32 px att träffa med fingret. */
+
+.bv-lagen { margin: 0 auto .7rem; }
+.bv-ram { border: 1px solid var(--linje); border-radius: 6px; overflow: hidden; background: var(--papper);
+  font-family: var(--text); color: var(--black); }
+.bv-rubrik { margin: 0; padding: .55rem 1rem; text-align: center; font-family: var(--rubrik); font-weight: 400;
+  font-size: 1.3rem; letter-spacing: .08em; color: #e8e3d5; background: linear-gradient(180deg, #101a14 0%, #1d2e23 100%); }
+.bv-yta { display: grid; grid-template-columns: minmax(220px, 260px) minmax(0, 1fr) minmax(230px, 270px); gap: 1rem;
+  padding: 1rem; align-items: stretch; }
+.bv-panel { background: var(--papper-ljus); border: 1px solid rgba(160, 125, 47, .25); border-radius: 4px; padding: .9rem 1rem;
+  display: flex; flex-direction: column; gap: .7rem; }
+
+/* vänster: uppdraget, räknarna och elektronerna */
+.bv-uppdrag p { margin: 0 0 .3rem; font-size: 1.08rem; line-height: 1.4; }
+.bv-uppdrag .bv-uppdrag-etikett { margin: 0; }
+.bv-uppdrag .bv-steg { margin-top: .5rem; font-weight: 600; }
+.bv-etikett { display: block; font-size: 1.05rem; margin-bottom: .25rem; }
+.bv-pm-rad { display: flex; align-items: center; gap: .9rem; }
+.bv-pm { width: 44px; height: 38px; border-radius: 4px; background: transparent; font: 400 1.4rem/1 var(--text); cursor: pointer;
+  border: 1.5px solid #8A8A8A; color: var(--dampad); touch-action: manipulation; }
+.bv-raknare[data-del="p"] .bv-pm { border-color: #C64B3A; color: #b0402f; }
+.bv-pm:hover:not(:disabled) { background: rgba(27, 42, 54, .06); }
+.bv-pm:disabled { opacity: .35; cursor: not-allowed; }
+.bv-tal { min-width: 2ch; text-align: center; font-size: 1.35rem; }
+.bv-raknare.fel .bv-tal { color: #a8325e; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; }
+.bv-raknare.fel .bv-etikett { color: #a8325e; }
+.bv-hjalp { margin: 0; font-size: .92rem; line-height: 1.35; color: var(--dampad); }
+.bv-elektroner[hidden], .bv-nav[hidden], .bv-not[hidden] { display: none; }
+.bv-nav { margin-top: auto; display: flex; gap: .4rem; flex-wrap: wrap; }
+.bv-nav-knapp { flex: 1 1 auto; min-height: 36px; padding: .3rem .5rem; border-radius: 4px; border: 1.5px solid rgba(27, 42, 54, .35);
+  background: transparent; font: 400 .95rem var(--text); color: var(--black); cursor: pointer; touch-action: manipulation; }
+.bv-nav-knapp:hover:not(:disabled) { background: rgba(27, 42, 54, .06); }
+.bv-nav-knapp:disabled { opacity: .35; cursor: not-allowed; }
+
+/* mitten: atomen och beskedet */
+.bv-mitt { display: flex; flex-direction: column; align-items: center; gap: .6rem; min-width: 0; }
+.bv-atom { display: block; width: 100%; max-width: 390px; height: auto; aspect-ratio: 1; flex: 1 1 auto; touch-action: manipulation; }
+.bv-skal-namn { font-family: var(--text); font-size: 16px; fill: var(--dampad); pointer-events: none; }
+.bv-skal-namn.fel { fill: #a8325e; }
+.bv-skal-traff, .bv-atom .elektron { cursor: pointer; outline: none; }
+.bv-skal-traff:focus-visible { stroke: rgba(150, 190, 228, .6); }
+.bv-atom .elektron:focus-visible circle:nth-child(2) { stroke: var(--fokus); stroke-width: 3; }
+.bv-besked { align-self: stretch; margin: 0; padding: .55rem .9rem; min-height: 2.6rem; border-radius: 6px; font-size: 1.05rem; line-height: 1.35;
+  background: var(--papper-ljus); border: 1.5px solid rgba(27, 42, 54, .25); color: var(--dampad); }
+.bv-besked.ratt { border-color: var(--accent); color: var(--accent); }
+.bv-besked.fel { border-color: #a8325e; color: #a8325e; }
+
+/* höger: avläsningen */
+.bv-avlasning-rubrik { margin: 0; font-family: var(--rubrik); font-weight: 400; font-size: 1rem; letter-spacing: .1em; color: var(--accent-2-mork); }
+.bv-avlasning { margin: 0; display: flex; flex-direction: column; gap: .45rem; }
+.bv-avl-rad { display: flex; justify-content: space-between; gap: .6rem; font-size: 1.05rem; }
+.bv-avl-rad dt { color: var(--dampad); }
+.bv-avl-rad dd { margin: 0; text-align: right; font-variant-numeric: lining-nums; }
+.bv-not { margin: .2rem 0 0; font-size: .92rem; color: var(--dampad); }
+.bv-kontrollera { margin-top: auto; align-self: flex-end; min-height: 44px; padding: .5rem 1.4rem; border: none; border-radius: 4px;
+  background: var(--accent); color: var(--papper-ljus); font: 400 1.1rem var(--text); cursor: pointer; touch-action: manipulation; }
+.bv-kontrollera:hover:not(:disabled) { background: #2f5439; }
+.bv-kontrollera:disabled { opacity: .5; cursor: default; }
+
+/* smalt fönster (mobilen): fälten under varandra, atomen först efter räknarna */
+@media (max-width: 820px) {
+  .bv-yta { grid-template-columns: 1fr; padding: .7rem; gap: .7rem; }
+  .bv-rubrik { font-size: 1.05rem; }
+  .bv-atom { max-width: 360px; }
+  .bv-kontrollera { align-self: stretch; }
+}
+
+/* Övningssidan (ova.html): som elevbokens sida, och inbäddad i fliken Öva bara verktygen */
+main.sida.ova-sida { max-width: 1180px; }
+.ova-del + .ova-del { margin-top: 2rem; }
+html.inbaddad .hero-banner, html.inbaddad .footnote { display: none; }
+html.inbaddad main.sida.ova-sida { padding: .6rem .6rem 1rem; }
+html.inbaddad body { background-image: none; min-height: 0; }
