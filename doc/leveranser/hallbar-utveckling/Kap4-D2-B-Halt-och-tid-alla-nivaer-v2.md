@@ -26,7 +26,7 @@ När ett ämne sprids beror följderna bland annat på hur hög halten blir där
 Det här lär du dig:
 - vad *halt* är och hur den anges i *procent*, *promille*, *ppm* och mg/l
 - vad *utspädning* och *bioackumulation* gör med halten
-- hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid*
+- hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid|tid (principen)*
 
 ## Halten avgör hur skadligt ett ämne är (numrerad, id: halt)
 
@@ -61,7 +61,7 @@ DDT kunde finnas i låg halt i vatten och ändå nå höga halter i rovfåglar. 
 ## Miljöproblem kan utvecklas långsamt och finnas kvar länge (numrerad, id: tid)
 
 ### Vissa ämnen bryts ner mycket långsamt
-Principen om *tid* handlar både om hur lång tid det tar för ett miljöproblem att utvecklas och om hur länge det kan finnas kvar. Ett ämnes *nedbrytningstid* beskriver hur lång tid det tar för ämnet att brytas ner i naturen. Ämnen som är mycket svåra att bryta ner kallas *persistenta|persistent*. PFAS är exempel på ämnen som är mycket svåra att bryta ner fullständigt.
+Principen om *tid|tid (principen)* handlar både om hur lång tid det tar för ett miljöproblem att utvecklas och om hur länge det kan finnas kvar. Ett ämnes *nedbrytningstid* beskriver hur lång tid det tar för ämnet att brytas ner i naturen. Ämnen som är mycket svåra att bryta ner kallas *persistenta|persistent*. PFAS är exempel på ämnen som är mycket svåra att bryta ner fullständigt.
 
 Om ett svårnedbrytbart ämne släpps ut lite i taget kan det ansamlas över tid, även om varje utsläpp är litet. *Exponering* innebär att någon utsätts för ett ämne. För vissa ämnen kan långvarig exponering ge skador även om halten är låg. Utsläpp kan också påverka miljön långt efter att de har skett. En del av den koldioxid som släpps ut finns till exempel kvar i atmosfären i hundratals år.
 
@@ -95,7 +95,7 @@ När ett ämne har spridits ut i naturen beror det på två saker om det är far
 Det här lär du dig:
 - vad *halt* är och hur den anges i *procent*, *promille*, *ppm* och mg/l
 - vad *utspädning* och *bioackumulation* gör med halten
-- hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid*
+- hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid|tid (principen)*
 
 ## Halten avgör hur skadligt ett ämne är (numrerad, id: halt)
 
@@ -130,7 +130,7 @@ Nu kommer det viktigaste i hela texten: halten kan bli lägre eller högre, men 
 ## Miljöproblem kan utvecklas långsamt och finnas kvar länge (numrerad, id: tid)
 
 ### Vissa ämnen stannar länge
-Den andra principen i den här texten handlar om *tid*. Naturen bryter ner många ämnen. Den tid det tar kallas *nedbrytningstid*. Vissa ämnen bryts ner mycket långsamt. De kallas *persistenta|persistent*. PFAS är ett exempel. Om ett sådant ämne släpps ut lite i taget, samlas det på hög år efter år. Att bli utsatt för ett ämne kallas *exponering*. Även en låg halt kan vara skadlig om man utsätts för den länge. Också koldioxid stannar länge. En del av den koldioxid vi släpper ut i dag finns kvar i luften i hundratals år.
+Den andra principen i den här texten handlar om *tid|tid (principen)*. Naturen bryter ner många ämnen. Den tid det tar kallas *nedbrytningstid*. Vissa ämnen bryts ner mycket långsamt. De kallas *persistenta|persistent*. PFAS är ett exempel. Om ett sådant ämne släpps ut lite i taget, samlas det på hög år efter år. Att bli utsatt för ett ämne kallas *exponering*. Även en låg halt kan vara skadlig om man utsätts för den länge. Också koldioxid stannar länge. En del av den koldioxid vi släpper ut i dag finns kvar i luften i hundratals år.
 
 ### Skadan kan komma sent
 Ibland märks en skada först många år efter att man blev utsatt. Det kallas en *fördröjd effekt*. Den som andades in asbest kan bli sjuk i lungorna trettio eller fyrtio år senare.

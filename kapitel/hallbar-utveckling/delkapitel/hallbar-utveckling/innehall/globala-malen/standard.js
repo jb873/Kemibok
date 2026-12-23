@@ -9,7 +9,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Hållbar utveckling handlar om att ta hänsyn till människor, miljö och ekonomi, både nu och i framtiden. FN:s globala mål gör det lättare att se vad länderna behöver arbeta med. Kemin hjälper oss att förstå flera av problemen och hitta sätt att lösa dem.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad *Agenda 2030* och de *globala målen|globalt mål* är',
+          'vad *Agenda 2030* och de *globala målen|globala mål* är',
           'hur sex av målen hänger ihop med kemi',
           'hur målen kan användas för att granska en produkt, som en mobiltelefon'
         ] },
@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'agenda', titel: 'FN:s medlemsländer har enats om 17 globala mål',
       block: [
         { typ: 'rubrik', text: 'Agenda 2030 gäller från 2015 till 2030' },
-        { typ: 'text', text: 'År 2015 enades FN:s medlemsländer om *Agenda 2030*, en gemensam plan för hållbar utveckling. Planen innehåller 17 *globala mål|globalt mål* som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.' },
+        { typ: 'text', text: 'År 2015 enades FN:s medlemsländer om *Agenda 2030*, en gemensam plan för hållbar utveckling. Planen innehåller 17 *globala mål|globala mål* som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.' },
         { typ: 'rubrik', text: 'Målen omfattar alla tre dimensionerna' },
         { typ: 'text', text: 'De globala målen omfattar ekologisk, ekonomisk och social hållbarhet. Målet ”Ingen fattigdom” handlar både om människors levnadsvillkor och om deras möjligheter att försörja sig. ”Hav och marina resurser” handlar bland annat om att skydda livet i haven, vilket hör till den ekologiska dimensionen. ”Anständiga arbetsvillkor och ekonomisk tillväxt” handlar både om hur ekonomin utvecklas och om vilka villkor människor har på jobbet.' },
         { typ: 'text', text: 'Arbetet med ett mål kan göra det lättare eller svårare att nå ett annat. När ett avloppsreningsverk tar bort ämnen som bidrar till övergödning förbättras vattenkvaliteten samtidigt som livet i sjöar och hav gynnas. En fabrik kan skapa arbetstillfällen, men om den släpper ut föroreningar kan det bli svårare att skydda vattnet i närheten.' },

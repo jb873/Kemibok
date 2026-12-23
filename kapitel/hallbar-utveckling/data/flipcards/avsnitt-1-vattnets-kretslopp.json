@@ -1,0 +1,74 @@
+{
+  "avsnitt": 1,
+  "titel": "Vattnets kretslopp",
+  "delkapitel": "kretslopp",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 1 (Vattnets kretslopp), delkapitel Kretslopp. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kretslopp/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nederbörd",
+      "svar": "Vatten som faller från molnen, till exempel regn och snö."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ytvatten",
+      "svar": "Vatten i sjöar och vattendrag."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rörelseenergi",
+      "svar": "Den energi som molekylerna har för att de rör sig. Ju högre temperatur, desto större rörelseenergi."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Avdunstning",
+      "svar": "När vatten övergår till gas vid ytan, därför att de snabbaste molekylerna lämnar vätskan."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenånga",
+      "svar": "Vatten i gasform. Vattenånga är osynlig."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Densitet",
+      "svar": "Massa per volym. Varm och fuktig luft har lägre densitet och stiger."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kondensation",
+      "svar": "När vattenånga övergår till flytande vatten. Så bildas moln."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Vätebindning",
+      "svar": "Den attraktion som finns mellan vattenmolekyler. Den är svagare än bindningarna inuti molekylen men starkare än attraktionen mellan de flesta andra små molekyler."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Uppehållstid",
+      "svar": "Den genomsnittliga tid som vatten stannar i en del av kretsloppet, till exempel omkring en vecka i luften."
+    }
+  ],
+  "modellkort": []
+}

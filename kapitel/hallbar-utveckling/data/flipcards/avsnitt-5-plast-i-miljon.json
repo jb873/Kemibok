@@ -1,0 +1,74 @@
+{
+  "avsnitt": 5,
+  "titel": "Plast i miljön",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 5 (Plast i miljön), delkapitel Miljöproblem. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k5-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mikroplast",
+      "svar": "Plastbitar som är mindre än 5 millimeter."
+    },
+    {
+      "id": "k5-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tillsats",
+      "svar": "Ett ämne som blandas i plast för att ge den önskade egenskaper. Tillsatser kan läcka ut."
+    },
+    {
+      "id": "k5-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mjukgörare",
+      "svar": "En tillsats som gör plast mjuk och böjlig, till exempel ftalater."
+    },
+    {
+      "id": "k5-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Flamskyddsmedel",
+      "svar": "En tillsats som gör att ett material inte börjar brinna lika lätt."
+    },
+    {
+      "id": "k5-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Bioplast",
+      "svar": "Ett samlingsnamn för biobaserad plast och nedbrytbar plast, som är två olika saker."
+    },
+    {
+      "id": "k5-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biobaserad plast",
+      "svar": "Plast som tillverkas av förnybara råvaror, till exempel sockerrör. Den behöver inte vara nedbrytbar."
+    },
+    {
+      "id": "k5-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nedbrytbar plast",
+      "svar": "Plast som kan brytas ner av mikroorganismer, ofta bara under särskilda förhållanden."
+    },
+    {
+      "id": "k5-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "PLA",
+      "svar": "Polymjölksyra, en plast av socker från majs eller sockerrör. Den bryts ner i industriell kompost men mycket långsamt i havet."
+    },
+    {
+      "id": "k5-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kemisk återvinning",
+      "svar": "När polymerkedjorna i plast bryts ner till mindre molekyler, till exempel monomerer, som kan bli ny plast."
+    }
+  ],
+  "modellkort": []
+}

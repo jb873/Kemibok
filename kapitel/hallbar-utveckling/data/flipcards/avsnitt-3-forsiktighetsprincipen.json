@@ -1,0 +1,81 @@
+{
+  "avsnitt": 3,
+  "titel": "Försiktighetsprincipen",
+  "delkapitel": "hallbar-utveckling",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 3 (Försiktighetsprincipen), delkapitel Hållbar utveckling. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/hallbar-utveckling/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Försiktighetsprincipen",
+      "svar": "Principen att skador på människor och miljö ska förebyggas även när det finns vetenskaplig osäkerhet om riskerna."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Försiktighetsåtgärd",
+      "svar": "Något man gör för att förebygga en skada, till exempel att minska utsläppen av ett ämne medan forskare undersöker det."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Miljöbalken",
+      "svar": "Den svenska lag som innehåller regler för att skydda människors hälsa och miljön. Försiktighetsprincipen finns i den."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Asbest",
+      "svar": "Ett samlingsnamn för fibriga mineral som länge användes som isolering och brandskydd. Asbestfibrer i lungorna kan ge sjukdom många år senare."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Freon",
+      "svar": "Ett ämne av kol, klor och fluor som användes i kylskåp och sprayburkar. Freoner bryter ner ozonskiktet."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "DDT",
+      "svar": "Ett medel mot insekter som bryts ner mycket långsamt och förs vidare i näringskedjan."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Näringskedja",
+      "svar": "En kedja där varje led är föda åt nästa, till exempel växt, insekt, fågel och rovfågel."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "PFAS",
+      "svar": "Ett samlingsnamn för tusentals ämnen som ger material ytor som stöter bort vatten och fett. De är mycket svåra att bryta ner."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Bevisbörda",
+      "svar": "Vem som måste bevisa något. Enligt miljöbalken ligger bevisbördan på verksamheten, som måste visa att den inte skadar människor eller miljö."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Produktvalsprincipen",
+      "svar": "Principen att man ska undvika kemiska produkter som kan vara farliga, om de kan ersättas med mindre farliga."
+    }
+  ],
+  "modellkort": []
+}

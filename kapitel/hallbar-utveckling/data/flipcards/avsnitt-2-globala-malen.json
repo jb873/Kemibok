@@ -1,0 +1,60 @@
+{
+  "avsnitt": 2,
+  "titel": "Globala målen",
+  "delkapitel": "hallbar-utveckling",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 2 (Globala målen), delkapitel Hållbar utveckling. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/hallbar-utveckling/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Agenda 2030",
+      "svar": "FN:s plan för hållbar utveckling, som medlemsländerna enades om 2015. Den innehåller 17 globala mål som ska nås till år 2030."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Globala mål",
+      "svar": "De 17 mål i Agenda 2030 som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Växthusgas",
+      "svar": "En gas i atmosfären som kan ta upp värmestrålning från jorden, till exempel vattenånga, koldioxid, metan och lustgas."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Övergödning",
+      "svar": "När för mycket näringsämnen, kväve och fosfor, når sjöar och hav så att alger och vattenväxter växer mycket mer än vanligt."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Målkonflikt",
+      "svar": "När två mål som båda är viktiga drar åt olika håll."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Delmål",
+      "svar": "Ett mer avgränsat mål inom ett av de globala målen. De 17 målen är uppdelade i 169 delmål."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Indikator",
+      "svar": "Ett mätbart värde som visar om utvecklingen mot ett delmål går åt rätt håll, till exempel hur stor andel av avloppsvattnet som renas."
+    }
+  ],
+  "modellkort": []
+}

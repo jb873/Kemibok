@@ -49,7 +49,7 @@ Asbest, freoner och DDT visar vad som kan hända när försiktighetsåtgärder d
 ### Asbest och freoner användes i årtionden
 *Asbest* är ett samlingsnamn för fibriga mineral. Asbest användes länge som isolering och brandskydd i byggnader. Om fibrer frigörs från materialet kan de hamna i luften och andas in. De kan orsaka allvarliga lungsjukdomar som visar sig först flera årtionden senare. Sverige införde ett generellt förbud mot att använda asbest i början av 1980-talet.
 
-*Freoner|freon* användes bland annat i kylskåp och sprayflaskor. De ansågs länge ofarliga vid vanlig användning. Senare upptäckte forskare att vissa freoner kunde nå högt upp i atmosfären och bidra till att bryta ner *ozonlagret*. Det är ett lager i atmosfären som skyddar livet på jorden genom att fånga upp en stor del av solens skadliga ultravioletta strålning. År 1987 antogs en internationell överenskommelse om att stegvis fasa ut användningen av ämnen som bryter ner ozonlagret.
+*Freoner|freon* användes bland annat i kylskåp och sprayflaskor. De ansågs länge ofarliga vid vanlig användning. Senare upptäckte forskare att vissa freoner kunde nå högt upp i atmosfären och bidra till att bryta ner *ozonlagret|ozonskiktet*. Det är ett lager i atmosfären som skyddar livet på jorden genom att fånga upp en stor del av solens skadliga ultravioletta strålning. År 1987 antogs en internationell överenskommelse om att stegvis fasa ut användningen av ämnen som bryter ner ozonlagret.
 
 ### DDT samlades i näringskedjorna
 *DDT* användes för att bekämpa insekter. Ämnet bryts ner mycket långsamt och kan därför finnas kvar länge i miljön. När djur äter växter eller andra djur kan DDT föras vidare i en *näringskedja*, där varje led är föda åt nästa. Rovfåglar kan få i sig DDT från många bytesdjur. Hos vissa rovfåglar blev äggskalen tunnare, vilket gjorde att äggen lättare gick sönder under ruvningen. DDT förbjöds i Sverige på 1970-talet.
@@ -117,7 +117,7 @@ Här kommer tre ämnen som användes i många år innan man förstod hur farliga
 *Asbest* är mineral som består av små fibrer. Asbest användes länge i hus, som isolering och skydd mot brand. Men om fibrerna lossnar kan man andas in dem. Då kan man få allvarliga sjukdomar i lungorna. Sjukdomen kan komma flera årtionden senare. I Sverige förbjöds asbest i början av 1980-talet.
 
 ### Freoner skadade ozonlagret
-*Freoner|freon* är gaser som fanns i kylskåp och sprayflaskor. Länge trodde man att de var ofarliga. Sedan upptäckte forskare att freonerna steg högt upp i luften och förstörde en del av *ozonlagret*. Ozonlagret skyddar oss mot solens farliga ultravioletta strålning. År 1987 kom världens länder överens om att sluta använda sådana ämnen, steg för steg.
+*Freoner|freon* är gaser som fanns i kylskåp och sprayflaskor. Länge trodde man att de var ofarliga. Sedan upptäckte forskare att freonerna steg högt upp i luften och förstörde en del av *ozonlagret|ozonskiktet*. Ozonlagret skyddar oss mot solens farliga ultravioletta strålning. År 1987 kom världens länder överens om att sluta använda sådana ämnen, steg för steg.
 
 ### DDT samlades i djuren
 *DDT* användes för att döda insekter. DDT bryts ner mycket långsamt och stannar länge i naturen. Ämnet fördes vidare när djur åt varandra. En sådan kedja, där varje djur blir mat åt nästa, kallas en *näringskedja*. En rovfågel äter många bytesdjur, och därför fick den i sig mycket DDT. Hos vissa rovfåglar blev äggskalen tunna, och äggen gick sönder när fåglarna ruvade. I Sverige förbjöds DDT på 1970-talet.
@@ -174,7 +174,7 @@ I alla tre fallen fanns det skäl att misstänka en risk långt innan förbudet 
 ## Principen lägger ansvaret på den som använder ämnet (numrerad, id: ansvaret)
 
 ### Bevisbördan ligger på verksamheten
-Miljöbalken innehåller mer än försiktighetsprincipen. Enligt lagen är det den som driver en verksamhet som ska kunna visa att den följer reglerna och tar hänsyn till riskerna. Det kallas att *bevisbördan* ligger på verksamheten. Det är alltså inte myndigheterna som först måste bevisa att ett ämne är farligt.
+Miljöbalken innehåller mer än försiktighetsprincipen. Enligt lagen är det den som driver en verksamhet som ska kunna visa att den följer reglerna och tar hänsyn till riskerna. Det kallas att *bevisbördan|bevisbörda* ligger på verksamheten. Det är alltså inte myndigheterna som först måste bevisa att ett ämne är farligt.
 
 ### Byt till något mindre farligt
 I miljöbalken finns också *produktvalsprincipen*. Den säger att man ska undvika kemiska produkter som kan vara farliga, om de kan ersättas med produkter som är mindre farliga. Principen kallas ibland utbytesprincipen.

@@ -1,0 +1,81 @@
+{
+  "avsnitt": 3,
+  "titel": "Kvävets kretslopp",
+  "delkapitel": "kretslopp",
+  "version": "1.0",
+  "kort_totalt": 10,
+  "_kommentar": "Flipcards för avsnitt 3 (Kvävets kretslopp), delkapitel Kretslopp. 10 begreppskort + 0 modellkort = 10 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kretslopp/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kvävefixering",
+      "svar": "När bakterier omvandlar luftens kvävgas till ammonium, som växter kan ta upp."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ammonium",
+      "svar": "En sammansatt jon med kväve som växter kan ta upp."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nitrat",
+      "svar": "En sammansatt jon med kväve och syre som växter kan ta upp. Nitrat följer lätt med vattnet."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nitrifikation",
+      "svar": "När bakterier omvandlar ammonium till nitrat."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Denitrifikation",
+      "svar": "När bakterier i miljöer med lite syre omvandlar nitrat till kvävgas, som går tillbaka till luften."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Konstgödsel",
+      "svar": "Gödsel som tillverkas i industrin för att ge växterna näring."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ammoniak",
+      "svar": "En gas med kväve som kan avgå till luften, bland annat från gödsel."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kväveoxid",
+      "svar": "En förening av kväve och syre som bildas när bränslen förbränns vid hög temperatur."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Våtmark",
+      "svar": "Ett område där vatten täcker marken eller där marken är vattenmättad under hela eller delar av året."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Haber–Bosch-metoden",
+      "svar": "Industrins metod att tillverka ammoniak av kvävgas och vätgas, vid högt tryck, hög temperatur och med en katalysator."
+    }
+  ],
+  "modellkort": []
+}

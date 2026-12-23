@@ -1,0 +1,88 @@
+{
+  "avsnitt": 6,
+  "titel": "Återvinning och livscykelanalys",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 11,
+  "_kommentar": "Flipcards för avsnitt 6 (Återvinning och livscykelanalys), delkapitel Miljöproblem. 11 begreppskort + 0 modellkort = 11 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k6-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Linjär ekonomi",
+      "svar": "Råvaror tas ur naturen, blir produkter som används och sedan slängs."
+    },
+    {
+      "id": "k6-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Cirkulär ekonomi",
+      "svar": "Produkter och material används så länge som möjligt, och när de inte går att använda längre blir de råvara till nya produkter."
+    },
+    {
+      "id": "k6-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Avfallstrappan",
+      "svar": "EU:s ordning för hur avfall ska förebyggas och tas om hand: förebygga, återanvända, materialåtervinna, energiåtervinna och sist deponera."
+    },
+    {
+      "id": "k6-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Materialåtervinning",
+      "svar": "När materialet i avfall används för att tillverka nya produkter."
+    },
+    {
+      "id": "k6-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Energiåtervinning",
+      "svar": "När avfall förbränns och värmen tas tillvara."
+    },
+    {
+      "id": "k6-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Deponering",
+      "svar": "När avfall läggs på en soptipp. Det sämsta steget i avfallstrappan."
+    },
+    {
+      "id": "k6-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Livscykelanalys",
+      "svar": "En undersökning av en produkts miljöpåverkan under hela dess liv, från råvara till avfall. Förkortas LCA."
+    },
+    {
+      "id": "k6-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Koldioxidekvivalent",
+      "svar": "Ett mått som anger hur mycket koldioxid som skulle ge samma uppvärmning som ett utsläpp av en annan växthusgas."
+    },
+    {
+      "id": "k6-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Systemgräns",
+      "svar": "Gränsen för vad som räknas med i en livscykelanalys. Olika systemgränser kan ge olika resultat."
+    },
+    {
+      "id": "k6-b10",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Grön kemi",
+      "svar": "Ett sätt att ta fram kemikalier och material så att avfall och farliga ämnen förebyggs redan från början."
+    },
+    {
+      "id": "k6-b11",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Atomekonomi",
+      "svar": "Hur stor del av atomerna i utgångsämnena som hamnar i produkten och inte blir avfall."
+    }
+  ],
+  "modellkort": []
+}

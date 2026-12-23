@@ -11,7 +11,7 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'hur *tillförsel* och *bortförsel* avgör om mängden av ett ämne ändras',
           'vad *dynamisk jämvikt* och *buffertverkan* är',
-          'hur ämnens *egenskaper|egenskap* avgör hur de sprids och ansamlas, med PCB som exempel'
+          'hur ämnens *egenskaper|egenskaper (principen)* avgör hur de sprids och ansamlas, med PCB som exempel'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'balans', titel: 'Naturen innehåller processer som balanserar varandra',
       block: [
         { typ: 'rubrik', text: 'Tillförsel och bortförsel avgör om mängden ändras' },
-        { typ: 'text', text: 'Principen om *jämvikt* säger att processer i naturen kan balansera varandra och att människan kan rubba balansen. I naturens *kretslopp* förflyttas ämnen hela tiden mellan luft, vatten, mark och levande organismer. Kretsloppen beskrivs närmare i ett senare delkapitel.' },
+        { typ: 'text', text: 'Principen om *jämvikt|jämvikt (principen)* säger att processer i naturen kan balansera varandra och att människan kan rubba balansen. I naturens *kretslopp* förflyttas ämnen hela tiden mellan luft, vatten, mark och levande organismer. Kretsloppen beskrivs närmare i ett senare delkapitel.' },
         { typ: 'text', text: '*Tillförsel* är den mängd av ett ämne som kommer in i ett område under en viss tid. *Bortförsel* är den mängd som lämnar området under samma tid. Om lika mycket kommer in som förs bort är mängden oförändrad. Om tillförseln är större ökar mängden. Om bortförseln är större minskar den.' },
         // [BILD C1: balans, ökning och minskning, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h2-c1.svg', bredd: 440, hojd: 230, beskrivning: 'Tre rutor. Balans: lika stor tillförsel och bortförsel ger oförändrad mängd. Ökning: större tillförsel ger ökande mängd. Minskning: större bortförsel ger minskande mängd.', bildtext: 'Mängden ändras inte om tillförsel och bortförsel är lika stora. Annars ökar eller minskar den.' },
@@ -51,7 +51,7 @@ Bok.niva('standard', {
       id: 'egenskaper', titel: 'Ämnens egenskaper avgör hur de uppträder i naturen',
       block: [
         { typ: 'rubrik', text: 'Egenskaperna förklarar spridning och ansamling' },
-        { typ: 'text', text: 'Principen om *egenskaper|egenskap* säger att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen. *Vattenlöslighet* beskriver hur lätt ett ämne löser sig i vatten. Ett löst ämne kan följa med vattnet genom vattendrag eller ner till grundvattnet. *Fettlöslighet* beskriver hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad och på så sätt bidra till bioackumulation.' },
+        { typ: 'text', text: 'Principen om *egenskaper|egenskaper (principen)* säger att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen. *Vattenlöslighet* beskriver hur lätt ett ämne löser sig i vatten. Ett löst ämne kan följa med vattnet genom vattendrag eller ner till grundvattnet. *Fettlöslighet* beskriver hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad och på så sätt bidra till bioackumulation.' },
         { typ: 'text', text: '*Flyktighet* beskriver hur lätt ett ämne övergår till gas. Ett flyktigt ämne avdunstar lätt och kan spridas med luften. Även *partikelstorleken|partikelstorlek* påverkar hur något sprids. Mycket små partiklar kan sväva länge och föras långt med vinden. En del är så små att de kan andas in djupt i lungorna.' },
         // [BILD C4: egenskaper och vad de leder till i naturen, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h2-c4.svg', bredd: 440, hojd: 214, beskrivning: 'Lista med fyra egenskaper: vattenlösliga ämnen följer med vatten, fettlösliga lagras i fett, flyktiga sprids med luften och mycket små partiklar svävar länge och kan andas in. PCB är fettlösligt och svårnedbrytbart.', bildtext: 'Ett ämnes egenskaper avgör hur det sprids och var det hamnar. PCB är både fettlösligt och svårnedbrytbart.' },

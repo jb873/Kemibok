@@ -1,0 +1,102 @@
+{
+  "avsnitt": 1,
+  "titel": "Resurser och spridning",
+  "delkapitel": "sex-principer",
+  "version": "1.0",
+  "kort_totalt": 13,
+  "_kommentar": "Flipcards för avsnitt 1 (Resurser och spridning), delkapitel De sex principerna. 13 begreppskort + 0 modellkort = 13 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/sex-principer/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Resurser (principen)",
+      "svar": "Principen att jordens resurser är begränsade. Hur länge en resurs räcker beror på hur mycket som finns och hur snabbt den förnyas jämfört med hur snabbt vi använder den."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förnybar resurs",
+      "svar": "En resurs som återbildas eller fylls på i naturen inom en människas livstid, till exempel skog."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ändlig resurs",
+      "svar": "En resurs som finns i begränsad mängd och inte fylls på i den takt vi använder den, till exempel olja och metallmalmer. Kallas också icke förnybar resurs."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biomassa",
+      "svar": "Material från levande eller nyligen levande organismer, till exempel trä."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Grundvatten",
+      "svar": "Vatten som finns i markens porer och i bergets sprickor."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Materiaprincipen",
+      "svar": "Vid en kemisk reaktion försvinner inga atomer och inga nya atomer bildas. Atomerna kan däremot ingå i nya kemiska föreningar."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Återvinning",
+      "svar": "Att material i gamla produkter tas till vara och används på nytt. Det är lätt när materialet är samlat och svårt när det är utspritt."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Spridning (principen)",
+      "svar": "Principen att ämnen kan föras långt från platsen där de släpps ut, med vind, vatten och levande organismer."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Utsläppskälla",
+      "svar": "Platsen där ett ämne släpps ut."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Diffusion",
+      "svar": "Att ett ämne sprids från ett område med hög koncentration till ett område med lägre koncentration."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Koncentration",
+      "svar": "Hur mycket av ett ämne som finns per volym. Ett annat ord för halt."
+    },
+    {
+      "id": "k1-b12",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Malmhalt",
+      "svar": "Hur stor andel av berget som är metall. När malmhalten sjunker krävs mer energi och det blir mer avfall för varje kilo metall."
+    },
+    {
+      "id": "k1-b13",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Långväga spridning",
+      "svar": "När ämnen förs mycket långt från utsläppskällan, till exempel miljögifter som hamnar i Arktis."
+    }
+  ],
+  "modellkort": []
+}

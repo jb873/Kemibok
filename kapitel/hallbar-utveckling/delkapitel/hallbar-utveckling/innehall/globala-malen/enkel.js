@@ -9,7 +9,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Du har läst att hållbar utveckling handlar om naturen, ekonomin och människorna. För att länderna ska veta vad de ska göra behövs gemensamma mål. År 2015 bestämde världens länder tillsammans vad som är viktigast. Det blev 17 mål. I den här texten får du veta vad målen är, och hur kemin hjälper till att nå dem.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
-          'vad *Agenda 2030* och de *globala målen|globalt mål* är',
+          'vad *Agenda 2030* och de *globala målen|globala mål* är',
           'hur sex av målen hänger ihop med kemi',
           'hur målen kan användas för att granska en produkt, som en mobiltelefon'
         ] },
@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'agenda', titel: 'FN:s medlemsländer har enats om 17 globala mål',
       block: [
         { typ: 'rubrik', text: 'En plan för hela världen' },
-        { typ: 'text', text: 'År 2015 kom FN:s medlemsländer överens om en plan för hållbar utveckling. Planen heter *Agenda 2030*. Den innehåller 17 *globala mål|globalt mål*, och de ska vara nådda år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.' },
+        { typ: 'text', text: 'År 2015 kom FN:s medlemsländer överens om en plan för hållbar utveckling. Planen heter *Agenda 2030*. Den innehåller 17 *globala mål|globala mål*, och de ska vara nådda år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.' },
         { typ: 'rubrik', text: 'Målen gäller naturen, ekonomin och människorna' },
         { typ: 'text', text: 'Målen handlar om alla tre dimensionerna. Ett mål heter ”Ingen fattigdom”. Det handlar om människor och om att de ska kunna försörja sig. Ett annat heter ”Hav och marina resurser”. Det handlar om att skydda livet i haven, alltså om naturen. Ett tredje heter ”Anständiga arbetsvillkor och ekonomisk tillväxt”. Det handlar både om ekonomin och om hur människor har det på jobbet.' },
         { typ: 'rubrik', text: 'Målen påverkar varandra' },

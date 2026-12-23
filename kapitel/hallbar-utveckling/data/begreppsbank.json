@@ -1,0 +1,1237 @@
+{
+  "kapitel_id": "hallbar-utveckling",
+  "kapitel_titel": "Hållbar utveckling och kretslopp",
+  "version": 3,
+  "skapad": "2026-09-13",
+  "kommentar": "Begreppsbank för kapitlet Hållbar utveckling och kretslopp. Begreppen härleds 1:1 ur flipcardsens grundläggande begreppskort (kallfil); fördjupningsbegrepp finns bara som flipcards. Begreppsbanken renderar ren text: definitioner med formler är omformulerade utan formler här (leveransens avsnitt Begreppsbanken), flipcardsen behåller sina. Id och avsnittsnummer är unika över delkapitlen (id-prefix och löpande avsnittsnummer per delkapitel, som Historias begreppsbanker); delkapitel_titel grupperar. Hållbar utveckling 18 + De sex principerna 40 + Kretslopp 31 + Miljöproblem 47 = 136.",
+  "upplasning": {
+    "min_ord": 8,
+    "anvand_nyckelord": false
+  },
+  "begrepp": [
+    {
+      "id": "k1-b1",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "hållbar utveckling",
+      "expertdefinition": "En utveckling som tillgodoser dagens behov utan att äventyra framtida generationers möjligheter att tillgodose sina behov. Uttrycket blev känt genom Brundtlandrapporten 1987.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k1-b2",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "ekologisk hållbarhet",
+      "expertdefinition": "Att skydda klimatet och naturen och att använda naturresurserna så att de räcker över tid.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k1-b3",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "ekonomisk hållbarhet",
+      "expertdefinition": "Att ekonomin fungerar på lång sikt och att resurserna används effektivt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k1-b4",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "social hållbarhet",
+      "expertdefinition": "Att människor har hälsa, utbildning, trygghet och rättvisa levnadsvillkor.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k1-b5",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "naturresurs",
+      "expertdefinition": "Sådant som vi hämtar från naturen, till exempel vatten, trä och metaller.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k1-b6",
+      "avsnitt": "1",
+      "avsnitt_titel": "Hållbar utveckling",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "biologisk mångfald",
+      "expertdefinition": "Variationen av levande organismer och deras livsmiljöer.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-hallbar-utveckling.json"
+    },
+    {
+      "id": "k2-b1",
+      "avsnitt": "2",
+      "avsnitt_titel": "Globala målen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "agenda 2030",
+      "expertdefinition": "FN:s plan för hållbar utveckling, som medlemsländerna enades om 2015. Den innehåller 17 globala mål som ska nås till år 2030.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-globala-malen.json"
+    },
+    {
+      "id": "k2-b2",
+      "avsnitt": "2",
+      "avsnitt_titel": "Globala målen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "globala mål",
+      "expertdefinition": "De 17 mål i Agenda 2030 som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-globala-malen.json"
+    },
+    {
+      "id": "k2-b3",
+      "avsnitt": "2",
+      "avsnitt_titel": "Globala målen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "växthusgas",
+      "expertdefinition": "En gas i atmosfären som kan ta upp värmestrålning från jorden, till exempel vattenånga, koldioxid, metan och lustgas.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-globala-malen.json"
+    },
+    {
+      "id": "k2-b4",
+      "avsnitt": "2",
+      "avsnitt_titel": "Globala målen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "övergödning",
+      "expertdefinition": "När för mycket näringsämnen, kväve och fosfor, når sjöar och hav så att alger och vattenväxter växer mycket mer än vanligt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-globala-malen.json"
+    },
+    {
+      "id": "k3-b1",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "försiktighetsprincipen",
+      "expertdefinition": "Principen att skador på människor och miljö ska förebyggas även när det finns vetenskaplig osäkerhet om riskerna.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b2",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "försiktighetsåtgärd",
+      "expertdefinition": "Något man gör för att förebygga en skada, till exempel att minska utsläppen av ett ämne medan forskare undersöker det.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b3",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "miljöbalken",
+      "expertdefinition": "Den svenska lag som innehåller regler för att skydda människors hälsa och miljön. Försiktighetsprincipen finns i den.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b4",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "asbest",
+      "expertdefinition": "Ett samlingsnamn för fibriga mineral som länge användes som isolering och brandskydd. Asbestfibrer i lungorna kan ge sjukdom många år senare.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b5",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "freon",
+      "expertdefinition": "Ett ämne av kol, klor och fluor som användes i kylskåp och sprayburkar. Freoner bryter ner ozonskiktet.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b6",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "ddt",
+      "expertdefinition": "Ett medel mot insekter som bryts ner mycket långsamt och förs vidare i näringskedjan.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b7",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "näringskedja",
+      "expertdefinition": "En kedja där varje led är föda åt nästa, till exempel växt, insekt, fågel och rovfågel.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "k3-b8",
+      "avsnitt": "3",
+      "avsnitt_titel": "Försiktighetsprincipen",
+      "delkapitel_titel": "Hållbar utveckling",
+      "term": "pfas",
+      "expertdefinition": "Ett samlingsnamn för tusentals ämnen som ger material ytor som stöter bort vatten och fett. De är mycket svåra att bryta ner.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-forsiktighetsprincipen.json"
+    },
+    {
+      "id": "kp1-b1",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "resurser (principen)",
+      "expertdefinition": "Principen att jordens resurser är begränsade. Hur länge en resurs räcker beror på hur mycket som finns och hur snabbt den förnyas jämfört med hur snabbt vi använder den.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b2",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "förnybar resurs",
+      "expertdefinition": "En resurs som återbildas eller fylls på i naturen inom en människas livstid, till exempel skog.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b3",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "ändlig resurs",
+      "expertdefinition": "En resurs som finns i begränsad mängd och inte fylls på i den takt vi använder den, till exempel olja och metallmalmer. Kallas också icke förnybar resurs.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b4",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "biomassa",
+      "expertdefinition": "Material från levande eller nyligen levande organismer, till exempel trä.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b5",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "grundvatten",
+      "expertdefinition": "Vatten som finns i markens porer och i bergets sprickor.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b6",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "materiaprincipen",
+      "expertdefinition": "Vid en kemisk reaktion försvinner inga atomer och inga nya atomer bildas. Atomerna kan däremot ingå i nya kemiska föreningar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b7",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "återvinning",
+      "expertdefinition": "Att material i gamla produkter tas till vara och används på nytt. Det är lätt när materialet är samlat och svårt när det är utspritt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b8",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "spridning (principen)",
+      "expertdefinition": "Principen att ämnen kan föras långt från platsen där de släpps ut, med vind, vatten och levande organismer.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b9",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "utsläppskälla",
+      "expertdefinition": "Platsen där ett ämne släpps ut.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b10",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "diffusion",
+      "expertdefinition": "Att ett ämne sprids från ett område med hög koncentration till ett område med lägre koncentration.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp1-b11",
+      "avsnitt": "4",
+      "avsnitt_titel": "Resurser och spridning",
+      "delkapitel_titel": "De sex principerna",
+      "term": "koncentration",
+      "expertdefinition": "Hur mycket av ett ämne som finns per volym. Ett annat ord för halt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-resurser-och-spridning.json"
+    },
+    {
+      "id": "kp2-b1",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "halt",
+      "expertdefinition": "Hur mycket av ett ämne som finns i en viss mängd luft, vatten eller något annat. Hur skadligt ett ämne är beror på halten.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b2",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "procent",
+      "expertdefinition": "Hundradelar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b3",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "promille",
+      "expertdefinition": "Tusendelar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b4",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "ppm",
+      "expertdefinition": "Miljondelar, efter engelskans parts per million. Används för mycket små halter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b5",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "milligram per liter",
+      "expertdefinition": "Hur många milligram av ett ämne som finns i en liter vatten, mg/l.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b6",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "utspädning",
+      "expertdefinition": "Att ett ämne fördelas i en större mängd vatten eller luft, så att halten blir lägre.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b7",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "bioackumulation",
+      "expertdefinition": "Att ett ämne samlas i en organism när det tas upp snabbare än organismen kan göra sig av med det.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b8",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "tid (principen)",
+      "expertdefinition": "Principen om hur lång tid det tar för ett miljöproblem att utvecklas och hur länge det kan finnas kvar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b9",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "nedbrytningstid",
+      "expertdefinition": "Hur lång tid det tar för ett ämne att brytas ner i naturen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b10",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "persistent",
+      "expertdefinition": "Om ett ämne som är mycket svårt att bryta ner, till exempel PFAS.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b11",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "exponering",
+      "expertdefinition": "Att någon utsätts för ett ämne. Långvarig exponering kan ge skador även när halten är låg.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b12",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "fördröjd effekt",
+      "expertdefinition": "En skada som märks först långt efter utsläppet eller exponeringen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b13",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "tröskeleffekt",
+      "expertdefinition": "När en förändring passerar en gräns så att även ett litet tillskott ger en stor och plötslig förändring.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp2-b14",
+      "avsnitt": "5",
+      "avsnitt_titel": "Halt och tid",
+      "delkapitel_titel": "De sex principerna",
+      "term": "återhämtningstid",
+      "expertdefinition": "Den tid det tar för miljön att återhämta sig när utsläppen har minskat eller upphört.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-halt-och-tid.json"
+    },
+    {
+      "id": "kp3-b1",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "jämvikt (principen)",
+      "expertdefinition": "Principen att processer i naturen kan balansera varandra, och att människan kan rubba balansen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b2",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "kretslopp",
+      "expertdefinition": "Ett förlopp där ett ämne hela tiden förflyttas och återkommer, mellan luft, vatten, mark och levande organismer.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b3",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "tillförsel",
+      "expertdefinition": "Den mängd av ett ämne som kommer in i ett område under en viss tid.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b4",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "bortförsel",
+      "expertdefinition": "Den mängd av ett ämne som lämnar ett område under en viss tid. Om tillförseln och bortförseln är lika stora är mängden oförändrad.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b5",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "dynamisk jämvikt",
+      "expertdefinition": "När ett utbyte pågår hela tiden men lika mycket går åt båda hållen, så att halterna är oförändrade.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b6",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "buffertverkan",
+      "expertdefinition": "Att en förändring dämpas, till exempel när kalk i marken tar hand om sura ämnen. När bufferten är förbrukad kan förändringen gå snabbt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b7",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "egenskaper (principen)",
+      "expertdefinition": "Principen att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b8",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "vattenlöslighet",
+      "expertdefinition": "Hur lätt ett ämne löser sig i vatten.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b9",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "fettlöslighet",
+      "expertdefinition": "Hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b10",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "flyktighet",
+      "expertdefinition": "Hur lätt ett ämne övergår till gas och kan spridas med luften.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b11",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "partikelstorlek",
+      "expertdefinition": "Hur stora partiklarna är. Mycket små partiklar kan sväva länge och föras långt med vinden.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b12",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "reaktivitet",
+      "expertdefinition": "Hur lätt ett ämne reagerar med andra ämnen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b13",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "giftighet",
+      "expertdefinition": "Ett ämnes förmåga att skada levande organismer.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b14",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "nedbrytbarhet",
+      "expertdefinition": "Hur lätt ett ämne bryts ner i miljön.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kp3-b15",
+      "avsnitt": "6",
+      "avsnitt_titel": "Jämvikt och egenskaper",
+      "delkapitel_titel": "De sex principerna",
+      "term": "pcb",
+      "expertdefinition": "En grupp ämnen som användes i elektrisk utrustning och fogmassor. PCB är fettlösligt och svårnedbrytbart.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-jamvikt-och-egenskaper.json"
+    },
+    {
+      "id": "kk1-b1",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "nederbörd",
+      "expertdefinition": "Vatten som faller från molnen, till exempel regn och snö.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b2",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "ytvatten",
+      "expertdefinition": "Vatten i sjöar och vattendrag.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b3",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "rörelseenergi",
+      "expertdefinition": "Den energi som molekylerna har för att de rör sig. Ju högre temperatur, desto större rörelseenergi.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b4",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "avdunstning",
+      "expertdefinition": "När vatten övergår till gas vid ytan, därför att de snabbaste molekylerna lämnar vätskan.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b5",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "vattenånga",
+      "expertdefinition": "Vatten i gasform. Vattenånga är osynlig.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b6",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "densitet",
+      "expertdefinition": "Massa per volym. Varm och fuktig luft har lägre densitet och stiger.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk1-b7",
+      "avsnitt": "7",
+      "avsnitt_titel": "Vattnets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kondensation",
+      "expertdefinition": "När vattenånga övergår till flytande vatten. Så bildas moln.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vattnets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b1",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kollager",
+      "expertdefinition": "En plats där kol finns lagrat, till exempel luften, haven, det levande, marken och berggrunden.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b2",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "humus",
+      "expertdefinition": "Det mörka material i jorden som bildas när rester av växter och djur bryts ner.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b3",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kolets korta kretslopp",
+      "expertdefinition": "När kolet flyttar mellan luften, haven och det levande, på år och årtionden.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b4",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kolets långa kretslopp",
+      "expertdefinition": "När kolet flyttar till och från berggrunden, på miljontals år.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b5",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "nedbrytare",
+      "expertdefinition": "Bakterier och svampar som bryter ner döda växter och djur.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b6",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "fossilt bränsle",
+      "expertdefinition": "Kol, olja och naturgas, som har bildats av döda organismer under miljontals år.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b7",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kalksten",
+      "expertdefinition": "En bergart som innehåller mycket kol och har bildats av skal från havsdjur.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk2-b8",
+      "avsnitt": "8",
+      "avsnitt_titel": "Kolets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "biobränsle",
+      "expertdefinition": "Bränsle från biomassa, till exempel ved. Kolet i det kommer från det korta kretsloppet.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-kolets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b1",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kvävefixering",
+      "expertdefinition": "När bakterier omvandlar luftens kvävgas till ammonium, som växter kan ta upp.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b2",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "ammonium",
+      "expertdefinition": "En sammansatt jon med kväve som växter kan ta upp.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b3",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "nitrat",
+      "expertdefinition": "En sammansatt jon med kväve och syre som växter kan ta upp. Nitrat följer lätt med vattnet.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b4",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "nitrifikation",
+      "expertdefinition": "När bakterier omvandlar ammonium till nitrat.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b5",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "denitrifikation",
+      "expertdefinition": "När bakterier i miljöer med lite syre omvandlar nitrat till kvävgas, som går tillbaka till luften.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b6",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "konstgödsel",
+      "expertdefinition": "Gödsel som tillverkas i industrin för att ge växterna näring.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b7",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "ammoniak",
+      "expertdefinition": "En gas med kväve som kan avgå till luften, bland annat från gödsel.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b8",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kväveoxid",
+      "expertdefinition": "En förening av kväve och syre som bildas när bränslen förbränns vid hög temperatur.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk3-b9",
+      "avsnitt": "9",
+      "avsnitt_titel": "Kvävets kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "våtmark",
+      "expertdefinition": "Ett område där vatten täcker marken eller där marken är vattenmättad under hela eller delar av året.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-kvavets-kretslopp.json"
+    },
+    {
+      "id": "kk4-b1",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "mineral",
+      "expertdefinition": "Ett naturligt ämne som bygger upp bergarter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b2",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "fosfat",
+      "expertdefinition": "En sammansatt jon som innehåller fosfor och syre. Den frigörs när berg vittrar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b3",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "mineralnäringsämne",
+      "expertdefinition": "Ett näringsämne som växter tar upp ur marken och som ytterst kommer från berggrunden, till exempel fosfor och kalium.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b4",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "sediment",
+      "expertdefinition": "Partiklar och rester som har sjunkit till botten. Med tiden kan de omvandlas till berg.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b5",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "fosfatmalm",
+      "expertdefinition": "Bergmaterial som bryts för att utvinna fosfat, bland annat till konstgödsel.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b6",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "kemisk fällning",
+      "expertdefinition": "När ett ämne tillsätts så att löst fosfat bildar små partiklar som sjunker till botten.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "kk4-b7",
+      "avsnitt": "10",
+      "avsnitt_titel": "Fosforns kretslopp",
+      "delkapitel_titel": "Kretslopp",
+      "term": "slam",
+      "expertdefinition": "Det material som samlas upp vid reningen i ett reningsverk.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-fosforns-kretslopp.json"
+    },
+    {
+      "id": "km1-b1",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "värmestrålning",
+      "expertdefinition": "Osynlig strålning som allt varmt sänder ut. Jorden sänder ut värmestrålning. Kallas också infraröd strålning.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b2",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "återstrålning",
+      "expertdefinition": "Den del av atmosfärens värmestrålning som går tillbaka mot jordytan.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b3",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "energibalans",
+      "expertdefinition": "När jorden och atmosfären strålar ut lika mycket energi i rymden som de tar upp från solen. Då är medeltemperaturen stabil.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b4",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "naturlig växthuseffekt",
+      "expertdefinition": "Att växthusgaserna strålar tillbaka värme mot jordytan, så att medeltemperaturen blir omkring +15 °C i stället för −18 °C.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b5",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "förstärkt växthuseffekt",
+      "expertdefinition": "När människan ökar halten växthusgaser, så att energibalansen rubbas och jorden blir varmare tills en ny balans uppstår.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b6",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "metan",
+      "expertdefinition": "En växthusgas från bland annat idisslare, gödsel, risodlingar och soptippar. Den ger ungefär 30 gånger så stor uppvärmning som samma massa koldioxid.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b7",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "lustgas",
+      "expertdefinition": "Dikväveoxid, en växthusgas som bildas när mikroorganismer omvandlar kväveföreningar, bland annat från gödsel.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b8",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "permafrost",
+      "expertdefinition": "Mark som har varit frusen i flera år i följd. När den tinar frigörs koldioxid och metan.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b9",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "självförstärkning",
+      "expertdefinition": "När en förändring leder till förändringar som i sin tur gör den större, till exempel när smältande is gör att mer solljus tas upp.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b10",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "kolsänka",
+      "expertdefinition": "Något som tar upp mer kol än det avger, till exempel en växande skog.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km1-b11",
+      "avsnitt": "11",
+      "avsnitt_titel": "Växthuseffekten och klimatet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "ccs",
+      "expertdefinition": "Att koldioxid avskiljs, till exempel vid ett kraftvärmeverk, och lagras djupt under marken eller havsbotten.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-1-vaxthuseffekten.json"
+    },
+    {
+      "id": "km2-b1",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "ozon",
+      "expertdefinition": "En gas av molekyler med tre syreatomer, O₃.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b2",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "stratosfären",
+      "expertdefinition": "Ett lager högt upp i atmosfären, där ozonskiktet finns, ungefär 15–35 kilometer upp.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b3",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "ozonskiktet",
+      "expertdefinition": "Området i stratosfären med mycket ozon, som tar upp det mesta av solens farliga UV-strålning. Kallas också ozonlagret.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b4",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "uv-strålning",
+      "expertdefinition": "Osynlig och energirik strålning från solen. Förkortning av ultraviolett strålning.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b5",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "katalysator",
+      "expertdefinition": "Ett ämne som gör att en reaktion går snabbare utan att självt förbrukas. Klor från freoner är en katalysator när ozon bryts ner.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b6",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "ozonhålet",
+      "expertdefinition": "Ett område över Antarktis där mängden ozon har minskat kraftigt. Det är inget verkligt hål.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b7",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "montrealprotokollet",
+      "expertdefinition": "Det internationella avtalet från 1987 om att fasa ut ämnen som bryter ner ozonskiktet.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km2-b8",
+      "avsnitt": "12",
+      "avsnitt_titel": "Ozonskiktet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "marknära ozon",
+      "expertdefinition": "Ozon som bildas nära marken när kväveoxider och kolväten reagerar i solljus. Det irriterar luftvägarna och skadar växter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-2-ozonskiktet.json"
+    },
+    {
+      "id": "km3-b1",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "algblomning",
+      "expertdefinition": "När mängden alger ökar kraftigt på kort tid.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b2",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "syrebrist",
+      "expertdefinition": "När syrgasen i bottenvattnet förbrukas snabbare än ny syrgas tillförs, till exempel när döda alger bryts ner.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b3",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "död botten",
+      "expertdefinition": "En botten med så stor syrebrist att nästan inga djur kan överleva där.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b4",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "sänka",
+      "expertdefinition": "Ett område som tar upp mer av ett ämne än det avger, till exempel en våtmark för kväve och fosfor.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b5",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "kantzon",
+      "expertdefinition": "En remsa med växtlighet mellan en åker och ett vattendrag, som fångar upp jord och näringsämnen.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b6",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "biogas",
+      "expertdefinition": "En gas som bildas när slam eller annat organiskt material rötas utan syre. Den kan användas som fordonsbränsle.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km3-b7",
+      "avsnitt": "13",
+      "avsnitt_titel": "Övergödning och avloppsvattnet",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "rötslam",
+      "expertdefinition": "Det som blir kvar när slammet har rötats. Det innehåller näringsämnen men kan också innehålla metaller och läkemedelsrester.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-3-overgodning.json"
+    },
+    {
+      "id": "km4-b1",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metaller och radon",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "tungmetall",
+      "expertdefinition": "En metall med hög densitet. Bly, kvicksilver och kadmium är giftiga redan i låga halter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-metaller-och-radon.json"
+    },
+    {
+      "id": "km4-b2",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metaller och radon",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "metylkvicksilver",
+      "expertdefinition": "En förening som bakterier bildar av kvicksilver. Den tas lätt upp av levande organismer och lagras i dem.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-metaller-och-radon.json"
+    },
+    {
+      "id": "km4-b3",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metaller och radon",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "biomagnifikation",
+      "expertdefinition": "Att halten av ett ämne ökar för varje steg i en näringskedja.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-metaller-och-radon.json"
+    },
+    {
+      "id": "km4-b4",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metaller och radon",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "radon",
+      "expertdefinition": "En radioaktiv ädelgas som bildas när uran i berggrunden sönderfaller. Radon i bostäder kan ge lungcancer.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-metaller-och-radon.json"
+    },
+    {
+      "id": "km4-b5",
+      "avsnitt": "14",
+      "avsnitt_titel": "Metaller och radon",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "blåbetong",
+      "expertdefinition": "Ett byggmaterial som användes i Sverige från 1929 till slutet av 1970-talet och som avger radon.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-4-metaller-och-radon.json"
+    },
+    {
+      "id": "km5-b1",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "mikroplast",
+      "expertdefinition": "Plastbitar som är mindre än 5 millimeter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b2",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "tillsats",
+      "expertdefinition": "Ett ämne som blandas i plast för att ge den önskade egenskaper. Tillsatser kan läcka ut.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b3",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "mjukgörare",
+      "expertdefinition": "En tillsats som gör plast mjuk och böjlig, till exempel ftalater.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b4",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "flamskyddsmedel",
+      "expertdefinition": "En tillsats som gör att ett material inte börjar brinna lika lätt.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b5",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "bioplast",
+      "expertdefinition": "Ett samlingsnamn för biobaserad plast och nedbrytbar plast, som är två olika saker.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b6",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "biobaserad plast",
+      "expertdefinition": "Plast som tillverkas av förnybara råvaror, till exempel sockerrör. Den behöver inte vara nedbrytbar.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b7",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "nedbrytbar plast",
+      "expertdefinition": "Plast som kan brytas ner av mikroorganismer, ofta bara under särskilda förhållanden.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km5-b8",
+      "avsnitt": "15",
+      "avsnitt_titel": "Plast i miljön",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "pla",
+      "expertdefinition": "Polymjölksyra, en plast av socker från majs eller sockerrör. Den bryts ner i industriell kompost men mycket långsamt i havet.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-5-plast-i-miljon.json"
+    },
+    {
+      "id": "km6-b1",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "linjär ekonomi",
+      "expertdefinition": "Råvaror tas ur naturen, blir produkter som används och sedan slängs.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b2",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "cirkulär ekonomi",
+      "expertdefinition": "Produkter och material används så länge som möjligt, och när de inte går att använda längre blir de råvara till nya produkter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b3",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "avfallstrappan",
+      "expertdefinition": "EU:s ordning för hur avfall ska förebyggas och tas om hand: förebygga, återanvända, materialåtervinna, energiåtervinna och sist deponera.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b4",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "materialåtervinning",
+      "expertdefinition": "När materialet i avfall används för att tillverka nya produkter.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b5",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "energiåtervinning",
+      "expertdefinition": "När avfall förbränns och värmen tas tillvara.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b6",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "deponering",
+      "expertdefinition": "När avfall läggs på en soptipp. Det sämsta steget i avfallstrappan.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b7",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "livscykelanalys",
+      "expertdefinition": "En undersökning av en produkts miljöpåverkan under hela dess liv, från råvara till avfall. Förkortas LCA.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    },
+    {
+      "id": "km6-b8",
+      "avsnitt": "16",
+      "avsnitt_titel": "Återvinning och livscykelanalys",
+      "delkapitel_titel": "Miljöproblem",
+      "term": "koldioxidekvivalent",
+      "expertdefinition": "Ett mått som anger hur mycket koldioxid som skulle ge samma uppvärmning som ett utsläpp av en annan växthusgas.",
+      "kallfil": "kapitel/hallbar-utveckling/data/flipcards/avsnitt-6-atervinning.json"
+    }
+  ]
+}

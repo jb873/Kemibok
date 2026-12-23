@@ -11,7 +11,7 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'skillnaden mellan *förnybara resurser|förnybar resurs* och *ändliga resurser|ändlig resurs*',
           'varför atomer som finns kvar ändå kan vara svåra att återvinna',
-          'hur ämnen *sprids|spridning* med luft, vatten, mark, levande organismer och genom *diffusion*'
+          'hur ämnen *sprids|spridning (principen)* med luft, vatten, mark, levande organismer och genom *diffusion*'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -24,7 +24,7 @@ Bok.niva('standard', {
       id: 'resurser', titel: 'Jordens resurser är begränsade',
       block: [
         { typ: 'rubrik', text: 'Vissa resurser förnyas och andra tar slut' },
-        { typ: 'text', text: 'Principen om *resurser|resurs* säger att jordens resurser är begränsade. Hur länge en resurs räcker beror både på hur mycket som finns och på hur snabbt den förnyas jämfört med hur snabbt vi använder den.' },
+        { typ: 'text', text: 'Principen om *resurser|resurser (principen)* säger att jordens resurser är begränsade. Hur länge en resurs räcker beror både på hur mycket som finns och på hur snabbt den förnyas jämfört med hur snabbt vi använder den.' },
         { typ: 'text', text: '*Förnybara resurser|förnybar resurs* kan återbildas eller fyllas på i naturen inom en människas livstid. Skog och annan *biomassa*, alltså material från levande eller nyligen levande organismer, förnyas när till exempel träd och andra växter växer. Vatten är också en förnybar resurs. Nederbörd kan fylla på vatten i marken och i sjöar.' },
         { typ: 'text', text: '*Ändliga resurser|ändlig resurs*, som också kallas icke förnybara resurser, finns i begränsad mängd och fylls inte på i samma takt som vi använder dem. Kol, olja och naturgas bildas så långsamt att de inte hinner nybildas i den takt vi använder dem. Även metallmalmer är ändliga resurser. När malm bryts minskar den mängd som finns kvar i fyndigheten.' },
         // [BILD A1: förnybara och ändliga resurser, struktur]
@@ -49,7 +49,7 @@ Bok.niva('standard', {
       id: 'spridning', titel: 'Ämnen kan spridas långt från utsläppskällan',
       block: [
         { typ: 'rubrik', text: 'Luft, vatten, mark och levande organismer för ämnen vidare' },
-        { typ: 'text', text: 'Principen om *spridning* säger att ämnen kan föras långt från *utsläppskällan*, alltså platsen där de släpps ut. Vindar kan föra med sig gaser och små partiklar över långa sträckor. Regn kan föra ämnen från luften ner till marken eller till vattendrag. Därifrån kan vattnet föra dem vidare, och när de når havet kan havsströmmar sprida dem ännu längre.' },
+        { typ: 'text', text: 'Principen om *spridning|spridning (principen)* säger att ämnen kan föras långt från *utsläppskällan|utsläppskälla*, alltså platsen där de släpps ut. Vindar kan föra med sig gaser och små partiklar över långa sträckor. Regn kan föra ämnen från luften ner till marken eller till vattendrag. Därifrån kan vattnet föra dem vidare, och när de når havet kan havsströmmar sprida dem ännu längre.' },
         { typ: 'text', text: 'Ämnen kan också följa med vatten som sipprar ner genom marken och når grundvattnet. Levande organismer kan föra ämnen vidare i näringskedjor när djur äter växter eller andra djur. DDT är ett exempel som du har mött tidigare. Det fördes vidare när rovfåglar åt djur som redan hade fått i sig ämnet.' },
         // [BILD A3: fyra vägar som ämnen sprids från en utsläppskälla, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/h2-a3.svg', bredd: 440, hojd: 184, beskrivning: 'En utsläppskälla med fyra pilar: luft med vindar, vatten med regn, vattendrag och havsströmmar, mark ner till grundvattnet, och organismer i näringskedjor.', bildtext: 'Från utsläppskällan kan ett ämne föras vidare med luft, vatten, mark och levande organismer.' },

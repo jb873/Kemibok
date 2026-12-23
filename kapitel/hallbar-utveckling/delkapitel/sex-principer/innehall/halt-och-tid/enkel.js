@@ -11,7 +11,7 @@ Bok.niva('enkel', {
         { typ: 'punkter', punkter: [
           'vad *halt* är och hur den anges i *procent*, *promille*, *ppm* och mg/l',
           'vad *utspädning* och *bioackumulation* gör med halten',
-          'hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid*'
+          'hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid|tid (principen)*'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -53,7 +53,7 @@ Bok.niva('enkel', {
       id: 'tid', titel: 'Miljöproblem kan utvecklas långsamt och finnas kvar länge',
       block: [
         { typ: 'rubrik', text: 'Vissa ämnen stannar länge' },
-        { typ: 'text', text: 'Den andra principen i den här texten handlar om *tid*. Naturen bryter ner många ämnen. Den tid det tar kallas *nedbrytningstid*. Vissa ämnen bryts ner mycket långsamt. De kallas *persistenta|persistent*. PFAS är ett exempel. Om ett sådant ämne släpps ut lite i taget, samlas det på hög år efter år. Att bli utsatt för ett ämne kallas *exponering*. Även en låg halt kan vara skadlig om man utsätts för den länge. Också koldioxid stannar länge. En del av den koldioxid vi släpper ut i dag finns kvar i luften i hundratals år.' },
+        { typ: 'text', text: 'Den andra principen i den här texten handlar om *tid|tid (principen)*. Naturen bryter ner många ämnen. Den tid det tar kallas *nedbrytningstid*. Vissa ämnen bryts ner mycket långsamt. De kallas *persistenta|persistent*. PFAS är ett exempel. Om ett sådant ämne släpps ut lite i taget, samlas det på hög år efter år. Att bli utsatt för ett ämne kallas *exponering*. Även en låg halt kan vara skadlig om man utsätts för den länge. Också koldioxid stannar länge. En del av den koldioxid vi släpper ut i dag finns kvar i luften i hundratals år.' },
         { typ: 'rubrik', text: 'Skadan kan komma sent' },
         { typ: 'text', text: 'Ibland märks en skada först många år efter att man blev utsatt. Det kallas en *fördröjd effekt*. Den som andades in asbest kan bli sjuk i lungorna trettio eller fyrtio år senare.' },
         { typ: 'rubrik', text: 'Plötsligt händer något stort' },

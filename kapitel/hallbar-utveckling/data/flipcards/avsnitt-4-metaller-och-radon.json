@@ -1,0 +1,53 @@
+{
+  "avsnitt": 4,
+  "titel": "Metaller och radon",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 6,
+  "_kommentar": "Flipcards för avsnitt 4 (Metaller och radon), delkapitel Miljöproblem. 6 begreppskort + 0 modellkort = 6 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tungmetall",
+      "svar": "En metall med hög densitet. Bly, kvicksilver och kadmium är giftiga redan i låga halter."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metylkvicksilver",
+      "svar": "En förening som bakterier bildar av kvicksilver. Den tas lätt upp av levande organismer och lagras i dem."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biomagnifikation",
+      "svar": "Att halten av ett ämne ökar för varje steg i en näringskedja."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Radon",
+      "svar": "En radioaktiv ädelgas som bildas när uran i berggrunden sönderfaller. Radon i bostäder kan ge lungcancer."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Blåbetong",
+      "svar": "Ett byggmaterial som användes i Sverige från 1929 till slutet av 1970-talet och som avger radon."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kritisk råvara",
+      "svar": "En råvara som är viktig för samhället men bryts på få platser, till exempel kobolt och litium."
+    }
+  ],
+  "modellkort": []
+}

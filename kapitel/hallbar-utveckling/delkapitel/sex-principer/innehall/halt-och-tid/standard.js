@@ -11,7 +11,7 @@ Bok.niva('standard', {
         { typ: 'punkter', punkter: [
           'vad *halt* är och hur den anges i *procent*, *promille*, *ppm* och mg/l',
           'vad *utspädning* och *bioackumulation* gör med halten',
-          'hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid*'
+          'hur *nedbrytningstid*, *fördröjd effekt*, *tröskeleffekt* och *återhämtningstid* hänger ihop med principen om *tid|tid (principen)*'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -52,7 +52,7 @@ Bok.niva('standard', {
       id: 'tid', titel: 'Miljöproblem kan utvecklas långsamt och finnas kvar länge',
       block: [
         { typ: 'rubrik', text: 'Vissa ämnen bryts ner mycket långsamt' },
-        { typ: 'text', text: 'Principen om *tid* handlar både om hur lång tid det tar för ett miljöproblem att utvecklas och om hur länge det kan finnas kvar. Ett ämnes *nedbrytningstid* beskriver hur lång tid det tar för ämnet att brytas ner i naturen. Ämnen som är mycket svåra att bryta ner kallas *persistenta|persistent*. PFAS är exempel på ämnen som är mycket svåra att bryta ner fullständigt.' },
+        { typ: 'text', text: 'Principen om *tid|tid (principen)* handlar både om hur lång tid det tar för ett miljöproblem att utvecklas och om hur länge det kan finnas kvar. Ett ämnes *nedbrytningstid* beskriver hur lång tid det tar för ämnet att brytas ner i naturen. Ämnen som är mycket svåra att bryta ner kallas *persistenta|persistent*. PFAS är exempel på ämnen som är mycket svåra att bryta ner fullständigt.' },
         { typ: 'text', text: 'Om ett svårnedbrytbart ämne släpps ut lite i taget kan det ansamlas över tid, även om varje utsläpp är litet. *Exponering* innebär att någon utsätts för ett ämne. För vissa ämnen kan långvarig exponering ge skador även om halten är låg. Utsläpp kan också påverka miljön långt efter att de har skett. En del av den koldioxid som släpps ut finns till exempel kvar i atmosfären i hundratals år.' },
         { typ: 'rubrik', text: 'Effekter kan komma sent och vara svåra att vända' },
         { typ: 'text', text: 'En *fördröjd effekt* innebär att en skada märks först långt efter utsläppet eller exponeringen. Den som har andats in asbestfibrer kan till exempel utveckla en lungsjukdom flera årtionden senare.' },

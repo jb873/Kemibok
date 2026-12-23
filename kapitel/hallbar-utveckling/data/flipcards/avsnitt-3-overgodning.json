@@ -1,0 +1,67 @@
+{
+  "avsnitt": 3,
+  "titel": "Övergödning och avloppsvattnet",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 3 (Övergödning och avloppsvattnet), delkapitel Miljöproblem. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Algblomning",
+      "svar": "När mängden alger ökar kraftigt på kort tid."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Syrebrist",
+      "svar": "När syrgasen i bottenvattnet förbrukas snabbare än ny syrgas tillförs, till exempel när döda alger bryts ner."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Död botten",
+      "svar": "En botten med så stor syrebrist att nästan inga djur kan överleva där."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sänka",
+      "svar": "Ett område som tar upp mer av ett ämne än det avger, till exempel en våtmark för kväve och fosfor."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kantzon",
+      "svar": "En remsa med växtlighet mellan en åker och ett vattendrag, som fångar upp jord och näringsämnen."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biogas",
+      "svar": "En gas som bildas när slam eller annat organiskt material rötas utan syre. Den kan användas som fordonsbränsle."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Rötslam",
+      "svar": "Det som blir kvar när slammet har rötats. Det innehåller näringsämnen men kan också innehålla metaller och läkemedelsrester."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Begränsande näringsämne",
+      "svar": "Det näringsämne som tar slut först och därför bestämmer hur mycket som kan växa."
+    }
+  ],
+  "modellkort": []
+}

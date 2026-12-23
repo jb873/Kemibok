@@ -1,0 +1,74 @@
+{
+  "avsnitt": 2,
+  "titel": "Kolets kretslopp",
+  "delkapitel": "kretslopp",
+  "version": "1.0",
+  "kort_totalt": 9,
+  "_kommentar": "Flipcards för avsnitt 2 (Kolets kretslopp), delkapitel Kretslopp. 9 begreppskort + 0 modellkort = 9 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kretslopp/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kollager",
+      "svar": "En plats där kol finns lagrat, till exempel luften, haven, det levande, marken och berggrunden."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Humus",
+      "svar": "Det mörka material i jorden som bildas när rester av växter och djur bryts ner."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolets korta kretslopp",
+      "svar": "När kolet flyttar mellan luften, haven och det levande, på år och årtionden."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolets långa kretslopp",
+      "svar": "När kolet flyttar till och från berggrunden, på miljontals år."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nedbrytare",
+      "svar": "Bakterier och svampar som bryter ner döda växter och djur."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fossilt bränsle",
+      "svar": "Kol, olja och naturgas, som har bildats av döda organismer under miljontals år."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kalksten",
+      "svar": "En bergart som innehåller mycket kol och har bildats av skal från havsdjur."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biobränsle",
+      "svar": "Bränsle från biomassa, till exempel ved. Kolet i det kommer från det korta kretsloppet."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Kol-14",
+      "svar": "En radioaktiv isotop av kol. Fossila bränslen saknar kol-14, och därför visar mätningar att den nya koldioxiden kommer från fossila bränslen."
+    }
+  ],
+  "modellkort": []
+}

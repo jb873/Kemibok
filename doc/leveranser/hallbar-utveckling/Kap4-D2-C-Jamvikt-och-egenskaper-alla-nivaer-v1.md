@@ -26,12 +26,12 @@ Mängden av ett ämne i en sjö kan vara oförändrad trots att ämnet hela tide
 Det här lär du dig:
 - hur *tillförsel* och *bortförsel* avgör om mängden av ett ämne ändras
 - vad *dynamisk jämvikt* och *buffertverkan* är
-- hur ämnens *egenskaper|egenskap* avgör hur de sprids och ansamlas, med PCB som exempel
+- hur ämnens *egenskaper|egenskaper (principen)* avgör hur de sprids och ansamlas, med PCB som exempel
 
 ## Naturen innehåller processer som balanserar varandra (numrerad, id: balans)
 
 ### Tillförsel och bortförsel avgör om mängden ändras
-Principen om *jämvikt* säger att processer i naturen kan balansera varandra och att människan kan rubba balansen. I naturens *kretslopp* förflyttas ämnen hela tiden mellan luft, vatten, mark och levande organismer. Kretsloppen beskrivs närmare i ett senare delkapitel.
+Principen om *jämvikt|jämvikt (principen)* säger att processer i naturen kan balansera varandra och att människan kan rubba balansen. I naturens *kretslopp* förflyttas ämnen hela tiden mellan luft, vatten, mark och levande organismer. Kretsloppen beskrivs närmare i ett senare delkapitel.
 
 *Tillförsel* är den mängd av ett ämne som kommer in i ett område under en viss tid. *Bortförsel* är den mängd som lämnar området under samma tid. Om lika mycket kommer in som förs bort är mängden oförändrad. Om tillförseln är större ökar mängden. Om bortförseln är större minskar den.
 
@@ -59,7 +59,7 @@ Om halten koldioxid i luften ökar medan andra förhållanden är desamma börja
 ## Ämnens egenskaper avgör hur de uppträder i naturen (numrerad, id: egenskaper)
 
 ### Egenskaperna förklarar spridning och ansamling
-Principen om *egenskaper|egenskap* säger att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen. *Vattenlöslighet* beskriver hur lätt ett ämne löser sig i vatten. Ett löst ämne kan följa med vattnet genom vattendrag eller ner till grundvattnet. *Fettlöslighet* beskriver hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad och på så sätt bidra till bioackumulation.
+Principen om *egenskaper|egenskaper (principen)* säger att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen. *Vattenlöslighet* beskriver hur lätt ett ämne löser sig i vatten. Ett löst ämne kan följa med vattnet genom vattendrag eller ner till grundvattnet. *Fettlöslighet* beskriver hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad och på så sätt bidra till bioackumulation.
 
 *Flyktighet* beskriver hur lätt ett ämne övergår till gas. Ett flyktigt ämne avdunstar lätt och kan spridas med luften. Även *partikelstorleken|partikelstorlek* påverkar hur något sprids. Mycket små partiklar kan sväva länge och föras långt med vinden. En del är så små att de kan andas in djupt i lungorna.
 
@@ -93,12 +93,12 @@ Tänk dig ett badkar där kranen är på och proppen är ute. Vatten rinner in o
 Det här lär du dig:
 - hur *tillförsel* och *bortförsel* avgör om mängden av ett ämne ändras
 - vad *dynamisk jämvikt* och *buffertverkan* är
-- hur ämnens *egenskaper|egenskap* avgör hur de sprids och ansamlas, med PCB som exempel
+- hur ämnens *egenskaper|egenskaper (principen)* avgör hur de sprids och ansamlas, med PCB som exempel
 
 ## Naturen innehåller processer som balanserar varandra (numrerad, id: balans)
 
 ### In och ut
-Principen om *jämvikt* säger att saker i naturen kan väga upp varandra, och att människan kan rubba balansen. Ämnen flyttar hela tiden mellan luften, vattnet, marken och det som lever. Det kallas naturens *kretslopp*. Dem läser du mer om senare.
+Principen om *jämvikt|jämvikt (principen)* säger att saker i naturen kan väga upp varandra, och att människan kan rubba balansen. Ämnen flyttar hela tiden mellan luften, vattnet, marken och det som lever. Det kallas naturens *kretslopp*. Dem läser du mer om senare.
 
 Det som kommer in till ett område kallas *tillförsel*. Det som förs bort kallas *bortförsel*. Det finns tre möjligheter:
 1. Lika mycket kommer in som förs bort. Då är mängden oförändrad. Det kallas balans.
@@ -133,7 +133,7 @@ Nu kommer det viktigaste i hela texten: om lika mycket kommer in som går ut är
 ## Ämnens egenskaper avgör hur de uppträder i naturen (numrerad, id: egenskaper)
 
 ### Ämnet bestämmer vart det tar vägen
-Den sista principen handlar om *egenskaper|egenskap*. Hur ett ämne är avgör vad som händer med det i naturen. Här är fyra viktiga egenskaper:
+Den sista principen handlar om *egenskaper|egenskaper (principen)*. Hur ett ämne är avgör vad som händer med det i naturen. Här är fyra viktiga egenskaper:
 1. *Vattenlöslighet*: ett ämne som löser sig i vatten följer med vattnet, i åar och ner till grundvattnet.
 2. *Fettlöslighet*: ett ämne som löser sig i fett kan lagras i djurens fett. Det kan leda till bioackumulation.
 3. *Flyktighet*: ett flyktigt ämne blir lätt till gas och sprids med luften.

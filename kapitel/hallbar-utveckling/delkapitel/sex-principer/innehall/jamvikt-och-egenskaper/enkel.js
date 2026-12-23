@@ -11,7 +11,7 @@ Bok.niva('enkel', {
         { typ: 'punkter', punkter: [
           'hur *tillförsel* och *bortförsel* avgör om mängden av ett ämne ändras',
           'vad *dynamisk jämvikt* och *buffertverkan* är',
-          'hur ämnens *egenskaper|egenskap* avgör hur de sprids och ansamlas, med PCB som exempel'
+          'hur ämnens *egenskaper|egenskaper (principen)* avgör hur de sprids och ansamlas, med PCB som exempel'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'balans', titel: 'Naturen innehåller processer som balanserar varandra',
       block: [
         { typ: 'rubrik', text: 'In och ut' },
-        { typ: 'text', text: 'Principen om *jämvikt* säger att saker i naturen kan väga upp varandra, och att människan kan rubba balansen. Ämnen flyttar hela tiden mellan luften, vattnet, marken och det som lever. Det kallas naturens *kretslopp*. Dem läser du mer om senare.' },
+        { typ: 'text', text: 'Principen om *jämvikt|jämvikt (principen)* säger att saker i naturen kan väga upp varandra, och att människan kan rubba balansen. Ämnen flyttar hela tiden mellan luften, vattnet, marken och det som lever. Det kallas naturens *kretslopp*. Dem läser du mer om senare.' },
         { typ: 'text', text: 'Det som kommer in till ett område kallas *tillförsel*. Det som förs bort kallas *bortförsel*. Det finns tre möjligheter:' },
         { typ: 'numrerad', punkter: [
           'Lika mycket kommer in som förs bort. Då är mängden oförändrad. Det kallas balans.',
@@ -59,7 +59,7 @@ Bok.niva('enkel', {
       id: 'egenskaper', titel: 'Ämnens egenskaper avgör hur de uppträder i naturen',
       block: [
         { typ: 'rubrik', text: 'Ämnet bestämmer vart det tar vägen' },
-        { typ: 'text', text: 'Den sista principen handlar om *egenskaper|egenskap*. Hur ett ämne är avgör vad som händer med det i naturen. Här är fyra viktiga egenskaper:' },
+        { typ: 'text', text: 'Den sista principen handlar om *egenskaper|egenskaper (principen)*. Hur ett ämne är avgör vad som händer med det i naturen. Här är fyra viktiga egenskaper:' },
         { typ: 'numrerad', punkter: [
           '*Vattenlöslighet*: ett ämne som löser sig i vatten följer med vattnet, i åar och ner till grundvattnet.',
           '*Fettlöslighet*: ett ämne som löser sig i fett kan lagras i djurens fett. Det kan leda till bioackumulation.',

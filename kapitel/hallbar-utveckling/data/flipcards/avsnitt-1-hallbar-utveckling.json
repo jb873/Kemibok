@@ -1,0 +1,67 @@
+{
+  "avsnitt": 1,
+  "titel": "Hållbar utveckling",
+  "delkapitel": "hallbar-utveckling",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 1 (Hållbar utveckling), delkapitel Hållbar utveckling. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/hallbar-utveckling/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Hållbar utveckling",
+      "svar": "En utveckling som tillgodoser dagens behov utan att äventyra framtida generationers möjligheter att tillgodose sina behov. Uttrycket blev känt genom Brundtlandrapporten 1987."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ekologisk hållbarhet",
+      "svar": "Att skydda klimatet och naturen och att använda naturresurserna så att de räcker över tid."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ekonomisk hållbarhet",
+      "svar": "Att ekonomin fungerar på lång sikt och att resurserna används effektivt."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Social hållbarhet",
+      "svar": "Att människor har hälsa, utbildning, trygghet och rättvisa levnadsvillkor."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Naturresurs",
+      "svar": "Sådant som vi hämtar från naturen, till exempel vatten, trä och metaller."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Biologisk mångfald",
+      "svar": "Variationen av levande organismer och deras livsmiljöer."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Tårtmodellen",
+      "svar": "En modell av hållbar utveckling där ekonomin vilar på samhället, som i sin tur vilar på naturen. Naturen sätter gränserna för de andra."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Planetära gränser",
+      "svar": "Nio gränser för hur mycket människan kan påverka jordens system, till exempel klimatet och kväve- och fosforflödena, utan att riskera stora förändringar."
+    }
+  ],
+  "modellkort": []
+}

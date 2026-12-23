@@ -26,12 +26,12 @@ Sex principer fungerar som verktyg för att analysera miljöproblem. De handlar 
 Det här lär du dig:
 - skillnaden mellan *förnybara resurser|förnybar resurs* och *ändliga resurser|ändlig resurs*
 - varför atomer som finns kvar ändå kan vara svåra att återvinna
-- hur ämnen *sprids|spridning* med luft, vatten, mark, levande organismer och genom *diffusion*
+- hur ämnen *sprids|spridning (principen)* med luft, vatten, mark, levande organismer och genom *diffusion*
 
 ## Jordens resurser är begränsade (numrerad, id: resurser)
 
 ### Vissa resurser förnyas och andra tar slut
-Principen om *resurser|resurs* säger att jordens resurser är begränsade. Hur länge en resurs räcker beror både på hur mycket som finns och på hur snabbt den förnyas jämfört med hur snabbt vi använder den.
+Principen om *resurser|resurser (principen)* säger att jordens resurser är begränsade. Hur länge en resurs räcker beror både på hur mycket som finns och på hur snabbt den förnyas jämfört med hur snabbt vi använder den.
 
 *Förnybara resurser|förnybar resurs* kan återbildas eller fyllas på i naturen inom en människas livstid. Skog och annan *biomassa*, alltså material från levande eller nyligen levande organismer, förnyas när till exempel träd och andra växter växer. Vatten är också en förnybar resurs. Nederbörd kan fylla på vatten i marken och i sjöar.
 
@@ -57,7 +57,7 @@ Om ett ämne har spridits ut i naturen kan det vara så utspritt att det i prakt
 ## Ämnen kan spridas långt från utsläppskällan (numrerad, id: spridning)
 
 ### Luft, vatten, mark och levande organismer för ämnen vidare
-Principen om *spridning* säger att ämnen kan föras långt från *utsläppskällan*, alltså platsen där de släpps ut. Vindar kan föra med sig gaser och små partiklar över långa sträckor. Regn kan föra ämnen från luften ner till marken eller till vattendrag. Därifrån kan vattnet föra dem vidare, och när de når havet kan havsströmmar sprida dem ännu längre.
+Principen om *spridning|spridning (principen)* säger att ämnen kan föras långt från *utsläppskällan|utsläppskälla*, alltså platsen där de släpps ut. Vindar kan föra med sig gaser och små partiklar över långa sträckor. Regn kan föra ämnen från luften ner till marken eller till vattendrag. Därifrån kan vattnet föra dem vidare, och när de når havet kan havsströmmar sprida dem ännu längre.
 
 Ämnen kan också följa med vatten som sipprar ner genom marken och når grundvattnet. Levande organismer kan föra ämnen vidare i näringskedjor när djur äter växter eller andra djur. DDT är ett exempel som du har mött tidigare. Det fördes vidare när rovfåglar åt djur som redan hade fått i sig ämnet.
 
@@ -91,12 +91,12 @@ När forskare undersöker ett miljöproblem undersöker de ofta samma saker: hur
 Det här lär du dig:
 - skillnaden mellan *förnybara resurser|förnybar resurs* och *ändliga resurser|ändlig resurs*
 - varför atomer som finns kvar ändå kan vara svåra att återvinna
-- hur ämnen *sprids|spridning* med luft, vatten, mark, levande organismer och genom *diffusion*
+- hur ämnen *sprids|spridning (principen)* med luft, vatten, mark, levande organismer och genom *diffusion*
 
 ## Jordens resurser är begränsade (numrerad, id: resurser)
 
 ### Allt vi använder kommer från jorden
-En *resurs* är något som vi hämtar från naturen och använder, till exempel trä, vatten, olja eller metaller. Jorden är stor, men det finns ändå inte hur mycket som helst. Det är den första principen: jordens resurser är begränsade.
+En *resurs|resurser (principen)* är något som vi hämtar från naturen och använder, till exempel trä, vatten, olja eller metaller. Jorden är stor, men det finns ändå inte hur mycket som helst. Det är den första principen: jordens resurser är begränsade.
 
 ### Vissa resurser växer upp igen
 *Förnybara resurser|förnybar resurs* kommer tillbaka av sig själva, och det går så fort att en människa hinner se det hända. En skog som huggs ner kan växa upp igen. Allt material från växter och djur kallas *biomassa*, och det förnyas när nya växter växer. Vatten är också förnybart, eftersom regnet fyller på vattnet i sjöar och i marken.
@@ -127,7 +127,7 @@ Nu kommer det viktigaste i hela texten: atomerna försvinner aldrig, men när et
 ## Ämnen kan spridas långt från utsläppskällan (numrerad, id: spridning)
 
 ### Ämnen följer med luften, vattnet och djuren
-Den andra principen är *spridning*. Den säger att ämnen kan hamna långt bort från platsen där de släpptes ut. Den platsen kallas *utsläppskällan*. Ämnen kan spridas på flera sätt:
+Den andra principen är *spridning|spridning (principen)*. Den säger att ämnen kan hamna långt bort från platsen där de släpptes ut. Den platsen kallas *utsläppskällan|utsläppskälla*. Ämnen kan spridas på flera sätt:
 1. Vinden för med sig gaser och små partiklar långa sträckor.
 2. Regnet tar med ämnena ner till marken, sjöarna och åarna. Vattendragen för dem vidare till havet, och havsströmmarna för dem ännu längre.
 3. Vatten som sipprar ner genom marken tar med ämnen till grundvattnet.

@@ -35,7 +35,7 @@ Bok.niva('fordjupning', {
       id: 'ansvaret', titel: 'Principen lägger ansvaret på den som använder ämnet',
       block: [
         { typ: 'rubrik', text: 'Bevisbördan ligger på verksamheten' },
-        { typ: 'text', text: 'Miljöbalken innehåller mer än försiktighetsprincipen. Enligt lagen är det den som driver en verksamhet som ska kunna visa att den följer reglerna och tar hänsyn till riskerna. Det kallas att *bevisbördan* ligger på verksamheten. Det är alltså inte myndigheterna som först måste bevisa att ett ämne är farligt.' },
+        { typ: 'text', text: 'Miljöbalken innehåller mer än försiktighetsprincipen. Enligt lagen är det den som driver en verksamhet som ska kunna visa att den följer reglerna och tar hänsyn till riskerna. Det kallas att *bevisbördan|bevisbörda* ligger på verksamheten. Det är alltså inte myndigheterna som först måste bevisa att ett ämne är farligt.' },
         { typ: 'rubrik', text: 'Byt till något mindre farligt' },
         { typ: 'text', text: 'I miljöbalken finns också *produktvalsprincipen*. Den säger att man ska undvika kemiska produkter som kan vara farliga, om de kan ersättas med produkter som är mindre farliga. Principen kallas ibland utbytesprincipen.' },
         { typ: 'rubrik', text: 'Ett byte kan bli fel' },

@@ -1,0 +1,67 @@
+{
+  "avsnitt": 2,
+  "titel": "Ozonskiktet",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 8,
+  "_kommentar": "Flipcards för avsnitt 2 (Ozonskiktet), delkapitel Miljöproblem. 8 begreppskort + 0 modellkort = 8 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ozon",
+      "svar": "En gas av molekyler med tre syreatomer, \\(\\ce{O3}\\)."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Stratosfären",
+      "svar": "Ett lager högt upp i atmosfären, där ozonskiktet finns, ungefär 15–35 kilometer upp."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ozonskiktet",
+      "svar": "Området i stratosfären med mycket ozon, som tar upp det mesta av solens farliga UV-strålning. Kallas också ozonlagret."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "UV-strålning",
+      "svar": "Osynlig och energirik strålning från solen. Förkortning av ultraviolett strålning."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Katalysator",
+      "svar": "Ett ämne som gör att en reaktion går snabbare utan att självt förbrukas. Klor från freoner är en katalysator när ozon bryts ner."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Ozonhålet",
+      "svar": "Ett område över Antarktis där mängden ozon har minskat kraftigt. Det är inget verkligt hål."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Montrealprotokollet",
+      "svar": "Det internationella avtalet från 1987 om att fasa ut ämnen som bryter ner ozonskiktet."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Marknära ozon",
+      "svar": "Ozon som bildas nära marken när kväveoxider och kolväten reagerar i solljus. Det irriterar luftvägarna och skadar växter."
+    }
+  ],
+  "modellkort": []
+}

@@ -210,6 +210,11 @@ const AVSNITT_M_AMNENS_EGENSKAPER = { 1: { slug: 'undersoka', titel: 'Undersöka
 const AVSNITT_M_RENA_AMNEN_OCH_BLANDNINGAR = { 1: { slug: 'rena-amnen', titel: 'Rena ämnen och blandningar' }, 2: { slug: 'losningar', titel: 'Lösningar' }, 3: { slug: 'suspension-emulsion', titel: 'Suspension och emulsion' } };
 const AVSNITT_M_SEPARATIONSMETODER = { 1: { slug: 'mekaniska-metoder', titel: 'Mekaniska metoder' }, 2: { slug: 'indunstning-destillation', titel: 'Indunstning och destillation' }, 3: { slug: 'kromatografi-extraktion', titel: 'Kromatografi och extraktion' }, 4: { slug: 'vattenverk-reningsverk', titel: 'Vattenverk och reningsverk' } };
 
+const AVSNITT_HU_HALLBAR = { 1: { slug: 'hallbar-utveckling', titel: 'Hållbar utveckling' }, 2: { slug: 'globala-malen', titel: 'Globala målen' }, 3: { slug: 'forsiktighetsprincipen', titel: 'Försiktighetsprincipen' } };
+const AVSNITT_HU_SEX_PRINCIPER = { 1: { slug: 'resurser-och-spridning', titel: 'Resurser och spridning' }, 2: { slug: 'halt-och-tid', titel: 'Halt och tid' }, 3: { slug: 'jamvikt-och-egenskaper', titel: 'Jämvikt och egenskaper' } };
+const AVSNITT_HU_KRETSLOPP = { 1: { slug: 'vattnets-kretslopp', titel: 'Vattnets kretslopp' }, 2: { slug: 'kolets-kretslopp', titel: 'Kolets kretslopp' }, 3: { slug: 'kvavets-kretslopp', titel: 'Kvävets kretslopp' }, 4: { slug: 'fosforns-kretslopp', titel: 'Fosforns kretslopp' } };
+const AVSNITT_HU_MILJOPROBLEM = { 1: { slug: 'vaxthuseffekten', titel: 'Växthuseffekten och klimatet' }, 2: { slug: 'ozonskiktet', titel: 'Ozonskiktet' }, 3: { slug: 'overgodning', titel: 'Övergödning och avloppsvattnet' }, 4: { slug: 'metaller-och-radon', titel: 'Metaller och radon' }, 5: { slug: 'plast-i-miljon', titel: 'Plast i miljön' }, 6: { slug: 'atervinning', titel: 'Återvinning och livscykelanalys' } };
+
 const DELKAPITEL = {
   // bank: id-prefix och avsnittsoffset i kapitlets begreppsbank (en fil per kapitel; id/avsnitt unika över delkapitlen)
   repetition: { titel: 'Bakgrund och repetition', avsnitt: AVSNITT_REPETITION, bank: { idPrefix: '', avsnittOffset: 0 } },
@@ -283,6 +288,20 @@ const DELKAPITEL = {
     bank: { idPrefix: 'r', avsnittOffset: 23 } },
   'separationsmetoder': { titel: 'Separationsmetoder', kapitel: { id: 'materia', titel: 'Materia' }, byggmapp: 'bygg', avsnitt: AVSNITT_M_SEPARATIONSMETODER,
     lasSida: 'kapitel/materia/delkapitel/separationsmetoder/ (verktyg/bygg-bok.js)',
-    bank: { idPrefix: 's', avsnittOffset: 26 } }
+    bank: { idPrefix: 's', avsnittOffset: 26 } },
+  'hallbar-utveckling': { titel: 'Hållbar utveckling', kapitel: { id: 'hallbar-utveckling', titel: 'Hållbar utveckling och kretslopp' }, byggmapp: 'bygg', avsnitt: AVSNITT_HU_HALLBAR,
+    lasSida: 'kapitel/hallbar-utveckling/delkapitel/hallbar-utveckling/ (verktyg/bygg-bok.js)',
+    // kapitlets bank (Hållbar utveckling D1–D4, arbetsordern HU-flipcards 2026-12-22): id-prefix och avsnitt löpande över
+    // delkapitlen. Kortfilerna har redan ett kort per begrepp i kapitlet, där begreppet först förklaras, så ingen uteslut.
+    bank: { idPrefix: '', avsnittOffset: 0 } },
+  'sex-principer': { titel: 'De sex principerna', kapitel: { id: 'hallbar-utveckling', titel: 'Hållbar utveckling och kretslopp' }, byggmapp: 'bygg', avsnitt: AVSNITT_HU_SEX_PRINCIPER,
+    lasSida: 'kapitel/hallbar-utveckling/delkapitel/sex-principer/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'p', avsnittOffset: 3 } },
+  'kretslopp': { titel: 'Kretslopp', kapitel: { id: 'hallbar-utveckling', titel: 'Hållbar utveckling och kretslopp' }, byggmapp: 'bygg', avsnitt: AVSNITT_HU_KRETSLOPP,
+    lasSida: 'kapitel/hallbar-utveckling/delkapitel/kretslopp/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'k', avsnittOffset: 6 } },
+  'miljoproblem': { titel: 'Miljöproblem', kapitel: { id: 'hallbar-utveckling', titel: 'Hållbar utveckling och kretslopp' }, byggmapp: 'bygg', avsnitt: AVSNITT_HU_MILJOPROBLEM,
+    lasSida: 'kapitel/hallbar-utveckling/delkapitel/miljoproblem/ (verktyg/bygg-bok.js)',
+    bank: { idPrefix: 'm', avsnittOffset: 10 } }
 };
 module.exports = { DELKAPITEL };

@@ -1,0 +1,60 @@
+{
+  "avsnitt": 4,
+  "titel": "Fosforns kretslopp",
+  "delkapitel": "kretslopp",
+  "version": "1.0",
+  "kort_totalt": 7,
+  "_kommentar": "Flipcards för avsnitt 4 (Fosforns kretslopp), delkapitel Kretslopp. 7 begreppskort + 0 modellkort = 7 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/kretslopp/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k4-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mineral",
+      "svar": "Ett naturligt ämne som bygger upp bergarter."
+    },
+    {
+      "id": "k4-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fosfat",
+      "svar": "En sammansatt jon som innehåller fosfor och syre. Den frigörs när berg vittrar."
+    },
+    {
+      "id": "k4-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Mineralnäringsämne",
+      "svar": "Ett näringsämne som växter tar upp ur marken och som ytterst kommer från berggrunden, till exempel fosfor och kalium."
+    },
+    {
+      "id": "k4-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Sediment",
+      "svar": "Partiklar och rester som har sjunkit till botten. Med tiden kan de omvandlas till berg."
+    },
+    {
+      "id": "k4-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fosfatmalm",
+      "svar": "Bergmaterial som bryts för att utvinna fosfat, bland annat till konstgödsel."
+    },
+    {
+      "id": "k4-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kemisk fällning",
+      "svar": "När ett ämne tillsätts så att löst fosfat bildar små partiklar som sjunker till botten."
+    },
+    {
+      "id": "k4-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Slam",
+      "svar": "Det material som samlas upp vid reningen i ett reningsverk."
+    }
+  ],
+  "modellkort": []
+}

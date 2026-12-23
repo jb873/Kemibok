@@ -1,7 +1,8 @@
 // satt-ihop-flipcards.js – skriver om flipcards med bara begreppskort (Joachim 2026-12-19) till det format som
 // verktyg/bygg-flipcards.js läser, doc/leveranser/<delkapitel>/bygg/flipcards.md. Bygg sedan JSON-filerna och kapitlets
 // begreppsbank med bygg-flipcards.js, som förut. Gäller Organisk kemi 1–4 (arbetsordern Flipcards Organisk 1–4) och
-// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20) och 6 (arbetsordern Kap2-D6, 2026-12-21).
+// Materia 1–8 (arbetsordern Flipcards Materia 1–8), båda 2026-12-19, och Organisk kemi 5 (arbetsordern Kap2-D5, 2026-12-20) och 6 (arbetsordern Kap2-D6, 2026-12-21),
+// och Hållbar utveckling 1–4 (arbetsordern HU-flipcards och begreppsbank, 2026-12-22).
 //
 //   node verktyg/satt-ihop-flipcards.js          skriver byggfilerna
 //   node verktyg/satt-ihop-flipcards.js --koll   skriver inget; slutkod 1 om en byggfil skiljer sig från källan
@@ -14,7 +15,7 @@ const fs = require('fs'), path = require('path');
 const ROT = path.join(__dirname, '..');
 const KOLL = process.argv.includes('--koll');
 // delkapitel (= mappen i doc/leveranser/) → källfilen och läs-sidans mapp
-const ORG = 'kapitel/organisk-kemi/delkapitel', MAT = 'kapitel/materia/delkapitel';
+const ORG = 'kapitel/organisk-kemi/delkapitel', MAT = 'kapitel/materia/delkapitel', HU = 'kapitel/hallbar-utveckling/delkapitel';
 const DK = {
   kolatomen: { kalla: 'flipcards-kolatomen-v2.md', sida: `${ORG}/kolatomen` },
   kolvaten: { kalla: 'flipcards-kolvaten-v2.md', sida: `${ORG}/kolvaten` },
@@ -30,7 +31,11 @@ const DK = {
   // avsnitt 1 heter ”Undersöka egenskaper” i leveransen och ”Undersöka ett ämne” på läs-sidan: textens titel gäller
   'amnens-egenskaper': { kalla: 'flipcards-amnens-egenskaper-v1.md', sida: `${MAT}/amnens-egenskaper`, annanRubrik: { 1: 'Undersöka egenskaper' } },
   'rena-amnen-och-blandningar': { kalla: 'flipcards-rena-amnen-och-blandningar-v1.md', sida: `${MAT}/rena-amnen-och-blandningar` },
-  separationsmetoder: { kalla: 'flipcards-separationsmetoder-v2.md', sida: `${MAT}/separationsmetoder` }
+  separationsmetoder: { kalla: 'flipcards-separationsmetoder-v2.md', sida: `${MAT}/separationsmetoder` },
+  'hallbar-utveckling': { kalla: 'flipcards-hu-hallbar-utveckling-v1.md', sida: `${HU}/hallbar-utveckling` },
+  'sex-principer': { kalla: 'flipcards-hu-sex-principer-v1.md', sida: `${HU}/sex-principer` },
+  'kretslopp': { kalla: 'flipcards-hu-kretslopp-v1.md', sida: `${HU}/kretslopp` },
+  'miljoproblem': { kalla: 'flipcards-hu-miljoproblem-v1.md', sida: `${HU}/miljoproblem` }
 };
 const NIVA = { grundlaggande: 'grundläggande', fordjupning: 'fördjupning' };
 let fel = 0, skiljer = 0;

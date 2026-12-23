@@ -1,0 +1,116 @@
+{
+  "avsnitt": 2,
+  "titel": "Halt och tid",
+  "delkapitel": "sex-principer",
+  "version": "1.0",
+  "kort_totalt": 15,
+  "_kommentar": "Flipcards för avsnitt 2 (Halt och tid), delkapitel De sex principerna. 15 begreppskort + 0 modellkort = 15 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/sex-principer/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k2-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Halt",
+      "svar": "Hur mycket av ett ämne som finns i en viss mängd luft, vatten eller något annat. Hur skadligt ett ämne är beror på halten."
+    },
+    {
+      "id": "k2-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Procent",
+      "svar": "Hundradelar."
+    },
+    {
+      "id": "k2-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Promille",
+      "svar": "Tusendelar."
+    },
+    {
+      "id": "k2-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "ppm",
+      "svar": "Miljondelar, efter engelskans parts per million. Används för mycket små halter."
+    },
+    {
+      "id": "k2-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Milligram per liter",
+      "svar": "Hur många milligram av ett ämne som finns i en liter vatten, mg/l."
+    },
+    {
+      "id": "k2-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Utspädning",
+      "svar": "Att ett ämne fördelas i en större mängd vatten eller luft, så att halten blir lägre."
+    },
+    {
+      "id": "k2-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Bioackumulation",
+      "svar": "Att ett ämne samlas i en organism när det tas upp snabbare än organismen kan göra sig av med det."
+    },
+    {
+      "id": "k2-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tid (principen)",
+      "svar": "Principen om hur lång tid det tar för ett miljöproblem att utvecklas och hur länge det kan finnas kvar."
+    },
+    {
+      "id": "k2-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nedbrytningstid",
+      "svar": "Hur lång tid det tar för ett ämne att brytas ner i naturen."
+    },
+    {
+      "id": "k2-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Persistent",
+      "svar": "Om ett ämne som är mycket svårt att bryta ner, till exempel PFAS."
+    },
+    {
+      "id": "k2-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Exponering",
+      "svar": "Att någon utsätts för ett ämne. Långvarig exponering kan ge skador även när halten är låg."
+    },
+    {
+      "id": "k2-b12",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fördröjd effekt",
+      "svar": "En skada som märks först långt efter utsläppet eller exponeringen."
+    },
+    {
+      "id": "k2-b13",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tröskeleffekt",
+      "svar": "När en förändring passerar en gräns så att även ett litet tillskott ger en stor och plötslig förändring."
+    },
+    {
+      "id": "k2-b14",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Återhämtningstid",
+      "svar": "Den tid det tar för miljön att återhämta sig när utsläppen har minskat eller upphört."
+    },
+    {
+      "id": "k2-b15",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Halveringstid",
+      "svar": "Den tid det tar innan hälften av ett ämne har brutits ner eller sönderfallit."
+    }
+  ],
+  "modellkort": []
+}

@@ -11,7 +11,7 @@ Bok.niva('enkel', {
         { typ: 'punkter', punkter: [
           'skillnaden mellan *förnybara resurser|förnybar resurs* och *ändliga resurser|ändlig resurs*',
           'varför atomer som finns kvar ändå kan vara svåra att återvinna',
-          'hur ämnen *sprids|spridning* med luft, vatten, mark, levande organismer och genom *diffusion*'
+          'hur ämnen *sprids|spridning (principen)* med luft, vatten, mark, levande organismer och genom *diffusion*'
         ] },
         { typ: 'ruta', rubrik: 'Så bläddrar du', punkter: [
           'Pilarna bredvid boken, ← och → på tangentbordet, eller svep.',
@@ -24,7 +24,7 @@ Bok.niva('enkel', {
       id: 'resurser', titel: 'Jordens resurser är begränsade',
       block: [
         { typ: 'rubrik', text: 'Allt vi använder kommer från jorden' },
-        { typ: 'text', text: 'En *resurs* är något som vi hämtar från naturen och använder, till exempel trä, vatten, olja eller metaller. Jorden är stor, men det finns ändå inte hur mycket som helst. Det är den första principen: jordens resurser är begränsade.' },
+        { typ: 'text', text: 'En *resurs|resurser (principen)* är något som vi hämtar från naturen och använder, till exempel trä, vatten, olja eller metaller. Jorden är stor, men det finns ändå inte hur mycket som helst. Det är den första principen: jordens resurser är begränsade.' },
         { typ: 'rubrik', text: 'Vissa resurser växer upp igen' },
         { typ: 'text', text: '*Förnybara resurser|förnybar resurs* kommer tillbaka av sig själva, och det går så fort att en människa hinner se det hända. En skog som huggs ner kan växa upp igen. Allt material från växter och djur kallas *biomassa*, och det förnyas när nya växter växer. Vatten är också förnybart, eftersom regnet fyller på vattnet i sjöar och i marken.' },
         { typ: 'rubrik', text: 'Andra resurser tar slut' },
@@ -53,7 +53,7 @@ Bok.niva('enkel', {
       id: 'spridning', titel: 'Ämnen kan spridas långt från utsläppskällan',
       block: [
         { typ: 'rubrik', text: 'Ämnen följer med luften, vattnet och djuren' },
-        { typ: 'text', text: 'Den andra principen är *spridning*. Den säger att ämnen kan hamna långt bort från platsen där de släpptes ut. Den platsen kallas *utsläppskällan*. Ämnen kan spridas på flera sätt:' },
+        { typ: 'text', text: 'Den andra principen är *spridning|spridning (principen)*. Den säger att ämnen kan hamna långt bort från platsen där de släpptes ut. Den platsen kallas *utsläppskällan|utsläppskälla*. Ämnen kan spridas på flera sätt:' },
         { typ: 'numrerad', punkter: [
           'Vinden för med sig gaser och små partiklar långa sträckor.',
           'Regnet tar med ämnena ner till marken, sjöarna och åarna. Vattendragen för dem vidare till havet, och havsströmmarna för dem ännu längre.',

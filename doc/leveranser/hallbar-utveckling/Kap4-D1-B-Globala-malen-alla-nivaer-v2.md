@@ -23,14 +23,14 @@
 Hållbar utveckling handlar om att ta hänsyn till människor, miljö och ekonomi, både nu och i framtiden. FN:s globala mål gör det lättare att se vad länderna behöver arbeta med. Kemin hjälper oss att förstå flera av problemen och hitta sätt att lösa dem.
 
 Det här lär du dig:
-- vad *Agenda 2030* och de *globala målen|globalt mål* är
+- vad *Agenda 2030* och de *globala målen|globala mål* är
 - hur sex av målen hänger ihop med kemi
 - hur målen kan användas för att granska en produkt, som en mobiltelefon
 
 ## FN:s medlemsländer har enats om 17 globala mål (numrerad, id: agenda)
 
 ### Agenda 2030 gäller från 2015 till 2030
-År 2015 enades FN:s medlemsländer om *Agenda 2030*, en gemensam plan för hållbar utveckling. Planen innehåller 17 *globala mål|globalt mål* som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
+År 2015 enades FN:s medlemsländer om *Agenda 2030*, en gemensam plan för hållbar utveckling. Planen innehåller 17 *globala mål|globala mål* som ska nås till år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
 
 ### Målen omfattar alla tre dimensionerna
 De globala målen omfattar ekologisk, ekonomisk och social hållbarhet. Målet ”Ingen fattigdom” handlar både om människors levnadsvillkor och om deras möjligheter att försörja sig. ”Hav och marina resurser” handlar bland annat om att skydda livet i haven, vilket hör till den ekologiska dimensionen. ”Anständiga arbetsvillkor och ekonomisk tillväxt” handlar både om hur ekonomin utvecklas och om vilka villkor människor har på jobbet.
@@ -85,14 +85,14 @@ En telefon som går att reparera kan användas längre, vilket kan minska behove
 Du har läst att hållbar utveckling handlar om naturen, ekonomin och människorna. För att länderna ska veta vad de ska göra behövs gemensamma mål. År 2015 bestämde världens länder tillsammans vad som är viktigast. Det blev 17 mål. I den här texten får du veta vad målen är, och hur kemin hjälper till att nå dem.
 
 Det här lär du dig:
-- vad *Agenda 2030* och de *globala målen|globalt mål* är
+- vad *Agenda 2030* och de *globala målen|globala mål* är
 - hur sex av målen hänger ihop med kemi
 - hur målen kan användas för att granska en produkt, som en mobiltelefon
 
 ## FN:s medlemsländer har enats om 17 globala mål (numrerad, id: agenda)
 
 ### En plan för hela världen
-År 2015 kom FN:s medlemsländer överens om en plan för hållbar utveckling. Planen heter *Agenda 2030*. Den innehåller 17 *globala mål|globalt mål*, och de ska vara nådda år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
+År 2015 kom FN:s medlemsländer överens om en plan för hållbar utveckling. Planen heter *Agenda 2030*. Den innehåller 17 *globala mål|globala mål*, och de ska vara nådda år 2030. Målen gäller alla länder, både rika och fattiga. Länderna har olika förutsättningar, men de arbetar mot samma mål.
 
 ### Målen gäller naturen, ekonomin och människorna
 Målen handlar om alla tre dimensionerna. Ett mål heter ”Ingen fattigdom”. Det handlar om människor och om att de ska kunna försörja sig. Ett annat heter ”Hav och marina resurser”. Det handlar om att skydda livet i haven, alltså om naturen. Ett tredje heter ”Anständiga arbetsvillkor och ekonomisk tillväxt”. Det handlar både om ekonomin och om hur människor har det på jobbet.

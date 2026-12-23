@@ -1,0 +1,109 @@
+{
+  "avsnitt": 1,
+  "titel": "Växthuseffekten och klimatet",
+  "delkapitel": "miljoproblem",
+  "version": "1.0",
+  "kort_totalt": 14,
+  "_kommentar": "Flipcards för avsnitt 1 (Växthuseffekten och klimatet), delkapitel Miljöproblem. 14 begreppskort + 0 modellkort = 14 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/miljoproblem/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k1-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Värmestrålning",
+      "svar": "Osynlig strålning som allt varmt sänder ut. Jorden sänder ut värmestrålning. Kallas också infraröd strålning."
+    },
+    {
+      "id": "k1-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Återstrålning",
+      "svar": "Den del av atmosfärens värmestrålning som går tillbaka mot jordytan."
+    },
+    {
+      "id": "k1-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Energibalans",
+      "svar": "När jorden och atmosfären strålar ut lika mycket energi i rymden som de tar upp från solen. Då är medeltemperaturen stabil."
+    },
+    {
+      "id": "k1-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Naturlig växthuseffekt",
+      "svar": "Att växthusgaserna strålar tillbaka värme mot jordytan, så att medeltemperaturen blir omkring +15 °C i stället för −18 °C."
+    },
+    {
+      "id": "k1-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Förstärkt växthuseffekt",
+      "svar": "När människan ökar halten växthusgaser, så att energibalansen rubbas och jorden blir varmare tills en ny balans uppstår."
+    },
+    {
+      "id": "k1-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Metan",
+      "svar": "En växthusgas från bland annat idisslare, gödsel, risodlingar och soptippar. Den ger ungefär 30 gånger så stor uppvärmning som samma massa koldioxid."
+    },
+    {
+      "id": "k1-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Lustgas",
+      "svar": "Dikväveoxid, en växthusgas som bildas när mikroorganismer omvandlar kväveföreningar, bland annat från gödsel."
+    },
+    {
+      "id": "k1-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Permafrost",
+      "svar": "Mark som har varit frusen i flera år i följd. När den tinar frigörs koldioxid och metan."
+    },
+    {
+      "id": "k1-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Självförstärkning",
+      "svar": "När en förändring leder till förändringar som i sin tur gör den större, till exempel när smältande is gör att mer solljus tas upp."
+    },
+    {
+      "id": "k1-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kolsänka",
+      "svar": "Något som tar upp mer kol än det avger, till exempel en växande skog."
+    },
+    {
+      "id": "k1-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "CCS",
+      "svar": "Att koldioxid avskiljs, till exempel vid ett kraftvärmeverk, och lagras djupt under marken eller havsbotten."
+    },
+    {
+      "id": "k1-b12",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Grå vätgas",
+      "svar": "Vätgas som tillverkas av fossilgas, så att koldioxid släpps ut."
+    },
+    {
+      "id": "k1-b13",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Blå vätgas",
+      "svar": "Vätgas som tillverkas av fossilgas, där koldioxiden fångas in och lagras."
+    },
+    {
+      "id": "k1-b14",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Grön vätgas",
+      "svar": "Vätgas som tillverkas med elektrolys av vatten och förnybar el."
+    }
+  ],
+  "modellkort": []
+}

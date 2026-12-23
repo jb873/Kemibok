@@ -1,0 +1,130 @@
+{
+  "avsnitt": 3,
+  "titel": "Jämvikt och egenskaper",
+  "delkapitel": "sex-principer",
+  "version": "1.0",
+  "kort_totalt": 17,
+  "_kommentar": "Flipcards för avsnitt 3 (Jämvikt och egenskaper), delkapitel De sex principerna. 17 begreppskort + 0 modellkort = 17 kort; inga redogörelsekort (KEMI-TILLAGG §2). Formler som \\(\\ce{...}\\) renderas via KemiFormler-hooken i flipcards.js. Byggd ur doc/leveranser/sex-principer/flipcards.md.",
+  "begreppskort": [
+    {
+      "id": "k3-b1",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Jämvikt (principen)",
+      "svar": "Principen att processer i naturen kan balansera varandra, och att människan kan rubba balansen."
+    },
+    {
+      "id": "k3-b2",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Kretslopp",
+      "svar": "Ett förlopp där ett ämne hela tiden förflyttas och återkommer, mellan luft, vatten, mark och levande organismer."
+    },
+    {
+      "id": "k3-b3",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Tillförsel",
+      "svar": "Den mängd av ett ämne som kommer in i ett område under en viss tid."
+    },
+    {
+      "id": "k3-b4",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Bortförsel",
+      "svar": "Den mängd av ett ämne som lämnar ett område under en viss tid. Om tillförseln och bortförseln är lika stora är mängden oförändrad."
+    },
+    {
+      "id": "k3-b5",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Dynamisk jämvikt",
+      "svar": "När ett utbyte pågår hela tiden men lika mycket går åt båda hållen, så att halterna är oförändrade."
+    },
+    {
+      "id": "k3-b6",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Buffertverkan",
+      "svar": "Att en förändring dämpas, till exempel när kalk i marken tar hand om sura ämnen. När bufferten är förbrukad kan förändringen gå snabbt."
+    },
+    {
+      "id": "k3-b7",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Egenskaper (principen)",
+      "svar": "Principen att ett ämnes kemiska och fysikaliska egenskaper påverkar vad som händer med ämnet i naturen."
+    },
+    {
+      "id": "k3-b8",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Vattenlöslighet",
+      "svar": "Hur lätt ett ämne löser sig i vatten."
+    },
+    {
+      "id": "k3-b9",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Fettlöslighet",
+      "svar": "Hur lätt ett ämne löser sig i fett. Fettlösliga ämnen kan lagras i djurs fettvävnad."
+    },
+    {
+      "id": "k3-b10",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Flyktighet",
+      "svar": "Hur lätt ett ämne övergår till gas och kan spridas med luften."
+    },
+    {
+      "id": "k3-b11",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Partikelstorlek",
+      "svar": "Hur stora partiklarna är. Mycket små partiklar kan sväva länge och föras långt med vinden."
+    },
+    {
+      "id": "k3-b12",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Reaktivitet",
+      "svar": "Hur lätt ett ämne reagerar med andra ämnen."
+    },
+    {
+      "id": "k3-b13",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Giftighet",
+      "svar": "Ett ämnes förmåga att skada levande organismer."
+    },
+    {
+      "id": "k3-b14",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "Nedbrytbarhet",
+      "svar": "Hur lätt ett ämne bryts ner i miljön."
+    },
+    {
+      "id": "k3-b15",
+      "type": "begrepp",
+      "niva": "grundlaggande",
+      "fraga": "PCB",
+      "svar": "En grupp ämnen som användes i elektrisk utrustning och fogmassor. PCB är fettlösligt och svårnedbrytbart."
+    },
+    {
+      "id": "k3-b16",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Le Chateliers princip",
+      "svar": "När en jämvikt störs ändras den så att störningen delvis motverkas."
+    },
+    {
+      "id": "k3-b17",
+      "type": "begrepp",
+      "niva": "fordjupning",
+      "fraga": "Fördelning",
+      "svar": "Att ett ämne som kommer i kontakt med både vatten och fett löser sig i båda, tills en jämvikt uppstår."
+    }
+  ],
+  "modellkort": []
+}
