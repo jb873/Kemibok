@@ -75,7 +75,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: '\\[\\ce{2 H2 + O2 -> 2 H2O}\\]' },
         { typ: 'text', text: 'Före pilen finns två vätgasmolekyler, med massan 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.' },
         // [BILD D3: massan före och efter är lika, struktur]
-        { typ: 'figur', namn: 'bild', bild: 'img/m3-d3.svg', bredd: 440, hojd: 196, beskrivning: 'En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u.', bildtext: 'Vågen väger jämnt. 36 u före och 36 u efter.' },
+        { typ: 'figur', namn: 'bild', bild: 'img/m3-d3.svg', bredd: 440, hojd: 196, beskrivning: 'En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u.', bildtext: 'Vågen står i balans: 36 u före och 36 u efter.' },
         { typ: 'rubrik', text: 'Det är materiaprincipen i siffror' },
         { typ: 'text', text: 'Massan blir lika stor eftersom det är samma atomer före och efter. De har bara bytt plats. En balanserad formel visar alltså materiaprincipen med siffror.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }

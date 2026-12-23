@@ -177,7 +177,7 @@ module.exports = {
   },
   'm3-d3': {
     "standard": "Massan före och efter reaktionen är lika stor, eftersom det är samma atomer. Det är materiaprincipen uttryckt i siffror.",
-    "enkel": "Vågen väger jämnt. 36 u före och 36 u efter.",
+    "enkel": "Vågen står i balans: 36 u före och 36 u efter.",
     "alt": "En balansvåg i jämvikt. Till vänster två vätgasmolekyler och en syrgasmolekyl, 36 u. Till höger två vattenmolekyler, 36 u."
   },
   'm4-a1': {
