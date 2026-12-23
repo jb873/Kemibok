@@ -47,8 +47,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'En eller flera dubbelbindningar' },
         { typ: 'text', text: 'En fettsyra med en dubbelbindning kallas *enkelomättad|enkelomättad fettsyra*. En fettsyra med två eller fler dubbelbindningar kallas fleromättad. Varje dubbelbindning ger en knyck till. Fler knyckar gör att fettet smälter vid lägre temperatur. Olivolja har mest enkelomättade fettsyror. Rapsolja har både enkelomättade och fleromättade. Fiskolja har mycket fleromättade.' },
         { typ: 'rubrik', text: 'Vegetabiliskt och animaliskt fett' },
-        { typ: 'text', text: 'Fett från växter kallas vegetabiliskt. Fett från djur kallas animaliskt. Orden säger var fettet kommer ifrån, inte hur molekylerna ser ut. Ofta stämmer det ändå. Oljor från växter är omättade och flytande. Smör och ister från djur är mer mättade och fasta. Men det finns undantag. Kokosfett kommer från en växt men är fast, eftersom det är mättat. Fiskolja kommer från ett djur men är flytande, eftersom den är fleromättad. Det är alltså fettsyrorna som avgör.' }
+        { typ: 'text', text: 'Fett från växter kallas vegetabiliskt. Fett från djur kallas animaliskt. Orden säger var fettet kommer ifrån, inte hur molekylerna ser ut. Ofta stämmer det ändå. Oljor från växter är omättade och flytande. Smör och ister från djur är mer mättade och fasta. Men det finns undantag. Kokosfett kommer från en växt men är fast, eftersom det är mättat. Fiskolja kommer från ett djur men är flytande, eftersom den är fleromättad. Det är alltså fettsyrorna som avgör.' },
         // [BILD K3: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-b2.webp', bredd: 1536, hojd: 1024, beskrivning: 'Smör, olivolja, kokosfett och lax på ett bord.', bildtext: 'Fasta och flytande fetter, från både växter och djur.' }
       ]
     },
     {

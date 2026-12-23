@@ -82,8 +82,9 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Människan använder stärkelse och cellulosa' },
         { typ: 'text', text: 'Stärkelse är den största delen av kolhydraterna i bröd, pasta, ris och potatis. Stärkelse används också för att göra såser och krämer tjocka, och i klister, till exempel tapetklister. Cellulosa använder vi som trä, och papper tillverkas av cellulosafibrer från trä. Bomull är nästan ren cellulosa.' },
         { typ: 'rubrik', text: 'Jod påvisar stärkelse' },
-        { typ: 'text', text: 'Det finns ett enkelt sätt att undersöka om något innehåller stärkelse. Man droppar lite jodlösning på det. Jodlösningen är brungul, men där den möter stärkelse blir färgen blåsvart. Socker, som glukos och sackaros, ger ingen färgförändring. Jodlösningen är alltså ett reagens för stärkelse, som du läste om i Materia.' }
+        { typ: 'text', text: 'Det finns ett enkelt sätt att undersöka om något innehåller stärkelse. Man droppar lite jodlösning på det. Jodlösningen är brungul, men där den möter stärkelse blir färgen blåsvart. Socker, som glukos och sackaros, ger ingen färgförändring. Jodlösningen är alltså ett reagens för stärkelse, som du läste om i Materia.' },
         // [BILD K5: ny k6-a1, Jod påvisar stärkelse. AI-foto: tre små skålar på ett vitt underlag med några droppar brungul jodlösning i var och en. I den första en skiva rå potatis som har blivit blåsvart där jodlösningen träffat. I den andra en bit vitt bröd, också blåsvart. I den tredje några sockerbitar där droppen är kvar brungul. Inga etiketter med text. Alt: ”Jodlösning på potatis och bröd har blivit blåsvart. På sockerbitarna är jodlösningen brungul.” Bildtext Standard: ”Potatis och bröd innehåller stärkelse och färgas blåsvarta. Sockret ger ingen färg.” Bildtext Enkel: ”Blåsvart betyder stärkelse.”]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-a1.webp', bredd: 1536, hojd: 1024, beskrivning: 'Jodlösning på potatis och bröd har blivit blåsvart. På sockerbitarna är jodlösningen brungul.', bildtext: 'Potatis och bröd innehåller stärkelse och färgas blåsvarta. Sockret ger ingen färg.' }
       ]
     },
     {

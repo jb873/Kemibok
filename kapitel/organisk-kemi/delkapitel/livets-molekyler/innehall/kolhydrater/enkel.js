@@ -87,8 +87,9 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Människan använder stärkelse och cellulosa' },
         { typ: 'text', text: 'Bröd, pasta, ris och potatis innehåller mycket stärkelse. Stärkelse används också för att göra såser tjocka och i tapetklister. Cellulosa använder vi som trä. Papper görs av cellulosafibrer från trä, och bomull är nästan ren cellulosa.' },
         { typ: 'rubrik', text: 'Jod påvisar stärkelse' },
-        { typ: 'text', text: 'Du kan själv se om något innehåller stärkelse. Droppa lite jodlösning på det. Jodlösningen är brungul. Där den träffar stärkelse blir den blåsvart. Socker ger ingen färg. Jodlösningen är alltså ett reagens för stärkelse. Reagens läste du om i Materia.' }
+        { typ: 'text', text: 'Du kan själv se om något innehåller stärkelse. Droppa lite jodlösning på det. Jodlösningen är brungul. Där den träffar stärkelse blir den blåsvart. Socker ger ingen färg. Jodlösningen är alltså ett reagens för stärkelse. Reagens läste du om i Materia.' },
         // [BILD K5: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-a1.webp', bredd: 1536, hojd: 1024, beskrivning: 'Jodlösning på potatis och bröd har blivit blåsvart. På sockerbitarna är jodlösningen brungul.', bildtext: 'Blåsvart betyder stärkelse.' }
       ]
     },
     {

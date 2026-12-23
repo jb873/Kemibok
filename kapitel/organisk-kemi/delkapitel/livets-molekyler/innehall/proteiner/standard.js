@@ -73,8 +73,9 @@ Bok.niva('standard', {
         ] },
         { typ: 'text', text: 'Eftersom proteinerna hela tiden byggs om behöver kroppen få nya aminosyror med maten.' },
         { typ: 'rubrik', text: 'Gluten gör degen seg' },
-        { typ: 'text', text: '*Gluten* är en blandning av proteiner som finns i vete, råg och korn. När mjöl blandas med vatten och knådas kopplas glutenproteinerna ihop till ett segt och töjbart nätverk. Nätverket håller kvar gasen som jästen bildar, så att degen jäser och brödet blir luftigt i stället för att sjunka ihop. Vissa människor tål inte gluten. Hos dem skadas tarmen av glutenet, och de måste äta glutenfri mat.' }
+        { typ: 'text', text: '*Gluten* är en blandning av proteiner som finns i vete, råg och korn. När mjöl blandas med vatten och knådas kopplas glutenproteinerna ihop till ett segt och töjbart nätverk. Nätverket håller kvar gasen som jästen bildar, så att degen jäser och brödet blir luftigt i stället för att sjunka ihop. Vissa människor tål inte gluten. Hos dem skadas tarmen av glutenet, och de måste äta glutenfri mat.' },
         // [BILD K4: ny k6-c1, Gluten. AI-foto: två händer som drar ut en bit vetedeg så att den töjs till en tunn, nästan genomskinlig hinna utan att gå sönder. Ljus bakgrund, mjöl på bänken. Alt: ”Två händer drar ut en bit deg till en tunn hinna som inte går sönder.” Bildtext Standard: ”Glutenet gör degen seg och töjbar, så att den kan hålla kvar gasen när brödet jäser.” Bildtext Enkel: ”Gluten gör att degen kan töjas utan att gå sönder.”]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-c1.webp', bredd: 1536, hojd: 1024, beskrivning: 'Två händer drar ut en bit deg till en tunn hinna som inte går sönder.', bildtext: 'Glutenet gör degen seg och töjbar, så att den kan hålla kvar gasen när brödet jäser.' }
       ]
     },
     {

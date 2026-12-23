@@ -108,6 +108,7 @@ Bok.niva('standard', {
         { typ: 'text', text: 'Vid osttillverkning används *löpe*. Det innehåller ett enzym som förändrar ett av mjölkens proteiner så att proteinerna börjar klumpa ihop sig.' },
         { typ: 'text', text: 'Proteinerna koagulerar, som du läste i texten om proteiner. Då bildas en fastare massa som kan skiljas från vätskan och bearbetas vidare till ost.' },
         // [BILD K4: ny k6-d4, Ost. AI-foto: en stor kastrull eller ett ostkar med vit, fast ostmassa som skurits i kuber, i gulaktig vassle. En hand med en ostkniv i kanten. Inga etiketter eller varumärken. Alt: ”Vit ostmassa skuren i kuber i en gulaktig vätska.” Bildtext Standard: ”Löpets enzym får mjölkens proteiner att koagulera till ostmassa.” Bildtext Enkel: ”Ett enzym gör mjölk till ostmassa.”]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-d4.webp', bredd: 1536, hojd: 1024, beskrivning: 'Vit ostmassa skuren i kuber i en gulaktig vätska.', bildtext: 'Löpets enzym får mjölkens proteiner att koagulera till ostmassa.' },
         { typ: 'rubrik', text: 'Jästens enzymer får degen att jäsa' },
         { typ: 'text', text: 'När man bakar bröd med jäst använder man enzymer som finns i jästcellerna.' },
         { typ: 'text', text: 'Enzymerna hjälper till att bryta ner socker genom en rad kemiska reaktioner. Vid jäsningen bildas bland annat koldioxid och etanol.' },

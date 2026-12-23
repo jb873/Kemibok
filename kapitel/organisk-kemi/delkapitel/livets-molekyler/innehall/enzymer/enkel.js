@@ -91,6 +91,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Laktosfri mjölk görs genom att man tillsätter laktas till vanlig mjölk. Laktaset bryter ner mjölksockret på samma sätt som i kroppen.' },
         { typ: 'text', text: 'När man gör ost tillsätter man *löpe*. Löpe innehåller ett enzym som får mjölkens proteiner att klumpa ihop sig. Proteinerna koagulerar, som du läste i texten om proteiner. Det bildas en fast massa som blir ost.' },
         // [BILD K4: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-d4.webp', bredd: 1536, hojd: 1024, beskrivning: 'Vit ostmassa skuren i kuber i en gulaktig vätska.', bildtext: 'Ett enzym gör mjölk till ostmassa.' },
         { typ: 'rubrik', text: 'Jästens enzymer får degen att jäsa' },
         { typ: 'text', text: 'Jäst innehåller enzymer. När du bakar bryter jästens enzymer ner socker i degen. Då bildas koldioxid och etanol. Koldioxiden blir små bubblor i degen, och degen jäser.' },
         { typ: 'rubrik', text: 'Bakterier gör enzymer åt industrin' },

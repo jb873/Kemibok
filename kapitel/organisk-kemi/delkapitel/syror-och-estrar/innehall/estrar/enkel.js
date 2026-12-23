@@ -54,6 +54,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Estrar från fabrik' },
         { typ: 'text', text: 'Estrar kan också tillverkas i fabrik. En ester från fabriken är exakt samma ämne som i frukten. På förpackningar står det ibland *naturidentiska aromämnen|naturidentiskt aromämne*. De finns i godis, läsk, glass och parfym.' },
         // [BILD K3: ny k5-c1, Estrar i vardagen. Som i Standard. Bildtext Enkel som i markören i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-c1.webp', bredd: 1536, hojd: 1024, beskrivning: 'En banan, en ananas och päron bredvid nagellack och lim.', bildtext: 'Både frukten och nagellacket innehåller estrar.' },
         { typ: 'rubrik', text: 'Estrar löser andra ämnen' },
         { typ: 'text', text: 'Etylacetat är ett lösningsmedel. Det finns i nagellack och lim. Det avdunstar lätt, och därför torkar nagellacket fort. Det är etylacetat du känner när nagellack luktar.' },
         { typ: 'rubrik', text: 'Namnet berättar' },

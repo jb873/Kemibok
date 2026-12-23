@@ -62,6 +62,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Bakterier trivs inte i surt' },
         { typ: 'text', text: 'Bakterier och mögel har svårt att växa där det är surt. Därför håller sur mat längre. Det är därför vi lägger in mat i ättika.' },
         // [BILD K4: ny k5-b2, Inlagd mat. Som i Standard. Bildtext Enkel som i markören i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-b2.webp', bredd: 1536, hojd: 1024, beskrivning: 'Glasburkar med inlagd gurka, rödbetor och sill bredvid en flaska ättika.', bildtext: 'Det sura gör att maten håller längre.' },
         { typ: 'rubrik', text: 'Mjölksyra' },
         { typ: 'text', text: 'Det finns bakterier som gör maten sur. De heter *mjölksyrabakterier|mjölksyrabakterie*. De gör *mjölksyra* av socker. Det händer när mjölk blir filmjölk och när vitkål blir surkål. Mjölksyran gör att maten håller längre.' },
         { typ: 'rubrik', text: 'Citronsyra' },

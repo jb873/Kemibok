@@ -78,8 +78,9 @@ Bok.niva('enkel', {
         ] },
         { typ: 'text', text: 'Kroppen bygger hela tiden om sina proteiner. Därför behöver du få nya aminosyror med maten.' },
         { typ: 'rubrik', text: 'Gluten gör degen seg' },
-        { typ: 'text', text: '*Gluten* är proteiner som finns i vete, råg och korn. När du blandar mjöl och vatten och knådar degen, kopplas glutenproteinerna ihop till ett nät. Nätet gör degen seg, så att den går att töja. Nätet håller också kvar gasen som jästen bildar. Därför blir brödet luftigt. Vissa människor tål inte gluten. Glutenet skadar deras tarm, och de måste äta glutenfri mat.' }
+        { typ: 'text', text: '*Gluten* är proteiner som finns i vete, råg och korn. När du blandar mjöl och vatten och knådar degen, kopplas glutenproteinerna ihop till ett nät. Nätet gör degen seg, så att den går att töja. Nätet håller också kvar gasen som jästen bildar. Därför blir brödet luftigt. Vissa människor tål inte gluten. Glutenet skadar deras tarm, och de måste äta glutenfri mat.' },
         // [BILD K4: samma bild som i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k6-c1.webp', bredd: 1536, hojd: 1024, beskrivning: 'Två händer drar ut en bit deg till en tunn hinna som inte går sönder.', bildtext: 'Gluten gör att degen kan töjas utan att gå sönder.' }
       ]
     },
     {

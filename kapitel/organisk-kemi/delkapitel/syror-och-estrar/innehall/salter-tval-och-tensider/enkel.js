@@ -79,6 +79,7 @@ Bok.niva('enkel', {
         { typ: 'text', text: 'Vattenmolekylerna dras till varandra. Därför fungerar vattenytan nästan som en tunn hinna. Det kallas *ytspänning*. Ytspänningen gör att vatten bildar runda droppar.' },
         { typ: 'text', text: 'Tensider minskar ytspänningen. Då breder vattnet ut sig och kan tränga in i tyg.' },
         // [BILD K4: ny k5-d4, Ytspänning. Som i Standard. Bildtext Enkel som i markören i Standard]
+        { typ: 'figur', namn: 'bild', bild: 'img/k5-d4.webp', bredd: 1536, hojd: 1024, beskrivning: 'Till vänster ligger en vattendroppe kvar som en kula på tyget. Till höger har en droppe med diskmedel brett ut sig och sugits in.', bildtext: 'Med tensid sjunker vattnet in i tyget.' },
         { typ: 'rubrik', text: 'Så tar tvål bort fett' },
         { typ: 'numrerad', punkter: [
           'Svansarna tränger in i fettfläcken.',

@@ -1112,8 +1112,8 @@ module.exports = {
   },
   // Organisk kemi D5 Organiska syror och estrar (arbetsordern Kap2-D5-A-D, 2026-12-20): de befintliga figurerna k5-l1 … l10
   // med bildtexterna och beskrivningarna från de gamla avsnittssidorna (2026-09), med ändringarna i källfilernas markörer;
-  // de nya k5-a1 … d6 med texterna i markörerna. k5-l7 används inte längre. k5-b2, k5-c1 och k5-d4 är AI-foton som Joachim
-  // gör (vantar): markören står kvar utan figur tills bildfilen ligger i img/. Markörerna börjar om på K1 i varje text;
+  // de nya k5-a1 … d6 med texterna i markörerna. k5-l7 används inte längre. k5-b2, k5-c1 och k5-d4 är AI-foton
+  // (kemibilder.zip, 2026-12-22). Markörerna börjar om på K1 i varje text;
   // kartan markör → fil står i verktyg/bygg-bok.js.
   'k5-l1': {
     "standard": "Kolväte, alkohol och organisk syra — tre grupper på samma kolskelett.",
@@ -1160,7 +1160,6 @@ module.exports = {
     "alt": "Fem organiska syror ordnade efter kedjelängd, från myrsyra med en kolatom till stearinsyra med arton. Karboxylgruppen ser likadan ut i alla fem, medan kolkedjan blir allt längre."
   },
   'k5-b2': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
     "standard": "Ättiksyran i ättikan gör det så surt att bakterierna inte kan växa.",
     "enkel": "Det sura gör att maten håller längre.",
     "alt": "Glasburkar med inlagd gurka, rödbetor och sill bredvid en flaska ättika."
@@ -1182,7 +1181,6 @@ module.exports = {
     "alt": "En tabell med sex estrar, vad deras doft påminner om och var de finns naturligt."
   },
   'k5-c1': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
     "standard": "Doften av frukten och lukten av nagellacket kommer från samma grupp ämnen: estrar.",
     "enkel": "Både frukten och nagellacket innehåller estrar.",
     "alt": "En banan, en ananas och päron bredvid nagellack och lim."
@@ -1217,7 +1215,6 @@ module.exports = {
     "alt": "Tvålens negativa jon har ett laddat huvud som dras till vatten och en lång kolvätekedja som dras till fett."
   },
   'k5-d4': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D5 §2)",
     "standard": "Tensiden sänker ytspänningen, så att vattnet kan tränga in i tyget.",
     "enkel": "Med tensid sjunker vattnet in i tyget.",
     "alt": "Till vänster ligger en vattendroppe kvar som en kula på tyget. Till höger har en droppe med diskmedel brett ut sig och sugits in."
@@ -1234,7 +1231,7 @@ module.exports = {
   // Organisk kemi D6 Livets molekyler (arbetsordern Kap2-D6-A-F, 2026-12-21): de befintliga figurerna k6-m1 … m12 med
   // bildtexterna och beskrivningarna från de gamla avsnittssidorna (2026-09) och ändringarna i källfilernas markörer; m3 och
   // m7 delade i två (m3b, m7b) som k5-l9, med bildtexterna i markörerna (A v3 K3/K8, C v3 K2/K7). De nya k6-a2 … f4 med
-  // texterna i markörerna. k6-m11 används inte längre. k6-a1, b2, c1 och d4 är AI-foton som Joachim gör (vantar).
+  // texterna i markörerna. k6-m11 används inte längre. k6-a1, b2, c1 och d4 är AI-foton (kemibilder.zip, 2026-12-22).
   // Markörerna börjar om på K1 i varje text; kartan markör → fil står i verktyg/bygg-bok.js.
   'k6-m1': {
     "standard": "Den förenklade formeln visar det viktigaste — ringens form och var grupperna sitter.",
@@ -1262,7 +1259,6 @@ module.exports = {
     "alt": "Två kedjor av fyra sockerringar. I den övre är alla ringar vända åt samma håll. I den nedre är varannan ring vänd ett halvt varv, och kedjan blir rakare."
   },
   'k6-a1': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
     "standard": "Potatis och bröd innehåller stärkelse och färgas blåsvarta. Sockret ger ingen färg.",
     "enkel": "Blåsvart betyder stärkelse.",
     "alt": "Jodlösning på potatis och bröd har blivit blåsvart. På sockerbitarna är jodlösningen brungul."
@@ -1287,7 +1283,6 @@ module.exports = {
     "alt": "Till vänster sex raka fettsyrekedjor som ligger tätt packade med många attraktionslinjer mellan sig. Till höger sex kedjor med en knyck var, som inte kan packas lika tätt och har färre attraktionslinjer."
   },
   'k6-b2': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
     "standard": "Smöret och kokosfettet är fasta, olivoljan och fettet i laxen är flytande. Det är fettsyrorna som avgör.",
     "enkel": "Fasta och flytande fetter, från både växter och djur.",
     "alt": "Smör, olivolja, kokosfett och lax på ett bord."
@@ -1326,7 +1321,6 @@ module.exports = {
     "alt": "Tre steg. Först fem lösa aminosyror, sedan samma fem hopkopplade till en rak kedja, sist kedjan vikt till en tredimensionell form med streckade linjer som visar svaga bindningar mellan delar av kedjan."
   },
   'k6-c1': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
     "standard": "Glutenet gör degen seg och töjbar, så att den kan hålla kvar gasen när brödet jäser.",
     "enkel": "Gluten gör att degen kan töjas utan att gå sönder.",
     "alt": "Två händer drar ut en bit deg till en tunn hinna som inte går sönder."
@@ -1356,7 +1350,6 @@ module.exports = {
     "alt": "Två diagram. Vid förbränning går glukos och syrgas i ett enda steg till koldioxid och vatten, och all energi frigörs på en gång. Vid cellandning sker samma sak i en trappa av små steg, med ett enzym i varje steg."
   },
   'k6-d4': {
-    "vantar": "Joachim gör AI-fotot (ordern Kap2-D6 §2)",
     "standard": "Löpets enzym får mjölkens proteiner att koagulera till ostmassa.",
     "enkel": "Ett enzym gör mjölk till ostmassa.",
     "alt": "Vit ostmassa skuren i kuber i en gulaktig vätska."
