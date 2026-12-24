@@ -103,10 +103,9 @@ Bok.niva('repetitionsbok', {
      "text": "b) Kommer klossen att flyta eller sjunka i vatten? Förklara."
     },
     {
-     "typ": "uppgift",
-     "id": "kemi-plugg-m2-u3",
-     "slag": "oppen",
-     "skrivmodell": [
+     "typ": "uppgiftsmodell",
+     "id": "kemi-plugg-m2-u3-modell-1",
+     "delar": [
       {
        "rubrik": "Räkna",
        "vad": "visa hur du räknar",
@@ -124,7 +123,14 @@ Bok.niva('repetitionsbok', {
          "text": "Skriv en mening om vad svaret betyder, till exempel att massan är lika stor före och efter reaktionen."
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-m2-u3",
+     "slag": "oppen",
+     "skrivmodell": [
       {
        "rubrik": "Förklara",
        "vad": "vad som händer och varför",
@@ -365,10 +371,9 @@ Bok.niva('repetitionsbok', {
      "text": "b) Skriv en instruktion för hur Alma steg för steg ska göra sin undersökning, och hur resultatet ska avläsas."
     },
     {
-     "typ": "uppgift",
-     "id": "kemi-plugg-m2-u8",
-     "slag": "oppen",
-     "skrivmodell": [
+     "typ": "uppgiftsmodell",
+     "id": "kemi-plugg-m2-u8-modell-1",
+     "delar": [
       {
        "rubrik": "Hypotes",
        "vad": "vad du tror kommer att hända",
@@ -383,7 +388,14 @@ Bok.niva('repetitionsbok', {
          "text": "Motivera med kemi: förklara med begrepp eller partiklar varför du tror så."
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-m2-u8",
+     "slag": "oppen",
+     "skrivmodell": [
       {
        "rubrik": "Planera",
        "vad": "en undersökning som går att lita på",

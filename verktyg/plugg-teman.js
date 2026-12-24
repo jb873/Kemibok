@@ -8,10 +8,10 @@ const LEV = path.join(ROT, 'doc', 'leveranser', 'plugg');
 
 const TEMAN = [
   { mapp: 'materia-1', kapitel: 'Materia', nummer: 1, titel: 'Materia och dess byggstenar', temasida: 'Tema 1',
-    lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v1.md',
+    lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v2.md',
     ova: 'Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v2.md' },
   { mapp: 'materia-2', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
-    lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v1.md',
+    lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v2.md',
     ova: 'Ovningsbok-Materia-2-Amnens-egenskaper-blandningar-och-separation-v1.md' },
 ];
 const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';

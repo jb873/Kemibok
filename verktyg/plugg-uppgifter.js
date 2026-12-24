@@ -112,7 +112,12 @@ function oppen(id, nr, text, kriterium, typ) {
     `uppgift ${nr}: skrivmodellen saknar ett av avsnitten ${(namn || []).join(', ')}`);
   const prompt = MALL.replace('[uppgiftens text]', () => text).replace('[A-kriteriet]', () => kriterium).replace('[skrivmodellen]', () => tillPrompt(delar));
   kolla(!/\[(uppgiftens text|A-kriteriet|skrivmodellen)\]/.test(prompt) && prompt.split(PLATSHALLARE).length === 2, `uppgift ${nr}: prompten blev inte ifylld`);
-  return { typ: 'uppgift', id, slag: 'oppen', skrivmodell: tillBok(delar), prompt, platshallare: PLATSHALLARE, hjalp: HJALP, till: 'uppslag' };
+  // Två delar (Hypotes + Planera, Räkna + Förklara) blir två rutor efter varandra (Joachim 2026-12-24, fråga 3b): en ruta
+  // med båda är högre än sidan, och bokskalet delar aldrig en ruta. Den första delen står som ett eget block med
+  // bokskalets skrivmodellsruta (blocktypen uppgiftsmodell), den sista i den öppna uppgiften. AI-mallen får båda.
+  const bok = tillBok(delar);
+  return [...bok.slice(0, -1).map((del, k) => ({ typ: 'uppgiftsmodell', id: `${id}-modell-${k + 1}`, delar: [del] })),
+    { typ: 'uppgift', id, slag: 'oppen', skrivmodell: bok.slice(-1), prompt, platshallare: PLATSHALLARE, hjalp: HJALP, till: 'uppslag' }];
 }
 
 // Bedömningen: rader per nivå, facit och punkterna som räknas. Delad bedömning (**Bedömning a** …) ger en per del.
@@ -233,7 +238,7 @@ function bygg(t, bok) {
         const ib2 = block.findIndex(b => b.del === 'b');
         const b = block[ib2];
         const rb = bed.b || Object.assign({}, b0, { nivaer: Object.fromEntries(Object.entries(b0.nivaer).filter(([k]) => k !== 'E')) });
-        block.splice(ib2 + 1, 0, oppen(`${id}-b`, u.nr, fullPrompt(), ribba(rb), typ));
+        block.splice(ib2 + 1, 0, ...oppen(`${id}-b`, u.nr, fullPrompt(), ribba(rb), typ));
         slag = 'flerval+oppen';
       } else slag = 'flerval';
     } else if (/^para ihop/.test(typ)) {
@@ -273,7 +278,7 @@ function bygg(t, bok) {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);
       const kriterium = delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
-      block.push(oppen(id, u.nr, fullPrompt(), kriterium, typ));
+      block.push(...oppen(id, u.nr, fullPrompt(), kriterium, typ));
       slag = 'oppen';
     }
     // Bilden står före övningsblocket (flervalets bilder A–D, kromatogrammet), som på NP: i källan står den efter frågan
