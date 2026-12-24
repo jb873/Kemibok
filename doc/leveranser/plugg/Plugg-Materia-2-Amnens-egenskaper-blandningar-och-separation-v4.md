@@ -1,4 +1,4 @@
-# Plugg inför slutprov · Materia · Sammanfattning 2 Ämnens egenskaper, blandningar och separation (delkapitel 6–8) · v3 · 2026-12-24
+# Plugg inför slutprov · Materia · Sammanfattning 2 Ämnens egenskaper, blandningar och separation (delkapitel 6–8) · v4 · 2026-12-24
 # Grund: de godkända Materia-texterna D6–D8 (Standard; D8 C v2 med GC-MS), deras sammanfattningar och elevboken. Inga nya kunskaper: allt står i Materia.
 # Upplägg (Joachim 2026-12-23): två sammanfattningar för Materia, 2000–2500 ord vardera, en podd per sammanfattning (30–35 min). Eleven ska känna igen det mesta.
 # Form: en nivå, som sammanfattning 1. Ett numrerat avsnitt per delkapitel. Varje avsnitt slutar med ett stycke om vad proven brukar pröva, enligt NP-analysen (claude/NP-analys-kemi-ak9.md).
@@ -66,7 +66,9 @@ Blandningar och lösningar är det delkapitel i Materia som proven har frågat m
 ## Separationsmetoderna bygger på att ämnena skiljer sig åt (numrerad, id: separation)
 
 ### Mekaniska metoder bygger på kornstorlek och densitet
-*Separation* är att skilja ämnena i en blandning åt utan kemisk reaktion. Varje separationsmetod bygger på att ämnena har olika egenskaper, till exempel kornstorlek, densitet, löslighet, kokpunkt eller magnetism. De mekaniska metoderna bygger på kornstorlek och densitet. Vid *filtrering* stannar korn som är större än porerna i filtret, och vätskan som rinner igenom kallas filtrat. Lösta ämnen går igenom filtret, så saltet i saltvatten kan inte filtreras bort. Vid sedimentation sjunker korn med högre densitet än vätskan och bildar ett sediment, och vid *dekantering* hälls vätskan försiktigt av. En *centrifug* gör samma sak som sedimentation fast mycket snabbare. Blodprov och mjölkseparatorn är exempel.
+*Separation* är att skilja ämnena i en blandning åt utan kemisk reaktion. Varje separationsmetod bygger på att ämnena har olika egenskaper, till exempel kornstorlek, densitet, löslighet, kokpunkt eller magnetism. De mekaniska metoderna bygger på kornstorlek och densitet.
+
+Vid *filtrering* stannar korn som är större än porerna i filtret, och vätskan som rinner igenom kallas filtrat. Lösta ämnen går igenom filtret, så saltet i saltvatten kan inte filtreras bort. Vid sedimentation sjunker korn med högre densitet än vätskan och bildar ett sediment, och vid *dekantering* hälls vätskan försiktigt av. En *centrifug* gör samma sak som sedimentation fast mycket snabbare. Blodprov och mjölkseparatorn är exempel.
 
 ### Indunstning och destillation bygger på kokpunkt
 Vid *indunstning* förångas vätskan, och det lösta ämnet blir kvar. Havssalt framställs så, men vätskan går förlorad. Flera metoder kan kombineras: sand och salt i vatten kan först filtreras, så att sanden stannar i filtret, och sedan indunstas, så att saltet blir kvar. Vid *destillation* kokas vätskan, ångan kondenserar i en kylare och samlas upp som destillat. Destillerat vatten är i det närmaste kemiskt rent. Vätskor med olika kokpunkt kan skiljas åt genom destillation, men destillatet blir en blandning med mer av det ämne som har lägst kokpunkt. Skillnaden är alltså att indunstning tar tillvara det lösta ämnet och destillation tar tillvara vätskan.

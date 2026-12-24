@@ -1,4 +1,4 @@
-/* Läsa-boken – skriven av verktyg/plugg-lasbok.js ur doc/leveranser/plugg/Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v3.md. Ändra inte här: ändra källan och kör
+/* Läsa-boken – skriven av verktyg/plugg-lasbok.js ur doc/leveranser/plugg/Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md. Ändra inte här: ändra källan och kör
  * verktyget. Texten är den godkända leveransen, ordagrant. */
 Bok.niva('repetitionsbok', {
   avsnitt: [
@@ -57,7 +57,8 @@ Bok.niva('repetitionsbok', {
       id: 'separation', titel: 'Separationsmetoderna bygger på att ämnena skiljer sig åt', numrerad: true,
       block: [
         { typ: 'rubrik', text: 'Mekaniska metoder bygger på kornstorlek och densitet' },
-        { typ: 'text', text: '*Separation* är att skilja ämnena i en blandning åt utan kemisk reaktion. Varje separationsmetod bygger på att ämnena har olika egenskaper, till exempel kornstorlek, densitet, löslighet, kokpunkt eller magnetism. De mekaniska metoderna bygger på kornstorlek och densitet. Vid *filtrering* stannar korn som är större än porerna i filtret, och vätskan som rinner igenom kallas filtrat. Lösta ämnen går igenom filtret, så saltet i saltvatten kan inte filtreras bort. Vid sedimentation sjunker korn med högre densitet än vätskan och bildar ett sediment, och vid *dekantering* hälls vätskan försiktigt av. En *centrifug* gör samma sak som sedimentation fast mycket snabbare. Blodprov och mjölkseparatorn är exempel.' },
+        { typ: 'text', text: '*Separation* är att skilja ämnena i en blandning åt utan kemisk reaktion. Varje separationsmetod bygger på att ämnena har olika egenskaper, till exempel kornstorlek, densitet, löslighet, kokpunkt eller magnetism. De mekaniska metoderna bygger på kornstorlek och densitet.' },
+        { typ: 'text', text: 'Vid *filtrering* stannar korn som är större än porerna i filtret, och vätskan som rinner igenom kallas filtrat. Lösta ämnen går igenom filtret, så saltet i saltvatten kan inte filtreras bort. Vid sedimentation sjunker korn med högre densitet än vätskan och bildar ett sediment, och vid *dekantering* hälls vätskan försiktigt av. En *centrifug* gör samma sak som sedimentation fast mycket snabbare. Blodprov och mjölkseparatorn är exempel.' },
         { typ: 'rubrik', text: 'Indunstning och destillation bygger på kokpunkt' },
         { typ: 'text', text: 'Vid *indunstning* förångas vätskan, och det lösta ämnet blir kvar. Havssalt framställs så, men vätskan går förlorad. Flera metoder kan kombineras: sand och salt i vatten kan först filtreras, så att sanden stannar i filtret, och sedan indunstas, så att saltet blir kvar. Vid *destillation* kokas vätskan, ångan kondenserar i en kylare och samlas upp som destillat. Destillerat vatten är i det närmaste kemiskt rent. Vätskor med olika kokpunkt kan skiljas åt genom destillation, men destillatet blir en blandning med mer av det ämne som har lägst kokpunkt. Skillnaden är alltså att indunstning tar tillvara det lösta ämnet och destillation tar tillvara vätskan.' },
         { typ: 'rubrik', text: 'Kromatografi och extraktion bygger på löslighet' },

@@ -11,7 +11,7 @@ const TEMAN = [
     lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v3.md',
     ova: 'Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v2.md' },
   { mapp: 'materia-2', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
-    lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v3.md',
+    lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md',
     ova: 'Ovningsbok-Materia-2-Amnens-egenskaper-blandningar-och-separation-v1.md' },
 ];
 const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';
