@@ -37,14 +37,14 @@
     },
     {
       "id": "m2-4-1", "delkapitel": "M2", "fardighet": 4, "typ": "masstal", "visa": "karna",
-      "text": "Här är en kärna med 8 protoner och 8 neutroner. Vilket masstal har atomen? Tryck på Kontrollera när du har räknat.",
-      "start": { "p": 8, "n": 8, "e": [] },
-      "steg": [{ "villkor": { "p": 8, "n": 8 } }],
-      "besked": { "p": "Behåll kärnan som den är: 8 protoner och 8 neutroner.",
-        "n": "Behåll kärnan som den är: 8 protoner och 8 neutroner." },
-      "facit": "Masstalet är 8 + 8 = 16. Det är syre-16.",
+      "text": "Här är en kärna med 8 protoner. Lägg till neutroner så att masstalet blir 16.",
+      "start": { "p": 8, "n": 0, "e": [] },
+      "steg": [{ "villkor": { "p": 8, "A": 16 } }],
+      "besked": { "p": "Masstalet är protoner plus neutroner. Räkna hur många neutroner som behövs för att det ska bli 16.",
+        "A": "Masstalet är protoner plus neutroner. Räkna hur många neutroner som behövs för att det ska bli 16." },
+      "facit": "8 protoner + 8 neutroner = 16. Det är syre-16.",
       "facitLage": [{ "p": 8, "n": 8, "e": [] }],
-      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 16, "e": [] }, "kod": "n" }]
+      "vanligaFel": [{ "steg": 0, "lage": { "p": 8, "n": 16, "e": [] }, "kod": "A" }]
     },
     {
       "id": "m2-4-2", "delkapitel": "M2", "fardighet": 4, "typ": "isotop",
