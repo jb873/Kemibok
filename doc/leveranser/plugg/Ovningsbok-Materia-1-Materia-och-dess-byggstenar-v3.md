@@ -1,4 +1,4 @@
-# Övningsbok · Plugg inför slutprov · Materia 1 Materia och dess byggstenar (M1–M5) · v2 · 2026-12-23 (uppgift 3 lucktext)
+# Övningsbok · Plugg inför slutprov · Materia 1 Materia och dess byggstenar (M1–M5) · v3 · 2026-12-24 (uppgift 3 lucktext, två meningar)
 # Upplägg (Joachim 2026-12-23): två övningsböcker för Materia, en per sammanfattning, som korten Uppgifter i samhällskunskapens Inför slutprovet.
 # Grund: luckorna för NP-liknande frågor i ”Öva Materia M1–M5 – underlag (godkänt)” och NP-analysens mönster (claude/NP-analys-kemi-ak9.md, avsnitt 4).
 # Form som NP: vardagssituation med en namngiven person, instruktionen anger vilken kunskap som ska användas, bild där NP har bild. Flerval har 4–5 alternativ.
@@ -61,18 +61,19 @@ Använd kunskaper om atomer och materiaprincipen för att förklara varför mass
 
 ## Uppgift 3 · Energin i brasan
 
-Typ: lucktext med ordbank (ändrad i v2, tidigare öppen uppgift)
+Typ: lucktext med ordbank (ändrad i v2, tidigare öppen uppgift; v3: två meningar, en lucka i varje)
 
 Moa tänder en brasa i kaminen. Veden innehåller kemisk energi.
 
 Fyll i luckorna med ord ur ordbanken.
 
-När veden brinner omvandlas den kemiska energin till [lucka 1] och [lucka 2].
+1. Brasan värmer upp rummet. Där har den kemiska energin omvandlats till [lucka 1].
+2. Brasan lyser upp rummet. Där har den kemiska energin omvandlats till [lucka 2].
 
 Ordbank: värmeenergi · strålningsenergi · elektrisk energi · kemisk energi
 
 **Rätt svar**
-- värmeenergi och strålningsenergi, i valfri ordning. Båda krävs.
+- 1 värmeenergi, 2 strålningsenergi. Båda krävs.
 
 **Återkoppling efter svar**
 - Brasan värmer rummet (värmeenergi) och lyser (strålningsenergi, ljus).

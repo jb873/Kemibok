@@ -1,4 +1,4 @@
-/* GENERERAD av verktyg/plugg-uppgifter.js ur doc/leveranser/plugg/Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v2.md – skriv inte i den här filen för hand.
+/* GENERERAD av verktyg/plugg-uppgifter.js ur doc/leveranser/plugg/Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v3.md – skriv inte i den här filen för hand.
  * Uppgifter-boken till temat: övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar). Facit står
  * här (rättningen sker i webbläsaren; det är övningar, inte prov) men ritas aldrig. Bedömningen står bara i prompterna. */
 Bok.niva('repetitionsbok', {
@@ -126,22 +126,18 @@ Bok.niva('repetitionsbok', {
      ],
      "rader": [
       {
-       "fore": "När veden brinner omvandlas den kemiska energin till",
-       "efter": "",
-       "svar": [
-        "värmeenergi",
-        "strålningsenergi"
-       ],
-       "olika": "a"
-      },
-      {
-       "fore": "och",
+       "fore": "Brasan värmer upp rummet. Där har den kemiska energin omvandlats till",
        "efter": ".",
        "svar": [
-        "värmeenergi",
+        "värmeenergi"
+       ]
+      },
+      {
+       "fore": "Brasan lyser upp rummet. Där har den kemiska energin omvandlats till",
+       "efter": ".",
+       "svar": [
         "strålningsenergi"
-       ],
-       "olika": "a"
+       ]
       }
      ]
     }

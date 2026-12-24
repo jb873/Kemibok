@@ -33,7 +33,9 @@
  *   lucktext med ordbank (Ö1-3, v2)   → 'lucktext': "Ordbank: a · b · …", meningen med "[lucka N]" (en rad per lucka, som
  *                                       Samhällsbokens "en rad med två luckor blir två rader"), facit under **Rätt svar**:
  *                                       "- a och b, i valfri ordning." ger luckorna samma olika (valfri ordning, inte samma
- *                                       begrepp två gånger). **Återkoppling efter svar** visas inte: Samhällsbokens lucktext
+ *                                       begrepp två gånger). v3: numrerade meningar med en lucka var och facit "1 a, 2 b."
+ *                                       blir en rad per mening, i bestämd ordning, som Samhällsbokens lucktext.
+ *                                       **Återkoppling efter svar** visas inte: Samhällsbokens lucktext
  *                                       visar bara ✓/✗ och antal rätt. Raden "Typ: …" är en anteckning och förs inte in.
  *   flerval … och förklara (Ö2-13)    → a 'flerval', b 'oppen'
  *   allt annat                        → 'oppen': skrivmodellens avsnitt efter Typ (MODELL nedan), prompten ifylld
@@ -179,14 +181,14 @@ function bygg(t, bok) {
     bedomText.push(u.kropp.slice(ib));
     const id = `${prefix}-u${u.nr}`, block = [], stycken = elev.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
     const numrerad = [], bokstaver = [], listor = [], deluppg = [], prompt = [];
-    let ordbank = null, luckrad = null;
+    let ordbank = null, luckrad = null, luckrader = null;
     let fraga = null, kallrad = null;
     for (const s of stycken) {
       const rader = s.split('\n').map(x => x.trim());
       let m;
       if (/^Typ: /.test(s)) continue;                                        // anteckning, inte elevtext
       if ((m = s.match(/^Ordbank: (.+)$/))) { ordbank = m[1].split(' · ').map(x => x.trim()); continue; }
-      if (/\[lucka \d+\]/.test(s)) { luckrad = rader.join(' '); continue; }
+      if (/\[lucka \d+\]/.test(s)) { luckrad = rader.join(' '); luckrader = rader; continue; }
       if (bok.np && (m = s.match(/^Källa: (.+)$/))) { kallrad = m[1].trim(); block.push({ typ: 'text', text: s }); }
       else if ((m = s.match(/^\[BILD ((?:Ö|NP-)[\w:-]+): (.+)\]$/))) {
         const b = bild(t, m[1], m[2], bok.np ? `Modellen ritad efter ${(kallrad || '').replace(/^NP kemi /, 'nationella provet i kemi ')}` : BILDKALLA);
@@ -211,6 +213,19 @@ function bygg(t, bok) {
 
     if (/^lucktext/.test(typ)) {
       const ratt = ((u.kropp.slice(ib).split(/^\*\*Rätt svar\*\*$/m)[1] || '').match(/^- (.+)$/m) || [])[1] || '';
+      // v3 (Ö1-3, 2026-12-24): numrerade meningar med en lucka var, som Samhällsbokens lucktext ("1. … [lucka 1]."),
+      // facit "1 a, 2 b." i bestämd ordning. Varje mening blir en rad med egen text före och efter luckan.
+      const numrerade = !!luckrader && luckrader.length > 1 && luckrader.every(x => /^\d+\. [^\[]*\[lucka \d+\][^\[]*$/.test(x));
+      if (numrerade) {
+        const fm = ratt.match(/^(\d+ [^,.]+(?:, \d+ [^,.]+)*)\./), svar = fm ? fm[1].split(', ').map(x => x.replace(/^\d+ /, '').trim()) : [];
+        kolla(ordbank, `uppgift ${u.nr}: ordbanken saknas`);
+        kolla(svar.length === luckrader.length, `uppgift ${u.nr}: ${luckrader.length} meningar men ${svar.length} svar`);
+        svar.forEach(x => kolla(ordbank && ordbank.includes(x), `uppgift ${u.nr}: facit ”${x}” står inte i ordbanken`));
+        block.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: ordbank || [], rader: luckrader.map((x, k) => {
+          const [fore, efter] = x.replace(/^\d+\. /, '').split(/\[lucka \d+\]/);
+          return { fore: stil(fore.trim()), efter: stil(efter.trim()), svar: [svar[k]] }; }) });
+        slag = 'lucktext';
+      } else {
       const m = ratt.match(/^(.+?)(, i valfri ordning)?\./), svar = m ? m[1].split(' och ').map(x => x.trim()) : [];
       const delar = (luckrad || '').split(/\[lucka \d+\]/);
       kolla(ordbank && luckrad, `uppgift ${u.nr}: ordbanken eller meningen med luckor saknas`);
@@ -221,6 +236,7 @@ function bygg(t, bok) {
         { fore: stil(delar[k].trim()), efter: k === svar.length - 1 ? stil(delar[k + 1].trim()) : '', svar: valfri ? svar.slice() : [x] },
         valfri ? { olika: 'a' } : {})) });
       slag = 'lucktext';
+      }
     } else if (/^flerval/.test(typ)) {
       // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen
       const del = deluppg.length ? block.find(b => b.del === 'a') : fraga;
