@@ -50,12 +50,12 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Cellandningen ger dig energi' },
         { typ: 'text', text: 'I din kropp sker *cellandning*. Druvsocker från maten reagerar med syrgas som du har andats in. Det bildas koldioxid och vatten, och energi frigörs. Det är den energin som får dina muskler att röra sig när du cyklar eller springer. Koldioxiden andas du ut. Djur har också cellandning, och det har växterna med. Växterna använder då druvsocker som de själva har gjort.' },
         { typ: 'text', text: '\\[\\text{druvsocker} + \\text{syrgas} \\rightarrow \\text{koldioxid} + \\text{vatten} + \\text{energi}\\]' },
-        { typ: 'rubrik', text: 'Fotosyntes och cellandning är varandras motsats' },
-        { typ: 'text', text: 'Titta på de två sista formlerna. Det som bildas i fotosyntesen, druvsocker och syrgas, är precis det som används i cellandningen. Och det som bildas i cellandningen, koldioxid och vatten, är det som används i fotosyntesen. Formlerna går åt var sitt håll.' },
         { typ: 'rubrik', text: 'En kolatom på resa' },
         { typ: 'text', text: 'Följ en enda kolatom. Först finns den i koldioxid i luften. En växt tar upp den i fotosyntesen, och nu sitter den i druvsocker i växten. Sedan äter ett djur växten. I djurets cellandning blir kolatomen en del av koldioxid igen, och djuret andas ut den i luften. Där kan en ny växt ta upp den. Så går kolatomerna runt, om och om igen. Det kallas *kolets kretslopp*.' },
         // [BILD C2: kolets snabba kretslopp, återanvänd k1-a10]
-        { typ: 'figur', namn: 'bild', bild: 'img/m1-c2.webp', bredd: 1254, hojd: 1254, beskrivning: 'Kolets kretslopp. Överst ett moln med koldioxid. Pilar går från molnet till en buske, från busken till ett rådjur, från busken och rådjuret upp till molnet, från busken och rådjuret ned till ett jordlager med svampar och löv, och från jordlagret upp till molnet.', bildtext: 'Följ pilarna. Kolet går från luften till växten, vidare till djuret och tillbaka till luften.' }
+        { typ: 'figur', namn: 'bild', bild: 'img/m1-c2.webp', bredd: 1254, hojd: 1254, beskrivning: 'Kolets kretslopp. Överst ett moln med koldioxid. Pilar går från molnet till en buske, från busken till ett rådjur, från busken och rådjuret upp till molnet, från busken och rådjuret ned till ett jordlager med svampar och löv, och från jordlagret upp till molnet.', bildtext: 'Följ pilarna. Kolet går från luften till växten, vidare till djuret och tillbaka till luften.' },
+        { typ: 'rubrik', text: 'Fotosyntes och cellandning är varandras motsats' },
+        { typ: 'text', text: 'Titta på de två sista formlerna. Det som bildas i fotosyntesen, druvsocker och syrgas, är precis det som används i cellandningen. Och det som bildas i cellandningen, koldioxid och vatten, är det som används i fotosyntesen. Formlerna går åt var sitt håll.' }
       ]
     },
     {

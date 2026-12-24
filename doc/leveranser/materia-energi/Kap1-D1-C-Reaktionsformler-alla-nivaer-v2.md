@@ -5,6 +5,8 @@
 # - Reaktionsformler som stod inne i löptext eller i sammanfattningens punkter står nu på egen rad eller med ord.
 # - Huvudets rad om formler gäller inte längre: ordformler på egen rad centreras som formler (KOMPONENTER DEL 8.3, v1.9).
 # - Kolets kretslopp står kvar här. Organisk kemi hänvisar hit när den flyttas till det nya formatet (beslut 2026-12-11).
+# 2026-12-24 (Joachim, efter grinden): i Enkel står ”En kolatom på resa” och figuren C2 direkt efter cellandningens formel och
+# ”Fotosyntes och cellandning är varandras motsats” efter figuren, så att figuren står på samma uppslag som stycket. Texten är oförändrad.
 # v1: Standard skriven av ChatGPT efter Claudes prompt, faktakollad och bearbetad av Claude (bokformatets struktur;
 # avsnitt 2 har fått tre mellanrubriker, och den ursprungliga rubriken står nu över stycket om kretsloppet; inga
 # ändringar i sak). Enkel och Fördjupning skrivna av Claude.
@@ -147,13 +149,13 @@ I din kropp sker *cellandning*. Druvsocker från maten reagerar med syrgas som d
 
 druvsocker + syrgas → koldioxid + vatten + energi
 
-### Fotosyntes och cellandning är varandras motsats
-Titta på de två sista formlerna. Det som bildas i fotosyntesen, druvsocker och syrgas, är precis det som används i cellandningen. Och det som bildas i cellandningen, koldioxid och vatten, är det som används i fotosyntesen. Formlerna går åt var sitt håll.
-
 ### En kolatom på resa
 Följ en enda kolatom. Först finns den i koldioxid i luften. En växt tar upp den i fotosyntesen, och nu sitter den i druvsocker i växten. Sedan äter ett djur växten. I djurets cellandning blir kolatomen en del av koldioxid igen, och djuret andas ut den i luften. Där kan en ny växt ta upp den. Så går kolatomerna runt, om och om igen. Det kallas *kolets kretslopp*.
 
 [BILD C2: kolets snabba kretslopp, återanvänd k1-a10]
+
+### Fotosyntes och cellandning är varandras motsats
+Titta på de två sista formlerna. Det som bildas i fotosyntesen, druvsocker och syrgas, är precis det som används i cellandningen. Och det som bildas i cellandningen, koldioxid och vatten, är det som används i fotosyntesen. Formlerna går åt var sitt håll.
 
 ## En reaktionsformel måste stämma med materiaprincipen (numrerad, id: materiaprincipen)
 
