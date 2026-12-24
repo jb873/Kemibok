@@ -133,8 +133,9 @@
       if (fritt) uppdragText.replaceChildren(h('p', null, 'Bygg vilken atom du vill. Avläsningen visar direkt vad du har byggt.'));
       else {
         const nu = up.steg.length > 1 && !st.klar && up.steg[st.steg].text;
-        uppdragText.replaceChildren(h('p', { class: 'bv-uppdrag-etikett' }, 'Uppdrag'), h('p', null, up.text),
-          nu ? h('p', { class: 'bv-steg' }, `Steg ${st.steg + 1} av ${up.steg.length}: ${nu}`) : null);
+        // (replaceChildren skriver null som text: bara de delar som finns)
+        uppdragText.replaceChildren(...[h('p', { class: 'bv-uppdrag-etikett' }, 'Uppdrag'), h('p', null, up.text),
+          nu && h('p', { class: 'bv-steg' }, `Steg ${st.steg + 1} av ${up.steg.length}: ${nu}`)].filter(Boolean));
       }
       elektronDel.hidden = !!karnVy;
       nav.hidden = fritt;
