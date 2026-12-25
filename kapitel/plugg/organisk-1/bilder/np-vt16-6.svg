@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Flödesschema: utsläpp av koldioxid och näringsämnen från ett pappersbruk, alger som odlas i genomskinliga rör med energi från solen, och vegetabilisk olja och rent vatten som bildas</title>
+  <rect x="2" y="2" width="140" height="226" fill="#c8d8b3" rx="5" stroke="#2d4a35" stroke-width="1.2" data-falt="utslapp"/>
+  <text x="10" y="20" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="start" data-rubrik="utslapp">Utsläpp av</text>
+  <text x="10" y="37" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="start" data-rubrik="utslapp">koldioxid och</text>
+  <text x="10" y="54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="start" data-rubrik="utslapp">näringsämnen</text>
+  <text x="10" y="71" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="start" data-rubrik="utslapp">från pappersbruk</text>
+  <rect x="9" y="80" width="124" height="140" fill="#f5f0e4" rx="3" data-del="panel"/>
+  <text x="71" y="98" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="koldioxid">Koldioxid</text>
+  <path d="M57 120Q52 114 58 109Q64 104 58 98M63 120Q60 113 66 108Q72 103 67 104" fill="none" stroke="#8A8A8A" stroke-width="1.6" stroke-linecap="round" data-del="rok"/>
+  <rect x="54" y="120" width="7" height="30" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-del="skorsten"/>
+  <rect x="52" y="146" width="30" height="20" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-del="fabrik"/>
+  <rect x="70" y="151" width="4" height="4" fill="#3a3a3a" data-del="fonster"/>
+  <rect x="76" y="151" width="4" height="4" fill="#3a3a3a" data-del="fonster"/>
+  <line x1="16" y1="166" x2="126" y2="166" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-del="mark"/>
+  <path d="M50 170L60 176" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="butt" data-del="ror"/>
+  <path d="M50 170L60 176" fill="none" stroke="#8A8A8A" stroke-width="4.5" data-del="ror"/>
+  <path d="M61 177Q68 182 68 194" fill="none" stroke="#3D6BA8" stroke-width="4" stroke-linecap="round" data-del="utslappsvatten"/>
+  <ellipse cx="68" cy="196" rx="12" ry="3" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.8" data-del="pol"/>
+  <text x="71" y="214" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="naringsamnen">Näringsämnen</text>
+  <rect x="156" y="2" width="148" height="90" fill="#c8d8b3" rx="5" stroke="#2d4a35" stroke-width="1.2" data-falt="solen"/>
+  <rect x="156" y="112" width="148" height="116" fill="#c8d8b3" rx="5" stroke="#2d4a35" stroke-width="1.2" data-falt="alger"/>
+  <text x="230" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" data-rubrik="solen">Energi från solen</text>
+  <circle cx="230" cy="58" r="22" fill="#f5f0e4" stroke="none" stroke-width="0" data-del="solruta"/>
+  <line x1="242" y1="58" x2="249" y2="58" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="240.39" y1="64" x2="246.45" y2="67.5" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="236" y1="68.39" x2="239.5" y2="74.45" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="230" y1="70" x2="230" y2="77" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="224" y1="68.39" x2="220.5" y2="74.45" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="219.61" y1="64" x2="213.55" y2="67.5" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="218" y1="58" x2="211" y2="58" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="219.61" y1="52" x2="213.55" y2="48.5" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="224" y1="47.61" x2="220.5" y2="41.55" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="230" y1="46" x2="230" y2="39" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="236" y1="47.61" x2="239.5" y2="41.55" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <line x1="240.39" y1="52" x2="246.45" y2="48.5" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-del="straale"/>
+  <circle cx="230" cy="58" r="9" fill="#e8c547" stroke="#2d4a35" stroke-width="1" data-del="sol"/>
+  <path d="M221 84L239 84L239 112L250 112L230 140L210 112L221 112Z" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-pil="ner"/>
+  <rect x="167" y="146" width="126" height="15" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.4" data-del="algror"/>
+  <rect x="171" y="152" width="118" height="6" fill="#5a9668" rx="3" data-del="algvatska"/>
+  <rect x="163" y="172" width="134" height="48" fill="#f5f0e4" rx="3" data-del="panel"/>
+  <text x="230" y="192" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="alger">Alger odlas i</text>
+  <text x="230" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="alger">genomskinliga rör.</text>
+  <rect x="320" y="2" width="118" height="226" fill="#c8d8b3" rx="5" stroke="#2d4a35" stroke-width="1.2" data-falt="produkter"/>
+  <rect x="326" y="12" width="106" height="206" fill="#f5f0e4" rx="3" data-del="panel"/>
+  <text x="332" y="34" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="olja">Vegetabilisk</text>
+  <text x="332" y="51" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="olja">olja utvinns</text>
+  <text x="332" y="68" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="olja">ur algerna.</text>
+  <path d="M406 108L420 108L417 101L411 101Z" fill="#5a9668" data-del="olja"/>
+  <path d="M409 78V90L402 108Q402 110 404 110H422Q424 110 424 108L417 90V78" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-del="e-kolv"/>
+  <text x="332" y="140" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="vatten">Rent vatten</text>
+  <text x="332" y="157" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="vatten">bildas.</text>
+  <rect x="398" y="186" width="24" height="16" fill="#a8c4d8" data-del="vatten"/>
+  <path d="M394 166L397 168V202Q397 204 399 204H421Q423 204 423 202V168" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-del="bagare"/>
+  <path d="M134 142L150 142L150 131L166 153L150 175L150 164L134 164Z" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-pil="1"/>
+  <path d="M298 142L314 142L314 131L330 153L314 175L314 164L298 164Z" fill="#c8d8b3" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round" data-pil="2"/>
+</svg>

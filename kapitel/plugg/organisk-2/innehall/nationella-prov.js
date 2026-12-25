@@ -16,6 +16,18 @@ Bok.niva('repetitionsbok', {
      "text": "Naima har fått en blandning av metanol och etanol av sin lärare. Hon får i uppgift att separera ämnena. Eftersom ämnena har olika kokpunkter väljer Naima att koka blandningen för att på så sätt separera ämnena."
     },
     {
+     "typ": "uppgift",
+     "id": "NP-vt15-6-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt15-6.svg",
+      "bredd": 440,
+      "hojd": 140,
+      "beskrivning": "Tabellen i provet, ritad som en bild eftersom den har molekylmodeller i cellerna. Tre kolumner med rubrikerna ”Ämne”, ”Kokpunkt (°C)” och ”Molekylmodeller”. Rad 1: ”Metanol”, ”65°C” och en modell: Liten kul- och pinnmodell av en metanolmolekyl: från vänster en vit väteatom, en röd syreatom och en svart kolatom; kolatomen har en vit väteatom uppåt, en nedåt och en åt höger (H–O–CH3). Inga etiketter. Rad 2: ”Etanol”, ”79°C” och en modell: Liten kul- och pinnmodell av en etanolmolekyl: från vänster en vit väteatom, en röd syreatom och två svarta kolatomer i rad; varje kolatom har en vit väteatom uppåt och en nedåt, och den högra kolatomen dessutom en åt höger (H–O–CH2–CH3). Inga etiketter.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2015, delprov A1, uppgift 6"
+     }
+    },
+    {
      "typ": "text",
      "text": "Förklara varför metanol och etanol har olika kokpunkter."
     },
@@ -79,6 +91,18 @@ Bok.niva('repetitionsbok', {
      "text": "Olika vätskor består av olika molekyler:"
     },
     {
+     "typ": "uppgift",
+     "id": "NP-vt17-14-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt17-14.svg",
+      "bredd": 440,
+      "hojd": 196,
+      "beskrivning": "En ram med rubriken ”Molekylmodeller:” och tre kul- och pinnmodeller i rad, med namn ovanför. 1) ”Metanolmolekyl”: en svart kolatom med en vit väteatom uppåt, en nedåt och en åt vänster; till höger om kolatomen en röd syreatom och längst till höger en vit väteatom (H3C–O–H). 2) ”Etanolmolekyl i tändvätska”: från vänster en vit väteatom, två svarta kolatomer i rad (var och en med en vit väteatom uppåt och en nedåt), en röd syreatom och längst till höger en vit väteatom (CH3–CH2–O–H). 3) ”Kolvätemolekyl i fotogen”: en lång rak kedja av 14 svarta kolatomer, varje kolatom med en vit väteatom uppåt och en nedåt, och en vit väteatom i vardera änden (C14H30); ingen syreatom. Under ramen till vänster en mindre ruta med rubriken ”Atommodeller:” och teckenförklaringen: röd kula ”= Syreatom”, vit kula ”= Väteatom”, svart kula ”= Kolatom”.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2017, delprov A3, uppgift 14a"
+     }
+    },
+    {
      "typ": "text",
      "text": "a) Skriv en hypotes där du gör ett antagande om det är metanolmolekyler, etanolmolekyler eller kolvätemolekyler som avdunstar lättast och använd kunskaper om olika molekylers struktur för att motivera ditt antagande."
     },
@@ -133,6 +157,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Olika vätskor består av olika molekyler:"
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt17-14-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt17-14.svg",
+      "bredd": 440,
+      "hojd": 196,
+      "beskrivning": "Samma bild som i uppgift 14a: ramen ”Molekylmodeller:” med ”Metanolmolekyl” (H3C–O–H), ”Etanolmolekyl i tändvätska” (CH3–CH2–O–H) och ”Kolvätemolekyl i fotogen” (rak kedja av 14 kolatomer med väteatomer, C14H30), och rutan ”Atommodeller:” med röd kula ”= Syreatom”, vit kula ”= Väteatom”, svart kula ”= Kolatom”.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2017, delprov A3, uppgift 14b"
+     }
     },
     {
      "typ": "text",
@@ -243,6 +279,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "NP-vt19-15-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt19-15.svg",
+      "bredd": 440,
+      "hojd": 250,
+      "beskrivning": "I faktarutan, under texten: en tecknad glasburk utan lock, fylld med ljusgul strimlad vitkål, som står på en bordsyta (ljus orange nedtill). Etiketten ”Vitkål” uppe till vänster har ett streck ner till kålen i burkens öppning. En liten cirkel på burkens sida är förstorad i en stor cirkel till höger (två linjer mellan dem): ljusgul bakgrund med sju små svarta prickar; etiketten ”Mjölksyrabakterie” ovanför har ett streck till en av prickarna.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A3, uppgift 15a"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-np-o2-u5-citat",
      "slag": "citat",
      "rubrik": "Vid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?",
@@ -297,6 +345,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Planering av en systematisk undersökning i kemi"
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt19-15-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt19-15.svg",
+      "bredd": 440,
+      "hojd": 250,
+      "beskrivning": "Samma bild som i uppgift 15a: glasburk med strimlad vitkål (etikett ”Vitkål”) och en förstoringscirkel med sju svarta prickar (etikett ”Mjölksyrabakterie”).",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A3, uppgift 15b"
+     }
     },
     {
      "typ": "uppgift",
@@ -1046,6 +1106,18 @@ Bok.niva('repetitionsbok', {
      "text": "Du följer en hälsoblogg. Bloggaren diskuterar olika kostråd. Bloggaren ger sin rekommendation av hur en fördelning av näringsämnena protein, fett och kolhydrater i kosten bör se ut."
     },
     {
+     "typ": "uppgift",
+     "id": "NP-vt14-10a-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt14-10a.svg",
+      "bredd": 440,
+      "hojd": 178,
+      "beskrivning": "Bloggarens rekommendation som ett cirkeldiagram i blå toner med tre sektorer: ”20%” (ljust lila-vit, uppe till vänster), ”40%” (mellanblå-lila, nere till vänster) och ”40%” (vit, till höger). Tre rutor med pilar pekar mot sektorerna. Uppe till vänster en ljust lila ruta med texten ”Protein:” och ”Kött”, ”Bönor”, ”Fisk” och teckningar av en köttbit, en ärtskida med ärtor och en laxkotlett; pilen pekar på 20%-sektorn. Nere till vänster en blålila ruta med texten ”Kolhydrater:” och ”Ris”, ”Potatis” och teckningar av en skål med ris och potatisar; pilen pekar på 40%-sektorn nere till vänster. Till höger en vit ruta med blå kant med texten ”Fett:” och ”Rapsolja”, ”Smör” och teckningar av ett smörpaket och en karaff med gul olja; pilen pekar på den vita 40%-sektorn. Protein 20 %, kolhydrater 40 %, fett 40 %.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2014, delprov A2, uppgift 10"
+     }
+    },
+    {
      "typ": "text",
      "text": "Din uppgift är att skriva ett inlägg på hälsobloggen där du håller med bloggaren eller rekommenderar en annan fördelning av näringsämnena protein, fett och kolhydrater i kosten."
     },
@@ -1056,6 +1128,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "- *Ta ställning* Rekommendera en fördelning av näringsämnena protein, fett och kolhydrater i kosten. - *Använda informationen ur faktabladet* Uppge fördelar *och* nackdelar med de olika näringsämnena utifrån de tre aspekterna: energiinnehåll, uppbyggnad och funktion i kroppen samt näringsämnena finns till exempel i… - *Använda dina kemikunskaper* Resonera kring fördelarna *och* nackdelarna med de tre näringsämnena. - *Anpassa din text* Beskriv *tydligt* för bloggaren varför den fördelning du rekommenderar är den bästa."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt14-10b-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt14-10b.svg",
+      "bredd": 440,
+      "hojd": 182,
+      "beskrivning": "Liggande stapeldiagram. Vågrät axel 0–70 med lodräta stödlinjer vid 0, 10, 20, 30, 40, 50, 60 och 70 (ingen axelrubrik). Tre grupper med fyra staplar var, uppifrån: ”Lax”, ”Mjölk (3% fetthalt)” och ”Rapsolja”. Teckenförklaring till höger: mycket ljust lila ”Enkelomättat fett”, mellanlila ”Fleromättat fett”, klarblå ”Mättat fett”, vit med blå kant ”Övrigt fett”. Avlästa värden (ungefärliga, uppifrån enkelomättat, fleromättat, mättat, övrigt): Lax ca 42, 26, 22, 10; Mjölk ca 23, 2, 65, 6; Rapsolja ca 59, 30, 6–7, 4.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2014, delprov A2, uppgift 10"
+     }
     },
     {
      "typ": "uppgift",
@@ -1144,6 +1228,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Nedan ges två exempel på kostråd där maten innehåller lika mycket energi men där fördelningen av näringsämnena kolhydrater, fett och protein är olika. Alla näringsämnen behövs för att de kemiska processerna i kroppens organ ska fungera."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt19-14-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt19-14.svg",
+      "bredd": 440,
+      "hojd": 200,
+      "beskrivning": "Två cirkeldiagram bredvid varandra med rubrikerna ”Kostråd 1” och ”Kostråd 2”. Sektorerna har samma färger som faktarutorna under: vit = kolhydrater, ljust lila med rutmönster (korsstreckad) = fett, mörkare lila (helfärgad) = protein. Diagrammen har ingen teckenförklaring. Kostråd 1: vit sektor ”25 %” (övre vänstra kvadranten), helfärgad lila sektor ”10 %” (vänster, under den vita) och rutmönstrad sektor ”65 %” (resten). Kostråd 2: vit sektor ”50 %” (vänstra halvan), rutmönstrad sektor ”25 %” (övre högra kvadranten) och helfärgad lila sektor ”25 %” (nedre högra kvadranten).",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A2, uppgift 14"
+     }
     },
     {
      "typ": "uppgift",

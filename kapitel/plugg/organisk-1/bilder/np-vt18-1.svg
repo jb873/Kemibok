@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" role="img" aria-labelledby="t">
+  <title id="t">En människa och en tomatplanta i kruka med tre pilar: pil 1 och pil 2 går från plantan till människan och pil 3 från människan till plantan</title>
+  <g data-symbol="manniska">
+  <path d="M28 190Q28 130 76 124Q124 130 124 190Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1.5" stroke-linejoin="round" data-del="axlar"/>
+  <circle cx="76" cy="84" r="32" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.5" data-del="huvud"/>
+  </g>
+  <g data-symbol="planta">
+  <path d="M364 156C360 124 368 84 362 26" fill="none" stroke="#5a9668" stroke-width="3.5" stroke-linecap="round" data-del="stjalk"/>
+  <line x1="363" y1="128" x2="330" y2="116" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-del="gren"/>
+  <line x1="364" y1="108" x2="398" y2="92" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-del="gren"/>
+  <line x1="363" y1="82" x2="328" y2="64" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-del="gren"/>
+  <line x1="362" y1="58" x2="398" y2="42" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-del="gren"/>
+  <line x1="362" y1="40" x2="340" y2="24" stroke="#5a9668" stroke-width="2.2" stroke-linecap="round" data-del="gren"/>
+  <path d="M330 116Q322.4 104.72 309.33 108.48Q316.93 119.76 330 116Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M398 92Q411.07 95.76 418.67 84.48Q405.6 80.72 398 92Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M328 64Q321.41 52.1 308.06 54.7Q314.65 66.6 328 64Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M398 42Q411.35 44.6 417.94 32.7Q404.59 30.1 398 42Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M340 24Q336.64 13.1 325.26 13.68Q328.61 24.57 340 24Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M362 26Q369.3 19.16 364.78 10.24Q357.48 17.08 362 26Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M364 140Q371 150 382.79 146.84Q375.79 136.84 364 140Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M362 96Q351.15 92.5 345.09 102.16Q355.94 105.66 362 96Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M346 110Q335.15 106.5 329.09 116.16Q339.94 119.66 346 110Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <path d="M384 70Q394.08 75.33 401.73 66.87Q391.65 61.54 384 70Z" fill="#5a9668" stroke="#2d4a35" stroke-width="1" data-del="blad"/>
+  <circle cx="342" cy="96" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t1"/>
+  <circle cx="353" cy="103" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t2"/>
+  <circle cx="338" cy="110" r="6" fill="#e8c547" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t3"/>
+  <circle cx="380" cy="112" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t4"/>
+  <circle cx="392" cy="119" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t5"/>
+  <circle cx="346" cy="50" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t6"/>
+  <circle cx="357" cy="57" r="6" fill="#e8c547" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t7"/>
+  <circle cx="380" cy="62" r="6" fill="#C0392B" stroke="#2d4a35" stroke-width="1" data-del="tomat" data-ruta="tomater" data-enhet="t8"/>
+  <rect x="328" y="154" width="72" height="10" fill="#C88033" rx="2" stroke="#2d4a35" stroke-width="1.3" data-del="krukkant"/>
+  <path d="M334 164L340 204H388L394 164Z" fill="#C88033" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-del="kruka"/>
+  </g>
+  <g data-pil="1" data-fran="planta" data-till="manniska" data-svans="300" data-spets="160.23">
+  <path d="M300 72Q240 44 178 54" fill="none" stroke="#3D6BA8" stroke-width="16" data-del="band"/>
+  <polygon points="160.23,56.87 175.45,38.2 180.55,69.8" fill="#3D6BA8" data-del="spets"/>
+  <text x="239.5" y="58.5"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#fff" data-siffra="1">1</text>
+  </g>
+  <g data-pil="2" data-fran="planta" data-till="manniska" data-svans="300" data-spets="160.23">
+  <path d="M300 128Q240 100 178 110" fill="none" stroke="#3D6BA8" stroke-width="16" data-del="band"/>
+  <polygon points="160.23,112.87 175.45,94.2 180.55,125.8" fill="#3D6BA8" data-del="spets"/>
+  <text x="239.5" y="114.5"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#fff" data-siffra="2">2</text>
+  </g>
+  <g data-pil="3" data-fran="manniska" data-till="planta" data-svans="156" data-spets="289.49">
+  <path d="M156 166Q206 194 272 178" fill="none" stroke="#3D6BA8" stroke-width="16" data-del="band"/>
+  <polygon points="289.49,173.76 275.77,193.55 268.23,162.45" fill="#3D6BA8" data-del="spets"/>
+  <text x="210" y="188"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#fff" data-siffra="3">3</text>
+  </g>
+</svg>

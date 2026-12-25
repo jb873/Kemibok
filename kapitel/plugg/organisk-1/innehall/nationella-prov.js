@@ -21,6 +21,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "NP-vt13-8-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt13-8.svg",
+      "bredd": 440,
+      "hojd": 182,
+      "beskrivning": "Kulmodeller (kulor och pinnar) av fem föreningar, märkta A–E, med en teckenförklaring till vänster: röd kula ”= syreatom”, svart kula ”= kolatom”, vit (ljusgrå) kula ”= väteatom”, gul kula ”= svavelatom”, blå kula ”= kväveatom”. Överst i en rad A, B och C, under dem D och E. A: en svart kolatom bunden till tre vita väteatomer och en röd syreatom; syreatomen är i sin tur bunden till en vit väteatom (metanol, CH3OH). B: en blå kväveatom bunden till tre vita väteatomer (ammoniak, NH3). C: en gul svavelatom i mitten bunden till fyra röda syreatomer (uppåt, vänster, höger och nedåt); syreatomen till höger och syreatomen nedtill är var och en bundna till en vit väteatom (svavelsyra, H2SO4). D: en röd syreatom bunden till två vita väteatomer (vatten, H2O). E: en svart kolatom mellan två röda syreatomer i en rak linje (koldioxid, CO2). Namn och formler står inte i bilden.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2013, delprov A1, uppgift 8"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u1-a",
      "slag": "flerval",
      "rader": [
@@ -302,6 +314,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "NP-vt17-12-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt17-12.svg",
+      "bredd": 440,
+      "hojd": 112,
+      "beskrivning": "Ett avlångt utsnitt av ett plant nät av sexhörningar (bikakemönster), lätt snett sett ovanifrån; i varje hörn sitter en liten svart kula. Etiketten ”Grafen” uppe till vänster med en linje till nätet. Till höger en cirkel som förstorar ett hörn och visar en enda svart kula, med etiketten ”Kolatom” ovanför; två linjer går från hörnet i nätet till cirkeln.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2017, delprov A2, uppgift 12a"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u5-citat",
      "slag": "citat",
      "rubrik": "Forskare varnar för riskerna med grafen",
@@ -376,6 +400,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Grafen upptäcktes år 2004 och är en form av grundämnet kol. Grafen består av ett enda lager av kolatomer. Kolatomerna är ordnade i mönster med sex hörn. Texten handlar om grafen."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt17-12-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt17-12.svg",
+      "bredd": 440,
+      "hojd": 112,
+      "beskrivning": "Samma bild som i uppgift 12a: ett plant nät av sexhörningar med en svart kula i varje hörn, etiketten ”Grafen” med en linje till nätet, och en förstoringscirkel med en enda svart kula och etiketten ”Kolatom”.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2017, delprov A2, uppgift 12b"
+     }
     },
     {
      "typ": "uppgift",
@@ -747,6 +783,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "NP-vt18-1-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt18-1.svg",
+      "bredd": 440,
+      "hojd": 210,
+      "beskrivning": "Till vänster i bilden listan A–C (texten står nedan). I mitten en tecknad bild av ett kvinnohuvud (mörkt, lockigt hår, stora gula örhängen, grön tröja). Till höger en tomatplanta med röda och gula tomater i en terrakottakruka. Mellan kvinnan och plantan tre blå, böjda pilar med vita siffror: pil 1 (överst) går från plantan till kvinnan, pil 2 (i mitten) går från plantan till kvinnan, pil 3 (nederst) går från kvinnan till plantan.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2018, delprov A1, uppgift 1"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u14",
      "slag": "matchning",
      "alternativ": [
@@ -786,6 +834,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Bilden visar en gasolbehållare som ibland används vid kemiska experiment. I gasolbehållaren finns molekyler som är uppbyggda av kolatomer och väteatomer."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt19-1a-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt19-1a.svg",
+      "bredd": 440,
+      "hojd": 106,
+      "beskrivning": "Rubrik ”Modeller av molekyler” ovanför fyra rutor i en rad, märkta A–D. Kulmodeller utan teckenförklaring: svart kula = kolatom, vit kula = väteatom, röd kula = syreatom. A: tre kolvätemolekyler – två molekyler med tre svarta kolatomer i kedja och åtta vita väteatomer (propan) och en molekyl med fyra svarta kolatomer i kedja och tio vita väteatomer (butan). B: fem koldioxidmolekyler (en svart kolatom mellan två röda syreatomer) och fyra vätemolekyler (två vita atomer). C: fyra syremolekyler (två röda atomer) och fyra vätemolekyler (två vita atomer). D: tre kolmonoxidmolekyler (en svart och en röd atom), tre enskilda svarta kolatomer och fyra vätemolekyler (två vita atomer). Molekylerna är utspridda i rutorna. Inga ämnesnamn står i bilden.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A1, uppgift 1a"
+     }
     },
     {
      "typ": "uppgift",
@@ -908,6 +968,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "NP-vt18-5-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt18-5.svg",
+      "bredd": 440,
+      "hojd": 152,
+      "beskrivning": "Fyra rutor i en rad, märkta A–D ovanför och med en bildtext under varje ruta (texterna står nedan). Kulmodeller utan teckenförklaring: svart kula = kolatom, vit kula = väteatom, röd kula = syreatom. A: tre vattenmolekyler (en röd atom med två vita) och tre vätemolekyler (två vita atomer). B: tre vattenmolekyler och tre koldioxidmolekyler (en svart atom mellan två röda). C: tre koldioxidmolekyler och tre syremolekyler (två röda atomer). D: tre syremolekyler och tre vätemolekyler. Molekylerna är utspridda i rutorna.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2018, delprov A1, uppgift 5"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u18",
      "slag": "flerval",
      "rader": [
@@ -933,6 +1005,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Källa: NP kemi vt 2019, delprov A1, uppgift 1b"
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt19-1b-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt19-1b.svg",
+      "bredd": 440,
+      "hojd": 106,
+      "beskrivning": "Rubrik ”Modeller av molekyler” ovanför fyra rutor i en rad, märkta A–D. Kulmodeller utan teckenförklaring: svart kula = kolatom, vit kula = väteatom, röd kula = syreatom. A: två koldioxidmolekyler (en svart atom mellan två röda) och fyra syremolekyler (två röda atomer). B: tre koldioxidmolekyler och fyra vattenmolekyler (en röd atom med två vita). C: tre vattenmolekyler, tre syremolekyler och tre vätemolekyler (två vita atomer). D: tre koldioxidmolekyler och fyra vätemolekyler. Molekylerna är utspridda i rutorna.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A1, uppgift 1b"
+     }
     },
     {
      "typ": "uppgift",
@@ -972,6 +1056,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Tänk dig att världens alla bilar skulle drivas med etanol istället för bensin. Bytet av drivmedel kan, utifrån olika aspekter, få konsekvenser på miljön."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt15-7-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt15-7.svg",
+      "bredd": 440,
+      "hojd": 124,
+      "beskrivning": "Ett schema i ljusgult med svarta kanter. Överst en bred ruta med rubriken ”Aspekter”. Från den går fyra pilar nedåt till fyra rutor i en rad: ”Användning av naturresurser”, ”Transport”, ”Påverkan på växthuseffekten” och ”Påverkan på ekosystemet”. All text i fetstil.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2015, delprov A1, uppgift 7"
+     }
     },
     {
      "typ": "text",
@@ -1028,6 +1124,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Ett pappersbruk i Sverige vill minska sina utsläpp av koldioxid och näringsämnen. De bestämmer sig för att odla alger som lever av koldioxid och näringsämnen."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt16-6-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt16-6.svg",
+      "bredd": 440,
+      "hojd": 232,
+      "beskrivning": "Ett flödesschema i ljusgrönt med tre fält från vänster till höger, förbundna med breda ljusgröna pilar åt höger. Vänster fält med rubriken ”Utsläpp av koldioxid och näringsämnen från pappersbruk”: en liten fabrik med skorsten som släpper ut rök, med etiketten ”Koldioxid” ovanför, och ett rör som släpper ut blått vatten i marken, med etiketten ”Näringsämnen” under. Mittfältet: överst en ruta ”Energi från solen” med en gul sol, och en pil från den nedåt till ett liggande genomskinligt rör med grön vätska, med texten ”Alger odlas i genomskinliga rör.” under. Höger fält: ”Vegetabilisk olja utvinns ur algerna.” bredvid en E-kolv med grön vätska, och ”Rent vatten bildas.” bredvid en bägare med blå vätska.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2016, delprov A1, uppgift 6b"
+     }
     },
     {
      "typ": "text",
