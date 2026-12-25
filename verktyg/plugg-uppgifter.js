@@ -228,7 +228,8 @@ function bygg(t, bok) {
     bedomText.push(u.kropp.slice(ib));
     const id = `${prefix}-u${u.nr}`, block = [], stycken = elev.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
     // en fetstilt rad för sig direkt före ett citat är citatets rubrik (NP:s artiklar, "**Text 1**" i Samhällsboken)
-    for (let k = stycken.length - 2; k >= 0; k--) if (/^\*\*[^*]+\*\*$/.test(stycken[k]) && stycken[k + 1].split('\n').every(x => /^[>|]/.test(x))) stycken.splice(k, 2, '> ' + stycken[k] + '\n' + stycken[k + 1]);
+    // (bara ett citat utan rubrik: vt19:15 har frågan i fetstil före faktarutan "**Fakta**", och frågan är inte rutans rubrik)
+    for (let k = stycken.length - 2; k >= 0; k--) if (/^\*\*[^*]+\*\*$/.test(stycken[k]) && stycken[k + 1].split('\n').every(x => /^[>|]/.test(x)) && !/^> \*\*[^*]+\*\*$/m.test(stycken[k + 1].split('\n')[0])) stycken.splice(k, 2, '> ' + stycken[k] + '\n' + stycken[k + 1]);
     const numrerad = [], bokstaver = [], listor = [], deluppg = [], prompt = [];
     let ordbank = null, luckrad = null, luckrader = null, stim = 0;
     let fraga = null, kallrad = null;
@@ -373,7 +374,8 @@ function bygg(t, bok) {
       slag = 'oppen';
     }
     // Bilden står före övningsblocket (flervalets bilder A–D, kromatogrammet), som på NP: i källan står den efter frågan
-    const forst = block.findIndex(b => b.typ === 'uppgift' && b.slag !== 'bild');
+    // (citat och tabeller är källtext, inte övningsblock: bilden står efter faktarutan som i provet, vt19:15)
+    const forst = block.findIndex(b => b.typ === 'uppgift' && !/^(bild|citat|tabell)$/.test(b.slag));
     for (let k = block.length - 1; k > forst; k--) if (block[k].slag === 'bild') block.splice(forst, 0, ...block.splice(k, 1));
     for (const b of block) delete b.del;
     for (const b of block) if (b.typ === 'uppgift' && b.rader && !/^(citat|tabell)$/.test(b.slag)) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));

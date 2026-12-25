@@ -278,6 +278,19 @@ Bok.niva('repetitionsbok', {
      "text": "Planering av en systematisk undersökning i kemi"
     },
     {
+     "typ": "text",
+     "text": "*Vid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?*"
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-np-o2-u5-citat",
+     "slag": "citat",
+     "rubrik": "Fakta",
+     "rader": [
+      "Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen."
+     ]
+    },
+    {
      "typ": "uppgift",
      "id": "NP-vt19-15-bild",
      "slag": "bild",
@@ -288,15 +301,6 @@ Bok.niva('repetitionsbok', {
       "beskrivning": "I faktarutan, under texten: en tecknad glasburk utan lock, fylld med ljusgul strimlad vitkål, som står på en bordsyta (ljus orange nedtill). Etiketten ”Vitkål” uppe till vänster har ett streck ner till kålen i burkens öppning. En liten cirkel på burkens sida är förstorad i en stor cirkel till höger (två linjer mellan dem): ljusgul bakgrund med sju små svarta prickar; etiketten ”Mjölksyrabakterie” ovanför har ett streck till en av prickarna.",
       "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A3, uppgift 15a"
      }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-plugg-np-o2-u5-citat",
-     "slag": "citat",
-     "rubrik": "Vid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?",
-     "rader": [
-      "*Fakta* Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen."
-     ]
     },
     {
      "typ": "text",
@@ -330,7 +334,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?\nFakta Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen.\n\na)\n\n- Skriv en hypotes om vid vilken temperatur, 20 °C eller 40 °C, som ökningen av antalet mjölksyrabakterier är som störst.\n- Motivera din hypotes med hjälp av dina kunskaper om temperatur och bakteriers livsmiljöer.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven gör ett antagande kring vid vilken temperatur som ökningen av antalet mjölksyrabakterier är som störst med en motivering som bygger på kunskaper om naturvetenskapliga samband mellan temperatur, bakterietillväxt och bakteriers livsmiljöer.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nHypotes (vad du tror kommer att hända)\n- Skriv hypotesen som ett påstående: ”Jag tror att … eftersom …”.\n- Hypotesen ska gå att pröva, och den ska kunna visa sig vara fel.\n- Motivera med kemi: förklara med begrepp eller partiklar varför du tror så.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?\n\nFakta\nSyrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen.\n\na)\n\n- Skriv en hypotes om vid vilken temperatur, 20 °C eller 40 °C, som ökningen av antalet mjölksyrabakterier är som störst.\n- Motivera din hypotes med hjälp av dina kunskaper om temperatur och bakteriers livsmiljöer.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven gör ett antagande kring vid vilken temperatur som ökningen av antalet mjölksyrabakterier är som störst med en motivering som bygger på kunskaper om naturvetenskapliga samband mellan temperatur, bakterietillväxt och bakteriers livsmiljöer.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nHypotes (vad du tror kommer att hända)\n- Skriv hypotesen som ett påstående: ”Jag tror att … eftersom …”.\n- Hypotesen ska gå att pröva, och den ska kunna visa sig vara fel.\n- Motivera med kemi: förklara med begrepp eller partiklar varför du tror så.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -350,6 +354,19 @@ Bok.niva('repetitionsbok', {
      "text": "Planering av en systematisk undersökning i kemi"
     },
     {
+     "typ": "text",
+     "text": "*Vid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?*"
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-np-o2-u6-citat",
+     "slag": "citat",
+     "rubrik": "Fakta",
+     "rader": [
+      "Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen."
+     ]
+    },
+    {
      "typ": "uppgift",
      "id": "NP-vt19-15-bild",
      "slag": "bild",
@@ -360,15 +377,6 @@ Bok.niva('repetitionsbok', {
       "beskrivning": "Samma bild som i uppgift 15a: glasburk med strimlad vitkål (etikett ”Vitkål”) och en förstoringscirkel med sju svarta prickar (etikett ”Mjölksyrabakterie”).",
       "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A3, uppgift 15b"
      }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-plugg-np-o2-u6-citat",
-     "slag": "citat",
-     "rubrik": "Vid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?",
-     "rader": [
-      "*Fakta* Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen."
-     ]
     },
     {
      "typ": "text",
@@ -407,7 +415,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?\nFakta Syrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen.\n\nb) Skriv en instruktion där du steg för steg beskriver hur en undersökning ska genomföras för att pröva din hypotes\noch\nhur resultatet ska avläsas.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven uppger även: • samma volym/massa av vitkålsblandningen ska användas i båda försöken och temperaturen i vitkålsblandningen ska hållas konstant tills resultatet avläses • pH-värdet ska mätas kontinuerligt tills pH-värdet förändras i en av bägarna eller tiden ska mätas efter att samma pH-värde uppnåtts i båda försöken.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nPlanera (en undersökning som går att lita på)\n- Material: skriv vad du behöver, med rätt kärl och mätredskap, till exempel bägare, mätglas och våg.\n- Utförande: skriv numrerade steg, så att någon annan kan göra likadant.\n- Bestämda mängder: skriv hur mycket, till exempel 100 ml vatten och 5,0 g socker.\n- En sak i taget: skriv vilken variabel du ändrar och vilka du håller lika.\n- Resultat: skriv vad du mäter eller iakttar, och hur du ser resultatet.\n- Upprepa: gör försöket flera gånger, så att resultatet blir mer tillförlitligt.\n- Säkerhet: skriv vad du behöver tänka på, om det behövs.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVid vilken temperatur är ökningen av antalet mjölksyrabakterier i vitkål som störst?\n\nFakta\nSyrad vitkål bildas genom att mjölksyrabakterier i vitkål omvandlar socker som finns i vitkålen till mjölksyra. Antalet mjölksyrabakterier påverkas av vitkålens temperatur. När antalet mjölksyrabakterier ökar då sjunker pH-värdet i vitkålen.\n\nb) Skriv en instruktion där du steg för steg beskriver hur en undersökning ska genomföras för att pröva din hypotes\noch\nhur resultatet ska avläsas.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven uppger även: • samma volym/massa av vitkålsblandningen ska användas i båda försöken och temperaturen i vitkålsblandningen ska hållas konstant tills resultatet avläses • pH-värdet ska mätas kontinuerligt tills pH-värdet förändras i en av bägarna eller tiden ska mätas efter att samma pH-värde uppnåtts i båda försöken.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nPlanera (en undersökning som går att lita på)\n- Material: skriv vad du behöver, med rätt kärl och mätredskap, till exempel bägare, mätglas och våg.\n- Utförande: skriv numrerade steg, så att någon annan kan göra likadant.\n- Bestämda mängder: skriv hur mycket, till exempel 100 ml vatten och 5,0 g socker.\n- En sak i taget: skriv vilken variabel du ändrar och vilka du håller lika.\n- Resultat: skriv vad du mäter eller iakttar, och hur du ser resultatet.\n- Upprepa: gör försöket flera gånger, så att resultatet blir mer tillförlitligt.\n- Säkerhet: skriv vad du behöver tänka på, om det behövs.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -538,12 +546,16 @@ Bok.niva('repetitionsbok', {
      "text": "Planering av en systematisk undersökning i kemi"
     },
     {
+     "typ": "text",
+     "text": "*Vilket eller vilka livsmedel innehåller stärkelse?*"
+    },
+    {
      "typ": "uppgift",
      "id": "kemi-plugg-np-o2-u9-citat",
      "slag": "citat",
-     "rubrik": "Vilket eller vilka livsmedel innehåller stärkelse?",
+     "rubrik": "Fakta",
      "rader": [
-      "*Fakta* Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet."
+      "Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet."
      ]
     },
     {
@@ -615,7 +627,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVilket eller vilka livsmedel innehåller stärkelse?\nFakta Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet.\n\nLeverpastej | Hallonkräm | Gelégodis\nInnehållsförteckning | Innehållsförteckning | Innehållsförteckning\nFett | Hallon | Fett\nVatten | Vatten | Vatten\nLever | Potatismjöl | Färgämnen\nSalt | Socker | Socker\n\na)\n\n- Välj ett av livsmedlen. Skriv en hypotes om livsmedlet innehåller stärkelse eller inte.\n- Motivera din hypotes med hjälp av dina kunskaper i kemi.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven gör ett antagande om ett livsmedel innehåller stärkelse eller inte med en motivering som bygger på kunskaper om uppbyggnad av kolhydrater.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nHypotes (vad du tror kommer att hända)\n- Skriv hypotesen som ett påstående: ”Jag tror att … eftersom …”.\n- Hypotesen ska gå att pröva, och den ska kunna visa sig vara fel.\n- Motivera med kemi: förklara med begrepp eller partiklar varför du tror så.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVilket eller vilka livsmedel innehåller stärkelse?\n\nFakta\nStärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet.\n\nLeverpastej | Hallonkräm | Gelégodis\nInnehållsförteckning | Innehållsförteckning | Innehållsförteckning\nFett | Hallon | Fett\nVatten | Vatten | Vatten\nLever | Potatismjöl | Färgämnen\nSalt | Socker | Socker\n\na)\n\n- Välj ett av livsmedlen. Skriv en hypotes om livsmedlet innehåller stärkelse eller inte.\n- Motivera din hypotes med hjälp av dina kunskaper i kemi.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven gör ett antagande om ett livsmedel innehåller stärkelse eller inte med en motivering som bygger på kunskaper om uppbyggnad av kolhydrater.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nHypotes (vad du tror kommer att hända)\n- Skriv hypotesen som ett påstående: ”Jag tror att … eftersom …”.\n- Hypotesen ska gå att pröva, och den ska kunna visa sig vara fel.\n- Motivera med kemi: förklara med begrepp eller partiklar varför du tror så.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -635,12 +647,16 @@ Bok.niva('repetitionsbok', {
      "text": "Planering av en systematisk undersökning i kemi"
     },
     {
+     "typ": "text",
+     "text": "*Vilket eller vilka livsmedel innehåller stärkelse?*"
+    },
+    {
      "typ": "uppgift",
      "id": "kemi-plugg-np-o2-u10-citat",
      "slag": "citat",
-     "rubrik": "Vilket eller vilka livsmedel innehåller stärkelse?",
+     "rubrik": "Fakta",
      "rader": [
-      "*Fakta* Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet."
+      "Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet."
      ]
     },
     {
@@ -717,7 +733,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVilket eller vilka livsmedel innehåller stärkelse?\nFakta Stärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet.\n\nLeverpastej | Hallonkräm | Gelégodis\nInnehållsförteckning | Innehållsförteckning | Innehållsförteckning\nFett | Hallon | Fett\nVatten | Vatten | Vatten\nLever | Potatismjöl | Färgämnen\nSalt | Socker | Socker\n\nb) Skriv en instruktion där du steg för steg beskriver hur en undersökning ska genomföras för att pröva din hypotes\noch\nhur resultatet ska avläsas.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven uppger även: • jodlösning ska tillsättas i referenslösningen. • livsmedlets färgförändring jämförs med referenslösningen.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nPlanera (en undersökning som går att lita på)\n- Material: skriv vad du behöver, med rätt kärl och mätredskap, till exempel bägare, mätglas och våg.\n- Utförande: skriv numrerade steg, så att någon annan kan göra likadant.\n- Bestämda mängder: skriv hur mycket, till exempel 100 ml vatten och 5,0 g socker.\n- En sak i taget: skriv vilken variabel du ändrar och vilka du håller lika.\n- Resultat: skriv vad du mäter eller iakttar, och hur du ser resultatet.\n- Upprepa: gör försöket flera gånger, så att resultatet blir mer tillförlitligt.\n- Säkerhet: skriv vad du behöver tänka på, om det behövs.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nPlanering av en systematisk undersökning i kemi\n\nVilket eller vilka livsmedel innehåller stärkelse?\n\nFakta\nStärkelse är en viktig byggsten i växter. Genom att tillsätta jodlösning till ett livsmedel kan man se om livsmedlet innehåller stärkelse. Jodlösningen ändrar färg om det finns stärkelse i livsmedlet.\n\nLeverpastej | Hallonkräm | Gelégodis\nInnehållsförteckning | Innehållsförteckning | Innehållsförteckning\nFett | Hallon | Fett\nVatten | Vatten | Vatten\nLever | Potatismjöl | Färgämnen\nSalt | Socker | Socker\n\nb) Skriv en instruktion där du steg för steg beskriver hur en undersökning ska genomföras för att pröva din hypotes\noch\nhur resultatet ska avläsas.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven uppger även: • jodlösning ska tillsättas i referenslösningen. • livsmedlets färgförändring jämförs med referenslösningen.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nPlanera (en undersökning som går att lita på)\n- Material: skriv vad du behöver, med rätt kärl och mätredskap, till exempel bägare, mätglas och våg.\n- Utförande: skriv numrerade steg, så att någon annan kan göra likadant.\n- Bestämda mängder: skriv hur mycket, till exempel 100 ml vatten och 5,0 g socker.\n- En sak i taget: skriv vilken variabel du ändrar och vilka du håller lika.\n- Resultat: skriv vad du mäter eller iakttar, och hur du ser resultatet.\n- Upprepa: gör försöket flera gånger, så att resultatet blir mer tillförlitligt.\n- Säkerhet: skriv vad du behöver tänka på, om det behövs.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -1145,18 +1161,6 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
-     "id": "NP-vt14-10b-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/np-vt14-10b.svg",
-      "bredd": 440,
-      "hojd": 182,
-      "beskrivning": "Liggande stapeldiagram. Vågrät axel 0–70 med lodräta stödlinjer vid 0, 10, 20, 30, 40, 50, 60 och 70 (ingen axelrubrik). Tre grupper med fyra staplar var, uppifrån: ”Lax”, ”Mjölk (3% fetthalt)” och ”Rapsolja”. Teckenförklaring till höger: mycket ljust lila ”Enkelomättat fett”, mellanlila ”Fleromättat fett”, klarblå ”Mättat fett”, vit med blå kant ”Övrigt fett”. Avlästa värden (ungefärliga, uppifrån enkelomättat, fleromättat, mättat, övrigt): Lax ca 42, 26, 22, 10; Mjölk ca 23, 2, 65, 6; Rapsolja ca 59, 30, 6–7, 4.",
-      "kalla": "Modellen ritad efter nationella provet i kemi vt 2014, delprov A2, uppgift 10"
-     }
-    },
-    {
-     "typ": "uppgift",
      "id": "kemi-plugg-np-o2-u18-tabell",
      "slag": "tabell",
      "rubrik": "Faktablad",
@@ -1190,6 +1194,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Diagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel."
+    },
+    {
+     "typ": "uppgift",
+     "id": "NP-vt14-10b-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/np-vt14-10b.svg",
+      "bredd": 440,
+      "hojd": 182,
+      "beskrivning": "Liggande stapeldiagram. Vågrät axel 0–70 med lodräta stödlinjer vid 0, 10, 20, 30, 40, 50, 60 och 70 (ingen axelrubrik). Tre grupper med fyra staplar var, uppifrån: ”Lax”, ”Mjölk (3% fetthalt)” och ”Rapsolja”. Teckenförklaring till höger: mycket ljust lila ”Enkelomättat fett”, mellanlila ”Fleromättat fett”, klarblå ”Mättat fett”, vit med blå kant ”Övrigt fett”. Avlästa värden (ungefärliga, uppifrån enkelomättat, fleromättat, mättat, övrigt): Lax ca 42, 26, 22, 10; Mjölk ca 23, 2, 65, 6; Rapsolja ca 59, 30, 6–7, 4.",
+      "kalla": "Modellen ritad efter nationella provet i kemi vt 2014, delprov A2, uppgift 10"
+     }
     },
     {
      "typ": "uppgift",
