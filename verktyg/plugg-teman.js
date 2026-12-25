@@ -13,8 +13,15 @@ const TEMAN = [
   { mapp: 'materia-2', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
     lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md',
     ova: 'Ovningsbok-Materia-2-Amnens-egenskaper-blandningar-och-separation-v1.md' },
+  // Organisk kemi (arbetsordern Plugg-Organisk 2026-12-25): teman 3 och 4, byggda som Materias
+  { mapp: 'organisk-1', kapitel: 'Organisk kemi', nummer: 3, titel: 'Kolväten och bränslen', temasida: 'Tema 3',
+    lasa: 'Plugg-Organisk-1-Kolvaten-och-branslen-v1.md',
+    ova: 'Ovningsbok-Organisk-1-Kolvaten-och-branslen-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', np: 'NP-Organisk-1.md' },
+  { mapp: 'organisk-2', kapitel: 'Organisk kemi', nummer: 4, titel: 'Alkoholer, syror, estrar och livets molekyler', temasida: 'Tema 4',
+    lasa: 'Plugg-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md',
+    ova: 'Ovningsbok-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', np: 'NP-Organisk-2.md' },
 ];
-const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';
+const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';   // temasidornas källa, om temat inte har en egen (temasidor)
 
 const mappAv = t => path.join(ROT, 'kapitel', 'plugg', t.mapp);
 const q = s => "'" + s.replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";

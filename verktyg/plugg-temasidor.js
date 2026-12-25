@@ -18,7 +18,9 @@ const fs = require('fs'), path = require('path');
 const { ROT, LEV, TEMAN, TEMASIDOR, mappAv, q } = require('./plugg-teman.js');
 
 const fel = [], stopp = m => { console.error('STOPP: ' + m); process.exit(1); };
-const kalla = fs.readFileSync(path.join(LEV, TEMASIDOR), 'utf8').replace(/\r\n/g, '\n');
+// Källorna: Materias och varje annan fil som ett tema anger (temasidor, Organisk kemi 2026-12-25). Temanumren är unika.
+const kallfil = t => t.temasidor || TEMASIDOR;
+const kalla = [...new Set(TEMAN.map(kallfil))].map(f => fs.readFileSync(path.join(LEV, f), 'utf8').replace(/\r\n/g, '\n')).join('\n');
 
 // Inledningen per tema ur källan
 const inledning = {};
@@ -55,7 +57,7 @@ const KORT = t => [
 
 function delkapitel(t) {
   const inl = inledning[t.nummer];
-  if (!inl) stopp(`${t.mapp}: inget "## Tema ${t.nummer} · …" i ${TEMASIDOR}`);
+  if (!inl) stopp(`${t.mapp}: inget "## Tema ${t.nummer} · …" i ${kallfil(t)}`);
   if (inl.titel !== t.titel) stopp(`${t.mapp}: källans titel "${inl.titel}" är inte temats "${t.titel}"`);
   const rubriker = inl.delar.map(d => d.rubrik.split('.')[0]).join(',');
   if (rubriker !== '1,2,3') stopp(`${t.mapp}: delarna är ${rubriker}, väntade 1, 2 och 3`);
@@ -79,7 +81,7 @@ Bok.delkapitel({
   nivaer: [],
   flikar: false,
 
-  // INLEDNING – ur doc/leveranser/plugg/${TEMASIDOR}, ordagrant. Motorn ritar den direkt efter korten.
+  // INLEDNING – ur doc/leveranser/plugg/${kallfil(t)}, ordagrant. Motorn ritar den direkt efter korten.
   inledning: {
     delar: [
 ${delar}

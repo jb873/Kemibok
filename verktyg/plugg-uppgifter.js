@@ -64,6 +64,13 @@ const MODELL = {
   'kort svar': ['Förklara'], 'resonera': ['Resonera'], 'hypotes och planera': ['Hypotes', 'Planera'], 'planera': ['Planera'],
   'utvärdera': ['Utvärdera'], 'räkna och förklara': ['Räkna', 'Förklara'], 'flerval med kromatogram och förklara': ['Förklara'],
   'beskriv': ['Förklara'], 'jämför': ['Förklara'], 'flerval och förklara': ['Förklara'],   // NP-uppgifternas typer
+  // Organisk kemi (arbetsordern Plugg-Organisk 2026-12-25, svarstyperna per uppgift). Källkritik har inget eget avsnitt i
+  // skrivmodellen och blir Resonera, som ordern säger. NP:s "söka information" är ett kort svar och får Förklara.
+  'flerval + förklara': ['Förklara'], 'förklara möjlighet och risk': ['Förklara'], 'förklara med bild': ['Förklara'],
+  'förklara levnadsvillkor': ['Förklara'], 'söka information': ['Förklara'],
+  'resonera med faktaruta': ['Resonera'], 'förklara och resonera': ['Resonera'], 'källkritik': ['Resonera'],
+  'argumenterande text': ['Resonera'], 'argumentera, kort text': ['Resonera'], 'argumentera (kort text)': ['Resonera'],
+  'hypotes': ['Hypotes'],
 };
 // Uppgifter med två delar av olika slag (temats mapp → uppgiftens nummer)
 const SARSKILT = {
@@ -128,16 +135,21 @@ function lasBedomning(text) {
   for (const bit of text.split(/^\*\*Bedömning( [a-z])?\*\*.*$/m).reduce((a, x, i, all) => (i % 2 ? a.push([x ? x.trim() : '', all[i + 1]]) : 0, a), [])) {
     const [del, kropp] = bit, nivaer = {}, punkter = [];
     let facit = null, iPunkter = false;
-    const facitAlla = [];
+    const facitAlla = [], radDelar = {};
     for (const r of kropp.split('\n')) {
       let m;
       if ((m = r.match(/^- (E|C|A): (.+)$/))) { nivaer[m[1]] = m[2].trim(); iPunkter = false; }
+      // Organisk kemi: delad bedömning på raderna ("- a E: …", "- b C: …") i stället för "**Bedömning a**"
+      else if ((m = r.match(/^- ([a-z]) (E|C|A): (.+)$/))) { (radDelar[m[1]] = radDelar[m[1]] || {})[m[2]] = m[3].trim(); iPunkter = false; }
       else if ((m = r.match(/^- Facit( [a-z])?: (.+)$/))) { facit = facit || m[2].trim(); facitAlla.push(m[2].trim()); }
       else if ((m = r.match(/^- Facit [a-zåäö]+: (.+)$/))) facitAlla.push(m[1].trim());   // "Facit användning: …" (NP vt16:3)
       else if (/^- Punkter som räknas:/.test(r)) iPunkter = true;
       else if (iPunkter && (m = r.match(/^\s+- (.+)$/))) punkter.push(m[1].trim());
     }
-    delar[del] = { nivaer, facit, facitAlla, punkter };
+    // para ihop med delpoäng (Organisk Ö2-7, som NP vt14:1): facit står i nivåraden ("C: alla rätt: 1C, 2D, 3A, 4B.")
+    if (!facit) { const f = Object.values(nivaer).map(x => x.match(/\b(\d[A-Z](?:, \d[A-Z])+)\b/)).find(Boolean); if (f) { facit = f[1]; facitAlla.push(f[1]); } }
+    if (Object.keys(radDelar).length && !Object.keys(nivaer).length) Object.entries(radDelar).forEach(([d, n]) => { delar[d] = { nivaer: n, facit: null, facitAlla: [], punkter: [] }; });
+    else delar[del] = { nivaer, facit, facitAlla, punkter };
   }
   return delar;
 }
@@ -159,6 +171,38 @@ function bild(t, kod, beskrivning, kalla = BILDKALLA) {
   return { typ: 'uppgift', id: `${kod}-bild`, slag: 'bild', bild: { fil, bredd: vb ? Math.round(+vb[1]) : 0, hojd: vb ? Math.round(+vb[2]) : 0, beskrivning, kalla } };
 }
 
+/* En text eller faktaruta i uppgiften (Organisk kemi 2026-12-25: "visas som citat, som NP:s artiklar"): ett stycke där varje
+ * rad börjar med ">". Bokskalets citat och tabell (Samhällsbokens slag 'citat' och 'tabell', lasStimulus i Samhällsbokens
+ * uppgifter-gemensamt.js). En fetstilt första rad är rubriken; ">" ensam skiljer stycken; rader i följd som börjar med "- "
+ * är en lista; en sista rad "Källa: …" är källraden. Är resten en markdowntabell blir det en tabell med rubriken. */
+function lasCitat(stycke, id) {
+  const r = stycke.split('\n').map(x => x.replace(/^>\s?/, '').trim()), rubrik = /^\*\*[^*]+\*\*$/.test(r[0]) ? r[0].slice(2, -2) : null;
+  const kropp = (rubrik ? r.slice(1) : r);
+  const tab = kropp.filter(Boolean);
+  if (tab.length > 1 && tab.every(x => /^\|/.test(x))) {
+    const rader = tab.filter(x => !/^\|[\s|:-]+\|$/.test(x)).map(x => x.replace(/^\||\|$/g, '').split('|').map(c => c.trim()));
+    kolla(rader.length > 1 && rader.every(x => x.length === rader[0].length), `${id}: tabellens rader har olika många celler`);
+    return { block: Object.assign({ typ: 'uppgift', id: `${id}-tabell`, slag: 'tabell' }, rubrik ? { rubrik: stil(rubrik) } : {},
+      { rubriker: rader[0].map(stil), rader: rader.slice(1).map(x => x.map(stil)) }),
+      prompt: [].concat(rubrik ? [ren(rubrik)] : [], rader.map(x => x.map(ren).join(' | '))).join('\n') };
+  }
+  const st = [];
+  let ny = true;
+  for (const x of kropp) {
+    if (!x) { ny = true; continue; }
+    if (/^- /.test(x)) { if (!ny && Array.isArray(st[st.length - 1])) st[st.length - 1].push(x.slice(2)); else st.push([x.slice(2)]); }
+    else if (!ny && typeof st[st.length - 1] === 'string') st[st.length - 1] += ' ' + x;
+    else st.push(x);
+    ny = false;
+  }
+  const kalla = st.length > 1 && typeof st[st.length - 1] === 'string' && /^Källa: /.test(st[st.length - 1]) ? st.pop() : null;
+  kolla(st.length, `${id}: ett citat utan text`);
+  const listText = x => Array.isArray(x) ? x.map(p => `- ${ren(p)}`).join('\n') : ren(x);
+  return { block: Object.assign({ typ: 'uppgift', id: `${id}-citat`, slag: 'citat' }, rubrik ? { rubrik: stil(rubrik) } : {},
+    { rader: st.map(x => Array.isArray(x) ? x.map(stil) : stil(x)) }, kalla ? { kalla: stil(kalla) } : {}),
+    prompt: [].concat(rubrik ? [ren(rubrik)] : [], st.map(listText), kalla ? [ren(kalla)] : []).join('\n') };
+}
+
 const bokstav = s => s.charCodeAt(0) - 65;
 
 function bygg(t, bok) {
@@ -169,7 +213,7 @@ function bygg(t, bok) {
   const bitar = md.split(/\n## Uppgift (\d+) · (.+)\n/).slice(1), uppgifter = [];
   for (let i = 0; i < bitar.length; i += 3) uppgifter.push({ nr: +bitar[i], titel: bitar[i + 1].trim(), kropp: bitar[i + 2].split(/\n---\s*(\n|$)/)[0] });
   kolla(uppgifter.every((u, k) => u.nr === k + 1), `${path.basename(bok.kalla)}: uppgifterna är inte numrerade 1, 2, 3 …`);
-  const prefix = `kemi-plugg-${bok.np ? 'np-' : ''}${t.mapp.replace('materia-', 'm')}`, avsnitt = [], saknadeBilder = [], bedomText = [];
+  const prefix = `kemi-plugg-${bok.np ? 'np-' : ''}${t.mapp.replace('materia-', 'm').replace('organisk-', 'o')}`, avsnitt = [], saknadeBilder = [], bedomText = [];
   const raknat = {};
 
   for (const u of uppgifter) {
@@ -187,6 +231,7 @@ function bygg(t, bok) {
       const rader = s.split('\n').map(x => x.trim());
       let m;
       if (/^Typ: /.test(s)) continue;                                        // anteckning, inte elevtext
+      if (rader.every(x => /^>/.test(x))) { const c = lasCitat(s, id); block.push(c.block); prompt.push(c.prompt); continue; }
       if ((m = s.match(/^Ordbank: (.+)$/))) { ordbank = m[1].split(' · ').map(x => x.trim()); continue; }
       if (/\[lucka \d+\]/.test(s)) { luckrad = rader.join(' '); luckrader = rader; continue; }
       if (bok.np && (m = s.match(/^Källa: (.+)$/))) { kallrad = m[1].trim(); block.push({ typ: 'text', text: s }); }
@@ -301,7 +346,7 @@ function bygg(t, bok) {
     const forst = block.findIndex(b => b.typ === 'uppgift' && b.slag !== 'bild');
     for (let k = block.length - 1; k > forst; k--) if (block[k].slag === 'bild') block.splice(forst, 0, ...block.splice(k, 1));
     for (const b of block) delete b.del;
-    for (const b of block) if (b.typ === 'uppgift' && b.rader) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));
+    for (const b of block) if (b.typ === 'uppgift' && b.rader && !/^(citat|tabell)$/.test(b.slag)) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));
     raknat[slag] = (raknat[slag] || 0) + 1;
     avsnitt.push(Object.assign({ id: `uppgift-${u.nr}`, titel: u.titel }, /^(flerval|kryss)$/.test(slag) ? { till: 'vanster' } : {}, { block }));
   }
@@ -315,7 +360,7 @@ function bygg(t, bok) {
 
 const iNp = ARG.indexOf('--np'), NPMAPP = iNp >= 0 ? ARG[iNp + 1] : null;
 const bocker = t => [{ kalla: path.join(LEV, t.ova), namn: 'doc/leveranser/plugg/' + t.ova, ut: 'ovningar.js' }]
-  .concat(NPMAPP ? [{ kalla: path.join(NPMAPP, `NP-Materia-${t.nummer}.md`), namn: `NP-Materia-${t.nummer}.md (avskrift ur NP Kemi, ligger inte i repot)`, ut: 'nationella-prov.js', np: true }] : []);
+  .concat(NPMAPP ? [{ kalla: path.join(NPMAPP, t.np || `NP-Materia-${t.nummer}.md`), namn: `${t.np || `NP-Materia-${t.nummer}.md`} (avskrift ur NP Kemi, ligger inte i repot)`, ut: 'nationella-prov.js', np: true }] : []);
 const utfall = [];
 for (const t of TEMAN) for (const bok of bocker(t)) {
   const r = bygg(t, bok), ut = path.join(mappAv(t), 'innehall', bok.ut), rel = path.relative(ROT, ut).replace(/\\/g, '/');
