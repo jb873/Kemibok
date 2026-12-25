@@ -895,7 +895,7 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "uppgift-14",
-   "titel": "DNA:s funktion",
+   "titel": "DNA och levnadsvillkor",
    "block": [
     {
      "typ": "text",
@@ -941,20 +941,10 @@ Bok.niva('repetitionsbok', {
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
-    }
-   ]
-  },
-  {
-   "id": "uppgift-15",
-   "titel": "DNA-kunskap och levnadsvillkor",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Källa: NP kemi vt 2014, delprov A1, uppgift 9b"
     },
     {
      "typ": "text",
-     "text": "1953 lyckades forskarna James Watson och Francis Crick bestämma DNA-molekylens struktur. Det gjorde det möjligt att även börja förstå DNA-molekylens funktion."
+     "text": "Källa: NP kemi vt 2014, delprov A1, uppgift 9b"
     },
     {
      "typ": "text",
@@ -1160,35 +1150,61 @@ Bok.niva('repetitionsbok', {
      ]
     },
     {
+     "typ": "text",
+     "text": "*Faktablad*"
+    },
+    {
      "typ": "uppgift",
-     "id": "kemi-plugg-np-o2-u18-tabell",
-     "slag": "tabell",
-     "rubrik": "Faktablad",
-     "rubriker": [
-      "Aspekter",
-      "Protein",
-      "Fett",
-      "Kolhydrater"
-     ],
+     "id": "kemi-plugg-np-o2-u18-citat",
+     "slag": "citat",
+     "rubrik": "Protein",
      "rader": [
+      "Energiinnehåll: 17 kJ/g",
+      "Uppbyggnad och funktion i kroppen:",
       [
-       "Energiinnehåll",
-       "17 kJ/g",
-       "37 kJ/g",
-       "17 kJ/g"
+       "Uppbyggda som långa kedjor av aminosyror. Kroppen kan tillverka 12 av 20 aminosyror, resten måste vi inta via födan.",
+       "Fungerar som enzymer, hormoner och byggmaterial i kroppen.",
+       "Fungerar som försvarsprotein och transportprotein i kroppen.",
+       "Används som energikälla vid brist på kolhydrater eller fett.",
+       "Fysisk aktivitet ökar proteinomsättningen i musklerna."
       ],
+      "Näringsämnena finns till exempel i … animaliska livsmedel som kött, fisk och ägg samt i vegetabiliska livsmedel som ärtor, bönor och spannmål."
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-np-o2-u18-2-citat",
+     "slag": "citat",
+     "rubrik": "Fett",
+     "rader": [
+      "Energiinnehåll: 37 kJ/g",
+      "Uppbyggnad och funktion i kroppen:",
       [
-       "Uppbyggnad och funktion i kroppen",
-       "Uppbyggda som långa kedjor av aminosyror. Kroppen kan tillverka 12 av 20 aminosyror, resten måste vi inta via födan.<br>Fungerar som enzymer, hormoner och byggmaterial i kroppen.<br>Fungerar som försvarsprotein och transportprotein i kroppen.<br>Används som energikälla vid brist på kolhydrater eller fett.<br>Fysisk aktivitet ökar proteinomsättningen i musklerna.",
-       "Behövs för att bygga upp celler, tillverka hormoner och ta upp vitaminer i kroppen.<br>Används som energikälla vid brist på kolhydrater.<br>Förekommer som mättade och omättade fetter.<br>Essentiella (nödvändiga) fettsyror i fett, som omega 3 och omega 6 finns i omättat fett.<br>Se diagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel.",
-       "Byggs upp av enkla och sammansatta sockerarter.<br>Finns som snabba och långsamma kolhydrater.<br>Fungerar som bränsle för cellerna i kroppen.<br>Lagras som lättillgänglig energi i kroppens muskler.<br>Bra för tarmarnas funktion."
+       "Behövs för att bygga upp celler, tillverka hormoner och ta upp vitaminer i kroppen.",
+       "Används som energikälla vid brist på kolhydrater.",
+       "Förekommer som mättade och omättade fetter.",
+       "Essentiella (nödvändiga) fettsyror i fett, som omega 3 och omega 6 finns i omättat fett.",
+       "Se diagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel."
       ],
+      "Näringsämnena finns till exempel i … smör, rapsolja, avokado och nötter."
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-np-o2-u18-3-citat",
+     "slag": "citat",
+     "rubrik": "Kolhydrater",
+     "rader": [
+      "Energiinnehåll: 17 kJ/g",
+      "Uppbyggnad och funktion i kroppen:",
       [
-       "Näringsämnena finns till exempel i…",
-       "… animaliska livsmedel som kött, fisk och ägg samt i vegetabiliska livsmedel som ärtor, bönor och spannmål.",
-       "… smör, rapsolja, avokado och nötter.",
-       "… bröd, mjöl, gryn, fullkornspasta, potatis, frukt, grönsaker och baljväxter."
-      ]
+       "Byggs upp av enkla och sammansatta sockerarter.",
+       "Finns som snabba och långsamma kolhydrater.",
+       "Fungerar som bränsle för cellerna i kroppen.",
+       "Lagras som lättillgänglig energi i kroppens muskler.",
+       "Bra för tarmarnas funktion."
+      ],
+      "Näringsämnena finns till exempel i … bröd, mjöl, gryn, fullkornspasta, potatis, frukt, grönsaker och baljväxter."
      ]
     },
     {
@@ -1236,7 +1252,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nKostråd för god hälsa\n\nDet finns idag ett stort intresse för kost och hälsa. I media förs diskussioner om kostvanor och vad god hälsa handlar om. Diskussionerna ger olika signaler om vilken fördelning av näringsämnena protein, fett och kolhydrater som bidrar till en god kostvana och i sin tur bidrar till god hälsa.\n\nDu följer en hälsoblogg. Bloggaren diskuterar olika kostråd. Bloggaren ger sin rekommendation av hur en fördelning av näringsämnena protein, fett och kolhydrater i kosten bör se ut.\n\nDin uppgift är att skriva ett inlägg på hälsobloggen där du håller med bloggaren eller rekommenderar en annan fördelning av näringsämnena protein, fett och kolhydrater i kosten.\n\nDu ska i inlägget:\n\n- Ta ställning\nRekommendera en fördelning av näringsämnena protein, fett och kolhydrater i kosten.\n- Använda informationen ur faktabladet\nUppge fördelar och nackdelar med de olika näringsämnena utifrån de tre aspekterna: energiinnehåll, uppbyggnad och funktion i kroppen samt näringsämnena finns till exempel i…\n- Använda dina kemikunskaper\nResonera kring fördelarna och nackdelarna med de tre näringsämnena.\n- Anpassa din text\nBeskriv tydligt för bloggaren varför den fördelning du rekommenderar är den bästa.\n\nFaktablad\nAspekter | Protein | Fett | Kolhydrater\nEnergiinnehåll | 17 kJ/g | 37 kJ/g | 17 kJ/g\nUppbyggnad och funktion i kroppen | Uppbyggda som långa kedjor av aminosyror. Kroppen kan tillverka 12 av 20 aminosyror, resten måste vi inta via födan.<br>Fungerar som enzymer, hormoner och byggmaterial i kroppen.<br>Fungerar som försvarsprotein och transportprotein i kroppen.<br>Används som energikälla vid brist på kolhydrater eller fett.<br>Fysisk aktivitet ökar proteinomsättningen i musklerna. | Behövs för att bygga upp celler, tillverka hormoner och ta upp vitaminer i kroppen.<br>Används som energikälla vid brist på kolhydrater.<br>Förekommer som mättade och omättade fetter.<br>Essentiella (nödvändiga) fettsyror i fett, som omega 3 och omega 6 finns i omättat fett.<br>Se diagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel. | Byggs upp av enkla och sammansatta sockerarter.<br>Finns som snabba och långsamma kolhydrater.<br>Fungerar som bränsle för cellerna i kroppen.<br>Lagras som lättillgänglig energi i kroppens muskler.<br>Bra för tarmarnas funktion.\nNäringsämnena finns till exempel i… | … animaliska livsmedel som kött, fisk och ägg samt i vegetabiliska livsmedel som ärtor, bönor och spannmål. | … smör, rapsolja, avokado och nötter. | … bröd, mjöl, gryn, fullkornspasta, potatis, frukt, grönsaker och baljväxter.\n\nDiagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) Eleven rekommenderar en fördelning av näringsämnena.\nb) Eleven uppger en fördel och en nackdel för alla näringsämnena. Sammantaget berörs alla tre av faktabladets aspekter.\nc) Elevtexten innehåller två resonemangskedjor i två led utifrån två av faktabladets aspekter.\nd) Elevtexten är saklig, relevant och delvis beskriven med ett naturvetenskapligt språk.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nKostråd för god hälsa\n\nDet finns idag ett stort intresse för kost och hälsa. I media förs diskussioner om kostvanor och vad god hälsa handlar om. Diskussionerna ger olika signaler om vilken fördelning av näringsämnena protein, fett och kolhydrater som bidrar till en god kostvana och i sin tur bidrar till god hälsa.\n\nDu följer en hälsoblogg. Bloggaren diskuterar olika kostråd. Bloggaren ger sin rekommendation av hur en fördelning av näringsämnena protein, fett och kolhydrater i kosten bör se ut.\n\nDin uppgift är att skriva ett inlägg på hälsobloggen där du håller med bloggaren eller rekommenderar en annan fördelning av näringsämnena protein, fett och kolhydrater i kosten.\n\nDu ska i inlägget:\n\n- Ta ställning\nRekommendera en fördelning av näringsämnena protein, fett och kolhydrater i kosten.\n- Använda informationen ur faktabladet\nUppge fördelar och nackdelar med de olika näringsämnena utifrån de tre aspekterna: energiinnehåll, uppbyggnad och funktion i kroppen samt näringsämnena finns till exempel i…\n- Använda dina kemikunskaper\nResonera kring fördelarna och nackdelarna med de tre näringsämnena.\n- Anpassa din text\nBeskriv tydligt för bloggaren varför den fördelning du rekommenderar är den bästa.\n\nFaktablad\n\nProtein\nEnergiinnehåll: 17 kJ/g\nUppbyggnad och funktion i kroppen:\n- Uppbyggda som långa kedjor av aminosyror. Kroppen kan tillverka 12 av 20 aminosyror, resten måste vi inta via födan.\n- Fungerar som enzymer, hormoner och byggmaterial i kroppen.\n- Fungerar som försvarsprotein och transportprotein i kroppen.\n- Används som energikälla vid brist på kolhydrater eller fett.\n- Fysisk aktivitet ökar proteinomsättningen i musklerna.\nNäringsämnena finns till exempel i … animaliska livsmedel som kött, fisk och ägg samt i vegetabiliska livsmedel som ärtor, bönor och spannmål.\n\nFett\nEnergiinnehåll: 37 kJ/g\nUppbyggnad och funktion i kroppen:\n- Behövs för att bygga upp celler, tillverka hormoner och ta upp vitaminer i kroppen.\n- Används som energikälla vid brist på kolhydrater.\n- Förekommer som mättade och omättade fetter.\n- Essentiella (nödvändiga) fettsyror i fett, som omega 3 och omega 6 finns i omättat fett.\n- Se diagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel.\nNäringsämnena finns till exempel i … smör, rapsolja, avokado och nötter.\n\nKolhydrater\nEnergiinnehåll: 17 kJ/g\nUppbyggnad och funktion i kroppen:\n- Byggs upp av enkla och sammansatta sockerarter.\n- Finns som snabba och långsamma kolhydrater.\n- Fungerar som bränsle för cellerna i kroppen.\n- Lagras som lättillgänglig energi i kroppens muskler.\n- Bra för tarmarnas funktion.\nNäringsämnena finns till exempel i … bröd, mjöl, gryn, fullkornspasta, potatis, frukt, grönsaker och baljväxter.\n\nDiagram. Procentuell fördelning av fettsyror i 100 gram av olika livsmedel.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) Eleven rekommenderar en fördelning av näringsämnena.\nb) Eleven uppger en fördel och en nackdel för alla näringsämnena. Sammantaget berörs alla tre av faktabladets aspekter.\nc) Elevtexten innehåller två resonemangskedjor i två led utifrån två av faktabladets aspekter.\nd) Elevtexten är saklig, relevant och delvis beskriven med ett naturvetenskapligt språk.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -1266,7 +1282,7 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/np-vt19-14.svg",
       "bredd": 440,
-      "hojd": 200,
+      "hojd": 232,
       "beskrivning": "Två cirkeldiagram bredvid varandra med rubrikerna ”Kostråd 1” och ”Kostråd 2”. Sektorerna har samma färger som faktarutorna under: vit = kolhydrater, ljust lila med rutmönster (korsstreckad) = fett, mörkare lila (helfärgad) = protein. Diagrammen har ingen teckenförklaring. Kostråd 1: vit sektor ”25 %” (övre vänstra kvadranten), helfärgad lila sektor ”10 %” (vänster, under den vita) och rutmönstrad sektor ”65 %” (resten). Kostråd 2: vit sektor ”50 %” (vänstra halvan), rutmönstrad sektor ”25 %” (övre högra kvadranten) och helfärgad lila sektor ”25 %” (nedre högra kvadranten).",
       "kalla": "Modellen ritad efter nationella provet i kemi vt 2019, delprov A2, uppgift 14"
      }

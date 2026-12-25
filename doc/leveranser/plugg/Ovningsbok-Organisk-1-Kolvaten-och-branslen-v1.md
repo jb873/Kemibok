@@ -173,7 +173,7 @@ Använd kunskaper om molekyler för att förklara varför kokpunkten stiger när
 
 Plastpåsar tillverkas av polyeten. Bilden visar etenmolekyler och en del av en polyetenmolekyl.
 
-[BILD ÖO1-8: till vänster fyra etenmolekyler med dubbelbindning; pil; till höger en lång kedja av kolatomer med bara enkelbindningar och väteatomer]
+[BILD ÖO1-8: överst fyra etenmolekyler med dubbelbindning; pil nedåt; under den en lång kedja av kolatomer med bara enkelbindningar och väteatomer]
 
 Använd kunskaper om bindningar för att förklara hur polyeten bildas av eten.
 

@@ -287,30 +287,28 @@ Bok.niva('repetitionsbok', {
      "slag": "oppen",
      "skrivmodell": [
       {
-       "rubrik": "Resonera",
-       "vad": "möjligheter och risker",
+       "rubrik": "Källkritik",
+       "vad": "granska en text",
        "punkter": [
         {
-         "text": "Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel."
+         "text": "*Sök information:* skriv vad texten säger, med egna ord. Ta bara med det som står i texten."
         },
         {
-         "text": "Varje stycke har tre steg:",
+         "text": "*Trovärdighet:* granska texten utifrån minst två perspektiv, ett stycke för varje:",
          "under": [
-          "*Påstående:* vad möjligheten eller risken är.",
-          "*Förklaring:* varför, med kemi.",
-          "*Följd:* vad det leder till."
+          "*Avsändare:* vem som har skrivit texten, och om avsändaren kan mycket om ämnet.",
+          "*Syfte:* om avsändaren vill informera, eller sälja något eller övertyga.",
+          "*Tidpunkt:* när texten skrevs, och om det kan ha kommit ny kunskap sedan dess.",
+          "*Hänvisning till forskning:* om det står varifrån uppgifterna kommer, så att de går att kontrollera."
          ]
         },
         {
-         "text": "Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället."
-        },
-        {
-         "text": "Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför."
+         "text": "Förklara i varje stycke hur perspektivet påverkar om du kan lita på texten."
         }
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nLeo hittar den här texten på nätet.\n\nGrafen – materialet som förändrar allt\nPublicerad på Framtidsbloggen, mars 2019. Skriven av GrafenTech AB, som säljer grafen till industrin.\nGrafen är ett lager av kolatomer, bara en atom tjockt. Atomerna sitter i ett mönster av sexhörningar. Grafen är starkare än stål och leder elektrisk ström mycket bra.\nSnart kommer grafen att finnas i allt omkring oss. Mobiler med grafen kan böjas utan att gå sönder, och batterier med grafen laddas på några sekunder. Inom fem år kommer grafen att ha ersatt nästan all plast.\nForskare är överens om att grafen är helt ofarligt. Därför finns det ingen anledning att vänta. Kontakta oss för att beställa grafen till ditt företag.\n\na) Sök naturvetenskaplig information i texten och ge ett exempel på hur grafen kan vara användbart.\n\nb) Resonera kring textens trovärdighet utifrån två olika källkritiska perspektiv.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) ett exempel ur texten, till exempel böjbara mobiler eller batterier, eller att grafen leder ström.\nb) två perspektiv med motivering. Perspektiven är avsändare, syfte, tidpunkt och hänvisning till forskning. Exempel: texten säger att forskare är överens, men hänvisar inte till någon forskning; texten är från 2019, och påståendet om fem år har redan passerat.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nLeo hittar den här texten på nätet.\n\nGrafen – materialet som förändrar allt\nPublicerad på Framtidsbloggen, mars 2019. Skriven av GrafenTech AB, som säljer grafen till industrin.\nGrafen är ett lager av kolatomer, bara en atom tjockt. Atomerna sitter i ett mönster av sexhörningar. Grafen är starkare än stål och leder elektrisk ström mycket bra.\nSnart kommer grafen att finnas i allt omkring oss. Mobiler med grafen kan böjas utan att gå sönder, och batterier med grafen laddas på några sekunder. Inom fem år kommer grafen att ha ersatt nästan all plast.\nForskare är överens om att grafen är helt ofarligt. Därför finns det ingen anledning att vänta. Kontakta oss för att beställa grafen till ditt företag.\n\na) Sök naturvetenskaplig information i texten och ge ett exempel på hur grafen kan vara användbart.\n\nb) Resonera kring textens trovärdighet utifrån två olika källkritiska perspektiv.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) ett exempel ur texten, till exempel böjbara mobiler eller batterier, eller att grafen leder ström.\nb) två perspektiv med motivering. Perspektiven är avsändare, syfte, tidpunkt och hänvisning till forskning. Exempel: texten säger att forskare är överens, men hänvisar inte till någon forskning; texten är från 2019, och påståendet om fem år har redan passerat.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nKällkritik (granska en text)\n- Sök information: skriv vad texten säger, med egna ord. Ta bara med det som står i texten.\n- Trovärdighet: granska texten utifrån minst två perspektiv, ett stycke för varje:\n  - Avsändare: vem som har skrivit texten, och om avsändaren kan mycket om ämnet.\n  - Syfte: om avsändaren vill informera, eller sälja något eller övertyga.\n  - Tidpunkt: när texten skrevs, och om det kan ha kommit ny kunskap sedan dess.\n  - Hänvisning till forskning: om det står varifrån uppgifterna kommer, så att de går att kontrollera.\n- Förklara i varje stycke hur perspektivet påverkar om du kan lita på texten.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -451,8 +449,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo1-8.svg",
       "bredd": 440,
-      "hojd": 256,
-      "beskrivning": "till vänster fyra etenmolekyler med dubbelbindning; pil; till höger en lång kedja av kolatomer med bara enkelbindningar och väteatomer",
+      "hojd": 190,
+      "beskrivning": "överst fyra etenmolekyler med dubbelbindning; pil nedåt; under den en lång kedja av kolatomer med bara enkelbindningar och väteatomer",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -863,7 +861,19 @@ Bok.niva('repetitionsbok', {
        "Mark",
        "Ingen åkermark behövs",
        "Åkermark behövs, mark som också kan användas till mat"
-      ],
+      ]
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-o1-u15-tabell-2",
+     "slag": "tabell",
+     "rubriker": [
+      "",
+      "Fossil diesel",
+      "RME"
+     ],
+     "rader": [
       [
        "Energi vid tillverkningen",
        "Olja utvinns, transporteras och raffineras",

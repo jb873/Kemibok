@@ -155,7 +155,10 @@ function rakModell(x0, y, lista, L, LV) {
 // Lägena avlästa ur provsidan (bildpunkter på sidan, 1623 breda) och skalade med 0,39; teckenförklaringen till vänster i
 // provets ordning och stavning (gemener). Inga namn eller formler i bilden.
 {
-  const s = 0.39, X = x => 8 + (x - 316) * s, Y = y => 6 + (y - 1245) * s, RR = { H: 3.6, C: 5.6, N: 5.4, O: 5.2, S: 6.4 }, HH = 182;
+  // Molekylerna förstorade 1,5 gånger kring sin mittatom och kulorna 1,35 gånger (Joachim 2026-12-25: väteatomerna var
+  // svåra att se); lägena och bokstäverna som i provet. Teckenförklaringens kulor och radavstånd 1,25 gånger.
+  const s = 0.39, X = x => 8 + (x - 316) * s, Y = y => 6 + (y - 1245) * s, K = 1.5, RR0 = { H: 3.6, C: 5.6, N: 5.4, O: 5.2, S: 6.4 }, HH = 190;
+  const RR = Object.fromEntries(Object.entries(RR0).map(([t, r]) => [t, Math.round(r * 135) / 100]));
   const MOD = {
     A: { c: ['C', 677, 1388], at: [['H', 677, 1348, 0], ['H', 637, 1388, 0], ['H', 677, 1428, 0], ['O', 715, 1388, 0], ['H', 731, 1428, 4]] },
     B: { c: ['N', 982, 1388], at: [['H', 947, 1366, 0], ['H', 1016, 1368, 0], ['H', 982, 1428, 0]] },
@@ -167,13 +170,13 @@ function rakModell(x0, y, lista, L, LV) {
   // koldioxiden och mellan S och de två syreatomerna utan väte i svavelsyran.
   let ut = '';
   for (const [id, d] of Object.entries(MOD)) {
-    const m = molekylData(), c = m.atom(d.c[0], X(d.c[1]), Y(d.c[2]));
-    d.at.forEach(([t, x, y, b, n]) => { const i = m.atom(t, X(x), Y(y)); m.bind(b ? b : c, i, n || 1); });
+    const m = molekylData(), cx = X(d.c[1]), cy = Y(d.c[2]), c = m.atom(d.c[0], cx, cy);
+    d.at.forEach(([t, x, y, b, n]) => { const i = m.atom(t, cx + K * (X(x) - cx), cy + K * (Y(y) - cy)); m.bind(b ? b : c, i, n || 1); });
     ut += ritaModell(m, id, `data-ruta="${id}" data-enhet="${id}"`, RR);
   }
   [['A', 637, 1265], ['B', 945, 1265], ['C', 1252, 1265], ['D', 637, 1542], ['E', 945, 1542]].forEach(([b, x, y]) => { ut += bokstav(X(x), Y(y) + 7, b + '.'); });
-  [['O', 1328, '= syreatom'], ['C', 1375, '= kolatom'], ['H', 1418, '= väteatom'], ['S', 1460, '= svavelatom'], ['N', 1502, '= kväveatom']].forEach(([t, y, s_]) => {
-    ut += cirkel(X(330), Y(y), RR[t] + 0.6, KF[t], INK, 0.8, `data-forklaring="${t}"`) + txt(X(330) + 12, Y(y) + 5, s_, 'font-size="14" text-anchor="start"'); });
+  [['O', '= syreatom'], ['C', '= kolatom'], ['H', '= väteatom'], ['S', '= svavelatom'], ['N', '= kväveatom']].forEach(([t, s_], k) => { const y = Y(1328) + k * 21;
+    ut += cirkel(X(330), y, Math.round((RR0[t] + 0.6) * 125) / 100, KF[t], INK, 0.8, `data-forklaring="${t}"`) + txt(X(330) + 14, y + 5, s_, 'font-size="14" text-anchor="start"'); });
   S1.skriv('np-vt13-8.svg', W, HH, 'Kulmodeller av fem föreningar A–E och en teckenförklaring: röd kula syreatom, svart kolatom, vit väteatom, gul svavelatom och blå kväveatom', ut);
 }
 
@@ -366,9 +369,9 @@ const blad = (x, y, v, L, b) => { const u = [Math.cos(rad(v)), Math.sin(rad(v))]
 
 // ---------- cirkeldiagrammen (vt14-10a, vt19-14) ----------
 // Sektorerna med vinklar i grader (0 = höger, medurs); varje sektor bär data-sektor och data-andel, och data-fran/data-till.
-const sektor = (c, R, v0, v1, fyll, namn, andel, extra = '') => {
+const sektor = (c, R, v0, v1, fyll, namn, andel, extra = '', kant = INK) => {
   const p = v => [c[0] + R * Math.cos(rad(v)), c[1] + R * Math.sin(rad(v))], [x0, y0] = p(v0), [x1, y1] = p(v1);
-  return `  <path d="M${r2(c[0])} ${r2(c[1])}L${r2(x0)} ${r2(y0)}A${R} ${R} 0 ${v1 - v0 > 180 ? 1 : 0} 1 ${r2(x1)} ${r2(y1)}Z" fill="${fyll}" stroke="${INK}" stroke-width="1" stroke-linejoin="round" data-sektor="${namn}" data-andel="${andel}" data-fran="${v0}" data-till="${v1}" ${extra}/>\n`;
+  return `  <path d="M${r2(c[0])} ${r2(c[1])}L${r2(x0)} ${r2(y0)}A${R} ${R} 0 ${v1 - v0 > 180 ? 1 : 0} 1 ${r2(x1)} ${r2(y1)}Z" fill="${fyll}" stroke="${kant}" stroke-width="1" stroke-linejoin="round" data-sektor="${namn}" data-andel="${andel}" data-fran="${v0}" data-till="${v1}" ${extra}/>\n`;
 };
 // korsstreck i en sektor (högst 180°): linjerna i ±45°, klippta mot cirkeln och sektorns två kanter (ingen clipPath)
 function korsstreck(c, R, v0, v1, steg, farg) {
@@ -422,19 +425,30 @@ const NP14_10B = { varden: { lax: [41.9, 26.0, 22.3, 9.7], mjolk: [22.9, 1.9, 65
 }
 
 // ---------- vt19:14. Kostråd 1 och Kostråd 2 ----------
-// Sektorerna som i provet: kolhydrater vita, fett ljust med lila rutmönster (korsstreck), protein helfärgat lila. Ingen
-// teckenförklaring (provet har ingen; färgerna knyter an till faktarutorna under diagrammen i provet).
+// Sektorerna som i provet: kolhydrater vita, fett ljust med lila rutmönster (korsstreck), protein helfärgat lila. Provet har
+// ingen teckenförklaring: färgerna knyter an till de färgade faktarutorna, som i boken är citat utan färg. Därför en
+// teckenförklaring under diagrammen (Joachim 2026-12-25, fråga 4 (a)), ritad som i vt14:10b: en ruta 15 × 11 och texten.
 {
-  const HH = 200, R = 80, C1 = [110, 110], C2 = [330, 110];
-  const fett = (c, v0, v1, andel, del) => sektor(c, R, v0, v1, JM, 'fett', andel, del ? 'data-delsektor="1"' : '') + korsstreck(c, R, v0, v1, 6, LILA);
+  const HH = 232, R = 80, C1 = [110, 110], C2 = [330, 110];
+  const fett = (c, v0, v1, andel, del, kant = INK) => sektor(c, R, v0, v1, JM, 'fett', andel, del ? 'data-delsektor="1"' : '', kant) + korsstreck(c, R, v0, v1, 6, LILA);
+  // fettet i Kostråd 1 (234°) ritas i två delar (korsstrecket klarar högst 180°): delarna utan kant och en gemensam
+  // kontur, så att skarven vid 54° inte ser ut som en egen sektor
+  const kontur = (c, v0, v1) => { const p = v => [c[0] + R * Math.cos(rad(v)), c[1] + R * Math.sin(rad(v))], [x0, y0] = p(v0), [x1, y1] = p(v1);
+    return `  <path d="M${r2(c[0])} ${r2(c[1])}L${r2(x0)} ${r2(y0)}A${R} ${R} 0 ${v1 - v0 > 180 ? 1 : 0} 1 ${r2(x1)} ${r2(y1)}Z" fill="none" stroke="${INK}" stroke-width="1" stroke-linejoin="round" data-del="kontur"/>\n`; };
   let ut = txt(C1[0], 18, 'Kostråd 1', 'font-size="16" font-weight="bold" data-rubrik="1"') + txt(C2[0], 18, 'Kostråd 2', 'font-size="16" font-weight="bold" data-rubrik="2"');
   // Kostråd 1: kolhydrater 25 % (180–270), protein 10 % (144–180), fett 65 % (−90–144, ritad i två delar)
-  ut += '  <g data-diagram="1">\n' + sektor(C1, R, 180, 270, VIT, 'kolhydrater', 25) + sektor(C1, R, 144, 180, LILA, 'protein', 10) + fett(C1, -90, 54, 65) + fett(C1, 54, 144, 65, true) + cirkel(C1[0], C1[1], R, 'none', INK, 1.4) + '  </g>\n';
+  ut += '  <g data-diagram="1">\n' + sektor(C1, R, 180, 270, VIT, 'kolhydrater', 25) + sektor(C1, R, 144, 180, LILA, 'protein', 10) + fett(C1, -90, 54, 65, false, 'none') + fett(C1, 54, 144, 65, true, 'none') + kontur(C1, -90, 144) + cirkel(C1[0], C1[1], R, 'none', INK, 1.4) + '  </g>\n';
   // Kostråd 2: kolhydrater 50 % (90–270), fett 25 % (−90–0), protein 25 % (0–90)
   ut += '  <g data-diagram="2">\n' + sektor(C2, R, 90, 270, VIT, 'kolhydrater', 50) + fett(C2, -90, 0, 25) + sektor(C2, R, 0, 90, LILA, 'protein', 25) + cirkel(C2[0], C2[1], R, 'none', INK, 1.4) + '  </g>\n';
   const t = (c, dx, dy, s) => txt(c[0] + dx, c[1] + dy + 6, s, 'font-size="16" font-weight="bold" data-andel-text="1"');
   ut += t(C1, -34, -27, '25 %') + t(C1, -50, 14, '10 %') + t(C1, 36, 13, '65 %') + t(C2, -32, 0, '50 %') + t(C2, 33, -27, '25 %') + t(C2, 32, 28, '25 %');
-  S2.skriv('np-vt19-14.svg', W, HH, 'Två cirkeldiagram. Kostråd 1: kolhydrater 25 procent, protein 10 procent och fett 65 procent. Kostråd 2: kolhydrater 50 procent, fett 25 procent och protein 25 procent', ut);
+  // teckenförklaringen: rutan för fett får samma korsstreck (steg 4), klippt mot rutan i skriptet
+  const ruta = (x, f, extra) => rekt(x, 210, 15, 11, f, `rx="2" stroke="${INK}" stroke-width="1" ${extra}`);
+  const rutstreck = x => { let s = ''; for (const g of [1, -1]) for (let o = -11; o <= 15; o += 4) { const p = []; for (let t = 0; t <= 15; t += 0.25) { const y = g > 0 ? t - o : 11 - (t - o); if (y >= 0 && y <= 11) p.push([x + t, 210 + y]); }
+    if (p.length > 1) s += linje(p[0][0], p[0][1], p[p.length - 1][0], p[p.length - 1][1], LILA, 0.8, 'data-del="rutstreck"'); } return s; };
+  [['kolhydrater', VIT, 82], ['fett', JM, 212], ['protein', LILA, 287]].forEach(([n, f, x]) => {
+    ut += ruta(x, f, `data-forklaring="${n}"`) + (n === 'fett' ? rutstreck(x) : '') + txt(x + 20, 220, n, 'font-size="14" text-anchor="start"'); });
+  S2.skriv('np-vt19-14.svg', W, HH, 'Två cirkeldiagram. Kostråd 1: kolhydrater 25 procent, protein 10 procent och fett 65 procent. Kostråd 2: kolhydrater 50 procent, fett 25 procent och protein 25 procent. Under diagrammen en teckenförklaring: vit kolhydrater, rutmönstrad fett, lila protein', ut);
 }
 
 // =====================================================================================================================
@@ -495,7 +509,7 @@ const ETIKETTER = {
   'np-vt19-15': ['Vitkål', 'Mjölksyrabakterie'],
   'np-vt14-10a': ['20%', '40%', '40%', 'Protein:', 'Kött', 'Bönor', 'Fisk', 'Kolhydrater:', 'Ris', 'Potatis', 'Fett:', 'Rapsolja', 'Smör'],
   'np-vt14-10b': ['0', '10', '20', '30', '40', '50', '60', '70', 'Lax', 'Mjölk (3% fetthalt)', 'Rapsolja', 'Enkelomättat fett', 'Fleromättat fett', 'Mättat fett', 'Övrigt fett'],
-  'np-vt19-14': ['Kostråd 1', 'Kostråd 2', '25 %', '10 %', '65 %', '50 %', '25 %', '25 %'] };
+  'np-vt19-14': ['Kostråd 1', 'Kostråd 2', '25 %', '10 %', '65 %', '50 %', '25 %', '25 %', 'kolhydrater', 'fett', 'protein'] };
 // all text i bilden ska finnas i listan (inga ord som provet inte har)
 const ALLA = {};
 for (const [S, f] of FILER) {

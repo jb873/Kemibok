@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-labelledby="t">
-  <title id="t">Två cirkeldiagram. Kostråd 1: kolhydrater 25 procent, protein 10 procent och fett 65 procent. Kostråd 2: kolhydrater 50 procent, fett 25 procent och protein 25 procent</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Två cirkeldiagram. Kostråd 1: kolhydrater 25 procent, protein 10 procent och fett 65 procent. Kostråd 2: kolhydrater 50 procent, fett 25 procent och protein 25 procent. Under diagrammen en teckenförklaring: vit kolhydrater, rutmönstrad fett, lila protein</title>
   <text x="110" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="1">Kostråd 1</text>
   <text x="330" y="18" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="2">Kostråd 2</text>
   <g data-diagram="1">
   <path d="M110 110L30 110A80 80 0 0 1 110 30Z" fill="#fff" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="kolhydrater" data-andel="25" data-fran="180" data-till="270" />
   <path d="M110 110L45.28 157.02A80 80 0 0 1 30 110Z" fill="#9b7cc4" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="protein" data-andel="10" data-fran="144" data-till="180" />
-  <path d="M110 110L110 30A80 80 0 0 1 157.02 174.72Z" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="fett" data-andel="65" data-fran="-90" data-till="54" />
+  <path d="M110 110L110 30A80 80 0 0 1 157.02 174.72Z" fill="#bfd2dc" stroke="none" stroke-width="1" stroke-linejoin="round" data-sektor="fett" data-andel="65" data-fran="-90" data-till="54" />
   <line x1="149.67" y1="40.77" x2="179.23" y2="70.33" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="134.7" y1="34.29" x2="185.71" y2="85.3" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="123.55" y1="31.63" x2="188.37" y2="96.45" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
@@ -44,7 +44,7 @@
   <line x1="149.87" y1="164.88" x2="187.72" y2="127.03" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="153.44" y1="169.79" x2="184.19" y2="139.04" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="157.51" y1="174.21" x2="174.21" y2="157.51" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
-  <path d="M110 110L157.02 174.72A80 80 0 0 1 45.28 157.02Z" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="fett" data-andel="65" data-fran="54" data-till="144" data-delsektor="1"/>
+  <path d="M110 110L157.02 174.72A80 80 0 0 1 45.28 157.02Z" fill="#bfd2dc" stroke="none" stroke-width="1" stroke-linejoin="round" data-sektor="fett" data-andel="65" data-fran="54" data-till="144" data-delsektor="1"/>
   <line x1="109.18" y1="110.6" x2="113.76" y2="115.17" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="104.27" y1="114.17" x2="136.3" y2="146.2" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="99.35" y1="117.74" x2="156.06" y2="174.44" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
@@ -74,6 +74,7 @@
   <line x1="117.1" y1="189.17" x2="146.3" y2="159.97" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="127.03" y1="187.72" x2="149.87" y2="164.88" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
   <line x1="139.04" y1="184.19" x2="153.44" y2="169.79" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="streck"/>
+  <path d="M110 110L110 30A80 80 0 1 1 45.28 157.02Z" fill="none" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-del="kontur"/>
   <circle cx="110" cy="110" r="80" fill="none" stroke="#2d4a35" stroke-width="1.4" />
   </g>
   <g data-diagram="2">
@@ -120,4 +121,22 @@
   <text x="298" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-andel-text="1">50 %</text>
   <text x="363" y="89" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-andel-text="1">25 %</text>
   <text x="362" y="144" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-andel-text="1">25 %</text>
+  <rect x="82" y="210" width="15" height="11" fill="#fff" rx="2" stroke="#2d4a35" stroke-width="1" data-forklaring="kolhydrater"/>
+  <text x="102" y="220" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">kolhydrater</text>
+  <rect x="212" y="210" width="15" height="11" fill="#bfd2dc" rx="2" stroke="#2d4a35" stroke-width="1" data-forklaring="fett"/>
+  <line x1="212" y1="217" x2="216" y2="221" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="212" y1="213" x2="220" y2="221" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="213" y1="210" x2="224" y2="221" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="217" y1="210" x2="227" y2="220" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="221" y1="210" x2="227" y2="216" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="225" y1="210" x2="227" y2="212" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="212" y1="214" x2="216" y2="210" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="212" y1="218" x2="220" y2="210" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="213" y1="221" x2="224" y2="210" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="217" y1="221" x2="227" y2="211" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="221" y1="221" x2="227" y2="215" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <line x1="225" y1="221" x2="227" y2="219" stroke="#9b7cc4" stroke-width="0.8" stroke-linecap="round" data-del="rutstreck"/>
+  <text x="232" y="220" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">fett</text>
+  <rect x="287" y="210" width="15" height="11" fill="#9b7cc4" rx="2" stroke="#2d4a35" stroke-width="1" data-forklaring="protein"/>
+  <text x="307" y="220" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">protein</text>
 </svg>

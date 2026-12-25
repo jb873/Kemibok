@@ -45,7 +45,7 @@ const fs = require('fs'), path = require('path');
 const { ROT, LEV, TEMAN, mappAv, slugg } = require('./plugg-teman.js');
 
 const ARG = process.argv.slice(2), KOLL = ARG.includes('--koll'), PROV = ARG.includes('--utan-skrivmodell');
-const MODELLFIL = path.join(LEV, 'Plugg-Kemi-skrivmodell-v1.md'), MALLFIL = path.join(LEV, 'ai-mall-kemi.txt');   // Samhällsbokens mall med de två ändringarna i Plugg-Kemi-AI-mall-andringar-v1.md
+const MODELLFIL = path.join(LEV, 'Plugg-Kemi-skrivmodell-v2.md'), MALLFIL = path.join(LEV, 'ai-mall-kemi.txt');   // Samhällsbokens mall med de två ändringarna i Plugg-Kemi-AI-mall-andringar-v1.md
 const PLATSHALLARE = '[klistras in av eleven]';
 const HJALP = 'Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.';   // Samhällsbokens rad
 const BILDKALLA = 'Bild: Kemiboken';
@@ -67,13 +67,25 @@ const MODELL = {
   'kort svar': ['Förklara'], 'resonera': ['Resonera'], 'hypotes och planera': ['Hypotes', 'Planera'], 'planera': ['Planera'],
   'utvärdera': ['Utvärdera'], 'räkna och förklara': ['Räkna', 'Förklara'], 'flerval med kromatogram och förklara': ['Förklara'],
   'beskriv': ['Förklara'], 'jämför': ['Förklara'], 'flerval och förklara': ['Förklara'],   // NP-uppgifternas typer
-  // Organisk kemi (arbetsordern Plugg-Organisk 2026-12-25, svarstyperna per uppgift). Källkritik har inget eget avsnitt i
-  // skrivmodellen och blir Resonera, som ordern säger. NP:s "söka information" är ett kort svar och får Förklara.
+  // Organisk kemi (arbetsordern Plugg-Organisk 2026-12-25, svarstyperna per uppgift). Källkritik har ett eget avsnitt i
+  // skrivmodellen v2 (Joachim 2026-12-25: ÖO1-5, ÖO2-13 och NP vt17:12b). NP:s "söka information" är ett kort svar och får
+  // Förklara. Para ihop som öppen uppgift (NP vt18:1, se OPPEN) har ingen skrivmodell.
   'flerval + förklara': ['Förklara'], 'förklara möjlighet och risk': ['Förklara'], 'förklara med bild': ['Förklara'],
   'förklara levnadsvillkor': ['Förklara'], 'söka information': ['Förklara'],
-  'resonera med faktaruta': ['Resonera'], 'förklara och resonera': ['Resonera'], 'källkritik': ['Resonera'],
+  'resonera med faktaruta': ['Resonera'], 'förklara och resonera': ['Resonera'], 'källkritik': ['Källkritik'],
   'argumenterande text': ['Resonera'], 'argumentera, kort text': ['Resonera'], 'argumentera (kort text)': ['Resonera'],
-  'hypotes': ['Hypotes'],
+  'hypotes': ['Hypotes'], 'para ihop': [],
+};
+// Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
+// matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
+const OPPEN = { 'organisk-1': [14] };
+// En tabell som är högre än sidan delas efter raden n, med samma kolumnrubriker (Joachim 2026-12-25, fråga 2 (a))
+const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3 };
+// NP-uppgifter som slås ihop till ett avsnitt, så att innehållsförteckningen ryms på sida 1 (Joachim 2026-12-25, fråga 1 (a)):
+// deluppgifter ur samma provuppgift, bara där det behövs. Upprepade block (ingressen, bilden, artikeln) står bara en gång.
+const SLA_IHOP = {
+  'organisk-1': [[[5, 6], 'Grafen: nackdel och trovärdighet'], [[8, 9, 10], 'Fotosyntes: ämnen och energi'], [[12, 13], 'Fotosyntesens energi']],
+  'organisk-2': [[[14, 15], 'DNA och levnadsvillkor']],
 };
 // Uppgifter med två delar av olika slag (temats mapp → uppgiftens nummer)
 const SARSKILT = {
@@ -129,7 +141,7 @@ function oppen(id, nr, text, kriterium, typ) {
   // bokskalets skrivmodellsruta (blocktypen uppgiftsmodell), den sista i den öppna uppgiften. AI-mallen får båda.
   const bok = tillBok(delar);
   return [...bok.slice(0, -1).map((del, k) => ({ typ: 'uppgiftsmodell', id: `${id}-modell-${k + 1}`, delar: [del] })),
-    { typ: 'uppgift', id, slag: 'oppen', skrivmodell: bok.slice(-1), prompt, platshallare: PLATSHALLARE, hjalp: HJALP, till: 'uppslag' }];
+    Object.assign({ typ: 'uppgift', id, slag: 'oppen' }, bok.length ? { skrivmodell: bok.slice(-1) } : {}, { prompt, platshallare: PLATSHALLARE, hjalp: HJALP, till: 'uppslag' })];
 }
 
 // Bedömningen: rader per nivå, facit och punkterna som räknas. Delad bedömning (**Bedömning a** …) ger en per del.
@@ -256,10 +268,9 @@ function bygg(t, bok) {
       // kolumnrubrikerna i en para ihop-uppgift ("Upptäckter", "Beskrivningar"): listorna står i övningsblocket
       else if (/^para ihop/.test(typ) && /^[A-ZÅÄÖ][a-zåäö]+$/.test(s)) continue;
       // en punktlista i uppgiftstexten (NP vt19:15a "- Skriv en hypotes … - Motivera …", vt14:10 "Du ska i inlägget:"):
-      // bokskalets punkter, som i läsboken. Bara Organisk: Materia 2:s NP har samma listor som löpande text (fyra ställen),
-      // och Materia ändras inte utan Joachims beslut (fråga 2026-12-25)
+      // bokskalets punkter, som i läsboken (Materia 2:s fyra listor också, Joachim 2026-12-25, fråga 8 (a))
       // (vt14:10: en punkt med fetstilt rubrik och texten indragen på raden under – raden under fortsätter punkten)
-      else if (/^organisk/.test(t.mapp) && rader.length > 1 && /^- /.test(rader[0])) {
+      else if (rader.length > 1 && /^- /.test(rader[0])) {
         const p = []; rader.forEach(x => { if (/^- /.test(x)) p.push(x.slice(2)); else p[p.length - 1] += ' ' + x; });
         block.push({ typ: 'punkter', punkter: p.map(stil) }); prompt.push(ren(rader.join('\n'))); }
       else { block.push({ typ: 'text', text: stil(rader.join(' ')) }); prompt.push(ren(rader.join(' '))); fraga = block[block.length - 1]; }
@@ -268,7 +279,7 @@ function bygg(t, bok) {
     // Listorna står i övningsblocket, inte som text. I den öppna uppgiften står alternativen i prompten.
     const listPrompt = [...numrerad.map((x, k) => `${k + 1}. ${ren(x)}`), ...listor.flatMap(l => l.texter.map((x, k) => `${l.bokstaver[k]}. ${ren(x)}`))];
     const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
-    const sarskilt = (SARSKILT[t.mapp] || {})[u.nr];
+    const sarskilt = (SARSKILT[t.mapp] || {})[u.nr], oppenPar = !!bok.np && (OPPEN[t.mapp] || []).includes(u.nr);
     let slag;
 
     if (/^lucktext/.test(typ)) {
@@ -320,7 +331,7 @@ function bygg(t, bok) {
         block.splice(ib2 + 1, 0, ...oppen(`${id}-b`, u.nr, fullPrompt(), ribba(rb), typ));
         slag = 'flerval+oppen';
       } else slag = 'flerval';
-    } else if (/^para ihop/.test(typ) && /^[A-Z]\d\b/.test(((bed[''] || {}).facit || '').trim())) {
+    } else if (/^para ihop/.test(typ) && !oppenPar && /^[A-Z]\d\b/.test(((bed[''] || {}).facit || '').trim())) {
       // facit med bokstaven först ("A1, B2, C2, D1", NP vt15:4a och vt18:1): raderna är listan A–D och alternativen siffrorna
       // 1–n (listan 1. … eller "siffra 1–3" i texten, när siffrorna bara står i bilden). Används en siffra två gånger blir det
       // kolumn-kryss med siffrornas texter som kolumner (som Ö2-5), annars en matchning. Bara den första kombinationen i facit.
@@ -333,7 +344,7 @@ function bygg(t, bok) {
       const rader = l.texter.map((x, j) => ({ etikett: `${l.bokstaver[j]}.`, text: stil(x), svar: (p.find(q => q[0] === j) || [0, -1])[1] }));
       block.push(flera ? { typ: 'uppgift', id, slag: 'kryss', kolumner: alt, rader } : { typ: 'uppgift', id, slag: 'matchning', alternativ: alt, rader });
       slag = flera ? 'kryss' : 'matchning';
-    } else if (/^para ihop/.test(typ)) {
+    } else if (/^para ihop/.test(typ) && !oppenPar) {
       const b0 = bed[''];
       const parAv = (fs, l) => { const m = (fs || '').match(/((?:\d[A-Z](?:, )?)+)/); return m ? m[1].split(', ').map(x => [+x[0] - 1, l.bokstaver.indexOf(x[1])]) : []; };
       const par = parAv(b0.facit, listor[0] || { bokstaver: [] });
@@ -370,6 +381,8 @@ function bygg(t, bok) {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);
       const kriterium = delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
+      // (para ihop som öppen uppgift: listan står som text före skrivrutan, en rad per bokstav)
+      if (oppenPar) listor.forEach(l => l.texter.forEach((x, k) => block.push({ typ: 'text', text: `${l.bokstaver[k]}. ${stil(x)}` })));
       block.push(...oppen(id, u.nr, fullPrompt(), kriterium, typ));
       slag = 'oppen';
     }
@@ -379,10 +392,30 @@ function bygg(t, bok) {
     for (let k = block.length - 1; k > forst; k--) if (block[k].slag === 'bild') block.splice(forst, 0, ...block.splice(k, 1));
     for (const b of block) delete b.del;
     for (const b of block) if (b.typ === 'uppgift' && b.rader && !/^(citat|tabell)$/.test(b.slag)) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));
+    for (let k = block.length - 1; k >= 0; k--) { const b = block[k], n = DELA_TABELL[b.id];
+      if (b.slag === 'tabell' && n && b.rader.length > n) block.splice(k, 1, Object.assign({}, b, { rader: b.rader.slice(0, n) }),
+        Object.assign({}, b, { id: b.id + '-2', rader: b.rader.slice(n) }, { rubrik: undefined })); }
+    block.forEach(b => { if (b.rubrik === undefined && 'rubrik' in b) delete b.rubrik; });
     raknat[slag] = (raknat[slag] || 0) + 1;
     avsnitt.push(Object.assign({ id: `uppgift-${u.nr}`, titel: u.titel }, /^(flerval|kryss)$/.test(slag) ? { till: 'vanster' } : {}, { block }));
   }
 
+  // Sammanslagna avsnitt (SLA_IHOP): det första avsnittets id och början, de följande avsnittens block utom de som redan
+  // står i avsnittet (samma innehåll, id oräknat); övningsblocken och källraderna står alltid kvar
+  if (bok.np) for (const [nr, titel] of SLA_IHOP[t.mapp] || []) {
+    const delar = nr.map(n => avsnitt.find(a => a.id === `uppgift-${n}`));
+    kolla(delar.every(Boolean), `sammanslagningen ${nr.join('+')}: ett avsnitt saknas`);
+    if (!delar.every(Boolean)) continue;
+    // (en bild är densamma om filen är densamma: bildtexten nämner deluppgiften, "… uppgift 12a")
+    const nyckel = b => b.slag === 'bild' ? 'bild:' + b.bild.fil : JSON.stringify(Object.assign({}, b, { id: undefined }));
+    const ihop = Object.assign({}, delar[0], { titel, block: [...delar[0].block] });
+    for (const d of delar.slice(1)) for (const b of d.block) {
+      const fast = b.typ === 'uppgift' && !/^(bild|citat|tabell)$/.test(b.slag) || b.typ === 'uppgiftsmodell' || /^Källa: /.test(b.text || '');
+      if (fast || !ihop.block.some(x => nyckel(x) === nyckel(b))) ihop.block.push(b);
+    }
+    avsnitt.splice(avsnitt.indexOf(delar[0]), 1, ihop);
+    delar.slice(1).forEach(d => avsnitt.splice(avsnitt.indexOf(d), 1));
+  }
   // Bedömningen står aldrig i boken utanför prompten: ingen rad ur den (de första 40 tecknen) i boken utan prompterna
   const json = JSON.stringify({ avsnitt }, null, 1), utanPrompt = JSON.stringify({ avsnitt }, (k, v) => k === 'prompt' ? undefined : v);
   bedomText.join('\n').split('\n').map(r => r.replace(/^\s*- (?:[ECA]|Inget belägg|Facit(?: [a-z])?): /, '').trim()).filter(r => r.length > 30)

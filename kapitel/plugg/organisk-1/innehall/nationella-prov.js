@@ -26,7 +26,7 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/np-vt13-8.svg",
       "bredd": 440,
-      "hojd": 182,
+      "hojd": 190,
       "beskrivning": "Kulmodeller (kulor och pinnar) av fem föreningar, märkta A–E, med en teckenförklaring till vänster: röd kula ”= syreatom”, svart kula ”= kolatom”, vit (ljusgrå) kula ”= väteatom”, gul kula ”= svavelatom”, blå kula ”= kväveatom”. Överst i en rad A, B och C, under dem D och E. A: en svart kolatom bunden till tre vita väteatomer och en röd syreatom; syreatomen är i sin tur bunden till en vit väteatom (metanol, CH3OH). B: en blå kväveatom bunden till tre vita väteatomer (ammoniak, NH3). C: en gul svavelatom i mitten bunden till fyra röda syreatomer (uppåt, vänster, höger och nedåt); syreatomen till höger och syreatomen nedtill är var och en bundna till en vit väteatom (svavelsyra, H2SO4). D: en röd syreatom bunden till två vita väteatomer (vatten, H2O). E: en svart kolatom mellan två röda syreatomer i en rak linje (koldioxid, CO2). Namn och formler står inte i bilden.",
       "kalla": "Modellen ritad efter nationella provet i kemi vt 2013, delprov A1, uppgift 8"
      }
@@ -298,7 +298,7 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "uppgift-5",
-   "titel": "Grafen: nackdel ur texten",
+   "titel": "Grafen: nackdel och trovärdighet",
    "block": [
     {
      "typ": "text",
@@ -382,58 +382,10 @@ Bok.niva('repetitionsbok', {
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
-    }
-   ]
-  },
-  {
-   "id": "uppgift-6",
-   "titel": "Grafen: trovärdighet",
-   "block": [
+    },
     {
      "typ": "text",
      "text": "Källa: NP kemi vt 2017, delprov A2, uppgift 12b"
-    },
-    {
-     "typ": "text",
-     "text": "*Grafen*"
-    },
-    {
-     "typ": "text",
-     "text": "Grafen upptäcktes år 2004 och är en form av grundämnet kol. Grafen består av ett enda lager av kolatomer. Kolatomerna är ordnade i mönster med sex hörn. Texten handlar om grafen."
-    },
-    {
-     "typ": "uppgift",
-     "id": "NP-vt17-12-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/np-vt17-12.svg",
-      "bredd": 440,
-      "hojd": 112,
-      "beskrivning": "Samma bild som i uppgift 12a: ett plant nät av sexhörningar med en svart kula i varje hörn, etiketten ”Grafen” med en linje till nätet, och en förstoringscirkel med en enda svart kula och etiketten ”Kolatom”.",
-      "kalla": "Modellen ritad efter nationella provet i kemi vt 2017, delprov A2, uppgift 12b"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-plugg-np-o1-u6-citat",
-     "slag": "citat",
-     "rubrik": "Forskare varnar för riskerna med grafen",
-     "rader": [
-      "Nanomaterialet grafen kan hota vår hälsa och miljön. För att inte göra liknande misstag som med pcb och ddt krävs ett nytt risktänkande. Det konstaterar Chalmersforskare i en ny rapport.",
-      "Användningen av supermaterialet grafen har bara börjat. I takt med att produkter med materialet når marknaden kommer tillverkningen att skjuta i höjden.",
-      "– Grafen är ett jättehäftigt material, och nu har vi chansen att föra in ett risktänkande i tid, säger Sverker Molander vid Miljösystemanalys på Chalmers tekniska högskola.",
-      "Tillsammans med sina kolleger har han granskat möjliga risker med grafen, dels i samtal med grafenforskare, dels genom en litteraturstudie.",
-      "Rapporten konstaterar att grafen utöver sina eftertraktade egenskaper även har egenskaper som gör materialet till en möjlig miljö- och hälsofara. Grafen bryts ner långsamt. Dessutom är det hydrofobt, det vill säga dras till fett, och kan därmed tas upp av levande organismer och ackumuleras i näringskedjan. Samma egenskaper utmärker miljögifter som pcb och ddt.",
-      "Bara få studier har gjorts om grafen och dess giftighet – i slutet av år 2011 fanns fyra publicerade undersökningar. Tre av dem utfördes på mänskliga celler och visar att grafen kan orsaka celldöd och inflammationer. Den fjärde gjordes på bakterier som fick växa på grafen. 87 till 95 procent av bakterierna dog.",
-      "– Det hela blir ännu mer komplicerat av att vi inte vet i vilken form grafen kommer att förekomma i miljön. Blir det i form av ark eller som mer hopskrynklade strukturer?",
-      "Grafen kan också rullas ihop till kolnanorör som kan användas för att skapa mekaniskt starka kompositer. Men kolnanorör har en form och storlek som påminner om asbestfibrer. Det gör att miljötoxikologer på bland annat Karolinska institutet har fått upp ögonen för dem.",
-      "– Det finns många kunskapsluckor som behöver fyllas när det gäller grafen. Får man koll på riskerna är det lättare att designa produktionsprocesser och framtida användning inom industrin på ett sätt som inte riskerar att skada miljön eller vår hälsa, konstaterar Sverker Molander."
-     ],
-     "kalla": "Källa: Ny teknik (Veckotidning). Publicerad 2012-05-15."
-    },
-    {
-     "typ": "text",
-     "text": "*Din uppgift är att:*"
     },
     {
      "typ": "text",
@@ -445,30 +397,28 @@ Bok.niva('repetitionsbok', {
      "slag": "oppen",
      "skrivmodell": [
       {
-       "rubrik": "Resonera",
-       "vad": "möjligheter och risker",
+       "rubrik": "Källkritik",
+       "vad": "granska en text",
        "punkter": [
         {
-         "text": "Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel."
+         "text": "*Sök information:* skriv vad texten säger, med egna ord. Ta bara med det som står i texten."
         },
         {
-         "text": "Varje stycke har tre steg:",
+         "text": "*Trovärdighet:* granska texten utifrån minst två perspektiv, ett stycke för varje:",
          "under": [
-          "*Påstående:* vad möjligheten eller risken är.",
-          "*Förklaring:* varför, med kemi.",
-          "*Följd:* vad det leder till."
+          "*Avsändare:* vem som har skrivit texten, och om avsändaren kan mycket om ämnet.",
+          "*Syfte:* om avsändaren vill informera, eller sälja något eller övertyga.",
+          "*Tidpunkt:* när texten skrevs, och om det kan ha kommit ny kunskap sedan dess.",
+          "*Hänvisning till forskning:* om det står varifrån uppgifterna kommer, så att de går att kontrollera."
          ]
         },
         {
-         "text": "Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället."
-        },
-        {
-         "text": "Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför."
+         "text": "Förklara i varje stycke hur perspektivet påverkar om du kan lita på texten."
         }
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nGrafen\n\nGrafen upptäcktes år 2004 och är en form av grundämnet kol. Grafen består av ett enda lager av kolatomer. Kolatomerna är ordnade i mönster med sex hörn. Texten handlar om grafen.\n\nForskare varnar för riskerna med grafen\nNanomaterialet grafen kan hota vår hälsa och miljön. För att inte göra liknande misstag som med pcb och ddt krävs ett nytt risktänkande. Det konstaterar Chalmersforskare i en ny rapport.\nAnvändningen av supermaterialet grafen har bara börjat. I takt med att produkter med materialet når marknaden kommer tillverkningen att skjuta i höjden.\n– Grafen är ett jättehäftigt material, och nu har vi chansen att föra in ett risktänkande i tid, säger Sverker Molander vid Miljösystemanalys på Chalmers tekniska högskola.\nTillsammans med sina kolleger har han granskat möjliga risker med grafen, dels i samtal med grafenforskare, dels genom en litteraturstudie.\nRapporten konstaterar att grafen utöver sina eftertraktade egenskaper även har egenskaper som gör materialet till en möjlig miljö- och hälsofara. Grafen bryts ner långsamt. Dessutom är det hydrofobt, det vill säga dras till fett, och kan därmed tas upp av levande organismer och ackumuleras i näringskedjan. Samma egenskaper utmärker miljögifter som pcb och ddt.\nBara få studier har gjorts om grafen och dess giftighet – i slutet av år 2011 fanns fyra publicerade undersökningar. Tre av dem utfördes på mänskliga celler och visar att grafen kan orsaka celldöd och inflammationer. Den fjärde gjordes på bakterier som fick växa på grafen. 87 till 95 procent av bakterierna dog.\n– Det hela blir ännu mer komplicerat av att vi inte vet i vilken form grafen kommer att förekomma i miljön. Blir det i form av ark eller som mer hopskrynklade strukturer?\nGrafen kan också rullas ihop till kolnanorör som kan användas för att skapa mekaniskt starka kompositer. Men kolnanorör har en form och storlek som påminner om asbestfibrer. Det gör att miljötoxikologer på bland annat Karolinska institutet har fått upp ögonen för dem.\n– Det finns många kunskapsluckor som behöver fyllas när det gäller grafen. Får man koll på riskerna är det lättare att designa produktionsprocesser och framtida användning inom industrin på ett sätt som inte riskerar att skada miljön eller vår hälsa, konstaterar Sverker Molander.\nKälla: Ny teknik (Veckotidning). Publicerad 2012-05-15.\n\nDin uppgift är att:\n\nb) Utgå från texten. Resonera kring textens trovärdighet, utifrån två olika perspektiv.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven resonerar kring två perspektiv.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nGrafen\n\nGrafen upptäcktes år 2004 och är en form av grundämnet kol. Grafen består av ett enda lager av kolatomer. Kolatomerna är ordnade i mönster med sex hörn. Texten handlar om grafen.\n\nForskare varnar för riskerna med grafen\nNanomaterialet grafen kan hota vår hälsa och miljön. För att inte göra liknande misstag som med pcb och ddt krävs ett nytt risktänkande. Det konstaterar Chalmersforskare i en ny rapport.\nAnvändningen av supermaterialet grafen har bara börjat. I takt med att produkter med materialet når marknaden kommer tillverkningen att skjuta i höjden.\n– Grafen är ett jättehäftigt material, och nu har vi chansen att föra in ett risktänkande i tid, säger Sverker Molander vid Miljösystemanalys på Chalmers tekniska högskola.\nTillsammans med sina kolleger har han granskat möjliga risker med grafen, dels i samtal med grafenforskare, dels genom en litteraturstudie.\nRapporten konstaterar att grafen utöver sina eftertraktade egenskaper även har egenskaper som gör materialet till en möjlig miljö- och hälsofara. Grafen bryts ner långsamt. Dessutom är det hydrofobt, det vill säga dras till fett, och kan därmed tas upp av levande organismer och ackumuleras i näringskedjan. Samma egenskaper utmärker miljögifter som pcb och ddt.\nBara få studier har gjorts om grafen och dess giftighet – i slutet av år 2011 fanns fyra publicerade undersökningar. Tre av dem utfördes på mänskliga celler och visar att grafen kan orsaka celldöd och inflammationer. Den fjärde gjordes på bakterier som fick växa på grafen. 87 till 95 procent av bakterierna dog.\n– Det hela blir ännu mer komplicerat av att vi inte vet i vilken form grafen kommer att förekomma i miljön. Blir det i form av ark eller som mer hopskrynklade strukturer?\nGrafen kan också rullas ihop till kolnanorör som kan användas för att skapa mekaniskt starka kompositer. Men kolnanorör har en form och storlek som påminner om asbestfibrer. Det gör att miljötoxikologer på bland annat Karolinska institutet har fått upp ögonen för dem.\n– Det finns många kunskapsluckor som behöver fyllas när det gäller grafen. Får man koll på riskerna är det lättare att designa produktionsprocesser och framtida användning inom industrin på ett sätt som inte riskerar att skada miljön eller vår hälsa, konstaterar Sverker Molander.\nKälla: Ny teknik (Veckotidning). Publicerad 2012-05-15.\n\nDin uppgift är att:\n\nb) Utgå från texten. Resonera kring textens trovärdighet, utifrån två olika perspektiv.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nEleven resonerar kring två perspektiv.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nKällkritik (granska en text)\n- Sök information: skriv vad texten säger, med egna ord. Ta bara med det som står i texten.\n- Trovärdighet: granska texten utifrån minst två perspektiv, ett stycke för varje:\n  - Avsändare: vem som har skrivit texten, och om avsändaren kan mycket om ämnet.\n  - Syfte: om avsändaren vill informera, eller sälja något eller övertyga.\n  - Tidpunkt: när texten skrevs, och om det kan ha kommit ny kunskap sedan dess.\n  - Hänvisning till forskning: om det står varifrån uppgifterna kommer, så att de går att kontrollera.\n- Förklara i varje stycke hur perspektivet påverkar om du kan lita på texten.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -509,7 +459,7 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "uppgift-8",
-   "titel": "Fotosyntes: utgångsämnen och produkter",
+   "titel": "Fotosyntes: ämnen och energi",
    "till": "vanster",
    "block": [
     {
@@ -554,21 +504,10 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "uppgift-9",
-   "titel": "Kemisk energi ökar",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Källa: NP kemi vt 2015, delprov A1, uppgift 4b"
     },
     {
      "typ": "text",
-     "text": "Fotosyntesen är en kemisk reaktion som bland annat sker i växternas gröna blad."
+     "text": "Källa: NP kemi vt 2015, delprov A1, uppgift 4b"
     },
     {
      "typ": "text",
@@ -590,20 +529,10 @@ Bok.niva('repetitionsbok', {
        "svar": 2
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "uppgift-10",
-   "titel": "Varför energin ökar",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Källa: NP kemi vt 2015, delprov A1, uppgift 4c"
     },
     {
      "typ": "text",
-     "text": "Fotosyntesen är en kemisk reaktion som bland annat sker i växternas gröna blad."
+     "text": "Källa: NP kemi vt 2015, delprov A1, uppgift 4c"
     },
     {
      "typ": "text",
@@ -697,7 +626,7 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "uppgift-12",
-   "titel": "Fotosyntesens energikälla",
+   "titel": "Fotosyntesens energi",
    "till": "vanster",
    "block": [
     {
@@ -725,21 +654,10 @@ Bok.niva('repetitionsbok', {
        "svar": 3
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "uppgift-13",
-   "titel": "Var energin lagras",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Källa: NP kemi vt 2017, delprov A1, uppgift 1b"
     },
     {
      "typ": "text",
-     "text": "Fotosyntesen är en kemisk reaktion som kräver energi."
+     "text": "Källa: NP kemi vt 2017, delprov A1, uppgift 1b"
     },
     {
      "typ": "text",
@@ -794,31 +712,25 @@ Bok.niva('repetitionsbok', {
      }
     },
     {
+     "typ": "text",
+     "text": "A. Syre"
+    },
+    {
+     "typ": "text",
+     "text": "B. Koldioxid"
+    },
+    {
+     "typ": "text",
+     "text": "C. Kolhydrater"
+    },
+    {
      "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u14",
-     "slag": "matchning",
-     "alternativ": [
-      "1",
-      "2",
-      "3"
-     ],
-     "rader": [
-      {
-       "etikett": "A.",
-       "text": "Syre",
-       "svar": 0
-      },
-      {
-       "etikett": "B.",
-       "text": "Koldioxid",
-       "svar": 2
-      },
-      {
-       "etikett": "C.",
-       "text": "Kolhydrater",
-       "svar": 1
-      }
-     ]
+     "slag": "oppen",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nBilden visar utbytet av ämnen mellan en människa och en tomatplanta.\n\nPara ihop alternativ A–C med rätt siffra 1–3.\n\nA. Syre\nB. Koldioxid\nC. Kolhydrater\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nKorrekt svar: A:1 B:3 C:2 eller A:2 B:3 C:1\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\n\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "platshallare": "[klistras in av eleven]",
+     "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
+     "till": "uppslag"
     }
    ]
   },

@@ -283,15 +283,16 @@ const bygg = (B, s) => { const [f, n] = s.split(':'); return n ? B[f](+n) : B[f]
 }
 
 // ---------- ÖO1-8. Från eten till polyeten (struktur, förlopp) ----------
-// Till vänster fyra etenmolekyler under varandra (dubbelbindningen som två streck, som k2-c2), en pil, till höger en bit
-// av en kedja med åtta kolatomer, bara enkelbindningar, två väteatomer på varje kolatom och en ledig bindning med ”…” i
-// varje ände (som k2-d2). Inga gröna streck (det vore en del av svaret) och inga etiketter.
-const O1_8 = { T: { dx: 30, dy: 24, fs: 17 }, EX: 34, EY: i => 33 + i * 62, KX: 128, N: 8 };
+// Överst fyra etenmolekyler i en rad (dubbelbindningen som två streck, som k2-c2), en pil nedåt, under den en bit av en
+// kedja med åtta kolatomer, bara enkelbindningar, två väteatomer på varje kolatom och en ledig bindning med ”…” i
+// varje ände (som k2-d2). Inga gröna streck (det vore en del av svaret) och inga etiketter. Raden överst i stället för
+// en stapel till vänster: Joachim 2026-12-25 (fråga 6 (a)), staplade blev väteraderna 14 enheter isär, som en stege.
+const O1_8 = { T: { dx: 30, dy: 24, fs: 17 }, EX: i => 70 + i * 100, EY: 33, KX: 63, KY: 150, N: 8 };
 {
-  const o = O1_8, B = byggare(o.T), HH = 256, ky = (o.EY(0) + o.EY(3)) / 2, dx = o.T.dx;
+  const o = O1_8, B = byggare(o.T), HH = 190, ky = o.KY, dx = o.T.dx;
   let ut = '';
-  for (let i = 0; i < 4; i++) { const m = placera(B.eten(), o.EX, o.EY(i)); ut += `  <g data-sida="eten" data-enhet="eten-${i + 1}">\n` + ritaTat(m, o.T) + '  </g>\n'; }
-  ut += pil(66, ky, 108, ky, INK, 2.5, 'data-del="pil"');
+  for (let i = 0; i < 4; i++) { const m = placera(B.eten(), o.EX(i), o.EY); ut += `  <g data-sida="eten" data-enhet="eten-${i + 1}">\n` + ritaTat(m, o.T) + '  </g>\n'; }
+  ut += pil(220, 72, 220, 110, INK, 2.5, 'data-del="pil"');
   // kedjan: åtta kolatomer, väte upp och ner, enkelbindningar; de lediga bindningarna i ändarna
   const k = molekyl(), cs = [];
   for (let i = 0; i < o.N; i++) { cs.push(k.atom('C', o.KX + 22 + dx + i * dx, ky)); if (i) k.bond(cs[i - 1], cs[i]); H(k, cs[i], 0, -o.T.dy); H(k, cs[i], 0, o.T.dy); }
@@ -300,7 +301,7 @@ const O1_8 = { T: { dx: 30, dy: 24, fs: 17 }, EX: 34, EY: i => 33 + i * 62, KX: 
   ut += '  <g data-sida="polyeten">\n' + ritaTat(k, o.T);
   ut += linje(x0 - in_, ky, x0 - dx + 4, ky, INK, 2.2, 'data-bind="ledig"') + txt(x0 - dx + 2, ky + 7, '…', 'font-size="22" text-anchor="end" data-del="fortsatter"');
   ut += linje(x7 + in_, ky, x7 + dx - 4, ky, INK, 2.2, 'data-bind="ledig"') + txt(x7 + dx - 2, ky + 7, '…', 'font-size="22" text-anchor="start" data-del="fortsatter"') + '  </g>\n';
-  S1.skriv('oo1-8.svg', W, HH, 'Till vänster fyra etenmolekyler med en dubbelbindning mellan kolatomerna. En pil åt höger. Till höger en bit av en lång kedja av kolatomer med bara enkelbindningar och två väteatomer på varje kolatom', ut);
+  S1.skriv('oo1-8.svg', W, HH, 'Överst fyra etenmolekyler i en rad, med en dubbelbindning mellan kolatomerna. En pil nedåt. Under den en bit av en lång kedja av kolatomer med bara enkelbindningar och två väteatomer på varje kolatom', ut);
 }
 
 // ---------- ÖO1-10. Stearinljuset (flerval med molekylmodeller) ----------
