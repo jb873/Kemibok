@@ -50,7 +50,10 @@ const PLATSHALLARE = '[klistras in av eleven]';
 const HJALP = 'Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.';   // Samhällsbokens rad
 const BILDKALLA = 'Bild: Kemiboken';
 // NP-bilder som inte ritas om: dekor (personer, broschyren) och rutorna i para ihop, vars text står i övningsblocket
-const UTELAMNADE = new Set(['NP-vt13-3', 'NP-vt15-8', 'NP-vt19-5', 'NP-vt16-3', 'NP-vt17-6']);
+const UTELAMNADE = new Set(['NP-vt13-3', 'NP-vt15-8', 'NP-vt19-5', 'NP-vt16-3', 'NP-vt17-6',
+  // Organisk kemi: träden (vt14:2, vt15:4), fotot av grillkolen (vt15:1), gasolbehållaren (vt19:1), DNA-spiralen (vt14:9),
+  // och rutorna vars text står i uppgiften (molnen vt15:10 som citat, vt19:2 som listor, förpackningarna vt18:17 som tabell)
+  'NP-vt14-2', 'NP-vt15-4', 'NP-vt15-1', 'NP-vt19-1', 'NP-vt14-9', 'NP-vt15-10', 'NP-vt19-2', 'NP-vt18-17']);
 
 const fel = [], kolla = (v, t) => { if (!v) fel.push(t); };
 
@@ -191,7 +194,7 @@ function lasCitat(stycke, id) {
   for (const x of kropp) {
     if (!x) { ny = true; continue; }
     if (/^- /.test(x)) { if (!ny && Array.isArray(st[st.length - 1])) st[st.length - 1].push(x.slice(2)); else st.push([x.slice(2)]); }
-    else if (!ny && typeof st[st.length - 1] === 'string') st[st.length - 1] += ' ' + x;
+    else if (!ny && typeof st[st.length - 1] === 'string' && !/^– /.test(x)) st[st.length - 1] += ' ' + x;   // en replik ("– …") börjar ett nytt stycke
     else st.push(x);
     ny = false;
   }
@@ -224,14 +227,17 @@ function bygg(t, bok) {
     const elev = u.kropp.slice(0, ib), bed = lasBedomning(u.kropp.slice(ib));
     bedomText.push(u.kropp.slice(ib));
     const id = `${prefix}-u${u.nr}`, block = [], stycken = elev.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+    // en fetstilt rad för sig direkt före ett citat är citatets rubrik (NP:s artiklar, "**Text 1**" i Samhällsboken)
+    for (let k = stycken.length - 2; k >= 0; k--) if (/^\*\*[^*]+\*\*$/.test(stycken[k]) && stycken[k + 1].split('\n').every(x => /^[>|]/.test(x))) stycken.splice(k, 2, '> ' + stycken[k] + '\n' + stycken[k + 1]);
     const numrerad = [], bokstaver = [], listor = [], deluppg = [], prompt = [];
-    let ordbank = null, luckrad = null, luckrader = null;
+    let ordbank = null, luckrad = null, luckrader = null, stim = 0;
     let fraga = null, kallrad = null;
     for (const s of stycken) {
       const rader = s.split('\n').map(x => x.trim());
       let m;
       if (/^Typ: /.test(s)) continue;                                        // anteckning, inte elevtext
-      if (rader.every(x => /^>/.test(x))) { const c = lasCitat(s, id); block.push(c.block); prompt.push(c.prompt); continue; }
+      // en text, faktaruta eller tabell (en markdowntabell, NP:s tabeller): bokskalets citat eller tabell
+      if (rader.every(x => /^[>|]/.test(x))) { const c = lasCitat(s, id + (++stim > 1 ? `-${stim}` : '')); block.push(c.block); prompt.push(c.prompt); continue; }
       if ((m = s.match(/^Ordbank: (.+)$/))) { ordbank = m[1].split(' · ').map(x => x.trim()); continue; }
       if (/\[lucka \d+\]/.test(s)) { luckrad = rader.join(' '); luckrader = rader; continue; }
       if (bok.np && (m = s.match(/^Källa: (.+)$/))) { kallrad = m[1].trim(); block.push({ typ: 'text', text: s }); }
@@ -243,8 +249,9 @@ function bygg(t, bok) {
       else if (rader.every(x => /^- [A-Z]\. /.test(x))) listor.push({ bokstaver: rader.map(x => x[2]), texter: rader.map(x => x.replace(/^- [A-Z]\. /, '')) });
       else if (/^[a-z]\) /.test(s)) { deluppg.push(s); block.push({ typ: 'text', text: stil(s.split('\n').join(' ')), del: s[0] }); prompt.push(ren(s)); }
       // en fråga som punkt (NP vt19:9: "- Ett av lösningsmedlen … Vilket?", "- Använd molekylmodellerna …"): en deluppgift
-      else if (rader.length === 1 && /^- /.test(s)) { const d = String.fromCharCode(97 + deluppg.length); deluppg.push(s);
-        block.push({ typ: 'text', text: stil(s.slice(2)), del: d }); prompt.push(ren(s)); }
+      // (NP vt13:8 har båda frågorna i samma stycke, en rad var)
+      else if (rader.every(x => /^- /.test(x)) && (rader.length === 1 || (bok.np && /^flerval/.test(typ) && !rader.every(x => /^- [A-Z]\. /.test(x))))) rader.forEach(x => { const d = String.fromCharCode(97 + deluppg.length); deluppg.push(x);
+        block.push({ typ: 'text', text: stil(x.slice(2)), del: d }); prompt.push(ren(x)); });
       // kolumnrubrikerna i en para ihop-uppgift ("Upptäckter", "Beskrivningar"): listorna står i övningsblocket
       else if (/^para ihop/.test(typ) && /^[A-ZÅÄÖ][a-zåäö]+$/.test(s)) continue;
       else { block.push({ typ: 'text', text: stil(rader.join(' ')) }); prompt.push(ren(rader.join(' '))); fraga = block[block.length - 1]; }
@@ -283,18 +290,19 @@ function bygg(t, bok) {
       slag = 'lucktext';
       }
     } else if (/^flerval/.test(typ)) {
-      // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen
-      const del = deluppg.length ? block.find(b => b.del === 'a') : fraga;
+      // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen, annars deluppgiften (NP vt17:1b,
+      // där deluppgiften b) står för sig och är själva frågan)
+      const del = deluppg.length ? block.find(b => b.del === 'a') || fraga || block.find(b => b.del) : fraga;
       kolla(del, `uppgift ${u.nr}: hittar inte flervalets fråga`);
       const alt = bokstaver.length ? bokstaver.map((x, k) => `${String.fromCharCode(65 + k)}. ${x}`)
-        : (() => { const m = [del, ...block].map(b => (b.text || '').match(/([A-E])\*{0,2}\s?–\s?\*{0,2}([A-E])/)).find(Boolean); return m ? Array.from({ length: bokstav(m[2]) - bokstav(m[1]) + 1 }, (_, k) => String.fromCharCode(65 + bokstav(m[1]) + k)) : []; })();
+        : (() => { const m = [del, ...block].filter(Boolean).map(b => (b.text || '').match(/([A-E])\*{0,2}\s?[–-]\s?\*{0,2}([A-E])/)).find(Boolean); return m ? Array.from({ length: bokstav(m[2]) - bokstav(m[1]) + 1 }, (_, k) => String.fromCharCode(65 + bokstav(m[1]) + k)) : []; })();
       const b0 = bed[''] || bed.a || {}, f = ((b0.nivaer || {}).E || '').match(/(?:^|: )([A-E])\.$/);
       kolla(alt.length >= 2, `uppgift ${u.nr}: flervalet har färre än två alternativ`);
       kolla(f, `uppgift ${u.nr}: hittar inte flervalets facit i E-raden`);
-      const rad = { text: del.text, alternativ: alt.map(stil), svar: f ? bokstav(f[1]) : -1 };
+      const rad = { text: del ? del.text : '', alternativ: alt.map(stil), svar: f ? bokstav(f[1]) : -1 };
       // frågan står i flervalets rad, inte två gånger: blocket med frågan tas bort och flervalet står där det stod
-      const i = block.indexOf(del);
-      block.splice(i, 1, { typ: 'uppgift', id: deluppg.length ? `${id}-a` : id, slag: 'flerval', rader: [rad] });
+      const i = del ? block.indexOf(del) : block.length;
+      block.splice(i, del ? 1 : 0, { typ: 'uppgift', id: deluppg.length ? `${id}-a` : id, slag: 'flerval', rader: [rad] });
       if (deluppg.length > 1) {
         const ib2 = block.findIndex(b => b.del === 'b');
         const b = block[ib2];
@@ -302,6 +310,19 @@ function bygg(t, bok) {
         block.splice(ib2 + 1, 0, ...oppen(`${id}-b`, u.nr, fullPrompt(), ribba(rb), typ));
         slag = 'flerval+oppen';
       } else slag = 'flerval';
+    } else if (/^para ihop/.test(typ) && /^[A-Z]\d\b/.test(((bed[''] || {}).facit || '').trim())) {
+      // facit med bokstaven först ("A1, B2, C2, D1", NP vt15:4a och vt18:1): raderna är listan A–D och alternativen siffrorna
+      // 1–n (listan 1. … eller "siffra 1–3" i texten, när siffrorna bara står i bilden). Används en siffra två gånger blir det
+      // kolumn-kryss med siffrornas texter som kolumner (som Ö2-5), annars en matchning. Bara den första kombinationen i facit.
+      const l = listor[0] || { bokstaver: [], texter: [] }, fm = bed[''].facit.match(/([A-Z]\d(?:, [A-Z]\d)+)/);
+      const p = fm ? fm[1].split(', ').map(x => [l.bokstaver.indexOf(x[0]), +x[1] - 1]) : [];
+      let alt = numrerad.map(stil);
+      if (!alt.length) { const r = elev.match(/(\d)\s?[–-]\s?(\d)/); if (r) alt = Array.from({ length: +r[2] - +r[1] + 1 }, (_, k) => String(+r[1] + k)); }
+      kolla(p.length && p.length === l.texter.length && p.every(x => x[0] >= 0 && x[1] < alt.length), `uppgift ${u.nr}: facit ”${bed[''].facit}” passar inte listorna`);
+      const flera = new Set(p.map(x => x[1])).size < p.length;
+      const rader = l.texter.map((x, j) => ({ etikett: `${l.bokstaver[j]}.`, text: stil(x), svar: (p.find(q => q[0] === j) || [0, -1])[1] }));
+      block.push(flera ? { typ: 'uppgift', id, slag: 'kryss', kolumner: alt, rader } : { typ: 'uppgift', id, slag: 'matchning', alternativ: alt, rader });
+      slag = flera ? 'kryss' : 'matchning';
     } else if (/^para ihop/.test(typ)) {
       const b0 = bed[''];
       const parAv = (fs, l) => { const m = (fs || '').match(/((?:\d[A-Z](?:, )?)+)/); return m ? m[1].split(', ').map(x => [+x[0] - 1, l.bokstaver.indexOf(x[1])]) : []; };
