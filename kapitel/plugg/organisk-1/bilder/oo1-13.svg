@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 256" width="440" height="256" role="img" aria-labelledby="t">
+  <title id="t">Materialet uppradat: spritbrännare med etanol, värmeljus av stearin, våg, mätglas, bägare, termometer, stativ, tändstickor, skyddsglasögon och brandfilt</title>
+  <g data-sak="spritbrannare">
+  <path d="M32.5 80V94Q32.5 99 37.5 99H69.5Q74.5 99 74.5 94V80Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M46.5 60V66C46.5 69.6 31.5 68.8 31.5 76V94Q31.5 100 37.5 100H69.5Q75.5 100 75.5 94V76C75.5 68.8 60.5 69.6 60.5 66V60" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="flaska" />
+  <rect x="43.5" y="52" width="20" height="10" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.3" data-del="huv"/>
+  <line x1="53.5" y1="52" x2="53.5" y2="46" stroke="#3a3a3a" stroke-width="2.4" stroke-linecap="round" data-del="veke"/>
+  </g>
+  <text x="53.5" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="spritbrannare">spritbrännare</text>
+  <g data-sak="varmeljus">
+  <path d="M129 84V94A20 6 0 0 0 169 94V84" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kopp"/>
+  <ellipse cx="149" cy="84" rx="20" ry="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-del="stearin"/>
+  <line x1="149" y1="83" x2="149" y2="76" stroke="#3a3a3a" stroke-width="2" stroke-linecap="round" data-del="veke"/>
+  </g>
+  <text x="149" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="varmeljus">värmeljus</text>
+  <g data-sak="vag">
+  <rect x="199" y="74" width="92" height="26" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.4" data-del="vag"/>
+  <rect x="211" y="79" width="68" height="17" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1" data-del="display"/>
+  <text x="245" y="92.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-visning="0,0 g">0,0 g</text>
+  </g>
+  <text x="245" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="vag">våg</text>
+  <g data-sak="matglas">
+  <path d="M317.5 30H321.5V94H349.5V30" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="matglas"/>
+  <rect x="309.5" y="94" width="52" height="6" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="321.5" y1="81" x2="326.5" y2="81" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="74" x2="326.5" y2="74" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="67" x2="326.5" y2="67" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="60" x2="326.5" y2="60" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="53" x2="331.5" y2="53" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="46" x2="326.5" y2="46" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="321.5" y1="39" x2="326.5" y2="39" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  </g>
+  <text x="335.5" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="matglas">mätglas</text>
+  <g data-sak="bagare">
+  <path d="M380 48V94Q380 100 386 100H426Q432 100 432 94V48" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  </g>
+  <text x="406" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="bagare">bägare</text>
+  <g data-sak="termometer">
+  <rect x="14" y="224" width="80" height="6" fill="#f5f0e4" rx="3" stroke="#2d4a35" stroke-width="1.2" data-del="termometer"/>
+  <circle cx="13" cy="227" r="5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-del="termometerkula"/>
+  </g>
+  <text x="51" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="termometer">termometer</text>
+  <g data-sak="stativ">
+  <rect x="104.5" y="225" width="60" height="7" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="fot"/>
+  <rect x="114.5" y="144" width="5" height="81" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="stang"/>
+  <rect x="112.5" y="166" width="9" height="10" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1" data-del="muff"/>
+  <rect x="121.5" y="169" width="20" height="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="arm"/>
+  <ellipse cx="152.5" cy="171" rx="12" ry="3.5" fill="none" stroke="#2d4a35" stroke-width="2" data-del="ring"/>
+  </g>
+  <text x="134.5" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="stativ">stativ</text>
+  <g data-sak="tandstickor">
+  <rect x="189.5" y="218" width="48" height="14" fill="#f5f0e4" rx="1.5" stroke="#2d4a35" stroke-width="1.4" data-del="ask"/>
+  <rect x="189.5" y="227" width="48" height="5" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="plan"/>
+  <line x1="193.5" y1="213" x2="227.5" y2="210" stroke="#b08a5c" stroke-width="3" stroke-linecap="round" data-del="tandsticka"/>
+  <circle cx="229.5" cy="209.8" r="2.8" fill="#C0392B" stroke="#2d4a35" stroke-width="0.8" />
+  <line x1="199.5" y1="206" x2="232.5" y2="205" stroke="#b08a5c" stroke-width="3" stroke-linecap="round" data-del="tandsticka"/>
+  <circle cx="234.5" cy="204.9" r="2.8" fill="#C0392B" stroke="#2d4a35" stroke-width="0.8" />
+  </g>
+  <text x="213.5" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="tandstickor">tändstickor</text>
+  <g data-sak="glasogon">
+  <rect x="279.5" y="210" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <rect x="315.5" y="210" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <path d="M305.5 217Q310.5 212 315.5 217" fill="none" stroke="#2d4a35" stroke-width="1.8" data-del="bygel"/>
+  <line x1="279.5" y1="215" x2="273.5" y2="219" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="341.5" y1="215" x2="347.5" y2="219" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="310.5" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="glasogon">skyddsglasögon</text>
+  <g data-sak="brandfilt">
+  <rect x="380.5" y="180" width="40" height="44" fill="#C0392B" rx="4" stroke="#2d4a35" stroke-width="1.5" data-del="fodral"/>
+  <rect x="388.5" y="222" width="6" height="10" fill="#3a3a3a" rx="1" data-del="dragband"/>
+  <rect x="406.5" y="222" width="6" height="10" fill="#3a3a3a" rx="1" data-del="dragband"/>
+  </g>
+  <text x="400.5" y="250" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="brandfilt">brandfilt</text>
+</svg>

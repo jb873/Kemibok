@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 256" width="440" height="256" role="img" aria-labelledby="t">
+  <title id="t">Tre likadana bägare med en färglös vätska, märkta 1, 2 och 3, och materialet uppradat: vattenbad med hett vatten, jodlösning, provrör i ett provrörsställ, pipetter, mätglas, termometer och skyddsglasögon</title>
+  <g data-sak="bagare-1" data-bagare="1">
+  <path d="M14 56V94Q14 99 19 99H61Q66 99 66 94V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M13 36V94Q13 100 19 100H61Q67 100 67 94V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="29" y="68" width="22" height="22" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.1" data-del="etikett"/>
+  <text x="40" y="85.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-nummer="1">1</text>
+  </g>
+  <g data-sak="bagare-2" data-bagare="2">
+  <path d="M82 56V94Q82 99 87 99H129Q134 99 134 94V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M81 36V94Q81 100 87 100H129Q135 100 135 94V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="97" y="68" width="22" height="22" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.1" data-del="etikett"/>
+  <text x="108" y="85.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-nummer="2">2</text>
+  </g>
+  <g data-sak="bagare-3" data-bagare="3">
+  <path d="M150 56V94Q150 99 155 99H197Q202 99 202 94V56Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M149 36V94Q149 100 155 100H197Q203 100 203 94V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="165" y="68" width="22" height="22" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.1" data-del="etikett"/>
+  <text x="176" y="85.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-nummer="3">3</text>
+  </g>
+  <g data-sak="vattenbad">
+  <path d="M237 60V94Q237 99 242 99H300Q305 99 305 94V60Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M236 44V94Q236 100 242 100H300Q306 100 306 94V44" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <path d="M255 56L256.15 54.67L257.12 53.33L257.77 52L258 50.67L257.77 49.33L257.12 48L256.15 46.67L255 45.33L253.85 44L252.88 42.67L252.23 41.33L252 40L252.23 38.67L252.88 37.33L253.85 36L255 34.67L256.15 33.33L257.12 32L257.77 30.67L258 29.33L257.77 28L257.12 26.67L256.15 25.33L255 24" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  <path d="M271 56L272.15 54.58L273.12 53.17L273.77 51.75L274 50.33L273.77 48.92L273.12 47.5L272.15 46.08L271 44.67L269.85 43.25L268.88 41.83L268.23 40.42L268 39L268.23 37.58L268.88 36.17L269.85 34.75L271 33.33L272.15 31.92L273.12 30.5L273.77 29.08L274 27.67L273.77 26.25L273.12 24.83L272.15 23.42L271 22" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  <path d="M287 56L288.15 54.67L289.12 53.33L289.77 52L290 50.67L289.77 49.33L289.12 48L288.15 46.67L287 45.33L285.85 44L284.88 42.67L284.23 41.33L284 40L284.23 38.67L284.88 37.33L285.85 36L287 34.67L288.15 33.33L289.12 32L289.77 30.67L290 29.33L289.77 28L289.12 26.67L288.15 25.33L287 24" fill="none" stroke="#2d4a35" stroke-width="1.3" stroke-linecap="round" data-anga="1"/>
+  </g>
+  <text x="271" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="vattenbad">vattenbad</text>
+  <g data-sak="jodlosning">
+  <path d="M376 70V94Q376 99 381 99H401Q406 99 406 94V70Z" fill="#b5762a" data-del="vatska"/>
+  <path d="M384 48V54C384 60 375 59 375 68V94Q375 100 381 100H401Q407 100 407 94V68C407 59 398 60 398 54V48" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="flaska" data-innehall="jodlosning"/>
+  <rect x="381" y="40" width="20" height="10" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.3" data-del="kork"/>
+  </g>
+  <text x="391" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="jodlosning">jodlösning</text>
+  <g data-sak="provrorsstall">
+  <path d="M17.5 156V201A6 6 0 0 0 29.5 201V156" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M14.5 154H20.5M26.5 154H32.5" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M37.5 156V201A6 6 0 0 0 49.5 201V156" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M34.5 154H40.5M46.5 154H52.5" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M57.5 156V201A6 6 0 0 0 69.5 201V156" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M54.5 154H60.5M66.5 154H72.5" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M77.5 156V201A6 6 0 0 0 89.5 201V156" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="provror" />
+  <path d="M74.5 154H80.5M86.5 154H92.5" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="9.5" y="174" width="5" height="40" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.1" data-del="ben"/>
+  <rect x="92.5" y="174" width="5" height="40" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.1" data-del="ben"/>
+  <rect x="9.5" y="174" width="88" height="6" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2" data-del="hyllplan"/>
+  <rect x="9.5" y="207" width="88" height="7" fill="#b08a5c" stroke="#2d4a35" stroke-width="1.2" data-del="bottenplatta"/>
+  </g>
+  <text x="53.5" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="provrorsstall">provrör i</text>
+  <text x="53.5" y="248" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="provrorsstall">provrörsställ</text>
+  <g data-sak="pipetter">
+  <rect x="127.75" y="168" width="5" height="40" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="pipett"/>
+  <path d="M127.75 208L130.25 214L132.75 208" fill="none" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="pipettspets"/>
+  <rect x="125.75" y="156" width="9" height="13" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.1" data-del="blasa"/>
+  <rect x="141.75" y="168" width="5" height="40" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="pipett"/>
+  <path d="M141.75 208L144.25 214L146.75 208" fill="none" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="pipettspets"/>
+  <rect x="139.75" y="156" width="9" height="13" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.1" data-del="blasa"/>
+  </g>
+  <text x="137.25" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="pipetter">pipetter</text>
+  <g data-sak="matglas">
+  <path d="M183.5 144H187.5V208H215.5V144" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="matglas"/>
+  <rect x="175.5" y="208" width="52" height="6" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="187.5" y1="195" x2="192.5" y2="195" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="188" x2="192.5" y2="188" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="181" x2="192.5" y2="181" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="174" x2="192.5" y2="174" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="167" x2="197.5" y2="167" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="160" x2="192.5" y2="160" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="187.5" y1="153" x2="192.5" y2="153" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  </g>
+  <text x="201.5" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="matglas">mätglas</text>
+  <g data-sak="termometer">
+  <rect x="243.75" y="206" width="80" height="6" fill="#f5f0e4" rx="3" stroke="#2d4a35" stroke-width="1.2" data-del="termometer"/>
+  <circle cx="242.75" cy="209" r="5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-del="termometerkula"/>
+  </g>
+  <text x="280.75" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="termometer">termometer</text>
+  <g data-sak="glasogon">
+  <rect x="352" y="192" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <rect x="388" y="192" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <path d="M378 199Q383 194 388 199" fill="none" stroke="#2d4a35" stroke-width="1.8" data-del="bygel"/>
+  <line x1="352" y1="197" x2="346" y2="201" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="414" y1="197" x2="420" y2="201" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="383" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="glasogon">skyddsglasögon</text>
+</svg>

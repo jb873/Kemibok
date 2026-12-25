@@ -203,6 +203,18 @@ Bok.niva('repetitionsbok', {
      "text": "Ali läser om en ny cykel. Ramen innehåller nanorör av kol, som gör den både stark och lätt."
     },
     {
+     "typ": "uppgift",
+     "id": "ÖO1-4-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-4.svg",
+      "bredd": 440,
+      "hojd": 220,
+      "beskrivning": "en cykelram, och en förstorad bild av ett nanorör som ett rör av sexhörningar av kolatomer",
+      "kalla": "Bild: Kemiboken"
+     }
+    },
+    {
      "typ": "text",
      "text": "Använd kunskaper om nanoteknik för att förklara en möjlighet och en risk med material som innehåller nanopartiklar."
     },
@@ -316,6 +328,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "ÖO1-6-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-6.svg",
+      "bredd": 440,
+      "hojd": 260,
+      "beskrivning": "fyra rutor med strukturformler. A propan och butan; B metan och etan; C eten och etyn; D etanol och metanol",
+      "kalla": "Bild: Kemiboken"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-o1-u6",
      "slag": "flerval",
      "rader": [
@@ -342,8 +366,36 @@ Bok.niva('repetitionsbok', {
      "text": "Tabellen visar kokpunkten för fyra alkaner."
     },
     {
-     "typ": "text",
-     "text": "| Alkan | Antal kolatomer | Kokpunkt | |---|---|---| | Metan | 1 | −162 °C | | Butan | 4 | −0,5 °C | | Pentan | 5 | 36 °C | | Dekan | 10 | 174 °C |"
+     "typ": "uppgift",
+     "id": "kemi-plugg-o1-u7-tabell",
+     "slag": "tabell",
+     "rubriker": [
+      "Alkan",
+      "Antal kolatomer",
+      "Kokpunkt"
+     ],
+     "rader": [
+      [
+       "Metan",
+       "1",
+       "−162 °C"
+      ],
+      [
+       "Butan",
+       "4",
+       "−0,5 °C"
+      ],
+      [
+       "Pentan",
+       "5",
+       "36 °C"
+      ],
+      [
+       "Dekan",
+       "10",
+       "174 °C"
+      ]
+     ]
     },
     {
      "typ": "text",
@@ -377,7 +429,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nTabellen visar kokpunkten för fyra alkaner.\n\n| Alkan | Antal kolatomer | Kokpunkt | |---|---|---| | Metan | 1 | −162 °C | | Butan | 4 | −0,5 °C | | Pentan | 5 | 36 °C | | Dekan | 10 | 174 °C |\n\nAnvänd kunskaper om molekyler för att förklara varför kokpunkten stiger när kolkedjan blir längre.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nnär en vätska kokar måste molekylerna lämna varandra. Längre molekyler dras starkare till varandra, så det krävs mer energi och högre temperatur innan de kan lämna vätskan.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nTabellen visar kokpunkten för fyra alkaner.\n\nAlkan | Antal kolatomer | Kokpunkt\nMetan | 1 | −162 °C\nButan | 4 | −0,5 °C\nPentan | 5 | 36 °C\nDekan | 10 | 174 °C\n\nAnvänd kunskaper om molekyler för att förklara varför kokpunkten stiger när kolkedjan blir längre.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nnär en vätska kokar måste molekylerna lämna varandra. Längre molekyler dras starkare till varandra, så det krävs mer energi och högre temperatur innan de kan lämna vätskan.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -391,6 +443,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Plastpåsar tillverkas av polyeten. Bilden visar etenmolekyler och en del av en polyetenmolekyl."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO1-8-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-8.svg",
+      "bredd": 440,
+      "hojd": 256,
+      "beskrivning": "till vänster fyra etenmolekyler med dubbelbindning; pil; till höger en lång kedja av kolatomer med bara enkelbindningar och väteatomer",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "text",
@@ -490,6 +554,18 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
+     "id": "ÖO1-10-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-10.svg",
+      "bredd": 440,
+      "hojd": 242,
+      "beskrivning": "fyra rutor med molekylmodeller. A koldioxid och vatten; B koldioxid och syrgas; C vatten och vätgas; D kolmonoxid och kol",
+      "kalla": "Bild: Kemiboken"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-o1-u10",
      "slag": "flerval",
      "rader": [
@@ -518,6 +594,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Använd kunskaper om förbränning för att förklara skillnaden mellan lågorna."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO1-11-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-11.svg",
+      "bredd": 440,
+      "hojd": 244,
+      "beskrivning": "två gasbrännare bredvid varandra, den vänstra med öppet luftintag och blå låga, den högra med stängt luftintag och gul låga med sot på en porslinsskål",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "uppgift",
@@ -612,6 +700,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Hon har tillgång till: spritbrännare med etanol, värmeljus av stearin, våg, mätglas, bägare, termometer, stativ, tändstickor, skyddsglasögon och brandfilt."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO1-13-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo1-13.svg",
+      "bredd": 440,
+      "hojd": 256,
+      "beskrivning": "materialet uppradat",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "text",

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 244" width="440" height="244" role="img" aria-labelledby="t">
+  <title id="t">Två gasbrännare. Den vänstra har öppet luftintag och en blå låga. Den högra har stängt luftintag och en gul låga, och en porslinsskål som hålls i lågan har fått sot på undersidan</title>
+  <g data-brannare="vanster">
+  <path d="M110 140C90.2 122 92 99.5 107.3 77C111.8 90.5 119.9 95 116.3 104C128 113 128 131 110 140Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="2" data-laga="bla"/>
+  <path d="M116 222H140Q154 222 160 232" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round"/>
+  <path d="M116 222H140Q154 222 160 232" fill="none" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" data-del="slang"/>
+  <rect x="104" y="140" width="12" height="90" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="ror"/>
+  <rect x="80" y="228" width="60" height="8" fill="#8A8A8A" rx="3" stroke="#2d4a35" stroke-width="1.3" data-del="fot"/>
+  <rect x="101" y="198" width="18" height="16" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="luftintag" data-luftintag="oppet"/>
+  <rect x="106" y="202" width="8" height="8" fill="#3a3a3a" data-del="hal"/>
+  </g>
+  <text x="90" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-etikett="1">luftintaget</text>
+  <text x="90" y="200" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-etikett="1">öppet</text>
+  <line x1="92" y1="196" x2="99" y2="204" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <g data-brannare="hoger">
+  <path d="M318 140C293.36 117.6 295.6 89.6 314.64 61.6C320.24 78.4 330.32 84 325.84 95.2C340.4 106.4 340.4 128.8 318 140Z" fill="#e8c547" stroke="#2d4a35" stroke-width="2" data-laga="gul"/>
+  <path d="M324 222H348Q362 222 368 232" fill="none" stroke="#2d4a35" stroke-width="7" stroke-linecap="round"/>
+  <path d="M324 222H348Q362 222 368 232" fill="none" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" data-del="slang"/>
+  <rect x="312" y="140" width="12" height="90" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="ror"/>
+  <rect x="288" y="228" width="60" height="8" fill="#8A8A8A" rx="3" stroke="#2d4a35" stroke-width="1.3" data-del="fot"/>
+  <rect x="309" y="198" width="18" height="16" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="luftintag" data-luftintag="stangt"/>
+  <path d="M286 58L286.76 59.65L288.02 61.15L289.73 62.51L291.85 63.73L294.33 64.8L297.13 65.73L300.19 66.52L303.48 67.17L306.95 67.67L310.56 68.03L314.26 68.24L318 68.31L321.74 68.24L325.44 68.03L329.05 67.67L332.52 67.17L335.81 66.52L338.88 65.73L341.67 64.8L344.15 63.73L346.27 62.51L347.98 61.15L349.24 59.65L350 58Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-del="porslinsskal"/>
+  <line x1="282" y1="58" x2="288" y2="58" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="348" y1="58" x2="354" y2="58" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M297.13 65.73L300.19 66.52L303.48 67.17L306.95 67.67L310.56 68.03L314.26 68.24L318 68.31L321.74 68.24L325.44 68.03L329.05 67.67L332.52 67.17L335.81 66.52L338.88 65.73" fill="none" stroke="#3a3a3a" stroke-width="4.5" stroke-linecap="round" data-sot="1"/>
+  <line x1="352" y1="56" x2="424" y2="18" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-del="degeltang"/>
+  <line x1="348" y1="62" x2="424" y2="25" stroke="#8A8A8A" stroke-width="3" stroke-linecap="round" data-del="degeltang"/>
+  </g>
+  <text x="266" y="72" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-etikett="1">sot</text>
+  <line x1="269" y1="68" x2="303.95" y2="69.67" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+  <text x="338" y="184" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="1">luftintaget</text>
+  <text x="338" y="200" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-etikett="1">stängt</text>
+  <line x1="336" y1="196" x2="329" y2="204" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1"/>
+</svg>

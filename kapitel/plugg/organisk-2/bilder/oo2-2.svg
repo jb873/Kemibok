@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img" aria-labelledby="t">
+  <title id="t">Strukturformlerna för etanol och pentan bredvid varandra, och materialet uppradat: flaskor med etanol och pentan, två urglas, pipetter, mätglas, tidtagarur och dragskåp</title>
+  <g data-molekyl="etanol">
+  <line x1="71.79" y1="34" x2="88.21" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="54.21" y1="34" x2="36.91" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="63" y1="26.08" x2="63" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="63" y1="41.92" x2="63" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="97" y1="26.08" x2="97" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="97" y1="41.92" x2="97" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="105.79" y1="34" x2="121.7" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="140.3" y1="34" x2="157.09" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="63" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="97" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="29" y="39.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="63" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="63" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="97" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="97" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="131" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="165" y="39.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <g data-molekyl="pentan">
+  <line x1="249.79" y1="34" x2="266.21" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="283.79" y1="34" x2="300.21" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="317.79" y1="34" x2="334.21" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="351.79" y1="34" x2="368.21" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="232.21" y1="34" x2="214.91" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="241" y1="26.08" x2="241" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="241" y1="41.92" x2="241" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="275" y1="26.08" x2="275" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="275" y1="41.92" x2="275" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="309" y1="26.08" x2="309" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="309" y1="41.92" x2="309" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="343" y1="26.08" x2="343" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="343" y1="41.92" x2="343" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="377" y1="26.08" x2="377" y2="16.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="377" y1="41.92" x2="377" y2="51.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="385.79" y1="34" x2="403.09" y2="34" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <text x="241" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="275" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="309" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="343" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="377" y="39.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="207" y="39.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="241" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="241" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="275" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="275" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="309" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="309" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="343" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="343" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="377" y="15.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="377" y="63.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="411" y="39.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <text x="97" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="etanol">etanol</text>
+  <text x="309" y="86" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="pentan">pentan</text>
+  <g data-sak="flaskaEtanol">
+  <path d="M45 120V140Q45 145 50 145H72Q77 145 77 140V120Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M54 100V106C54 111.04 44 110.12 44 118.4V140Q44 146 50 146H72Q78 146 78 140V118.4C78 110.12 68 111.04 68 106V100" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="flaska" data-innehall="etanol"/>
+  <rect x="51" y="92" width="20" height="10" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.3" data-del="kork"/>
+  </g>
+  <text x="61" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="flaskaEtanol">etanol</text>
+  <g data-sak="flaskaPentan">
+  <path d="M129.67 120V140Q129.67 145 134.67 145H156.67Q161.67 145 161.67 140V120Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M138.67 100V106C138.67 111.04 128.67 110.12 128.67 118.4V140Q128.67 146 134.67 146H156.67Q162.67 146 162.67 140V118.4C162.67 110.12 152.67 111.04 152.67 106V100" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="flaska" data-innehall="pentan"/>
+  <rect x="135.67" y="92" width="20" height="10" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.3" data-del="kork"/>
+  </g>
+  <text x="145.67" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="flaskaPentan">pentan</text>
+  <g data-sak="urglas">
+  <path d="M212.33 137L212.96 138.05L213.84 139.01L214.95 139.87L216.26 140.65L217.75 141.33L219.4 141.92L221.18 142.42L223.07 142.83L225.06 143.15L227.11 143.38L229.21 143.52L231.33 143.56L233.45 143.52L235.55 143.38L237.61 143.15L239.59 142.83L241.49 142.42L243.27 141.92L244.92 141.33L246.41 140.65L247.72 139.87L248.82 139.01L249.7 138.05L250.33 137" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="208.33" y1="137" x2="214.33" y2="137" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="248.33" y1="137" x2="254.33" y2="137" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M260.33 137L260.96 138.05L261.84 139.01L262.95 139.87L264.26 140.65L265.75 141.33L267.4 141.92L269.18 142.42L271.07 142.83L273.06 143.15L275.11 143.38L277.21 143.52L279.33 143.56L281.45 143.52L283.55 143.38L285.61 143.15L287.59 142.83L289.49 142.42L291.27 141.92L292.92 141.33L294.41 140.65L295.72 139.87L296.82 139.01L297.7 138.05L298.33 137" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal" />
+  <line x1="256.33" y1="137" x2="262.33" y2="137" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="296.33" y1="137" x2="302.33" y2="137" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="255.33" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="urglas">två urglas</text>
+  <g data-sak="pipetter">
+  <rect x="362.5" y="100" width="5" height="40" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="pipett"/>
+  <path d="M362.5 140L365 146L367.5 140" fill="none" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="pipettspets"/>
+  <rect x="360.5" y="88" width="9" height="13" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.1" data-del="blasa"/>
+  <rect x="376.5" y="100" width="5" height="40" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.1" data-del="pipett"/>
+  <path d="M376.5 140L379 146L381.5 140" fill="none" stroke="#2d4a35" stroke-width="1.1" stroke-linejoin="round" data-del="pipettspets"/>
+  <rect x="374.5" y="88" width="9" height="13" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.1" data-del="blasa"/>
+  </g>
+  <text x="372" y="164" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="pipetter">pipetter</text>
+  <g data-sak="matglasLitet">
+  <path d="M78 178H82V230H110V178" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="matglas"/>
+  <rect x="70" y="230" width="52" height="6" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2"/>
+  <line x1="82" y1="217" x2="87" y2="217" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="82" y1="210" x2="87" y2="210" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="82" y1="203" x2="87" y2="203" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="82" y1="196" x2="87" y2="196" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  <line x1="82" y1="189" x2="92" y2="189" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" data-skala="1"/>
+  </g>
+  <text x="96" y="254" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="matglasLitet">mätglas</text>
+  <g data-sak="tidtagarur">
+  <rect x="212" y="187" width="8" height="8" fill="#8A8A8A" rx="1.5" stroke="#2d4a35" stroke-width="1.1" data-del="krona"/>
+  <circle cx="216" cy="215" r="20" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="urtavla"/>
+  <line x1="231" y1="215" x2="234.5" y2="215" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="216" y1="230" x2="216" y2="233.5" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="201" y1="215" x2="197.5" y2="215" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="216" y1="200" x2="216" y2="196.5" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="216" y1="215" x2="216" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-del="visare"/>
+  <line x1="216" y1="215" x2="225" y2="220" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-del="visare"/>
+  <circle cx="216" cy="215" r="1.8" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.5" />
+  </g>
+  <text x="216" y="254" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="tidtagarur">tidtagarur</text>
+  <g data-sak="dragskap">
+  <rect x="333" y="170" width="14" height="8" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2" data-del="kanal"/>
+  <rect x="310" y="178" width="60" height="58" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="skap"/>
+  <rect x="315" y="183" width="50" height="26" fill="none" stroke="#2d4a35" stroke-width="1.2" data-del="fonster"/>
+  <line x1="315" y1="198" x2="365" y2="198" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" data-del="skjutglas"/>
+  <line x1="310" y1="213" x2="370" y2="213" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" data-del="bank"/>
+  <rect x="315" y="217" width="23" height="15" fill="none" stroke="#2d4a35" stroke-width="1"/>
+  <rect x="342" y="217" width="23" height="15" fill="none" stroke="#2d4a35" stroke-width="1"/>
+  </g>
+  <text x="340" y="254" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="dragskap">dragskåp</text>
+</svg>

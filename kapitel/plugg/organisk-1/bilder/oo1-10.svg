@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 242" width="440" height="242" role="img" aria-labelledby="t">
+  <title id="t">Fyra rutor A–D med molekylmodeller av två olika ämnen i varje ruta: svarta kulor är kolatomer, röda syreatomer och ljusa väteatomer</title>
+  <rect x="44" y="4" width="388" height="50" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="A"/>
+  <text x="22" y="35.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  <g data-molekyl="CO2" data-kalott="1" data-ruta="A" data-enhet="A-1">
+    <circle class="atom" data-atom="O" cx="71.45" cy="26" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="101.55" cy="26" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="86.5" cy="26" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1" data-ruta="A" data-enhet="A-2">
+    <circle class="atom" data-atom="H" cx="188.52" cy="33.44" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="206.48" cy="39.97" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="200.03" cy="29.75" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="CO2" data-kalott="1" data-ruta="A" data-enhet="A-3">
+    <circle class="atom" data-atom="O" cx="268.86" cy="37.36" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="296.14" cy="24.64" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="282.5" cy="31" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1" data-ruta="A" data-enhet="A-4">
+    <circle class="atom" data-atom="H" cx="398.91" cy="18.67" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="380.09" cy="21.99" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="390.79" cy="27.62" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <rect x="44" y="64" width="388" height="50" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="B"/>
+  <text x="22" y="95.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <g data-molekyl="O2" data-kalott="1" data-ruta="B" data-enhet="B-1">
+    <circle class="atom" data-atom="O" cx="92.78" cy="89.63" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="80.22" cy="82.37" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="CO2" data-kalott="1" data-ruta="B" data-enhet="B-2">
+    <circle class="atom" data-atom="O" cx="182.96" cy="89.1" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="212.04" cy="96.9" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="197.5" cy="93" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="O2" data-kalott="1" data-ruta="B" data-enhet="B-3">
+    <circle class="atom" data-atom="O" cx="288.06" cy="86.34" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="276.94" cy="95.66" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="CO2" data-kalott="1" data-ruta="B" data-enhet="B-4">
+    <circle class="atom" data-atom="O" cx="374.67" cy="87.61" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="404.33" cy="82.39" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="389.5" cy="85" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <rect x="44" y="124" width="388" height="50" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="C"/>
+  <text x="22" y="155.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  <g data-molekyl="H2O" data-kalott="1" data-ruta="C" data-enhet="C-1">
+    <circle class="atom" data-atom="H" cx="77.27" cy="152.67" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="95.73" cy="147.73" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="84.59" cy="143.05" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2" data-kalott="1" data-ruta="C" data-enhet="C-2">
+    <circle class="atom" data-atom="H" cx="201.69" cy="155.42" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="193.31" cy="150.58" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1" data-ruta="C" data-enhet="C-3">
+    <circle class="atom" data-atom="H" cx="291.48" cy="144.03" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="273.52" cy="150.56" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="O" cx="285.03" cy="154.25" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="H2" data-kalott="1" data-ruta="C" data-enhet="C-4">
+    <circle class="atom" data-atom="H" cx="392.61" cy="141.3" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="H" cx="386.39" cy="148.7" r="7.44" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <rect x="44" y="184" width="388" height="50" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="D"/>
+  <text x="22" y="215.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
+  <g data-molekyl="CO" data-kalott="1" data-ruta="D" data-enhet="D-1">
+    <circle class="atom" data-atom="O" cx="93.74" cy="209.6" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="80.1" cy="203.24" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="C" data-ruta="D" data-enhet="D-2">
+    <circle class="atom" data-atom="C" cx="197.5" cy="213" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="CO" data-kalott="1" data-ruta="D" data-enhet="D-3">
+    <circle class="atom" data-atom="O" cx="289.44" cy="206.82" r="11.16" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2"/>
+    <circle class="atom" data-atom="C" cx="276.4" cy="214.34" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+  <g data-molekyl="C" data-ruta="D" data-enhet="D-4">
+    <circle class="atom" data-atom="C" cx="389.5" cy="205" r="12" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2"/>
+  </g>
+</svg>

@@ -12,8 +12,23 @@ Bok.niva('repetitionsbok', {
      "text": "Ahmed jämför två ämnen. Etan är ett kolväte med två kolatomer. Etanol har också två kolatomer, men en av väteatomerna är utbytt mot en OH-grupp."
     },
     {
-     "typ": "text",
-     "text": "| Ämne | Kokpunkt | |---|---| | Etan | −89 °C | | Etanol | 78 °C |"
+     "typ": "uppgift",
+     "id": "kemi-plugg-o2-u1-tabell",
+     "slag": "tabell",
+     "rubriker": [
+      "Ämne",
+      "Kokpunkt"
+     ],
+     "rader": [
+      [
+       "Etan",
+       "−89 °C"
+      ],
+      [
+       "Etanol",
+       "78 °C"
+      ]
+     ]
     },
     {
      "typ": "text",
@@ -47,7 +62,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nAhmed jämför två ämnen. Etan är ett kolväte med två kolatomer. Etanol har också två kolatomer, men en av väteatomerna är utbytt mot en OH-grupp.\n\n| Ämne | Kokpunkt | |---|---| | Etan | −89 °C | | Etanol | 78 °C |\n\nMolekylerna är nästan lika stora. Använd kunskaper om molekyler för att förklara varför etanol ändå kokar vid så mycket högre temperatur.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nsyreatomen drar hårdare i elektronerna än väteatomen, så OH-gruppen blir polär. Molekylerna dras därför starkt till varandra, och det krävs mer energi innan de kan lämna vätskan.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nAhmed jämför två ämnen. Etan är ett kolväte med två kolatomer. Etanol har också två kolatomer, men en av väteatomerna är utbytt mot en OH-grupp.\n\nÄmne | Kokpunkt\nEtan | −89 °C\nEtanol | 78 °C\n\nMolekylerna är nästan lika stora. Använd kunskaper om molekyler för att förklara varför etanol ändå kokar vid så mycket högre temperatur.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nsyreatomen drar hårdare i elektronerna än väteatomen, så OH-gruppen blir polär. Molekylerna dras därför starkt till varandra, och det krävs mer energi innan de kan lämna vätskan.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"
@@ -65,6 +80,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Hon har tillgång till: etanol, pentan, två urglas, pipetter, mätglas, tidtagarur och dragskåp. Undersökningen görs i dragskåpet, utan öppen låga."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO2-2-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo2-2.svg",
+      "bredd": 440,
+      "hojd": 260,
+      "beskrivning": "strukturformlerna för etanol och pentan bredvid varandra, och materialet uppradat",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "text",
@@ -170,6 +197,18 @@ Bok.niva('repetitionsbok', {
    "block": [
     {
      "typ": "uppgift",
+     "id": "ÖO2-4-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo2-4.svg",
+      "bredd": 440,
+      "hojd": 260,
+      "beskrivning": "fyra strukturformler. A etanol (CH₃CH₂OH); B ättiksyra (CH₃COOH, med karboxylgruppen ritad); C etan; D etylacetat",
+      "kalla": "Bild: Kemiboken"
+     }
+    },
+    {
+     "typ": "uppgift",
      "id": "kemi-plugg-o2-u4",
      "slag": "flerval",
      "rader": [
@@ -194,6 +233,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Leila läser att fett är en ester. Bilden visar en fettmolekyl."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO2-5-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo2-5.svg",
+      "bredd": 440,
+      "hojd": 260,
+      "beskrivning": "en fettmolekyl med glycerol till vänster och tre fettsyror till höger; esterbindningarna markerade",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "text",
@@ -466,6 +517,18 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Du har tillgång till: jodlösning, provrör, provrörsställ, pipetter, mätglas, vattenbad med hett vatten, termometer och skyddsglasögon."
+    },
+    {
+     "typ": "uppgift",
+     "id": "ÖO2-11-bild",
+     "slag": "bild",
+     "bild": {
+      "fil": "bilder/oo2-11.svg",
+      "bredd": 440,
+      "hojd": 256,
+      "beskrivning": "tre likadana bägare märkta 1, 2 och 3, och materialet uppradat",
+      "kalla": "Bild: Kemiboken"
+     }
     },
     {
      "typ": "text",
