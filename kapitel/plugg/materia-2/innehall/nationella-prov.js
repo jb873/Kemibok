@@ -363,6 +363,26 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "text",
+     "text": "1. Först tar jag fram matolja och en bägare."
+    },
+    {
+     "typ": "text",
+     "text": "2. Sen tar jag fram fotogen, etanol och vatten."
+    },
+    {
+     "typ": "text",
+     "text": "3. Jag häller några droppar matolja i bägaren."
+    },
+    {
+     "typ": "text",
+     "text": "4. Sen häller jag några droppar vatten i bägaren och ser om det löser sig."
+    },
+    {
+     "typ": "text",
+     "text": "5. Sen gör jag samma sak med de övriga ämnena."
+    },
+    {
+     "typ": "text",
      "text": "Tänk dig att du ska genomföra undersökningen utifrån elevens planering. Elevens undersökningsmetod har vissa brister och behöver förbättras för att undersökningen ska kunna ge ett mer tillförlitligt resultat."
     },
     {
@@ -509,6 +529,30 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "text",
+     "text": "1. Ta två bägare och häll 50 ml vatten i den ena och 50 ml matolja i den andra."
+    },
+    {
+     "typ": "text",
+     "text": "2. Märk bägarna."
+    },
+    {
+     "typ": "text",
+     "text": "3. Värm båda bägarna i vattenbad."
+    },
+    {
+     "typ": "text",
+     "text": "4. Placera bägarna på bänken."
+    },
+    {
+     "typ": "text",
+     "text": "5. Använd termometern och mät temperaturen i bägarna efter en minut."
+    },
+    {
+     "typ": "text",
+     "text": "6. Bägaren som är kallast svalnar fortast."
+    },
+    {
+     "typ": "text",
      "text": "Tänk dig att du ska genomföra undersökningen utifrån elevens planering. Elevens undersökningsmetod har vissa brister och behöver förbättras för att undersökningen ska kunna ge ett mer tillförlitligt resultat."
     },
     {
@@ -612,6 +656,22 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "text",
      "text": "Exempel på metoder för att rena vatten:"
+    },
+    {
+     "typ": "text",
+     "text": "A. Olika täta filter"
+    },
+    {
+     "typ": "text",
+     "text": "B. Klor-lösning"
+    },
+    {
+     "typ": "text",
+     "text": "C. Aktivt kol"
+    },
+    {
+     "typ": "text",
+     "text": "D. UV-ljus"
     },
     {
      "typ": "punkter",

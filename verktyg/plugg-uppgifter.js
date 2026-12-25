@@ -245,6 +245,7 @@ function bygg(t, bok) {
     const numrerad = [], bokstaver = [], listor = [], deluppg = [], prompt = [];
     let ordbank = null, luckrad = null, luckrader = null, stim = 0;
     let fraga = null, kallrad = null;
+    const listPlats = [];                                                    // var listorna stod (öppen uppgift: där står de som text)
     for (const s of stycken) {
       const rader = s.split('\n').map(x => x.trim());
       let m;
@@ -257,9 +258,9 @@ function bygg(t, bok) {
       else if ((m = s.match(/^\[BILD ((?:Ö|NP-)[\w:-]+): (.+)\]$/))) {
         const b = bild(t, m[1], m[2], bok.np ? `Modellen ritad efter ${(kallrad || '').replace(/^NP kemi /, 'nationella provet i kemi ')}` : BILDKALLA);
         if (b) block.push(b); else if (!UTELAMNADE.has(m[1])) saknadeBilder.push(m[1]);
-      } else if (rader.every(x => /^\d+\. /.test(x))) numrerad.push(...rader.map(x => x.replace(/^\d+\. /, '')));
+      } else if (rader.every(x => /^\d+\. /.test(x))) { numrerad.push(...rader.map(x => x.replace(/^\d+\. /, ''))); listPlats.push({ vid: block.length, rader }); }
       // en lista med bokstäver (- A. …, i NP också - X. …): varje lista för sig, med sina egna bokstäver
-      else if (rader.every(x => /^- [A-Z]\. /.test(x))) listor.push({ bokstaver: rader.map(x => x[2]), texter: rader.map(x => x.replace(/^- [A-Z]\. /, '')) });
+      else if (rader.every(x => /^- [A-Z]\. /.test(x))) { listor.push({ bokstaver: rader.map(x => x[2]), texter: rader.map(x => x.replace(/^- [A-Z]\. /, '')) }); listPlats.push({ vid: block.length, rader: rader.map(x => x.slice(2)) }); }
       else if (/^[a-z]\) /.test(s)) { deluppg.push(s); block.push({ typ: 'text', text: stil(s.split('\n').join(' ')), del: s[0] }); prompt.push(ren(s)); }
       // en fråga som punkt (NP vt19:9: "- Ett av lösningsmedlen … Vilket?", "- Använd molekylmodellerna …"): en deluppgift
       // (NP vt13:8 har båda frågorna i samma stycke, en rad var)
@@ -383,6 +384,9 @@ function bygg(t, bok) {
       const kriterium = delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
       // (para ihop som öppen uppgift: listan står som text före skrivrutan, en rad per bokstav)
       if (oppenPar) listor.forEach(l => l.texter.forEach((x, k) => block.push({ typ: 'text', text: `${l.bokstaver[k]}. ${stil(x)}` })));
+      // annars står listorna (elevens planering 1–5, metoderna A–D i Materia 2:s NP 7, 10 och 12) som text där de stod i
+      // provet, en rad var som vt18:1 – utan dem saknas provets text i boken
+      else for (const l of listPlats.slice().reverse()) block.splice(l.vid, 0, ...l.rader.map(x => ({ typ: 'text', text: stil(x) })));
       block.push(...oppen(id, u.nr, fullPrompt(), kriterium, typ));
       slag = 'oppen';
     }
