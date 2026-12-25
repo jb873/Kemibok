@@ -742,12 +742,16 @@ Bok.niva('repetitionsbok', {
      "text": "Fotosyntesen är en kemisk reaktion som kräver energi."
     },
     {
+     "typ": "text",
+     "text": "Energin som krävs i fotosyntesen omvandlas och lagras som kemisk energi."
+    },
+    {
      "typ": "uppgift",
      "id": "kemi-plugg-np-o1-u13-a",
      "slag": "flerval",
      "rader": [
       {
-       "text": "Energin som krävs i fotosyntesen omvandlas och lagras som kemisk energi.",
+       "text": "b) I vilket av alternativen *A-E* lagras den kemiska energin?",
        "alternativ": [
         "A. Vattnet",
         "B. Syret",
@@ -758,10 +762,6 @@ Bok.niva('repetitionsbok', {
        "svar": 4
       }
      ]
-    },
-    {
-     "typ": "text",
-     "text": "b) I vilket av alternativen *A-E* lagras den kemiska energin?"
     }
    ]
   },
@@ -1007,6 +1007,10 @@ Bok.niva('repetitionsbok', {
      "text": "Källa: NP kemi vt 2019, delprov A1, uppgift 1b"
     },
     {
+     "typ": "text",
+     "text": "Bilden visar en gasolbehållare som ibland används vid kemiska experiment. I gasolbehållaren finns molekyler som är uppbyggda av kolatomer och väteatomer."
+    },
+    {
      "typ": "uppgift",
      "id": "NP-vt19-1b-bild",
      "slag": "bild",
@@ -1024,7 +1028,7 @@ Bok.niva('repetitionsbok', {
      "slag": "flerval",
      "rader": [
       {
-       "text": "Bilden visar en gasolbehållare som ibland används vid kemiska experiment. I gasolbehållaren finns molekyler som är uppbyggda av kolatomer och väteatomer.",
+       "text": "b) En av bilderna A–D beskriver de molekyler som bildas vid förbränning av gasol. Vilken?",
        "alternativ": [
         "A",
         "B",
@@ -1034,10 +1038,6 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       }
      ]
-    },
-    {
-     "typ": "text",
-     "text": "b) En av bilderna A–D beskriver de molekyler som bildas vid förbränning av gasol. Vilken?"
     }
    ]
   },
@@ -1064,7 +1064,7 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/np-vt15-7.svg",
       "bredd": 440,
-      "hojd": 124,
+      "hojd": 132,
       "beskrivning": "Ett schema i ljusgult med svarta kanter. Överst en bred ruta med rubriken ”Aspekter”. Från den går fyra pilar nedåt till fyra rutor i en rad: ”Användning av naturresurser”, ”Transport”, ”Påverkan på växthuseffekten” och ”Påverkan på ekosystemet”. All text i fetstil.",
       "kalla": "Modellen ritad efter nationella provet i kemi vt 2015, delprov A1, uppgift 7"
      }
@@ -1226,8 +1226,12 @@ Bok.niva('repetitionsbok', {
      "text": "*Använd fakta för att skriva en text som består av:*"
     },
     {
-     "typ": "text",
-     "text": "- *Ett ställningstagande* Ta ställning för biogas eller biodiesel. - *Naturvetenskapliga resonemang* Formulera två resonemang i två led som talar för det drivmedel du har valt och formulera ett resonemang i två led som talar emot något av de två drivmedlen. - *Naturvetenskapligt språk* Var saklig och använd naturvetenskapliga begrepp i resonemangen."
+     "typ": "punkter",
+     "punkter": [
+      "*Ett ställningstagande* Ta ställning för biogas eller biodiesel.",
+      "*Naturvetenskapliga resonemang* Formulera två resonemang i två led som talar för det drivmedel du har valt och formulera ett resonemang i två led som talar emot något av de två drivmedlen.",
+      "*Naturvetenskapligt språk* Var saklig och använd naturvetenskapliga begrepp i resonemangen."
+     ]
     },
     {
      "typ": "uppgift",
@@ -1258,7 +1262,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nBiogas eller biodiesel som drivmedel?\n\nEn kommun ska köpa in nya bilar och väljer mellan bilar som drivs med biogas eller biodiesel.\n\nValet av drivmedel kan få både positiva och negativa konsekvenser på miljön.\n\nFakta om biogas\nBiogas framställs genom rötning av matavfall från hushållen. Rötningen sker vid en rötningsanläggning. Vid rötning bildas biogas och biogödsel.\nEnergiinnehåll: cirka 20 MJ/kg\n\nFakta om biodiesel\nBiodiesel framställs av vegetabiliska oljor, till exempel rapsolja eller palmolja.\nEnergiinnehåll: cirka 37 MJ/kg\n\nAnvänd fakta för att skriva en text som består av:\n\n- Ett ställningstagande Ta ställning för biogas eller biodiesel. - Naturvetenskapliga resonemang Formulera två resonemang i två led som talar för det drivmedel du har valt och formulera ett resonemang i två led som talar emot något av de två drivmedlen. - Naturvetenskapligt språk Var saklig och använd naturvetenskapliga begrepp i resonemangen.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) Eleven tar ställning för biogas eller biodiesel.\nb) Eleven resonerar kring två fördelar och en nackdel där två av resonemangen är i två led och det tredje i ett led.\nc) Elevtexten innehåller följande 13a. (E) 13b. (E C A) och är välutvecklad och till största del uppbyggd av ett naturvetenskapligt språk.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nBiogas eller biodiesel som drivmedel?\n\nEn kommun ska köpa in nya bilar och väljer mellan bilar som drivs med biogas eller biodiesel.\n\nValet av drivmedel kan få både positiva och negativa konsekvenser på miljön.\n\nFakta om biogas\nBiogas framställs genom rötning av matavfall från hushållen. Rötningen sker vid en rötningsanläggning. Vid rötning bildas biogas och biogödsel.\nEnergiinnehåll: cirka 20 MJ/kg\n\nFakta om biodiesel\nBiodiesel framställs av vegetabiliska oljor, till exempel rapsolja eller palmolja.\nEnergiinnehåll: cirka 37 MJ/kg\n\nAnvänd fakta för att skriva en text som består av:\n\n- Ett ställningstagande\nTa ställning för biogas eller biodiesel.\n- Naturvetenskapliga resonemang\nFormulera två resonemang i två led som talar för det drivmedel du har valt\noch\nformulera ett resonemang i två led som talar emot något av de två drivmedlen.\n- Naturvetenskapligt språk\nVar saklig och använd naturvetenskapliga begrepp i resonemangen.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) Eleven tar ställning för biogas eller biodiesel.\nb) Eleven resonerar kring två fördelar och en nackdel där två av resonemangen är i två led och det tredje i ett led.\nc) Elevtexten innehåller följande 13a. (E) 13b. (E C A) och är välutvecklad och till största del uppbyggd av ett naturvetenskapligt språk.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nResonera (möjligheter och risker)\n- Skriv ett stycke för varje sida: först en möjlighet eller fördel, sedan en risk eller nackdel.\n- Varje stycke har tre steg:\n  - Påstående: vad möjligheten eller risken är.\n  - Förklaring: varför, med kemi.\n  - Följd: vad det leder till.\n- Ta med mer än ett perspektiv, till exempel människors hälsa, miljön eller samhället.\n- Avsluta med ett stycke med en avvägning: vad du tycker är viktigast och varför.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"

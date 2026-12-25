@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 124" width="440" height="124" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-labelledby="t">
   <title id="t">Schema: rutan Aspekter med pilar till fyra rutor: Användning av naturresurser, Transport, Påverkan på växthuseffekten och Påverkan på ekosystemet</title>
   <rect x="2" y="4" width="436" height="40" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="aspekter"/>
   <text x="220" y="31" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" data-rubrik="aspekter">Aspekter</text>
   <g data-aspekt="1">
-  <rect x="2" y="58" width="105" height="60" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="1"/>
-  <text x="54.5" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Användning av</text>
-  <text x="54.5" y="111" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">naturresurser</text>
+  <rect x="2" y="58" width="105" height="68" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="1"/>
+  <text x="54.5" y="98" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Användning av</text>
+  <text x="54.5" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">naturresurser</text>
   </g>
   <g data-aspekt="2">
-  <rect x="112.33" y="58" width="105" height="60" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="2"/>
-  <text x="164.83" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Transport</text>
+  <rect x="112.33" y="58" width="105" height="68" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="2"/>
+  <text x="164.83" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Transport</text>
   </g>
   <g data-aspekt="3">
-  <rect x="222.67" y="58" width="105" height="60" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="3"/>
-  <text x="275.17" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Påverkan på</text>
-  <text x="275.17" y="111" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">växthuseffekten</text>
+  <rect x="222.67" y="58" width="105" height="68" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="3"/>
+  <text x="275.17" y="98" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Påverkan på</text>
+  <text x="275.17" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">växthuseffekten</text>
   </g>
   <g data-aspekt="4">
-  <rect x="333" y="58" width="105" height="60" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="4"/>
-  <text x="385.5" y="94" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Påverkan på</text>
-  <text x="385.5" y="111" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">ekosystemet</text>
+  <rect x="333" y="58" width="105" height="68" fill="#f5f0e4" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ruta-schema="4"/>
+  <text x="385.5" y="98" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">Påverkan på</text>
+  <text x="385.5" y="115" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-aspekt-text="1">ekosystemet</text>
   </g>
   <path d="M49.5 38V56H41.5L54.5 74L67.5 56H59.5V38" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-pil="1"/>
   <path d="M159.83 38V56H151.83L164.83 74L177.83 56H169.83V38" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.3" stroke-linejoin="round" data-pil="2"/>

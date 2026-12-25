@@ -254,6 +254,13 @@ function bygg(t, bok) {
         block.push({ typ: 'text', text: stil(x.slice(2)), del: d }); prompt.push(ren(x)); });
       // kolumnrubrikerna i en para ihop-uppgift ("Upptäckter", "Beskrivningar"): listorna står i övningsblocket
       else if (/^para ihop/.test(typ) && /^[A-ZÅÄÖ][a-zåäö]+$/.test(s)) continue;
+      // en punktlista i uppgiftstexten (NP vt19:15a "- Skriv en hypotes … - Motivera …", vt14:10 "Du ska i inlägget:"):
+      // bokskalets punkter, som i läsboken. Bara Organisk: Materia 2:s NP har samma listor som löpande text (fyra ställen),
+      // och Materia ändras inte utan Joachims beslut (fråga 2026-12-25)
+      // (vt14:10: en punkt med fetstilt rubrik och texten indragen på raden under – raden under fortsätter punkten)
+      else if (/^organisk/.test(t.mapp) && rader.length > 1 && /^- /.test(rader[0])) {
+        const p = []; rader.forEach(x => { if (/^- /.test(x)) p.push(x.slice(2)); else p[p.length - 1] += ' ' + x; });
+        block.push({ typ: 'punkter', punkter: p.map(stil) }); prompt.push(ren(rader.join('\n'))); }
       else { block.push({ typ: 'text', text: stil(rader.join(' ')) }); prompt.push(ren(rader.join(' '))); fraga = block[block.length - 1]; }
     }
     if (listor.length) bokstaver.push(...listor[0].texter);
@@ -292,7 +299,9 @@ function bygg(t, bok) {
     } else if (/^flerval/.test(typ)) {
       // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen, annars deluppgiften (NP vt17:1b,
       // där deluppgiften b) står för sig och är själva frågan)
-      const del = deluppg.length ? block.find(b => b.del === 'a') || fraga || block.find(b => b.del) : fraga;
+      // (en ensam deluppgift som står efter stycket är frågan: vt17:1b, där stycket före är ett påstående)
+      const enDel = deluppg.length === 1 ? block.find(b => b.del) : null, efter = enDel && fraga && block.indexOf(enDel) > block.indexOf(fraga);
+      const del = deluppg.length ? block.find(b => b.del === 'a') || (efter ? enDel : null) || fraga || block.find(b => b.del) : fraga;
       kolla(del, `uppgift ${u.nr}: hittar inte flervalets fråga`);
       const alt = bokstaver.length ? bokstaver.map((x, k) => `${String.fromCharCode(65 + k)}. ${x}`)
         : (() => { const m = [del, ...block].filter(Boolean).map(b => (b.text || '').match(/([A-E])\*{0,2}\s?[–-]\s?\*{0,2}([A-E])/)).find(Boolean); return m ? Array.from({ length: bokstav(m[2]) - bokstav(m[1]) + 1 }, (_, k) => String.fromCharCode(65 + bokstav(m[1]) + k)) : []; })();

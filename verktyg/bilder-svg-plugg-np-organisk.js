@@ -243,10 +243,10 @@ const blad = (x, y, v, L, b) => { const u = [Math.cos(rad(v)), Math.sin(rad(v))]
 // En bred ruta ”Aspekter” och fyra rutor i rad, med fyra ihåliga pilar nedåt (som provets). Rutorna i bokens ljusa ton
 // (provet: ljusgult). Texten i de fyra rutorna i normal vikt, så att ”växthuseffekten” ryms (provet: fetstil).
 {
-  const HH = 124, BW = 105, BX = [2, 112.33, 222.67, 333], BY = 58, BH = 60;
+  const HH = 132, BW = 105, BX = [2, 112.33, 222.67, 333], BY = 58, BH = 68;
   const TEXT = [['Användning av', 'naturresurser'], ['Transport'], ['Påverkan på', 'växthuseffekten'], ['Påverkan på', 'ekosystemet']];
   let ut = rekt(2, 4, 436, 40, VATE, `rx="6" stroke="${INK}" stroke-width="1.5" data-ruta-schema="aspekter"`) + txt(220, 31, 'Aspekter', 'font-size="20" font-weight="bold" data-rubrik="aspekter"');
-  BX.forEach((x, i) => { ut += `  <g data-aspekt="${i + 1}">\n` + rekt(x, BY, BW, BH, VATE, `rx="6" stroke="${INK}" stroke-width="1.5" data-ruta-schema="${i + 1}"`) + rader(x + BW / 2, 94, TEXT[i], 'font-size="14" data-aspekt-text="1"') + '  </g>\n'; });
+  BX.forEach((x, i) => { ut += `  <g data-aspekt="${i + 1}">\n` + rekt(x, BY, BW, BH, VATE, `rx="6" stroke="${INK}" stroke-width="1.5" data-ruta-schema="${i + 1}"`) + rader(x + BW / 2, TEXT[i].length > 1 ? 98 : 106, TEXT[i], 'font-size="14" data-aspekt-text="1"') + '  </g>\n'; });
   BX.forEach((x, i) => { const c = x + BW / 2;
     ut += `  <path d="M${r2(c - 5)} 38V56H${r2(c - 13)}L${r2(c)} 74L${r2(c + 13)} 56H${r2(c + 5)}V38" fill="${VATE}" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round" data-pil="${i + 1}"/>\n`; });
   S1.skriv('np-vt15-7.svg', W, HH, 'Schema: rutan Aspekter med pilar till fyra rutor: Användning av naturresurser, Transport, Påverkan på växthuseffekten och Påverkan på ekosystemet', ut);
