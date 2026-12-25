@@ -56,7 +56,9 @@ Bok.delkapitel({
   // Korten: Läsa (titeln i boken är temats namn, boktitel), Podd när den finns, Uppgifter och NP-uppgifter.
   // id:n är nycklarna för det eleven sparat – byt dem aldrig. Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
-    { id: 'plugg-organisk-2', titel: 'Läsa', boktitel: 'Alkoholer, syror, estrar och livets molekyler', fil: 'innehall/repetition.js' }
+    { id: 'plugg-organisk-2', titel: 'Läsa', boktitel: 'Alkoholer, syror, estrar och livets molekyler', fil: 'innehall/repetition.js' },
+    { id: 'ova-organisk-2', titel: 'Uppgifter', fil: 'innehall/ovningar.js' },
+    { id: 'np-organisk-2', titel: 'NP-uppgifter', fil: 'innehall/nationella-prov.js' }
   ],
 
   hjalpmedel: {}
