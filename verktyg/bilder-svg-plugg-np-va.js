@@ -61,7 +61,7 @@ const KASSE = {
   2: [['Dryck', 'burk', 'M'], ['Taco krydda', 'pase', 'P'], ['Tacosås', 'flaska', 'P'], ['Majs', 'pase', 'P'], ['Soja-färs', 'pase', 'P'], ['Tortilla bröd', 'pase', 'P']] };
 const MATKASSE = { HH: 258 };
 {
-  const { HH } = MATKASSE, KW = 170, X = { 1: 4, 2: W - 4 - KW }, YT = 26, RH = 34;
+  const { HH } = MATKASSE, KW = 170, X = { 1: 4, 2: W - 4 - KW }, YT = 26, RH = 32;
   const bokstav = (x, y, b, extra = '') => cirkel(x, y, 11, VATE, INK, 1.4, `data-bokstav-ring="${b}" ${extra}`) + txt(x, y + 5, b, `font-size="15" font-weight="bold" data-bokstav="${b}" ${extra}`);
   // förpackningarna, mitten (x, y): påse med tandad över- och underkant, flaska med hals och kapsyl, burk med lock
   const FORP = {
@@ -77,7 +77,7 @@ const MATKASSE = { HH: 258 };
     ut += rekt(x0, y0, KW, h, VATE, `rx="5" stroke="${INK}" stroke-width="1.6" data-del="kasse"`);
     ut += txt(x0 + KW / 2, y0 + 20, `Matkasse ${k}`, 'font-size="16" font-weight="bold" data-rubrik="kasse"');
     KASSE[k].forEach(([namn, forp, b], i) => {
-      const y = y0 + 48 + i * RH, xf = x0 + 18, xb = x0 + KW - 18;
+      const y = y0 + 45 + i * RH, xf = x0 + 18, xb = x0 + KW - 18;
       ut += `  <g data-vara="${namn}" data-material="${b}">\n` + FORP[forp](xf, y);
       ut += txt(xf + 18, y + 5, namn, 'font-size="14" text-anchor="start" data-namn="1"');
       ut += linje(xb - 24, y, xb - 11, y, INK, 1.2) + bokstav(xb, y, b) + '  </g>\n';

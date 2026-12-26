@@ -105,7 +105,7 @@ const O8 = {};
   O8.bagare = [];
   for (let v = 50; v <= 250; v += 50) { const y = r2(b0 - v * bml); O8.bagare.push(y);
     ut += linje(x1, y, x1 + 22, y, INK, 1.4, `data-skala="bagare" data-ml="${v}"`) + txt(x1 + 28, y + 5, String(v), 'font-size="14" text-anchor="start" data-siffra="bagare"'); }
-  ut += txt(bx + 30, btop + 34, 'ml', 'font-size="14" data-enhet-text="bagare"') + '  </g>\n';
+  ut += txt(x1 + 62, O8.bagare[4] + 5, 'ml', 'font-size="14" text-anchor="start" data-enhet-text="bagare"') + '  </g>\n';
   ut += etikett(bx, yb + 22, 'bägare, 250 ml', 'data-for="bagare"');
   // mätglaset: smalt glas med pip till vänster och grå fot; 0 ml strax över foten
   const mx = 330, mtop = 26, mbot = yb - 8, m0 = mbot - 4, mml = (m0 - (mtop + 14)) / 50;
