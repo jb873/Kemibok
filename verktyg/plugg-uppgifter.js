@@ -91,8 +91,10 @@ const SORTERA = { 'va-1': { 13: { alternativ: ['Naturvetenskapligt argument', 'E
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
-// En tabell som är högre än sidan delas efter raden n, med samma kolumnrubriker (Joachim 2026-12-25, fråga 2 (a))
-const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3 };
+// En tabell som är högre än sidan delas efter raden n, med samma kolumnrubriker (Joachim 2026-12-25, fråga 2 (a)); en lista
+// delar efter flera rader. VA:s faktablad i uppgift 15 (arbetsordern Plugg-VA: "dela det som RME-tabellen") är för högt
+// för två delar (raderna 374, 120, 261 och 374 px på en sida om 617 px vid 1366×633), så det delas i tre.
+const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3, 'kemi-plugg-va-1-u15-tabell': [1, 3] };
 // NP-uppgifter som slås ihop till ett avsnitt, så att innehållsförteckningen ryms på sida 1 (Joachim 2026-12-25, fråga 1 (a)):
 // deluppgifter ur samma provuppgift, bara där det behövs. Upprepade block (ingressen, bilden, artikeln) står bara en gång.
 const SLA_IHOP = {
@@ -427,9 +429,9 @@ function bygg(t, bok) {
     for (let k = block.length - 1; k > forst; k--) if (block[k].slag === 'bild') block.splice(forst, 0, ...block.splice(k, 1));
     for (const b of block) delete b.del;
     for (const b of block) if (b.typ === 'uppgift' && b.rader && !/^(citat|tabell)$/.test(b.slag)) b.rader.forEach((r, k) => kolla(Array.isArray(r.svar) ? r.svar.length > 0 : r.svar >= 0, `uppgift ${u.nr}: rad ${k + 1} saknar facit`));
-    for (let k = block.length - 1; k >= 0; k--) { const b = block[k], n = DELA_TABELL[b.id];
-      if (b.slag === 'tabell' && n && b.rader.length > n) block.splice(k, 1, Object.assign({}, b, { rader: b.rader.slice(0, n) }),
-        Object.assign({}, b, { id: b.id + '-2', rader: b.rader.slice(n) }, { rubrik: undefined })); }
+    for (let k = block.length - 1; k >= 0; k--) { const b = block[k], n = [].concat(DELA_TABELL[b.id] || []).filter(x => x < (b.rader || []).length);
+      if (b.slag === 'tabell' && n.length) block.splice(k, 1, ...[0, ...n].map((fran, i) => Object.assign({}, b, { id: i ? `${b.id}-${i + 1}` : b.id,
+        rader: b.rader.slice(fran, n[i]) }, i ? { rubrik: undefined } : {}))); }
     block.forEach(b => { if (b.rubrik === undefined && 'rubrik' in b) delete b.rubrik; });
     raknat[slag] = (raknat[slag] || 0) + 1;
     avsnitt.push(Object.assign({ id: `uppgift-${u.nr}`, titel: u.titel }, /^(flerval|kryss)$/.test(slag) ? { till: 'vanster' } : {}, { block }));

@@ -932,7 +932,20 @@ Bok.niva('repetitionsbok', {
        "Paraffin, som framställs ur råolja, som är ändlig",
        "Stearin, som framställs av växtfett, ofta palmolja, eller av djurfett. Råvaran är förnybar. Odlingar av oljepalmer kan ta mark där det förut växte regnskog",
        "Plast och metaller. Batterierna innehåller metaller"
-      ],
+      ]
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-va-1-u15-tabell-2",
+     "slag": "tabell",
+     "rubriker": [
+      "",
+      "Paraffinljus",
+      "Stearinljus",
+      "LED-ljus"
+     ],
+     "rader": [
       [
        "Kolets ursprung",
        "Berggrunden, där kolet har legat i miljontals år",
@@ -944,7 +957,20 @@ Bok.niva('repetitionsbok', {
        "Brinner och bildar koldioxid och vatten. Kan bilda sot om förbränningen är ofullständig",
        "Brinner och bildar koldioxid och vatten. Kan bilda sot om förbränningen är ofullständig",
        "Ingen förbränning och inga avgaser i rummet. Batterierna behöver laddas eller bytas"
-      ],
+      ]
+     ]
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-va-1-u15-tabell-3",
+     "slag": "tabell",
+     "rubriker": [
+      "",
+      "Paraffinljus",
+      "Stearinljus",
+      "LED-ljus"
+     ],
+     "rader": [
       [
        "Efter användning",
        "Ljuset har brunnit upp",
