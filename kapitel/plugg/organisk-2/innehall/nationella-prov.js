@@ -1143,10 +1143,10 @@ Bok.niva('repetitionsbok', {
     {
      "typ": "punkter",
      "punkter": [
-      "*Ta ställning* Rekommendera en fördelning av näringsämnena protein, fett och kolhydrater i kosten.",
-      "*Använda informationen ur faktabladet* Uppge fördelar *och* nackdelar med de olika näringsämnena utifrån de tre aspekterna: energiinnehåll, uppbyggnad och funktion i kroppen samt näringsämnena finns till exempel i…",
-      "*Använda dina kemikunskaper* Resonera kring fördelarna *och* nackdelarna med de tre näringsämnena.",
-      "*Anpassa din text* Beskriv *tydligt* för bloggaren varför den fördelning du rekommenderar är den bästa."
+      "*Ta ställning:* Rekommendera en fördelning av näringsämnena protein, fett och kolhydrater i kosten.",
+      "*Använda informationen ur faktabladet:* Uppge fördelar *och* nackdelar med de olika näringsämnena utifrån de tre aspekterna: energiinnehåll, uppbyggnad och funktion i kroppen samt näringsämnena finns till exempel i…",
+      "*Använda dina kemikunskaper:* Resonera kring fördelarna *och* nackdelarna med de tre näringsämnena.",
+      "*Anpassa din text:* Beskriv *tydligt* för bloggaren varför den fördelning du rekommenderar är den bästa."
      ]
     },
     {

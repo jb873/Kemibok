@@ -134,7 +134,9 @@ function oppen(id, nr, text, kriterium, typ) {
   // Räkna är valfritt (kemichatten väljer om räkneuppgifterna får ett eget avsnitt): saknas det räcker Förklara
   kolla(namn && delar.length === namn.filter(r => r !== 'Räkna' || MODELLEN.some(d => d.rubrik === 'Räkna')).length,
     `uppgift ${nr}: skrivmodellen saknar ett av avsnitten ${(namn || []).join(', ')}`);
-  const prompt = MALL.replace('[uppgiftens text]', () => text).replace('[A-kriteriet]', () => kriterium).replace('[skrivmodellen]', () => tillPrompt(delar));
+  // Utan skrivmodell (NP vt18:1) står inte rubriken för den i prompten (Joachim 2026-12-26)
+  const mall = delar.length ? MALL : MALL.replace(/^[^\n]*\n\[skrivmodellen\]\n\n?/m, '');
+  const prompt = mall.replace('[uppgiftens text]', () => text).replace('[A-kriteriet]', () => kriterium).replace('[skrivmodellen]', () => tillPrompt(delar));
   kolla(!/\[(uppgiftens text|A-kriteriet|skrivmodellen)\]/.test(prompt) && prompt.split(PLATSHALLARE).length === 2, `uppgift ${nr}: prompten blev inte ifylld`);
   // Två delar (Hypotes + Planera, Räkna + Förklara) blir två rutor efter varandra (Joachim 2026-12-24, fråga 3b): en ruta
   // med båda är högre än sidan, och bokskalet delar aldrig en ruta. Den första delen står som ett eget block med
@@ -272,7 +274,9 @@ function bygg(t, bok) {
       // bokskalets punkter, som i läsboken (Materia 2:s fyra listor också, Joachim 2026-12-25, fråga 8 (a))
       // (vt14:10: en punkt med fetstilt rubrik och texten indragen på raden under – raden under fortsätter punkten)
       else if (rader.length > 1 && /^- /.test(rader[0])) {
-        const p = []; rader.forEach(x => { if (/^- /.test(x)) p.push(x.slice(2)); else p[p.length - 1] += ' ' + x; });
+        // (en punkt som bara är en fetstilt rubrik: rubriken får ett kolon före texten på raden under, som skrivmodellens
+        // "Påstående:" – i provet står texten på en egen rad, och en punkt kan inte brytas, Joachim 2026-12-26)
+        const p = []; rader.forEach(x => { if (/^- /.test(x)) p.push(x.slice(2)); else p[p.length - 1] = p[p.length - 1].replace(/^\*\*([^*]+?)\*\*$/, '**$1:**') + ' ' + x; });
         block.push({ typ: 'punkter', punkter: p.map(stil) }); prompt.push(ren(rader.join('\n'))); }
       else { block.push({ typ: 'text', text: stil(rader.join(' ')) }); prompt.push(ren(rader.join(' '))); fraga = block[block.length - 1]; }
     }
