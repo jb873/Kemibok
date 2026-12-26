@@ -9,6 +9,11 @@ const ROT = path.join(__dirname, '..');
 const LEV = path.join(ROT, 'doc', 'leveranser', 'plugg');
 
 const TEMAN = [
+  // Vetenskapligt arbete (arbetsordern Plugg-VA 2026-12-26): ett tema, först och utan temanummer, som kapitlet i boken
+  // (nummer 0: temasidans källa har "## Tema · …" utan nummer)
+  { mapp: 'va-1', kmapp: 'vetenskapligt-arbete', kapitel: 'Vetenskapligt arbete', nummer: 0, titel: 'Undersöka, granska och argumentera',
+    temasida: 'Tema', lasa: 'Plugg-VA-Undersoka-granska-och-argumentera-v1.md',
+    ova: 'Ovningsbok-VA-Undersoka-granska-och-argumentera-v1.md', temasidor: 'Plugg-VA-temasida-v1.md', np: 'NP-VA.md' },
   { mapp: 'materia-1', kmapp: 'materia', kapitel: 'Materia', nummer: 1, titel: 'Materia och dess byggstenar', temasida: 'Tema 1',
     lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v3.md',
     ova: 'Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v3.md' },

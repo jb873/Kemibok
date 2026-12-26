@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 258" width="440" height="258" role="img" aria-labelledby="t">
+  <title id="t">Matkasse 1 och Matkasse 2 med sex förpackningar var, märkta M för metall, P för plast och G för glas. Matkasse 1: Majs P, Soja-färs P, Tortilla bröd P, Dryck (flaska) P, Taco krydda G, Tacosås G. Matkasse 2: Dryck (burk) M, Taco krydda P, Tacosås P, Majs P, Soja-färs P, Tortilla bröd P</title>
+  <g data-kasse="1">
+  <path d="M54 26V16Q54 6 64 6H114Q124 6 124 16V26" fill="none" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" data-del="handtag"/>
+  <rect x="4" y="26" width="170" height="228" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.6" data-del="kasse"/>
+  <text x="89" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="kasse">Matkasse 1</text>
+  <g data-vara="Majs" data-material="P">
+  <path d="M11 62L15 60L19 62L23 60L27 62L31 60L33 62L33 86L29 88L25 86L21 88L17 86L13 88L11 86Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="40" y="79" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Majs</text>
+  <line x1="132" y1="74" x2="145" y2="74" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="74" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="156" y="79" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Soja-färs" data-material="P">
+  <path d="M11 96L15 94L19 96L23 94L27 96L31 94L33 96L33 120L29 122L25 120L21 122L17 120L13 122L11 120Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="40" y="113" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Soja-färs</text>
+  <line x1="132" y1="108" x2="145" y2="108" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="108" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="156" y="113" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Tortilla bröd" data-material="P">
+  <path d="M11 130L15 128L19 130L23 128L27 130L31 128L33 130L33 154L29 156L25 154L21 156L17 154L13 156L11 154Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="40" y="147" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Tortilla bröd</text>
+  <line x1="132" y1="142" x2="145" y2="142" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="142" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="156" y="147" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Dryck" data-material="P">
+  <path d="M19 165V169Q15 172 15 177V188Q15 190 17 190H27Q29 190 29 188V177Q29 172 25 169V165Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="flaska"/>
+  <rect x="18" y="161" width="8" height="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="kapsyl"/>
+  <text x="40" y="181" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Dryck</text>
+  <line x1="132" y1="176" x2="145" y2="176" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="176" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="156" y="181" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Taco krydda" data-material="G">
+  <rect x="14" y="199" width="16" height="25" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.4" data-forp="burk"/>
+  <rect x="13" y="196" width="18" height="4" fill="#8A8A8A" rx="1" stroke="#2d4a35" stroke-width="1" data-del="lock"/>
+  <text x="40" y="215" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Taco krydda</text>
+  <line x1="132" y1="210" x2="145" y2="210" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="210" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="G" />
+  <text x="156" y="215" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="G" >G</text>
+  </g>
+  <g data-vara="Tacosås" data-material="G">
+  <path d="M19 233V237Q15 240 15 245V256Q15 258 17 258H27Q29 258 29 256V245Q29 240 25 237V233Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="flaska"/>
+  <rect x="18" y="229" width="8" height="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="kapsyl"/>
+  <text x="40" y="249" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Tacosås</text>
+  <line x1="132" y1="244" x2="145" y2="244" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="156" cy="244" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="G" />
+  <text x="156" y="249" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="G" >G</text>
+  </g>
+  </g>
+  <g data-kasse="2">
+  <path d="M316 26V16Q316 6 326 6H376Q386 6 386 16V26" fill="none" stroke="#2d4a35" stroke-width="3" stroke-linecap="round" data-del="handtag"/>
+  <rect x="266" y="26" width="170" height="228" fill="#f5f0e4" rx="5" stroke="#2d4a35" stroke-width="1.6" data-del="kasse"/>
+  <text x="351" y="46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-rubrik="kasse">Matkasse 2</text>
+  <g data-vara="Dryck" data-material="M">
+  <rect x="276" y="63" width="16" height="25" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.4" data-forp="burk"/>
+  <rect x="275" y="60" width="18" height="4" fill="#8A8A8A" rx="1" stroke="#2d4a35" stroke-width="1" data-del="lock"/>
+  <text x="302" y="79" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Dryck</text>
+  <line x1="394" y1="74" x2="407" y2="74" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="74" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="M" />
+  <text x="418" y="79" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="M" >M</text>
+  </g>
+  <g data-vara="Taco krydda" data-material="P">
+  <path d="M273 96L277 94L281 96L285 94L289 96L293 94L295 96L295 120L291 122L287 120L283 122L279 120L275 122L273 120Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="302" y="113" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Taco krydda</text>
+  <line x1="394" y1="108" x2="407" y2="108" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="108" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="418" y="113" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Tacosås" data-material="P">
+  <path d="M281 131V135Q277 138 277 143V154Q277 156 279 156H289Q291 156 291 154V143Q291 138 287 135V131Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="flaska"/>
+  <rect x="280" y="127" width="8" height="4" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1" data-del="kapsyl"/>
+  <text x="302" y="147" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Tacosås</text>
+  <line x1="394" y1="142" x2="407" y2="142" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="142" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="418" y="147" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Majs" data-material="P">
+  <path d="M273 164L277 162L281 164L285 162L289 164L293 162L295 164L295 188L291 190L287 188L283 190L279 188L275 190L273 188Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="302" y="181" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Majs</text>
+  <line x1="394" y1="176" x2="407" y2="176" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="176" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="418" y="181" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Soja-färs" data-material="P">
+  <path d="M273 198L277 196L281 198L285 196L289 198L293 196L295 198L295 222L291 224L287 222L283 224L279 222L275 224L273 222Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="302" y="215" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Soja-färs</text>
+  <line x1="394" y1="210" x2="407" y2="210" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="210" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="418" y="215" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  <g data-vara="Tortilla bröd" data-material="P">
+  <path d="M273 232L277 230L281 232L285 230L289 232L293 230L295 232L295 256L291 258L287 256L283 258L279 256L275 258L273 256Z" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-forp="pase"/>
+  <text x="302" y="249" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-namn="1">Tortilla bröd</text>
+  <line x1="394" y1="244" x2="407" y2="244" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" />
+  <circle cx="418" cy="244" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" />
+  <text x="418" y="249" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" >P</text>
+  </g>
+  </g>
+  <g data-forklaring="M">
+  <rect x="182" y="38" width="76" height="66" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="forklaring"/>
+  <text x="220" y="62" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">Metall</text>
+  <circle cx="220" cy="84" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="M" data-i-forklaring="1"/>
+  <text x="220" y="89" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="M" data-i-forklaring="1">M</text>
+  </g>
+  <g data-forklaring="P">
+  <rect x="182" y="114" width="76" height="66" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="forklaring"/>
+  <text x="220" y="138" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">Plast</text>
+  <circle cx="220" cy="160" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="P" data-i-forklaring="1"/>
+  <text x="220" y="165" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="P" data-i-forklaring="1">P</text>
+  </g>
+  <g data-forklaring="G">
+  <rect x="182" y="190" width="76" height="66" fill="none" rx="4" stroke="#2d4a35" stroke-width="1.6" data-del="forklaring"/>
+  <text x="220" y="214" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold">Glas</text>
+  <circle cx="220" cy="236" r="11" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-bokstav-ring="G" data-i-forklaring="1"/>
+  <text x="220" y="241" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-bokstav="G" data-i-forklaring="1">G</text>
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Materialet uppradat: isbitar frysta i samma form, ett paket koksalt, ett paket strösocker, våg, tesked, tre likadana skålar, tidtagarur och skyddsglasögon</title>
+  <g data-sak="isbitar">
+  <rect x="19" y="81" width="20" height="19" fill="#a8c4d8" rx="3" stroke="#2d4a35" stroke-width="1.5" data-del="isbit"/>
+  <line x1="23" y1="85" x2="28" y2="85" stroke="#f5f0e4" stroke-width="2" stroke-linecap="round" data-del="glans"/>
+  <rect x="41" y="81" width="20" height="19" fill="#a8c4d8" rx="3" stroke="#2d4a35" stroke-width="1.5" data-del="isbit"/>
+  <line x1="45" y1="85" x2="50" y2="85" stroke="#f5f0e4" stroke-width="2" stroke-linecap="round" data-del="glans"/>
+  <rect x="30" y="62" width="20" height="19" fill="#a8c4d8" rx="3" stroke="#2d4a35" stroke-width="1.5" data-del="isbit"/>
+  <line x1="34" y1="66" x2="39" y2="66" stroke="#f5f0e4" stroke-width="2" stroke-linecap="round" data-del="glans"/>
+  </g>
+  <text x="40" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="isbitar">isbitar</text>
+  <g data-sak="koksalt">
+  <rect x="100.75" y="56" width="34" height="44" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.6" data-del="paket" data-innehall="koksalt"/>
+  <path d="M100.75 56L106.75 48H128.75L134.75 56" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-del="flik"/>
+  <rect x="121.75" y="42" width="8" height="7" fill="#8A8A8A" rx="1" stroke="#2d4a35" stroke-width="1" data-del="pip"/>
+  <rect x="105.75" y="70" width="24" height="12" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1" data-del="rand"/>
+  <circle cx="110.75" cy="75" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="115.75" cy="78" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="120.75" cy="74" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="125.75" cy="77" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="113.75" cy="73" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="123.75" cy="79" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  </g>
+  <text x="117.75" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="koksalt">koksalt</text>
+  <g data-sak="strosocker">
+  <rect x="181.5" y="56" width="34" height="44" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1.6" data-del="paket" data-innehall="strosocker"/>
+  <path d="M181.5 56L187.5 48H209.5L215.5 56" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-del="flik"/>
+  <rect x="202.5" y="42" width="8" height="7" fill="#8A8A8A" rx="1" stroke="#2d4a35" stroke-width="1" data-del="pip"/>
+  <rect x="186.5" y="70" width="24" height="12" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1" data-del="rand"/>
+  <circle cx="191.5" cy="75" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="196.5" cy="78" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="201.5" cy="74" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="206.5" cy="77" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="194.5" cy="73" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  <circle cx="204.5" cy="79" r="1.2" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.3" data-del="korn"/>
+  </g>
+  <text x="198.5" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="strosocker">strösocker</text>
+  <g data-sak="vag">
+  <rect x="254.75" y="74" width="92" height="26" fill="#8A8A8A" rx="4" stroke="#2d4a35" stroke-width="1.4" data-del="vag"/>
+  <rect x="266.75" y="79" width="68" height="17" fill="#f5f0e4" rx="2" stroke="#2d4a35" stroke-width="1" data-del="display"/>
+  <text x="300.75" y="92.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-visning="0,0 g">0,0 g</text>
+  </g>
+  <text x="300.75" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="vag">våg</text>
+  <g data-sak="tesked">
+  <rect x="368" y="91" width="38" height="4" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.1" data-del="skaft"/>
+  <ellipse cx="418" cy="93" rx="13" ry="7" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.3" data-del="sked"/>
+  </g>
+  <text x="400" y="118" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="tesked">tesked</text>
+  <g data-sak="skalar">
+  <path d="M12.5 202L13.12 203.2L13.97 204.29L15.03 205.28L16.28 206.17L17.69 206.95L19.25 207.63L20.93 208.2L22.72 208.67L24.59 209.03L26.53 209.29L28.5 209.45L30.5 209.5L32.5 209.45L34.47 209.29L36.41 209.03L38.28 208.67L40.07 208.2L41.75 207.63L43.31 206.95L44.72 206.17L45.97 205.28L47.03 204.29L47.88 203.2L48.5 202" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal"/>
+  <line x1="8.5" y1="202" x2="14.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="46.5" y1="202" x2="52.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M56.5 202L57.12 203.2L57.97 204.29L59.03 205.28L60.28 206.17L61.69 206.95L63.25 207.63L64.93 208.2L66.72 208.67L68.59 209.03L70.53 209.29L72.5 209.45L74.5 209.5L76.5 209.45L78.47 209.29L80.41 209.03L82.28 208.67L84.07 208.2L85.75 207.63L87.31 206.95L88.72 206.17L89.97 205.28L91.03 204.29L91.88 203.2L92.5 202" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal"/>
+  <line x1="52.5" y1="202" x2="58.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="90.5" y1="202" x2="96.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M100.5 202L101.12 203.2L101.97 204.29L103.03 205.28L104.28 206.17L105.69 206.95L107.25 207.63L108.93 208.2L110.72 208.67L112.59 209.03L114.53 209.29L116.5 209.45L118.5 209.5L120.5 209.45L122.47 209.29L124.41 209.03L126.28 208.67L128.07 208.2L129.75 207.63L131.31 206.95L132.72 206.17L133.97 205.28L135.03 204.29L135.88 203.2L136.5 202" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="skal"/>
+  <line x1="96.5" y1="202" x2="102.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="134.5" y1="202" x2="140.5" y2="202" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="74.5" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="skalar">tre likadana skålar</text>
+  <g data-sak="tidtagarur">
+  <rect x="233.5" y="165" width="8" height="8" fill="#8A8A8A" rx="1.5" stroke="#2d4a35" stroke-width="1.1" data-del="krona"/>
+  <circle cx="237.5" cy="193" r="20" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.8" data-del="urtavla"/>
+  <line x1="252.5" y1="193" x2="256" y2="193" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="237.5" y1="208" x2="237.5" y2="211.5" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="222.5" y1="193" x2="219" y2="193" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="237.5" y1="178" x2="237.5" y2="174.5" stroke="#2d4a35" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="237.5" y1="193" x2="237.5" y2="180" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-del="visare"/>
+  <line x1="237.5" y1="193" x2="246.5" y2="198" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" data-del="visare"/>
+  <circle cx="237.5" cy="193" r="1.8" fill="#2d4a35" stroke="#2d4a35" stroke-width="0.5" />
+  </g>
+  <text x="237.5" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="tidtagarur">tidtagarur</text>
+  <g data-sak="glasogon">
+  <rect x="352" y="192" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <rect x="388" y="192" width="26" height="18" fill="#f5f0e4" rx="7" stroke="#2d4a35" stroke-width="1.8" data-del="glas"/>
+  <path d="M378 199Q383 194 388 199" fill="none" stroke="#2d4a35" stroke-width="1.8" data-del="bygel"/>
+  <line x1="352" y1="197" x2="346" y2="201" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="414" y1="197" x2="420" y2="201" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="383" y="232" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-etikett="1" data-for="glasogon">skyddsglasögon</text>
+</svg>

@@ -28,7 +28,8 @@ let tema = null, del = null, block = null;
 for (const r0 of kalla.split('\n')) {
   const r = r0.trimEnd();
   let m;
-  if ((m = /^## Tema (\d+) · (.+)$/.exec(r))) { tema = { nr: +m[1], titel: m[2].trim(), delar: [] }; inledning[tema.nr] = tema; del = block = null; continue; }
+  // ("## Tema · …" utan nummer: Vetenskapligt arbete, som inte har något temanummer, nummer 0 i plugg-teman.js)
+  if ((m = /^## Tema (?:(\d+) )?· (.+)$/.exec(r))) { tema = { nr: m[1] ? +m[1] : 0, titel: m[2].trim(), delar: [] }; inledning[tema.nr] = tema; del = block = null; continue; }
   if (/^# /.test(r) || !tema) continue;
   if (r === '' || r === '---') { block = null; continue; }
   if (/^Kort: /.test(r)) continue;
@@ -68,7 +69,7 @@ function delkapitel(t) {
   const kort = KORT(t).filter(k => fs.existsSync(path.join(mappAv(t), 'innehall', k.fil + '.js')));
   if (!kort.length || kort[0].fil !== 'repetition') stopp(`${t.mapp}: ingen Läsa-bok (kör verktyg/plugg-lasbok.js först)`);
   const delar = inl.delar.map(d => `      { rubrik: ${q(d.rubrik)}, block: [\n        ${d.block.map(blockJs).join(',\n        ')}\n      ] }`).join(',\n');
-  return `/* Plugg inför slutprov, ${t.kapitel}, tema ${t.nummer}: ${t.titel}. Skriven av verktyg/plugg-temasidor.js – ändra inte
+  return `/* Plugg inför slutprov, ${t.kapitel}, ${t.nummer ? `tema ${t.nummer}` : "temat"}: ${t.titel}. Skriven av verktyg/plugg-temasidor.js – ändra inte
  * här: ändra källan (doc/leveranser/plugg/) eller verktyget och kör det igen.
  * Temasidan byggs som Samhällsbokens Inför slutprovet (arbetsordern Plugg-Materia 2026-12-23): bara fristående böcker
  * (nivaer: [], flikar: false), korten överst och inledningen under dem. Motorn är js/bok-plugg/ (Samhällsbokens

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 182" width="440" height="182" role="img" aria-labelledby="t">
+  <title id="t">Liggande stapeldiagram över andelen enkelomättat, fleromättat, mättat och övrigt fett i lax, mjölk med 3 procent fetthalt och rapsolja, med en skala från 0 till 70</title>
+  <line x1="110" y1="4" x2="110" y2="158" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-stod="0"/>
+  <text x="110" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="0">0</text>
+  <line x1="134.3" y1="4" x2="134.3" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="10"/>
+  <text x="134.3" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="10">10</text>
+  <line x1="158.6" y1="4" x2="158.6" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="20"/>
+  <text x="158.6" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="20">20</text>
+  <line x1="182.9" y1="4" x2="182.9" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="30"/>
+  <text x="182.9" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="30">30</text>
+  <line x1="207.2" y1="4" x2="207.2" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="40"/>
+  <text x="207.2" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="40">40</text>
+  <line x1="231.5" y1="4" x2="231.5" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="50"/>
+  <text x="231.5" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="50">50</text>
+  <line x1="255.8" y1="4" x2="255.8" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="60"/>
+  <text x="255.8" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="60">60</text>
+  <line x1="280.1" y1="4" x2="280.1" y2="158" stroke="#8A8A8A" stroke-width="1" stroke-linecap="round" data-stod="70"/>
+  <text x="280.1" y="175" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-tal="70">70</text>
+  <rect x="111" y="8" width="100.82" height="8" fill="#bfd2dc"  data-stapel="lax" data-slag="0" data-varde="41.9"/>
+  <rect x="111" y="17" width="62.18" height="8" fill="#9b7cc4"  data-stapel="lax" data-slag="1" data-varde="26"/>
+  <rect x="111" y="26" width="53.19" height="8" fill="#3D6BA8"  data-stapel="lax" data-slag="2" data-varde="22.3"/>
+  <rect x="111" y="35" width="22.57" height="8" fill="#fff" stroke="#3D6BA8" stroke-width="1" data-stapel="lax" data-slag="3" data-varde="9.7"/>
+  <rect x="111" y="58" width="54.65" height="8" fill="#bfd2dc"  data-stapel="mjolk" data-slag="0" data-varde="22.9"/>
+  <rect x="111" y="67" width="3.62" height="8" fill="#9b7cc4"  data-stapel="mjolk" data-slag="1" data-varde="1.9"/>
+  <rect x="111" y="76" width="158.65" height="8" fill="#3D6BA8"  data-stapel="mjolk" data-slag="2" data-varde="65.7"/>
+  <rect x="111" y="85" width="14.55" height="8" fill="#fff" stroke="#3D6BA8" stroke-width="1" data-stapel="mjolk" data-slag="3" data-varde="6.4"/>
+  <rect x="111" y="108" width="143.83" height="8" fill="#bfd2dc"  data-stapel="rapsolja" data-slag="0" data-varde="59.6"/>
+  <rect x="111" y="117" width="72.63" height="8" fill="#9b7cc4"  data-stapel="rapsolja" data-slag="1" data-varde="30.3"/>
+  <rect x="111" y="126" width="14.8" height="8" fill="#3D6BA8"  data-stapel="rapsolja" data-slag="2" data-varde="6.5"/>
+  <rect x="111" y="135" width="8.48" height="8" fill="#fff" stroke="#3D6BA8" stroke-width="1" data-stapel="rapsolja" data-slag="3" data-varde="3.9"/>
+  <text x="104" y="31" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end">Lax</text>
+  <text x="104" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end">Mjölk</text>
+  <text x="104" y="90" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">(3% fetthalt)</text>
+  <text x="104" y="131" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end">Rapsolja</text>
+  <rect x="287" y="48" width="15" height="11" fill="#bfd2dc" rx="2"  data-forklaring="0"/>
+  <text x="306" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Enkelomättat fett</text>
+  <rect x="287" y="70" width="15" height="11" fill="#9b7cc4" rx="2"  data-forklaring="1"/>
+  <text x="306" y="80" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Fleromättat fett</text>
+  <rect x="287" y="92" width="15" height="11" fill="#3D6BA8" rx="2"  data-forklaring="2"/>
+  <text x="306" y="102" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Mättat fett</text>
+  <rect x="287" y="114" width="15" height="11" fill="#fff" rx="2" stroke="#3D6BA8" stroke-width="1" data-forklaring="3"/>
+  <text x="306" y="124" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Övrigt fett</text>
+</svg>

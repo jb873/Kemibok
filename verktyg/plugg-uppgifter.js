@@ -75,7 +75,19 @@ const MODELL = {
   'resonera med faktaruta': ['Resonera'], 'förklara och resonera': ['Resonera'], 'källkritik': ['Källkritik'],
   'argumenterande text': ['Resonera'], 'argumentera, kort text': ['Resonera'], 'argumentera (kort text)': ['Resonera'],
   'hypotes': ['Hypotes'], 'para ihop': [],
+  // Vetenskapligt arbete (arbetsordern Plugg-VA 2026-12-26, svarstyperna per uppgift): 3a Förklara + 3b Planera, 6 och 9a
+  // Planera, 10b Räkna + 10c Utvärdera (10a tabellen som Materias NP vt18:21a), 11 Utvärdera, 13b Resonera. Kort svar
+  // (8a, 9b, 12a) har ingen egen ruta.
+  'förklara och planera ett blindtest': ['Förklara', 'Planera'], 'variabler': ['Planera'], 'riskbedömning': ['Planera'],
+  'tabell, medelvärde, slutsats': ['Räkna', 'Utvärdera'], 'förbättra': ['Utvärdera'], 'sortera argument och bemöta': ['Resonera'],
 };
+// Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
+// 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)
+const TYP = { 'va-1': { 8: 'förklara' } };
+// Påståenden som sorteras i grupper som används mer än en gång (ordern Plugg-VA, uppgift 13a): ett flerval med en rad per
+// påstående och samma alternativ på varje rad, efter deluppgift a). Facit ur bedömningens rad "Rätt: 1 osakligt, 2 …".
+const SORTERA = { 'va-1': { 13: { alternativ: ['Naturvetenskapligt argument', 'Ekonomiskt argument', 'Värdering', 'Osakligt argument'],
+  ord: ['naturvetenskapligt', 'ekonomiskt', 'värdering', 'osakligt'] } } };
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
@@ -86,6 +98,11 @@ const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3 };
 const SLA_IHOP = {
   'organisk-1': [[[5, 6], 'Grafen: nackdel och trovärdighet'], [[8, 9, 10], 'Fotosyntes: ämnen och energi'], [[12, 13], 'Fotosyntesens energi']],
   'organisk-2': [[[14, 15], 'DNA och levnadsvillkor']],
+  // Vetenskapligt arbete (arbetsordern Plugg-VA 2026-12-26: "sex avsnitt i den ordning filen anger … Innehållsförteckningen
+  // följer dem"): ett avsnitt per färdighet, och varje uppgift börjar med sin titel som underrubrik (rubriker: true)
+  'va-1': [[[1, 2, 3], 'Hypotes', { rubriker: true }], [[4, 5, 6, 7, 8, 9, 10], 'Planering', { rubriker: true }],
+    [[11, 12, 13, 14, 15], 'Förbättring', { rubriker: true }], [[16, 17, 18, 19, 20, 21], 'Källkritik', { rubriker: true }],
+    [[22, 23], 'Sakliga argument', { rubriker: true }], [[24, 25, 26, 27, 28, 29, 30], 'Argumenterande text', { rubriker: true }]],
 };
 // Uppgifter med två delar av olika slag (temats mapp → uppgiftens nummer)
 const SARSKILT = {
@@ -234,7 +251,7 @@ function bygg(t, bok) {
   const raknat = {};
 
   for (const u of uppgifter) {
-    const typ = typer[u.nr];
+    const typ = ((TYP[t.mapp] || {})[u.nr] && !bok.np) ? TYP[t.mapp][u.nr] : typer[u.nr];
     kolla(typ, `uppgift ${u.nr}: ingen Typ i översikten`);
     const ib = u.kropp.search(/^\*\*(Bedömning|Rätt svar)/m);
     kolla(ib > 0, `uppgift ${u.nr}: ingen bedömning`);
@@ -285,6 +302,7 @@ function bygg(t, bok) {
     const listPrompt = [...numrerad.map((x, k) => `${k + 1}. ${ren(x)}`), ...listor.flatMap(l => l.texter.map((x, k) => `${l.bokstaver[k]}. ${ren(x)}`))];
     const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
     const sarskilt = (SARSKILT[t.mapp] || {})[u.nr], oppenPar = !!bok.np && (OPPEN[t.mapp] || []).includes(u.nr);
+    const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr];
     let slag;
 
     if (/^lucktext/.test(typ)) {
@@ -385,12 +403,21 @@ function bygg(t, bok) {
     } else {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);
-      const kriterium = delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
+      const kriterium = sortera && bed.b ? ribba(bed.b)   // (VA 13: a) rättas i flervalet, skrivrutan är b)
+        : delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
       // (para ihop som öppen uppgift: listan står som text före skrivrutan, en rad per bokstav)
       if (oppenPar) listor.forEach(l => l.texter.forEach((x, k) => block.push({ typ: 'text', text: `${l.bokstaver[k]}. ${stil(x)}` })));
       // annars står listorna (elevens planering 1–5, metoderna A–D i Materia 2:s NP 7, 10 och 12) som text där de stod i
       // provet, en rad var som vt18:1 – utan dem saknas provets text i boken
-      else for (const l of listPlats.slice().reverse()) block.splice(l.vid, 0, ...l.rader.map(x => ({ typ: 'text', text: stil(x) })));
+      else if (sortera) {
+        // (VA 13a: påståendena 1–5 blir flervalets rader direkt efter deluppgift a), och skrivrutan gäller b)
+        const fa = ((bed.a || {}).nivaer || {}).E || '', rm = fa.match(/Rätt: (.+)$/);
+        const svar = numrerad.map((_, k) => { const m = rm && rm[1].match(new RegExp(`(?:^|, )${k + 1} ([a-zåäö]+)`)); return m ? sortera.ord.indexOf(m[1]) : -1; });
+        kolla(svar.every(x => x >= 0), `uppgift ${u.nr}: hittar inte facit för påståendena i a-raden`);
+        const ia = block.findIndex(b => b.del === 'a');
+        block.splice(ia + 1, 0, { typ: 'uppgift', id: `${id}-a`, slag: 'flerval',
+          rader: numrerad.map((x, k) => ({ etikett: `${k + 1}.`, text: stil(x), alternativ: sortera.alternativ, svar: svar[k] })) });
+      } else for (const l of listPlats.slice().reverse()) block.splice(l.vid, 0, ...l.rader.map(x => ({ typ: 'text', text: stil(x) })));
       block.push(...oppen(id, u.nr, fullPrompt(), kriterium, typ));
       slag = 'oppen';
     }
@@ -409,17 +436,24 @@ function bygg(t, bok) {
   }
 
   // Sammanslagna avsnitt (SLA_IHOP): det första avsnittets id och början, de följande avsnittens block utom de som redan
-  // står i avsnittet (samma innehåll, id oräknat); övningsblocken och källraderna står alltid kvar
-  if (bok.np) for (const [nr, titel] of SLA_IHOP[t.mapp] || []) {
+  // står i avsnittet (samma innehåll, id oräknat); övningsblocken och källraderna står alltid kvar. Ett block tas bort bara
+  // om det står i en del ur samma provuppgift (källraden utan deluppgiftens bokstav): olika prov behåller hela sin text.
+  // Med rubriker börjar varje del med sin titel som underrubrik.
+  if (bok.np) for (const [nr, titel, val = {}] of SLA_IHOP[t.mapp] || []) {
     const delar = nr.map(n => avsnitt.find(a => a.id === `uppgift-${n}`));
     kolla(delar.every(Boolean), `sammanslagningen ${nr.join('+')}: ett avsnitt saknas`);
     if (!delar.every(Boolean)) continue;
     // (en bild är densamma om filen är densamma: bildtexten nämner deluppgiften, "… uppgift 12a")
     const nyckel = b => b.slag === 'bild' ? 'bild:' + b.bild.fil : JSON.stringify(Object.assign({}, b, { id: undefined }));
-    const ihop = Object.assign({}, delar[0], { titel, block: [...delar[0].block] });
-    for (const d of delar.slice(1)) for (const b of d.block) {
-      const fast = b.typ === 'uppgift' && !/^(bild|citat|tabell)$/.test(b.slag) || b.typ === 'uppgiftsmodell' || /^Källa: /.test(b.text || '');
-      if (fast || !ihop.block.some(x => nyckel(x) === nyckel(b))) ihop.block.push(b);
+    const prov = d => ((d.block.find(b => /^Källa: /.test(b.text || '')) || {}).text || d.id).replace(/(\d)[a-z](?:–[a-z])?$/, '$1');
+    const rubrik = d => val.rubriker ? [{ typ: 'underrubrik', text: d.titel }] : [];
+    const ihop = Object.assign({}, delar[0], { titel, block: [...rubrik(delar[0]), ...delar[0].block] }), fran = ihop.block.map(() => prov(delar[0]));
+    for (const d of delar.slice(1)) {
+      for (const b of rubrik(d)) { ihop.block.push(b); fran.push(prov(d)); }
+      for (const b of d.block) {
+        const fast = b.typ === 'uppgift' && !/^(bild|citat|tabell)$/.test(b.slag) || b.typ === 'uppgiftsmodell' || /^Källa: /.test(b.text || '');
+        if (fast || !ihop.block.some((x, i) => fran[i] === prov(d) && nyckel(x) === nyckel(b))) { ihop.block.push(b); fran.push(prov(d)); }
+      }
     }
     avsnitt.splice(avsnitt.indexOf(delar[0]), 1, ihop);
     delar.slice(1).forEach(d => avsnitt.splice(avsnitt.indexOf(d), 1));

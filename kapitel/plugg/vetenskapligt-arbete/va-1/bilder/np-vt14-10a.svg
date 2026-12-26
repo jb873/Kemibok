@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 178" width="440" height="178" role="img" aria-labelledby="t">
+  <title id="t">Cirkeldiagram över bloggarens rekommendation: protein 20 procent (kött, bönor, fisk), kolhydrater 40 procent (ris, potatis) och fett 40 procent (rapsolja, smör)</title>
+  <path d="M110 39L152 39L152 31L167 46L152 61L152 53L110 53Z" fill="#bfd2dc" stroke="#3D6BA8" stroke-width="1.4" stroke-linejoin="round" data-pil="protein"/>
+  <path d="M110 121L147 121L147 113L162 128L147 143L147 135L110 135Z" fill="#9b7cc4" stroke="#3D6BA8" stroke-width="1.4" stroke-linejoin="round" data-pil="kolhydrater"/>
+  <path d="M340 53L320 53L320 45L305 60L320 75L320 67L340 67Z" fill="#fff" stroke="#3D6BA8" stroke-width="1.4" stroke-linejoin="round" data-pil="fett"/>
+  <path d="M232 90L232 10A80 80 0 0 1 279.02 154.72Z" fill="#fff" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="fett" data-andel="40" data-fran="-90" data-till="54" />
+  <path d="M232 90L279.02 154.72A80 80 0 0 1 155.92 65.28Z" fill="#9b7cc4" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="kolhydrater" data-andel="40" data-fran="54" data-till="198" />
+  <path d="M232 90L155.92 65.28A80 80 0 0 1 232 10Z" fill="#bfd2dc" stroke="#2d4a35" stroke-width="1" stroke-linejoin="round" data-sektor="protein" data-andel="20" data-fran="198" data-till="270" />
+  <circle cx="232" cy="90" r="80" fill="none" stroke="#3D6BA8" stroke-width="1.6" data-del="kant"/>
+  <text x="204.73" y="58.46" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-andel-text="protein">20%</text>
+  <text x="204.73" y="133.54" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-andel-text="kolhydrater">40%</text>
+  <text x="276.13" y="81.66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" data-andel-text="fett">40%</text>
+  <rect x="4" y="4" width="112" height="84" fill="#bfd2dc" rx="3" stroke="#3D6BA8" stroke-width="1.6" data-ruta-naring="protein"/>
+  <text x="12" y="23" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">Protein:</text>
+  <text x="12" y="42" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Kött</text>
+  <text x="12" y="59" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Bönor</text>
+  <text x="12" y="76" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Fisk</text>
+  <rect x="4" y="98" width="112" height="66" fill="#9b7cc4" rx="3" stroke="#3D6BA8" stroke-width="1.6" data-ruta-naring="kolhydrater"/>
+  <text x="12" y="117" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">Kolhydrater:</text>
+  <text x="12" y="136" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Ris</text>
+  <text x="12" y="153" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Potatis</text>
+  <rect x="334" y="28" width="102" height="66" fill="#fff" rx="3" stroke="#3D6BA8" stroke-width="1.6" data-ruta-naring="fett"/>
+  <text x="342" y="47" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="start">Fett:</text>
+  <text x="342" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Rapsolja</text>
+  <text x="342" y="83" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">Smör</text>
+</svg>
