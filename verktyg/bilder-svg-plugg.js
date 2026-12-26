@@ -30,8 +30,8 @@ const { INK, SIGN, KOL, SYRE, KVAVE, VATE, VATSKA, GRA, GUL, r2, txt, linje, cir
 const AM = require('./atommodeller.js');
 const JP = '#e8d6a6', JM = '#bfd2dc', KALK = '#d6d2c8', OLJA = '#ecd98c';   // Materias (m5, m6, m7)
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
-const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia-1', 'bilder'));
-const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia-2', 'bilder'));
+const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia', 'materia-1', 'bilder'));
+const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia', 'materia-2', 'bilder'));
 const rad = g => g * Math.PI / 180;
 // fast slump (samma bild vid varje körning), som bilder-svg-materia.js
 function slump(fro) { let a = fro >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }

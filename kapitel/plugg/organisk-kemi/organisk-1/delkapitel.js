@@ -6,9 +6,10 @@
 Bok.delkapitel({
   id: 'kemi-plugg-organisk-1',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
-  smulor: [{ text: 'Kemi', href: '../../../index.html' },
-           { text: 'Plugg inför slutprov', href: '../index.html' }],
-  nummer: 3,
+  smulor: [{ text: 'Kemi', href: '../../../../index.html' },
+           { text: 'Plugg inför slutprov', href: '../../index.html' },
+           { text: 'Organisk kemi', href: '../index.html' }],
+  nummer: 1,   // temats nummer på kapitelsidan (I, II), inte i hela Plugg
   titel: 'Kolväten och bränslen',
   undertitel: null,
   overrad: 'Kemi · Plugg inför slutprov · Organisk kemi',

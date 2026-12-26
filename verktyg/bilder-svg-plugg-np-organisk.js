@@ -41,8 +41,8 @@ const { INK, SIGN, KOL, SYRE, KVAVE, VATE, VATSKA, GRA, GUL, r2, txt, linje, cir
 const AM = require('./atommodeller.js');
 const SVAVEL = AM.ATOMFARG.S, LILA = AM.ATOMFARG.Na, JM = '#bfd2dc', VAXT = '#c8d8b3', LJUSGUL = '#f2e9b0', KOPPAR = '#C88033', VIT = '#fff';
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
-const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-1', 'bilder'));
-const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-2', 'bilder'));
+const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-kemi', 'organisk-1', 'bilder'));
+const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-kemi', 'organisk-2', 'bilder'));
 const rad = g => g * Math.PI / 180;
 function slump(fro) { let a = fro >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const bokstav = (x, y, b) => txt(x, y, b, `font-size="18" font-weight="bold" text-anchor="start" data-bokstav="${b[0]}"`);

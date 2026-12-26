@@ -6,9 +6,10 @@
 Bok.delkapitel({
   id: 'kemi-plugg-materia-2',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
-  smulor: [{ text: 'Kemi', href: '../../../index.html' },
-           { text: 'Plugg inför slutprov', href: '../index.html' }],
-  nummer: 2,
+  smulor: [{ text: 'Kemi', href: '../../../../index.html' },
+           { text: 'Plugg inför slutprov', href: '../../index.html' },
+           { text: 'Materia', href: '../index.html' }],
+  nummer: 2,   // temats nummer på kapitelsidan (I, II), inte i hela Plugg
   titel: 'Ämnens egenskaper, blandningar och separation',
   undertitel: null,
   overrad: 'Kemi · Plugg inför slutprov · Materia',

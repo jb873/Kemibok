@@ -1,29 +1,31 @@
 // plugg-teman.js – Plugg inför slutprovs teman (arbetsordern Plugg-Materia 2026-12-23): var temasidan ligger och vilka
 // leveranser i doc/leveranser/plugg/ som är dess texter. Delas av verktyg/plugg-lasbok.js, plugg-temasidor.js och
-// plugg-uppgifter.js. Ett nytt tema: en post till här, en mapp i kapitel/plugg/ och ett kort på kapitel/plugg/index.html.
+// plugg-uppgifter.js. Ett nytt tema: en post till här, en mapp i kapitel/plugg/<kapitlets mapp>/ och ett kort på kapitlets
+// sida (kapitel/plugg/<kapitlets mapp>/index.html). Kapitlets mapp heter som bokens (kapitel/materia/ → kapitel/plugg/materia/,
+// Joachim 2026-12-26: Plugg ser ut som boken, med en kapitelsida per kapitel och temasidorna under den).
 'use strict';
 const path = require('path');
 const ROT = path.join(__dirname, '..');
 const LEV = path.join(ROT, 'doc', 'leveranser', 'plugg');
 
 const TEMAN = [
-  { mapp: 'materia-1', kapitel: 'Materia', nummer: 1, titel: 'Materia och dess byggstenar', temasida: 'Tema 1',
+  { mapp: 'materia-1', kmapp: 'materia', kapitel: 'Materia', nummer: 1, titel: 'Materia och dess byggstenar', temasida: 'Tema 1',
     lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v3.md',
     ova: 'Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v3.md' },
-  { mapp: 'materia-2', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
+  { mapp: 'materia-2', kmapp: 'materia', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
     lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md',
     ova: 'Ovningsbok-Materia-2-Amnens-egenskaper-blandningar-och-separation-v1.md' },
   // Organisk kemi (arbetsordern Plugg-Organisk 2026-12-25): teman 3 och 4, byggda som Materias
-  { mapp: 'organisk-1', kapitel: 'Organisk kemi', nummer: 3, titel: 'Kolväten och bränslen', temasida: 'Tema 3',
+  { mapp: 'organisk-1', kmapp: 'organisk-kemi', kapitel: 'Organisk kemi', nummer: 3, titel: 'Kolväten och bränslen', temasida: 'Tema 3',
     lasa: 'Plugg-Organisk-1-Kolvaten-och-branslen-v1.md',
     ova: 'Ovningsbok-Organisk-1-Kolvaten-och-branslen-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', np: 'NP-Organisk-1.md' },
-  { mapp: 'organisk-2', kapitel: 'Organisk kemi', nummer: 4, titel: 'Alkoholer, syror, estrar och livets molekyler', temasida: 'Tema 4',
+  { mapp: 'organisk-2', kmapp: 'organisk-kemi', kapitel: 'Organisk kemi', nummer: 4, titel: 'Alkoholer, syror, estrar och livets molekyler', temasida: 'Tema 4',
     lasa: 'Plugg-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md',
     ova: 'Ovningsbok-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', np: 'NP-Organisk-2.md' },
 ];
 const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';   // temasidornas källa, om temat inte har en egen (temasidor)
 
-const mappAv = t => path.join(ROT, 'kapitel', 'plugg', t.mapp);
+const mappAv = t => path.join(ROT, 'kapitel', 'plugg', t.kmapp, t.mapp);
 const q = s => "'" + s.replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
 const slugg = s => s.toLowerCase().replace(/[åä]/g, 'a').replace(/ö/g, 'o').replace(/é/g, 'e')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

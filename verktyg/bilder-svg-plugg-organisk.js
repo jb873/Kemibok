@@ -51,8 +51,8 @@ const { INK, SIGN, KOL, SYRE, KVAVE, VATE, VATSKA, GRA, GUL, r2, txt, linje, cir
 const AM = require('./atommodeller.js');
 const VED = '#b08a5c', JOD = '#b5762a';   // Materias ved (m6-d3) och Vetenskapligt arbetes jodlösning (v2-b4)
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
-const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-1', 'bilder'));
-const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-2', 'bilder'));
+const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-kemi', 'organisk-1', 'bilder'));
+const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'organisk-kemi', 'organisk-2', 'bilder'));
 const rad = g => g * Math.PI / 180;
 // bokstaven vid ett alternativ: fetstil 18; ramen rx 6 (som bilder-svg-plugg.js)
 const bokstav = (x, y, b) => txt(x, y, b, `font-size="18" font-weight="bold" data-bokstav="${b}"`);

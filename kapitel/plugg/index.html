@@ -23,63 +23,60 @@
 
   <main class="sida">
 
-    <!-- Plugg inför slutprov (arbetsordern Plugg-Materia 2026-12-23): byggt som Samhällsbokens Inför slutprovet. Varje
-         kapitel i boken får ett eller två teman, i bokens ordning under kapitlets namn. Temasidorna är mapparna här
-         (materia-1/ …) och använder js/bok-plugg/, kopian av Samhällsbokens bokskal (js/bok-plugg/KALLA.md). Ett nytt
-         tema: en mapp till och ett kort till under sitt kapitel. -->
+    <!-- Plugg inför slutprov ser ut som boken (Joachim 2026-12-26): samma kapitelkort som bokens startsida, i samma ordning
+         och med samma nummer. Beskrivningen är kapitlets teman. Varje kapitel har en kapitelsida här (materia/ …) med
+         temakorten, och temasidorna ligger under den (materia/materia-1/ …). Ett kapitel utan teman är dimmat utan länk,
+         som bokens sidor som inte finns än. Ett nytt tema: en post i verktyg/plugg-teman.js, ett kort på kapitelsidan och
+         temat i beskrivningen här. -->
 
-    <span class="sektion-label">Materia</span>
-    <ul class="innehallsforteckning">
+    <nav class="innehallsforteckning">
 
-      <li>
-        <a class="kapitel-kort kap-1" href="materia-1/index.html">
-          <span class="romersk">1</span>
-          <span class="kap-text">
-            <span class="kap-titel">Materia och dess byggstenar</span>
-          </span>
-          <span class="pil" aria-hidden="true">→</span>
-        </a>
-      </li>
+      <span class="kapitel-kort kap-0 dimmad">
+        <span class="romersk"></span>
+        <span class="kap-text">
+          <span class="kap-titel">Vetenskapligt arbete</span>
+          <p class="kap-beskrivning">Kommer senare.</p>
+        </span>
+        <span class="pil" aria-hidden="true">→</span>
+      </span>
 
-      <li>
-        <a class="kapitel-kort kap-2" href="materia-2/index.html">
-          <span class="romersk">2</span>
-          <span class="kap-text">
-            <span class="kap-titel">Ämnens egenskaper, blandningar och separation</span>
-          </span>
-          <span class="pil" aria-hidden="true">→</span>
-        </a>
-      </li>
+      <a class="kapitel-kort kap-1" href="materia/index.html">
+        <span class="romersk">I</span>
+        <span class="kap-text">
+          <span class="kap-titel">Materia</span>
+          <p class="kap-beskrivning">Två teman: Materia och dess byggstenar · Ämnens egenskaper, blandningar och separation</p>
+        </span>
+        <span class="pil" aria-hidden="true">→</span>
+      </a>
 
-    </ul>
+      <a class="kapitel-kort kap-2" href="organisk-kemi/index.html">
+        <span class="romersk">II</span>
+        <span class="kap-text">
+          <span class="kap-titel">Organisk kemi</span>
+          <p class="kap-beskrivning">Två teman: Kolväten och bränslen · Alkoholer, syror, estrar och livets molekyler</p>
+        </span>
+        <span class="pil" aria-hidden="true">→</span>
+      </a>
 
-    <section class="sektion-avgransare">
-      <div class="litet-ornament" aria-hidden="true">✦</div>
-      <span class="sektion-label">Organisk kemi</span>
-    <ul class="innehallsforteckning">
+      <span class="kapitel-kort kap-3 dimmad">
+        <span class="romersk">III</span>
+        <span class="kap-text">
+          <span class="kap-titel">Syror och baser</span>
+          <p class="kap-beskrivning">Kommer senare.</p>
+        </span>
+        <span class="pil" aria-hidden="true">→</span>
+      </span>
 
-      <li>
-        <a class="kapitel-kort kap-3" href="organisk-1/index.html">
-          <span class="romersk">3</span>
-          <span class="kap-text">
-            <span class="kap-titel">Kolväten och bränslen</span>
-          </span>
-          <span class="pil" aria-hidden="true">→</span>
-        </a>
-      </li>
+      <span class="kapitel-kort kap-4 dimmad">
+        <span class="romersk">IV</span>
+        <span class="kap-text">
+          <span class="kap-titel">Hållbar utveckling och kretslopp</span>
+          <p class="kap-beskrivning">Kommer senare.</p>
+        </span>
+        <span class="pil" aria-hidden="true">→</span>
+      </span>
 
-      <li>
-        <a class="kapitel-kort kap-4" href="organisk-2/index.html">
-          <span class="romersk">4</span>
-          <span class="kap-text">
-            <span class="kap-titel">Alkoholer, syror, estrar och livets molekyler</span>
-          </span>
-          <span class="pil" aria-hidden="true">→</span>
-        </a>
-      </li>
-
-    </ul>
-    </section>
+    </nav>
 
     <div class="footnote">Kemi · Plugg inför slutprov</div>
 

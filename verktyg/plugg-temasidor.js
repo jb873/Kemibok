@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // plugg-temasidor.js – skriver temasidorna i Plugg inför slutprov (arbetsordern Plugg-Materia 2026-12-23):
-// kapitel/plugg/<tema>/index.html och delkapitel.js. Temasidan byggs som Samhällsbokens (Inför slutprovet): korten
+// kapitel/plugg/<kapitel>/<tema>/index.html och delkapitel.js. Temasidan byggs som Samhällsbokens (Inför slutprovet): korten
 // överst (Läsa, Podd, Uppgifter, NP-uppgifter) och under dem inledningen i punktform: 1. Beskrivning av området,
 // 2. Centralt innehåll, 3. Kärnbegrepp. Ingen inledningsmening. Motorn är js/bok-plugg/ (Samhällsbokens bokskal).
 //
@@ -55,6 +55,10 @@ const KORT = t => [
   { fil: 'nationella-prov', post: `{ id: 'np-${t.mapp}', titel: 'NP-uppgifter', fil: 'innehall/nationella-prov.js' }` },
 ];
 
+// Temasidorna ligger under sitt kapitel (kapitel/plugg/<kapitel>/<tema>/) och numreras inom kapitlet, som korten på
+// kapitelsidan (Joachim 2026-12-26)
+const nrIKapitlet = t => TEMAN.filter(x => x.kmapp === t.kmapp).indexOf(t) + 1;
+
 function delkapitel(t) {
   const inl = inledning[t.nummer];
   if (!inl) stopp(`${t.mapp}: inget "## Tema ${t.nummer} · …" i ${kallfil(t)}`);
@@ -72,9 +76,10 @@ function delkapitel(t) {
 Bok.delkapitel({
   id: 'kemi-plugg-${t.mapp}',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
-  smulor: [{ text: 'Kemi', href: '../../../index.html' },
-           { text: 'Plugg inför slutprov', href: '../index.html' }],
-  nummer: ${t.nummer},
+  smulor: [{ text: 'Kemi', href: '../../../../index.html' },
+           { text: 'Plugg inför slutprov', href: '../../index.html' },
+           { text: ${q(t.kapitel)}, href: '../index.html' }],
+  nummer: ${nrIKapitlet(t)},   // temats nummer på kapitelsidan (I, II), inte i hela Plugg
   titel: ${q(t.titel)},
   undertitel: null,
   overrad: ${q('Kemi · Plugg inför slutprov · ' + t.kapitel)},
@@ -110,13 +115,13 @@ const INDEX = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kemi</title>
-<link rel="stylesheet" href="../../../js/bok-plugg/bok.css">
-<link rel="stylesheet" href="../../../js/bok-kemi/bok-kemi.css">
-<script src="../../../js/bok-plugg/bok.js"></script>
+<link rel="stylesheet" href="../../../../js/bok-plugg/bok.css">
+<link rel="stylesheet" href="../../../../js/bok-kemi/bok-kemi.css">
+<script src="../../../../js/bok-plugg/bok.js"></script>
 </head>
 <body>
 <script src="delkapitel.js"></script>
-<script src="../../../js/elevfeedback.js" defer></script>
+<script src="../../../../js/elevfeedback.js" defer></script>
 </body>
 </html>
 `;

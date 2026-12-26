@@ -1,5 +1,5 @@
 // bok-grind-plugg.js – Samhällsbokens grind (verktyg/bok-grind.js) körd på Plugg inför slutprovs temasidor
-// (kapitel/plugg/<tema>/), som använder Samhällsbokens bokskal (js/bok-plugg/, Joachims beslut 2026-12-23). Grinden för
+// (kapitel/plugg/<kapitel>/<tema>/), som använder Samhällsbokens bokskal (js/bok-plugg/, Joachims beslut 2026-12-23). Grinden för
 // motorn som sidorna använder: Fysikbokens grind prövar resten av Kemiboken (verktyg/bok-grind-kemi.js).
 //
 //   SAMHALLE=<Samhällsbokens mapp> node verktyg/bok-grind-plugg.js            alla temasidor i fyra lägen
@@ -18,7 +18,7 @@
 // Bytena:
 //   1. roten är Kemiboken
 //   2. mallen är temasidornas index.html (skriven av verktyg/plugg-temasidor.js, lika på alla temasidor)
-//   3. delkapitlen: kapitel/plugg/<tema>/ med delkapitel.js; inga provböcker
+//   3. delkapitlen: kapitel/plugg/<kapitel>/<tema>/ med delkapitel.js; inga provböcker
 //   4. strömformatet och texterna ordagrant: Samhällsbokens texter – hoppas över
 //   5. startsidan och kapitelindexet: Samhällsbokens startsida – hoppas över
 //   6. Chrome startas och stängs med Samhällsbokens chrome-stad.js (från dess mapp)
@@ -46,12 +46,13 @@ const byt = (fran, till) => {
 // 1–2
 byt("const ROT = path.resolve(__dirname, '..');", `const ROT = ${JSON.stringify(ROT)}; // PLUGG 1`);
 byt("const MALL = path.join(ROT, 'mall', 'delkapitel', 'index.html');",
-  "const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia-1', 'index.html'); // PLUGG 2: plugg-temasidor.js skriver mallen");
+  "const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia', 'materia-1', 'index.html'); // PLUGG 2: plugg-temasidor.js skriver mallen");
 // 3
 byt("function delkapitel() {\n  const ut = [];",
-  "function delkapitel() {\n  const ut = [];\n  // PLUGG 3: kapitel/plugg/<tema>/ med delkapitel.js, inga provböcker\n" +
+  "function delkapitel() {\n  const ut = [];\n  // PLUGG 3: kapitel/plugg/<kapitel>/<tema>/ med delkapitel.js, inga provböcker\n" +
   "  const pm = path.join(ROT, 'kapitel', 'plugg');\n" +
-  "  for (const d of fs.readdirSync(pm)) { const mapp = path.join(pm, d); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `plugg/${d}`, mapp, prov: false }); }\n" +
+  "  for (const kap of fs.readdirSync(pm)) { const km = path.join(pm, kap); if (!fs.statSync(km).isDirectory()) continue;\n" +
+  "    for (const d of fs.readdirSync(km)) { const mapp = path.join(km, d); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `plugg/${kap}/${d}`, mapp, prov: false }); } }\n" +
   "  return BARA ? ut.filter(d => d.namn.includes(BARA)) : ut;");
 // 4–5
 byt("if (!BARA || STROM_MAPPAR.some(m => m.includes(BARA))) {", "if (false) { // PLUGG 4: strömformatet och ordagrant är Samhällsbokens");

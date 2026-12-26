@@ -31,8 +31,8 @@ const AM = require('./atommodeller.js');
 const JP = '#e8d6a6', JM = '#bfd2dc', STAL = '#a2a7ad', SAND = '#d9bf8c';   // Materias (m5, m9, m10)
 const PROTON = AM.F.proton, ELEKTRON = AM.F.elektron, VIT = '#fff';
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
-const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia-1', 'bilder'));
-const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia-2', 'bilder'));
+const S1 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia', 'materia-1', 'bilder'));
+const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'plugg', 'materia', 'materia-2', 'bilder'));
 const rad = g => g * Math.PI / 180;
 function slump(fro) { let a = fro >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const bokstav = (x, y, b) => txt(x, y, b, `font-size="18" font-weight="bold" text-anchor="start" data-bokstav="${b[0]}"`);
