@@ -4,6 +4,9 @@
 //
 //   SAMHALLE=<Samhällsbokens mapp> node verktyg/bok-grind-plugg.js            alla temasidor i fyra lägen
 //   SAMHALLE=<…> node verktyg/bok-grind-plugg.js --bara=materia-1             bara de teman vars namn innehåller texten
+//   SAMHALLE=<…> node verktyg/bok-grind-plugg.js --hel                        hela grinden: alla teman, med tidsmätningen
+//                                                                             (utan --hel mäts inga tider, och --hel går
+//                                                                             inte med --bara; Joachim 2026-12-27)
 //   SAMHALLE=<…> node verktyg/bok-grind-plugg.js --negativ                    negativ verifiering (felen utan ett visst
 //                                                                             Samhällsdelkapitel)
 //   SAMHALLE=<…> node verktyg/bok-grind-plugg.js --torr                       skriver bara den genererade grinden (inget
@@ -24,7 +27,8 @@
 //   6. Chrome startas och stängs med Samhällsbokens chrome-stad.js (från dess mapp)
 //   7. --negativ: bara felen som inte kräver ett visst delkapitel i Samhällsboken (dk i grindens FEL)
 //   8. godtagna avvikelser: tunna sidor som Joachim har godtagit (GODTAGNA nedan) ger inte rött och skrivs ut som
-//      "godtagen (undantagslistan)" med datum och beslut
+//      "godtagen (undantagslistan)" med datum och beslut; de känns igen på innehållet, inte på sidnumret
+//   9. tidsmätningen (brytningen och bladvändningen) bara i hela grinden (--hel) och i --negativ
 // Allt som prövar sidorna är oförändrat: scenariot för en sida med bara fristående böcker (hubben, korten, öppna,
 // bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), övningarna, tomma sidor, bladvändningen och kontrolläget.
 'use strict';
@@ -47,21 +51,42 @@ const byt = (fran, till) => {
 };
 // Godtagna avvikelser (Regel Kontroller och grind, punkt 5, Joachim 2026-12-27): när Joachim har godtagit en avvikelse,
 // till exempel en tunn sida, skrivs den in här med datum och beslut. Då ger den inte rött igen och behöver inte frågas om.
-// En post gäller ett delkapitel (namnet som grinden skriver det), en bok och sidorna i grindens numrering i varje mått:
-// 633 = Chromebook i fönstret, 768 = Chromebook i helskärm, mobil = mobilen ("det här fönstret" räknas som läget som körs).
-// Flyttas sidan (ett annat sidnummer) ger den rött igen och prövas på nytt.
+// En post gäller ett delkapitel (namnet som grinden skriver det) och en bok, och känns igen på innehållet (Joachim
+// 2026-12-27): forst är id för blocket som börjar sidan efter den tunna sidan (det som flyttade dit och lämnade sidan
+// tunn), i alla mått; en lista om boken har flera godtagna sidor. Blocken tas ur kontrollägets sidindelning (Bok.sidindelning(), samma brytning och samma
+// sidnummer som kontrollägets rad), så att sidan inte blir röd när något före den flyttar. En tunn sida som inte är
+// godtagen skrivs ut med sitt innehåll (”innehåll: …”), så att en ny post kan skrivas med det id som står där.
 const GODTAGNA = [
-  { dk: 'plugg/materia/materia-1', bok: 'NP-uppgifter', sidor: { 633: [43] }, datum: '2026-12-24',
+  { dk: 'plugg/materia/materia-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-m1-u11-2', datum: '2026-12-24',
     beslut: 'sida 43 i NP Materia 1 godtagen (matchningsuppgiften flyttar hel till nästa sida; bokskalets regel)' },
-  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'Uppgifter', sidor: { 633: [7], 768: [19], mobil: [14] }, datum: '2026-12-25',
-    beslut: 'Organisk fråga 7 (a): tunna sidor där motorn flyttar ett helt flerval eller en källtext till nästa sida godtas' },
-  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'NP-uppgifter', sidor: { 633: [15, 57], 768: [15, 57] }, datum: '2026-12-25',
-    beslut: 'Organisk fråga 7 (a): tunna sidor där motorn flyttar ett helt flerval till nästa sida godtas' },
-  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'NP-uppgifter', sidor: { 633: [123], 768: [121], mobil: [91] }, datum: '2026-12-27',
-    beslut: 'VA: faktarutan Protein i vt14:10 delas över två sidor, godtagen (samma slag som Organisk fråga 7)' },
-  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'Uppgifter', sidor: { 768: [67] }, datum: '2026-12-27',
-    beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre), godtagen' }
+  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'Uppgifter', forst: ['kemi-plugg-o1-u2-a', 'kemi-plugg-o1-u5-citat'], datum: '2026-12-25',
+    beslut: 'Organisk fråga 7 (a): motorn flyttar ett helt flerval eller en källtext till nästa sida' },
+  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'NP-uppgifter', forst: ['kemi-plugg-np-o1-u3', 'kemi-plugg-np-o1-u17'], datum: '2026-12-25',
+    beslut: 'Organisk fråga 7 (a): motorn flyttar ett helt flerval till nästa sida' },
+  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-va-1-u25-citat', datum: '2026-12-27',
+    beslut: 'VA: faktarutan Protein i vt14:10 delas över två sidor (samma slag som Organisk fråga 7)' },
+  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'Uppgifter', forst: 'kemi-plugg-va-1-u15-tabell', datum: '2026-12-27',
+    beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre)' }
 ];
+// (i sidan, kontrolläget) för varje rad om en tunn sida: blocken på sidan och på sidan efter
+const TUNNA_SIDOR = String.raw`(rader) => {
+  const ind = Bok.sidindelning(), kort = [...document.querySelectorAll('.fordj-kort[data-text]')];
+  const RAD = /^(.*), (Chromebook i fönstret|Chromebook i helskärm|det här fönstret|mobilen \(det här fönstret\)): sida (\d+) är bara (\d+) % fylld$/;
+  const sida = x => { if (!x) return null; const d = x.split(' '); return { ids: d[0].split(',').filter(Boolean), fyll: +(d.slice(1).find(y => !y.startsWith('+')) || NaN) }; };
+  return rader.map(p => {
+    const m = RAD.exec(p); if (!m) return { problem: p, varfor: 'ingen rad om en tunn sida' };
+    const fri = /”(.*)”$/.exec(m[1]), k = fri && kort.find(k => k.textContent.includes(fri[1])), t = k && k.dataset.text;
+    const nyckel = t ? Object.keys(ind).find(x => x.startsWith(t + '/')) : null, b = nyckel && ind[nyckel] && ind[nyckel][m[2]];
+    if (!b) return { problem: p, varfor: 'boken hittades inte i sidindelningen' };
+    const nr = +m[3], tunn = sida(b.provad[nr - 1]);
+    return { problem: p, bok: nyckel, matt: m[2], nr, tunn, nasta: sida(b.provad[nr]), stammer: !!tunn && Math.round(100 * tunn.fyll) === +m[4] };
+  });
+}`;
+// Tidsmätningen bara i hela grinden (regeln Kontroller och grind, punkt 2 och 4; Joachim 2026-12-27) och i --negativ,
+// där felen med tider ska fällas
+const HEL = process.argv.includes('--hel') || process.argv.some(a => a === '--negativ' || a.startsWith('--negativ='));
+if (process.argv.includes('--hel') && process.argv.some(a => a.startsWith('--bara='))) {
+  console.error('--hel är hela grinden (alla teman, med tidsmätningen) och går inte med --bara'); process.exit(2); }
 
 // 1–2
 byt("const ROT = path.resolve(__dirname, '..');", `const ROT = ${JSON.stringify(ROT)}; // PLUGG 1`);
@@ -84,16 +109,24 @@ byt("const chromeStad = require('./chrome-stad');", `const chromeStad = require(
 byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
   "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* PLUGG 7 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");
 
-// 8. godtagna avvikelser: efter rubrikregeln tas de tunna sidorna i GODTAGNA bort ur problemen (och PLATS räknas om), och
-// de skrivs ut efter problemen
+// 8. godtagna avvikelser: de tunna sidornas block tas ur kontrolläget när sidan laddas; efter rubrikregeln tas de tunna
+// sidorna i GODTAGNA bort ur problemen (och PLATS räknas om). De skrivs ut efter problemen, och en tunn sida som inte är
+// godtagen med sitt innehåll.
+byt("const TUNN_RAD =", `const GODTAGNA_PLUGG = ${JSON.stringify(GODTAGNA)}; // PLUGG 8\nconst TUNNA_SIDOR_PLUGG = ${JSON.stringify(TUNNA_SIDOR)}; // PLUGG 8\nconst TUNN_RAD =`);
+byt("    res.kontroll = JSON.parse(await c.ev('document.body.dataset.kontroll || \"null\"'));",
+  "    res.kontroll = JSON.parse(await c.ev('document.body.dataset.kontroll || \"null\"'));\n" +
+  "    // PLUGG 8: de tunna sidornas block (sidan och sidan efter) ur kontrollägets sidindelning\n" +
+  "    if (res.kontroll && res.kontroll.problem.some(p => TUNN_RAD.test(p)))\n" +
+  "      res.tunnaSidor = await c.ev(`(${TUNNA_SIDOR_PLUGG})(${JSON.stringify(res.kontroll.problem.filter(p => TUNN_RAD.test(p)))})`).catch(e => [{ varfor: 'grinden: ' + e.message }]);");
 byt("  const riktiga = res.kontroller.filter(x => !x.hoppat), nav = riktiga.filter(x => x.ok).length;",
-  "  // PLUGG 8: godtagna avvikelser (GODTAGNA i bok-grind-plugg.js)\n" +
-  `  const GODTAGNA = ${JSON.stringify(GODTAGNA)};\n` +
+  "  // PLUGG 8: godtagna avvikelser (GODTAGNA i bok-grind-plugg.js), kända på blocket som börjar sidan efter den tunna\n" +
   "  if (res.kontroll && res.kontroll.problem.length) {\n" +
-  "    const mattet = m => m === 'Chromebook i fönstret' ? '633' : m === 'Chromebook i helskärm' ? '768' : /^mobilen/.test(m) || lage.mobil ? 'mobil' : lage.H === 633 ? '633' : '768';\n" +
-  "    const post = p => { const m = TUNN_RAD.exec(p); if (!m) return null; const bok = (/”(.*)”/.exec(m[1]) || [])[1];\n" +
-  "      return GODTAGNA.find(g => g.dk === dk.namn && g.bok === bok && (g.sidor[mattet(m[2])] || []).includes(+m[3])) || null; };\n" +
-  "    res.godtagnaPlugg = res.kontroll.problem.filter(post).map(p => `${p} – ${post(p).datum}: ${post(p).beslut}`);\n" +
+  "    const info = p => (res.tunnaSidor || []).find(x => x.problem === p), x0 = p => info(p).nasta.ids[0];\n" +
+  "    const post = p => { const m = TUNN_RAD.exec(p), x = info(p); if (!m || !x || !x.nasta) return null; const bok = (/”(.*)”/.exec(m[1]) || [])[1];\n" +
+  "      return GODTAGNA_PLUGG.find(g => g.dk === dk.namn && g.bok === bok && [].concat(g.forst).includes(x.nasta.ids[0])) || null; };\n" +
+  "    res.godtagnaPlugg = res.kontroll.problem.filter(post).map(p => `${p} – ${post(p).datum}: ${post(p).beslut} (sidan efter börjar med ${x0(p)})`);\n" +
+  "    res.tunnaInnehall = res.kontroll.problem.filter(p => TUNN_RAD.test(p) && !post(p)).map(p => { const x = info(p);\n" +
+  "      return `${p}: ` + (!x ? 'blocken inte tagna' : x.varfor || `sidan slutar med ${x.tunn && x.tunn.ids.slice(-1)[0]}, sidan efter börjar med ${x.nasta && x.nasta.ids[0]}`); });\n" +
   "    if (res.godtagnaPlugg.length) {\n" +
   "      res.kontroll.problem = res.kontroll.problem.filter(p => !post(p));\n" +
   "      const forStora = Object.values(res.kontroll.nivaer).some(x => typeof x === 'object' && Object.values(x.matt).some(m => m.for_stora.length));\n" +
@@ -103,7 +136,19 @@ byt("  const riktiga = res.kontroller.filter(x => !x.hoppat), nav = riktiga.filt
   "  const riktiga = res.kontroller.filter(x => !x.hoppat), nav = riktiga.filter(x => x.ok).length;");
 byt("      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       problem: ${p}`));",
   "      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       problem: ${p}`));\n" +
-  "      (r.godtagnaPlugg || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 8");
+  "      (r.godtagnaPlugg || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 8\n" +
+  "      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8");
+// 9. tidsmätningen bara i hela grinden: brytningens prov och bladvändningens tidtagning hoppas över (en rad säger det)
+byt("const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);",
+  "const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);\n" +
+  `const HEL_PLUGG = ${HEL}; // PLUGG 9: tidsmätningen bara i hela grinden (--hel) och i --negativ`);
+byt("  if (batteri()) k.push({ namn: 'blad: tidtagning med CPU:n strypt 6 gånger – ej mätt (datorn går på batteri)', ok: true, detalj: '' });",
+  "  if (!HEL_PLUGG || batteri()) k.push({ namn: 'blad: tidtagning med CPU:n strypt 6 gånger – ej mätt (' + (HEL_PLUGG ? 'datorn går på batteri' : 'ändringskörning; tiderna mäts i hela grinden, --hel') + ')', ok: true, detalj: '' }); // PLUGG 9");
+byt("    await c.send('Emulation.setCPUThrottlingRate', { rate: 6 });\n    res.brytTid = await c.ev('Bok.brytTid(5)');",
+  "    if (HEL_PLUGG) { // PLUGG 9: brytningens tider bara i hela grinden\n" +
+  "    await c.send('Emulation.setCPUThrottlingRate', { rate: 6 });\n    res.brytTid = await c.ev('Bok.brytTid(5)');");
+byt("      ok: !over.length, detalj: over.map(b => `${b.bok} median ${b.median} ms (max ${b.max})`).join(', ') });\n    if (BILDER)",
+  "      ok: !over.length, detalj: over.map(b => `${b.bok} median ${b.median} ms (max ${b.max})`).join(', ') });\n    } // PLUGG 9\n    if (BILDER)");
 
 // Den genererade grinden läggs i en egen mapp (verktyg/ där, så att __dirname-vägarna inte pekar in i Kemiboken)
 const mapp = path.join(os.tmpdir(), 'kemi-plugg-grind', 'verktyg');
@@ -112,7 +157,7 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Samhällsbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 8 byten för Plugg (// PLUGG i ${ut})\n`);
+console.log(`  körs med 9 byten för Plugg (// PLUGG i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
 if (process.argv.includes('--torr')) { const c = spawnSync(process.execPath, ['--check', ut], { encoding: 'utf8' });
   console.log(c.status === 0 ? 'GRÖNT den genererade grinden går att läsa (--torr: inte körd)' : 'RÖTT  ' + c.stderr); process.exit(c.status); }
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });

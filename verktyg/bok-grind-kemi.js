@@ -2,7 +2,10 @@
 //
 //   node verktyg/bok-grind-kemi.js              alla läs-sidor (kapitel/*/delkapitel/* med Bok.delkapitel) i fyra lägen
 //   node verktyg/bok-grind-kemi.js --bara=kretslopp   bara de delkapitel vars namn innehåller texten
+//   node verktyg/bok-grind-kemi.js --hel        hela grinden: alla delkapitel, med tidsmätningen (utan --hel mäts inga
+//                                               tider, och --hel går inte med --bara; Joachim 2026-12-27)
 //   node verktyg/bok-grind-kemi.js --negativ    negativ verifiering: felen läggs in med flit och grinden ska bli röd
+//   node verktyg/bok-grind-kemi.js --torr       skriver bara den genererade grinden (ingen Chrome): prövar att bytena går
 //   (övriga flaggor, t.ex. --bilder och --visa, går vidare till Fysikens grind)
 //
 // Grinden kopieras inte hit. Skriptet läser Fysikbokens grind från disken vid varje körning, byter ett fåtal rader och
@@ -26,6 +29,7 @@
 //   9. Chrome stängs med Browser.close och dödas (efter sitt eget process-id) bara om den inte avslutats inom tio
 //      sekunder: en dödad Chrome lämnar en atom i Windows globala atomtabell, och när den är full slutar Print Screen
 //      fungera (Joachim 2026-12-27; Samhällsbokens chrome-stad.js gör samma sak)
+//  10. tidsmätningen (brytningen och bladvändningen) bara i hela grinden (--hel) och i --negativ
 // Allt som prövar läs-sidorna är oförändrat: navigeringsscenariot (hubben med hero-bannern, flikarna, texterna och
 // nivåerna, öppna, bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), tomma sidor, bladvändningen, brytningens
 // tider och kontrolläget.
@@ -37,6 +41,12 @@ const ROT = path.resolve(__dirname, '..');
 const FYSIK = process.env.FYSIK || path.resolve(ROT, '..', '..', 'Fysik');
 const KALLA = path.join(FYSIK, 'verktyg', 'bok-grind.js');
 if (!fs.existsSync(KALLA)) { console.error(`Fysikbokens grind finns inte: ${KALLA} (sätt FYSIK till Fysikbokens mapp)`); process.exit(2); }
+
+// Tidsmätningen bara i hela grinden (regeln Kontroller och grind, punkt 2 och 4; Joachim 2026-12-27) och i --negativ,
+// där felen med tider ska fällas
+const HEL = process.argv.includes('--hel') || process.argv.some(a => a === '--negativ' || a.startsWith('--negativ='));
+if (process.argv.includes('--hel') && process.argv.some(a => a.startsWith('--bara='))) {
+  console.error('--hel är hela grinden (alla delkapitel, med tidsmätningen) och går inte med --bara'); process.exit(2); }
 
 let k = fs.readFileSync(KALLA, 'utf8');
 const md5 = crypto.createHash('md5').update(k.replace(/\r\n/g, '\n')).digest('hex');
@@ -79,6 +89,18 @@ byt("    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.k
   "    }\n" +
   "    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.kill();");
 
+// 10. tidsmätningen bara i hela grinden: brytningens prov och bladvändningens tidtagning hoppas över (en rad säger det)
+byt("const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);",
+  "const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);\n" +
+  `const HEL_KEMI = ${HEL}; // KEMI 10: tidsmätningen bara i hela grinden (--hel) och i --negativ`);
+byt("  if (batteri()) k.push({ namn: 'blad: tidtagning med CPU:n strypt 6 gånger – ej mätt (datorn går på batteri)', ok: true, detalj: '' });",
+  "  if (!HEL_KEMI || batteri()) k.push({ namn: 'blad: tidtagning med CPU:n strypt 6 gånger – ej mätt (' + (HEL_KEMI ? 'datorn går på batteri' : 'ändringskörning; tiderna mäts i hela grinden, --hel') + ')', ok: true, detalj: '' }); // KEMI 10");
+byt("    await c.send('Emulation.setCPUThrottlingRate', { rate: 6 });\n    res.brytTid = await c.ev('Bok.brytTid(5)');",
+  "    if (HEL_KEMI) { // KEMI 10: brytningens tider bara i hela grinden\n" +
+  "    await c.send('Emulation.setCPUThrottlingRate', { rate: 6 });\n    res.brytTid = await c.ev('Bok.brytTid(5)');");
+byt("      ok: !over.length, detalj: over.map(b => `${b.bok} median ${b.median} ms (max ${b.max})`).join(', ') });\n    if (BILDER)",
+  "      ok: !over.length, detalj: over.map(b => `${b.bok} median ${b.median} ms (max ${b.max})`).join(', ') });\n    } // KEMI 10\n    if (BILDER)");
+
 // Den genererade grinden läggs i en egen mapp (verktyg/ där, så att __dirname-vägarna inte pekar in i Kemiboken)
 const mapp = path.join(os.tmpdir(), 'kemi-bok-grind', 'verktyg');
 fs.mkdirSync(mapp, { recursive: true });
@@ -86,6 +108,8 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Fysikbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 9 byten för kemin (// KEMI i ${ut})\n`);
+console.log(`  körs med 10 byten för kemin (// KEMI i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
+if (process.argv.includes('--torr')) { const c = spawnSync(process.execPath, ['--check', ut], { encoding: 'utf8' });   // som Plugg-grinden
+  console.log(c.status === 0 ? 'GRÖNT den genererade grinden går att läsa (--torr: inte körd)' : 'RÖTT  ' + c.stderr); process.exit(c.status); }
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });
 process.exit(r.status === null ? 2 : r.status);
