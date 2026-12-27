@@ -613,22 +613,29 @@ Bok.niva('repetitionsbok', {
      "slag": "oppen",
      "skrivmodell": [
       {
-       "rubrik": "Utvärdera",
-       "vad": "förbättra en undersökning",
+       "rubrik": "Förklara",
+       "vad": "vad som händer och varför",
        "punkter": [
         {
-         "text": "Peka ut en felkälla som hör till just den här undersökningen. ”Var mer noggrann” räcker inte."
+         "text": "Börja med vad som händer: skriv vad som förändras eller vad du ser."
         },
         {
-         "text": "Föreslå en förbättring som tar bort eller minskar felkällan."
+         "text": "Förklara varför med kemi:",
+         "under": [
+          "Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.",
+          "Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop."
+         ]
         },
         {
-         "text": "Förklara varför förbättringen gör resultatet mer tillförlitligt."
+         "text": "Bind ihop orsak och följd med *eftersom* eller *därför*."
+        },
+        {
+         "text": "Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken."
         }
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nMalte undersöker om en sockerbit eller samma massa strösocker löses snabbast i vatten. Han använder 200 ml vatten vid 20 °C varje gång och rör om på samma sätt. Han gör tre försök med varje.\n\nMalte antecknar: ”Sockerbit: 125 s, 118 s och 131 s. Strösocker: 21 s, 25 s och 23 s.”\n\na) Redovisa Maltes resultat i en tabell.\n\nb) Räkna ut medelvärdet för sockerbiten och för strösockret.\n\nc) Skriv en slutsats som besvarar frågan. Förklara också resultatet.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) en tabell med tabellhuvud och enheten sekunder.\nb) sockerbit (125 + 118 + 131) / 3 ≈ 125 s; strösocker (21 + 25 + 23) / 3 = 23 s.\nc) förklaring med partiklar: när ytan är större kan fler vattenmolekyler samtidigt dra loss sockermolekyler från kristallerna, så sockret löses snabbare. Slutsatsen gäller den sockersort och den temperatur som undersöktes.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nRäkna (visa hur du räknar)\n- Skriv vad du räknar ut och vilka värden du använder, med enhet.\n- Visa varje steg i uträkningen.\n- Skriv svaret med enhet.\n- Skriv en mening om vad svaret betyder, till exempel att massan är lika stor före och efter reaktionen.\n\nUtvärdera (förbättra en undersökning)\n- Peka ut en felkälla som hör till just den här undersökningen. ”Var mer noggrann” räcker inte.\n- Föreslå en förbättring som tar bort eller minskar felkällan.\n- Förklara varför förbättringen gör resultatet mer tillförlitligt.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nMalte undersöker om en sockerbit eller samma massa strösocker löses snabbast i vatten. Han använder 200 ml vatten vid 20 °C varje gång och rör om på samma sätt. Han gör tre försök med varje.\n\nMalte antecknar: ”Sockerbit: 125 s, 118 s och 131 s. Strösocker: 21 s, 25 s och 23 s.”\n\na) Redovisa Maltes resultat i en tabell.\n\nb) Räkna ut medelvärdet för sockerbiten och för strösockret.\n\nc) Skriv en slutsats som besvarar frågan. Förklara också resultatet.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) en tabell med tabellhuvud och enheten sekunder.\nb) sockerbit (125 + 118 + 131) / 3 ≈ 125 s; strösocker (21 + 25 + 23) / 3 = 23 s.\nc) förklaring med partiklar: när ytan är större kan fler vattenmolekyler samtidigt dra loss sockermolekyler från kristallerna, så sockret löses snabbare. Slutsatsen gäller den sockersort och den temperatur som undersöktes.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nRäkna (visa hur du räknar)\n- Skriv vad du räknar ut och vilka värden du använder, med enhet.\n- Visa varje steg i uträkningen.\n- Skriv svaret med enhet.\n- Skriv en mening om vad svaret betyder, till exempel att massan är lika stor före och efter reaktionen.\n\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"

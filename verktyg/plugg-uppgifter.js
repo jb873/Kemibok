@@ -76,10 +76,11 @@ const MODELL = {
   'argumenterande text': ['Resonera'], 'argumentera, kort text': ['Resonera'], 'argumentera (kort text)': ['Resonera'],
   'hypotes': ['Hypotes'], 'para ihop': [],
   // Vetenskapligt arbete (arbetsordern Plugg-VA 2026-12-26, svarstyperna per uppgift): 3a Förklara + 3b Planera, 6 och 9a
-  // Planera, 10b Räkna + 10c Utvärdera (10a tabellen som Materias NP vt18:21a), 11 Utvärdera, 13b Resonera. Kort svar
-  // (8a, 9b, 12a) har ingen egen ruta.
+  // Planera, 10b Räkna + 10c Förklara (10a tabellen som Materias NP vt18:21a), 11 Utvärdera, 13b Resonera. Kort svar
+  // (8a, 9b, 12a) har ingen egen ruta. 10c Förklara i stället för orderns Utvärdera: uppgiften ber om en slutsats och en
+  // förklaring, inte om en förbättring (Joachim 2026-12-27, fråga 4 (b)).
   'förklara och planera ett blindtest': ['Förklara', 'Planera'], 'variabler': ['Planera'], 'riskbedömning': ['Planera'],
-  'tabell, medelvärde, slutsats': ['Räkna', 'Utvärdera'], 'förbättra': ['Utvärdera'], 'sortera argument och bemöta': ['Resonera'],
+  'tabell, medelvärde, slutsats': ['Räkna', 'Förklara'], 'förbättra': ['Utvärdera'], 'sortera argument och bemöta': ['Resonera'],
 };
 // Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
 // 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)

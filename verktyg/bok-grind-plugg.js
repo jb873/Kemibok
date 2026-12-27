@@ -23,6 +23,8 @@
 //   5. startsidan och kapitelindexet: Samhällsbokens startsida – hoppas över
 //   6. Chrome startas och stängs med Samhällsbokens chrome-stad.js (från dess mapp)
 //   7. --negativ: bara felen som inte kräver ett visst delkapitel i Samhällsboken (dk i grindens FEL)
+//   8. godtagna avvikelser: tunna sidor som Joachim har godtagit (GODTAGNA nedan) ger inte rött och skrivs ut som
+//      "godtagen (undantagslistan)" med datum och beslut
 // Allt som prövar sidorna är oförändrat: scenariot för en sida med bara fristående böcker (hubben, korten, öppna,
 // bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), övningarna, tomma sidor, bladvändningen och kontrolläget.
 'use strict';
@@ -43,6 +45,24 @@ const byt = (fran, till) => {
   if (k.split(fran).length !== 2) { console.error(`Samhällsbokens grind har ändrats: raden finns inte exakt en gång:\n  ${fran.split('\n')[0]}`); process.exit(2); }
   k = k.replace(fran, () => till);
 };
+// Godtagna avvikelser (Regel Kontroller och grind, punkt 5, Joachim 2026-12-27): när Joachim har godtagit en avvikelse,
+// till exempel en tunn sida, skrivs den in här med datum och beslut. Då ger den inte rött igen och behöver inte frågas om.
+// En post gäller ett delkapitel (namnet som grinden skriver det), en bok och sidorna i grindens numrering i varje mått:
+// 633 = Chromebook i fönstret, 768 = Chromebook i helskärm, mobil = mobilen ("det här fönstret" räknas som läget som körs).
+// Flyttas sidan (ett annat sidnummer) ger den rött igen och prövas på nytt.
+const GODTAGNA = [
+  { dk: 'plugg/materia/materia-1', bok: 'NP-uppgifter', sidor: { 633: [43] }, datum: '2026-12-24',
+    beslut: 'sida 43 i NP Materia 1 godtagen (matchningsuppgiften flyttar hel till nästa sida; bokskalets regel)' },
+  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'Uppgifter', sidor: { 633: [7], 768: [19], mobil: [14] }, datum: '2026-12-25',
+    beslut: 'Organisk fråga 7 (a): tunna sidor där motorn flyttar ett helt flerval eller en källtext till nästa sida godtas' },
+  { dk: 'plugg/organisk-kemi/organisk-1', bok: 'NP-uppgifter', sidor: { 633: [15, 57], 768: [15, 57] }, datum: '2026-12-25',
+    beslut: 'Organisk fråga 7 (a): tunna sidor där motorn flyttar ett helt flerval till nästa sida godtas' },
+  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'NP-uppgifter', sidor: { 633: [123], 768: [121], mobil: [91] }, datum: '2026-12-27',
+    beslut: 'VA: faktarutan Protein i vt14:10 delas över två sidor, godtagen (samma slag som Organisk fråga 7)' },
+  { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'Uppgifter', sidor: { 768: [67] }, datum: '2026-12-27',
+    beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre), godtagen' }
+];
+
 // 1–2
 byt("const ROT = path.resolve(__dirname, '..');", `const ROT = ${JSON.stringify(ROT)}; // PLUGG 1`);
 byt("const MALL = path.join(ROT, 'mall', 'delkapitel', 'index.html');",
@@ -64,6 +84,27 @@ byt("const chromeStad = require('./chrome-stad');", `const chromeStad = require(
 byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
   "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* PLUGG 7 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");
 
+// 8. godtagna avvikelser: efter rubrikregeln tas de tunna sidorna i GODTAGNA bort ur problemen (och PLATS räknas om), och
+// de skrivs ut efter problemen
+byt("  const riktiga = res.kontroller.filter(x => !x.hoppat), nav = riktiga.filter(x => x.ok).length;",
+  "  // PLUGG 8: godtagna avvikelser (GODTAGNA i bok-grind-plugg.js)\n" +
+  `  const GODTAGNA = ${JSON.stringify(GODTAGNA)};\n` +
+  "  if (res.kontroll && res.kontroll.problem.length) {\n" +
+  "    const mattet = m => m === 'Chromebook i fönstret' ? '633' : m === 'Chromebook i helskärm' ? '768' : /^mobilen/.test(m) || lage.mobil ? 'mobil' : lage.H === 633 ? '633' : '768';\n" +
+  "    const post = p => { const m = TUNN_RAD.exec(p); if (!m) return null; const bok = (/”(.*)”/.exec(m[1]) || [])[1];\n" +
+  "      return GODTAGNA.find(g => g.dk === dk.namn && g.bok === bok && (g.sidor[mattet(m[2])] || []).includes(+m[3])) || null; };\n" +
+  "    res.godtagnaPlugg = res.kontroll.problem.filter(post).map(p => `${p} – ${post(p).datum}: ${post(p).beslut}`);\n" +
+  "    if (res.godtagnaPlugg.length) {\n" +
+  "      res.kontroll.problem = res.kontroll.problem.filter(p => !post(p));\n" +
+  "      const forStora = Object.values(res.kontroll.nivaer).some(x => typeof x === 'object' && Object.values(x.matt).some(m => m.for_stora.length));\n" +
+  "      res.kontroll.gron = !res.kontroll.problem.length && !forStora;\n" +
+  "    }\n" +
+  "  }\n" +
+  "  const riktiga = res.kontroller.filter(x => !x.hoppat), nav = riktiga.filter(x => x.ok).length;");
+byt("      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       problem: ${p}`));",
+  "      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       problem: ${p}`));\n" +
+  "      (r.godtagnaPlugg || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 8");
+
 // Den genererade grinden läggs i en egen mapp (verktyg/ där, så att __dirname-vägarna inte pekar in i Kemiboken)
 const mapp = path.join(os.tmpdir(), 'kemi-plugg-grind', 'verktyg');
 fs.mkdirSync(mapp, { recursive: true });
@@ -71,7 +112,7 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Samhällsbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 7 byten för Plugg (// PLUGG i ${ut})\n`);
+console.log(`  körs med 8 byten för Plugg (// PLUGG i ${ut})\n`);
 if (process.argv.includes('--torr')) { const c = spawnSync(process.execPath, ['--check', ut], { encoding: 'utf8' });
   console.log(c.status === 0 ? 'GRÖNT den genererade grinden går att läsa (--torr: inte körd)' : 'RÖTT  ' + c.stderr); process.exit(c.status); }
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });
