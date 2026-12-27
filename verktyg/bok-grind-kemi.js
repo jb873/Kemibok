@@ -23,6 +23,9 @@
 //      delkapitel som har en elevbok.html med data/fragor.json bredvid (Materia, Joachim 2026-12-17). Provet att
 //      geografins frågor ritas som förut kräver Fysikens verktyg/elevbok-geografi och hoppas därför över.
 //   8. --negativ: bara felen som inte kräver ett visst Fysikdelkapitel (provboken m.fl., dk i grindens FEL)
+//   9. Chrome stängs med Browser.close och dödas (efter sitt eget process-id) bara om den inte avslutats inom tio
+//      sekunder: en dödad Chrome lämnar en atom i Windows globala atomtabell, och när den är full slutar Print Screen
+//      fungera (Joachim 2026-12-27; Samhällsbokens chrome-stad.js gör samma sak)
 // Allt som prövar läs-sidorna är oförändrat: navigeringsscenariot (hubben med hero-bannern, flikarna, texterna och
 // nivåerna, öppna, bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), tomma sidor, bladvändningen, brytningens
 // tider och kontrolläget.
@@ -65,6 +68,17 @@ byt("const ELEV_PREFIX = 'fys-elev-';", "const ELEV_PREFIX = 'kemi-elev-'; // KE
 byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
   "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* KEMI 8 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");
 
+// 9
+byt("    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.kill();",
+  "    if (proc.exitCode === null && proc.signalCode === null) { // KEMI 9: Browser.close först (atomtabellen)\n" +
+  "      try { const v = await hamtaJson(`http://127.0.0.1:${port}/json/version`), b = new WebSocket(v.webSocketDebuggerUrl);\n" +
+  "        await Promise.race([new Promise((ok, fel) => { b.onopen = ok; b.onerror = fel; }), vanta(3000)]);\n" +
+  "        if (b.readyState === 1) b.send(JSON.stringify({ id: 1, method: 'Browser.close' }));\n" +
+  "        await Promise.race([new Promise(r => proc.once('exit', r)), vanta(10000)]); try { b.close(); } catch (e) { /* stängd */ }\n" +
+  "      } catch (e) { /* Chrome svarar inte: den dödas nedan, efter sitt eget process-id */ }\n" +
+  "    }\n" +
+  "    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.kill();");
+
 // Den genererade grinden läggs i en egen mapp (verktyg/ där, så att __dirname-vägarna inte pekar in i Kemiboken)
 const mapp = path.join(os.tmpdir(), 'kemi-bok-grind', 'verktyg');
 fs.mkdirSync(mapp, { recursive: true });
@@ -72,6 +86,6 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Fysikbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 8 byten för kemin (// KEMI i ${ut})\n`);
+console.log(`  körs med 9 byten för kemin (// KEMI i ${ut})\n`);
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });
 process.exit(r.status === null ? 2 : r.status);

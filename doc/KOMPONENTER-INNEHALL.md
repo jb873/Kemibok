@@ -43,6 +43,19 @@ Gäller allt som byggs i plattformen: alla böcker (kemi, matematik, fysik, hist
 
 ---
 
+## Vaken-skript och webbläsare rör inte resten av Windows (Joachim 2026-12-27)
+
+Gäller alla verktyg som håller datorn vaken eller startar en webbläsare (grindar, röktest, skärmbilder, mätningar).
+
+1. **Vaken-skript** använder `SetThreadExecutionState` (ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED) eller `powercfg /requestsoverride`, och återställer läget när de slutar. Inga simulerade tangenttryck och inga tangentbordskrokar.
+2. **En webbläsare stängs med `Browser.close`** (DevTools-protokollet) och dödas bara om den inte har avslutats inom tio sekunder, och då bara efter det process-id som verktyget själv startade (`taskkill /PID <pid> /T /F`). Aldrig `taskkill /IM`, `Stop-Process -Name` eller annat som träffar alla processer med samma namn. Färdig funktion: Samhällsbokens `verktyg/chrome-stad.js`.
+
+**Varför:** varje Chrome- och Edge-profil lägger en atom (`Chrome.<profilmapp>.Default`, `MSEdge.<profilmapp>.Default`) i Windows globala atomtabell. Tabellen har 16 384 platser och töms bara när datorn startas om. `Browser.close` tar bort atomen, men en dödad webbläsare lämnar den kvar. När tabellen är full går urklippet inte att skriva, och Print Screen slutar fungera. Det hände 2026-12-09 och igen 2026-12-27, då var 16 320 av 16 384 platser upptagna, nästan alla av verktyg som dödar webbläsaren och har en ny profilmapp varje körning.
+
+**Vad vaktar den:** — (ingen grind; Plugg-grinden och läs-grinden stänger Chrome med `Browser.close`: chrome-stad.js respektive byte 9 i `verktyg/bok-grind-kemi.js`.)
+
+---
+
 ## LÄS DETTA FÖRST — vad som är nytt i kemi
 
 Kemi ärver hela den delade basen. Sex saker skiljer, och alla är dokumenterade nedan:

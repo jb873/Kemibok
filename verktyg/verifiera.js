@@ -1,6 +1,6 @@
 /* verifiera.js — kör en probe i en RIKTIG sida via Chrome DevTools Protocol (headless).
    Mönster från Matematik/verktyg/cdp-kor.js. Node ≥22 (inbyggd WebSocket), ingen npm.
-   Rör aldrig källfiler; Chrome-profilen skapas i OS-temp och raderas efteråt.
+   Rör aldrig källfiler; Chrome-profilen skapas i OS-temp och raderas efteråt. Chrome stängs med Browser.close (se finally).
 
    KÖR (från repo-roten):
      node verktyg/verifiera.js <file://-url> <probe.js> [--pre pre.js] [--wait ms] [--shot fil.png] [--width px] [--height px] [--som-vanlig-chrome]
@@ -90,5 +90,18 @@ async function waitPort() {
     console.log(JSON.stringify({ probe: resultat, natverk: { antal: natverk.antal, externa: natverk.externa, misslyckade: natverk.misslyckade, filer: natverk.filer }, konsol }, null, 1));
     ws.close();
   } catch (e) { console.error('verifiera:', e.message); code = 1; }
-  finally { try { chrome.kill(); } catch (e) {} setTimeout(() => { try { fs.rmSync(prof, { recursive: true, force: true }); } catch (e) {} process.exit(code); }, 300); }
+  finally {
+    // Chrome stängs med Browser.close och dödas (efter sitt eget process-id) bara om den inte avslutats inom tio sekunder:
+    // en dödad Chrome lämnar en atom i Windows globala atomtabell, och när den är full slutar Print Screen fungera
+    // (Joachim 2026-12-27; Samhällsbokens chrome-stad.js gör samma sak)
+    const slut = () => chrome.exitCode !== null || chrome.signalCode !== null;
+    try { const v = await getJson('/json/version'), b = new WebSocket(v.webSocketDebuggerUrl);
+      await Promise.race([new Promise((ok, fel) => { b.onopen = ok; b.onerror = fel; }), new Promise(r => setTimeout(r, 3000))]);
+      if (b.readyState === 1) b.send(JSON.stringify({ id: 1, method: 'Browser.close' }));
+      if (!slut()) await Promise.race([new Promise(r => chrome.once('exit', r)), new Promise(r => setTimeout(r, 10000))]);
+      try { b.close(); } catch (e) { /* stängd */ }
+    } catch (e) { /* Chrome svarar inte: den dödas nedan */ }
+    if (!slut()) { try { chrome.kill(); } catch (e) {} }
+    setTimeout(() => { try { fs.rmSync(prof, { recursive: true, force: true }); } catch (e) {} process.exit(code); }, 300);
+  }
 })();
