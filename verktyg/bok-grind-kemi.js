@@ -28,7 +28,9 @@
 //   8. --negativ: bara felen som inte kräver ett visst Fysikdelkapitel (provboken m.fl., dk i grindens FEL)
 //   9. Chrome stängs med Browser.close och dödas (efter sitt eget process-id) bara om den inte avslutats inom tio
 //      sekunder: en dödad Chrome lämnar en atom i Windows globala atomtabell, och när den är full slutar Print Screen
-//      fungera (Joachim 2026-12-27; Samhällsbokens chrome-stad.js gör samma sak)
+//      fungera (Joachim 2026-12-27; Samhällsbokens chrome-stad.js gör samma sak). Gör Fysikens grind det själv
+//      (Browser.close finns i den), hoppas bytet över
+
 //  10. tidsmätningen (brytningen och bladvändningen) bara i hela grinden (--hel) och i --negativ
 // Allt som prövar läs-sidorna är oförändrat: navigeringsscenariot (hubben med hero-bannern, flikarna, texterna och
 // nivåerna, öppna, bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), tomma sidor, bladvändningen, brytningens
@@ -78,8 +80,8 @@ byt("const ELEV_PREFIX = 'fys-elev-';", "const ELEV_PREFIX = 'kemi-elev-'; // KE
 byt("for (const [namn, kod] of Object.entries(FEL).filter(([n]) => !NEGATIV_BARA || n.includes(NEGATIV_BARA)))",
   "for (const [namn, kod] of Object.entries(FEL).filter(([n, x]) => /* KEMI 8 */ !x.dk && (!NEGATIV_BARA || n.includes(NEGATIV_BARA))))");
 
-// 9
-byt("    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.kill();",
+// 9 (hoppas över när Fysikens grind själv stänger Chrome med Browser.close; Joachim 2026-12-28: samma stängning i alla repon)
+if (!k.includes("method: 'Browser.close'")) byt("    if (proc.exitCode === null && proc.signalCode === null) {\n      proc.kill();",
   "    if (proc.exitCode === null && proc.signalCode === null) { // KEMI 9: Browser.close först (atomtabellen)\n" +
   "      try { const v = await hamtaJson(`http://127.0.0.1:${port}/json/version`), b = new WebSocket(v.webSocketDebuggerUrl);\n" +
   "        await Promise.race([new Promise((ok, fel) => { b.onopen = ok; b.onerror = fel; }), vanta(3000)]);\n" +
