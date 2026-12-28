@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" width="440" height="214" role="img" aria-labelledby="t">
+  <title id="t">En tröjas livscykel: fyra pilar i en cirkel medurs, från Råvaruproduktion till Tillverkning av tyg, Användning och Avfall och tillbaka till Råvaruproduktion</title>
+  <rect x="2" y="2" width="436" height="210" fill="none" rx="4" stroke="#5a9668" stroke-width="2" data-del="ram"/>
+  <text x="220" y="103" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-rubrik="1">En tröjas</text>
+  <text x="220" y="125" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-rubrik="1">livscykel</text>
+  <path d="M299.49 40.85L303.15 42.08L306.75 43.37L310.27 44.71L313.72 46.1L317.09 47.54L320.37 49.03L323.57 50.58L326.68 52.17L329.7 53.8L332.63 55.49L335.47 57.21L338.2 58.98L340.84 60.79L343.37 62.63L345.8 64.52L348.12 66.44L350.34 68.39L352.44 70.38L354.43 72.4L356.31 74.45L358.08 76.52L359.72 78.62L361.25 80.75L362.66 82.9" fill="none" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-pil="1-2"/>
+  <polygon points="364.92,86.19 353.93,80.88 363.91,74.03" fill="#5a9668" data-pil="1-2"/>
+  <path d="M362.66 131.1L361.25 133.25L359.72 135.38L358.08 137.48L356.31 139.55L354.43 141.6L352.44 143.62L350.34 145.61L348.12 147.56L345.8 149.48L343.37 151.37L340.84 153.21L338.2 155.02L335.47 156.79L332.63 158.51L329.7 160.2L326.68 161.83L323.57 163.42L320.37 164.97L317.09 166.46L313.72 167.9L310.27 169.29L306.75 170.63L303.15 171.92L299.49 173.15" fill="none" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-pil="2-3"/>
+  <polygon points="295.71,174.46 303.74,165.27 307.7,176.7" fill="#5a9668" data-pil="2-3"/>
+  <path d="M140.51 173.15L136.85 171.92L133.25 170.63L129.73 169.29L126.28 167.9L122.91 166.46L119.63 164.97L116.43 163.42L113.32 161.83L110.3 160.2L107.37 158.51L104.53 156.79L101.8 155.02L99.16 153.21L96.63 151.37L94.2 149.48L91.88 147.56L89.66 145.61L87.56 143.62L85.57 141.6L83.69 139.55L81.92 137.48L80.28 135.38L78.75 133.25L77.34 131.1" fill="none" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-pil="3-4"/>
+  <polygon points="75.08,127.81 86.07,133.12 76.09,139.97" fill="#5a9668" data-pil="3-4"/>
+  <path d="M77.34 82.9L78.75 80.75L80.28 78.62L81.92 76.52L83.69 74.45L85.57 72.4L87.56 70.38L89.66 68.39L91.88 66.44L94.2 64.52L96.63 62.63L99.16 60.79L101.8 58.98L104.53 57.21L107.37 55.49L110.3 53.8L113.32 52.17L116.43 50.58L119.63 49.03L122.91 47.54L126.28 46.1L129.73 44.71L133.25 43.37L136.85 42.08L140.51 40.85" fill="none" stroke="#5a9668" stroke-width="3" stroke-linecap="round" data-pil="4-1"/>
+  <polygon points="144.29,39.54 136.26,48.73 132.3,37.3" fill="#5a9668" data-pil="4-1"/>
+  <text x="220" y="34" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="1">Råvaruproduktion</text>
+  <text x="370" y="104" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="2">Tillverkning</text>
+  <text x="370" y="122" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="2">av tyg</text>
+  <text x="220" y="190" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="3">Användning</text>
+  <text x="70" y="112" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-steg="4">Avfall</text>
+</svg>

@@ -27,6 +27,14 @@ const TEMAN = [
   { mapp: 'organisk-2', kmapp: 'organisk-kemi', kapitel: 'Organisk kemi', nummer: 4, titel: 'Alkoholer, syror, estrar och livets molekyler', temasida: 'Tema 4',
     lasa: 'Plugg-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md',
     ova: 'Ovningsbok-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', np: 'NP-Organisk-2.md' },
+  // Hållbar utveckling och kretslopp (arbetsordern Plugg-HU 2026-12-28): två teman, numrerade I och II i källan som på
+  // kapitelsidan (nummer används bara i kommentarer; temasidan hittas på temasidor + temasida)
+  { mapp: 'hu-1', kmapp: 'hallbar-utveckling', kapitel: 'Hållbar utveckling och kretslopp', nummer: 'I', titel: 'Hållbar utveckling och de sex principerna',
+    temasida: 'Tema I', lasa: 'Plugg-HU-1-Hallbar-utveckling-och-de-sex-principerna-v1.md',
+    ova: 'Ovningsbok-HU-1-Hallbar-utveckling-och-de-sex-principerna-v1.md', temasidor: 'Plugg-HU-temasidor-v1.md', np: 'NP-HU-1.md' },
+  { mapp: 'hu-2', kmapp: 'hallbar-utveckling', kapitel: 'Hållbar utveckling och kretslopp', nummer: 'II', titel: 'Kretslopp och miljöproblem',
+    temasida: 'Tema II', lasa: 'Plugg-HU-2-Kretslopp-och-miljoproblem-v1.md',
+    ova: 'Ovningsbok-HU-2-Kretslopp-och-miljoproblem-v1.md', temasidor: 'Plugg-HU-temasidor-v1.md', np: 'NP-HU-2.md' },
 ];
 const TEMASIDOR = 'Plugg-Materia-temasidor-v1.md';   // temasidornas källa, om temat inte har en egen (temasidor)
 

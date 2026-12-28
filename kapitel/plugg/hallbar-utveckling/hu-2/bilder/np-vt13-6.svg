@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-labelledby="t">
+  <title id="t">Figur 1: en grön ring som inte är sluten, med tillförsel av fosfatjoner in i ringen och läckage av fosfatjoner ut från ringen. Figur 2: en sluten grön ring utan tillförsel och läckage. Under figurerna fyra faktorer som påverkar mängden fosfatjoner i omlopp: brytning av fosfater, reningsverk, jordbruk och kompost.</title>
+  <rect x="2" y="8" width="132" height="54" fill="none" stroke="#5a9668" stroke-width="1.4"/>
+  <rect x="2" y="70" width="132" height="54" fill="none" stroke="#5a9668" stroke-width="1.4"/>
+  <path d="M8 20 Q12.65 28.37 19.03 32.85" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"  data-spets="36 38"/>
+  <polygon points="36,38 16.86,43.42 23.11,22.85" fill="#2f6f9f" data-pilspets="1"/>
+  <text x="42" y="31" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">Tillförsel av</text>
+  <text x="42" y="49" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">fosfatjoner</text>
+  <path d="M8 82 Q12.65 90.37 19.03 94.85" fill="none" stroke="#C0392B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"  data-spets="36 100"/>
+  <polygon points="36,100 16.86,105.42 23.11,84.85" fill="#C0392B" data-pilspets="1"/>
+  <text x="42" y="93" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">Läckage av</text>
+  <text x="42" y="111" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">fosfatjoner</text>
+  <path d="M161.89 48 A44 44 0 1 1 178 108.11" fill="none" stroke="#5a9668" stroke-width="14" data-del="ring"/>
+  <line x1="178" y1="31.89" x2="187.07" y2="28.77" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="193.88,26.43 188.24,32.18 185.9,25.37" fill="#ffffff" data-del="runt"/>
+  <line x1="233.71" y1="41.72" x2="238.36" y2="50.11" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="241.85,56.4 235.21,51.85 241.5,48.36" fill="#ffffff" data-del="runt"/>
+  <line x1="233.71" y1="98.28" x2="226.25" y2="104.32" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="220.66,108.85 223.99,101.52 228.52,107.12" fill="#ffffff" data-del="runt"/>
+  <line x1="213.98" y1="17.84" x2="215.01" y2="13.98" stroke="#C0392B" stroke-width="3" stroke-linecap="round" data-del="lackage"/>
+  <polygon points="218.12,2.39 220.81,15.53 209.22,12.42" fill="#C0392B" data-del="lackage"/>
+  <line x1="241.37" y1="35.29" x2="244.43" y2="32.72" stroke="#C0392B" stroke-width="3" stroke-linecap="round" data-del="lackage"/>
+  <polygon points="253.62,25 248.29,37.31 240.57,28.12" fill="#C0392B" data-del="lackage"/>
+  <line x1="254" y1="70" x2="258" y2="70" stroke="#C0392B" stroke-width="3" stroke-linecap="round" data-del="lackage"/>
+  <polygon points="270,70 258,76 258,64" fill="#C0392B" data-del="lackage"/>
+  <line x1="238.18" y1="108.18" x2="241.01" y2="111.01" stroke="#C0392B" stroke-width="3" stroke-linecap="round" data-del="lackage"/>
+  <polygon points="249.5,119.5 236.77,115.25 245.25,106.77" fill="#C0392B" data-del="lackage"/>
+  <line x1="204.71" y1="123.79" x2="205.06" y2="127.78" stroke="#C0392B" stroke-width="3" stroke-linecap="round" data-del="lackage"/>
+  <polygon points="206.1,139.73 199.08,128.3 211.03,127.26" fill="#C0392B" data-del="lackage"/>
+  <path d="M140 10 Q142.31 20.78 145.51 28.3" fill="none" stroke="#2f6f9f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-del="tillforsel" data-spets="158 44"/>
+  <polygon points="158,44 136.66,36.61 155.6,21.55" fill="#2f6f9f" data-pilspets="1"/>
+  <text x="200" y="75" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">Figur 1</text>
+  <path d="M278 66 H298 V60 L310 70 L298 80 V74 H278Z" fill="#ffffff" stroke="#2d4a35" stroke-width="1.2" data-del="till-figur-2"/>
+  <circle cx="366" cy="70" r="44" fill="none" stroke="#5a9668" stroke-width="14" data-del="ring"/>
+  <line x1="366" y1="26" x2="375.41" y2="27.83" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="382.48,29.2 374.73,31.36 376.1,24.3" fill="#ffffff" data-del="runt"/>
+  <line x1="404.11" y1="48" x2="407.23" y2="57.07" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="409.57,63.88 403.82,58.24 410.63,55.9" fill="#ffffff" data-del="runt"/>
+  <line x1="404.11" y1="92" x2="397.81" y2="99.24" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="393.09,104.67 395.1,96.88 400.53,101.6" fill="#ffffff" data-del="runt"/>
+  <line x1="366" y1="114" x2="356.59" y2="112.17" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="349.52,110.8 357.27,108.64 355.9,115.7" fill="#ffffff" data-del="runt"/>
+  <line x1="327.89" y1="92" x2="324.77" y2="82.93" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="322.43,76.12 328.18,81.76 321.37,84.1" fill="#ffffff" data-del="runt"/>
+  <line x1="327.89" y1="48" x2="334.19" y2="40.76" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" data-del="runt"/>
+  <polygon points="338.91,35.33 336.9,43.12 331.47,38.4" fill="#ffffff" data-del="runt"/>
+  <text x="366" y="75" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="1">Figur 2</text>
+  <text x="2" y="168" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">Faktorer som påverkar mängden fosfatjoner i omlopp</text>
+  <rect x="2" y="178" width="106" height="56" fill="#f2e9b0" stroke="#5a9668" stroke-width="1.4" data-ruta="faktor"/>
+  <text x="55" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">Brytning av</text>
+  <text x="55" y="218" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">fosfater</text>
+  <rect x="112" y="178" width="106" height="56" fill="#f2e9b0" stroke="#5a9668" stroke-width="1.4" data-ruta="faktor"/>
+  <text x="165" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">Reningsverk</text>
+  <rect x="222" y="178" width="106" height="56" fill="#f2e9b0" stroke="#5a9668" stroke-width="1.4" data-ruta="faktor"/>
+  <text x="275" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">Jordbruk</text>
+  <rect x="332" y="178" width="106" height="56" fill="#f2e9b0" stroke="#5a9668" stroke-width="1.4" data-ruta="faktor"/>
+  <text x="385" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15"  data-etikett="1">Kompost</text>
+</svg>

@@ -53,7 +53,10 @@ const BILDKALLA = 'Bild: Kemiboken';
 const UTELAMNADE = new Set(['NP-vt13-3', 'NP-vt15-8', 'NP-vt19-5', 'NP-vt16-3', 'NP-vt17-6',
   // Organisk kemi: träden (vt14:2, vt15:4), fotot av grillkolen (vt15:1), gasolbehållaren (vt19:1), DNA-spiralen (vt14:9),
   // och rutorna vars text står i uppgiften (molnen vt15:10 som citat, vt19:2 som listor, förpackningarna vt18:17 som tabell)
-  'NP-vt14-2', 'NP-vt15-4', 'NP-vt15-1', 'NP-vt19-1', 'NP-vt14-9', 'NP-vt15-10', 'NP-vt19-2', 'NP-vt18-17']);
+  'NP-vt14-2', 'NP-vt15-4', 'NP-vt15-1', 'NP-vt19-1', 'NP-vt14-9', 'NP-vt15-10', 'NP-vt19-2', 'NP-vt18-17',
+  // Hållbar utveckling: piktogrammet (vt13:5), tatueringen (vt15:5), älgen (vt16:4) och kläderna (vt18:11), och personerna
+  // med pratbubblor (vt13:7, vt14:3, vt17:4), vars text står i uppgiften som citat, som molnen i vt15:10
+  'NP-vt13-5', 'NP-vt15-5', 'NP-vt16-4', 'NP-vt18-11', 'NP-vt13-7', 'NP-vt14-3', 'NP-vt17-4']);
 
 const fel = [], kolla = (v, t) => { if (!v) fel.push(t); };
 
@@ -81,26 +84,44 @@ const MODELL = {
   // förklaring, inte om en förbättring (Joachim 2026-12-27, fråga 4 (b)).
   'förklara och planera ett blindtest': ['Förklara', 'Planera'], 'variabler': ['Planera'], 'riskbedömning': ['Planera'],
   'tabell, medelvärde, slutsats': ['Räkna', 'Förklara'], 'förbättra': ['Utvärdera'], 'sortera argument och bemöta': ['Resonera'],
+  // Hållbar utveckling och kretslopp (arbetsordern Plugg-HU 2026-12-28, svarstyperna per uppgift): kort svar (ÖH1 4a, 11a,
+  // 13a, 15a, ÖH2 13a) har ingen egen ruta; Räkna ÖH1 9a och ÖH2 10a, Förklara 10b–c i en ruta. Ordna och rangordna (ÖH2 9a,
+  // 12a) står tills vidare som text före skrivrutan, som Materias NP 7 (frågan till Joachim: förslaget som bild).
+  'kort svar + förklara': ['Förklara'], 'räkna + förklara': ['Räkna', 'Förklara'], 'tolka tabell + förklara': ['Förklara'],
+  'flerval × 2 + förklara': ['Förklara'], 'förklara med faktaruta': ['Förklara'], 'ordna + förklara': ['Förklara'],
+  'rangordna + resonera': ['Resonera'], 'resonera (kort text)': ['Resonera'],
 };
 // Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
 // 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)
-const TYP = { 'va-1': { 8: 'förklara' } };
+const TYP = { 'va-1': { 8: 'förklara' },
+  // ÖH1-13 står som "räkna + förklara" i översikten, men ordern har 13a som kort svar och bara 9a som Räkna
+  'hu-1': { 13: 'förklara' } };
 // Påståenden som sorteras i grupper som används mer än en gång (ordern Plugg-VA, uppgift 13a): ett flerval med en rad per
 // påstående och samma alternativ på varje rad, efter deluppgift a). Facit ur bedömningens rad "Rätt: 1 osakligt, 2 …".
 const SORTERA = { 'va-1': { 13: { alternativ: ['Naturvetenskapligt argument', 'Ekonomiskt argument', 'Värdering', 'Osakligt argument'],
-  ord: ['naturvetenskapligt', 'ekonomiskt', 'värdering', 'osakligt'] } } };
+  ord: ['naturvetenskapligt', 'ekonomiskt', 'värdering', 'osakligt'] } },
+  // ÖH1-6 (arbetsordern Plugg-HU: "som VA 13a med två alternativ"): hela uppgiften är sorteringen, utan skrivruta. Listan
+  // (- skog …) blir flervalets rader, facit ur E-raden "Förnybara: a och b. Ändliga: c, d och e." (grupper)
+  'hu-1': { 6: { alternativ: ['Förnybar', 'Ändlig'], grupper: ['Förnybara', 'Ändliga'] } } };
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
 // En tabell som är högre än sidan delas efter raden n, med samma kolumnrubriker (Joachim 2026-12-25, fråga 2 (a)); en lista
 // delar efter flera rader. VA:s faktablad i uppgift 15 (arbetsordern Plugg-VA: "dela det som RME-tabellen") är för högt
 // för två delar (raderna 374, 120, 261 och 374 px på en sida om 617 px vid 1366×633), så det delas i tre.
-const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3, 'kemi-plugg-va-1-u15-tabell': [1, 3] };
+// HU:s faktablad i ÖH2-15 (Julgranen i aulan, tre rader med långa celler) delas som VA:s, en rad per del (arbetsordern
+// Plugg-HU 2026-12-28: "faktablad som faktaruta"; grinden: tabellen ryms inte på en sida)
+const DELA_TABELL = { 'kemi-plugg-o1-u15-tabell': 3, 'kemi-plugg-va-1-u15-tabell': [1, 3], 'kemi-plugg-hu-2-u15-tabell': [1, 2] };
 // NP-uppgifter som slås ihop till ett avsnitt, så att innehållsförteckningen ryms på sida 1 (Joachim 2026-12-25, fråga 1 (a)):
 // deluppgifter ur samma provuppgift, bara där det behövs. Upprepade block (ingressen, bilden, artikeln) står bara en gång.
 const SLA_IHOP = {
   'organisk-1': [[[5, 6], 'Grafen: nackdel och trovärdighet'], [[8, 9, 10], 'Fotosyntes: ämnen och energi'], [[12, 13], 'Fotosyntesens energi']],
   'organisk-2': [[[14, 15], 'DNA och levnadsvillkor']],
+  // Hållbar utveckling (arbetsordern Plugg-HU 2026-12-28): tema I i filens ordning, källkritiken vt18:15a–b ihop som Organisk
+  // vt17:12a–b; tema II i två avsnitt, Kretslopp och Miljöproblem, och innehållsförteckningen följer dem (som Vetenskapligt arbete)
+  'hu-1': [[[9, 10], 'Flamskyddsmedel: nackdel och trovärdighet']],
+  'hu-2': [[[1, 2, 3, 4, 5, 6, 7, 8], 'Kretslopp', { rubriker: true }],
+    [[9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25], 'Miljöproblem', { rubriker: true }]],
   // Vetenskapligt arbete (arbetsordern Plugg-VA 2026-12-26: "sex avsnitt i den ordning filen anger … Innehållsförteckningen
   // följer dem"): ett avsnitt per färdighet, och varje uppgift börjar med sin titel som underrubrik (rubriker: true)
   'va-1': [[[1, 2, 3], 'Hypotes', { rubriker: true }], [[4, 5, 6, 7, 8, 9, 10], 'Planering', { rubriker: true }],
@@ -334,6 +355,19 @@ function bygg(t, bok) {
         valfri ? { olika: 'a' } : {})) });
       slag = 'lucktext';
       }
+    } else if (/^flerval/.test(typ) && listor.length > 1) {
+      // flerval i rutor (NP vt17:3, arbetsordern Plugg-HU): fyra rutor med en påbörjad mening och två alternativ var. Bokskalets
+      // flerval med en rad per ruta (raden har egna alternativ); radens text är rutans fetstilta mening "**Ruta 1. …**", som
+      // står där i stället för som text. Facit "- Facit: 1A, 2D, 3E, 4H" (rutans nummer och bokstaven).
+      const rutor = block.filter(b => b.typ === 'text' && /^\*Ruta \d+\. .+\*$/.test(b.text));
+      const fm = ((bed[''] || {}).facit || '').match(/^(\d[A-Z](?:, \d[A-Z])+)/), fac = fm ? fm[1].split(', ') : [];
+      kolla(rutor.length === listor.length && fac.length === listor.length, `uppgift ${u.nr}: ${listor.length} listor, ${rutor.length} rutor och ${fac.length} i facit`);
+      const rad = listor.map((l, k) => { const m = rutor[k] ? rutor[k].text.match(/^\*(Ruta \d+\.) (.+)\*$/) : null;
+        return { etikett: m ? m[1] : '', text: m ? m[2] : '', alternativ: l.texter.map((x, j) => stil(`${l.bokstaver[j]}. ${x}`)), svar: fac[k] ? l.bokstaver.indexOf(fac[k][1]) : -1 }; });
+      const i0 = block.indexOf(rutor[0]);
+      rutor.forEach(r => block.splice(block.indexOf(r), 1));
+      block.splice(i0 >= 0 ? i0 : block.length, 0, { typ: 'uppgift', id, slag: 'flerval', rader: rad });
+      slag = 'flerval';
     } else if (/^flerval/.test(typ)) {
       // frågan: deluppgift a) om den finns (Ö2-13), annars det sista stycket före alternativen, annars deluppgiften (NP vt17:1b,
       // där deluppgiften b) står för sig och är själva frågan)
@@ -403,6 +437,14 @@ function bygg(t, bok) {
           rader: numrerad.map((x, k) => ({ etikett: `${k + 1}.`, text: stil(x), svar: g ? g.findIndex(l => l.includes(k + 1)) : -1 })) });
         slag += '+kryss';
       }
+    } else if (sortera && sortera.grupper) {
+      const ip = block.findIndex(b => b.typ === 'punkter'), poster = ip >= 0 ? block[ip].punkter : [];
+      const e = (((bed[''] || {}).nivaer || {}).E) || '';
+      const grupp = sortera.grupper.map(g => { const m = e.match(new RegExp(g + ': ([^.]+)\\.')); return m ? m[1].split(/, | och /).map(x => x.trim()) : []; });
+      const svar = poster.map(p => grupp.findIndex(l => l.includes(ren(p))));
+      kolla(ip >= 0 && svar.every(x => x >= 0) && [].concat(...grupp).length === poster.length, `uppgift ${u.nr}: sorteringens facit passar inte listan`);
+      if (ip >= 0) block.splice(ip, 1, { typ: 'uppgift', id, slag: 'flerval', rader: poster.map((p, k) => ({ text: p, alternativ: sortera.alternativ, svar: svar[k] })) });
+      slag = 'flerval';
     } else {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);

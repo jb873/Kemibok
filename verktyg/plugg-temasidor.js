@@ -18,18 +18,20 @@ const fs = require('fs'), path = require('path');
 const { ROT, LEV, TEMAN, TEMASIDOR, mappAv, q } = require('./plugg-teman.js');
 
 const fel = [], stopp = m => { console.error('STOPP: ' + m); process.exit(1); };
-// Källorna: Materias och varje annan fil som ett tema anger (temasidor, Organisk kemi 2026-12-25). Temanumren är unika.
+// Källorna: Materias och varje annan fil som ett tema anger (temasidor, Organisk kemi 2026-12-25). Ett tema hittas på sin
+// fil och sin rubrik ("## Tema 3 · …" är temasida 'Tema 3'). Hållbar utveckling numrerar sina teman I och II, som
+// kapitelsidan (arbetsordern Plugg-HU 2026-12-28), så samma nummer får finnas i två filer.
 const kallfil = t => t.temasidor || TEMASIDOR;
-const kalla = [...new Set(TEMAN.map(kallfil))].map(f => fs.readFileSync(path.join(LEV, f), 'utf8').replace(/\r\n/g, '\n')).join('\n');
+const nyckel = t => kallfil(t) + '|' + t.temasida;
 
 // Inledningen per tema ur källan
 const inledning = {};
 let tema = null, del = null, block = null;
-for (const r0 of kalla.split('\n')) {
+for (const fil of new Set(TEMAN.map(kallfil))) for (const r0 of fs.readFileSync(path.join(LEV, fil), 'utf8').replace(/\r\n/g, '\n').split('\n')) {
   const r = r0.trimEnd();
   let m;
   // ("## Tema · …" utan nummer: Vetenskapligt arbete, som inte har något temanummer, nummer 0 i plugg-teman.js)
-  if ((m = /^## Tema (?:(\d+) )?· (.+)$/.exec(r))) { tema = { nr: m[1] ? +m[1] : 0, titel: m[2].trim(), delar: [] }; inledning[tema.nr] = tema; del = block = null; continue; }
+  if ((m = /^## (Tema(?: (?:\d+|[IVX]+))?) · (.+)$/.exec(r))) { tema = { nr: m[1], titel: m[2].trim(), delar: [] }; inledning[fil + '|' + m[1]] = tema; del = block = null; continue; }
   if (/^# /.test(r) || !tema) continue;
   if (r === '' || r === '---') { block = null; continue; }
   if (/^Kort: /.test(r)) continue;
@@ -61,15 +63,15 @@ const KORT = t => [
 const nrIKapitlet = t => TEMAN.filter(x => x.kmapp === t.kmapp).indexOf(t) + 1;
 
 function delkapitel(t) {
-  const inl = inledning[t.nummer];
-  if (!inl) stopp(`${t.mapp}: inget "## Tema ${t.nummer} · …" i ${kallfil(t)}`);
+  const inl = inledning[nyckel(t)];
+  if (!inl) stopp(`${t.mapp}: inget "## ${t.temasida} · …" i ${kallfil(t)}`);
   if (inl.titel !== t.titel) stopp(`${t.mapp}: källans titel "${inl.titel}" är inte temats "${t.titel}"`);
   const rubriker = inl.delar.map(d => d.rubrik.split('.')[0]).join(',');
   if (rubriker !== '1,2,3') stopp(`${t.mapp}: delarna är ${rubriker}, väntade 1, 2 och 3`);
   const kort = KORT(t).filter(k => fs.existsSync(path.join(mappAv(t), 'innehall', k.fil + '.js')));
   if (!kort.length || kort[0].fil !== 'repetition') stopp(`${t.mapp}: ingen Läsa-bok (kör verktyg/plugg-lasbok.js först)`);
   const delar = inl.delar.map(d => `      { rubrik: ${q(d.rubrik)}, block: [\n        ${d.block.map(blockJs).join(',\n        ')}\n      ] }`).join(',\n');
-  return `/* Plugg inför slutprov, ${t.kapitel}, ${t.nummer ? `tema ${t.nummer}` : "temat"}: ${t.titel}. Skriven av verktyg/plugg-temasidor.js – ändra inte
+  return `/* Plugg inför slutprov, ${t.kapitel}, ${t.nummer ? t.temasida.replace("Tema", "tema") : "temat"}: ${t.titel}. Skriven av verktyg/plugg-temasidor.js – ändra inte
  * här: ändra källan (doc/leveranser/plugg/) eller verktyget och kör det igen.
  * Temasidan byggs som Samhällsbokens Inför slutprovet (arbetsordern Plugg-Materia 2026-12-23): bara fristående böcker
  * (nivaer: [], flikar: false), korten överst och inledningen under dem. Motorn är js/bok-plugg/ (Samhällsbokens
@@ -137,7 +139,7 @@ for (const t of TEMAN) {
       if (nu !== text) fel.push(`${rel} stämmer inte (kör node verktyg/plugg-temasidor.js)`);
     } else fs.writeFileSync(ut, text);
   }
-  const inl = inledning[t.nummer];
+  const inl = inledning[nyckel(t)];
   console.log(`${t.mapp} ${t.titel}: ${inl.delar.map(d => `${d.rubrik.split('.')[0]}: ${d.block.map(b => b.typ === 'lista' ? b.punkter.length + ' punkter' : 'stycke').join(' + ')}`).join(', ')}`);
 }
 if (fel.length) { console.error('RÖTT\n  ' + fel.join('\n  ')); process.exitCode = 1; }

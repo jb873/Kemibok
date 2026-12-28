@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-labelledby="t">
+  <title id="t">En sjö i genomskärning. På botten ligger tre sänken av bly. Vattenväxter växer upp från botten, småfiskar simmar mellan växterna och en gädda simmar längre ut i sjön.</title>
+  <g transform="translate(0 -24)">
+  <path d="M0 80 C40 190 120 232 220 234 C320 232 400 190 440 80 V40 H0Z" fill="#a8c4d8" data-del="sjo"/>
+  <path d="M0 80 C40 190 120 232 220 234 C320 232 400 190 440 80 V250 H0Z" fill="#d6d2c8" data-del="mark"/>
+  <path d="M0 80 C40 190 120 232 220 234 C320 232 400 190 440 80" fill="none" stroke="#8f9d8c" stroke-width="7" data-del="sediment"/>
+  <line x1="0" y1="40" x2="440" y2="40" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-del="ytan"/>
+  <g data-del="vattenvaxt" >
+  <path d="M178 228 Q174 192.12 180 156.24" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="184" cy="210.06" rx="7" ry="2.4" transform="rotate(-30 184 210.06)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="172" cy="192.12" rx="7" ry="2.4" transform="rotate(30 172 192.12)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="184" cy="174.18" rx="7" ry="2.4" transform="rotate(-30 184 174.18)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M184 228 Q184 182 184 136" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="190" cy="205" rx="7" ry="2.4" transform="rotate(-30 190 205)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="178" cy="182" rx="7" ry="2.4" transform="rotate(30 178 182)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="190" cy="159" rx="7" ry="2.4" transform="rotate(-30 190 159)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M190 228 Q195 192.12 187.5 156.24" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="196" cy="210.06" rx="7" ry="2.4" transform="rotate(-30 196 210.06)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="184" cy="192.12" rx="7" ry="2.4" transform="rotate(30 184 192.12)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="196" cy="174.18" rx="7" ry="2.4" transform="rotate(-30 196 174.18)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  </g>
+  <g data-del="vattenvaxt" >
+  <path d="M244 232 Q240 193 246 154" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="250" cy="212.5" rx="7" ry="2.4" transform="rotate(-30 250 212.5)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="238" cy="193" rx="7" ry="2.4" transform="rotate(30 238 193)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="250" cy="173.5" rx="7" ry="2.4" transform="rotate(-30 250 173.5)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M250 232 Q250 182 250 132" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="256" cy="207" rx="7" ry="2.4" transform="rotate(-30 256 207)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="244" cy="182" rx="7" ry="2.4" transform="rotate(30 244 182)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="256" cy="157" rx="7" ry="2.4" transform="rotate(-30 256 157)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M256 232 Q261 193 253.5 154" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="262" cy="212.5" rx="7" ry="2.4" transform="rotate(-30 262 212.5)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="250" cy="193" rx="7" ry="2.4" transform="rotate(30 250 193)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="262" cy="173.5" rx="7" ry="2.4" transform="rotate(-30 262 173.5)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  </g>
+  <g data-del="vattenvaxt" >
+  <path d="M316 220 Q312 187.24 318 154.48" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="322" cy="203.62" rx="7" ry="2.4" transform="rotate(-30 322 203.62)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="310" cy="187.24" rx="7" ry="2.4" transform="rotate(30 310 187.24)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="322" cy="170.86" rx="7" ry="2.4" transform="rotate(-30 322 170.86)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M322 220 Q322 178 322 136" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="328" cy="199" rx="7" ry="2.4" transform="rotate(-30 328 199)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="316" cy="178" rx="7" ry="2.4" transform="rotate(30 316 178)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="328" cy="157" rx="7" ry="2.4" transform="rotate(-30 328 157)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <path d="M328 220 Q333 187.24 325.5 154.48" fill="none" stroke="#3f6b48" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="334" cy="203.62" rx="7" ry="2.4" transform="rotate(-30 334 203.62)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="322" cy="187.24" rx="7" ry="2.4" transform="rotate(30 322 187.24)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  <ellipse cx="334" cy="170.86" rx="7" ry="2.4" transform="rotate(-30 334 170.86)" fill="#6e9458" stroke="#3f6b48" stroke-width="0.8"/>
+  </g>
+  <g data-del="sanke" >
+  <path d="M98 205 C104 210 104 216 98 216 C92 216 92 210 98 205Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  <circle cx="98" cy="203" r="2" fill="none" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  <g data-del="sanke" >
+  <path d="M112 208 C118 213 118 219 112 219 C106 219 106 213 112 208Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  <circle cx="112" cy="206" r="2" fill="none" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  <g data-del="sanke" >
+  <path d="M130 211 C136 216 136 222 130 222 C124 222 124 216 130 211Z" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+  <circle cx="130" cy="209" r="2" fill="none" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  <g data-del="fisk" >
+  <path d="M229 152 C221.5 141.92 208 144.19 204.4 152 C208 159.81 221.5 162.08 229 152Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M205 152 L199 145.7 L199 158.3Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="223.6" cy="150.49" r="2" fill="#2d4a35"/>
+  </g>
+  <g data-del="fisk" >
+  <path d="M268 134 C275 124.59 287.6 126.71 290.96 134 C287.6 141.29 275 143.41 268 134Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M290.4 134 L296 128.12 L296 139.88Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="273.04" cy="132.59" r="2" fill="#2d4a35"/>
+  </g>
+  <g data-del="fisk" >
+  <path d="M303 180 C295.5 169.92 282 172.19 278.4 180 C282 187.81 295.5 190.08 303 180Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4"/>
+  <path d="M279 180 L273 173.7 L273 186.3Z" fill="#f6f4ec" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="297.6" cy="178.49" r="2" fill="#2d4a35"/>
+  </g>
+  <g data-del="gadda" >
+  <path d="M388.88 102.04 L397.2 91.44 L378.48 101.16Z" fill="#4c7a52" stroke="#2d4a35" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M314 110.88 L328.56 102.57 C355.6 99.04 386.8 100.28 401.36 110 C386.8 119.72 355.6 120.61 328.56 117.07Z" fill="#4c7a52" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M399.28 110 L418 96.74 L411.76 110 L418 123.26Z" fill="#4c7a52" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round"/>
+  <ellipse cx="350.4" cy="106.46" rx="3.2" ry="1.8" fill="#86a86c"/>
+  <ellipse cx="366" cy="112.65" rx="3.2" ry="1.8" fill="#86a86c"/>
+  <ellipse cx="378.48" cy="106.82" rx="3.2" ry="1.8" fill="#86a86c"/>
+  <ellipse cx="337.92" cy="111.77" rx="3.2" ry="1.8" fill="#86a86c"/>
+  <ellipse cx="388.88" cy="112.12" rx="3.2" ry="1.8" fill="#86a86c"/>
+  <circle cx="334.8" cy="106.82" r="2.2" fill="#2d4a35"/>
+  </g>
+  <text x="100" y="182" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-etikett="1">sänken av bly</text>
+  <line x1="108" y1="187" x2="112" y2="202" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <text x="70" y="84" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">vattenväxter</text>
+  <line x1="120" y1="90" x2="180" y2="150" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <text x="232" y="74" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-etikett="1">småfiskar</text>
+  <line x1="240" y1="80" x2="276" y2="126" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" />
+  <text x="366" y="150" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" data-etikett="1">gädda</text>
+  </g>
+</svg>

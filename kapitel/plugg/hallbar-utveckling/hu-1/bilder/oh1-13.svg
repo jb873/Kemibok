@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" role="img" aria-labelledby="t">
+  <title id="t">En sjö sedd uppifrån. En å rinner in i sjön från vänster och för med sig 300 kg fosfor per år. En å rinner ut ur sjön till höger och för bort 200 kg fosfor per år.</title>
+  <path d="M-8 150 C40 140 70 100 130 110" fill="none" stroke="#6f9bb8" stroke-width="14" stroke-linecap="round" data-del="a-in"/>
+  <path d="M-8 150 C40 140 70 100 130 110" fill="none" stroke="#a8c4d8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M310 118 C360 126 390 160 448 150" fill="none" stroke="#6f9bb8" stroke-width="14" stroke-linecap="round" data-del="a-ut"/>
+  <path d="M310 118 C360 126 390 160 448 150" fill="none" stroke="#a8c4d8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M116 118 C116 52 200 48 240 56 C300 64 320 88 318 118 C316 164 260 184 210 180 C150 176 116 158 116 118Z" fill="#a8c4d8" stroke="#6f9bb8" stroke-width="2" data-del="sjo"/>
+  <text x="220" y="124" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" data-etikett="1">sjön</text>
+  <path d="M14 118 C42.98 109.95 61.59 91.53 87.57 84.65" fill="none" stroke="#FF8000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-gren="in" data-spets="108 82"/>
+  <polygon points="108,82 90.12,96.52 87,72.53" fill="#FF8000" data-pilspets="1"/>
+  <path d="M330 148 C362 157.6 385.04 176.16 411.41 181.15" fill="none" stroke="#FF8000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-gren="ut" data-spets="432 182"/>
+  <polygon points="432,182 411.91,193.28 412.91,169.1" fill="#FF8000" data-pilspets="1"/>
+  <text x="8" y="28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" font-weight="bold" data-etikett="1">in:</text>
+  <text x="8" y="48" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-etikett="1">300 kg fosfor per år</text>
+  <text x="432" y="66" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" font-weight="bold" data-etikett="1">ut:</text>
+  <text x="432" y="86" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="end" data-etikett="1">200 kg fosfor per år</text>
+  <text x="60" y="190" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-style="italic" data-etikett="1">å in</text>
+  <text x="388" y="132" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle" font-style="italic" data-etikett="1">å ut</text>
+</svg>
