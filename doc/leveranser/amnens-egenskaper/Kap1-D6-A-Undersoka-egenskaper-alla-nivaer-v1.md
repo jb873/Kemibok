@@ -102,7 +102,7 @@ I *diskussionen|diskussion* jämför man resultatet med hypotesen och förklarar
 
 Man undersöker också vilka *felkällor|felkälla* som kan ha gjort resultatet osäkert. En smutsig bägare kan till exempel ha innehållit rester av salt. Mängderna pulver och vatten kan också ha varit olika.
 
-Slutligen föreslår man hur undersökningen kan förbättras, till exempel genom att använda noggrant rengjorda bägare, väga pulvren mer exakt och upprepa mätningarna.
+Slutligen föreslår man hur undersökningen kan förbättras, till exempel genom att använda noggrant rengjorda bägare, väga pulvren noggrannare och upprepa mätningarna.
 
 Samma naturvetenskapliga arbetssätt används när kemister i laboratorier analyserar dricksvatten, livsmedel och mediciner.
 

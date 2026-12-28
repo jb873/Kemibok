@@ -24,7 +24,7 @@ Bok.niva('fordjupning', {
       id: 'atommassa', titel: 'Mendelejev litade mer på egenskaperna än på massan',
       block: [
         { typ: 'rubrik', text: 'Ordning efter atommassa' },
-        { typ: 'text', text: 'Mendelejev ordnade grundämnena efter atommassa, från det lättaste till det tyngsta. Det var det bästa måttet som fanns. Men på några ställen stämde ordningen inte med egenskaperna. Tellur är tyngre än jod, men jod liknar klor och brom, och tellur liknar svavel och selen. Mendelejev satte därför tellur före jod, mot massornas ordning. Han trodde att atommassan för tellur var felmätt. Det var den inte.' },
+        { typ: 'text', text: 'Mendelejev ordnade grundämnena efter atommassa, från den minsta till den största. Det var det bästa måttet som fanns. Men på några ställen stämde ordningen inte med egenskaperna. Tellur har större atommassa än jod, men jod liknar klor och brom, och tellur liknar svavel och selen. Mendelejev satte därför tellur före jod, mot massornas ordning. Han trodde att atommassan för tellur var felmätt. Det var den inte.' },
         { typ: 'rubrik', text: 'Luckorna som fylldes' },
         { typ: 'text', text: 'Mendelejev förutsade bland annat ett grundämne under aluminium, som han kallade eka-aluminium. Han beskrev dess atommassa, densitet och smältpunkt ungefär. År 1875 upptäcktes gallium, och egenskaperna stämde väl. Det var ett av de starkaste bevisen för att tabellen beskrev något verkligt. En modell som kan förutsäga något som sedan visar sig stämma är en bra modell.' },
         { typ: 'rubrik', text: 'Moseley hittade förklaringen' },

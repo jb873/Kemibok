@@ -52,7 +52,7 @@ Atomerna i alkalimetallernas familj har olika många elektronskal. Ändå har de
 ### De mjuka metallerna kan förvaras i olja
 Alkalimetallerna är mjuka och kan skäras med en kniv. En ny snittyta är blank, men den blir snabbt matt när metallen reagerar med syret och fukten i luften. En matt yta visar att nya ämnen har bildats på metallen. För att skydda metaller som natrium och kalium från kontakt med luften kan de förvaras under olja eller fotogen. Eftersom alkalimetaller reagerar så lätt finns de i naturen i kemiska föreningar.
 
-De lättaste alkalimetallerna har *låg densitet|densitet*. Det betyder att en bit metall har liten massa i förhållande till sin volym. Litium, natrium och kalium har lägre densitet än vatten och flyter därför på vattenytan medan de reagerar.
+Alkalimetallerna högst upp i gruppen har *låg densitet|densitet*. Det betyder att en bit metall har liten massa i förhållande till sin volym. Litium, natrium och kalium har lägre densitet än vatten och flyter därför på vattenytan medan de reagerar.
 
 ### Reaktionen med vatten bildar vätgas
 Alla alkalimetaller reagerar med vatten. När natrium reagerar bildas natriumhydroxid och *vätgas*. Vätgasen bildar bubblor vid metallens yta. Med litium bildas i stället litiumhydroxid och med kalium bildas kaliumhydroxid.
@@ -75,7 +75,7 @@ Natrium ingår i natriumklorid, föreningen som vi kallar koksalt. Förr använd
 [BILD C3: litium, natrium och kalium och vad de används till, struktur]
 
 ### Alkalimetallerna har flera gemensamma egenskaper
-Alkalimetallernas atomer har en valenselektron. Grundämnena är mjuka metaller, och de lättaste i familjen har så låg densitet att de flyter på vatten. När alkalimetaller reagerar med vatten bildas vätgas. I naturen förekommer alkalimetallerna i föreningar, och reaktionen med vatten blir häftigare längre ner i gruppen.
+Alkalimetallernas atomer har en valenselektron. Grundämnena är mjuka metaller, och de översta i familjen har så låg densitet att de flyter på vatten. När alkalimetaller reagerar med vatten bildas vätgas. I naturen förekommer alkalimetallerna i föreningar, och reaktionen med vatten blir häftigare längre ner i gruppen.
 
 ## Sammanfattning (onumrerad)
 
@@ -124,8 +124,8 @@ Nu kommer det viktigaste i hela texten: alkalimetallerna har en valenselektron, 
 ### Så mjuka att du kan skära dem
 Alkalimetallerna är mjuka. Du kan skära en bit natrium med en vanlig kniv. Precis där du har skurit är metallen blank. Men snart blir ytan matt. Det beror på att metallen reagerar med syret och fukten i luften. Därför förvaras natrium och kalium i olja, så att luften inte kommer åt dem. I naturen finns alkalimetallerna aldrig rena. De finns bara i föreningar.
 
-### Lättare än vatten
-Litium, natrium och kalium är lättare än vatten. De har *låg densitet|densitet*. Därför flyter de på vattnet.
+### Lägre densitet än vatten
+Litium, natrium och kalium har lägre densitet än vatten. De har *låg densitet|densitet*. Därför flyter de på vattnet.
 
 ### Vad händer i vatten?
 När en bit natrium läggs i vatten händer det här:
@@ -155,7 +155,7 @@ Natrium finns i koksalt. Det kemiska namnet på koksalt är natriumklorid. Förr
 [BILD C3: litium, natrium och kalium och vad de används till, struktur]
 
 ### Det här har familjen gemensamt
-Alkalimetallerna har en valenselektron. De är mjuka metaller, och de lättaste flyter på vatten. De reagerar med vatten, och då bildas vätgas. I naturen finns de bara i föreningar. Och ju längre ner i gruppen, desto häftigare reagerar de.
+Alkalimetallerna har en valenselektron. De är mjuka metaller, och de översta i gruppen flyter på vatten. De reagerar med vatten, och då bildas vätgas. I naturen finns de bara i föreningar. Och ju längre ner i gruppen, desto häftigare reagerar de.
 
 ## Sammanfattning (onumrerad)
 
@@ -186,7 +186,7 @@ Det här lär du dig:
 Valenselektronen hålls kvar av kärnans positiva laddning. För varje steg nedåt i gruppen har atomen ett skal till. Valenselektronen hamnar längre bort från kärnan, och de inre skalens elektroner ligger emellan och skärmar av kärnans dragningskraft. Därför sitter valenselektronen allt lösare. I en kaliumatom lämnar den atomen mycket lättare än i en litiumatom, och därför reagerar kalium häftigare.
 
 ### Smältpunkten sjunker
-Samma mönster syns i andra egenskaper. Litium smälter vid 181 °C, natrium vid 98 °C, kalium vid 63 °C och rubidium redan vid 39 °C, en varm sommardag. Metallerna blir alltså mjukare och smälter lättare längre ner. Densiteten ökar i stora drag nedåt. Litium, natrium och kalium flyter på vatten, men rubidium är tyngre än vatten och sjunker.
+Samma mönster syns i andra egenskaper. Litium smälter vid 181 °C, natrium vid 98 °C, kalium vid 63 °C och rubidium redan vid 39 °C, en varm sommardag. Metallerna blir alltså mjukare och smälter lättare längre ner. Densiteten ökar i stora drag nedåt. Litium, natrium och kalium flyter på vatten, men rubidium har högre densitet än vatten och sjunker.
 
 ### Längst ner i gruppen
 Under rubidium står cesium och francium. Cesium smälter vid knappt 30 °C och reagerar explosionsartat med vatten. Cesiumatomer används i atomur, och sekunden är definierad med hjälp av dem. Francium är så radioaktivt att det aldrig har gått att samla en synlig mängd av det.

@@ -56,7 +56,7 @@ Ett fullt yttersta skal gör att atomen nästan aldrig reagerar med andra atomer
 ## Ädelgaserna används för att de inte reagerar (numrerad, id: anvandning)
 
 ### Helium, neon och argon har var sin användning
-Helium är lättare än luft och används i ballonger. Förr användes vätgas i ballonger, men vätgas kan brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Helium kan också göras flytande. Flytande helium är mycket kallt och används för att kyla magneterna i magnetkameror på sjukhus. Helium utvinns ur naturgas.
+Helium har lägre densitet än luft och används i ballonger. Förr användes vätgas i ballonger, men vätgas kan brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Helium kan också göras flytande. Flytande helium är mycket kallt och används för att kyla magneterna i magnetkameror på sjukhus. Helium utvinns ur naturgas.
 
 Neon lyser rött när elektricitet leds genom gasen. Därför används neon i skyltar.
 
@@ -137,7 +137,7 @@ När andra atomer reagerar kan de också få ett fullt yttersta skal, som ädelg
 ## Ädelgaserna används för att de inte reagerar (numrerad, id: anvandning)
 
 ### Helium
-Helium är lättare än luft, och därför svävar ballonger med helium. Förr använde man vätgas i ballonger, men vätgas kan börja brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Flytande helium är extremt kallt. Det används för att kyla magneterna i magnetkameror på sjukhus. Helium får man ur naturgas.
+Helium har lägre densitet än luft, och därför svävar ballonger med helium. Förr använde man vätgas i ballonger, men vätgas kan börja brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Flytande helium är extremt kallt. Det används för att kyla magneterna i magnetkameror på sjukhus. Helium får man ur naturgas.
 
 ### Neon och argon
 Neon lyser rött när man leder elektricitet genom gasen. Därför används neon i skyltar. Argon används när man svetsar. Den heta metallen skulle annars reagera med syret i luften. Argonet lägger sig runt metallen som ett skydd. Därför kallas det en *skyddsgas*.
@@ -210,7 +210,7 @@ På 1890-talet märkte den brittiske fysikern Lord Rayleigh att kväve som hade 
 ### Xenon reagerade 1962
 Länge trodde kemisterna att ädelgaserna aldrig kunde reagera. År 1962 lyckades den brittiske kemisten Neil Bartlett få xenon att bilda en förening. Sedan dess har man framställt flera föreningar av xenon och några av krypton, nästan alltid med fluor, som är det mest reaktiva grundämnet. Med helium och neon har man inte lyckats göra några stabila föreningar.
 
-### Ju längre ner, desto lättare
+### Ju längre ner, desto lättare att reagera
 Att det är xenon och inte helium som kan reagera följer ett mönster. I en xenonatom ligger det yttersta skalet långt från kärnan, och elektronerna där hålls inte lika hårt. Under rätt förhållanden kan de därför delas med en mycket reaktiv atom som fluor. I helium sitter de två elektronerna nära kärnan och hålls mycket hårt.
 
 ### Den enklare modellen var inte fel

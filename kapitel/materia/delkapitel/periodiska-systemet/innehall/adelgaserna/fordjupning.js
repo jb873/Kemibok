@@ -34,7 +34,7 @@ Bok.niva('fordjupning', {
       block: [
         { typ: 'rubrik', text: 'Xenon reagerade 1962' },
         { typ: 'text', text: 'Länge trodde kemisterna att ädelgaserna aldrig kunde reagera. År 1962 lyckades den brittiske kemisten Neil Bartlett få xenon att bilda en förening. Sedan dess har man framställt flera föreningar av xenon och några av krypton, nästan alltid med fluor, som är det mest reaktiva grundämnet. Med helium och neon har man inte lyckats göra några stabila föreningar.' },
-        { typ: 'rubrik', text: 'Ju längre ner, desto lättare' },
+        { typ: 'rubrik', text: 'Ju längre ner, desto lättare att reagera' },
         { typ: 'text', text: 'Att det är xenon och inte helium som kan reagera följer ett mönster. I en xenonatom ligger det yttersta skalet långt från kärnan, och elektronerna där hålls inte lika hårt. Under rätt förhållanden kan de därför delas med en mycket reaktiv atom som fluor. I helium sitter de två elektronerna nära kärnan och hålls mycket hårt.' },
         { typ: 'rubrik', text: 'Den enklare modellen var inte fel' },
         { typ: 'text', text: 'Standardtexten säger att ädelgaserna nästan aldrig reagerar, eftersom de har fullt yttersta skal. Det stämmer, och det är därför det står ”nästan”. Fördjupningen visar att fullt skal är en modell med gränser: den förklarar nästan allt, men inte de få föreningar som xenon och krypton kan bilda med fluor.' },

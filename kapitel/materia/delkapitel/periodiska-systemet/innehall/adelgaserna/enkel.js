@@ -45,7 +45,7 @@ Bok.niva('enkel', {
       id: 'anvandning', titel: 'Ädelgaserna används för att de inte reagerar',
       block: [
         { typ: 'rubrik', text: 'Helium' },
-        { typ: 'text', text: 'Helium är lättare än luft, och därför svävar ballonger med helium. Förr använde man vätgas i ballonger, men vätgas kan börja brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Flytande helium är extremt kallt. Det används för att kyla magneterna i magnetkameror på sjukhus. Helium får man ur naturgas.' },
+        { typ: 'text', text: 'Helium har lägre densitet än luft, och därför svävar ballonger med helium. Förr använde man vätgas i ballonger, men vätgas kan börja brinna. Helium brinner inte, eftersom det inte reagerar med syret i luften. Flytande helium är extremt kallt. Det används för att kyla magneterna i magnetkameror på sjukhus. Helium får man ur naturgas.' },
         { typ: 'rubrik', text: 'Neon och argon' },
         { typ: 'text', text: 'Neon lyser rött när man leder elektricitet genom gasen. Därför används neon i skyltar. Argon används när man svetsar. Den heta metallen skulle annars reagera med syret i luften. Argonet lägger sig runt metallen som ett skydd. Därför kallas det en *skyddsgas*.' },
         { typ: 'rubrik', text: 'Krypton och xenon' },

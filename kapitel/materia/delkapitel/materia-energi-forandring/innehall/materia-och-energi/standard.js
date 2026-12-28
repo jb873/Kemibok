@@ -69,7 +69,7 @@ Bok.niva('standard', {
           'Materia är allt som har massa och tar plats. Massa är ett mått på hur mycket materia något innehåller. Materia är uppbyggd av mycket små partiklar, atomer, som ofta sitter ihop i grupper.',
           'Energi är det som behövs för att något ska hända eller förändras. I kemin är rörelseenergi, värmeenergi, strålningsenergi och kemisk energi viktigast. Kemiska reaktioner avger eller tar upp energi.',
           'Energiprincipen: energi kan varken skapas eller förstöras, bara omvandlas. När vi säger att energin tar slut har den spridits ut, oftast som värme.',
-          'Materiaprincipen: vid en kemisk reaktion försvinner inga atomer och inga nya bildas. Ved verkar bli lättare när den brinner, eftersom gaserna försvinner ut i luften. Stålull blir tyngre, eftersom syre binds in.'
+          'Materiaprincipen: vid en kemisk reaktion försvinner inga atomer och inga nya bildas. Ved verkar få mindre massa när den brinner, eftersom gaserna försvinner ut i luften. Stålullens massa ökar, eftersom syre binds in.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

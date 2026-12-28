@@ -26,7 +26,7 @@ Bok.niva('fordjupning', {
         { typ: 'rubrik', text: 'Avståndet till kärnan ökar' },
         { typ: 'text', text: 'Valenselektronen hålls kvar av kärnans positiva laddning. För varje steg nedåt i gruppen har atomen ett skal till. Valenselektronen hamnar längre bort från kärnan, och de inre skalens elektroner ligger emellan och skärmar av kärnans dragningskraft. Därför sitter valenselektronen allt lösare. I en kaliumatom lämnar den atomen mycket lättare än i en litiumatom, och därför reagerar kalium häftigare.' },
         { typ: 'rubrik', text: 'Smältpunkten sjunker' },
-        { typ: 'text', text: 'Samma mönster syns i andra egenskaper. Litium smälter vid 181 °C, natrium vid 98 °C, kalium vid 63 °C och rubidium redan vid 39 °C, en varm sommardag. Metallerna blir alltså mjukare och smälter lättare längre ner. Densiteten ökar i stora drag nedåt. Litium, natrium och kalium flyter på vatten, men rubidium är tyngre än vatten och sjunker.' },
+        { typ: 'text', text: 'Samma mönster syns i andra egenskaper. Litium smälter vid 181 °C, natrium vid 98 °C, kalium vid 63 °C och rubidium redan vid 39 °C, en varm sommardag. Metallerna blir alltså mjukare och smälter lättare längre ner. Densiteten ökar i stora drag nedåt. Litium, natrium och kalium flyter på vatten, men rubidium har högre densitet än vatten och sjunker.' },
         { typ: 'rubrik', text: 'Längst ner i gruppen' },
         { typ: 'text', text: 'Under rubidium står cesium och francium. Cesium smälter vid knappt 30 °C och reagerar explosionsartat med vatten. Cesiumatomer används i atomur, och sekunden är definierad med hjälp av dem. Francium är så radioaktivt att det aldrig har gått att samla en synlig mängd av det.' }
       ]

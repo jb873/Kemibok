@@ -70,7 +70,7 @@ Bok.niva('standard', {
         { typ: 'rubrik', text: 'Diskussionen prövar både hypotesen och undersökningen' },
         { typ: 'text', text: 'I *diskussionen|diskussion* jämför man resultatet med hypotesen och förklarar om hypotesen stöds eller motsägs av resultatet. I vårt exempel stöds hypotesen.' },
         { typ: 'text', text: 'Man undersöker också vilka *felkällor|felkälla* som kan ha gjort resultatet osäkert. En smutsig bägare kan till exempel ha innehållit rester av salt. Mängderna pulver och vatten kan också ha varit olika.' },
-        { typ: 'text', text: 'Slutligen föreslår man hur undersökningen kan förbättras, till exempel genom att använda noggrant rengjorda bägare, väga pulvren mer exakt och upprepa mätningarna.' },
+        { typ: 'text', text: 'Slutligen föreslår man hur undersökningen kan förbättras, till exempel genom att använda noggrant rengjorda bägare, väga pulvren noggrannare och upprepa mätningarna.' },
         { typ: 'text', text: 'Samma naturvetenskapliga arbetssätt används när kemister i laboratorier analyserar dricksvatten, livsmedel och mediciner.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]

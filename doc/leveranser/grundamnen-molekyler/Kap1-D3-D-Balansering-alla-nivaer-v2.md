@@ -183,7 +183,7 @@ Ta formeln för vatten igen:
 
 2 H₂ + O₂ → 2 H₂O
 
-Före pilen finns två vätgasmolekyler, med massan 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är exakt lika stor.
+Före pilen finns två vätgasmolekyler, med massan 2 u var, och en syrgasmolekyl på 32 u. Det blir 2 + 2 + 32 = 36 u. Efter pilen finns två vattenmolekyler på 18 u var. Det blir 18 + 18 = 36 u. Massan är lika stor.
 
 [BILD D3: massan före och efter är lika, struktur]
 

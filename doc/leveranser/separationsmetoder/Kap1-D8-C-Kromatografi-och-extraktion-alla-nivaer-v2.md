@@ -269,7 +269,7 @@ Standardtexten säger att masspektrometern slår sönder molekylerna och mäter 
 Jonerna skickas genom ett elektriskt eller magnetiskt fält. Lätta joner böjs av mer än tunga, så jonerna sorteras efter sin massa. Egentligen sorteras de efter massan delad med laddningen, men de flesta bitarna har laddningen +1. En detektor räknar hur många joner som kommer fram av varje massa.
 
 ### Masspektrumet är ämnets fingeravtryck
-Resultatet ritas som ett stapeldiagram, ett *masspektrum*. Varje stapel visar en massa, och höjden visar hur många joner av den massan som kom fram. Den tyngsta stapeln visar ofta hela molekylens massa, och de andra visar bitarna. Ett ämne går alltid sönder på samma sätt, så masspektrumet blir detsamma varje gång. Datorn jämför det med ett bibliotek med hundratusentals kända masspektrum och hittar det som stämmer.
+Resultatet ritas som ett stapeldiagram, ett *masspektrum*. Varje stapel visar en massa, och höjden visar hur många joner av den massan som kom fram. Stapeln längst till höger, med störst massa, visar ofta hela molekylens massa, och de andra visar bitarna. Ett ämne går alltid sönder på samma sätt, så masspektrumet blir detsamma varje gång. Datorn jämför det med ett bibliotek med hundratusentals kända masspektrum och hittar det som stämmer.
 
 ## Extraktion tar fram koffein och doftämnen (numrerad, id: koffein)
 

@@ -42,8 +42,8 @@ Bok.niva('enkel', {
       block: [
         { typ: 'rubrik', text: 'Så mjuka att du kan skära dem' },
         { typ: 'text', text: 'Alkalimetallerna är mjuka. Du kan skära en bit natrium med en vanlig kniv. Precis där du har skurit är metallen blank. Men snart blir ytan matt. Det beror på att metallen reagerar med syret och fukten i luften. Därför förvaras natrium och kalium i olja, så att luften inte kommer åt dem. I naturen finns alkalimetallerna aldrig rena. De finns bara i föreningar.' },
-        { typ: 'rubrik', text: 'Lättare än vatten' },
-        { typ: 'text', text: 'Litium, natrium och kalium är lättare än vatten. De har *låg densitet|densitet*. Därför flyter de på vattnet.' },
+        { typ: 'rubrik', text: 'Lägre densitet än vatten' },
+        { typ: 'text', text: 'Litium, natrium och kalium har lägre densitet än vatten. De har *låg densitet|densitet*. Därför flyter de på vattnet.' },
         { typ: 'rubrik', text: 'Vad händer i vatten?' },
         { typ: 'text', text: 'När en bit natrium läggs i vatten händer det här:' },
         { typ: 'numrerad', punkter: [
@@ -71,7 +71,7 @@ Bok.niva('enkel', {
         // [BILD C3: litium, natrium och kalium och vad de används till, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m4-c3.svg', bredd: 440, hojd: 137, beskrivning: 'Lista: litium i batterier, natrium i koksalt, kalium i konstgödsel.', bildtext: 'Tre alkalimetaller och vad de används till.' },
         { typ: 'rubrik', text: 'Det här har familjen gemensamt' },
-        { typ: 'text', text: 'Alkalimetallerna har en valenselektron. De är mjuka metaller, och de lättaste flyter på vatten. De reagerar med vatten, och då bildas vätgas. I naturen finns de bara i föreningar. Och ju längre ner i gruppen, desto häftigare reagerar de.' },
+        { typ: 'text', text: 'Alkalimetallerna har en valenselektron. De är mjuka metaller, och de översta i gruppen flyter på vatten. De reagerar med vatten, och då bildas vätgas. I naturen finns de bara i föreningar. Och ju längre ner i gruppen, desto häftigare reagerar de.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

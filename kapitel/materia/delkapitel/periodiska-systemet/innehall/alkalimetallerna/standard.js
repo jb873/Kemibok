@@ -38,7 +38,7 @@ Bok.niva('standard', {
       block: [
         { typ: 'rubrik', text: 'De mjuka metallerna kan förvaras i olja' },
         { typ: 'text', text: 'Alkalimetallerna är mjuka och kan skäras med en kniv. En ny snittyta är blank, men den blir snabbt matt när metallen reagerar med syret och fukten i luften. En matt yta visar att nya ämnen har bildats på metallen. För att skydda metaller som natrium och kalium från kontakt med luften kan de förvaras under olja eller fotogen. Eftersom alkalimetaller reagerar så lätt finns de i naturen i kemiska föreningar.' },
-        { typ: 'text', text: 'De lättaste alkalimetallerna har *låg densitet|densitet*. Det betyder att en bit metall har liten massa i förhållande till sin volym. Litium, natrium och kalium har lägre densitet än vatten och flyter därför på vattenytan medan de reagerar.' },
+        { typ: 'text', text: 'Alkalimetallerna högst upp i gruppen har *låg densitet|densitet*. Det betyder att en bit metall har liten massa i förhållande till sin volym. Litium, natrium och kalium har lägre densitet än vatten och flyter därför på vattenytan medan de reagerar.' },
         { typ: 'rubrik', text: 'Reaktionen med vatten bildar vätgas' },
         { typ: 'text', text: 'Alla alkalimetaller reagerar med vatten. När natrium reagerar bildas natriumhydroxid och *vätgas*. Vätgasen bildar bubblor vid metallens yta. Med litium bildas i stället litiumhydroxid och med kalium bildas kaliumhydroxid.' },
         { typ: 'text', text: '\\[\\text{natrium} + \\text{vatten} \\rightarrow \\text{natriumhydroxid} + \\text{vätgas}\\]' },
@@ -57,7 +57,7 @@ Bok.niva('standard', {
         // [BILD C3: litium, natrium och kalium och vad de används till, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m4-c3.svg', bredd: 440, hojd: 137, beskrivning: 'Lista: litium i batterier, natrium i koksalt, kalium i konstgödsel.', bildtext: 'Alkalimetallerna används nästan alltid i föreningar: litium i batterier, natrium i koksalt och kalium i konstgödsel.' },
         { typ: 'rubrik', text: 'Alkalimetallerna har flera gemensamma egenskaper' },
-        { typ: 'text', text: 'Alkalimetallernas atomer har en valenselektron. Grundämnena är mjuka metaller, och de lättaste i familjen har så låg densitet att de flyter på vatten. När alkalimetaller reagerar med vatten bildas vätgas. I naturen förekommer alkalimetallerna i föreningar, och reaktionen med vatten blir häftigare längre ner i gruppen.' },
+        { typ: 'text', text: 'Alkalimetallernas atomer har en valenselektron. Grundämnena är mjuka metaller, och de översta i familjen har så låg densitet att de flyter på vatten. När alkalimetaller reagerar med vatten bildas vätgas. I naturen förekommer alkalimetallerna i föreningar, och reaktionen med vatten blir häftigare längre ner i gruppen.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },

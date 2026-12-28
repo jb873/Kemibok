@@ -60,7 +60,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Isotoper reagerar på samma sätt' },
         { typ: 'text', text: 'Kol-14 har 6 protoner, och därför är det kol. Det har också lika många elektroner som kol-12, och elektronerna sitter på samma sätt. Det är elektronerna som bestämmer hur en atom reagerar. Därför reagerar kol-14 precis som kol-12. Båda kan till exempel reagera med syre och bilda koldioxid.' },
         { typ: 'rubrik', text: 'Tungt vatten är fortfarande vatten' },
-        { typ: 'text', text: 'Tungt väte kan sätta sig ihop med syre och bilda vatten, precis som vanligt väte. Vattnet blir lite tyngre, eftersom det tunga vätet har en extra neutron. Men det är fortfarande vatten.' },
+        { typ: 'text', text: 'Tungt väte kan sätta sig ihop med syre och bilda vatten, precis som vanligt väte. Vattnet får lite större massa, eftersom det tunga vätet har en extra neutron. Men det är fortfarande vatten.' },
         // [BILD C3: vätets tre isotoper, struktur]
         { typ: 'figur', namn: 'bild', bild: 'img/m2-c3.svg', bredd: 440, hojd: 160, beskrivning: 'Tre väteatomer, var och en med en elektron. Vanligt väte har bara en proton i kärnan. Deuterium har en proton och en neutron. Tritium har en proton och två neutroner och är märkt instabil.', bildtext: 'Tre sorters väte. Alla har en proton och en elektron. Neutronerna är 0, 1 och 2.' },
         { typ: 'rubrik', text: 'En isotop dominerar oftast' },

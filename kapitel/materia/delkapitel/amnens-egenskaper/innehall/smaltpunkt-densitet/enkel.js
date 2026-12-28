@@ -6,7 +6,7 @@ Bok.niva('enkel', {
       id: 'inledning', titel: 'Inledning', numrerad: false,
       block: [
         { typ: 'rubrik', text: 'Ämnen som ser likadana ut kan skiljas åt' },
-        { typ: 'text', text: 'Vatten och etanol ser exakt likadana ut. Ett guldmynt och ett falskt mynt kan glänsa på samma sätt. Men om du mäter rätt saker kan du se skillnaden. I den här texten lär du dig tre sådana saker: smältpunkt, kokpunkt och densitet.' },
+        { typ: 'text', text: 'Vatten och etanol ser precis likadana ut. Ett guldmynt och ett falskt mynt kan glänsa på samma sätt. Men om du mäter rätt saker kan du se skillnaden. I den här texten lär du dig tre sådana saker: smältpunkt, kokpunkt och densitet.' },
         { typ: 'underrubrik', text: 'Det här lär du dig' },
         { typ: 'punkter', punkter: [
           'hur smältpunkt och kokpunkt kan användas för att känna igen ett ämne, och varför de skiljer sig mellan ämnen',
@@ -84,7 +84,7 @@ Bok.niva('enkel', {
         { typ: 'rubrik', text: 'Ett fartyg av stål' },
         { typ: 'text', text: 'Stål sjunker. Men ett stort fartyg av stål flyter ändå. Det beror på att fartyget är fullt av luft. Tillsammans har stålet och luften lägre densitet än vattnet.' },
         { typ: 'rubrik', text: 'Is flyter' },
-        { typ: 'text', text: 'För de flesta ämnen är den fasta formen tyngre än den flytande. Vatten är ett undantag. Is har densiteten 0,92 g/cm³, alltså mindre än vattnet. Därför flyter isen.' },
+        { typ: 'text', text: 'För de flesta ämnen har den fasta formen högre densitet än den flytande. Vatten är ett undantag. Is har densiteten 0,92 g/cm³, alltså mindre än vattnet. Därför flyter isen.' },
         { typ: 'text', text: 'När vatten fryser sätter sig de vinklade vattenmolekylerna i ett mönster med sexkanter. Mönstret har mycket tomrum. Därför tar isen större plats än vattnet den kom från.' },
         // [BILD C5: vattenmolekyler i is och i flytande vatten, struktur, jämförelse: till vänster is, vinklade vattenmolekyler i ett öppet sexkantigt mönster med tomrum, till höger flytande vatten, vinklade molekyler tätare och oordnade. Lika stor ruta runt båda]
         { typ: 'figur', namn: 'bild', bild: 'img/m6-c5.svg', bredd: 440, hojd: 222, beskrivning: 'Vattenmolekyler i is i ett öppet sexkantigt mönster med tomrum, bredvid tätare och oordnade vattenmolekyler i flytande vatten.', bildtext: 'Isen har mer tomrum än vattnet.' },

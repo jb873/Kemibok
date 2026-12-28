@@ -233,11 +233,11 @@ Kolmonoxid är en gas utan färg och lukt, så den märks inte. Den fastnar i bl
 I fotosyntesens formel finns syre i både koldioxid och vatten. Formeln säger inte om syrgasen som växten släpper ut kommer från koldioxiden eller från vattnet. Länge trodde forskarna att den kom från koldioxiden.
 
 ### Forskarna märkte syreatomerna
-År 1941 löste forskarna frågan med en *isotop*, en variant av syreatomen som är lite tyngre än den vanliga. De gav växter vatten där syreatomerna var av den tunga sorten, och koldioxid med vanligt syre. Syrgasen som växterna släppte ut innehöll den tunga sorten. Syret i syrgasen kommer alltså från vattnet. Syreatomerna i koldioxiden hamnar i stället i druvsockret. Du kommer att läsa mer om isotoper i nästa delkapitel.
+År 1941 löste forskarna frågan med en *isotop*, en variant av syreatomen som har lite större massa än den vanliga. De gav växter vatten där syreatomerna var av den tunga sorten, och koldioxid med vanligt syre. Syrgasen som växterna släppte ut innehöll den tunga sorten. Syret i syrgasen kommer alltså från vattnet. Syreatomerna i koldioxiden hamnar i stället i druvsockret. Du kommer att läsa mer om isotoper i nästa delkapitel.
 
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
 - En reaktionsformel sammanfattar vad som går in och vad som kommer ut. Cellandningen och fotosyntesen består i själva verket av många steg efter varandra.
 - Med för lite syrgas bildas kolmonoxid i stället för koldioxid. Kolmonoxid är giftig och märks inte, eftersom den saknar färg och lukt.
-- Forskare har märkt syreatomerna med en tyngre isotop och visat att syrgasen från fotosyntesen kommer från vattnet.
+- Forskare har märkt syreatomerna med en isotop med större massa och visat att syrgasen från fotosyntesen kommer från vattnet.

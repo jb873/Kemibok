@@ -141,7 +141,7 @@ Syre har atomnummer 8. Vanligt syre är syre-16 med 8 neutroner. Det finns ocks�
 Kol-14 har 6 protoner, och därför är det kol. Det har också lika många elektroner som kol-12, och elektronerna sitter på samma sätt. Det är elektronerna som bestämmer hur en atom reagerar. Därför reagerar kol-14 precis som kol-12. Båda kan till exempel reagera med syre och bilda koldioxid.
 
 ### Tungt vatten är fortfarande vatten
-Tungt väte kan sätta sig ihop med syre och bilda vatten, precis som vanligt väte. Vattnet blir lite tyngre, eftersom det tunga vätet har en extra neutron. Men det är fortfarande vatten.
+Tungt väte kan sätta sig ihop med syre och bilda vatten, precis som vanligt väte. Vattnet får lite större massa, eftersom det tunga vätet har en extra neutron. Men det är fortfarande vatten.
 
 [BILD C3: vätets tre isotoper, struktur]
 

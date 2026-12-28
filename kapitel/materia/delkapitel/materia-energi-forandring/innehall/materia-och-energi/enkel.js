@@ -74,8 +74,8 @@ Bok.niva('enkel', {
         // [BILD A3: atomerna före och efter förbränningen, numrerade steg]
         { typ: 'figur', namn: 'bild', bild: 'img/m1-a3.svg', bredd: 440, hojd: 248, beskrivning: 'Två rutor. Före: en bit ved med kol-, väte- och syreatomer och tre askkorn, samt två par av syreatomer från luften. Efter: två grupper koldioxid, två grupper vatten och tre askkorn. En pil märkt förbränning med gula linjer för ljus och värme går mellan rutorna. Under båda rutorna står samma antal: kol 2, väte 4, syre 6, askkorn 3.', bildtext: 'Räkna atomerna. Det finns lika många före som efter förbränningen. De har bara bytt plats.' },
         { typ: 'text', text: 'Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då är massan av allt i behållaren lika stor efter förbränningen som före.' },
-        { typ: 'rubrik', text: 'Stålull blir tyngre när den brinner' },
-        { typ: 'text', text: 'Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.' },
+        { typ: 'rubrik', text: 'Stålullens massa ökar när den brinner' },
+        { typ: 'text', text: 'Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner får den större massa, inte mindre. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Veden får mindre massa eftersom gaserna flyger iväg. Stålullen får större massa eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.' },
         { typ: 'lank', till: ['ova', 'sjalvskattning'] }
       ]
     },
@@ -87,7 +87,7 @@ Bok.niva('enkel', {
           'Materia är allt som har massa och tar plats. All materia är byggd av atomer, som är för små för att se. Atomerna sitter ofta ihop i små grupper.',
           'Energi är det som behövs för att något ska hända. I kemin är rörelseenergi, värmeenergi, strålningsenergi och kemisk energi viktigast.',
           'Energi kan byta form, men den försvinner aldrig. Det kallas energiprincipen. När en brasa slocknar har energin blivit värme som spridits ut.',
-          'Atomer försvinner aldrig när ämnen reagerar. De byter bara plats. Det kallas materiaprincipen. Ved blir lättare när den brinner, stålull blir tyngre.'
+          'Atomer försvinner aldrig när ämnen reagerar. De byter bara plats. Det kallas materiaprincipen. Ved får mindre massa när den brinner, stålull får större massa.'
         ] },
         { typ: 'lank', till: ['ova', 'sjalvskattning', 'elevbok'] }
       ]

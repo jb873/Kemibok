@@ -84,7 +84,7 @@ Stålull visar samma sak från andra hållet. Stålull är tunna trådar av jär
 - Materia är allt som har massa och tar plats. Massa är ett mått på hur mycket materia något innehåller. Materia är uppbyggd av mycket små partiklar, atomer, som ofta sitter ihop i grupper.
 - Energi är det som behövs för att något ska hända eller förändras. I kemin är rörelseenergi, värmeenergi, strålningsenergi och kemisk energi viktigast. Kemiska reaktioner avger eller tar upp energi.
 - Energiprincipen: energi kan varken skapas eller förstöras, bara omvandlas. När vi säger att energin tar slut har den spridits ut, oftast som värme.
-- Materiaprincipen: vid en kemisk reaktion försvinner inga atomer och inga nya bildas. Ved verkar bli lättare när den brinner, eftersom gaserna försvinner ut i luften. Stålull blir tyngre, eftersom syre binds in.
+- Materiaprincipen: vid en kemisk reaktion försvinner inga atomer och inga nya bildas. Ved verkar få mindre massa när den brinner, eftersom gaserna försvinner ut i luften. Stålullens massa ökar, eftersom syre binds in.
 
 ==========================================================================================
 # 📗 ENKEL
@@ -161,8 +161,8 @@ När ved brinner ser det ut som att nästan allt försvinner. Kvar blir bara lit
 
 Tänk dig att veden brinner i en behållare som är helt stängd, så att ingenting kan komma in eller ut. Då är massan av allt i behållaren lika stor efter förbränningen som före.
 
-### Stålull blir tyngre när den brinner
-Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner blir den tyngre, inte lättare. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Ved blir lättare eftersom gaserna flyger iväg. Stålull blir tyngre eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.
+### Stålullens massa ökar när den brinner
+Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull brinner får den större massa, inte mindre. Det beror på att järnet tar upp syre från luften. Syret fastnar i det nya ämnet som bildas. Därför blir massan större efteråt. Veden får mindre massa eftersom gaserna flyger iväg. Stålullen får större massa eftersom syre fastnar. I båda fallen finns alla atomer kvar. Samma atomer kan därför gå runt i naturens kretslopp, om och om igen.
 
 ## Sammanfattning (onumrerad)
 
@@ -170,7 +170,7 @@ Stålull är tunna trådar av järn. Den kan också brinna. Men när stålull br
 - Materia är allt som har massa och tar plats. All materia är byggd av atomer, som är för små för att se. Atomerna sitter ofta ihop i små grupper.
 - Energi är det som behövs för att något ska hända. I kemin är rörelseenergi, värmeenergi, strålningsenergi och kemisk energi viktigast.
 - Energi kan byta form, men den försvinner aldrig. Det kallas energiprincipen. När en brasa slocknar har energin blivit värme som spridits ut.
-- Atomer försvinner aldrig när ämnen reagerar. De byter bara plats. Det kallas materiaprincipen. Ved blir lättare när den brinner, stålull blir tyngre.
+- Atomer försvinner aldrig när ämnen reagerar. De byter bara plats. Det kallas materiaprincipen. Ved får mindre massa när den brinner, stålull får större massa.
 
 ==========================================================================================
 # 📕 FÖRDJUPNING

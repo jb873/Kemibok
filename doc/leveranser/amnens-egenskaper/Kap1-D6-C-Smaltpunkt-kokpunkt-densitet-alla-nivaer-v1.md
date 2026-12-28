@@ -133,7 +133,7 @@ Ett mynt som ser ut att vara av rent guld visar sig ha densiteten 8,9 g/cm³. Re
 ## Inledning (onumrerad)
 
 ### Ämnen som ser likadana ut kan skiljas åt
-Vatten och etanol ser exakt likadana ut. Ett guldmynt och ett falskt mynt kan glänsa på samma sätt. Men om du mäter rätt saker kan du se skillnaden. I den här texten lär du dig tre sådana saker: smältpunkt, kokpunkt och densitet.
+Vatten och etanol ser precis likadana ut. Ett guldmynt och ett falskt mynt kan glänsa på samma sätt. Men om du mäter rätt saker kan du se skillnaden. I den här texten lär du dig tre sådana saker: smältpunkt, kokpunkt och densitet.
 
 Det här lär du dig:
 - hur smältpunkt och kokpunkt kan användas för att känna igen ett ämne, och varför de skiljer sig mellan ämnen
@@ -213,7 +213,7 @@ Något flyter om det har lägre densitet än vätskan. Kork har ungefär 0,2 g/c
 Stål sjunker. Men ett stort fartyg av stål flyter ändå. Det beror på att fartyget är fullt av luft. Tillsammans har stålet och luften lägre densitet än vattnet.
 
 ### Is flyter
-För de flesta ämnen är den fasta formen tyngre än den flytande. Vatten är ett undantag. Is har densiteten 0,92 g/cm³, alltså mindre än vattnet. Därför flyter isen.
+För de flesta ämnen har den fasta formen högre densitet än den flytande. Vatten är ett undantag. Is har densiteten 0,92 g/cm³, alltså mindre än vattnet. Därför flyter isen.
 
 När vatten fryser sätter sig de vinklade vattenmolekylerna i ett mönster med sexkanter. Mönstret har mycket tomrum. Därför tar isen större plats än vattnet den kom från.
 

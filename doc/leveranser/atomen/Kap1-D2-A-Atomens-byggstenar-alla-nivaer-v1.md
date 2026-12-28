@@ -207,9 +207,9 @@ Den heter *den starka kärnkraften|stark kärnkraft*. Den verkar mellan alla par
 Det ger en balans mellan två krafter med helt olika räckvidd. Den elektriska repulsionen verkar över hela kärnan, och varje proton känner av alla andra protoner. Kärnkraften verkar bara mellan närmaste grannar. I en liten kärna vinner kärnkraften lätt, eftersom alla partiklar är grannar med varandra. Men ju större kärnan blir, desto fler protoner ska repellera varandra på avstånd, medan kärnkraften fortfarande bara håller ihop det som råkar ligga nära.
 
 ### Tunga kärnor behöver fler neutroner
-Det förklarar något som standardtexten inte tog upp: varför tunga atomslag har fler neutroner än protoner. Neutronerna bidrar till kärnkraften utan att öka repulsionen, och ju tyngre kärnan är, desto fler behövs för att kompensera. Helium har två protoner och två neutroner — lika många av varje. Bly har 82 protoner och omkring 126 neutroner, alltså betydligt fler neutroner än protoner.
+Det förklarar något som standardtexten inte tog upp: varför tunga atomslag har fler neutroner än protoner. Neutronerna bidrar till kärnkraften utan att öka repulsionen, och ju större massa kärnan har, desto fler behövs för att kompensera. Helium har två protoner och två neutroner — lika många av varje. Bly har 82 protoner och omkring 126 neutroner, alltså betydligt fler neutroner än protoner.
 
-Till slut räcker inte ens det. Hos de allra tyngsta atomslagen finns ingen kombination av protoner och neutroner som är stabil, och kärnan faller sönder av sig själv. De ämnena kallas *radioaktiva|radioaktiv*. Uran och plutonium är exempel. Det som händer är alltså inte något mystiskt — det är samma balans mellan två krafter, där repulsionen till slut vinner.
+Till slut räcker inte ens det. Hos atomslagen med störst massa finns ingen kombination av protoner och neutroner som är stabil, och kärnan faller sönder av sig själv. De ämnena kallas *radioaktiva|radioaktiv*. Uran och plutonium är exempel. Det som händer är alltså inte något mystiskt — det är samma balans mellan två krafter, där repulsionen till slut vinner.
 
 ### Neutronerna hjälper till på ett bestämt sätt
 Standardtexten sa att neutronerna hjälper till. Det är sant men vagt. Det som faktiskt sker är att neutronerna bidrar till en kraft som håller ihop kärnan, utan att lägga till någon laddning som vill slita isär den. Den enklare bilden var inte fel — den var bara inte tillräckligt precis för att förklara varför bly behöver fler neutroner än helium.
@@ -235,7 +235,7 @@ När skolans kemi kallar protonen en elementarpartikel betyder det att den är e
 I början av 1800-talet föreslog den engelske kemisten John Dalton att varje grundämne består av egna, odelbara atomer, och att atomerna i en förening sitter ihop i bestämda antal. Hans atomer var massiva kulor utan inre delar. Modellen förklarade varför ämnen alltid reagerar i bestämda proportioner.
 
 ### Thomson: atomen har elektroner
-År 1897 upptäckte den brittiske fysikern J. J. Thomson elektronen, en negativ partikel som var mycket lättare än den lättaste atomen. Atomen kunde alltså inte vara odelbar. Thomson föreslog att atomen var en positiv massa med elektronerna utspridda i sig, som russin i en bulle. Modellen kallas därför ofta russinbullemodellen.
+År 1897 upptäckte den brittiske fysikern J. J. Thomson elektronen, en negativ partikel med mycket mindre massa än den minsta atomen. Atomen kunde alltså inte vara odelbar. Thomson föreslog att atomen var en positiv massa med elektronerna utspridda i sig, som russin i en bulle. Modellen kallas därför ofta russinbullemodellen.
 
 ### Rutherford: atomen har en liten kärna
 Kring år 1910 sköt Ernest Rutherfords medarbetare små positiva partiklar mot en tunn guldfolie. Rutherford var född i Nya Zeeland och arbetade i England. De flesta åkte rakt igenom, men några studsade tillbaka. År 1911 visade Rutherford att det bara gick att förklara om nästan all massa och all positiv laddning satt samlad i en mycket liten kärna, och resten av atomen var tom. Det är där bilden med ärtan kommer ifrån.
@@ -249,6 +249,6 @@ Ingen av modellerna var meningslös. Var och en förklarade det man kunde mäta,
 ## Sammanfattning (onumrerad)
 
 ### Det viktigaste
-- Den starka kärnkraften håller ihop kärnan. Den är starkare än repulsionen mellan protonerna men når bara korta avstånd. Därför behöver tunga kärnor fler neutroner, och de allra tyngsta är radioaktiva.
+- Den starka kärnkraften håller ihop kärnan. Den är starkare än repulsionen mellan protonerna men når bara korta avstånd. Därför behöver kärnor med stor massa fler neutroner, och de med störst massa är radioaktiva.
 - Bara elektronen är en elementarpartikel i strikt mening. Protoner och neutroner består av kvarkar, vars laddningar ger protonen +1 och neutronen 0.
 - Atommodellen växte fram steg för steg: Dalton (odelbara atomer), Thomson (elektronen, russinbullen), Rutherford (kärnan), Bohr (bestämda energinivåer) och Chadwick (neutronen).
