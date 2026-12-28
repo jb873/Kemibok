@@ -399,19 +399,47 @@ Bok.niva('repetitionsbok', {
      "text": "Här är sex steg i hur övergödning kan leda till döda bottnar. De står i fel ordning."
     },
     {
-     "typ": "punkter",
-     "punkter": [
-      "Bakterier bryter ner de döda algerna och förbrukar syrgas.",
-      "Kväve och fosfor från åkrar och avlopp når havet.",
-      "Fiskar flyr och bottendjur dör.",
-      "Algerna växer mycket mer än vanligt.",
-      "Döda alger sjunker till botten.",
-      "Syrgasen tar slut i bottenvattnet."
-     ]
-    },
-    {
      "typ": "text",
      "text": "a) Skriv stegen i rätt ordning."
+    },
+    {
+     "typ": "uppgift",
+     "id": "kemi-plugg-hu-2-u9-a",
+     "slag": "kryss",
+     "kolumner": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "rader": [
+      {
+       "text": "Bakterier bryter ner de döda algerna och förbrukar syrgas.",
+       "svar": 3
+      },
+      {
+       "text": "Kväve och fosfor från åkrar och avlopp når havet.",
+       "svar": 0
+      },
+      {
+       "text": "Fiskar flyr och bottendjur dör.",
+       "svar": 5
+      },
+      {
+       "text": "Algerna växer mycket mer än vanligt.",
+       "svar": 1
+      },
+      {
+       "text": "Döda alger sjunker till botten.",
+       "svar": 2
+      },
+      {
+       "text": "Syrgasen tar slut i bottenvattnet.",
+       "svar": 4
+      }
+     ]
     },
     {
      "typ": "text",
@@ -445,7 +473,7 @@ Bok.niva('repetitionsbok', {
        ]
       }
      ],
-     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nHär är sex steg i hur övergödning kan leda till döda bottnar. De står i fel ordning.\n\n- Bakterier bryter ner de döda algerna och förbrukar syrgas.\n- Kväve och fosfor från åkrar och avlopp når havet.\n- Fiskar flyr och bottendjur dör.\n- Algerna växer mycket mer än vanligt.\n- Döda alger sjunker till botten.\n- Syrgasen tar slut i bottenvattnet.\n\na) Skriv stegen i rätt ordning.\n\nb) Syrefria bottnar kan släppa ut fosfor som legat bunden i sedimenten. Förklara varför det gör övergödningen värre.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\na) fyra steg på rätt plats. C: alla rätt. Rätt ordning: näring når havet → algerna växer → döda alger sjunker → bakterier förbrukar syrgas → syrgasen tar slut → fiskar flyr och bottendjur dör.\nb) den frigjorda fosforn blir ny näring, så att fler alger växer, fler dör och mer syrgas förbrukas. Övergödningen förstärker sig själv.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
+     "prompt": "Du ger återkoppling på ett elevsvar i kemi, årskurs 9. Eleven är 14–15 år. Skriv kort, tydligt och vänligt på svenska.\n\nUPPGIFT:\nHär är sex steg i hur övergödning kan leda till döda bottnar. De står i fel ordning.\n\n- Bakterier bryter ner de döda algerna och förbrukar syrgas.\n- Kväve och fosfor från åkrar och avlopp når havet.\n- Fiskar flyr och bottendjur dör.\n- Algerna växer mycket mer än vanligt.\n- Döda alger sjunker till botten.\n- Syrgasen tar slut i bottenvattnet.\n\na) Skriv stegen i rätt ordning.\n\nb) Syrefria bottnar kan släppa ut fosfor som legat bunden i sedimenten. Förklara varför det gör övergödningen värre.\n\nVAD ETT MYCKET VÄLUTVECKLAT SVAR VISAR:\nden frigjorda fosforn blir ny näring, så att fler alger växer, fler dör och mer syrgas förbrukas. Övergödningen förstärker sig själv.\n\nSKRIVMODELLEN SOM ELEVEN SKRIVER EFTER:\nFörklara (vad som händer och varför)\n- Börja med vad som händer: skriv vad som förändras eller vad du ser.\n- Förklara varför med kemi:\n  - Använd de rätta begreppen, till exempel atom, molekyl, jon, massa eller energi.\n  - Beskriv vad partiklarna gör: hur de rör sig, byter plats eller binds ihop.\n- Bind ihop orsak och följd med eftersom eller därför.\n- Skriv ett stycke för varje led. Har förklaringen två steg blir det två stycken.\n\nELEVENS SVAR:\n[klistras in av eleven]\n\nGÖR SÅ HÄR:\n1. Jämför svaret med kriteriet och skrivmodellen. Var noggrann och stram, inte överdrivet snäll.\n2. Börja med 1–2 saker som fungerar. Peka på var i svaret de finns.\n3. Ge sedan utvecklingspunkter på två områden, där det behövs:\n   - Kemi (innehållet): rätt begrepp, vad partiklarna gör, orsak och följd i flera led. Vid undersökningar: hypotes med motivering, planering med bestämda mängder och kontrollerade variabler, och förbättringar som hör till just den undersökningen. Finns de och hänger de ihop?\n   - Språklig struktur (formen): meningsbyggnad, styckeindelning, sammanhang och begreppsanvändning.\n   Anpassa mängden: ett kort svar får EN punkt, den viktigaste; ett utvecklat svar 1–2 som fördjupar.\n4. Formulera varje punkt som en fråga eller uppmaning som pekar på ett ställe i svaret: \"Du skriver att … – vad leder det till?\"\n\nREGLER:\n- Skriv aldrig något åt eleven: inga omskrivna meningar, inga färdiga formuleringar, inga exempelsvar.\n- Ange aldrig betyg, nivå eller poäng.\n- Ber eleven dig skriva svaret: säg vänligt nej och ge en utvecklingspunkt.\n- Skickar eleven ett förbättrat svar: ny återkoppling enligt samma steg.",
      "platshallare": "[klistras in av eleven]",
      "hjalp": "Klistra in i skolans Google-AI i Classroom. Det du har skrivit i rutan följer med.",
      "till": "uppslag"

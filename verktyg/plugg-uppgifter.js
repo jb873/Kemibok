@@ -85,8 +85,8 @@ const MODELL = {
   'förklara och planera ett blindtest': ['Förklara', 'Planera'], 'variabler': ['Planera'], 'riskbedömning': ['Planera'],
   'tabell, medelvärde, slutsats': ['Räkna', 'Förklara'], 'förbättra': ['Utvärdera'], 'sortera argument och bemöta': ['Resonera'],
   // Hållbar utveckling och kretslopp (arbetsordern Plugg-HU 2026-12-28, svarstyperna per uppgift): kort svar (ÖH1 4a, 11a,
-  // 13a, 15a, ÖH2 13a) har ingen egen ruta; Räkna ÖH1 9a och ÖH2 10a, Förklara 10b–c i en ruta. Ordna och rangordna (ÖH2 9a,
-  // 12a) står tills vidare som text före skrivrutan, som Materias NP 7 (frågan till Joachim: förslaget som bild).
+  // 13a, 15a, ÖH2 13a) har ingen egen ruta; Räkna ÖH1 9a och ÖH2 10a, Förklara 10b–c i en ruta. Ordna (ÖH2 9a) är ett
+  // kolumn-kryss (ORDNA nedan); rangordna (ÖH2 12a) står som text före skrivrutan, som Materias NP 7 (Joachim 2026-12-28).
   'kort svar + förklara': ['Förklara'], 'räkna + förklara': ['Räkna', 'Förklara'], 'tolka tabell + förklara': ['Förklara'],
   'flerval × 2 + förklara': ['Förklara'], 'förklara med faktaruta': ['Förklara'], 'ordna + förklara': ['Förklara'],
   'rangordna + resonera': ['Resonera'], 'resonera (kort text)': ['Resonera'],
@@ -103,6 +103,11 @@ const SORTERA = { 'va-1': { 13: { alternativ: ['Naturvetenskapligt argument', 'E
   // ÖH1-6 (arbetsordern Plugg-HU: "som VA 13a med två alternativ"): hela uppgiften är sorteringen, utan skrivruta. Listan
   // (- skog …) blir flervalets rader, facit ur E-raden "Förnybara: a och b. Ändliga: c, d och e." (grupper)
   'hu-1': { 6: { alternativ: ['Förnybar', 'Ändlig'], grupper: ['Förnybara', 'Ändliga'] } } };
+// Ordna (ÖH2-9a, Joachim 2026-12-28, fråga 1 (a)): stegen i listan blir bokskalets kolumn-kryss med kolumnerna 1–n (stegets
+// plats), direkt efter deluppgift a); skrivrutan gäller b). ordning: listans steg (1 = det första i listan) i rätt ordning,
+// som a-radens "Rätt ordning: … → …" (antalet steg kontrolleras mot den). Rangordna (ÖH2-12a, NP vt13:7) står kvar som text
+// före skrivrutan (fråga 2 (a): två godtagna ordningar, och ingen rätt ordning i NP).
+const ORDNA = { 'hu-2': { 9: { ordning: [2, 4, 5, 1, 6, 3] } } };
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
@@ -326,7 +331,7 @@ function bygg(t, bok) {
     const listPrompt = [...numrerad.map((x, k) => `${k + 1}. ${ren(x)}`), ...listor.flatMap(l => l.texter.map((x, k) => `${l.bokstaver[k]}. ${ren(x)}`))];
     const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
     const sarskilt = (SARSKILT[t.mapp] || {})[u.nr], oppenPar = !!bok.np && (OPPEN[t.mapp] || []).includes(u.nr);
-    const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr];
+    const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr], ordna = !bok.np && (ORDNA[t.mapp] || {})[u.nr];
     let slag;
 
     if (/^lucktext/.test(typ)) {
@@ -448,7 +453,7 @@ function bygg(t, bok) {
     } else {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);
-      const kriterium = sortera && bed.b ? ribba(bed.b)   // (VA 13: a) rättas i flervalet, skrivrutan är b)
+      const kriterium = (sortera || ordna) && bed.b ? ribba(bed.b)   // (VA 13, ÖH2-9: a) rättas i flervalet eller krysset, skrivrutan är b)
         : delarna.length > 1 ? delarna.map(d => `${d}) ${ribba(bed[d])}`).join('\n') : ribba(bed[delarna[0]]);
       // (para ihop som öppen uppgift: listan står som text före skrivrutan, en rad per bokstav)
       if (oppenPar) listor.forEach(l => l.texter.forEach((x, k) => block.push({ typ: 'text', text: `${l.bokstaver[k]}. ${stil(x)}` })));
@@ -462,6 +467,15 @@ function bygg(t, bok) {
         const ia = block.findIndex(b => b.del === 'a');
         block.splice(ia + 1, 0, { typ: 'uppgift', id: `${id}-a`, slag: 'flerval',
           rader: numrerad.map((x, k) => ({ etikett: `${k + 1}.`, text: stil(x), alternativ: sortera.alternativ, svar: svar[k] })) });
+      } else if (ordna) {
+        const ip = block.findIndex(b => b.typ === 'punkter'), steg = ip >= 0 ? block[ip].punkter : [], n = steg.length;
+        const fa = ((bed.a || {}).nivaer || {}).E || '', rm = fa.match(/Rätt ordning: (.+?)\.?$/);
+        kolla(rm && rm[1].split(' → ').length === n && ordna.ordning.length === n && new Set(ordna.ordning).size === n,
+          `uppgift ${u.nr}: ordningen passar inte listan och a-radens "Rätt ordning"`);
+        if (ip >= 0) block.splice(ip, 1);
+        const ia = block.findIndex(b => b.del === 'a');
+        block.splice(ia + 1, 0, { typ: 'uppgift', id: `${id}-a`, slag: 'kryss', kolumner: Array.from({ length: n }, (_, k) => String(k + 1)),
+          rader: steg.map((x, k) => ({ text: x, svar: ordna.ordning.indexOf(k + 1) })) });
       } else for (const l of listPlats.slice().reverse()) block.splice(l.vid, 0, ...l.rader.map(x => ({ typ: 'text', text: stil(x) })));
       block.push(...oppen(id, u.nr, fullPrompt(), kriterium, typ));
       slag = 'oppen';

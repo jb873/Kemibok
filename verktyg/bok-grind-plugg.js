@@ -66,7 +66,9 @@ const GODTAGNA = [
   { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-va-1-u25-citat', datum: '2026-12-27',
     beslut: 'VA: faktarutan Protein i vt14:10 delas över två sidor (samma slag som Organisk fråga 7)' },
   { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'Uppgifter', forst: 'kemi-plugg-va-1-u15-tabell', datum: '2026-12-27',
-    beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre)' }
+    beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre)' },
+  { dk: 'plugg/hallbar-utveckling/hu-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-hu-1-u7', datum: '2026-12-28',
+    beslut: 'Plugg-HU fråga 5 (a): motorn flyttar ett helt flerval (vt19:6) till nästa sida, som Organisk fråga 7 (a)' }
 ];
 // (i sidan, kontrolläget) för varje rad om en tunn sida: blocken på sidan och på sidan efter
 const TUNNA_SIDOR = String.raw`(rader) => {
