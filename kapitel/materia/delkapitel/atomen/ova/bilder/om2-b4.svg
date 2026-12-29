@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 168" width="440" height="168" role="img" aria-labelledby="t">
+  <title id="t">Kolets ruta i periodiska systemet: överst talet 6, i mitten tecknet C, under det namnet kol och nederst talet 12.</title>
+  <rect x="150" y="8" width="140" height="152" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="2" data-del="ruta"/>
+  <text x="220" y="40" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-del="atomnummer">6</text>
+  <text x="220" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" data-tecken="1" data-del="tecken">C</text>
+  <text x="220" y="128" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" data-del="namn">kol</text>
+  <text x="220" y="151" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-del="atommassa">12</text>
+</svg>

@@ -74,6 +74,11 @@
 /* Övningssidan (ova.html): som elevbokens sida, och inbäddad i fliken Öva bara verktygen */
 main.sida.ova-sida { max-width: 1180px; }
 .ova-del + .ova-del { margin-top: 2rem; }
+/* Länken tillbaka till Öva-sidan (när ova.html öppnas från kortet Atombyggaren, verktyg/bygg-ova.js): som på
+   begreppskortens sida, kemins accent utan understrykning */
+.ova-tillbaka { margin: 0 0 1rem; }
+.ova-tillbaka a { color: var(--accent); text-decoration: none; }
+.ova-tillbaka a:hover { text-decoration: underline; text-underline-offset: .15em; }
 html.inbaddad .hero-banner, html.inbaddad .footnote { display: none; }
 html.inbaddad main.sida.ova-sida { padding: .6rem .6rem 1rem; }
 html.inbaddad body { background-image: none; min-height: 0; }

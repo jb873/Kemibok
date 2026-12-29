@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 138" width="440" height="138" role="img" aria-labelledby="t">
+  <title id="t">Fyra skalmodeller A–D av en kärna med texten 8 p. A: två elektroner i det inre skalet och sex i det yttre. B: åtta elektroner i ett enda skal. C: fyra elektroner i det inre skalet och fyra i det yttre. D: två elektroner i det inre skalet och åtta i det yttre.</title>
+  <text x="55" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-bokstav="A">A</text>
+  <g data-alternativ="A" data-e="2,6">
+    <circle class="karna" cx="55" cy="84" r="15" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <text x="55" y="89"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff" data-karntext="8">8 p</text>
+    <circle class="bana" cx="55" cy="84" r="27" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="bana" cx="55" cy="84" r="45" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="elektron" data-bana="27" cx="55" cy="57" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M52.5 57H57.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="55" cy="111" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M52.5 111H57.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="55" cy="39" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M52.5 39H57.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="93.97" cy="61.5" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M91.47 61.5H96.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="93.97" cy="106.5" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M91.47 106.5H96.47" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="55" cy="129" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M52.5 129H57.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="16.03" cy="106.5" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M13.53 106.5H18.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="16.03" cy="61.5" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M13.53 61.5H18.53" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="165" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-bokstav="B">B</text>
+  <g data-alternativ="B" data-e="8">
+    <circle class="karna" cx="165" cy="84" r="15" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <text x="165" y="89"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff" data-karntext="8">8 p</text>
+    <circle class="bana" cx="165" cy="84" r="27" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="elektron" data-bana="27" cx="175.33" cy="59.06" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M172.83 59.06H177.83" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="189.94" cy="73.67" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M187.44 73.67H192.44" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="189.94" cy="94.33" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M187.44 94.33H192.44" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="175.33" cy="108.94" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M172.83 108.94H177.83" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="154.67" cy="108.94" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M152.17 108.94H157.17" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="140.06" cy="94.33" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M137.56 94.33H142.56" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="140.06" cy="73.67" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M137.56 73.67H142.56" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="154.67" cy="59.06" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M152.17 59.06H157.17" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="275" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-bokstav="C">C</text>
+  <g data-alternativ="C" data-e="4,4">
+    <circle class="karna" cx="275" cy="84" r="15" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <text x="275" y="89"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff" data-karntext="8">8 p</text>
+    <circle class="bana" cx="275" cy="84" r="27" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="bana" cx="275" cy="84" r="45" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="elektron" data-bana="27" cx="275" cy="57" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M272.5 57H277.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="302" cy="84" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M299.5 84H304.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="275" cy="111" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M272.5 111H277.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="248" cy="84" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M245.5 84H250.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="275" cy="39" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M272.5 39H277.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="320" cy="84" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M317.5 84H322.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="275" cy="129" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M272.5 129H277.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="230" cy="84" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M227.5 84H232.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="385" y="20" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" data-bokstav="D">D</text>
+  <g data-alternativ="D" data-e="2,8">
+    <circle class="karna" cx="385" cy="84" r="15" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.2"/>
+    <text x="385" y="89"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#ffffff" data-karntext="8">8 p</text>
+    <circle class="bana" cx="385" cy="84" r="27" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="bana" cx="385" cy="84" r="45" fill="none" stroke="#2d4a35" stroke-width="2.2"/>
+    <circle class="elektron" data-bana="27" cx="385" cy="57" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M382.5 57H387.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="27" cx="385" cy="111" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M382.5 111H387.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="402.22" cy="42.43" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M399.72 42.43H404.72" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="426.57" cy="66.78" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M424.07 66.78H429.07" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="426.57" cy="101.22" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M424.07 101.22H429.07" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="402.22" cy="125.57" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M399.72 125.57H404.72" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="367.78" cy="125.57" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M365.28 125.57H370.28" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="343.43" cy="101.22" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M340.93 101.22H345.93" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="343.43" cy="66.78" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M340.93 66.78H345.93" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="45" cx="367.78" cy="42.43" r="5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M365.28 42.43H370.28" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

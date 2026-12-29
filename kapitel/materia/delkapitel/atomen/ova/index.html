@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!-- Öva-sidan för ett delkapitel. Skriven av verktyg/bygg-ova-uppgifter.js – ändra ingenting här. Som Plugg-temasidorna,
+     med motorn i js/bok-plugg/ (Samhällsbokens bokskal, js/bok-plugg/KALLA.md), kemins färger (js/bok-kemi/bok-kemi.css)
+     och formelfacket (js/bok-kemi/formelfack.js). Allt som skiljer delkapitlen åt är data: delkapitel.js och innehall/. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kemi</title>
+<script>
+  // Inbäddad (fliken Öva): bara korten och böckerna – klassen sätts innan sidan ritas
+  if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.classList.add('inbaddad');
+</script>
+<link rel="stylesheet" href="../../../../../js/bok-plugg/bok.css">
+<link rel="stylesheet" href="../../../../../js/bok-kemi/bok-kemi.css">
+<link rel="stylesheet" href="../../../../../js/bok-kemi/ova.css">
+<script src="../../../../../js/bok-plugg/bok.js"></script>
+<script src="../../../../../js/bok-kemi/formelfack.js"></script>
+<script src="../../../../../js/bok-kemi/ova-lankkort.js"></script>
+</head>
+<body>
+<script src="delkapitel.js"></script>
+</body>
+</html>

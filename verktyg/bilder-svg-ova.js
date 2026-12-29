@@ -9,6 +9,15 @@
 //   om1-2    Vätgas brinner: före reaktionen och alternativen A–D           NP-liknande 6
 // Alla i kapitel/materia/delkapitel/materia-energi-forandring/ova/bilder/.
 //
+//   om2-1    Fyra skalmodeller A–D av en kärna med 8 protoner                NP-liknande 2   (Öva M2, 2026-12-29)
+//   om2-2    Thomsons och Rutherfords atommodell bredvid varandra            NP-liknande 9
+//   om2-b4   Rutan för kol ur periodiska systemet                            Bokfråga 4
+// I kapitel/materia/delkapitel/atomen/ova/bilder/. Skalmodellen som i text B (m2-b3 i bilder-svg-materia.js): kärnan en
+// grå skiva (bilden handlar om elektronerna), skalen tunna ringar i textfärgen, elektronerna blå med vitt minus
+// (atommodeller.js), åtta i ett skal från −67,5°, annars jämnt från −90°. Kärnan har texten 8 p (källans beskrivning).
+// Rutan som syrets ruta m4-a1 (Periodiska systemet), utan etiketterna: de är svaret på frågan. Tecknet C står i rutan,
+// som i källan och frågan (”rutan för atomslaget C”) – det enda kemiska tecknet i Öva-bilderna.
+//
 // Beskrivningarna: raderna [BILD ÖM1-…] i doc/leveranser/materia-energi/Ova-Materia-M1-*.md. Ämnesnamn i ord, inga kemiska
 // tecken. Bilderna avslöjar aldrig svaret mer än beskrivningen: inga tal i 3a–3c (eleven räknar), inga ämnesnamn vid
 // alternativen i om1-2.
@@ -205,15 +214,70 @@ const B10 = [
 }
 
 // =====================================================================================================================
+// Öva M2 Atomen
+const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'atomen', 'ova', 'bilder'));
+const ELEKTRON = AM.F.elektron, PROTON = AM.F.proton;
+
+// ---------- 1. Syreatomens skal (flerval med bild) ----------
+// Fyra atomer i rad, bokstaven över. Samma kärna och samma skalradier i alla; bara elektronerna skiljer.
+const OM2_1 = [['A', [2, 6]], ['B', [8]], ['C', [4, 4]], ['D', [2, 8]]];
+{
+  const HH = 138, CY = 84, RS = [27, 45], ER = 5, KR = 15, XS = [55, 165, 275, 385];
+  let ut = '';
+  OM2_1.forEach(([b, skal], i) => {
+    const cx = XS[i];
+    ut += txt(cx, 20, b, `font-size="17" font-weight="bold" data-bokstav="${b}"`);
+    let g = `    <circle class="karna" cx="${cx}" cy="${CY}" r="${KR}" fill="${GRA}" stroke="${INK}" stroke-width="1.2"/>\n` +
+      txt(cx, CY + 5, '8 p', 'font-size="14" font-weight="bold" fill="#ffffff" data-karntext="8"').replace(/^ {2}/, '    ');
+    skal.forEach((e, k) => { g += `    <circle class="bana" cx="${cx}" cy="${CY}" r="${RS[k]}" fill="none" stroke="${INK}" stroke-width="2.2"/>\n`; });
+    skal.forEach((e, k) => { g += AM.elektroner(cx, CY, RS[k], e, ER, e === 8 ? -67.5 : -90); });
+    ut += `  <g data-alternativ="${b}" data-e="${skal.join(',')}">\n${g}  </g>\n`;
+  });
+  S2.skriv('om2-1.svg', W, HH, 'Fyra skalmodeller A–D av en kärna med texten 8 p. A: två elektroner i det inre skalet och sex i det yttre. B: åtta elektroner i ett enda skal. C: fyra elektroner i det inre skalet och fyra i det yttre. D: två elektroner i det inre skalet och åtta i det yttre.', ut);
+}
+
+// ---------- 2. Thomsons och Rutherfords atommodell ----------
+// Lika stora atomer. Modell 1: en positiv kula (protonens färg, tonad) med plustecken och elektronerna utspridda i sig.
+// Modell 2: en mycket liten kärna i mitten, elektronerna runt den och atomens gräns streckad: nästan hela atomen är tom.
+// Lika många plustecken som elektroner (atomen är oladdad). Namnen under, som i källans beskrivning.
+{
+  const HH = 232, CY = 98, RA = 82, ER = 6.5, X1 = 110, X2 = 330;
+  const EL = [[-40, -46], [22, -58], [52, -14], [-58, 8], [-14, 4], [30, 40], [-30, 52], [62, 30]];
+  const PL = [[-6, -36], [-36, -14], [28, -26], [10, 24], [-54, 34], [50, 8], [-8, 58], [40, 62]];
+  const plus = (x, y) => `    <path data-plus="1" d="M${r2(x - 5)} ${r2(y)}H${r2(x + 5)}M${r2(x)} ${r2(y - 5)}V${r2(y + 5)}" stroke="${PROTON}" stroke-width="2.4" stroke-linecap="round"/>\n`;
+  let g1 = `    <circle class="kula" cx="${X1}" cy="${CY}" r="${RA}" fill="${PROTON}" fill-opacity="0.16" stroke="${PROTON}" stroke-width="2"/>\n`;
+  g1 += PL.map(([dx, dy]) => plus(X1 + dx, CY + dy)).join('');
+  g1 += AM.elektroner(0, 0, 0, EL.length, ER, 0, { lagen: EL.map(([dx, dy]) => [X1 + dx, CY + dy]) });
+  let ut = `  <g data-modell="1" data-plus="${PL.length}" data-e="${EL.length}">\n${g1}  </g>\n`;
+  const EL2 = [[-50, -50], [30, -64], [64, -10], [-66, 14], [-22, -26], [26, 30], [-34, 58], [56, 46]];
+  let g2 = `    <circle class="grans" cx="${X2}" cy="${CY}" r="${RA}" fill="none" stroke="${INK}" stroke-width="1.4" stroke-dasharray="5 4"/>\n`;
+  g2 += `    <circle class="karna" cx="${X2}" cy="${CY}" r="3.5" fill="${PROTON}"/>\n`;
+  g2 += AM.elektroner(0, 0, 0, EL2.length, ER, 0, { lagen: EL2.map(([dx, dy]) => [X2 + dx, CY + dy]) });
+  ut += `  <g data-modell="2" data-e="${EL2.length}">\n${g2}  </g>\n`;
+  ut += txt(X1, CY + RA + 28, 'Modell 1', 'font-size="16" font-weight="bold" data-under="1"') + txt(X1, CY + RA + 47, 'Thomson', 'font-size="15" data-under="1"');
+  ut += txt(X2, CY + RA + 28, 'Modell 2', 'font-size="16" font-weight="bold" data-under="2"') + txt(X2, CY + RA + 47, 'Rutherford', 'font-size="15" data-under="2"');
+  S2.skriv('om2-2.svg', W, HH, 'Två atommodeller bredvid varandra. Modell 1, Thomson: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2, Rutherford: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.', ut);
+}
+
+// ---------- B4. Rutan för kol ----------
+{
+  const HH = 168, B = 140, H = 152, X = (W - B) / 2, Y = 8, cx = W / 2;
+  const DELAR = [['atomnummer', '6', 40, 22], ['tecken', 'C', 100, 58], ['namn', 'kol', 128, 19], ['atommassa', '12', 151, 16]];
+  let ut = rekt(X, Y, B, H, VATE, `rx="4" stroke="${INK}" stroke-width="2" data-del="ruta"`);
+  for (const [del, t, y, fs] of DELAR) ut += txt(cx, y, t, `font-size="${fs}"${del === 'tecken' ? ' font-weight="bold" data-tecken="1"' : ''} data-del="${del}"`);
+  S2.skriv('om2-b4.svg', W, HH, 'Kolets ruta i periodiska systemet: överst talet 6, i mitten tecknet C, under det namnet kol och nederst talet 12.', ut);
+}
+
+// =====================================================================================================================
 // Kontrollen: läser de skrivna filerna och räknar
 const kontroll = [], kolla = (namn, ok, info) => kontroll.push({ namn, ok: !!ok, info });
-const FILER = ['om1-f3a.svg', 'om1-f3b.svg', 'om1-f3c.svg', 'om1-b10.svg', 'om1-1.svg', 'om1-2.svg'];
+const FILER = ['om1-f3a.svg', 'om1-f3b.svg', 'om1-f3c.svg', 'om1-b10.svg', 'om1-1.svg', 'om1-2.svg', 'om2-1.svg', 'om2-2.svg', 'om2-b4.svg'];
 for (const f of FILER) {
-  const s = S.las(f), vb = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
+  const s = (/^om2/.test(f) ? S2 : S).las(f), vb = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
   kolla(`${f} måtten`, vb && +vb[1] === W && +vb[2] <= MAXHOJD, vb ? `${vb[1]} × ${vb[2]}` : 'ingen viewBox');
   kolla(`${f} ingen text under ${MINTEXT}`, fs.every(x => x >= MINTEXT), `minst ${Math.min(...fs)}`);
   // (bokstäverna vid alternativen och raderna, A–D, är inga tecken)
-  const texter = [...s.matchAll(/<text ([^>]*)>([\s\S]*?)<\/text>/g)].filter(m => !/data-bokstav=/.test(m[1])).map(m => m[2].replace(/<[^>]+>/g, ''));
+  const texter = [...s.matchAll(/<text ([^>]*)>([\s\S]*?)<\/text>/g)].filter(m => !/data-bokstav=|data-tecken=/.test(m[1])).map(m => m[2].replace(/<[^>]+>/g, ''));
   kolla(`${f} inga kemiska tecken`, texter.every(t => !/\b(?:C|O|H|S|Ag|Cu|Au)\b|[₀-₉]/.test(t)), texter.join(' | '));
 }
 // atomerna per sida och ruta
@@ -235,8 +299,18 @@ for (const [f, v] of Object.entries(F3_VANTAT)) {
   kolla('om1-1 tio stickor i varje', ['1', '2'].every(f => (s.match(new RegExp(`data-sticka="hel" data-forsok="${f}"`, 'g')) || []).length === 10 &&
     (s.match(new RegExp(`data-sticka="brand" data-forsok="${f}"`, 'g')) || []).length === 10), '');
   kolla('om1-1 ballongen uppblåst bara efter, dimman bara efter', /data-uppblast="nej"[\s\S]*data-uppblast="ja"/.test(s) && (s.match(/data-del="dimma"/g) || []).length === 14, ''); }
+{ const s = S2.las('om2-1.svg');
+  for (const m of s.matchAll(/<g data-alternativ="(\w)" data-e="([\d,]+)">([\s\S]*?)<\/g>/g)) {
+    const per = [...m[3].matchAll(/class="elektron" data-bana="([\d.]+)"/g)].reduce((a, x) => (a[x[1]] = (a[x[1]] || 0) + 1, a), {});
+    kolla(`om2-1 ${m[1]} elektronerna per skal`, Object.keys(per).sort((a, b) => a - b).map(k => per[k]).join(',') === m[2] && m[2] === OM2_1.find(x => x[0] === m[1])[1].join(','), JSON.stringify(per));
+  }
+  kolla('om2-1 fyra alternativ', (s.match(/data-alternativ=/g) || []).length === 4, ''); }
+{ const s = S2.las('om2-2.svg'), m1 = s.match(/<g data-modell="1"[\s\S]*?<\/g>/)[0];
+  kolla('om2-2 modell 1 lika många plus som elektroner', (m1.match(/data-plus="1"/g) || []).length === (m1.match(/class="elektron"/g) || []).length, ''); }
+{ const s = S2.las('om2-b4.svg'), t = [...s.matchAll(/data-del="(\w+)">([^<]+)</g)].map(m => m[1] + '=' + m[2]);
+  kolla('om2-b4 rutans innehåll', t.join(' ') === 'atomnummer=6 tecken=C namn=kol atommassa=12', t.join(' ')); }
 
 const roda = kontroll.filter(k => !k.ok);
 kontroll.forEach(k => console.log(`${k.ok ? 'GRÖNT' : 'RÖTT '}  ${k.namn}${k.info ? ': ' + k.info : ''}`));
-console.log(`${S.antal} bilder skrivna. ${roda.length ? 'RÖTT: ' + roda.length + ' kontroller' : 'GRÖNT'}`);
+console.log(`${S.antal + S2.antal} bilder skrivna. ${roda.length ? 'RÖTT: ' + roda.length + ' kontroller' : 'GRÖNT'}`);
 if (roda.length) process.exitCode = 1;

@@ -1,0 +1,240 @@
+{
+ "titel": "Atomen",
+ "delkapitel": "atomen",
+ "kort_totalt": 33,
+ "_kommentar": "Begreppskorten på Öva-sidan för Atomen. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/atomen/flipcards-atomen-v1.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Elementarpartikel",
+   "svar": "En av de små partiklar som atomer är uppbyggda av: protoner, neutroner och elektroner."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Atomkärna",
+   "svar": "Atomens mitt, där protonerna och neutronerna finns. Nästan hela atomens massa finns i kärnan."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Proton",
+   "svar": "En partikel i atomkärnan med positiv elektrisk laddning. Antalet protoner bestämmer atomslaget."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Neutron",
+   "svar": "En partikel i atomkärnan som saknar laddning och alltså är neutral."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Elektron",
+   "svar": "En partikel med negativ elektrisk laddning som rör sig runt atomkärnan. Området där elektronerna finns ger atomen dess storlek."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Repellera",
+   "svar": "Att stöta bort varandra. Partiklar med lika laddning repellerar varandra."
+  },
+  {
+   "id": "k1-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Attrahera",
+   "svar": "Att dra till sig varandra. Partiklar med olika laddning attraherar varandra."
+  },
+  {
+   "id": "k1-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Atomnummer",
+   "svar": "Antalet protoner i atomkärnan. Atomnumret bestämmer vilket atomslag det är: väte har 1, kol 6 och syre 8."
+  },
+  {
+   "id": "k1-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Valenselektron",
+   "svar": "En elektron i atomens yttersta skal. Antalet valenselektroner avgör till stor del hur atomslaget reagerar."
+  },
+  {
+   "id": "k1-b10",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Stark kärnkraft",
+   "svar": "Den kraft som håller ihop protoner och neutroner i atomkärnan. Den är mycket starkare än den elektriska repulsionen mellan protonerna."
+  },
+  {
+   "id": "k1-b11",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Kvark",
+   "svar": "En mindre partikel som protoner och neutroner är uppbyggda av, tre kvarkar i varje."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Elektronskal",
+   "svar": "I skolans atommodell delas elektronerna in i skal på olika avstånd från kärnan. Det innersta skalet rymmer två elektroner."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Valensskal",
+   "svar": "Det yttersta skalet som innehåller elektroner. Ett fullt valensskal gör atomen stabil."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Skalmodell",
+   "svar": "Ett förenklat sätt att visa hur elektronerna är ordnade i skal, ofta ritade som cirklar runt kärnan."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Sannolikhetsmoln",
+   "svar": "Ett område runt kärnan där elektronen troligen befinner sig, tätare på vissa ställen och glesare på andra."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Orbital",
+   "svar": "Ett område runt atomkärnan där en elektron troligen finns. Ett elektronskal är en samling orbitaler."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Atommassenhet",
+   "svar": "Den enhet som används för atomers massa. Den skrivs u, och protoner och neutroner har massan ungefär 1 u var."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Masstal",
+   "svar": "Summan av antalet protoner och neutroner i atomkärnan. Masstalet skrivs efter namnet, som i kol-12."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Isotop",
+   "svar": "En variant av ett atomslag med samma antal protoner men olika antal neutroner, till exempel kol-12 och kol-14."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Deuterium",
+   "svar": "Väte-2, även kallat tungt väte. Kärnan har en proton och en neutron."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Tritium",
+   "svar": "Väte-3. Kärnan har en proton och två neutroner och är instabil."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Stabil",
+   "svar": "En stabil atomkärna förblir oförändrad med tiden. De flesta isotoper i naturen är stabila."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Instabil",
+   "svar": "En instabil atomkärna sönderfaller med tiden, som hos kol-14 och tritium."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Medelvärde",
+   "svar": "Atommassan i periodiska systemet är ett medelvärde av atomslagets isotoper, där de vanligaste isotoperna räknas mest. Därför har klor atommassan 35,45 u."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Radioaktiv",
+   "svar": "En isotop är radioaktiv om dess kärna är instabil och sänder ut strålning när den sönderfaller."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Radioaktivt sönderfall",
+   "svar": "Förändringen i en instabil atomkärna. Den sker inne i kärnan, oavsett vilket ämne atomen sitter i."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Strålning",
+   "svar": "Det som en instabil kärna sänder ut när den sönderfaller, i form av partiklar eller energi."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Halveringstid",
+   "svar": "Den tid det tar för ungefär hälften av kärnorna i en stor mängd av en radioaktiv isotop att sönderfalla. För kol-14 är den cirka 5 700 år."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kol-14-metoden",
+   "svar": "En metod att bestämma åldern på något som har levt, till exempel trä eller ben, genom att mäta hur mycket kol-14 som finns kvar."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Arvsmassa",
+   "svar": "Den information som cellerna behöver för att fungera. Strålning från radioaktiva ämnen kan skada den."
+  },
+  {
+   "id": "k4-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Alfastrålning",
+   "svar": "Strålning av heliumkärnor. Den stoppas av ett papper men är farlig om ämnet kommer in i kroppen."
+  },
+  {
+   "id": "k4-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Betastrålning",
+   "svar": "Strålning av elektroner. Den går längre än alfastrålning men stoppas av några millimeter aluminium."
+  },
+  {
+   "id": "k4-b9",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Gammastrålning",
+   "svar": "Strålning av ren energi som går igenom det mesta. Den kräver tjockt bly eller betong som skydd."
+  }
+ ],
+ "modellkort": []
+}

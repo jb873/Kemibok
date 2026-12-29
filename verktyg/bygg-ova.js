@@ -8,6 +8,9 @@
 // (verktyg/bygg-elevbok.js): bokens stilmallar, hero-bannern när sidan öppnas för sig, och bara övningarna inbäddad.
 // Byggverktygen står i ordningen Atombyggaren, Bindningsbyggaren, Balanseraren, var och en med sina uppdrag i
 // delkapitlets data/<verktyg>.json. Adressen ova: { href: 'ova.html' } skrivs för hand i delkapitel.js.
+// Har delkapitlet en Öva-sida med övningsböcker (ova/index.html, verktyg/bygg-ova-uppgifter.js; M2 Atomen 2026-12-29) är
+// fliken Öva den sidan (ova: { href: 'ova/index.html' }), och ova.html öppnas från dess kort Atombyggaren: då heter sidan
+// efter verktyget, brödsmulorna går via Öva och en länk leder tillbaka till Öva (inbäddad stannar den i fliken).
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
@@ -28,7 +31,9 @@ for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) {
     let info = null;
     new Function('Bok', fs.readFileSync(dkjs, 'utf8'))({ delkapitel: x => { info = x; } });
     const ova = info.hjalpmedel && info.hjalpmedel.ova;
-    if (!ova || ova.href !== 'ova.html') fel.push(`${kap}/${mapp}: delkapitel.js saknar hjalpmedel.ova = { href: 'ova.html' }`);
+    const ovaSida = fs.existsSync(path.join(dir, 'ova', 'index.html')), href = ovaSida ? 'ova/index.html' : 'ova.html';
+    if (!ova || ova.href !== href) fel.push(`${kap}/${mapp}: delkapitel.js saknar hjalpmedel.ova = { href: '${href}' }`);
+    const namn = ovaSida ? verktyg.map(v => v.namn).join(', ') : 'Öva';
     const smula = info.smulor[info.smulor.length - 1];
     const kapNamn = typeof smula === 'string' ? smula : smula.text;
     const delar = verktyg.map(v => `  <section class="ova-del" aria-label="${v.namn}">
@@ -43,7 +48,7 @@ for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Öva – ${info.titel}</title>
+<title>${namn} – ${info.titel}</title>
 <script>
   // Inbäddad (fliken Öva): bara övningarna – klassen sätts innan sidan ritas
   if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.classList.add('inbaddad');
@@ -59,18 +64,25 @@ for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) {
       <a href="../../../../index.html">Kemi</a><span class="skiljare" aria-hidden="true">›</span>
       <a href="../../index.html">${kapNamn}</a><span class="skiljare" aria-hidden="true">›</span>
       <a href="index.html"><span class="nr">${info.nummer}</span>. ${info.titel}</a><span class="skiljare" aria-hidden="true">›</span>
-      <span class="aktuell" aria-current="page">Öva</span>
+${ovaSida ? `      <a href="ova/index.html">Öva</a><span class="skiljare" aria-hidden="true">›</span>
+` : ''}      <span class="aktuell" aria-current="page">${namn}</span>
     </nav>
     <span class="avsnitt-label">Avsnitt ${ROMERSK[info.nummer]}</span>
-    <h1>Öva</h1>
+    <h1>${namn}</h1>
     <p class="subtitel">— ${info.titel} —</p>
   </div>
 </header>
 <main class="sida ova-sida">
-${delar}
+${ovaSida ? `  <p class="ova-tillbaka"><a href="ova/index.html" data-inbaddad>Tillbaka till Öva</a></p>
+` : ''}${delar}
   <p class="footnote">Kemi · ${kapNamn}</p>
 </main>
-${skript}
+${ovaSida ? `<script>
+  // Inbäddad: länken tillbaka stannar i fliken
+  if (document.documentElement.classList.contains('inbaddad'))
+    document.querySelectorAll('a[data-inbaddad]').forEach(a => { a.href += '?embed=1'; });
+</script>
+` : ''}${skript}
 </body>
 </html>
 `;

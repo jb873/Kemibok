@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
+  <title id="t">Två atommodeller bredvid varandra. Modell 1, Thomson: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2, Rutherford: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.</title>
+  <g data-modell="1" data-plus="8" data-e="8">
+    <circle class="kula" cx="110" cy="98" r="82" fill="#C64B3A" fill-opacity="0.16" stroke="#C64B3A" stroke-width="2"/>
+    <path data-plus="1" d="M99 62H109M104 57V67" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M69 84H79M74 79V89" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M133 72H143M138 67V77" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M115 122H125M120 117V127" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M51 132H61M56 127V137" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M155 106H165M160 101V111" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M97 156H107M102 151V161" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <path data-plus="1" d="M145 160H155M150 155V165" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="70" cy="52" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M66.75 52H73.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="132" cy="40" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M128.75 40H135.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="162" cy="84" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M158.75 84H165.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="52" cy="106" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M48.75 106H55.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="96" cy="102" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M92.75 102H99.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="140" cy="138" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M136.75 138H143.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="80" cy="150" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M76.75 150H83.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="172" cy="128" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M168.75 128H175.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-modell="2" data-e="8">
+    <circle class="grans" cx="330" cy="98" r="82" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <circle class="karna" cx="330" cy="98" r="3.5" fill="#C64B3A"/>
+    <circle class="elektron" data-bana="0" cx="280" cy="48" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M276.75 48H283.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="360" cy="34" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M356.75 34H363.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="394" cy="88" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M390.75 88H397.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="264" cy="112" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M260.75 112H267.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="308" cy="72" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M304.75 72H311.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="356" cy="128" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M352.75 128H359.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="296" cy="156" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M292.75 156H299.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <circle class="elektron" data-bana="0" cx="386" cy="144" r="6.5" fill="#3D6BA8" stroke="#fff" stroke-width="1.5"/>
+    <path d="M382.75 144H389.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="110" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="1">Modell 1</text>
+  <text x="110" y="227" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="1">Thomson</text>
+  <text x="330" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="2">Modell 2</text>
+  <text x="330" y="227" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="2">Rutherford</text>
+</svg>
