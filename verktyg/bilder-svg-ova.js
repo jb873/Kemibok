@@ -18,14 +18,15 @@
 // radie 9, syre #C0392B 8,5, väte #f5f0e4 5,5; syrgas två syreatomer kant i kant, koldioxid kolet mellan två syreatomer,
 // vatten syret med två väteatomer i 104,5°. Svavel #d4c04a (atommodeller.js, som svavlet i m3-b2) med radie 10,4
 // (atommodeller.js: 1,15 × kolets). Metallerna i B10 som tre atomer tätt ihop: silver i stålets grå #a2a7ad (m9), koppar
-// #C88033 (KOMPONENTER 9.1, m3) och guld i plattformens mässing #b8902a (--accent-2). Vågen som o1-2 i bilder-svg-plugg.js.
+// #C88033 (KOMPONENTER 9.1, m3) och guld mörkt guldbrunt #94700f, så att det skiljer sig tydligt från svavlets ljusa gula och kopparns orange (Joachim
+// 2026-12-29). Vågen som o1-2 i bilder-svg-plugg.js.
 // Tändstickorna: veden #b08a5c (Materias VED), huvudena i kopparns färg #C88033, brända stickor grå med svarta huvuden.
 // Varje del bär data-attribut (data-atom, data-grupp, data-ruta …): kontrollen sist räknar ur de skrivna filerna.
 'use strict';
 const path = require('path');
 const { INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, r2, txt, linje, cirkel, rekt, pil, skrivare } = require('./lib-svg-bokstav.js');
 const AM = require('./atommodeller.js');
-const SVAVEL = AM.ATOMFARG.S, SILVER = '#a2a7ad', KOPPAR = '#C88033', GULD = '#b8902a', VED = '#b08a5c';
+const SVAVEL = AM.ATOMFARG.S, SILVER = '#a2a7ad', KOPPAR = '#C88033', GULD = '#94700f', VED = '#b08a5c';
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
 const S = skrivare(path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'materia-energi-forandring', 'ova', 'bilder'));
 const rad = g => g * Math.PI / 180;
@@ -100,7 +101,7 @@ const B10 = [
   ['D', [['S', 'svavel'], ['O2', 'syrgas']], [['SO2', 'svaveldioxid']]]
 ];
 {
-  const HH = 252, Y0 = 26, STEG = 56, XS = { a: 112, plus: 164, b: 216, pil1: 262, pil2: 316, p: 372 };
+  const HH = 260, Y0 = 24, STEG = 51, XS = { a: 112, plus: 164, b: 216, pil1: 262, pil2: 316, p: 372 };
   let ut = '';
   B10.forEach(([b, fore, efter], i) => {
     const y = Y0 + i * STEG;
@@ -113,8 +114,10 @@ const B10 = [
     ut += ritaGrupp(grupp(efter[0][0], XS.p, y), `data-sida="efter" data-grupp="${efter[0][0]}"`) + txt(XS.p, y + 32, efter[0][1], 'font-size="15" data-namn="efter"');
     ut += '  </g>\n';
   });
-  ut += forklaring(HH - 6, [['C', 'kol'], ['O', 'syre'], ['H', 'väte'], ['S', 'svavel']]);
-  S.skriv('om1-b10.svg', W, HH, 'Fyra reaktionsformler med partiklar och ämnesnamn. A: kol plus syrgas pil koldioxid. B: kol plus syrgas pil vatten. C: silver plus koppar pil guld. D: svavel plus syrgas pil svaveldioxid. Under: svart kolatom, röd syreatom, vit väteatom, gul svavelatom.', ut);
+  // bildförklaringen i två rader: icke-metallerna, sedan metallerna (silver, koppar och guld, Joachim 2026-12-29)
+  ut += forklaring(HH - 27, [['C', 'kol'], ['O', 'syre'], ['H', 'väte'], ['S', 'svavel']]);
+  ut += forklaring(HH - 5, [['Ag', 'silver'], ['Cu', 'koppar'], ['Au', 'guld']]);
+  S.skriv('om1-b10.svg', W, HH, 'Fyra reaktionsformler med partiklar och ämnesnamn. A: kol plus syrgas pil koldioxid. B: kol plus syrgas pil vatten. C: silver plus koppar pil guld. D: svavel plus syrgas pil svaveldioxid. Under: svart kolatom, röd syreatom, vit väteatom, gul svavelatom, grå silveratom, orange kopparatom och mörkt guldbrun guldatom.', ut);
 }
 
 // ---------- 1. Tändstickorna i en öppen skål och i en sluten kolv ----------

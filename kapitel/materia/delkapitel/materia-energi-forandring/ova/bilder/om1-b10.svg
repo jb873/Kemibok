@@ -1,98 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 252" width="440" height="252" role="img" aria-labelledby="t">
-  <title id="t">Fyra reaktionsformler med partiklar och ämnesnamn. A: kol plus syrgas pil koldioxid. B: kol plus syrgas pil vatten. C: silver plus koppar pil guld. D: svavel plus syrgas pil svaveldioxid. Under: svart kolatom, röd syreatom, vit väteatom, gul svavelatom.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img" aria-labelledby="t">
+  <title id="t">Fyra reaktionsformler med partiklar och ämnesnamn. A: kol plus syrgas pil koldioxid. B: kol plus syrgas pil vatten. C: silver plus koppar pil guld. D: svavel plus syrgas pil svaveldioxid. Under: svart kolatom, röd syreatom, vit väteatom, gul svavelatom, grå silveratom, orange kopparatom och mörkt guldbrun guldatom.</title>
   <g data-ruta="A">
-  <text x="30" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  <text x="30" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
   <g data-sida="fore" data-grupp="C">
-  <circle cx="112" cy="26" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
+  <circle cx="112" cy="24" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
   </g>
-  <text x="112" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">kol</text>
-  <text x="164" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <text x="112" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">kol</text>
+  <text x="164" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
   <g data-sida="fore" data-grupp="O2">
-  <circle cx="208" cy="26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="224" cy="26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="208" cy="24" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="224" cy="24" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
   </g>
-  <text x="216" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
-  <line x1="262" y1="26" x2="308" y2="26" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
-  <polygon points="316,26 308,30 308,22" fill="#2d4a35" data-tecken="pil"/>
+  <text x="216" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
+  <line x1="262" y1="24" x2="308" y2="24" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="316,24 308,28 308,20" fill="#2d4a35" data-tecken="pil"/>
   <g data-sida="efter" data-grupp="CO2">
-  <circle cx="357" cy="26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="387" cy="26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="372" cy="26" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
+  <circle cx="357" cy="24" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="387" cy="24" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="372" cy="24" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
   </g>
-  <text x="372" y="58" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">koldioxid</text>
+  <text x="372" y="56" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">koldioxid</text>
   </g>
   <g data-ruta="B">
-  <text x="30" y="88" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <text x="30" y="81" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
   <g data-sida="fore" data-grupp="C">
-  <circle cx="112" cy="82" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
+  <circle cx="112" cy="75" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
   </g>
-  <text x="112" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">kol</text>
-  <text x="164" y="88" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <text x="112" y="107" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">kol</text>
+  <text x="164" y="81" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
   <g data-sida="fore" data-grupp="O2">
-  <circle cx="208" cy="82" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="224" cy="82" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="208" cy="75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="224" cy="75" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
   </g>
-  <text x="216" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
-  <line x1="262" y1="82" x2="308" y2="82" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
-  <polygon points="316,82 308,86 308,78" fill="#2d4a35" data-tecken="pil"/>
+  <text x="216" y="107" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
+  <line x1="262" y1="75" x2="308" y2="75" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="316,75 308,79 308,71" fill="#2d4a35" data-tecken="pil"/>
   <g data-sida="efter" data-grupp="H2O">
-  <circle cx="380.3" cy="86.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
-  <circle cx="363.7" cy="86.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
-  <circle cx="372" cy="80" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="380.3" cy="79.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="363.7" cy="79.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="372" cy="73" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
   </g>
-  <text x="372" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">vatten</text>
+  <text x="372" y="107" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">vatten</text>
   </g>
   <g data-ruta="C">
-  <text x="30" y="144" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  <text x="30" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
   <g data-sida="fore" data-grupp="Ag">
-  <circle cx="104" cy="142.6" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
-  <circle cx="120" cy="142.6" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
-  <circle cx="112" cy="128.8" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
+  <circle cx="104" cy="130.6" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
+  <circle cx="120" cy="130.6" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
+  <circle cx="112" cy="116.8" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-atom="Ag"/>
   </g>
-  <text x="112" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">silver</text>
-  <text x="164" y="144" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <text x="112" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">silver</text>
+  <text x="164" y="132" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
   <g data-sida="fore" data-grupp="Cu">
-  <circle cx="208" cy="142.6" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
-  <circle cx="224" cy="142.6" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
-  <circle cx="216" cy="128.8" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
+  <circle cx="208" cy="130.6" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
+  <circle cx="224" cy="130.6" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
+  <circle cx="216" cy="116.8" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-atom="Cu"/>
   </g>
-  <text x="216" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">koppar</text>
-  <line x1="262" y1="138" x2="308" y2="138" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
-  <polygon points="316,138 308,142 308,134" fill="#2d4a35" data-tecken="pil"/>
+  <text x="216" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">koppar</text>
+  <line x1="262" y1="126" x2="308" y2="126" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="316,126 308,130 308,122" fill="#2d4a35" data-tecken="pil"/>
   <g data-sida="efter" data-grupp="Au">
-  <circle cx="364" cy="142.6" r="8" fill="#b8902a" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
-  <circle cx="380" cy="142.6" r="8" fill="#b8902a" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
-  <circle cx="372" cy="128.8" r="8" fill="#b8902a" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
+  <circle cx="364" cy="130.6" r="8" fill="#94700f" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
+  <circle cx="380" cy="130.6" r="8" fill="#94700f" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
+  <circle cx="372" cy="116.8" r="8" fill="#94700f" stroke="#2d4a35" stroke-width="1.2" data-atom="Au"/>
   </g>
-  <text x="372" y="170" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">guld</text>
+  <text x="372" y="158" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">guld</text>
   </g>
   <g data-ruta="D">
-  <text x="30" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
+  <text x="30" y="183" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
   <g data-sida="fore" data-grupp="S">
-  <circle cx="112" cy="194" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
+  <circle cx="112" cy="177" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
   </g>
-  <text x="112" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">svavel</text>
-  <text x="164" y="200" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <text x="112" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">svavel</text>
+  <text x="164" y="183" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
   <g data-sida="fore" data-grupp="O2">
-  <circle cx="208" cy="194" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="224" cy="194" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="208" cy="177" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="224" cy="177" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
   </g>
-  <text x="216" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
-  <line x1="262" y1="194" x2="308" y2="194" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
-  <polygon points="316,194 308,198 308,190" fill="#2d4a35" data-tecken="pil"/>
+  <text x="216" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="fore">syrgas</text>
+  <line x1="262" y1="177" x2="308" y2="177" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="316,177 308,181 308,173" fill="#2d4a35" data-tecken="pil"/>
   <g data-sida="efter" data-grupp="SO2">
-  <circle cx="356.5" cy="201" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="387.5" cy="201" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
-  <circle cx="372" cy="192.5" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
+  <circle cx="356.5" cy="184" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="387.5" cy="184" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="372" cy="175.5" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
   </g>
-  <text x="372" y="226" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">svaveldioxid</text>
+  <text x="372" y="209" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-namn="efter">svaveldioxid</text>
   </g>
-  <circle cx="77.4" cy="241" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="C"/>
-  <text x="92.4" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="C">kol</text>
-  <circle cx="147.7" cy="241" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
-  <text x="162.2" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syre</text>
-  <circle cx="223.1" cy="241" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-forklaring="H"/>
-  <text x="234.6" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="H">väte</text>
-  <circle cx="306.4" cy="241" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="S"/>
-  <text x="322.8" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="S">svavel</text>
+  <circle cx="77.4" cy="228" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="C"/>
+  <text x="92.4" y="233" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="C">kol</text>
+  <circle cx="147.7" cy="228" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
+  <text x="162.2" y="233" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syre</text>
+  <circle cx="223.1" cy="228" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-forklaring="H"/>
+  <text x="234.6" y="233" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="H">väte</text>
+  <circle cx="306.4" cy="228" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="S"/>
+  <text x="322.8" y="233" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="S">svavel</text>
+  <circle cx="104.2" cy="250" r="8" fill="#a2a7ad" stroke="#2d4a35" stroke-width="1.2" data-forklaring="Ag"/>
+  <text x="118.2" y="255" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="Ag">silver</text>
+  <circle cx="197.8" cy="250" r="8" fill="#C88033" stroke="#2d4a35" stroke-width="1.2" data-forklaring="Cu"/>
+  <text x="211.8" y="255" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="Cu">koppar</text>
+  <circle cx="291.4" cy="250" r="8" fill="#94700f" stroke="#2d4a35" stroke-width="1.2" data-forklaring="Au"/>
+  <text x="305.4" y="255" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="Au">guld</text>
 </svg>

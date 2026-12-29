@@ -268,6 +268,12 @@ for (const o of OVA) {
   const lev = f => path.join(ROT, 'doc', 'leveranser', o.lev, f);
   const t = { mapp: 'ova-' + o.kod, dir: o.mapp };
 
+  // AI-mallen i Öva: ”högstadiet (åk 7–9)” i stället för Plugg-mallens ”årskurs 9” (Joachim 2026-12-29; bara i Öva)
+  const hogstadiet = avsnitt => {
+    const j = JSON.stringify(avsnitt);
+    kolla(j.includes('årskurs 9'), `${o.dk}: AI-mallen säger inte längre ”årskurs 9” (bygg-ova-uppgifter.js byter den)`);
+    return JSON.parse(j.split('årskurs 9').join('högstadiet (åk 7–9)'));
+  };
   const bocker = {};
   // färdighetsträningen
   bocker.fardigheter = lasFardigheter(o, fs.readFileSync(lev(o.fardigheter), 'utf8'));
@@ -284,13 +290,13 @@ for (const o of OVA) {
       a.till = 'vanster';
     }
     r.saknadeBilder.forEach(x => kolla(false, `bokfrågorna: bilden ${x} saknas`));
-    bocker.bokfragor = r.avsnitt;
+    bocker.bokfragor = hogstadiet(r.avsnitt);
   }
   // NP-liknande frågorna
   {
     const r = byggPlugg(t, { kalla: lev(o.np), prefix: `${o.prefix}-np` });
     r.saknadeBilder.forEach(x => kolla(false, `NP-liknande: bilden ${x} saknas`));
-    bocker.np = r.avsnitt;
+    bocker.np = hogstadiet(r.avsnitt);
   }
   fel.push(...pluggFel.splice(0));
 
