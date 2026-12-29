@@ -314,7 +314,7 @@
       const avl = L.avlasning(st.lage, { valdAtom: st.vald });
       if (visas) {
         lista.replaceChildren(...avl.rader.map(([k, v]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') }, h('dt', null, k),
-          h('dd', null, k === 'Strukturformel' ? strukturer(avl, 0.5, 15) : String(v).split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
+          h('dd', null, k === 'Strukturformel' ? strukturer(avl, 0.5, 15) : String(v).replace(/ u$/gm, '\u00a0u').split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
       } else {
         lista.replaceChildren(...['Bindning', 'Formel', 'Elektronpar', 'Formelmassa'].map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
       }
