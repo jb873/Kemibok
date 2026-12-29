@@ -38,6 +38,8 @@ const { bygg: byggPlugg, fel: pluggFel } = require('./plugg-uppgifter.js');
  * omnumrera: färdighetsfilen hoppar över de färdigheter som görs i ett byggverktyg (M2: 3, 4, 5, 7, 8 och 11 i
  * Atombyggaren), men motorn numrerar avsnitten 1, 2, 3 …: i boken får färdigheterna och deras delar numren i följd
  * (M2: 15a blir 9a).
+ * formelIRubrik: [n, …] färdigheter där en del som bara har en reaktionsformel som egen text får formeln i underrubriken
+ * (”11a H₂ + O₂ → H₂O”): M3 11a rymdes annars inte på sidan med färdighetens rubrik i Chromebookens fönster (1366×633).
  * lankkort: fler länkkort än Begreppskort (js/bok-kemi/ova-lankkort.js), med efter = bokens id i DELAR: kortet står
  * direkt efter den bokens kort. M2: Atombyggaren (delkapitlets ova.html, verktyg/bygg-ova.js) efter Färdighetsträning,
  * förslag 2026-12-29. */
@@ -51,6 +53,13 @@ const OVA = [
     begreppskort: 'flipcards-atomen-v1.md',
     omnumrera: true,
     lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
+    dela: {} },
+  // M3: NP-filen (Ova-Materia-M3-NP-liknande-v1.md) fanns inte bland de levererade filerna 2026-12-29: np: null tills den
+  // kommer, och Öva-sidan har då bara Begreppskort, Färdighetsträning och Bokfrågor
+  { kap: 'materia', dk: 'grundamnen-molekyler', kod: 'm3', lev: 'grundamnen-molekyler',
+    fardigheter: 'Ova-Materia-M3-fardighetstraning-v1.md', bokfragor: 'Ova-Materia-M3-bokfragor-v1.md', np: null,
+    begreppskort: 'flipcards-grundamnen-molekyler-v1.md',
+    formelIRubrik: [11],
     dela: {} }
 ];
 // De tre böckerna, i den ordning korten står efter Begreppskort (Joachim 2026-12-29; rubrikerna som i källfilerna).
@@ -225,18 +234,32 @@ function lasFardigheter(o, md) {
     forra = nr;
     // delens namn i boken: med omnumrera samma bokstav efter bokens nummer (15a → 9a)
     const bokNamn = n => n && o.omnumrera ? n.replace(/^\d+/, bokNr) : n;
-    let utanArtal = false;
+    let utanArtal = false, bildmarkor = null, bildtext = '';
     const titel = m0[2].trim();
     const gemensam = { text: [] }, delarna = [];
     let d = gemensam;
     for (const r0 of rader.slice(1)) {
-      const r = r0.trim();
+      let r = r0.trim();
       let m;
       if (!r || r === '---') continue;
       if ((m = r.match(/^\*\*(\d+[a-z])(?: ([^*]+))?\*\*\s*(.*)$/))) {
-        d = { namn: m[1], titel: m[2] ? m[2].trim() : null, text: m[3] ? [m[3].trim()] : [], tabell: [] };
-        delarna.push(d); continue;
+        d = { namn: m[1], titel: m[2] ? m[2].trim() : null, text: [], tabell: [] };
+        delarna.push(d);
+        if (!(r = m[3].trim())) continue;
       }
+      // kolumnerna eller begreppsrutan sist på frågans rad (M3: ”**1c** Rätt eller fel? Kolumner: Rätt · Fel”): delen
+      // har en egen fråga, och färdighetens gemensamma instruktion står inte före den (egenRam)
+      if ((m = r.match(/^(.+?)\s+(Kolumner|Begreppsruta): (.+)$/))) { d.text.push(m[1].replace(/ ?\[(?!BILD )[^\]]*\]/g, '')); r = `${m[2]}: ${m[3]}`; }
+      if (d !== gemensam && /^(Kolumner|Begreppsruta): /.test(r) && d.text.length) d.egenRam = true;
+      // bilden till raderna [bild: …] (M3 2 och 7a): ”Bildmarkör: ÖM3-F2.”, och texten före den (”Under bilderna: …”)
+      // står i bilden, inte i boken
+      if ((m = r.match(/^(.*?)\s*Bildmarkör: (Ö[\w-]+)\.?$/))) { bildmarkor = m[2]; bildtext = m[1].replace(/^Under bilderna: /, '').trim(); continue; }
+      if ((m = r.match(/^Ordbank: (.+)$/))) { gemensam.ordbank = delar(m[1]); continue; }
+      if (/\[lucka\]/.test(r)) { d.luckrad = r; continue; }
+      if ((m = r.match(/^Rätt: ([A-E])\.$/))) { d.rattBokstav = m[1]; continue; }
+      if ((m = r.match(/^Rätt: (.+→.+?)(?: \([^)]*\))?$/))) { d.luckRatt = m[1].trim(); continue; }
+      if ((m = r.match(/^- (.+)$/))) { (d.alternativ = d.alternativ || []).push(m[1].trim()); continue; }
+      if (/^Facit kontrollerat:/.test(r)) continue;
       if ((m = r.match(/^Kolumner: (.+)$/))) { d.kolumner = delar(m[1]); continue; }
       if ((m = r.match(/^Val \(staplade[^)]*\): (.+)$/))) { d.kolumner = delar(m[1]); d.staplad = true; continue; }
       if ((m = r.match(/^Begreppsruta: (.+)$/))) { d.begrepp = delar(m[1]); continue; }
@@ -252,12 +275,25 @@ function lasFardigheter(o, md) {
       d.text.push(r.replace(/ ?\[(?!BILD )[^\]]*\]/g, ''));             // förlagan i hakparentes
     }
     if (!delarna.length) delarna.push(Object.assign({ namn: null, titel: null, text: [] }, gemensam, { text: [] }));
+    // raderna som är bilder ([bild: …], M3 2 och 7a): bilden är färdighetens bildmarkör, med delens bokstav om fler delar har
+    // sådana rader (ÖM3-F2 → ÖM3-F2a och ÖM3-F2b)
+    const arBild = c => /^\[bild: /i.test(c[0] || '');
+    const bildDelar = delarna.filter(x => (x.tabell || []).some(arBild));
     // en del ärver det gemensamma (kolumnerna, ordbanken …) och har instruktionen först
     const ut = [];
-    delarna.forEach(dd => {
+    delarna.forEach((dd, di) => {
+      // en del utan fråga, när färdigheten inte har någon gemensam (M3 5b: bara ”Kolumner: …”), har frågan från delen före
+      if (dd.namn && !dd.text.length && !gemensam.text.length && di && delarna[di - 1].text.length) dd.text = delarna[di - 1].text.slice();
       const del = Object.assign({}, gemensam, dd, { text: dd.text });
       const tab = (del.tabell && del.tabell.length ? del.tabell : gemensam.tabell || []).filter(c => !c.every(x => /^:?-+:?$/.test(x)));
-      const huvud = tab[0] || [], kropp = tab.slice(1).map(c => utanArtal ? [c[0].replace(/\s*\([^)]*\d[^)]*\)$/, ''), ...c.slice(1)] : c);
+      let huvud = tab[0] || [], kropp = tab.slice(1).map(c => utanArtal ? [c[0].replace(/\s*\([^)]*\d[^)]*\)$/, ''), ...c.slice(1)] : c);
+      if (kropp.some(arBild)) {
+        kolla(bildmarkor && kropp.every(arBild), `färdighet ${nr}: rader med [bild: …] behöver en Bildmarkör, och alla rader ska vara bilder`);
+        const kod = (bildmarkor || 'ÖM?') + (bildDelar.length > 1 ? del.namn.replace(/^\d+/, '') : '');
+        const etikett = c => /låda/i.test(c[0]) ? 'Låda' : 'Bild', beskr = c => c[0].replace(/^\[bild: /i, '').replace(/\]$/, '');
+        del.bild = { kod, beskrivning: kropp.map((c, k) => `${etikett(c)} ${k + 1}: ${beskr(c)}.`).join(' ') + (bildtext ? ' ' + bildtext : '') };
+        kropp = kropp.map((c, k) => [`${etikett(c)} ${k + 1}`, ...c.slice(1)]);
+      }
       const id = `${o.prefix}-f${bokNamn(del.namn) || bokNr}`;
       const blocks = [];
       const uppg = [];
@@ -272,6 +308,23 @@ function lasFardigheter(o, md) {
           { text: stil(c[0]), alternativ: del.rad1, svar: del.rad1.findIndex(x => lika(x, c[1])) },
           { text: stil(del.rad2.text), alternativ: del.rad2.alt, svar: del.rad2.alt.findIndex(x => lika(x, c[2])) }]);
         uppg.push({ typ: 'uppgift', id, slag: 'flerval', rader });
+      } else if (del.luckrad) {
+        // lucktext (M3 10): ”[lucka] + [lucka] → [lucka]” med facit ”Rätt: C + O₂ → CO₂”, en rad per lucka (motorn har ett
+        // fält per rad) med texten mellan luckorna efter fältet. Svaren godkänns också med vanliga siffror (O2), som eleven
+        // skriver på tangentbordet. Ordbanken står i det gemensamma.
+        const bit = del.luckrad.split('[lucka]'), esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const mm = (del.luckRatt || '').match(new RegExp('^' + bit.map(x => esc(x.trim())).join('\\s*(.+?)\\s*') + '$'));
+        kolla(mm, `färdighet ${nr}: facit ”${del.luckRatt}” passar inte luckorna ”${del.luckrad}”`);
+        const svar = mm ? mm.slice(1) : [], siffror = x => x.replace(/[₀-₉]/g, c => String(c.charCodeAt(0) - 0x2080));
+        kolla(svar.every(x => (del.ordbank || []).includes(x)), `färdighet ${nr}: ett svar står inte i ordbanken`);
+        uppg.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: del.ordbank || [], rader: svar.map((x, k) => ({
+          fore: k ? '' : bit[0].trim(), efter: bit[k + 1].trim(), svar: [...new Set([x, siffror(x)])] })) });
+      } else if (del.rattBokstav) {
+        // flerval där bilden har alternativen A–D (M3 8b): frågan är delens sista stycke
+        const bokst = del.bild ? [...del.bild.beskrivning.matchAll(/(?:^|\. )([A-E]): /g)].map(x => x[1]) : [];
+        kolla(bokst.length >= 2 && bokst.includes(del.rattBokstav), `färdighet ${nr}: bilden saknar alternativen eller det rätta ${del.rattBokstav}`);
+        const fraga = (del.text.length ? del.text : gemensam.text).pop() || '';
+        uppg.push({ typ: 'uppgift', id, slag: 'flerval', rader: [{ text: stil(fraga), alternativ: bokst, svar: bokst.indexOf(del.rattBokstav) }] });
       } else if (del.alternativ) {
         // ett flerval med en rad: frågan är det sista stycket, och det står bara i raden
         const ratt = del.alternativ.find(x => / \(rätt\)$/.test(x)), alt = del.alternativ.map(x => x.replace(/ \(rätt\)$/, ''));
@@ -300,7 +353,7 @@ function lasFardigheter(o, md) {
         uppg.push(Object.assign({ typ: 'uppgift', id, slag: 'kryss', kolumner: del.kolumner },
           { rader: kropp.map(c => ({ text: stil(c[0]), svar: del.kolumner.findIndex(x => lika(x, c[1])) })) }));
       } else kolla(false, `färdighet ${del.namn || nr}: okänd form (inga kolumner, inget begrepp, inga ord)`);
-      uppg.forEach(u => (u.rader || []).forEach((r, k) => kolla(r.svar >= 0, `färdighet ${del.namn || nr}: rad ${k + 1} saknar ett rätt svar som står bland alternativen`)));
+      uppg.filter(u => u.slag !== 'lucktext').forEach(u => (u.rader || []).forEach((r, k) => kolla(r.svar >= 0, `färdighet ${del.namn || nr}: rad ${k + 1} saknar ett rätt svar som står bland alternativen`)));
       // dela (o.dela): en del per bit, med samma instruktion
       const n = (o.dela[nr] || []).slice().sort((a, b) => a - b);
       let bitar = [{ namn: bokNamn(del.namn), uppg }];
@@ -310,7 +363,10 @@ function lasFardigheter(o, md) {
         bitar = gr.slice(0, -1).map((fran, i) => ({ namn: `${bokNr}${String.fromCharCode(97 + i)}`,
           uppg: [Object.assign({}, u, { id: `${o.prefix}-f${bokNr}${String.fromCharCode(97 + i)}`, rader: u.rader.slice(fran, gr[i + 1]) })] }));
       }
-      bitar.forEach(b => ut.push({ namn: b.namn, titel: del.titel, text: [...gemensam.text, ...del.text], gemensam: gemensam.text.length, bild: del.bild, uppg: b.uppg }));
+      const gem = dd.egenRam ? gemensam.text.filter(t => /^\*Fördjupning\*$/.test(t)) : gemensam.text;
+      // (formelIRubrik: delens egen text är bara en formel – den står i underrubriken i stället)
+      const iRubrik = (o.formelIRubrik || []).includes(nr) && del.namn && !del.titel && del.text.length === 1 && /^[A-Za-z₀-₉0-9 +]+→[A-Za-z₀-₉0-9 +]+$/.test(del.text[0]);
+      bitar.forEach(b => ut.push({ namn: b.namn, titel: iRubrik ? del.text[0] : del.titel, text: [...gem, ...(iRubrik ? [] : del.text)], gemensam: gem.length, bild: del.bild, uppg: b.uppg }));
     });
     const block = [];
     ut.forEach((b, i) => {
@@ -435,8 +491,8 @@ for (const o of OVA) {
     r.saknadeBilder.forEach(x => kolla(false, `bokfrågorna: bilden ${x} saknas`));
     bocker.bokfragor = hogstadiet(r.avsnitt);
   }
-  // NP-liknande frågorna
-  {
+  // NP-liknande frågorna (np: null – källan saknas än – ger ingen bok)
+  if (o.np) {
     const r = byggPlugg(t, { md: deluppgifter(fs.readFileSync(lev(o.np), 'utf8').replace(/\r\n/g, '\n')), kalla: lev(o.np), prefix: `${o.prefix}-np` });
     r.saknadeBilder.forEach(x => kolla(false, `NP-liknande: bilden ${x} saknas`));
     bocker.np = hogstadiet(r.avsnitt);
@@ -444,7 +500,8 @@ for (const o of OVA) {
   fel.push(...pluggFel.splice(0));
 
   // böckerna
-  for (const d of DELAR) {
+  const delarna = DELAR.filter(d => o[d.kalla]);
+  for (const d of delarna) {
     const json = JSON.stringify({ avsnitt: bocker[d.kalla] }, null, 1);
     skrivFil(path.join(o.mapp, 'innehall', d.id + '.js'), `/* GENERERAD av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/${o.lev}/${o[d.kalla]} – skriv inte i den här filen för hand.
  * ${d.titel} på Öva-sidan: övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar), formelfacket i
@@ -475,7 +532,7 @@ Bok.delkapitel({
   // Korten efter Begreppskort (Joachim 2026-12-29). id:n är nycklarna för det eleven sparat – byt dem aldrig.
   // Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
-${DELAR.map(d => `    { id: 'ova-${o.kod}-${d.id}', titel: ${q(d.titel)}, fil: 'innehall/${d.id}.js' }`).join(',\n')}
+${delarna.map(d => `    { id: 'ova-${o.kod}-${d.id}', titel: ${q(d.titel)}, fil: 'innehall/${d.id}.js' }`).join(',\n')}
   ],
   hjalpmedel: {}
 });
@@ -489,7 +546,7 @@ ${DELAR.map(d => `    { id: 'ova-${o.kod}-${d.id}', titel: ${q(d.titel)}, fil: '
     _kommentar: `Begreppskorten på Öva-sidan för ${info.titel}. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/${o.lev}/${o.begreppskort} – ändra inte här.`,
     begreppskort: begrepp, modellkort: [] }, null, 1) + '\n', utfall);
   skrivFil(path.join(o.mapp, 'begreppskort.html'), BEGREPP_MALL(kapNamn, info.nummer, info.titel, o.kod), utfall);
-  const antal = [`Begreppskort ${begrepp.length}`, ...DELAR.map(d => `${d.titel} ${bocker[d.kalla].length}`)].join(', ');
+  const antal = [`Begreppskort ${begrepp.length}`, ...delarna.map(d => `${d.titel} ${bocker[d.kalla].length}`)].join(', ');
   utfall.push(`${o.kap}/${o.dk}: ${antal} → ${path.relative(ROT, o.mapp).replace(/\\/g, '/')}/`);
 }
 

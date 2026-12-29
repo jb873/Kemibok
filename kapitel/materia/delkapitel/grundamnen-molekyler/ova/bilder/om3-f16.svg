@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160" role="img" aria-labelledby="t">
+  <title id="t">Två strukturformler. Vänster etanol: H–C–C–O–H med två väteatomer på varje kolatom. Höger dimetyleter: H–C–O–C–H med två väteatomer på varje kolatom.</title>
+  <g data-strukturformel="1" data-amne="etanol">
+  <line x1="50.64" y1="59.88" x2="67.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-1"/>
+  <line x1="84.64" y1="59.88" x2="101.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-2"/>
+  <line x1="118.64" y1="59.88" x2="135.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="2-3"/>
+  <line x1="152.64" y1="59.88" x2="169.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="3-4"/>
+  <line x1="76" y1="51.24" x2="76" y2="34.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-5"/>
+  <line x1="76" y1="68.52" x2="76" y2="85.24" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-6"/>
+  <line x1="110" y1="51.24" x2="110" y2="34.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="2-7"/>
+  <line x1="110" y1="68.52" x2="110" y2="85.24" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="2-8"/>
+  <text x="42" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="76" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="C">C</text>
+  <text x="110" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="C">C</text>
+  <text x="144" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="O">O</text>
+  <text x="178" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="76" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="76" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="110" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="110" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  </g>
+  <g data-strukturformel="1" data-amne="dimetyleter">
+  <line x1="270.64" y1="59.88" x2="287.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-1"/>
+  <line x1="304.64" y1="59.88" x2="321.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-2"/>
+  <line x1="338.64" y1="59.88" x2="355.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="2-3"/>
+  <line x1="372.64" y1="59.88" x2="389.36" y2="59.88" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="3-4"/>
+  <line x1="296" y1="51.24" x2="296" y2="34.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-5"/>
+  <line x1="296" y1="68.52" x2="296" y2="85.24" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-6"/>
+  <line x1="364" y1="51.24" x2="364" y2="34.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="3-7"/>
+  <line x1="364" y1="68.52" x2="364" y2="85.24" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="3-8"/>
+  <text x="262" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="296" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="C">C</text>
+  <text x="330" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="O">O</text>
+  <text x="364" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="C">C</text>
+  <text x="398" y="66" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="296" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="296" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="364" y="32" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="364" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-atomtecken="H">H</text>
+  </g>
+  <text x="110" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-namn="etanol">etanol</text>
+  <text x="330" y="146" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-namn="dimetyleter">dimetyleter</text>
+</svg>

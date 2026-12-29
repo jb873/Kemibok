@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-labelledby="t">
+  <title id="t">Ammoniak på fyra sätt. Bild 1: en blå kula med tre vita, pinnar emellan. Bild 2: en blå kula med tre vita som går in i varandra. Bild 3: formeln N H 3. Bild 4: N i mitten med streck till tre H.</title>
+  <g data-molekyl="NH3" data-bild="1">
+    <line class="pinne" x1="55" y1="38" x2="25.66" y2="54.94" stroke="#8A8A8A" stroke-width="4.2" stroke-linecap="round"/>
+    <line class="pinne" x1="55" y1="38" x2="84.34" y2="54.94" stroke="#8A8A8A" stroke-width="4.2" stroke-linecap="round"/>
+    <line class="pinne" x1="55" y1="38" x2="55" y2="71.88" stroke="#8A8A8A" stroke-width="4.2" stroke-linecap="round"/>
+    <circle class="atom" data-atom="N" cx="55" cy="38" r="13.3" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="H" cx="25.66" cy="54.94" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="H" cx="84.34" cy="54.94" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="H" cx="55" cy="71.88" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+  </g>
+  <g data-molekyl="NH3" data-kalott="1" data-bild="2">
+    <circle class="atom" data-atom="H" cx="152.63" cy="49.14" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="H" cx="177.37" cy="49.14" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="H" cx="165" cy="56.29" r="8.68" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+    <circle class="atom" data-atom="N" cx="165" cy="42" r="13.3" fill="#3D6BA8" stroke="#2d4a35" stroke-width="1.2" data-i="NH3"/>
+  </g>
+  <text x="275" y="55" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" data-bild="3" data-formel="NH3">NH<tspan font-size="0.7em" dy="5.72">3</tspan></text>
+  <g data-strukturformel="1" data-bild="4">
+  <line x1="375.88" y1="41.54" x2="364.12" y2="41.54" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-1"/>
+  <line x1="394.12" y1="41.54" x2="405.88" y2="41.54" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-2"/>
+  <line x1="385" y1="50.66" x2="385" y2="62.42" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-3"/>
+  <text x="385" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="N">N</text>
+  <text x="355" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="415" y="48" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="385" y="78" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="H">H</text>
+  </g>
+  <text x="55" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="1">Bild 1</text>
+  <text x="165" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="2">Bild 2</text>
+  <text x="275" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="3">Bild 3</text>
+  <text x="385" y="114" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-etikett="4">Bild 4</text>
+</svg>

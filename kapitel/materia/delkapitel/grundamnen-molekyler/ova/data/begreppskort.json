@@ -1,0 +1,212 @@
+{
+ "titel": "Grundämnen, molekyler och kemiska föreningar",
+ "delkapitel": "grundamnen-molekyler",
+ "kort_totalt": 29,
+ "_kommentar": "Begreppskorten på Öva-sidan för Grundämnen, molekyler och kemiska föreningar. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/grundamnen-molekyler/flipcards-grundamnen-molekyler-v1.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Molekyl",
+   "svar": "Två eller flera atomer som sitter ihop. En syrgasmolekyl består av två syreatomer."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Grundämne",
+   "svar": "Ett ämne som bara består av ett atomslag, till exempel syrgas eller järn."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kemisk förening",
+   "svar": "Ett ämne som innehåller minst två olika atomslag, till exempel vatten och koldioxid."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Proportion",
+   "svar": "Förhållandet mellan antalen atomer av olika atomslag. I en kemisk förening är proportionerna alltid desamma."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Modifikation",
+   "svar": "En av flera former som ett grundämne kan ha. Syrgas och ozon är två modifikationer av syre."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Ozon",
+   "svar": "En modifikation av syre med tre syreatomer i molekylen. Det är ett annat ämne än syrgas, med andra egenskaper."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Metall",
+   "svar": "Ett grundämne som leder elektrisk ström och värme bra och har metallglans. Ungefär tre fjärdedelar av grundämnena är metaller."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Icke-metall",
+   "svar": "Ett grundämne som oftast leder ström och värme dåligt och saknar metallglans. Fasta icke-metaller är ofta spröda."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Halvmetall",
+   "svar": "Ett grundämne med egenskaper mellan metallernas och icke-metallernas, till exempel kisel."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kemisk beteckning",
+   "svar": "En internationell förkortning för ett grundämne med en eller två bokstäver, där den första är stor."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Metallglans",
+   "svar": "Den glans som metaller har, till exempel en putsad silversked."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Spröd",
+   "svar": "Ett sprött ämne spricker eller går sönder när man slår på det. Många fasta icke-metaller är spröda."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Grafit",
+   "svar": "En form av grundämnet kol som finns i blyertspennor. Grafit är ett undantag bland icke-metallerna, eftersom den leder elektrisk ström."
+  },
+  {
+   "id": "k2-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Halvledare",
+   "svar": "Ett ämne som leder ström dåligt vid rumstemperatur men bättre när det blir varmare, som kisel."
+  },
+  {
+   "id": "k2-b9",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Dopning",
+   "svar": "Att tillsätta små mängder av ett annat ämne till kisel för att ändra hur det leder ström. Så byggs transistorer."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kemisk bindning",
+   "svar": "Det som håller ihop atomerna i en molekyl. I en pinn-kul-modell visas den som en pinne."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Pinn-kul-modell",
+   "svar": "En modell där atomerna visas som kulor och bindningarna som pinnar mellan dem."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kalottmodell",
+   "svar": "En modell där atomerna visas som kulor som går in i varandra. Den visar atomernas storlek och hur nära de sitter."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Summaformel",
+   "svar": "En formel som visar vilka atomslag som finns i en molekyl och hur många atomer det finns av varje slag."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Strukturformel",
+   "svar": "En formel där varje atom skrivs med sin kemiska beteckning och varje bindning med ett streck. Den visar hur atomerna sitter ihop."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Räkneord",
+   "svar": "Grekiska ord i kemiska namn som visar antalet atomer: mono betyder ett, di två, tri tre, tetra fyra och penta fem."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Isomer",
+   "svar": "Ämnen med samma summaformel men olika struktur. Atomerna sitter ihop på olika sätt, och därför har ämnena olika egenskaper."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Tetraeder",
+   "svar": "En pyramid med fyra lika sidor. I metan sitter väteatomerna i en tetraeders hörn."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Balansera",
+   "svar": "Att skriva tal framför formlerna så att det finns lika många atomer av varje slag på båda sidor om pilen. Det kallas också att stämma av formeln."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Koefficient",
+   "svar": "Ett tal framför en formel i en reaktionsformel. Koefficienten gäller hela formeln."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Formelmassa",
+   "svar": "Summan av massorna för alla atomer i en kemisk formel, räknad i u."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Brandtriangeln",
+   "svar": "De tre saker som behövs för att något ska brinna: bränsle, syrgas och värme. De ritas som hörnen i en triangel."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Flampunkt",
+   "svar": "Den lägsta temperatur där en vätska avger så mycket gas att gasen kan tändas av en låga eller gnista."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Antändningstemperatur",
+   "svar": "Den temperatur där ett ämne börjar brinna av sig självt, utan låga eller gnista."
+  }
+ ],
+ "modellkort": []
+}
