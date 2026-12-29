@@ -93,7 +93,12 @@
 .bb-strukturer { display: inline-flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: center; justify-content: flex-end; }
 .bb-struktur-stor .bb-strukturer { justify-content: center; color: var(--black); }
 .bb-strukturer svg { display: block; max-width: 100%; height: auto; font-family: var(--text); }
-.bb-avl-struktur { align-items: center; }
+/* avläsningen som i skisserna: etiketten liten över värdet */
+.bb-avlasning { gap: .55rem; }
+.bb-avlasning .bv-avl-rad { display: block; }
+.bb-avlasning .bv-avl-rad dt { font-size: .95rem; }
+.bb-avlasning .bv-avl-rad dd { text-align: left; font-size: 1.12rem; line-height: 1.35; }
+.bb-avlasning .bb-strukturer { justify-content: flex-start; }
 
 /* Övningssidan (ova.html): som elevbokens sida, och inbäddad i fliken Öva bara verktygen */
 main.sida.ova-sida { max-width: 1180px; }

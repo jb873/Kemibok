@@ -32,6 +32,9 @@
   // första. Kol som ett kors (som metan i Materias figurer), kväve tre åt olika håll, syre vinklat som vattnet i
   // Materias bilder (H–O–H nedåt, 104,5°).
   const FORST = { C: 0, N: 150, O: 142.25, H: 0, Cl: 0 };
+  // När alla grannar är ändatomer (bara bundna hit) ställs de som i läroböckerna: en granne vågrätt (O=O som i skiss c),
+  // vatten vinklat nedåt som i Materias figurer, ammoniak som ett Y, metan som ett kors.
+  const STJARNA = { 1: [0], 2: { O: [142.25, 37.75], N: [142.25, 37.75], def: [0, 180] }, 3: { N: [150, 30, 270], def: [0, 180, 90] }, 4: { def: [0, 180, 90, 270] } };
   const SEDAN = { C: [180, 90, 270], N: [-120, 120], O: [-104.5] };
 
   const h = (tag, attr, ...barn) => {
@@ -85,7 +88,7 @@
     const besked = h('p', { class: 'bv-besked', 'aria-live': 'polite' });
     const mitt = h('div', { class: 'bv-mitt' }, svg, under, besked);
 
-    const lista = h('dl', { class: 'bv-avlasning' });
+    const lista = h('dl', { class: 'bv-avlasning bb-avlasning' });
     const not = h('p', { class: 'bv-not' }, 'Avläsningen visas när uppdraget är klart.');
     const kontrollera = h('button', { type: 'button', class: 'bv-kontrollera', onclick: () => tryckKontrollera() }, 'Kontrollera');
     const hoger = h('div', { class: 'bv-panel bv-hoger' }, h('h3', { class: 'bv-avlasning-rubrik' }, 'Avläsning'), lista, not, kontrollera);
@@ -127,6 +130,16 @@
       }
       return iRutan(bast, RK[t]);
     }
+    function stjarna(i) {
+      const l = st.lage, a = l.atomer[i], bi = L.bindningarTill(l, i), gr = bi.map(b => L.granne(b, i));
+      if (!gr.every(k => L.bindningarTill(l, k).length === 1)) return;
+      const v = STJARNA[gr.length], vinklar = Array.isArray(v) ? v : v && (v[a.t] || v.def);
+      if (!vinklar) return;
+      const ny = gr.map((k, n) => { const d = bindLangd(a.t, l.atomer[k].t, bi[n].n); return { x: r2(a.x + d * Math.cos(rad(vinklar[n]))), y: r2(a.y + d * Math.sin(rad(vinklar[n]))) }; });
+      // (bara om de nya platserna är fria och ryms)
+      if (ny.some((p, n) => utanfor(p, RK[l.atomer[gr[n]].t]) || krock(p, l.atomer[gr[n]].t, [i].concat(gr), false))) return;
+      gr.forEach((k, n) => { l.atomer[k].x = ny[n].x; l.atomer[k].y = ny[n].y; });
+    }
     function bredvid(i, t) {
       const a = st.lage.atomer[i], d = radie(a.t, true) + radie(t, true) + 26;
       for (const g of [0, 180, 90, 270, 45, 135, 225, 315]) { const p = { x: a.x + d * Math.cos(rad(g)), y: a.y + d * Math.sin(rad(g)) };
@@ -143,7 +156,7 @@
         const kov = !metall && !jon() && !L.ATOMSLAG[l.atomer[i].t].metall;
         p = kov ? bundenPlats(i, t) : bredvid(i, t);
         l.atomer.push({ t, x: r2(p.x), y: r2(p.y) });
-        if (kov) l.bindningar.push({ a: i, b: l.atomer.length - 1, n: 1 });
+        if (kov) { l.bindningar.push({ a: i, b: l.atomer.length - 1, n: 1 }); stjarna(i); }
       } else {
         p = friPlats(t);
         l.atomer.push({ t, x: r2(p.x), y: r2(p.y) });
@@ -301,14 +314,14 @@
       const avl = L.avlasning(st.lage, { valdAtom: st.vald });
       if (visas) {
         lista.replaceChildren(...avl.rader.map(([k, v]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') }, h('dt', null, k),
-          h('dd', null, k === 'Strukturformel' ? strukturer(avl, 0.42, 15) : String(v).split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
+          h('dd', null, k === 'Strukturformel' ? strukturer(avl, 0.5, 15) : String(v).split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
       } else {
         lista.replaceChildren(...['Bindning', 'Formel', 'Elektronpar', 'Formelmassa'].map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
       }
       not.hidden = visas;
       const delar = [];
       if (avl.typ === 'kovalent' && visas && st.lage.bindningar.length) {
-        delar.push(h('div', { class: 'bb-struktur-stor' }, strukturer(avl, 0.62, 22)));
+        delar.push(h('div', { class: 'bb-struktur-stor' }, strukturer(avl, 0.8, 22)));
         if (avl.beskrivning) delar.push(h('p', { class: 'bb-undertext' }, avl.beskrivning));
       } else if (avl.typ === 'jon' && visas && avl.klart) {
         delar.push(h('p', { class: 'bb-undertext' }, '+ och − dras till varandra: jonbindning'), h('p', { class: 'bb-formel-stor' }, avl.formel));
@@ -339,8 +352,23 @@
       return ut;
     }
 
+    // Vyn: bygget förstorat, minst 300 enheter brett (som skisserna med en molekyl), hela ytan när bygget är stort.
+    // Medan en atom eller elektron dras står vyn still.
+    const VYMIN = 300;
+    function vy() {
+      const l = st.lage, j = jon();
+      if (!l.atomer.length) { const w0 = VYMIN, h0 = w0 * H / W; return [(W - w0) / 2, (H - h0) / 2, w0, h0]; }
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      l.atomer.forEach(a => { const r = radie(a.t, j) + 14; x0 = Math.min(x0, a.x - r); x1 = Math.max(x1, a.x + r); y0 = Math.min(y0, a.y - r); y1 = Math.max(y1, a.y + r + (j ? 34 : 0)); });
+      let w = Math.max(x1 - x0, VYMIN), hh = Math.max(y1 - y0, VYMIN * H / W);
+      if (w / hh > W / H) hh = w * H / W; else w = hh * W / H;
+      if (w >= W) return [0, 0, W, H];
+      const cx = Math.max(w / 2, Math.min(W - w / 2, (x0 + x1) / 2)), cy = Math.max(hh / 2, Math.min(H - hh / 2, (y0 + y1) / 2));
+      return [cx - w / 2, cy - hh / 2, w, hh].map(r2);
+    }
     function ritaBygge(b, visas) {
       const l = st.lage, j = jon();
+      if (!(st.drag && st.drag.drar)) svg.setAttribute('viewBox', vy().join(' '));
       svg.replaceChildren();
       svg.setAttribute('aria-label', l.atomer.length ? `Bygget: ${l.atomer.map(a => L.ATOMSLAG[a.t].namn).join(', ')}` : 'Bygget är tomt');
       const rodAtom = b && b.ratt === false && b.atom !== undefined ? b.atom : -1, rodBindning = b && b.ratt === false && b.bindning !== undefined ? b.bindning : -1;
@@ -406,7 +434,7 @@
         pos.push({ sk, grund });
       });
       // var varje elektron i valensskalet står: mottagna närmast givaren, lämnade platser närmast mottagaren
-      const spok = [], mottagna = l.atomer.map(() => []);
+      const spok = [], lamnad = {}, mottagna = l.atomer.map(() => []);
       l.overforingar.forEach((o, k) => mottagna[o.till].push(k));
       const givna = l.atomer.map(() => []); l.overforingar.forEach((o, k) => givna[o.fran].push(k));
       l.atomer.forEach((a, i) => {
@@ -441,7 +469,7 @@
           vinklar.forEach((g, q) => { if (vDiff(g, g0) < vDiff(vinklar[bi], g0)) bi = q; });
           const g = vinklar.splice(bi, 1)[0], x = a.x + R * Math.cos(rad(g)), yy = a.y + R * Math.sin(rad(g));
           svg.append(s('circle', { cx: r2(x), cy: r2(yy), r: ER, fill: 'none', stroke: F.guld, 'stroke-width': 1.2, 'stroke-dasharray': '2 2' }));
-          const sp = spok.find(q => q.k === k); if (sp) sp.fran = { x, y: yy }; });
+          lamnad[k] = { x, y: yy }; });
         svg.append(karna(a, i));
         if (visas) {
           const p = L.avlasning(l).partiklar[i], R0 = RJ[grund.length - 1];
@@ -450,7 +478,7 @@
         }
       });
       // bågarna: från platsen elektronen lämnade, över, till platsen den kom till
-      spok.forEach(q => { if (!q.fran) return; const mx = (q.fran.x + q.till.x) / 2, my = Math.min(q.fran.y, q.till.y) - 60;
+      spok.forEach(q => { q.fran = lamnad[q.k]; if (!q.fran) return; const mx = (q.fran.x + q.till.x) / 2, my = Math.min(q.fran.y, q.till.y) - 60;
         svg.prepend(s('path', { d: `M${r2(q.fran.x)} ${r2(q.fran.y)}Q${r2(mx)} ${r2(my)} ${r2(q.till.x)} ${r2(q.till.y)}`, fill: 'none', stroke: F.guld, 'stroke-width': 2, 'stroke-dasharray': '6 5' })); });
       // en elektron som dras
       if (st.drag && st.drag.spok) svg.append(elektron(st.drag.spok.x, st.drag.spok.y, F.guld));
