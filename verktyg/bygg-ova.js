@@ -16,7 +16,8 @@ const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
 const KOLL = process.argv.includes('--koll');
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
-const VERKTYG = [{ id: 'atombyggaren', namn: 'Atombyggaren', js: ['atombyggaren-logik.js', 'atombyggaren.js'] }];
+const VERKTYG = [{ id: 'atombyggaren', namn: 'Atombyggaren', js: ['atombyggaren-logik.js', 'atombyggaren.js'] },
+  { id: 'bindningsbyggaren', namn: 'Bindningsbyggaren', js: ['bindningsbyggaren-logik.js', 'bindningsbyggaren.js'] }];
 
 let skrivna = 0, skiljer = 0;
 const fel = [];

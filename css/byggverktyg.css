@@ -71,6 +71,30 @@
   .bv-kontrollera { align-self: stretch; }
 }
 
+/* Bindningsbyggaren (js/byggverktyg/bindningsbyggaren.js): samma ram och fält som Atombyggaren. Atomknapparna som i
+ * skisserna (bokstaven i en ram med protonens röda kant), bygget i mitten, och under det strukturformeln och en rad text.
+ * Atomernas färger (CPK) sätts i ritningen, inte här. */
+.bb-ladan { display: grid; grid-template-columns: repeat(4, minmax(44px, 1fr)); gap: .45rem; }
+.bb-atomknapp { min-height: 44px; border-radius: 4px; border: 1.5px solid #C64B3A; background: transparent; color: var(--black);
+  font: 400 1.15rem/1 var(--text); cursor: pointer; touch-action: manipulation; }
+.bb-atomknapp:hover { background: rgba(198, 75, 58, .07); }
+.bb-hjalprad { display: block; }
+.bb-hjalprad + .bb-hjalprad { margin-top: .35rem; }
+.bb-verktyg { display: flex; gap: .4rem; flex-wrap: wrap; }
+.bb-bygge { display: block; width: 100%; height: auto; aspect-ratio: 520 / 380; flex: 0 0 auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+.bb-bygge .bb-atom, .bb-bygge .bb-par, .bb-bygge .bb-elektron-drag, .bb-bygge [data-tillbaka] { cursor: pointer; outline: none; }
+.bb-bygge .bb-atom:focus-visible circle:nth-child(2), .bb-bygge .bb-par:focus-visible circle:first-child { stroke: var(--fokus); stroke-width: 3; }
+.bb-tecken { font-family: var(--text); font-weight: 600; }
+.bb-jonnamn { font-family: var(--text); font-size: 16px; fill: var(--black); }
+.bb-jonskal { font-family: var(--text); font-size: 14px; fill: var(--dampad); }
+.bb-under { display: flex; flex-direction: column; align-items: center; gap: .3rem; min-height: 1.6rem; color: var(--black); }
+.bb-undertext { margin: 0; font-size: 1rem; color: var(--dampad); text-align: center; }
+.bb-formel-stor { margin: 0; font-size: 1.8rem; }
+.bb-strukturer { display: inline-flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: center; justify-content: flex-end; }
+.bb-struktur-stor .bb-strukturer { justify-content: center; color: var(--black); }
+.bb-strukturer svg { display: block; max-width: 100%; height: auto; font-family: var(--text); }
+.bb-avl-struktur { align-items: center; }
+
 /* Övningssidan (ova.html): som elevbokens sida, och inbäddad i fliken Öva bara verktygen */
 main.sida.ova-sida { max-width: 1180px; }
 .ova-del + .ova-del { margin-top: 2rem; }

@@ -1,0 +1,123 @@
+{
+  "verktyg": "bindningsbyggaren",
+  "delkapitel": "M3",
+  "besked": {},
+  "uppdrag": [
+    {
+      "id": "m3-3-1", "delkapitel": "M3", "fardighet": 3,
+      "text": "Bygg en molekyl med formeln H₂O.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O"] } }],
+      "besked": { "inte-fullt": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom.",
+        "formel": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom." },
+      "facit": "H₂O har två väteatomer och en syreatom.",
+      "facitLage": [{ "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H"], "bindningar": [[0, 1]] }, "kod": "inte-fullt" },
+        { "steg": 0, "lage": { "atomer": ["O", "O", "H", "H"], "bindningar": [[0, 1], [0, 2], [1, 3]] }, "kod": "formel" }]
+    },
+    {
+      "id": "m3-3-2", "delkapitel": "M3", "fardighet": 3,
+      "text": "Bygg CH₄. Hur många atomer har molekylen sammanlagt?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["CH4"] } }],
+      "besked": { "inte-fullt": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom.",
+        "formel": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom." },
+      "facit": "CH₄ har en kolatom och fyra väteatomer, fem atomer sammanlagt.",
+      "facitLage": [{ "atomer": ["C", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["C", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3]] }, "kod": "inte-fullt" }]
+    },
+    {
+      "id": "m3-3-3", "delkapitel": "M3", "fardighet": 3,
+      "text": "Bygg NH₃ och CH₄. Vilken har flest väteatomer?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["NH3", "CH4"] } }],
+      "besked": { "inte-fullt": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom.",
+        "formel": "Siffran efter H visar antalet väteatomer. Står det ingen siffra är det en atom." },
+      "facit": "NH₃ har tre väteatomer och CH₄ fyra. CH₄ har flest.",
+      "facitLage": [{ "atomer": ["N", "H", "H", "H", "C", "H", "H", "H", "H"],
+        "bindningar": [[0, 1], [0, 2], [0, 3], [4, 5], [4, 6], [4, 7], [4, 8]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["N", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3]] }, "kod": "formel" }]
+    },
+    {
+      "id": "m3-8-1", "delkapitel": "M3", "fardighet": 8,
+      "text": "Bygg vatten. Hur många bindningar har syreatomen?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O"] } }],
+      "facit": "Syreatomen har två bindningar, en till varje väteatom: H–O–H.",
+      "facitLage": [{ "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3]] }, "kod": "fullt" },
+        { "steg": 0, "lage": { "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [1, 2]] }, "kod": "H-for-manga" }]
+    },
+    {
+      "id": "m3-8-2", "delkapitel": "M3", "fardighet": 8,
+      "text": "Bygg metan.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["CH4"] } }],
+      "facit": "Metan, CH₄: kolatomen har fyra bindningar, en till varje väteatom.",
+      "facitLage": [{ "atomer": ["C", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["C", "H", "H"], "bindningar": [[0, 1], [0, 2]] }, "kod": "inte-fullt" },
+        { "steg": 0, "lage": { "atomer": ["C", "H", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5]] }, "kod": "fullt" }]
+    },
+    {
+      "id": "m3-8-3", "delkapitel": "M3", "fardighet": 8,
+      "text": "Bygg ammoniak.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["NH3"] } }],
+      "facit": "Ammoniak, NH₃: kväveatomen har tre bindningar, en till varje väteatom.",
+      "facitLage": [{ "atomer": ["N", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["N", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4]] }, "kod": "fullt" }]
+    },
+    {
+      "id": "m3-8-4", "delkapitel": "M3", "fardighet": 8,
+      "text": "Bygg en molekyl med formeln H₂O₂ och en med formeln H₂O. Är det samma ämne?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O2", "H2O"] } }],
+      "facit": "Nej. H₂O₂ har en syreatom till: H–O–O–H. Molekylerna har olika formler, och då är det olika ämnen.",
+      "facitLage": [{ "atomer": ["O", "O", "H", "H", "O", "H", "H"], "bindningar": [[0, 1], [0, 2], [1, 3], [4, 5], [4, 6]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H", "H", "O", "H", "H"], "bindningar": [[0, 1], [0, 2], [3, 4], [3, 5]] }, "kod": "formel" }]
+    },
+    {
+      "id": "m3-13-1", "delkapitel": "M3", "fardighet": 13,
+      "text": "Bygg H₂O. Räkna ut formelmassan innan du tittar på avläsningen.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O"] } }],
+      "facit": "Formelmassan för H₂O är 1 + 1 + 16 = 18 u.",
+      "facitLage": [{ "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H"], "bindningar": [[0, 1]] }, "kod": "inte-fullt" }]
+    },
+    {
+      "id": "m3-13-2", "delkapitel": "M3", "fardighet": 13,
+      "text": "Bygg en molekyl med formelmassan 17 u av kväve och väte.",
+      "start": {},
+      "steg": [{ "villkor": { "bara": ["N", "H"], "formelmassa": 17 } }],
+      "besked": { "bara": "Molekylen ska bara innehålla kväve och väte.",
+        "inte-fullt": "Lägg ihop massan för varje atom: väte 1 u, kol 12 u, kväve 14 u, syre 16 u." },
+      "facit": "NH₃: 14 + 3 · 1 = 17 u.",
+      "facitLage": [{ "atomer": ["N", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["N", "N", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [1, 4], [1, 5]] }, "kod": "formelmassa" },
+        { "steg": 0, "lage": { "atomer": ["C", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4]] }, "kod": "bara" }]
+    },
+    {
+      "id": "m3-13-3", "delkapitel": "M3", "fardighet": 13,
+      "text": "Bygg CH₄. Har den större eller mindre formelmassa än vatten?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["CH4"] } }],
+      "facit": "CH₄ har formelmassan 12 + 4 · 1 = 16 u och vatten 18 u. CH₄ har mindre formelmassa.",
+      "facitLage": [{ "atomer": ["C", "H", "H", "H", "H"], "bindningar": [[0, 1], [0, 2], [0, 3], [0, 4]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }, "kod": "formel" }]
+    },
+    {
+      "id": "m3-16-1", "delkapitel": "M3", "fardighet": 16,
+      "text": "Fördjupning: Bygg två olika molekyler med formeln C₂H₆O.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["C2H6O", "C2H6O"], "olika": true } }],
+      "facit": "Etanol, där syreatomen sitter mellan en kolatom och en väteatom, och dimetyleter, där syreatomen sitter mellan de två kolatomerna. Samma summaformel, men atomerna sitter ihop på olika sätt, och då är det två olika ämnen.",
+      "facitLage": [{ "atomer": ["C", "C", "O", "H", "H", "H", "H", "H", "H", "C", "O", "C", "H", "H", "H", "H", "H", "H"],
+        "bindningar": [[0, 1], [1, 2], [2, 8], [0, 3], [0, 4], [0, 5], [1, 6], [1, 7],
+          [9, 10], [10, 11], [9, 12], [9, 13], [9, 14], [11, 15], [11, 16], [11, 17]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["C", "C", "O", "H", "H", "H", "H", "H", "H", "C", "C", "O", "H", "H", "H", "H", "H", "H"],
+        "bindningar": [[0, 1], [1, 2], [2, 8], [0, 3], [0, 4], [0, 5], [1, 6], [1, 7],
+          [9, 10], [10, 11], [11, 17], [9, 12], [9, 13], [9, 14], [10, 15], [10, 16]] }, "kod": "olika" }]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+// bindningsbyggaren.js – Bindningsbyggaren, det andra av byggverktygen i fliken Öva (arbetsorder Byggverktyg,
+// 2026-12-23; Materia-läget). Strukturformelläget för Organisk kemi är en senare order och finns inte här.
+//
+// Monteras på varje <div class="bindningsbyggaren" data-uppdrag="data/bindningsbyggaren.json"> på sidan. Reglerna står
+// i js/byggverktyg/bindningsbyggaren-logik.js (BindningLogik, laddas före den här filen); här finns ritningen och
+// klicken. Uppställningen följer skisserna (Bindningsbyggaren-skiss-a–c), som Atombyggaren: vänster panel med uppdraget
+// och atomerna, mitten med bygget och en rad för besked, höger panel med avläsningen och Kontrollera.
+//   Fritt bygge: avläsningen visas direkt.  Uppdrag: avläsningen är dold (frågetecken) tills uppdraget är klart.
+// Fel spärras inte: beskedet står i raden under bygget och felet markeras i rött (#a8325e).
+//
+// Att bygga (mus och pekskärm):
+//   - Tryck på en atom i rutan: den läggs till. Är en atom vald binds den nya till den (kovalent), annars hamnar den
+//     på en tom plats. Tryck på en atom i bygget för att välja den, på en tom plats för att inte välja någon.
+//   - Dra en atom: släpps den så att skalet går in i en annan atoms skal binds de, annars lossnar den.
+//   - Tryck på ett delat elektronpar: enkel-, dubbel- och trippelbindning i tur och ordning.
+//   - Jonbindning (en metall finns med): alla skal visas. Dra en elektron från en atom till en annan, eller tryck på
+//     elektronen och sedan på atomen. Tryck på en flyttad elektron (guld) för att flytta tillbaka den.
+// Färgerna: atomerna med CPK-färgerna i doc/KOMPONENTER-INNEHALL.md del 9.1 (logiken), elektronerna blå som i
+// Atombyggaren, delade och flyttade elektroner guld #a8822a, fel #a8325e. Inget sparas.
+(function () {
+  'use strict';
+  const L = window.BindningLogik;
+  const NS = 'http://www.w3.org/2000/svg';
+  const F = { elektron: '#3D6BA8', guld: '#a8822a', fel: '#a8325e', skal: '#2d4a35', vald: '#2f5439', text: '#1b2a36' };
+  const W = 520, H = 380;
+  // Kovalent: bara det yttersta skalet. Radien efter perioden (väte mindre, klor större).
+  const RK = { H: 30, C: 44, N: 44, O: 44, Cl: 52, Na: 52, Mg: 52 };
+  // Jonbindning: alla skal
+  const RJ = [20, 36, 52];
+  const KARNA = 13, ER = 5.5;
+  // Riktningarna för bindningarna kring en atom (grader, y nedåt): den första fritt, de följande räknade från den
+  // första. Kol som ett kors (som metan i Materias figurer), kväve tre åt olika håll, syre vinklat som vattnet i
+  // Materias bilder (H–O–H nedåt, 104,5°).
+  const FORST = { C: 0, N: 150, O: 142.25, H: 0, Cl: 0 };
+  const SEDAN = { C: [180, 90, 270], N: [-120, 120], O: [-104.5] };
+
+  const h = (tag, attr, ...barn) => {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attr || {})) {
+      if (v === null || v === undefined || v === false) continue;
+      if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v);
+    }
+    barn.flat().forEach(b => { if (b !== null && b !== undefined && b !== false) e.append(b); });
+    return e;
+  };
+  const s = (tag, attr, text) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attr || {})) e.setAttribute(k, v); if (text !== undefined) e.textContent = text; return e; };
+  const r2 = n => Math.round(n * 100) / 100;
+  const rad = g => g * Math.PI / 180;
+  const vinkel = (a, b) => Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+  const avst = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  const vDiff = (a, b) => { const d = Math.abs(((a - b) % 360 + 540) % 360 - 180); return d; };
+
+  function hamta(url) {
+    return fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(() => new Promise((ja, nej) => {
+      const x = new XMLHttpRequest(); x.open('GET', url);
+      x.onload = () => { try { ja(JSON.parse(x.responseText)); } catch (e) { nej(e); } };
+      x.onerror = () => nej(new Error('kan inte läsa ' + url)); x.send();
+    }));
+  }
+
+  function montera(rot) {
+    const st = { lage: L.lage({}), fritt: true, data: null, i: 0, steg: 0, klar: false, besked: null, vald: null, valdE: null, drag: null };
+
+    // ---------- uppställningen ----------
+    const knappFritt = h('button', { type: 'button', class: 'niva-knapp aktiv', 'aria-pressed': 'true', onclick: () => valjLage(true) }, 'Fritt bygge');
+    const knappUppdrag = h('button', { type: 'button', class: 'niva-knapp', 'aria-pressed': 'false', 'aria-disabled': 'true', onclick: () => valjLage(false) }, 'Uppdrag');
+    const lagen = h('div', { class: 'niva-valjare bv-lagen', role: 'group', 'aria-label': 'Läge' }, knappFritt, knappUppdrag);
+    const rubrik = h('h2', { class: 'bv-rubrik' });
+    const uppdragText = h('div', { class: 'bv-uppdrag' });
+    const ladan = h('div', { class: 'bb-ladan' }, L.LADAN.map(t => h('button', { type: 'button', class: 'bb-atomknapp', 'data-atom': t,
+      'aria-label': `Lägg till en ${L.ATOMSLAG[t].namn}atom`, onclick: () => laggTill(t) }, t)));
+    const hjalp = h('p', { class: 'bv-hjalp' });
+    const knappTaBort = h('button', { type: 'button', class: 'bv-nav-knapp', onclick: () => taBort() }, 'Ta bort atom');
+    const knappTom = h('button', { type: 'button', class: 'bv-nav-knapp', onclick: () => { st.lage = L.lage({}); st.vald = null; st.valdE = null; andrat(); } }, 'Töm');
+    const verktyg = h('div', { class: 'bb-verktyg' }, knappTaBort, knappTom);
+    const knappForra = h('button', { type: 'button', class: 'bv-nav-knapp', onclick: () => gaTill(st.i - 1) }, 'Förra');
+    const knappOm = h('button', { type: 'button', class: 'bv-nav-knapp', onclick: () => gaTill(st.i) }, 'Börja om');
+    const knappNasta = h('button', { type: 'button', class: 'bv-nav-knapp', onclick: () => gaTill(st.i + 1) }, 'Nästa');
+    const nav = h('div', { class: 'bv-nav', hidden: true }, knappForra, knappOm, knappNasta);
+    const vanster = h('div', { class: 'bv-panel bv-vanster' }, uppdragText,
+      h('div', null, h('span', { class: 'bv-etikett' }, 'Atomer'), ladan), hjalp, verktyg, nav);
+
+    const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'bb-bygge', role: 'group', 'aria-label': 'Bygget' });
+    const under = h('div', { class: 'bb-under', 'aria-live': 'polite' });
+    const besked = h('p', { class: 'bv-besked', 'aria-live': 'polite' });
+    const mitt = h('div', { class: 'bv-mitt' }, svg, under, besked);
+
+    const lista = h('dl', { class: 'bv-avlasning' });
+    const not = h('p', { class: 'bv-not' }, 'Avläsningen visas när uppdraget är klart.');
+    const kontrollera = h('button', { type: 'button', class: 'bv-kontrollera', onclick: () => tryckKontrollera() }, 'Kontrollera');
+    const hoger = h('div', { class: 'bv-panel bv-hoger' }, h('h3', { class: 'bv-avlasning-rubrik' }, 'Avläsning'), lista, not, kontrollera);
+
+    rot.replaceChildren(lagen, h('div', { class: 'bv-ram bb-ram' }, rubrik, h('div', { class: 'bv-yta' }, vanster, mitt, hoger)));
+
+    // ---------- mått ----------
+    const jon = () => L.arJon(st.lage);
+    const radie = (t, j) => j ? RJ[L.grundSkal(L.ATOMSLAG[t].Z).length - 1] : RK[t];
+    const bindLangd = (ta, tb, n) => { const ra = RK[ta], rb = RK[tb], o = 0.5 * Math.min(ra, rb) * (1 + 0.35 * (n - 1)); return ra + rb - o; };
+    const iRutan = (p, r) => ({ x: Math.max(r + 2, Math.min(W - r - 2, p.x)), y: Math.max(r + 2, Math.min(H - r - 2, p.y)) });
+    // Krockar platsen med någon annan atom (utom de som räknas upp)?
+    const krock = (p, t, utom, j) => st.lage.atomer.some((a, k) => utom.indexOf(k) < 0 && avst(p, a) < radie(t, j) + radie(a.t, j) - (j ? -10 : 6));
+    const utanfor = (p, r) => p.x < r + 2 || p.x > W - r - 2 || p.y < r + 2 || p.y > H - r - 2;
+
+    function friPlats(t) {
+      const j = jon() || L.ATOMSLAG[t].metall, r = radie(t, j), kand = [];
+      for (let y = r + 4; y <= H - r - 4; y += 12) for (let x = r + 4; x <= W - r - 4; x += 12) kand.push({ x, y });
+      const mal = st.lage.atomer.length ? { x: W / 2, y: H / 2 } : { x: W / 2, y: H / 2 - 10 };
+      kand.sort((a, b) => avst(a, mal) - avst(b, mal));
+      const p = kand.find(q => !st.lage.atomer.some(a => avst(q, a) < r + radie(a.t, j) + 18));
+      return p || kand[0];
+    }
+    // Platsen för en ny atom bunden till atom i: först de vanliga riktningarna, annars den friaste
+    function bundenPlats(i, t) {
+      const a = st.lage.atomer[i], bi = L.bindningarTill(st.lage, i), d = bindLangd(a.t, t, 1);
+      const riktningar = bi.map(b => vinkel(a, st.lage.atomer[L.granne(b, i)]));
+      const forslag = [];
+      if (!bi.length) forslag.push(FORST[a.t] || 0);
+      else (SEDAN[a.t] || []).forEach(o => forslag.push(riktningar[0] + o));
+      const plats = g => ({ x: a.x + d * Math.cos(rad(g)), y: a.y + d * Math.sin(rad(g)) });
+      const ok = g => { const p = plats(g); return !utanfor(p, RK[t]) && !krock(p, t, [i], false) && riktningar.every(x => vDiff(x, g) > 40); };
+      for (const g of forslag) if (ok(g)) return plats(g);
+      let bast = null, poang = -Infinity;
+      for (let g = 0; g < 360; g += 10) {
+        const p = plats(g), fri = riktningar.length ? Math.min(...riktningar.map(x => vDiff(x, g))) : 180;
+        const v = fri - (krock(p, t, [i], false) ? 400 : 0) - (utanfor(p, RK[t]) ? 800 : 0);
+        if (v > poang) { poang = v; bast = p; }
+      }
+      return iRutan(bast, RK[t]);
+    }
+    function bredvid(i, t) {
+      const a = st.lage.atomer[i], d = radie(a.t, true) + radie(t, true) + 26;
+      for (const g of [0, 180, 90, 270, 45, 135, 225, 315]) { const p = { x: a.x + d * Math.cos(rad(g)), y: a.y + d * Math.sin(rad(g)) };
+        if (!utanfor(p, radie(t, true)) && !krock(p, t, [], true)) return p; }
+      return friPlats(t);
+    }
+
+    // ---------- ändringar ----------
+    function andrat() { st.besked = null; rita(); }
+    function laggTill(t) {
+      const l = st.lage, metall = L.ATOMSLAG[t].metall, i = st.vald;
+      let p;
+      if (i !== null && l.atomer[i]) {
+        const kov = !metall && !jon() && !L.ATOMSLAG[l.atomer[i].t].metall;
+        p = kov ? bundenPlats(i, t) : bredvid(i, t);
+        l.atomer.push({ t, x: r2(p.x), y: r2(p.y) });
+        if (kov) l.bindningar.push({ a: i, b: l.atomer.length - 1, n: 1 });
+      } else {
+        p = friPlats(t);
+        l.atomer.push({ t, x: r2(p.x), y: r2(p.y) });
+        st.vald = l.atomer.length - 1;
+      }
+      st.valdE = null;
+      andrat();
+    }
+    function taBort() {
+      const i = st.vald, l = st.lage;
+      if (i === null || !l.atomer[i]) return;
+      l.atomer.splice(i, 1);
+      const ny = k => k > i ? k - 1 : k;
+      l.bindningar = l.bindningar.filter(b => b.a !== i && b.b !== i).map(b => ({ a: ny(b.a), b: ny(b.b), n: b.n }));
+      l.overforingar = l.overforingar.filter(o => o.fran !== i && o.till !== i).map(o => ({ fran: ny(o.fran), till: ny(o.till) }));
+      st.vald = null; st.valdE = null;
+      andrat();
+    }
+    function bytOrdning(bi) {
+      const b = st.lage.bindningar[bi]; if (!b) return;
+      b.n = b.n % 3 + 1;
+      // atomerna flyttas närmare när skalen delar fler par (den med minst bindningar flyttas)
+      const a = st.lage.atomer[b.a], c = st.lage.atomer[b.b], flytta = L.bindningarTill(st.lage, b.a).length <= L.bindningarTill(st.lage, b.b).length ? a : c, fast = flytta === a ? c : a;
+      const g = vinkel(fast, flytta), d = bindLangd(a.t, c.t, b.n);
+      flytta.x = r2(fast.x + d * Math.cos(rad(g))); flytta.y = r2(fast.y + d * Math.sin(rad(g)));
+      andrat();
+    }
+    function flyttaElektron(fran, till) {
+      if (fran === till || !st.lage.atomer[fran] || !st.lage.atomer[till]) return;
+      st.lage.overforingar.push({ fran, till }); st.valdE = null; andrat();
+    }
+    function tillbaka(k) { st.lage.overforingar.splice(k, 1); st.valdE = null; andrat(); }
+    // Släppt efter att ha dragits: kovalent binds atomen till den närmaste atom vars skal den går in i
+    function slapp(i) {
+      const l = st.lage, a = l.atomer[i];
+      if (jon()) return;
+      const fore = {};
+      L.bindningarTill(l, i).forEach(b => { fore[L.granne(b, i)] = b.n; });
+      l.bindningar = l.bindningar.filter(b => b.a !== i && b.b !== i);
+      if (L.ATOMSLAG[a.t].metall) return;
+      let bast = -1, d0 = Infinity;
+      l.atomer.forEach((c, k) => { if (k === i || L.ATOMSLAG[c.t].metall) return; const d = avst(a, c);
+        if (d < RK[a.t] + RK[c.t] - 4 && d < d0) { d0 = d; bast = k; } });
+      if (bast < 0) return;
+      const n = fore[bast] || 1, c = l.atomer[bast], g = vinkel(c, a), d = bindLangd(a.t, c.t, n);
+      const p = iRutan({ x: c.x + d * Math.cos(rad(g)), y: c.y + d * Math.sin(rad(g)) }, RK[a.t]);
+      a.x = r2(p.x); a.y = r2(p.y);
+      l.bindningar.push({ a: bast, b: i, n });
+    }
+
+    const u = () => st.data && st.data.uppdrag[st.i];
+    function valjLage(fritt) {
+      if (!fritt && !st.data) return;
+      st.fritt = fritt;
+      if (fritt) { st.lage = L.lage({}); st.vald = null; st.valdE = null; st.besked = null; rita(); } else gaTill(st.i);
+    }
+    function gaTill(i) {
+      if (!st.data) return;
+      st.i = Math.max(0, Math.min(st.data.uppdrag.length - 1, i));
+      st.lage = L.lage(u().start); st.steg = 0; st.klar = false; st.besked = null; st.vald = null; st.valdE = null;
+      // startlägen utan platser: atomerna i en rad
+      st.lage.atomer.forEach((a, k) => { if (a.x === undefined) { a.x = 70 + k * 90; a.y = H / 2; } });
+      rita();
+    }
+    function tryckKontrollera() {
+      if (!st.fritt && st.klar) { if (st.i < st.data.uppdrag.length - 1) gaTill(st.i + 1); return; }
+      if (st.fritt) st.besked = L.friBesked(st.lage);
+      else {
+        const r = L.kontrollera(st.data, u(), st.steg, st.lage);
+        st.besked = r;
+        if (r.ratt && r.klar) st.klar = true;
+        else if (r.ratt) st.steg++;
+      }
+      rita();
+    }
+
+    // ---------- pekare: dra och tryck ----------
+    const punkt = ev => { const m = svg.getScreenCTM(); if (!m) return { x: 0, y: 0 }; const p = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(m.inverse()); return { x: p.x, y: p.y }; };
+    svg.addEventListener('pointerdown', ev => {
+      const mal = ev.target.closest('[data-atomnr], [data-elektron], [data-bindning], [data-tillbaka]');
+      st.drag = { mal: mal ? { atom: mal.getAttribute('data-atomnr'), elektron: mal.getAttribute('data-elektron'), bindning: mal.getAttribute('data-bindning'), tillbaka: mal.getAttribute('data-tillbaka') } : null,
+        start: punkt(ev), drar: false, id: ev.pointerId };
+      try { svg.setPointerCapture(ev.pointerId); } catch (e) { /* (äldre webbläsare) */ }
+    });
+    svg.addEventListener('pointermove', ev => {
+      const d = st.drag; if (!d || d.id !== ev.pointerId || !d.mal) return;
+      const p = punkt(ev);
+      if (!d.drar && avst(p, d.start) < 6) return;
+      d.drar = true;
+      if (d.mal.atom !== null) { const a = st.lage.atomer[+d.mal.atom], q = iRutan(p, radie(a.t, jon())); a.x = r2(q.x); a.y = r2(q.y); st.besked = null; rita(); }
+      else if (d.mal.elektron !== null) { d.spok = p; rita(); }
+    });
+    const slut = ev => {
+      const d = st.drag; st.drag = null;
+      if (!d || d.id !== ev.pointerId) return;
+      const p = punkt(ev);
+      if (d.drar && d.mal && d.mal.atom !== null) { slapp(+d.mal.atom); st.vald = +d.mal.atom; andrat(); return; }
+      if (d.drar && d.mal && d.mal.elektron !== null) {
+        const till = st.lage.atomer.findIndex(a => avst(p, a) < radie(a.t, true) + 10);
+        if (till >= 0) flyttaElektron(+d.mal.elektron, till); else rita();
+        return;
+      }
+      if (ev.type === 'pointercancel') { rita(); return; }
+      // ett tryck
+      if (!d.mal) { if (st.valdE !== null) { const till = st.lage.atomer.findIndex(a => avst(p, a) < radie(a.t, true) + 10); if (till >= 0) { flyttaElektron(st.valdE, till); return; } }
+        st.vald = null; st.valdE = null; rita(); return; }
+      if (d.mal.tillbaka !== null) { tillbaka(+d.mal.tillbaka); return; }
+      if (d.mal.bindning !== null) { bytOrdning(+d.mal.bindning); return; }
+      if (d.mal.elektron !== null) { st.valdE = st.valdE === +d.mal.elektron ? null : +d.mal.elektron; rita(); return; }
+      if (d.mal.atom !== null) {
+        const i = +d.mal.atom;
+        if (st.valdE !== null && st.valdE !== i) { flyttaElektron(st.valdE, i); return; }
+        st.vald = st.vald === i ? null : i; st.valdE = null; rita();
+      }
+    };
+    svg.addEventListener('pointerup', slut);
+    svg.addEventListener('pointercancel', slut);
+    svg.addEventListener('keydown', ev => {
+      if (ev.key !== 'Enter' && ev.key !== ' ') return;
+      const m = ev.target.closest('[data-atomnr], [data-bindning], [data-tillbaka]'); if (!m) return;
+      ev.preventDefault();
+      if (m.hasAttribute('data-bindning')) bytOrdning(+m.getAttribute('data-bindning'));
+      else if (m.hasAttribute('data-tillbaka')) tillbaka(+m.getAttribute('data-tillbaka'));
+      else { const i = +m.getAttribute('data-atomnr'); st.vald = st.vald === i ? null : i; rita(); }
+    });
+
+    // ---------- ritningen ----------
+    function rita() {
+      const fritt = st.fritt, up = !fritt && u(), j = jon();
+      knappFritt.classList.toggle('aktiv', fritt); knappFritt.setAttribute('aria-pressed', String(fritt));
+      knappUppdrag.classList.toggle('aktiv', !fritt); knappUppdrag.setAttribute('aria-pressed', String(!fritt));
+      rubrik.textContent = fritt ? 'Bindningsbyggaren · Fritt bygge' : `Bindningsbyggaren · Uppdrag ${st.i + 1} av ${st.data.uppdrag.length}`;
+      if (fritt) uppdragText.replaceChildren(h('p', null, 'Bygg vilka molekyler och salter du vill. Avläsningen visar direkt vad du har byggt.'));
+      else {
+        const nu = up.steg.length > 1 && !st.klar && up.steg[st.steg].text;
+        uppdragText.replaceChildren(...[h('p', { class: 'bv-uppdrag-etikett' }, 'Uppdrag'), h('p', null, up.text),
+          nu && h('p', { class: 'bv-steg' }, `Steg ${st.steg + 1} av ${up.steg.length}: ${nu}`)].filter(Boolean));
+      }
+      hjalp.replaceChildren(...(j
+        ? ['Dra en elektron från en atom till en annan för jonbindning. Du kan också trycka på elektronen och sedan på atomen.']
+        : ['Lägg atomerna så att skalen går in i varandra för kovalent bindning.',
+          'Tryck på en atom för att välja den: nästa atom binds till den. Tryck på ett elektronpar för dubbel- eller trippelbindning.'])
+        .map(t => h('span', { class: 'bb-hjalprad' }, t)));
+      knappTaBort.disabled = st.vald === null; knappTom.disabled = !st.lage.atomer.length;
+      nav.hidden = fritt;
+      if (!fritt) { knappForra.disabled = st.i === 0; knappNasta.disabled = st.i === st.data.uppdrag.length - 1; }
+
+      const b = st.besked, visas = fritt || st.klar;
+      ritaBygge(b, visas);
+
+      besked.className = 'bv-besked' + (b ? (b.ratt === true ? ' ratt' : b.ratt === false ? ' fel' : '') : '');
+      besked.textContent = b ? b.text : fritt ? 'Tryck på Kontrollera när du vill veta om bygget stämmer.' : 'Tryck på Kontrollera när du är klar.';
+
+      // avläsningen och texten under bygget
+      const avl = L.avlasning(st.lage, { valdAtom: st.vald });
+      if (visas) {
+        lista.replaceChildren(...avl.rader.map(([k, v]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') }, h('dt', null, k),
+          h('dd', null, k === 'Strukturformel' ? strukturer(avl, 0.42, 15) : String(v).split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
+      } else {
+        lista.replaceChildren(...['Bindning', 'Formel', 'Elektronpar', 'Formelmassa'].map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
+      }
+      not.hidden = visas;
+      const delar = [];
+      if (avl.typ === 'kovalent' && visas && st.lage.bindningar.length) {
+        delar.push(h('div', { class: 'bb-struktur-stor' }, strukturer(avl, 0.62, 22)));
+        if (avl.beskrivning) delar.push(h('p', { class: 'bb-undertext' }, avl.beskrivning));
+      } else if (avl.typ === 'jon' && visas && avl.klart) {
+        delar.push(h('p', { class: 'bb-undertext' }, '+ och − dras till varandra: jonbindning'), h('p', { class: 'bb-formel-stor' }, avl.formel));
+      } else if (avl.typ !== 'jon' && st.lage.atomer.length) delar.push(h('p', { class: 'bb-undertext' }, 'Delade elektronpar ritas där skalen går in i varandra.'));
+      under.replaceChildren(...delar);
+      kontrollera.textContent = !fritt && st.klar ? (st.i < st.data.uppdrag.length - 1 ? 'Nästa uppdrag' : 'Alla uppdrag klara') : 'Kontrollera';
+      kontrollera.disabled = !fritt && st.klar && st.i === st.data.uppdrag.length - 1;
+    }
+
+    // Strukturformlerna, en per molekyl, ritade efter var atomerna står i bygget
+    function strukturer(avl, skala, F) {
+      const ut = h('span', { class: 'bb-strukturer' });
+      (avl.molekyler || []).forEach(m => {
+        const at = m.map(i => st.lage.atomer[i]), minX = Math.min(...at.map(a => a.x)), minY = Math.min(...at.map(a => a.y));
+        const pad = F * 0.8, bw = (Math.max(...at.map(a => a.x)) - minX) * skala + 2 * pad, bh = (Math.max(...at.map(a => a.y)) - minY) * skala + 2 * pad;
+        const P = i => ({ x: r2((st.lage.atomer[i].x - minX) * skala + pad), y: r2((st.lage.atomer[i].y - minY) * skala + pad) });
+        const g = s('svg', { viewBox: `0 0 ${r2(bw)} ${r2(bh)}`, width: r2(bw), height: r2(bh), role: 'img',
+          'aria-label': 'Strukturformel ' + L.snygg(L.formelAv(L.rakna(st.lage, m))) });
+        st.lage.bindningar.filter(b => m.indexOf(b.a) >= 0).forEach(b => {
+          const p = P(b.a), q = P(b.b), d = avst(p, q) || 1, ux = (q.x - p.x) / d, uy = (q.y - p.y) / d, k = F * 0.55;
+          for (let n = 0; n < b.n; n++) { const o = (n - (b.n - 1) / 2) * F * 0.2;
+            g.append(s('line', { x1: r2(p.x + ux * k - uy * o), y1: r2(p.y + uy * k + ux * o), x2: r2(q.x - ux * k - uy * o), y2: r2(q.y - uy * k + ux * o),
+              stroke: F > 18 ? '#1b2a36' : 'currentColor', 'stroke-width': F > 18 ? 1.8 : 1.4 })); }
+        });
+        m.forEach(i => { const p = P(i); g.append(s('text', { x: p.x, y: r2(p.y + F * 0.35), 'text-anchor': 'middle', 'font-size': F, fill: 'currentColor' }, st.lage.atomer[i].t)); });
+        ut.append(g);
+      });
+      return ut;
+    }
+
+    function ritaBygge(b, visas) {
+      const l = st.lage, j = jon();
+      svg.replaceChildren();
+      svg.setAttribute('aria-label', l.atomer.length ? `Bygget: ${l.atomer.map(a => L.ATOMSLAG[a.t].namn).join(', ')}` : 'Bygget är tomt');
+      const rodAtom = b && b.ratt === false && b.atom !== undefined ? b.atom : -1, rodBindning = b && b.ratt === false && b.bindning !== undefined ? b.bindning : -1;
+      if (j) return ritaJoner(rodAtom, visas);
+      // skalen först (de går in i varandra), sedan elektronerna och kärnorna
+      l.atomer.forEach((a, i) => {
+        const fel = i === rodAtom, R = RK[a.t];
+        svg.append(s('circle', { class: 'bb-skal' + (fel ? ' fel' : ''), cx: a.x, cy: a.y, r: R, fill: 'none', stroke: fel ? F.fel : F.skal, 'stroke-width': fel ? 2.5 : 1.4, 'stroke-opacity': fel ? 1 : 0.55 }));
+        if (i === st.vald) svg.append(s('circle', { class: 'bb-vald', cx: a.x, cy: a.y, r: R + 5, fill: 'none', stroke: F.vald, 'stroke-width': 2, 'stroke-dasharray': '5 4' }));
+      });
+      // de delade elektronparen, där skalen går in i varandra
+      l.bindningar.forEach((bd, bi) => {
+        const a = l.atomer[bd.a], c = l.atomer[bd.b], d = avst(a, c) || 1, ux = (c.x - a.x) / d, uy = (c.y - a.y) / d;
+        const m = (d - RK[c.t] + RK[a.t]) / 2, mx = a.x + ux * m, my = a.y + uy * m;
+        const fel = bi === rodBindning || (rodAtom >= 0 && (bd.a === rodAtom || bd.b === rodAtom) && b && b.kod !== 'inte-fullt');
+        const g = s('g', { class: 'bb-par', 'data-bindning': bi, tabindex: 0, role: 'button', 'aria-label': `${['', 'Enkelbindning', 'Dubbelbindning', 'Trippelbindning'][bd.n]} mellan ${L.ATOMSLAG[a.t].namn} och ${L.ATOMSLAG[c.t].namn}. Tryck för att byta.` });
+        g.append(s('circle', { cx: r2(mx), cy: r2(my), r: 16, fill: 'transparent' }));
+        const antal = 2 * bd.n;
+        for (let k = 0; k < antal; k++) { const o = (k - (antal - 1) / 2) * (ER * 2 + 0.6);
+          g.append(elektron(mx - uy * o, my + ux * o, fel ? F.fel : F.guld)); }
+        svg.append(g);
+      });
+      // egna elektroner (par och ensamma) där det inte finns bindningar, och kärnan
+      l.atomer.forEach((a, i) => {
+        const R = RK[a.t], gr = L.egnaGrupper(l, i), upptagna = L.bindningarTill(l, i).map(bd => vinkel(a, l.atomer[L.granne(bd, i)]));
+        const grupper = []; for (let k = 0; k < gr.par; k++) grupper.push(2); for (let k = 0; k < gr.ensamma; k++) grupper.push(1);
+        const valda = [];
+        grupper.forEach(n => {
+          let bast = 0, poang = -1;
+          for (let g = -90; g < 270; g += 5) { const alla = upptagna.concat(valda), p = alla.length ? Math.min(...alla.map(x => vDiff(x, g))) : 360 - Math.abs(g + 90);
+            if (p > poang + 0.01) { poang = p; bast = g; } }
+          valda.push(bast);
+          const fel = i === rodAtom;
+          (n === 2 ? [-9, 9] : [0]).forEach(dg => svg.append(elektron(a.x + R * Math.cos(rad(bast + dg)), a.y + R * Math.sin(rad(bast + dg)), fel && b.kod === 'inte-fullt' ? F.fel : F.elektron)));
+        });
+        svg.append(karna(a, i));
+      });
+    }
+    function elektron(x, y, farg) {
+      const g = s('g', { class: 'bb-elektron', 'pointer-events': 'none' }), a = ER * 0.5;
+      g.append(s('circle', { cx: r2(x), cy: r2(y), r: ER, fill: farg, stroke: '#fff', 'stroke-width': 1.1 }),
+        s('path', { d: `M${r2(x - a)} ${r2(y)}H${r2(x + a)}`, stroke: '#fff', 'stroke-width': 1.5, 'stroke-linecap': 'round' }));
+      return g;
+    }
+    function karna(a, i) {
+      const A = L.ATOMSLAG[a.t], g = s('g', { class: 'bb-atom', 'data-atomnr': i, tabindex: 0, role: 'button',
+        'aria-label': `${L.ATOMSLAG[a.t].namn}atom${st.vald === i ? ', vald' : ''}`, 'aria-pressed': String(st.vald === i) });
+      // träffytan: hela skalet (pekskärm), under elektronparen
+      g.append(s('circle', { cx: a.x, cy: a.y, r: Math.max(KARNA + 8, (jon() ? radie(a.t, true) : RK[a.t]) * 0.55), fill: 'transparent' }),
+        s('circle', { cx: a.x, cy: a.y, r: KARNA, fill: A.farg, stroke: A.t === 'H' || A.farg === '#FFFFFF' ? '#1b2a36' : 'rgba(27,42,54,.55)', 'stroke-width': a.t === 'H' ? 1.4 : 1 }),
+        s('text', { x: a.x, y: r2(a.y + 4.6), 'text-anchor': 'middle', 'font-size': a.t.length > 1 ? 12 : 13.5, fill: A.text, 'pointer-events': 'none', class: 'bb-tecken' }, a.t));
+      return g;
+    }
+
+    // Jonbindning: alla skal, elektronerna som flyttas guld, en streckad båge från platsen de lämnade (skiss a)
+    function ritaJoner(rodAtom, visas) {
+      const l = st.lage, b = st.besked, ut = [], pos = [];
+      l.atomer.forEach((a, i) => {
+        const sk = L.jonSkal(l, i), grund = L.grundSkal(L.ATOMSLAG[a.t].Z), fel = i === rodAtom;
+        grund.forEach((x, n) => svg.append(s('circle', { cx: a.x, cy: a.y, r: RJ[n], fill: 'none', stroke: fel && n === grund.length - 1 ? F.fel : F.skal,
+          'stroke-width': fel && n === grund.length - 1 ? 2.5 : 1.3, 'stroke-opacity': fel ? 1 : 0.55 })));
+        if (i === st.vald) svg.append(s('circle', { cx: a.x, cy: a.y, r: RJ[grund.length - 1] + 6, fill: 'none', stroke: F.vald, 'stroke-width': 2, 'stroke-dasharray': '5 4' }));
+        pos.push({ sk, grund });
+      });
+      // var varje elektron i valensskalet står: mottagna närmast givaren, lämnade platser närmast mottagaren
+      const spok = [], mottagna = l.atomer.map(() => []);
+      l.overforingar.forEach((o, k) => mottagna[o.till].push(k));
+      const givna = l.atomer.map(() => []); l.overforingar.forEach((o, k) => givna[o.fran].push(k));
+      l.atomer.forEach((a, i) => {
+        const { sk, grund } = pos[i], y = grund.length - 1;
+        sk.e.forEach((antal, n) => {
+          const R = RJ[n];
+          const mott = n === y ? mottagna[i] : [];
+          const vinklar = []; for (let k = 0; k < antal; k++) vinklar.push(-90 + 360 / antal * k);
+          // de mottagna tar platserna närmast givaren
+          const fria = vinklar.slice(), plats = {};
+          mott.forEach(k => { const g0 = vinkel(a, l.atomer[l.overforingar[k].fran]); let bi = 0;
+            fria.forEach((g, q) => { if (vDiff(g, g0) < vDiff(fria[bi], g0)) bi = q; }); plats[k] = fria.splice(bi, 1)[0]; });
+          mott.forEach(k => { const g = plats[k], x = a.x + R * Math.cos(rad(g)), yy = a.y + R * Math.sin(rad(g));
+            const e = elektron(x, yy, F.guld); e.setAttribute('pointer-events', 'auto'); e.setAttribute('data-tillbaka', k); e.setAttribute('tabindex', 0); e.setAttribute('role', 'button');
+            e.setAttribute('aria-label', 'Flyttad elektron. Tryck för att flytta tillbaka den.'); e.querySelector('circle').setAttribute('r', ER + 0.5);
+            const t = s('circle', { cx: r2(x), cy: r2(yy), r: 14, fill: 'transparent' }); e.prepend(t);
+            svg.append(e); spok.push({ k, till: { x, y: yy } }); });
+          const yttersta = n === sk.e.length - 1;
+          fria.forEach(g => { const x = a.x + R * Math.cos(rad(g)), yy = a.y + R * Math.sin(rad(g));
+            if (yttersta) {
+              const e = s('g', { class: 'bb-elektron-drag' + (st.valdE === i ? ' vald' : ''), 'data-elektron': i, role: 'button', 'aria-label': `En elektron i ${L.ATOMSLAG[a.t].namn}atomens yttersta skal. Dra den till en annan atom.` });
+              e.append(s('circle', { cx: r2(x), cy: r2(yy), r: 14, fill: 'transparent' }));
+              const ee = elektron(x, yy, st.valdE === i ? F.guld : F.elektron); e.append(ee);
+              svg.append(e);
+            } else svg.append(elektron(x, yy, F.elektron));
+          });
+        });
+        // de lämnade platserna: streckade ringar i valensskalet, närmast mottagaren
+        const R = RJ[grund.length - 1], antal = grund[grund.length - 1];
+        const vinklar = []; for (let k = 0; k < antal; k++) vinklar.push(-90 + 360 / antal * k);
+        givna[i].forEach(k => { const g0 = vinkel(a, l.atomer[l.overforingar[k].till]); let bi = 0;
+          vinklar.forEach((g, q) => { if (vDiff(g, g0) < vDiff(vinklar[bi], g0)) bi = q; });
+          const g = vinklar.splice(bi, 1)[0], x = a.x + R * Math.cos(rad(g)), yy = a.y + R * Math.sin(rad(g));
+          svg.append(s('circle', { cx: r2(x), cy: r2(yy), r: ER, fill: 'none', stroke: F.guld, 'stroke-width': 1.2, 'stroke-dasharray': '2 2' }));
+          const sp = spok.find(q => q.k === k); if (sp) sp.fran = { x, y: yy }; });
+        svg.append(karna(a, i));
+        if (visas) {
+          const p = L.avlasning(l).partiklar[i], R0 = RJ[grund.length - 1];
+          svg.append(s('text', { x: a.x, y: r2(a.y + R0 + 20), 'text-anchor': 'middle', class: 'bb-jonnamn' }, p.namn));
+          svg.append(s('text', { x: a.x, y: r2(a.y + R0 + 38), 'text-anchor': 'middle', class: 'bb-jonskal' }, p.skal));
+        }
+      });
+      // bågarna: från platsen elektronen lämnade, över, till platsen den kom till
+      spok.forEach(q => { if (!q.fran) return; const mx = (q.fran.x + q.till.x) / 2, my = Math.min(q.fran.y, q.till.y) - 60;
+        svg.prepend(s('path', { d: `M${r2(q.fran.x)} ${r2(q.fran.y)}Q${r2(mx)} ${r2(my)} ${r2(q.till.x)} ${r2(q.till.y)}`, fill: 'none', stroke: F.guld, 'stroke-width': 2, 'stroke-dasharray': '6 5' })); });
+      // en elektron som dras
+      if (st.drag && st.drag.spok) svg.append(elektron(st.drag.spok.x, st.drag.spok.y, F.guld));
+    }
+
+    rita();
+    const url = rot.getAttribute('data-uppdrag');
+    if (url) hamta(url).then(d => {
+      st.data = d; knappUppdrag.removeAttribute('aria-disabled');
+      // ?uppdrag=<id> öppnar ett visst uppdrag (för länkar och skärmbilder)
+      const m = /[?&]uppdrag=([^&]+)/.exec(location.search), j = m ? d.uppdrag.findIndex(x => x.id === decodeURIComponent(m[1])) : -1;
+      if (j >= 0) { st.i = j; valjLage(false); }
+      rot.dispatchEvent(new CustomEvent('bindningsbyggaren-klar', { bubbles: true }));
+    }).catch(() => { knappUppdrag.title = 'Uppdragen gick inte att läsa'; });
+    rot.bindningsbyggaren = { st, rita, laggTill, taBort, bytOrdning, flyttaElektron, valjLage, gaTill, tryckKontrollera };   // för testerna
+  }
+
+  const starta = () => document.querySelectorAll('.bindningsbyggaren').forEach(montera);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', starta); else starta();
+})();
