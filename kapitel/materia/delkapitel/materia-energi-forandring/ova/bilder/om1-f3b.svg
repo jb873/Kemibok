@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" width="440" height="96" role="img" aria-labelledby="t">
+  <title id="t">En gul svavelatom och en syremolekyl av två röda syreatomer före pilen. Efter pilen en svaveldioxidmolekyl: en svavelatom med två syreatomer.</title>
+  <g data-sida="fore" data-grupp="S" data-enhet="1">
+  <circle cx="130" cy="38" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
+  </g>
+  <text x="166" y="44" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <g data-sida="fore" data-grupp="O2" data-enhet="2">
+  <circle cx="194" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="210" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <line x1="236" y1="38" x2="268" y2="38" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="276,38 268,42 268,34" fill="#2d4a35" data-tecken="pil"/>
+  <g data-sida="efter" data-grupp="SO2" data-enhet="3">
+  <circle cx="294.5" cy="45" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="325.5" cy="45" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="310" cy="36.5" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-atom="S"/>
+  </g>
+  <circle cx="123" cy="77" r="10.4" fill="#d4c04a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="S"/>
+  <text x="139.4" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="S">svavelatom</text>
+  <circle cx="245.1" cy="77" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
+  <text x="259.6" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syreatom</text>
+</svg>

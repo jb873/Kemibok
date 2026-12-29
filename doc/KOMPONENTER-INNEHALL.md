@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-22 (v1.15)
-**Version:** 1.15 (Kemi)
+**Senast uppdaterad:** 2026-12-29 (v1.16)
+**Version:** 1.16 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -110,6 +110,7 @@ känner igen *ämnet*).
 | DEL 4.1–4.4 — fordj-kort, brodtext-bild, karnpunkter, bildguide | 🔗 DELAD |
 | DEL 4.5 — hero-banner | 🔗 struktur / 🎨 färg |
 | DEL 4.6 — faktaruta | 🎨 ÄMNESEGET (ny, ej byggd) |
+| DEL 4.7 — formelfack (uppgiftstyp i Öva) | 🎨 ÄMNESEGET |
 | DEL 5 — Ej dokumenterade (boklokal lista) | 🎨 ÄMNESEGET |
 | DEL 6 — Process | 🔗 DELAD |
 | DEL 6 — Verifieringsregler (V1–V14, A1) | 🔗 DELAD |
@@ -843,6 +844,64 @@ sammanfattande rader stänger. Formen är flexibel nog för det som inte är ett
 
 ---
 
+### 4.7 formelfack — uppgiftstyp i Öva (v1.16)
+**🎨 ÄMNESEGET**
+
+> **Status:** beslutad av Joachim 2026-12-29 (arbetsordern Öva Materia M1, från skissen i Ova-format-skisser,
+> färdighet 6). Kemins enda egna uppgiftstyp. Alla andra uppgifter i Öva använder typerna i Plugg-motorn
+> (`js/bok-plugg/bok.js`: kolumn-kryss, staplad kolumn-kryss, flerval, para ihop, skrivruta, uppgiftsbild).
+
+#### Pedagogisk funktion
+
+Eleven bygger en reaktionsformel i ord: vilka ämnen (och vilken energi) står **före pilen** och vilka står
+**efter pilen**. Det är färdigheten att skilja utgångsämnen från produkter, som NP prövar med fullständiga
+formler. Ett kolumn-kryss (Före pilen / Efter pilen) prövar samma sak, men formelfacket visar formeln som eleven
+bygger, med plustecknen och pilen, så som den skrivs.
+
+#### Så fungerar den
+
+- Två fack bredvid varandra med en pil mellan: **Före pilen** → **Efter pilen**. Under facken står orden.
+- Eleven trycker på ett ord och sedan på ett fack. Ordet flyttar dit. Plustecknen mellan orden i ett fack sätts ut
+  av sig själva. Ett tryck på ett ord i ett fack flyttar tillbaka det. Tryck, inte dra, så att det fungerar på mobilen
+  (ingen bok i plattformen har dra och släpp).
+- **Rätta** rättar per ord: ✓ eller ✗ vid varje ord i ett fack, och raden ”N av M rätt.” (”K utan svar.” om ord står
+  kvar), som Plugg-motorns uppgifter. **Ordningen inom ett fack spelar ingen roll.** Facit visas aldrig.
+  **Börja om** flyttar tillbaka alla ord.
+- Svaret sparas per elev, som i de andra uppgifterna.
+
+#### Data (i en Öva-bok, Plugg-motorns innehållsformat)
+
+```js
+{ typ: 'formelfack', id: 'kemi-ova-m1-f6a',
+  ord:   ['kol', 'syrgas', 'koldioxid', 'energi'],   // orden i den ordning de står under facken
+  fore:  ['kol', 'syrgas'],                          // rätt före pilen (ordningen spelar ingen roll)
+  efter: ['koldioxid', 'energi'] }                   // rätt efter pilen
+```
+
+Varje ord i `ord` står i precis ett av `fore` och `efter`. `id` är nyckeln för elevens svar och byts aldrig.
+Instruktionen till eleven står som vanlig text före blocket.
+
+#### Regler
+
+- Ett formelfack är ett block som aldrig delas: facken, orden och Rätta står på samma sida.
+- Ämnesnamn i ord, inga kemiska tecken (som i resten av Öva M1).
+- Orden står kvar på sin plats under facken när de flyttas (platsen blir tom), så att blockets höjd inte ändras.
+- Varje fack är från början så högt som när alla ord står i det (en osynlig skugga med alla ord, plustecken och
+  ✓), och orden står i facket i ordlistans ordning. Facket växer alltså inte när eleven lägger orden, på datorn eller
+  mobilen.
+
+#### Var den finns
+
+- `js/bok-kemi/formelfack.js`: blocktypen, registrerad med Plugg-motorns `Bok.blocktyp('formelfack', …)`. Den
+  låsta kopian `js/bok-plugg/` ändras inte (KALLA.md).
+- `js/bok-kemi/ova.css`: formelfackets utseende och Öva-sidans inbäddade läge.
+- Öva-sidorna laddar båda (verktyg/bygg-ova-uppgifter.js skriver sidorna).
+
+**Vad vaktar den:** Plugg-grinden (`verktyg/bok-grind-plugg.js`) prövar Öva-sidan: blocket ritas utan fel och
+sidan med det spricker inte. `verktyg/bygg-ova-uppgifter.js` stoppar om ett ord saknar plats i facit.
+
+---
+
 ## DEL 5 — Komponenter som inte är dokumenterade ännu
 **🎨 ÄMNESEGET**
 
@@ -1535,6 +1594,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.16 (2026-12-29):** DEL 4.7 – formelfacket, kemins egen uppgiftstyp i Öva (Joachim 2026-12-29, arbetsordern
+  Öva Materia M1): tryck på ett ord och sedan på ett fack före eller efter pilen, plustecknen av sig själva, rättning
+  per ord utan hänsyn till ordningen inom ett fack.
 - **v1.15 (2026-12-22):** 9.5 – bokstavsstilens teckengrad 22 (förut 19) i Kolväten, Fossila bränslen och Alkoholer, så att
   atombokstäverna blir minst 12 px på sidan (LEVERANSGUIDE-KEMI-TILLAGG §4, öppen punkt 11).
 - **v1.14 (2026-12-22):** 9.4 – värmestrålning är karminröd `#a8325e`, skild från solljusets `#e8c547` (Joachim

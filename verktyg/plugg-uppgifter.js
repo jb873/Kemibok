@@ -227,7 +227,7 @@ function ribba(b) {
 }
 
 function bild(t, kod, beskrivning, kalla = BILDKALLA) {
-  const fil = `bilder/${kod.toLowerCase().replace('ö', 'o').replace(':', '-')}.svg`, abs = path.join(mappAv(t), fil);
+  const fil = `bilder/${kod.toLowerCase().replace('ö', 'o').replace(':', '-')}.svg`, abs = path.join(t.dir || mappAv(t), fil);   // (t.dir: Öva-sidans mapp, verktyg/bygg-ova-uppgifter.js)
   if (!fs.existsSync(abs)) return null;
   const vb = fs.readFileSync(abs, 'utf8').match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
   kolla(vb, `${fil}: ingen viewBox`);
@@ -269,14 +269,15 @@ function lasCitat(stycke, id) {
 const bokstav = s => s.charCodeAt(0) - 65;
 
 function bygg(t, bok) {
-  const md = fs.readFileSync(bok.kalla, 'utf8').replace(/\r\n/g, '\n').replace(/^\s*<!--[\s\S]*?-->\s*$/gm, '');
+  // (bok.md: källan redan läst och omformad, verktyg/bygg-ova-uppgifter.js)
+  const md = (bok.md != null ? bok.md : fs.readFileSync(bok.kalla, 'utf8')).replace(/\r\n/g, '\n').replace(/^\s*<!--[\s\S]*?-->\s*$/gm, '');
   // Översiktens tabell: Nr → Typ
   const typer = {};
   for (const r of md.split('\n')) { const m = r.match(/^\| (\d+) \| [^|]+ \| [^|]+ \| ([^|]+) \|/); if (m) typer[+m[1]] = m[2].trim(); }
   const bitar = md.split(/\n## Uppgift (\d+) · (.+)\n/).slice(1), uppgifter = [];
   for (let i = 0; i < bitar.length; i += 3) uppgifter.push({ nr: +bitar[i], titel: bitar[i + 1].trim(), kropp: bitar[i + 2].split(/\n---\s*(\n|$)/)[0] });
   kolla(uppgifter.every((u, k) => u.nr === k + 1), `${path.basename(bok.kalla)}: uppgifterna är inte numrerade 1, 2, 3 …`);
-  const prefix = `kemi-plugg-${bok.np ? 'np-' : ''}${t.mapp.replace('materia-', 'm').replace('organisk-', 'o')}`, avsnitt = [], saknadeBilder = [], bedomText = [];
+  const prefix = bok.prefix || `kemi-plugg-${bok.np ? 'np-' : ''}${t.mapp.replace('materia-', 'm').replace('organisk-', 'o')}`, avsnitt = [], saknadeBilder = [], bedomText = [];
   const raknat = {};
 
   for (const u of uppgifter) {
@@ -524,6 +525,10 @@ function bygg(t, bok) {
   return { uppgifter: uppgifter.length, avsnitt, json, raknat, saknadeBilder };
 }
 
+// Öva (verktyg/bygg-ova-uppgifter.js, 2026-12-29) bygger sina uppgifter med samma funktion: skrivmodellen, AI-mallen,
+// flervalet, para ihop och bilderna blir desamma som i Plugg. Körs filen själv skrivs Plugg-böckerna, som förut.
+module.exports = { bygg, fel };
+if (require.main === module) {
 const iNp = ARG.indexOf('--np'), NPMAPP = iNp >= 0 ? ARG[iNp + 1] : null;
 const bocker = t => [{ kalla: path.join(LEV, t.ova), namn: 'doc/leveranser/plugg/' + t.ova, ut: 'ovningar.js' }]
   .concat(NPMAPP ? [{ kalla: path.join(NPMAPP, t.np || `NP-Materia-${t.nummer}.md`), namn: `${t.np || `NP-Materia-${t.nummer}.md`} (avskrift ur NP Kemi, ligger inte i repot)`, ut: 'nationella-prov.js', np: true }] : []);
@@ -545,3 +550,4 @@ Bok.niva('repetitionsbok', ${r.json});
 console.log(utfall.join('\n'));
 if (fel.length) { console.error('RÖTT\n  ' + fel.join('\n  ')); process.exitCode = 1; }
 else console.log(KOLL ? 'GRÖNT övningsböckerna stämmer med källorna' : PROV ? 'Skrivet (PROV utan skrivmodell – committas inte).' : 'Skrivet.');
+}

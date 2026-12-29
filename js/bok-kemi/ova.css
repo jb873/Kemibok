@@ -1,0 +1,28 @@
+/* Öva-sidorna (verktyg/bygg-ova-uppgifter.js): Plugg-motorns sida (js/bok-plugg/) i fliken Öva, och formelfacket
+ * (js/bok-kemi/formelfack.js, doc/KOMPONENTER-INNEHALL.md DEL 4.7). Laddas efter js/bok-plugg/bok.css och
+ * js/bok-kemi/bok-kemi.css. */
+
+/* Inbäddad i fliken Öva (?embed=1, som ova.html med byggverktygen och elevboken): bara korten, ingen banner */
+html.inbaddad .hero-banner, html.inbaddad .footnote { display: none; }
+html.inbaddad body { background-image: none; min-height: 0; }
+
+/* Formelfacket: två fack med pilen mellan, orden under, Rätta sist */
+.ff { margin: .2em 0 .4em; }
+.ff-formel { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: stretch; gap: .45em; margin: .3em 0 .7em; }
+.ff-fack { border: 1.5px dashed var(--accent); border-radius: 6px; padding: .35em .5em .5em; background: var(--papper-ljus); cursor: pointer; }
+.ff-fack.ff-redo { background: var(--ruta-ton); }
+.ff-fack:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ff-fack-namn { margin: 0 0 .3em; font-size: .82em; color: var(--dampad); }
+.ff-fack-ord { display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; gap: .3em; }
+/* orden och skuggan i samma ruta: facket är lika högt som skuggan med alla ord (formelfack.js) */
+.ff-fack-yta { display: grid; }
+.ff-fack-yta > .ff-fack-ord { grid-area: 1 / 1; }
+.ff-skugga { visibility: hidden; }
+.ff-plus { color: var(--dampad); }
+.ff-pil { align-self: center; width: 2em; height: 1em; color: var(--black); }
+.ff-ord { display: inline-flex; align-items: center; gap: .2em; white-space: nowrap; }
+.ff-ord .upg-markering { min-width: 0; }
+.ff-ord .upg-markering:empty { display: none; }
+.ff-tom { visibility: hidden; }
+.ff-bank { display: flex; flex-wrap: wrap; gap: .4em .45em; }
+.ff-ordruta { margin: 0 0 .5em; }

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 256" width="440" height="256" role="img" aria-labelledby="t">
+  <title id="t">Vätemolekyler och syremolekyler före reaktionen, och fyra alternativ A–D för partiklarna när allt har reagerat. Vit kula är en väteatom, röd kula en syreatom.</title>
+  <text x="44" y="17" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="start" data-rubrik="fore">Före reaktionen</text>
+  <rect x="44" y="24" width="388" height="34" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="fore"/>
+  <g data-ruta="fore" data-enhet="fore-1" data-grupp="H2">
+  <circle cx="70.92" cy="40.04" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="81.75" cy="41.96" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="fore" data-enhet="fore-2" data-grupp="O2">
+  <circle cx="133.75" cy="44.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="148.25" cy="37.62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="fore" data-enhet="fore-3" data-grupp="H2">
+  <circle cx="201.16" cy="37.85" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="210.17" cy="44.15" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="fore" data-enhet="fore-4" data-grupp="H2">
+  <circle cx="264.92" cy="41.96" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="275.75" cy="40.04" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="fore" data-enhet="fore-5" data-grupp="O2">
+  <circle cx="327.48" cy="38.26" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="342.52" cy="43.74" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="fore" data-enhet="fore-6" data-grupp="H2">
+  <circle cx="394.9" cy="43.75" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="404.43" cy="38.25" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <rect x="44" y="68" width="388" height="34" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="A"/>
+  <text x="22" y="91.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  <g data-ruta="A" data-enhet="A-1" data-grupp="H2O">
+  <circle cx="100.8" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="84.2" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="92.5" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="A" data-enhet="A-2" data-grupp="H2O">
+  <circle cx="197.8" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="181.2" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="189.5" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="A" data-enhet="A-3" data-grupp="H2O">
+  <circle cx="294.8" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="278.2" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="286.5" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="A" data-enhet="A-4" data-grupp="H2O">
+  <circle cx="391.8" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="375.2" cy="90.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="383.5" cy="84" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <rect x="44" y="110" width="388" height="34" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="B"/>
+  <text x="22" y="133.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <g data-ruta="B" data-enhet="B-1" data-grupp="H2O">
+  <circle cx="149.3" cy="132.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="132.7" cy="132.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="141" cy="126" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="B" data-enhet="B-2" data-grupp="H2O">
+  <circle cx="343.3" cy="132.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="326.7" cy="132.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="335" cy="126" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <rect x="44" y="152" width="388" height="34" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="C"/>
+  <text x="22" y="175.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  <g data-ruta="C" data-enhet="C-1" data-grupp="H2O">
+  <circle cx="91.1" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="74.5" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="82.8" cy="168" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="C" data-enhet="C-2" data-grupp="O2">
+  <circle cx="153.15" cy="172.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="167.65" cy="165.62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="C" data-enhet="C-3" data-grupp="H2O">
+  <circle cx="246.3" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="229.7" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="238" cy="168" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="C" data-enhet="C-4" data-grupp="H2O">
+  <circle cx="323.9" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="307.3" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="315.6" cy="168" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="C" data-enhet="C-5" data-grupp="H2O">
+  <circle cx="401.5" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="384.9" cy="174.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="393.2" cy="168" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <rect x="44" y="194" width="388" height="34" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="D"/>
+  <text x="22" y="217.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
+  <g data-ruta="D" data-enhet="D-1" data-grupp="H2">
+  <circle cx="70.92" cy="210.04" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="81.75" cy="211.96" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="D" data-enhet="D-2" data-grupp="O2">
+  <circle cx="133.75" cy="214.38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="148.25" cy="207.62" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="D" data-enhet="D-3" data-grupp="H2">
+  <circle cx="201.16" cy="207.85" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="210.17" cy="214.15" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="D" data-enhet="D-4" data-grupp="O2">
+  <circle cx="262.45" cy="212.39" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="278.21" cy="209.61" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-ruta="D" data-enhet="D-5" data-grupp="H2">
+  <circle cx="329.83" cy="209.12" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="340.17" cy="212.88" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-ruta="D" data-enhet="D-6" data-grupp="H2">
+  <circle cx="394.9" cy="213.75" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="404.43" cy="208.25" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <circle cx="125.7" cy="241" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-forklaring="H"/>
+  <text x="137.2" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="H">väteatom</text>
+  <circle cx="237.5" cy="241" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
+  <text x="252" y="246" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syreatom</text>
+</svg>

@@ -21,7 +21,8 @@
 // Bytena:
 //   1. roten är Kemiboken
 //   2. mallen är temasidornas index.html (skriven av verktyg/plugg-temasidor.js, lika på alla temasidor)
-//   3. delkapitlen: kapitel/plugg/<kapitel>/<tema>/ med delkapitel.js; inga provböcker
+//   3. delkapitlen: kapitel/plugg/<kapitel>/<tema>/ med delkapitel.js; inga provböcker. Också Öva-sidorna (2026-12-29,
+//      verktyg/bygg-ova-uppgifter.js): kapitel/<kapitel>/delkapitel/<delkapitel>/ova/, med samma motor; namnet ova/<kapitel>/<dk>
 //   4. strömformatet och texterna ordagrant: Samhällsbokens texter – hoppas över
 //   5. startsidan och kapitelindexet: Samhällsbokens startsida – hoppas över
 //   6. Chrome startas och stängs med Samhällsbokens chrome-stad.js (från dess mapp)
@@ -29,6 +30,7 @@
 //   8. godtagna avvikelser: tunna sidor som Joachim har godtagit (GODTAGNA nedan) ger inte rött och skrivs ut som
 //      "godtagen (undantagslistan)" med datum och beslut; de känns igen på innehållet, inte på sidnumret
 //   9. tidsmätningen (brytningen och bladvändningen) bara i hela grinden (--hel) och i --negativ
+//  10. mallen för en Öva-sida är Öva-sidornas index.html (en mapp djupare än temasidornas, lika på alla Öva-sidor)
 // Allt som prövar sidorna är oförändrat: scenariot för en sida med bara fristående böcker (hubben, korten, öppna,
 // bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), övningarna, tomma sidor, bladvändningen och kontrolläget.
 'use strict';
@@ -100,7 +102,16 @@ byt("function delkapitel() {\n  const ut = [];",
   "  const pm = path.join(ROT, 'kapitel', 'plugg');\n" +
   "  for (const kap of fs.readdirSync(pm)) { const km = path.join(pm, kap); if (!fs.statSync(km).isDirectory()) continue;\n" +
   "    for (const d of fs.readdirSync(km)) { const mapp = path.join(km, d); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `plugg/${kap}/${d}`, mapp, prov: false }); } }\n" +
+  "  // PLUGG 3: Öva-sidorna, kapitel/<kapitel>/delkapitel/<dk>/ova/ (verktyg/bygg-ova-uppgifter.js), med sin egen mall (PLUGG 10)\n" +
+  "  for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) { const dm = path.join(ROT, 'kapitel', kap, 'delkapitel'); if (!fs.existsSync(dm)) continue;\n" +
+  "    for (const d of fs.readdirSync(dm)) { const mapp = path.join(dm, d, 'ova'); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `ova/${kap}/${d}`, mapp, prov: false, mall: OVA_MALL }); } }\n" +
   "  return BARA ? ut.filter(d => d.namn.includes(BARA)) : ut;");
+// 10. Öva-sidornas mall (bygg-ova-uppgifter.js skriver den, lika på alla Öva-sidor): den första Öva-sidans index.html
+byt("const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia', 'materia-1', 'index.html'); // PLUGG 2: plugg-temasidor.js skriver mallen",
+  "const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia', 'materia-1', 'index.html'); // PLUGG 2: plugg-temasidor.js skriver mallen\n" +
+  "const OVA_MALL = path.join(ROT, 'kapitel', 'materia', 'delkapitel', 'materia-energi-forandring', 'ova', 'index.html'); // PLUGG 10: bygg-ova-uppgifter.js skriver Öva-sidornas mall");
+byt("    const lika = fs.existsSync(path.join(dk.mapp, 'index.html')) && Buffer.compare(fs.readFileSync(path.join(dk.mapp, 'index.html')), mall) === 0;",
+  "    const lika = fs.existsSync(path.join(dk.mapp, 'index.html')) && Buffer.compare(fs.readFileSync(path.join(dk.mapp, 'index.html')), dk.mall ? fs.readFileSync(dk.mall) : mall) === 0; // PLUGG 10");
 // 4–5
 byt("if (!BARA || STROM_MAPPAR.some(m => m.includes(BARA))) {", "if (false) { // PLUGG 4: strömformatet och ordagrant är Samhällsbokens");
 byt("for (const lage of [LAGEN[0], LAGEN[3]]) {\n      const r = await medOmkorning(() => provaSidorna(lage)",
@@ -159,7 +170,7 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Samhällsbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 9 byten för Plugg (// PLUGG i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
+console.log(`  körs med 10 byten för Plugg (// PLUGG i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
 if (process.argv.includes('--torr')) { const c = spawnSync(process.execPath, ['--check', ut], { encoding: 'utf8' });
   console.log(c.status === 0 ? 'GRÖNT den genererade grinden går att läsa (--torr: inte körd)' : 'RÖTT  ' + c.stderr); process.exit(c.status); }
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });

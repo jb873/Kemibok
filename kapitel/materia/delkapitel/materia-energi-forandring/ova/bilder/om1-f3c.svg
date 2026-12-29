@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" width="440" height="96" role="img" aria-labelledby="t">
+  <title id="t">Två vätemolekyler av två vita väteatomer och en syremolekyl av två röda syreatomer före pilen. Efter pilen två vattenmolekyler: en syreatom med två väteatomer.</title>
+  <g data-sida="fore" data-grupp="H2" data-enhet="1">
+  <circle cx="80.5" cy="38" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="91.5" cy="38" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <g data-sida="fore" data-grupp="H2" data-enhet="2">
+  <circle cx="124.5" cy="38" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="135.5" cy="38" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  </g>
+  <text x="166" y="44" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <g data-sida="fore" data-grupp="O2" data-enhet="3">
+  <circle cx="194" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="210" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <line x1="236" y1="38" x2="268" y2="38" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="276,38 268,42 268,34" fill="#2d4a35" data-tecken="pil"/>
+  <g data-sida="efter" data-grupp="H2O" data-enhet="4">
+  <circle cx="318.3" cy="42.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="301.7" cy="42.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="310" cy="36" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <g data-sida="efter" data-grupp="H2O" data-enhet="5">
+  <circle cx="362.3" cy="42.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="345.7" cy="42.43" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-atom="H"/>
+  <circle cx="354" cy="36" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <circle cx="125.7" cy="77" r="5.5" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-forklaring="H"/>
+  <text x="137.2" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="H">väteatom</text>
+  <circle cx="237.5" cy="77" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
+  <text x="252" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syreatom</text>
+</svg>

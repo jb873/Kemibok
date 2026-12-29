@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" width="440" height="96" role="img" aria-labelledby="t">
+  <title id="t">En svart kolatom och en syremolekyl av två röda syreatomer före pilen. Efter pilen en koldioxidmolekyl: en kolatom mellan två syreatomer.</title>
+  <g data-sida="fore" data-grupp="C" data-enhet="1">
+  <circle cx="130" cy="38" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
+  </g>
+  <text x="166" y="44" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" data-tecken="plus">+</text>
+  <g data-sida="fore" data-grupp="O2" data-enhet="2">
+  <circle cx="194" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="210" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  </g>
+  <line x1="236" y1="38" x2="268" y2="38" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-tecken="pil"/>
+  <polygon points="276,38 268,42 268,34" fill="#2d4a35" data-tecken="pil"/>
+  <g data-sida="efter" data-grupp="CO2" data-enhet="3">
+  <circle cx="295" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="325" cy="38" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-atom="O"/>
+  <circle cx="310" cy="38" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-atom="C"/>
+  </g>
+  <circle cx="133" cy="77" r="9" fill="#3a3a3a" stroke="#2d4a35" stroke-width="1.2" data-forklaring="C"/>
+  <text x="148" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="C">kolatom</text>
+  <circle cx="233.7" cy="77" r="8.5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-forklaring="O"/>
+  <text x="248.2" y="82" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start" data-forklaring="O">syreatom</text>
+</svg>
