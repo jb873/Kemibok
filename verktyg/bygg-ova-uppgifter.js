@@ -13,6 +13,13 @@
  * sida visar den inbäddad (?embed=1): hjalpmedel.ova = { href: 'ova/index.html' } i delkapitlets delkapitel.js, för hand.
  * Bilderna ritas av verktyg/bilder-svg-ova.js till ova/bilder/.
  *
+ * Begreppskorten (Joachim 2026-12-29, väg B): en egen sida, ova/begreppskort.html, med den befintliga flipcard-motorn
+ * (js/flipcards.js, låst till begreppskort som i den tidigare Öva-fliken: js/ova-arbetssatt.js och css/kemi.css avsnitt 8)
+ * och delkapitlets flipcards-källa (doc/leveranser/<mapp>/flipcards-…md) som ova/data/begreppskort.json. Plugg-motorns
+ * kort öppnar bara böcker, så kortet Begreppskort först på Öva-sidan är en vanlig länk som js/bok-kemi/ova-lankkort.js
+ * ställer först bland motorns kort (window.OVA_LANKKORT i ova/delkapitel.js). Ordningen: Begreppskort, Färdighetsträning,
+ * Bokfrågor, NP-liknande frågor (Joachim 2026-12-29).
+ *
  * Källorna:
  *   Färdighetsträning  läses här (formen nedan, vid lasFardigheter). Ingen AI-återkoppling: allt rättas direkt.
  *   Bokfrågor          görs om till Plugg-övningsbokens form (bokfragorTillPlugg) och byggs med verktyg/plugg-uppgifter.js
@@ -31,10 +38,10 @@ const { bygg: byggPlugg, fel: pluggFel } = require('./plugg-uppgifter.js');
 const OVA = [
   { kap: 'materia', dk: 'materia-energi-forandring', kod: 'm1', lev: 'materia-energi',
     fardigheter: 'Ova-Materia-M1-fardighetstraning-v1.md', bokfragor: 'Ova-Materia-M1-bokfragor-v1.md', np: 'Ova-Materia-M1-NP-liknande-v1.md',
+    begreppskort: 'flipcards-materia-energi-v1.md',
     dela: { 2: [4], 4: [2] } }
 ];
-// De tre delarna, i den ordning korten står. ORDNINGEN OCH NAMNEN ÄR INTE BESLUTADE (arbetsordern, Stanna och fråga):
-// förslaget är från det slutna till det öppna, och NP-liknande sist.
+// De tre böckerna, i den ordning korten står efter Begreppskort (Joachim 2026-12-29; rubrikerna som i källfilerna).
 const DELAR = [
   { kalla: 'fardigheter', id: 'fardighetstraning', titel: 'Färdighetsträning' },
   { kalla: 'bokfragor', id: 'bokfragor', titel: 'Bokfrågor' },
@@ -61,12 +68,100 @@ const MALL = `<!DOCTYPE html>
 <link rel="stylesheet" href="../../../../../js/bok-kemi/ova.css">
 <script src="../../../../../js/bok-plugg/bok.js"></script>
 <script src="../../../../../js/bok-kemi/formelfack.js"></script>
+<script src="../../../../../js/bok-kemi/ova-lankkort.js"></script>
 </head>
 <body>
 <script src="delkapitel.js"></script>
 </body>
 </html>
 `;
+// Begreppskortens sida, lika för alla delkapitel utom brödsmulorna och titeln: den tidigare Öva-flikens väljare
+// (.ova-valjare, js/ova-arbetssatt.js) med ett arbetssätt, Plugga begrepp, ovanpå js/flipcards.js (orörd). css/kemi.css
+// avsnitt 8 döljer flipcard-motorns egen startskärm; ova.css döljer läget Nivå 2 (modellkort utgår, 2026-12-19).
+const BEGREPP_MALL = (kapNamn, nr, titel, kod) => `<!DOCTYPE html>
+<html lang="sv">
+<!-- Begreppskorten för ${titel} på Öva-sidan. Skriven av verktyg/bygg-ova-uppgifter.js – ändra ingenting här.
+     Korten: data/begreppskort.json, ur delkapitlets flipcards-källa i doc/leveranser/. Motorn: js/flipcards.js (orörd). -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Begreppskort – ${titel}</title>
+<script>
+  // Inbäddad (fliken Öva): ingen banner – klassen sätts innan sidan ritas
+  if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.classList.add('inbaddad');
+</script>
+<link rel="stylesheet" href="../../../../../css/geografi.css">
+<link rel="stylesheet" href="../../../../../css/kemi.css">
+<link rel="stylesheet" href="../../../../../css/flipcards.css">
+<link rel="stylesheet" href="../../../../../css/fonts.css">
+<link rel="stylesheet" href="../../../../../js/bok-kemi/ova.css">
+</head>
+<body class="ova-begreppskort">
+<header class="hero-banner">
+  <div class="hero-inner">
+    <nav class="brodsmulor" aria-label="Brödsmulor">
+      <a href="../../../../../index.html">Kemi</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../../../index.html">${kapNamn}</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../index.html"><span class="nr">${nr}</span>. ${titel}</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="index.html">Öva</a><span class="skiljare" aria-hidden="true">›</span>
+      <span class="aktuell" aria-current="page">Begreppskort</span>
+    </nav>
+    <h1>Begreppskort</h1>
+    <p class="subtitel">— ${titel} —</p>
+  </div>
+</header>
+<main class="sida ova-sida">
+  <p class="ova-tillbaka"><a href="index.html" data-inbaddad>Tillbaka till Öva</a></p>
+  <section class="flik-innehall" data-flik="ova" aria-label="Begreppskort">
+    <div class="ova-valjare" role="group" aria-label="Arbetssätt">
+      <button type="button" class="ova-kort" data-arbetssatt="begrepp">
+        <span class="ova-kort-titel">Plugga begrepp</span>
+        <span class="ova-kort-beskr">Vänd kort. Ett begrepp i taget, snabb repetition.</span>
+      </button>
+    </div>
+    <div class="flipcards-mount" data-fil="data/begreppskort.json" data-avsnitt="kemi-ova-${kod}-begreppskort">
+      <p class="flipcards-laddar">Laddar begreppskorten…</p>
+    </div>
+  </section>
+</main>
+<script>
+  // Inbäddad: länken tillbaka stannar i fliken
+  if (document.documentElement.classList.contains('inbaddad'))
+    document.querySelectorAll('a[data-inbaddad]').forEach(a => { a.href += '?embed=1'; });
+</script>
+<script src="../../../../../js/textbyggar-stodlarare.js" defer></script>
+<script src="../../../../../js/flipcards.js" defer></script>
+<script src="../../../../../js/ova-arbetssatt.js" defer></script>
+</body>
+</html>
+`;
+// Begreppskorten ur delkapitlets flipcards-källa (formen i verktyg/satt-ihop-flipcards.js): ”# Avsnitt N — Titel”,
+// ”## Begreppskort, grundlaggande|fordjupning”, ”**n. Begrepp**” och förklaringen på raderna efter. Framsidan är
+// begreppet och baksidan förklaringen; id k<avsnitt>-b<n i avsnittet>, som i kapitel/<kapitel>/data/flipcards/.
+// Leverantörens kontrollräkning (”N kort: a + b + c.”) ska stämma.
+function lasBegreppskort(md, namn) {
+  const kort = [], antal = {};
+  let avsnitt = 0, niva = null, k = null;
+  for (const rad of md.replace(/\r\n/g, '\n').split('\n')) {
+    let m;
+    if ((m = /^# Avsnitt (\d+)\s+—/.exec(rad))) { avsnitt = +m[1]; niva = null; k = null; continue; }
+    if ((m = /^## Begreppskort, (grundlaggande|fordjupning)\s*$/.exec(rad))) { niva = m[1]; k = null; continue; }
+    if (/^#/.test(rad) || rad.trim() === '---') { niva = /^## /.test(rad) ? null : niva; k = null; continue; }
+    if (avsnitt && niva && (m = /^\*\*\d+\. (.+)\*\*\s*$/.exec(rad))) {
+      antal[avsnitt] = (antal[avsnitt] || 0) + 1;
+      k = { id: `k${avsnitt}-b${antal[avsnitt]}`, type: 'begrepp', niva, fraga: m[1].trim(), svar: '' };
+      kort.push(k); continue;
+    }
+    if (k && rad.trim()) k.svar += (k.svar ? ' ' : '') + rad.trim();
+    else if (k) k = null;
+  }
+  kolla(kort.length && kort.every(x => x.svar), `${namn}: inga begreppskort, eller ett kort utan förklaring`);
+  const rakning = /^(\d+) kort: ([\d +]+)\.$/m.exec(md.replace(/\r\n/g, '\n'));
+  kolla(rakning && +rakning[1] === kort.length && rakning[2].split('+').map(x => +x.trim()).join() === Object.values(antal).join(),
+    `${namn}: kontrollräkningen stämmer inte (${kort.length} kort: ${Object.values(antal).join(' + ')})`);
+  return kort;
+}
+
 const ROMERSK = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 
 const fel = [], kolla = (v, t) => { if (!v) fel.push(t); };
@@ -314,6 +409,8 @@ Bok.niva('repetitionsbok', ${json});
   skrivFil(path.join(o.mapp, 'delkapitel.js'), `/* Öva-sidan för ${info.titel} (Kapitel ${ROMERSK[info.nummer] ? info.nummer : '?'} ${kapNamn}). Skriven av verktyg/bygg-ova-uppgifter.js – ändra inte här.
  * Byggd som Plugg-temasidorna: Plugg-motorn (js/bok-plugg/), bara fristående böcker (nivaer: [], flikar: false), korten
  * överst. Fliken Öva på delkapitlets sida visar sidan inbäddad (?embed=1, js/bok-kemi/ova.css). */
+// Begreppskorten: en egen sida med flipcard-motorn, först bland korten (js/bok-kemi/ova-lankkort.js)
+window.OVA_LANKKORT = [{ titel: 'Begreppskort', href: 'begreppskort.html' }];
 Bok.delkapitel({
   id: 'kemi-ova-${o.dk}',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
@@ -325,8 +422,8 @@ Bok.delkapitel({
   overrad: ${q(`Kemi · ${kapNamn} · Öva`)},
   nivaer: [],
   flikar: false,
-  // Korten. ORDNINGEN OCH NAMNEN ÄR INTE BESLUTADE (arbetsordern Öva Materia M1, Stanna och fråga).
-  // id:n är nycklarna för det eleven sparat – byt dem aldrig. Adresserna: index.html#repetition-<id>
+  // Korten efter Begreppskort (Joachim 2026-12-29). id:n är nycklarna för det eleven sparat – byt dem aldrig.
+  // Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
 ${DELAR.map(d => `    { id: 'ova-${o.kod}-${d.id}', titel: ${q(d.titel)}, fil: 'innehall/${d.id}.js' }`).join(',\n')}
   ],
@@ -335,7 +432,14 @@ ${DELAR.map(d => `    { id: 'ova-${o.kod}-${d.id}', titel: ${q(d.titel)}, fil: '
 `, utfall);
   // index.html: mallen, lika för alla Öva-sidor
   skrivFil(path.join(o.mapp, 'index.html'), MALL, utfall);
-  const antal = DELAR.map(d => `${d.titel} ${bocker[d.kalla].length}`).join(', ');
+  // begreppskorten: data/begreppskort.json och begreppskort.html
+  const begrepp = lasBegreppskort(fs.readFileSync(lev(o.begreppskort), 'utf8'), o.begreppskort);
+  skrivFil(path.join(o.mapp, 'data', 'begreppskort.json'), JSON.stringify({
+    titel: info.titel, delkapitel: o.lev, kort_totalt: begrepp.length,
+    _kommentar: `Begreppskorten på Öva-sidan för ${info.titel}. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/${o.lev}/${o.begreppskort} – ändra inte här.`,
+    begreppskort: begrepp, modellkort: [] }, null, 1) + '\n', utfall);
+  skrivFil(path.join(o.mapp, 'begreppskort.html'), BEGREPP_MALL(kapNamn, info.nummer, info.titel, o.kod), utfall);
+  const antal = [`Begreppskort ${begrepp.length}`, ...DELAR.map(d => `${d.titel} ${bocker[d.kalla].length}`)].join(', ');
   utfall.push(`${o.kap}/${o.dk}: ${antal} → ${path.relative(ROT, o.mapp).replace(/\\/g, '/')}/`);
 }
 

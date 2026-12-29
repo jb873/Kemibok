@@ -26,3 +26,16 @@ html.inbaddad body { background-image: none; min-height: 0; }
 .ff-tom { visibility: hidden; }
 .ff-bank { display: flex; flex-wrap: wrap; gap: .4em .45em; }
 .ff-ordruta { margin: 0 0 .5em; }
+
+/* Länkkortet Begreppskort först bland Öva-sidans kort (js/bok-kemi/ova-lankkort.js): som motorns kort (.fordj-kort i
+   js/bok-plugg/bok.css), men en länk */
+.ova-lankkort { display: flex; align-items: flex-start; gap: 0.85rem; background-color: var(--papper-ljus);
+  border: 1px solid rgba(27, 42, 54, 0.14); border-left: 3px solid var(--accent-2); border-radius: 3px; padding: 1rem 1.1rem;
+  color: inherit; text-decoration: none; transition: background-color 0.15s ease, transform 0.15s ease; }
+.ova-lankkort:hover { background-color: #faf4e4; transform: translateY(-1px); }
+
+/* Begreppskortens sida (ova/begreppskort.html): flipcard-motorns läge Nivå 2 (modellkort) används inte i kemin
+   (Joachim 2026-12-19); Nivå 3 och Anpassa döljs redan i css/kemi.css avsnitt 8 */
+.ova-begreppskort .flipcards .flip-lage-dropdown button[data-lage="niva2"] { display: none; }
+.ova-begreppskort .ova-tillbaka { max-width: var(--las-bredd); margin: 0 auto 1rem; }
+.ova-begreppskort .ova-valjare { grid-template-columns: minmax(0, 1fr); max-width: 30rem; }
