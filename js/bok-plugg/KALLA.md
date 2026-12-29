@@ -16,6 +16,17 @@ kopian av Fysikbokens bokskal.
   uppgifternas bilder är uppgiftsbilder (`slag: 'bild'`).
 - **Det kemi-egna** ligger utanför mappen: färgerna och MathJax-kroken i `js/bok-kemi/`, som i de andra böckerna.
 
+## Rättningar i kopian
+
+Kopian är orörd utom rättningarna här. Varje rättning ska göras likadant i Samhällsbokens `bokskal/bok.js`.
+
+- **2026-12-29, strukturkoll (Joachims beslut):** länkarna i löptexten letades med `JSON.stringify(b)` på varje post. En
+  övningsrad som redan ritats (kolumn-kryss, flerval, lucktext, matchning, urval) pekar via `grupp.rader[].d` tillbaka
+  på sig själv, så kontrolläget kraschade (”Converting circular structure to JSON”) när sidan laddades med `?kontroll`
+  och en adress som öppnar boken på ett uppslag med en sådan övning (grinden gör det). Rättning: `grupp` hoppas över,
+  `JSON.stringify(b, (k, v) => k === 'grupp' ? undefined : v)`. Hittat med Öva M1 (kapitel/materia/…/ova/). Summan för
+  `bok.js` nedan är efter rättningen.
+
 ## Summorna
 
 `verktyg/bok-kalla-koll.js` kontrollerar att varje fil har summan nedan och att mappen inte har några andra filer (utom
@@ -26,7 +37,7 @@ byte. De är desamma som git-blobbarna i Samhällsboken vid källcommiten.
 |---|---|
 | `README.md` | `86cd20d67549e1a33c728ca9c68e2320` |
 | `bok.css` | `650e1cd54a8e09f2a9da03789b4bf051` |
-| `bok.js` | `c871de6f16129b8a1601d6d844d55f4d` |
+| `bok.js` | `e1c52d19ad4f89663a24ee725eb46eff` |
 | `pdf/jspdf-LICENSE.txt` | `441d0386af7aeed67cf0643d3fcaff0b` |
 | `pdf/jspdf.umd.min.js` | `5224faf1086ff46ffd69a46e0ce4cd13` |
 | `pdf/pdf.js` | `8129cdbbe675dc3d7c703f04887d9e60` |
