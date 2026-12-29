@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 124" width="440" height="124" role="img" aria-labelledby="t">
+  <title id="t">Vatten på fyra sätt. A: en röd kula med två vita, pinnar emellan, i en vinkel. B: en röd kula med två vita som går in i varandra. C: formeln H 2 O. D: H–O–H på en rak rad.</title>
+  <g data-molekyl="H2O" data-alternativ="A">
+    <line class="pinne" x1="55" y1="36" x2="26.54" y2="58.04" stroke="#8A8A8A" stroke-width="4.5" stroke-linecap="round"/>
+    <line class="pinne" x1="55" y1="36" x2="83.46" y2="58.04" stroke="#8A8A8A" stroke-width="4.5" stroke-linecap="round"/>
+    <circle class="atom" data-atom="O" cx="55" cy="36" r="13.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+    <circle class="atom" data-atom="H" cx="26.54" cy="58.04" r="9.3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+    <circle class="atom" data-atom="H" cx="83.46" cy="58.04" r="9.3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+  </g>
+  <g data-molekyl="H2O" data-kalott="1" data-alternativ="B">
+    <circle class="atom" data-atom="H" cx="153.05" cy="49.25" r="9.3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+    <circle class="atom" data-atom="H" cx="176.95" cy="49.25" r="9.3" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+    <circle class="atom" data-atom="O" cx="165" cy="40" r="13.95" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-i="H2O"/>
+  </g>
+  <text x="275" y="55" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" data-alternativ="C" data-formel="H2O">H<tspan font-size="0.7em" dy="5.72">2</tspan><tspan dy="-5.72">O</tspan></text>
+  <g data-strukturformel="1" data-alternativ="D">
+  <line x1="362.12" y1="46.54" x2="375.88" y2="46.54" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="0-1"/>
+  <line x1="394.12" y1="46.54" x2="407.88" y2="46.54" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-bindning="1-2"/>
+  <text x="353" y="53" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="H">H</text>
+  <text x="385" y="53" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="O">O</text>
+  <text x="417" y="53" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold" data-atomtecken="H">H</text>
+  </g>
+  <text x="55" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  <text x="165" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <text x="275" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  <text x="385" y="106" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
+</svg>

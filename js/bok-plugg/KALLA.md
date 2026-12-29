@@ -27,6 +27,15 @@ Kopian är orörd utom rättningarna här. Varje rättning ska göras likadant i
   `JSON.stringify(b, (k, v) => k === 'grupp' ? undefined : v)`. Hittat med Öva M1 (kapitel/materia/…/ova/). Summan för
   `bok.js` nedan är efter rättningen.
 
+## Kända fel, inte rättade
+
+Fel som har hittats men inte rättas i kopian nu. De rättas i motorn tillsammans med Samhällsboken (Joachims beslut).
+
+- **2026-12-29, lucktextens begreppsruta (hittat med Öva M3, färdighet 10):** ett ord i rutan tonas som använt när ett
+  svar *börjar med* ordet (`givna.some(x => x === o || x.startsWith(o))`, `bok.js` rad 509). Skriver eleven CO2 tonas
+  därför C, O och CO, fast bara CO2 är använt. Rättningen av svaren påverkas inte. Samma mönster finns i kontrollen av
+  olika svar (`d.olika`, rad 410), som Öva M3 inte använder. Rättas: jämför hela ordet, inte början.
+
 ## Summorna
 
 `verktyg/bok-kalla-koll.js` kontrollerar att varje fil har summan nedan och att mappen inte har några andra filer (utom

@@ -90,6 +90,8 @@ const MODELL = {
   'kort svar + förklara': ['Förklara'], 'räkna + förklara': ['Räkna', 'Förklara'], 'tolka tabell + förklara': ['Förklara'],
   'flerval × 2 + förklara': ['Förklara'], 'förklara med faktaruta': ['Förklara'], 'ordna + förklara': ['Förklara'],
   'rangordna + resonera': ['Resonera'], 'resonera (kort text)': ['Resonera'],
+  // Öva Materia M3 (NP-liknande 2): kort svar + motivera som kort svar + förklara ovan
+  'kort svar + motivera': ['Förklara'],
 };
 // Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
 // 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)

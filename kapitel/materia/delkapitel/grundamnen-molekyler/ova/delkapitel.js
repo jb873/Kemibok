@@ -18,7 +18,8 @@ Bok.delkapitel({
   // Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
     { id: 'ova-m3-fardighetstraning', titel: 'Färdighetsträning', fil: 'innehall/fardighetstraning.js' },
-    { id: 'ova-m3-bokfragor', titel: 'Bokfrågor', fil: 'innehall/bokfragor.js' }
+    { id: 'ova-m3-bokfragor', titel: 'Bokfrågor', fil: 'innehall/bokfragor.js' },
+    { id: 'ova-m3-np-liknande', titel: 'NP-liknande frågor', fil: 'innehall/np-liknande.js' }
   ],
   hjalpmedel: {}
 });

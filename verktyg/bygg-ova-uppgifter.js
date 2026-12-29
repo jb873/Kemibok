@@ -54,10 +54,9 @@ const OVA = [
     omnumrera: true,
     lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
     dela: {} },
-  // M3: NP-filen (Ova-Materia-M3-NP-liknande-v1.md) fanns inte bland de levererade filerna 2026-12-29: np: null tills den
-  // kommer, och Öva-sidan har då bara Begreppskort, Färdighetsträning och Bokfrågor
+  // M3: NP 4 är para ihop i tre led, byggd som två para ihop efter varandra (treLed nedan)
   { kap: 'materia', dk: 'grundamnen-molekyler', kod: 'm3', lev: 'grundamnen-molekyler',
-    fardigheter: 'Ova-Materia-M3-fardighetstraning-v1.md', bokfragor: 'Ova-Materia-M3-bokfragor-v1.md', np: null,
+    fardigheter: 'Ova-Materia-M3-fardighetstraning-v1.md', bokfragor: 'Ova-Materia-M3-bokfragor-v1.md', np: 'Ova-Materia-M3-NP-liknande-v1.md',
     begreppskort: 'flipcards-grundamnen-molekyler-v1.md',
     formelIRubrik: [11],
     dela: {} }
@@ -398,6 +397,54 @@ const deluppgifter = md => md.split(/\n\s*\n/).map(st => {
   const r = st.split('\n');
   return r.length > 1 && r.every(x => /^[a-z]\) /.test(x)) ? r.join('\n\n') : st;
 }).join('\n\n');
+// Para ihop i tre led (M3 NP 4, som NP vt16:3): tabellen | Grundämne | Egenskap | Användning | med raderna
+// | 1. … | A. … | a. … | blir listan 1–n och två listor med bokstäver, och facit ”Rätt: 1 C b, 2 D d, …” två facitrader
+// (”- Facit:” och ”- Facit användning:”). Plugg bygger då två para ihop efter varandra, en matchning per lista: tre led
+// finns inte i motorn (arbetsordern Öva M3: två para ihop efter varandra). Den andra listans små bokstäver skrivs med
+// stora här (Plugg läser listor med - A. …) och får tillbaka sina små i blocket (smaEtiketter). Ger uppgifternas nummer.
+function treLed(md) {
+  const nr = [];
+  const ut = md.split(/(?=^## Uppgift \d+ · )/m).map(u => {
+    const m = u.match(/^\| [^|\n]+ \| [^|\n]+ \| [^|\n]+ \|\n\|[-| ]+\|\n((?:\| \d+\. [^|\n]+ \| [A-Z]\. [^|\n]+ \| [a-z]\. [^|\n]+ \|\n?)+)/m);
+    const f = u.match(/Rätt: ((?:\d+ [A-Z] [a-z](?:, )?)+)\.?$/m);
+    if (!m || !f) return u;
+    nr.push(+u.match(/^## Uppgift (\d+)/)[1]);
+    const rader = m[1].trim().split('\n').map(r => r.split('|').slice(1, -1).map(x => x.trim()));
+    const listor = [rader.map(r => r[0]).join('\n'), rader.map(r => `- ${r[1]}`).join('\n'), rader.map(r => `- ${r[2][0].toUpperCase()}${r[2].slice(1)}`).join('\n')].join('\n\n') + '\n';
+    const par = f[1].split(', ').map(x => x.split(' '));
+    const facit = `- Facit: ${par.map(p => p[0] + p[1]).join(', ')}\n- Facit användning: ${par.map(p => p[0] + p[2].toUpperCase()).join(', ')}`;
+    return u.replace(m[0], listor).replace(/^(.*Rätt: (?:\d+ [A-Z] [a-z](?:, )?)+\.?)$/m, `$1\n${facit}`);
+  }).join('');
+  return { md: ut, nr };
+}
+// Flerval × 2 (M3 NP 5): två frågor till samma bild A–D, facit ”E: a A och b B.”. Plugg gör b) till en skrivruta; här blir
+// uppgiften ett flerval med två rader (bokskalets flerval har en rad per fråga, som NP vt17:3). Källan skrivs om så att
+// Plugg bygger a) med facit ”E: A.”, och b) läggs till som rad två efteråt (andraRaden). Ger {nr, text, svar} per uppgift.
+function tvaFlerval(md) {
+  const extra = [];
+  const ut = md.split(/(?=^## Uppgift \d+ · )/m).map(u => {
+    const f = u.match(/^- E: a ([A-E]) och b ([A-E])\b.*$/m), b = u.match(/^b\) .+$/m);
+    if (!f || !b || !/^a\) /m.test(u)) return u;
+    extra.push({ nr: +u.match(/^## Uppgift (\d+)/)[1], text: b[0], svar: f[2].charCodeAt(0) - 65 });
+    return u.replace(/\n?^b\) .+$/m, '').replace(f[0], `- E: ${f[1]}.`);
+  }).join('');
+  return { md: ut, extra };
+}
+function andraRaden(avsnitt, extra) {
+  for (const x of extra) {
+    const a = avsnitt.find(y => y.id === `uppgift-${x.nr}`), fv = a ? a.block.filter(b => b.slag === 'flerval') : [];
+    kolla(fv.length === 1 && fv[0].rader.length === 1, `NP-liknande ${x.nr}: väntade ett flerval med en rad`);
+    if (fv[0]) fv[0].rader.push({ text: stil(x.text), alternativ: fv[0].rader[0].alternativ.slice(), svar: x.svar });
+  }
+}
+// (den andra matchningen i en uppgift med tre led: etiketterna a.–d. som i källan)
+function smaEtiketter(avsnitt, nr) {
+  for (const n of nr) {
+    const a = avsnitt.find(x => x.id === `uppgift-${n}`), m = a ? a.block.filter(b => b.slag === 'matchning') : [];
+    kolla(m.length === 2, `NP-liknande ${n}: väntade två para ihop (tre led), fick ${m.length}`);
+    if (m[1]) m[1].rader.forEach(r => { r.etikett = r.etikett.toLowerCase(); });
+  }
+}
 function bokfragorTillPlugg(md) {
   md = md.replace(/\r\n/g, '\n');
   // översikten utan Typ (M2: | Nr | Innehåll | Nivåer | Text |, alla skrivrutor): typen sätts in, med bild om frågan har en
@@ -493,8 +540,11 @@ for (const o of OVA) {
   }
   // NP-liknande frågorna (np: null – källan saknas än – ger ingen bok)
   if (o.np) {
-    const r = byggPlugg(t, { md: deluppgifter(fs.readFileSync(lev(o.np), 'utf8').replace(/\r\n/g, '\n')), kalla: lev(o.np), prefix: `${o.prefix}-np` });
+    const tl = treLed(fs.readFileSync(lev(o.np), 'utf8').replace(/\r\n/g, '\n')), tf = tvaFlerval(tl.md);
+    const r = byggPlugg(t, { md: deluppgifter(tf.md), kalla: lev(o.np), prefix: `${o.prefix}-np` });
     r.saknadeBilder.forEach(x => kolla(false, `NP-liknande: bilden ${x} saknas`));
+    smaEtiketter(r.avsnitt, tl.nr);
+    andraRaden(r.avsnitt, tf.extra);
     bocker.np = hogstadiet(r.avsnitt);
   }
   fel.push(...pluggFel.splice(0));

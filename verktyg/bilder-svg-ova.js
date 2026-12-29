@@ -24,6 +24,8 @@
 //   om3-f8   Fyra strukturformler A–D för metan                              Färdighetsträning 8b
 //   om3-f16  Etanol och dimetyleter som strukturformler                      Färdighetsträning 16
 //   om3-b5   Choklad, kopparplåt, kolbit och syrgastub                       Bokfråga 5
+//   om3-1    Vatten på fyra sätt A–D                                         NP-liknande 5
+//   om3-2    Kolmonoxid brinner: före och efter pilen                        NP-liknande 6
 // I kapitel/materia/delkapitel/grundamnen-molekyler/ova/bilder/. Källans marker ÖM3-F2 gäller två delar med bildrader
 // (2a och 2b): två bilder, en per del, så att bilden står på samma uppslag som sin uppgift. Bildernas Bild 1, Låda 1 …
 // är radernas namn i uppgiften. Modellerna som text C (bilder-svg-materia.js m3-c1, atommodeller.js): pinn-kul med grå
@@ -422,11 +424,41 @@ const NH3_V = [['H', 150], ['H', 30], ['H', 90]];
   S3.skriv('om3-b5.svg', W, HH, 'Fyra bilder i rad: två chokladbitar, en kopparplåt, en svart kolbit och en syrgastub med vit skuldra och ventil.', ut);
 }
 
+// ---------- 1. Vatten på fyra sätt (NP-liknande 5) ----------
+// Som F7: pinn-kul, kalott, summaformeln och strukturformeln i en rad, bokstäverna A–D under. Strukturformeln H–O–H på en
+// rak rad (källan): den visar inte att molekylen är böjd, det är uppgiftens poäng.
+{
+  const HH = 124, X = [55, 165, 275, 385], Y = 46, SK = 15, VV = [['H', 90 + 52.25], ['H', 90 - 52.25]];
+  let ut = mol(X[0], Y - 10, 'O', VV, SK, { namn: 'H2O', extra: 'data-alternativ="A"' }) + mol(X[1], Y - 6, 'O', VV, SK, { namn: 'H2O', kalott: true, extra: 'data-alternativ="B"' });
+  ut += ftxt(X[2], Y + 9, 'H₂O', 26, 'font-weight="bold" data-alternativ="C" data-formel="H2O"');
+  const s = 32, a = [{ t: 'H', x: X[3] - s, y: Y + 7 }, { t: 'O', x: X[3], y: Y + 7 }, { t: 'H', x: X[3] + s, y: Y + 7 }];
+  ut += strukturformel(a, [[0, 1], [1, 2]], 19, 'data-alternativ="D"');
+  ['A', 'B', 'C', 'D'].forEach((b, i) => { ut += txt(X[i], 106, b, `font-size="18" font-weight="bold" data-bokstav="${b}"`); });
+  S3.skriv('om3-1.svg', W, HH, 'Vatten på fyra sätt. A: en röd kula med två vita, pinnar emellan, i en vinkel. B: en röd kula med två vita som går in i varandra. C: formeln H 2 O. D: H–O–H på en rak rad.', ut);
+}
+
+// ---------- 2. Kolmonoxid brinner (NP-liknande 6) ----------
+// Före pilen två kolmonoxidmolekyler och en syremolekyl, efter pilen två koldioxidmolekyler, i en rad som en
+// reaktionsformel utan plustecken (om1-2 har inga heller). Pinn-kul som F2a. Teckenförklaringen under.
+{
+  const HH = 92, Y = 34, SK = 11, gap = 14;
+  const dd = t => AM.ATOMRADIE.C * SK + AM.ATOMRADIE[t] * SK + 0.85 * SK, rO = AM.ATOMRADIE.O * SK, rC = AM.ATOMRADIE.C * SK;
+  let x = 12, ut = '  <g data-sida="fore">\n';
+  // (molekylerna i ordningen kolmonoxid, syremolekyl, kolmonoxid; x är vänsterkanten)
+  [['C', 'CO'], ['O', 'O2'], ['C', 'CO']].forEach(([m, n]) => { const r0 = m === 'C' ? rC : rO, d0 = m === 'C' ? dd('O') : 2 * rO + 0.85 * SK;
+    ut += mol(x + r0, Y, m, [['O', 0]], SK, { namn: n }); x += r0 + d0 + rO + gap; });
+  ut += '  </g>\n' + reaktionspil(x - gap + 10, x - gap + 44, Y);
+  x = x - gap + 56; ut += '  <g data-sida="efter">\n';
+  for (let k = 0; k < 2; k++) { const c = x + rO + dd('O'); ut += mol(c, Y, 'C', [['O', 0], ['O', 180]], SK, { namn: 'CO2' }); x = c + dd('O') + rO + 18; }
+  ut += '  </g>\n' + forkl3(HH - 10, [['C', 'kolatom'], ['O', 'syreatom']]);
+  S3.skriv('om3-2.svg', W, HH, 'Före pilen två molekyler med en svart och en röd kula och en molekyl med två röda kulor. Efter pilen två molekyler med en svart kula mellan två röda. Svart kula är en kolatom, röd kula en syreatom.', ut);
+}
+
 // =====================================================================================================================
 // Kontrollen: läser de skrivna filerna och räknar
 const kontroll = [], kolla = (namn, ok, info) => kontroll.push({ namn, ok: !!ok, info });
 const FILER = ['om1-f3a.svg', 'om1-f3b.svg', 'om1-f3c.svg', 'om1-b10.svg', 'om1-1.svg', 'om1-2.svg', 'om2-1.svg', 'om2-2.svg', 'om2-b4.svg',
-  'om3-f2a.svg', 'om3-f2b.svg', 'om3-f7.svg', 'om3-f8.svg', 'om3-f16.svg', 'om3-b5.svg'];
+  'om3-f2a.svg', 'om3-f2b.svg', 'om3-f7.svg', 'om3-f8.svg', 'om3-f16.svg', 'om3-b5.svg', 'om3-1.svg', 'om3-2.svg'];
 for (const f of FILER) {
   const s = (/^om3/.test(f) ? S3 : /^om2/.test(f) ? S2 : S).las(f), vb = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), fs = [...s.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1]);
   kolla(`${f} måtten`, vb && +vb[1] === W && +vb[2] <= MAXHOJD, vb ? `${vb[1]} × ${vb[2]}` : 'ingen viewBox');
@@ -471,6 +503,10 @@ for (const [f, v] of Object.entries(F3_VANTAT)) {
 { const s = S3.las('om3-f8.svg'), alt = b => (s.match(new RegExp(`data-alternativ="${b}">([\\s\\S]*?)</g>`)) || ['', ''])[1];
   const h = b => (alt(b).match(/data-atomtecken="H"/g) || []).length, st = b => (alt(b).match(/data-bindning=/g) || []).length;
   kolla('om3-f8 vätena och strecken', [h('A'), h('B'), h('C'), h('D')].join() === '4,3,4,3' && [st('A'), st('B'), st('C'), st('D')].join() === '4,3,4,4', `H ${['A', 'B', 'C', 'D'].map(h)}, streck ${['A', 'B', 'C', 'D'].map(st)}`); }
+{ const s = S3.las('om3-2.svg'), p = s.indexOf('data-tecken="pil"'), sida = n => n === 'fore' ? s.slice(0, p) : s.slice(p, s.indexOf('data-forklaring=')), tal = (n, t) => (sida(n).match(new RegExp(`data-atom="${t}"`, 'g')) || []).length;
+  kolla('om3-2 två kolatomer och fyra syreatomer på båda sidor', p > 0 && ['fore', 'efter'].every(n => tal(n, 'C') === 2 && tal(n, 'O') === 4), ['fore', 'efter'].map(n => `${n} C${tal(n, 'C')} O${tal(n, 'O')}`).join(', ')); }
+{ const s = S3.las('om3-1.svg');
+  kolla('om3-1 A–D', ['A', 'B', 'C', 'D'].every(b => s.includes(`data-alternativ="${b}"`) && s.includes(`data-bokstav="${b}"`))); }
 { const s = S3.las('om3-f16.svg'), amne = n => (s.match(new RegExp(`data-amne="${n}">([\\s\\S]*?)</g>`)) || ['', ''])[1], t = (n, x) => (amne(n).match(new RegExp(`data-atomtecken="${x}"`, 'g')) || []).length;
   kolla('om3-f16 samma summaformel C₂H₆O', ['etanol', 'dimetyleter'].every(n => t(n, 'C') === 2 && t(n, 'H') === 6 && t(n, 'O') === 1), ['etanol', 'dimetyleter'].map(n => `${n} C${t(n, 'C')} H${t(n, 'H')} O${t(n, 'O')}`).join(', ')); }
 
