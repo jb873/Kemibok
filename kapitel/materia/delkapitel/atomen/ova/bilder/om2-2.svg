@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-labelledby="t">
-  <title id="t">Två atommodeller bredvid varandra. Modell 1, Thomson: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2, Rutherford: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" width="440" height="212" role="img" aria-labelledby="t">
+  <title id="t">Två atommodeller bredvid varandra. Modell 1: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.</title>
   <g data-modell="1" data-plus="8" data-e="8">
     <circle class="kula" cx="110" cy="98" r="82" fill="#C64B3A" fill-opacity="0.16" stroke="#C64B3A" stroke-width="2"/>
     <path data-plus="1" d="M99 62H109M104 57V67" stroke="#C64B3A" stroke-width="2.4" stroke-linecap="round"/>
@@ -48,7 +48,5 @@
     <path d="M382.75 144H389.25" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
   </g>
   <text x="110" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="1">Modell 1</text>
-  <text x="110" y="227" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="1">Thomson</text>
   <text x="330" y="208" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" data-under="2">Modell 2</text>
-  <text x="330" y="227" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" data-under="2">Rutherford</text>
 </svg>

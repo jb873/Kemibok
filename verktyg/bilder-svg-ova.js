@@ -239,9 +239,10 @@ const OM2_1 = [['A', [2, 6]], ['B', [8]], ['C', [4, 4]], ['D', [2, 8]]];
 // ---------- 2. Thomsons och Rutherfords atommodell ----------
 // Lika stora atomer. Modell 1: en positiv kula (protonens färg, tonad) med plustecken och elektronerna utspridda i sig.
 // Modell 2: en mycket liten kärna i mitten, elektronerna runt den och atomens gräns streckad: nästan hela atomen är tom.
-// Lika många plustecken som elektroner (atomen är oladdad). Namnen under, som i källans beskrivning.
+// Lika många plustecken som elektroner (atomen är oladdad). Under bara Modell 1 och Modell 2, utan forskarnas namn: de
+// skulle avslöja svaret, eftersom frågan nämner Rutherfords medarbetare (Joachim 2026-12-29).
 {
-  const HH = 232, CY = 98, RA = 82, ER = 6.5, X1 = 110, X2 = 330;
+  const HH = 212, CY = 98, RA = 82, ER = 6.5, X1 = 110, X2 = 330;
   const EL = [[-40, -46], [22, -58], [52, -14], [-58, 8], [-14, 4], [30, 40], [-30, 52], [62, 30]];
   const PL = [[-6, -36], [-36, -14], [28, -26], [10, 24], [-54, 34], [50, 8], [-8, 58], [40, 62]];
   const plus = (x, y) => `    <path data-plus="1" d="M${r2(x - 5)} ${r2(y)}H${r2(x + 5)}M${r2(x)} ${r2(y - 5)}V${r2(y + 5)}" stroke="${PROTON}" stroke-width="2.4" stroke-linecap="round"/>\n`;
@@ -254,9 +255,9 @@ const OM2_1 = [['A', [2, 6]], ['B', [8]], ['C', [4, 4]], ['D', [2, 8]]];
   g2 += `    <circle class="karna" cx="${X2}" cy="${CY}" r="3.5" fill="${PROTON}"/>\n`;
   g2 += AM.elektroner(0, 0, 0, EL2.length, ER, 0, { lagen: EL2.map(([dx, dy]) => [X2 + dx, CY + dy]) });
   ut += `  <g data-modell="2" data-e="${EL2.length}">\n${g2}  </g>\n`;
-  ut += txt(X1, CY + RA + 28, 'Modell 1', 'font-size="16" font-weight="bold" data-under="1"') + txt(X1, CY + RA + 47, 'Thomson', 'font-size="15" data-under="1"');
-  ut += txt(X2, CY + RA + 28, 'Modell 2', 'font-size="16" font-weight="bold" data-under="2"') + txt(X2, CY + RA + 47, 'Rutherford', 'font-size="15" data-under="2"');
-  S2.skriv('om2-2.svg', W, HH, 'Två atommodeller bredvid varandra. Modell 1, Thomson: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2, Rutherford: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.', ut);
+  ut += txt(X1, CY + RA + 28, 'Modell 1', 'font-size="16" font-weight="bold" data-under="1"');
+  ut += txt(X2, CY + RA + 28, 'Modell 2', 'font-size="16" font-weight="bold" data-under="2"');
+  S2.skriv('om2-2.svg', W, HH, 'Två atommodeller bredvid varandra. Modell 1: en positiv kula med plustecken och elektroner utspridda i sig, som russin i en bulle. Modell 2: en mycket liten kärna i mitten och elektroner runt den. Atomens gräns är streckad, och nästan hela atomen är tom.', ut);
 }
 
 // ---------- B4. Rutan för kol ----------
@@ -306,6 +307,7 @@ for (const [f, v] of Object.entries(F3_VANTAT)) {
   }
   kolla('om2-1 fyra alternativ', (s.match(/data-alternativ=/g) || []).length === 4, ''); }
 { const s = S2.las('om2-2.svg'), m1 = s.match(/<g data-modell="1"[\s\S]*?<\/g>/)[0];
+  kolla('om2-2 inga forskarnamn', !/Thomson|Rutherford/.test(s), '');
   kolla('om2-2 modell 1 lika många plus som elektroner', (m1.match(/data-plus="1"/g) || []).length === (m1.match(/class="elektron"/g) || []).length, ''); }
 { const s = S2.las('om2-b4.svg'), t = [...s.matchAll(/data-del="(\w+)">([^<]+)</g)].map(m => m[1] + '=' + m[2]);
   kolla('om2-b4 rutans innehåll', t.join(' ') === 'atomnummer=6 tecken=C namn=kol atommassa=12', t.join(' ')); }

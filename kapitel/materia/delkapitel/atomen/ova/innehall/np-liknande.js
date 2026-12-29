@@ -413,7 +413,7 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/om2-2.svg",
       "bredd": 440,
-      "hojd": 232,
+      "hojd": 212,
       "beskrivning": "två atommodeller bredvid varandra. Modell 1, Thomson: en positiv kula med elektroner utspridda i sig, som russin i en bulle. Modell 2, Rutherford: en mycket liten kärna i mitten och elektroner runt den, med nästan hela atomen tom.",
       "kalla": "Bild: Kemiboken"
      }
