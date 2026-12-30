@@ -92,6 +92,10 @@ const MODELL = {
   'rangordna + resonera': ['Resonera'], 'resonera (kort text)': ['Resonera'],
   // Öva Materia M3 (NP-liknande 2): kort svar + motivera som kort svar + förklara ovan
   'kort svar + motivera': ['Förklara'],
+  // Plugg till prov Organisk (arbetsordern 2026-12-30): pluggböckernas Uppgifter ur bokurvalen, svarstyperna i källorna.
+  // Räkna har ett eget avsnitt i skrivmodellen v2; tolka resultat är en slutsats med förklaring (Förklara)
+  'vem har rätt': ['Förklara'], 'förklara med begrepp': ['Förklara'], 'räkna': ['Räkna'], 'välja + motivera': ['Förklara'],
+  'tolka resultat': ['Förklara'], 'beskriva': ['Förklara'], 'beskriva med begrepp': ['Förklara'], 'sant/falskt + motivera': ['Förklara'],
 };
 // Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
 // 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)
@@ -110,6 +114,11 @@ const SORTERA = { 'va-1': { 13: { alternativ: ['Naturvetenskapligt argument', 'E
 // som a-radens "Rätt ordning: … → …" (antalet steg kontrolleras mot den). Rangordna (ÖH2-12a, NP vt13:7) står kvar som text
 // före skrivrutan (fråga 2 (a): två godtagna ordningar, och ingen rätt ordning i NP).
 const ORDNA = { 'hu-2': { 9: { ordning: [2, 4, 5, 1, 6, 3] } } };
+// Påståenden A–H som kryssas i två kolumner (Plugg till prov Organisk, pluggbok II, arbetsordern 2026-12-30: "uppgifter med
+// kolumn-kryss rättas direkt, enligt källan"): listan - A. … blir kolumn-krysset där den stod, med facit ur bedömningens rad
+// "- Facit: A rätt, B fel, …". Med oppen står skrivrutan efter (uppgift 11: kolumn-kryss och skrivruta ger tillsammans en
+// uppgift), med ribban ur bedömningen. Temats mapp är pluggbokens (ptp-<kort>, verktyg/bygg-pluggbok.js).
+const KRYSS = { 'ptp-organisk-2': { 1: { kolumner: ['Rätt', 'Fel'] }, 11: { kolumner: ['Sant', 'Falskt'], oppen: true } } };
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
@@ -229,7 +238,11 @@ function ribba(b) {
 }
 
 function bild(t, kod, beskrivning, kalla = BILDKALLA) {
-  const fil = `bilder/${kod.toLowerCase().replace('ö', 'o').replace(':', '-')}.svg`, abs = path.join(t.dir || mappAv(t), fil);   // (t.dir: Öva-sidans mapp, verktyg/bygg-ova-uppgifter.js)
+  let fil = `bilder/${kod.toLowerCase().replace('ö', 'o').replace(':', '-')}.svg`, abs = path.join(t.dir || mappAv(t), fil);   // (t.dir: Öva-sidans mapp, verktyg/bygg-ova-uppgifter.js)
+  // en bild som bara finns i en annan pluggboks bilder/ (t.bildmappar, Repetition: Materia): adressen räknas från sidan,
+  // så att filen bara finns på ett ställe
+  if (!fs.existsSync(abs)) for (const m of t.bildmappar || []) { const a = path.join(m, path.basename(fil));
+    if (fs.existsSync(a)) { abs = a; fil = path.relative(t.dir, a).replace(/\\/g, '/'); break; } }
   if (!fs.existsSync(abs)) return null;
   const vb = fs.readFileSync(abs, 'utf8').match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
   kolla(vb, `${fil}: ingen viewBox`);
@@ -334,7 +347,7 @@ function bygg(t, bok) {
     const listPrompt = [...numrerad.map((x, k) => `${k + 1}. ${ren(x)}`), ...listor.flatMap(l => l.texter.map((x, k) => `${l.bokstaver[k]}. ${ren(x)}`))];
     const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
     const sarskilt = (SARSKILT[t.mapp] || {})[u.nr], oppenPar = !!bok.np && (OPPEN[t.mapp] || []).includes(u.nr);
-    const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr], ordna = !bok.np && (ORDNA[t.mapp] || {})[u.nr];
+    const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr], ordna = !bok.np && (ORDNA[t.mapp] || {})[u.nr], kryss = !bok.np && (KRYSS[t.mapp] || {})[u.nr];
     let slag;
 
     if (/^lucktext/.test(typ)) {
@@ -453,6 +466,15 @@ function bygg(t, bok) {
       kolla(ip >= 0 && svar.every(x => x >= 0) && [].concat(...grupp).length === poster.length, `uppgift ${u.nr}: sorteringens facit passar inte listan`);
       if (ip >= 0) block.splice(ip, 1, { typ: 'uppgift', id, slag: 'flerval', rader: poster.map((p, k) => ({ text: p, alternativ: sortera.alternativ, svar: svar[k] })) });
       slag = 'flerval';
+    } else if (kryss) {
+      const l = listor[0] || { bokstaver: [], texter: [] }, f = (bed[''] || {}).facit || '';
+      const svar = l.bokstaver.map(b => { const m = f.match(new RegExp(`(?:^|, )${b} ([a-zåäö]+)`)); return m ? kryss.kolumner.findIndex(k => k.toLowerCase() === m[1]) : -1; });
+      kolla(l.texter.length && svar.every(x => x >= 0), `uppgift ${u.nr}: facit ”${f}” passar inte listan och kolumnerna ${kryss.kolumner.join(', ')}`);
+      const kb = { typ: 'uppgift', id: kryss.oppen ? `${id}-a` : id, slag: 'kryss', kolumner: kryss.kolumner,
+        rader: l.texter.map((x, k) => ({ etikett: `${l.bokstaver[k]}.`, text: stil(x), svar: svar[k] })) };
+      block.splice(listPlats.length ? listPlats[0].vid : block.length, 0, kb);
+      if (kryss.oppen) block.push(...oppen(id, u.nr, fullPrompt(), ribba(bed['']), typ));
+      slag = kryss.oppen ? 'kryss+oppen' : 'kryss';
     } else {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);

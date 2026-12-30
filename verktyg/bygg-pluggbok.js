@@ -48,6 +48,36 @@ const KAPITEL = [
     { mapp: 'periodiska-systemet-joner-och-bindningar', kommer: true, titel: 'Periodiska systemet, joner och bindningar',
       beskrivning: 'Delkapitel 4–5. Kommer senare.', lasa: 'Plugg-Materia-1B-Periodiska-systemet-joner-och-bindningar-v1.md' },
     { titel: 'Ämnens egenskaper, blandningar och separation', beskrivning: 'Delkapitel 6–8. Kommer senare.' }
+  ] },
+  // Organisk kemi (arbetsordern Öva och Plugg till prov Organisk, 2026-12-30): pluggböckerna I och II och Repetition: Materia.
+  // Uppgifterna står i urvalsfilen själv (bokurvalen i underlagen, inga nyskrivna NP-liknande frågor). Inledningen ur
+  // temasidorna i Plugg inför slutprov (temasidor + tema), så att texten bara finns i en fil. Färdigheterna som en lista
+  // [kod, urval]: pluggbok I tar Materias M1 färdighet 10 som sin sjätte (källans Följ kolatomen byggs inte på nytt).
+  { kap: 'organisk-kemi', namn: 'Organisk kemi', pluggbocker: [
+    { mapp: 'kolvaten-och-branslen', kort: 'organisk-1', titel: 'Kolväten och bränslen',
+      beskrivning: 'Delkapitel 1–3: Kolatomen, Kolväten, Fossila bränslen',
+      lasa: 'Plugg-Organisk-1-Kolvaten-och-branslen-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', tema: 'Tema 3',
+      urval: 'Pluggbok-Organisk-1-uppgifter-v1.md', np: {},
+      fardigheter: [['o1', [6, 7, 8, 9, 10]], ['m1', [10]], ['o1', [11]], ['o2', [6, 7, 8, 9, 10, 11, 12]], ['o3', [6, 7, 8, 9, 10, 11, 12]]] },
+    { mapp: 'alkoholer-syror-estrar-och-livets-molekyler', kort: 'organisk-2', titel: 'Alkoholer, syror, estrar och livets molekyler',
+      beskrivning: 'Delkapitel 4–6: Alkoholer, Organiska syror och estrar, Livets molekyler',
+      lasa: 'Plugg-Organisk-2-Alkoholer-syror-estrar-och-livets-molekyler-v1.md', temasidor: 'Plugg-Organisk-temasidor-v1.md', tema: 'Tema 4',
+      urval: 'Pluggbok-Organisk-2-uppgifter-v1.md', np: {},
+      fardigheter: [['o4', [6, 7, 8, 9]], ['o5', [6, 7, 8, 9, 10, 11]], ['o6', [6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]] },
+    // Repetition: Materia (regeln: senare kapitel får en sista pluggbok utan siffra): Läsa öppnar Materias sammanfattningar
+    // inne i repetitionsboken (de står bara i sina filer), Uppgifter 1–5 ur Materias NP-liknande frågor och 6–15 i
+    // urvalsfilen. Ingen Podd, ingen färdighetsbok och ingen inledning. Bilderna ÖM2-1 och ÖM3-1 läses ur Materias pluggbok I
+    // (bildmappar): adressen räknas från repetitionsboken, och filerna kopieras inte (förslag, Joachim beslutar).
+    { mapp: 'repetition-materia', kort: 'organisk-repetition', titel: 'Repetition: Materia', repetition: true,
+      beskrivning: 'Materia 1–8: sammanfattningarna och 15 frågor att repetera med.',
+      lasaFran: [
+        { id: 'repetition-materia-1a', boktitel: 'Materia, atomen och grundämnen', fil: '../../../materia/plugg-till-prov/materia-atomen-och-grundamnen/innehall/lasa.js' },
+        { id: 'repetition-materia-1b', boktitel: 'Periodiska systemet, joner och bindningar', fil: '../../../materia/plugg-till-prov/periodiska-systemet-joner-och-bindningar/innehall/lasa.js' },
+        { id: 'repetition-materia-2', boktitel: 'Ämnens egenskaper, blandningar och separation', fil: '../../../plugg/materia/materia-2/innehall/repetition.js' }
+      ],
+      urval: 'Pluggbok-Organisk-repetition-Materia-v1.md',
+      np: { m1: 'Ova-Materia-M1-NP-liknande-v1.md', m2: 'Ova-Materia-M2-NP-liknande-v2.md', m3: 'Ova-Materia-M3-NP-liknande-v1.md' },
+      bildmappar: ['kapitel/materia/plugg-till-prov/materia-atomen-och-grundamnen/bilder'] }
   ] }
 ];
 
@@ -58,14 +88,16 @@ const skriv = (fil, text) => O.skrivFil(fil, text, utfall);
 const rel = f => path.relative(ROT, f).replace(/\\/g, '/');
 
 // ---------- Inledningen (som verktyg/plugg-temasidor.js): ## Pluggbok · <titel>, ### 1.–3., punkter ----------
-function lasInledning(fil, titel) {
+// (tema: temasidornas källa i Plugg inför slutprov, ”## Tema 3 · <titel>”, där raden ”Kort: …” gäller temasidan; Organisk)
+function lasInledning(fil, titel, tema) {
   const md = fs.readFileSync(path.join(LEV, fil), 'utf8').replace(/\r\n/g, '\n');
-  const bit = md.split(/^## Pluggbok · /m).slice(1).find(b => b.split('\n')[0].trim() === titel);
-  kolla(bit, `${fil}: inget ”## Pluggbok · ${titel}”`);
+  const rubrik = tema || 'Pluggbok';
+  const bit = md.split(new RegExp(`^## ${rubrik} · `, 'm')).slice(1).map(b => b.split(/^## /m)[0]).find(b => b.split('\n')[0].trim() === titel);
+  kolla(bit, `${fil}: inget ”## ${rubrik} · ${titel}”`);
   const delar = [];
   for (const r of (bit || '').split('\n').slice(1)) {
     let m;
-    if (!r.trim() || r.trim() === '---') continue;
+    if (!r.trim() || r.trim() === '---' || (tema && /^Kort: /.test(r))) continue;
     if ((m = /^### (\d\. .+)$/.exec(r))) { delar.push({ rubrik: m[1].trim(), punkter: [] }); continue; }
     if ((m = /^- (.+)$/.exec(r)) && delar.length) { delar[delar.length - 1].punkter.push(m[1].trim()); continue; }
     kolla(false, `${fil}: okänd rad under ${titel}: ”${r}”`);
@@ -77,10 +109,17 @@ function lasInledning(fil, titel) {
 // ---------- Uppgifter: urvalet av NP-liknande frågor ----------
 function byggUppgifter(pb, dir) {
   const urvalMd = fs.readFileSync(path.join(LEV, pb.urval), 'utf8').replace(/\r\n/g, '\n');
-  const urval = [...urvalMd.matchAll(/^\| (\d+) \| M(\d) uppgift (\d+) \|/gm)].map(m => ({ ny: +m[1], kod: 'm' + m[2], nr: +m[3] }));
+  // en rad ”| 1 | M1 uppgift 3 | …” tar uppgiften ur Öva-filens NP-liknande frågor; en annan källa (”| 6 | M4 B2 | … | typ |”,
+  // Organisk) betyder att uppgiften står i urvalsfilen själv, med samma nummer (”## Uppgift 6 · …”)
+  const urval = [...urvalMd.matchAll(/^\| (\d+) \| ([^|\n]+?) \| ([^|\n]+?) \| ([^|\n]+?) \|/gm)].filter(m => /^\d+$/.test(m[1])).map(m => {
+    const k = m[2].match(/^M(\d) uppgift (\d+)$/);
+    return k ? { ny: +m[1], kod: 'm' + k[1], nr: +k[2] } : { ny: +m[1], egen: true, rad: [m[2], m[3], m[4]].map(x => x.trim()) };
+  });
+  const egna = {};
+  for (const s of O.deluppgifter(urvalMd).split(/(?=^## Uppgift \d+ · )/m).slice(1)) egna[+s.match(/^## Uppgift (\d+)/)[1]] = s.split(/\n---\s*(?:\n|$)/)[0].trimEnd();
   kolla(urval.length && urval.every((u, k) => u.ny === k + 1), `${pb.urval}: urvalet är inte numrerat 1, 2, 3 …`);
   const nytt = {};                                                     // kod → källans nummer → nya numret
-  urval.forEach(u => { (nytt[u.kod] = nytt[u.kod] || {})[u.nr] = u.ny; });
+  urval.filter(u => !u.egen).forEach(u => { (nytt[u.kod] = nytt[u.kod] || {})[u.nr] = u.ny; });
   const kallor = {}, treLedNr = [], extra = [];
   for (const kod of Object.keys(nytt)) {
     const o = O.OVA.find(x => x.kod === kod);
@@ -97,6 +136,12 @@ function byggUppgifter(pb, dir) {
   }
   const rader = [], delar = [];
   for (const u of urval) {
+    if (u.egen) {
+      kolla(egna[u.ny], `${pb.urval}: uppgift ${u.ny} står inte i filen`);
+      rader.push(`| ${u.ny} | ${u.rad.join(' | ')} |`);
+      if (egna[u.ny]) delar.push(egna[u.ny]);
+      continue;
+    }
     const k = kallor[u.kod], s = k && k.sek[u.nr], t = k && k.typer[u.nr];
     kolla(s && t, `${pb.urval}: ${u.kod.toUpperCase()} uppgift ${u.nr} finns inte i källan`);
     if (!s || !t) continue;
@@ -109,17 +154,20 @@ function byggUppgifter(pb, dir) {
     delar.push(kropp);
   }
   const md = `## Översikt\n\n| Nr | Text | Innehåll | Typ |\n|---|---|---|---|\n${rader.join('\n')}\n\n---\n\n${delar.join('\n\n---\n\n')}\n`;
-  const r = byggPlugg({ mapp: 'ptp-' + pb.kort, dir }, { md, kalla: path.join(LEV, pb.urval), prefix: `kemi-ptp-${pb.kort}` });
+  const r = byggPlugg({ mapp: 'ptp-' + pb.kort, dir, bildmappar: (pb.bildmappar || []).map(m => path.join(ROT, m)) }, { md, kalla: path.join(LEV, pb.urval), prefix: `kemi-ptp-${pb.kort}` });
   r.saknadeBilder.forEach(x => kolla(false, `${pb.urval}: bilden ${x} saknas i ${rel(dir)}/bilder/ (verktyg/bilder-svg-ova.js)`));
   O.smaEtiketter(r.avsnitt, treLedNr);
   O.andraRaden(r.avsnitt, extra);
-  return { avsnitt: O.hogstadiet(r.avsnitt, pb.urval), urval };
+  // (AI-mallen säger högstadiet; en bok utan skrivruta har ingen mall att byta i)
+  return { avsnitt: r.avsnitt.some(a => a.block.some(b => b.slag === 'oppen')) ? O.hogstadiet(r.avsnitt, pb.urval) : r.avsnitt, urval };
 }
 
 // ---------- Färdighetsträning: resten av färdigheterna, numrerade om i följd ----------
+// (fardigheter: { kod: urval } eller [[kod, urval], …], när ett delkapitel står två gånger, Organisk pluggbok I)
+const fardighetLista = pb => Array.isArray(pb.fardigheter) ? pb.fardigheter : Object.entries(pb.fardigheter);
 function byggFardigheter(pb, dir) {
   const alla = [];
-  for (const [kod, urval] of Object.entries(pb.fardigheter)) {
+  for (const [kod, urval] of fardighetLista(pb)) {
     const ova = O.OVA.find(x => x.kod === kod);
     kolla(ova, `${pb.titel}: ingen Öva-post med koden ${kod}`);
     if (!ova) continue;
@@ -161,12 +209,12 @@ Bok.niva('repetitionsbok', { avsnitt: [] });
   // Uppgifter och Färdighetsträning
   const upp = byggUppgifter(pb, dir);
   skriv(path.join(dir, 'innehall', 'uppgifter.js'), bokFil(`doc/leveranser/plugg/${pb.urval}`,
-    `Uppgifter i pluggboken ${pb.titel}: ${upp.urval.length} NP-liknande frågor ur ${Object.values(pb.np).join(', ')}, numrerade om.`, { avsnitt: upp.avsnitt }));
+    `Uppgifter i pluggboken ${pb.titel}: ${upp.urval.length} ${Object.keys(pb.np).length ? `NP-liknande frågor ur ${Object.values(pb.np).join(', ')}, numrerade om` : 'frågor ur bokurvalen i underlagen'}.`, { avsnitt: upp.avsnitt }));
   const far = byggFardigheter(pb, dir);
-  skriv(path.join(dir, 'innehall', 'fardighetstraning.js'), bokFil(Object.keys(pb.fardigheter).map(kod => O.OVA.find(x => x.kod === kod).fardigheter).join(', '),
-    `Färdighetsträning i pluggboken ${pb.titel}: färdigheterna som inte står i Öva (${Object.entries(pb.fardigheter).map(([kod, u]) => `${kod.toUpperCase()} ${u.join(', ')}`).join('; ')}), numrerade 1–${far.length}.`, { avsnitt: far }));
+  skriv(path.join(dir, 'innehall', 'fardighetstraning.js'), bokFil([...new Set(fardighetLista(pb).map(([kod]) => O.OVA.find(x => x.kod === kod).fardigheter))].join(', '),
+    `Färdighetsträning i pluggboken ${pb.titel}: färdigheterna som inte står i Öva (${fardighetLista(pb).map(([kod, u]) => `${kod.toUpperCase()} ${u.join(', ')}`).join('; ')}), numrerade 1–${far.length}.`, { avsnitt: far }));
   // delkapitel.js
-  const inl = lasInledning(pb.temasidor, pb.titel);
+  const inl = lasInledning(pb.temasidor, pb.titel, pb.tema);
   skriv(path.join(dir, 'delkapitel.js'), `/* Plugg till prov, ${k.namn}, pluggbok ${ROMERSK[nr]}: ${pb.titel}. Skriven av verktyg/bygg-pluggbok.js – ändra inte här:
  * ändra källorna (doc/leveranser/plugg/) eller verktyget och kör det igen.
  * Byggd som temasidorna i Plugg inför slutprov (regeln Öva och Plugg till prov, 2026-12-30): bara fristående böcker
@@ -184,7 +232,7 @@ Bok.delkapitel({
   nivaer: [],
   flikar: false,
 
-  // INLEDNING – ur doc/leveranser/plugg/${pb.temasidor}, ordagrant. Motorn ritar den direkt efter korten.
+  // INLEDNING – ur doc/leveranser/plugg/${pb.temasidor}${pb.tema ? ` (${pb.tema})` : ''}, ordagrant. Motorn ritar den direkt efter korten.
   inledning: {
     delar: [
 ${inl.map(d => `      { rubrik: ${q(d.rubrik)}, block: [\n        { typ: 'lista', punkter: [\n${d.punkter.map(p => '          ' + q(p)).join(',\n')}\n        ] }\n      ] }`).join(',\n')}
@@ -210,11 +258,53 @@ ${inl.map(d => `      { rubrik: ${q(d.rubrik)}, block: [\n        { typ: 'lista'
   utfall.push(`${k.kap}/plugg-till-prov/${pb.mapp}: Läsa ${lasa.length} avsnitt, Uppgifter ${upp.avsnitt.length}, Färdighetsträning ${far.length}`);
 }
 
+// ---------- Repetition: tidigare kapitels sammanfattningar och 15 frågor (regeln Öva och Plugg till prov) ----------
+// Läsa-korten öppnar sammanfattningarna där de står (lasaFran, som tema I i Plugg inför slutprov, verktyg/plugg-teman.js):
+// boken öppnas inne i repetitionsboken och Stäng leder tillbaka hit (variant A). Inget nummer, ingen Podd, ingen färdighetsbok.
+function repetition(k, pb) {
+  const dir = path.join(ROT, 'kapitel', k.kap, 'plugg-till-prov', pb.mapp);
+  pb.lasaFran.forEach(l => kolla(fs.existsSync(path.join(dir, l.fil)), `${pb.titel}: Läsa-boken ${l.fil} finns inte`));
+  const upp = byggUppgifter(pb, dir);
+  skriv(path.join(dir, 'innehall', 'uppgifter.js'), bokFil(`doc/leveranser/plugg/${pb.urval}`,
+    `Uppgifter i ${pb.titel}: ${upp.urval.length} frågor, 1–5 ur ${Object.values(pb.np).join(', ')} och 6–15 i urvalsfilen.`, { avsnitt: upp.avsnitt }));
+  skriv(path.join(dir, 'delkapitel.js'), `/* Plugg till prov, ${k.namn}: ${pb.titel}. Skriven av verktyg/bygg-pluggbok.js – ändra inte här:
+ * ändra källorna (doc/leveranser/plugg/) eller verktyget och kör det igen.
+ * Den sista pluggboken, utan nummer (regeln Öva och Plugg till prov, 2026-12-30): de tidigare kapitlens sammanfattningar och
+ * frågor att repetera med. Läsa-korten öppnar sammanfattningarna där de står, inne i den här boken. Motorn är js/bok-plugg/. */
+Bok.delkapitel({
+  id: 'kemi-plugg-till-prov-${k.kap}-${pb.mapp}',   // nyckeln för det eleven sparat – byt det aldrig
+  amne: 'Kemi',
+  smulor: [{ text: 'Kemi', href: '../../../../index.html' },
+           { text: ${q(k.namn)}, href: '../../index.html' },
+           { text: 'Plugg till prov', href: '../index.html' }],
+  nummer: null,   // repetitionen har inget nummer
+  titel: ${q(pb.titel)},
+  undertitel: null,
+  overrad: ${q(`Kemi · ${k.namn} · Plugg till prov`)},
+  nivaer: [],
+  flikar: false,
+
+  // Korten: Läsa (en per sammanfattning, kortets ingress är bokens namn) och Uppgifter.
+  // id:n är nycklarna för det eleven sparat – byt dem aldrig. Adresserna: index.html#repetition-<id>
+  repetitionsbocker: [
+${pb.lasaFran.map(l => `    { id: '${l.id}', titel: 'Läsa', boktitel: ${q(l.boktitel)}, ingress: ${q(l.boktitel)}, fil: ${q(l.fil)} },`).join('\n')}
+    { id: 'uppgifter-${pb.kort}', titel: 'Uppgifter', fil: 'innehall/uppgifter.js' }
+  ],
+
+  hjalpmedel: {}
+});
+`);
+  const ix = path.join(dir, 'index.html'), mall = fs.readFileSync(MALL);
+  if (KOLL) kolla(fs.existsSync(ix) && Buffer.compare(fs.readFileSync(ix), mall) === 0, `${rel(ix)} är inte temasidornas mall (kör node verktyg/bygg-pluggbok.js)`);
+  else if (!fs.existsSync(ix) || Buffer.compare(fs.readFileSync(ix), mall) !== 0) { fs.writeFileSync(ix, mall); utfall.push('  skriven: ' + rel(ix)); }
+  utfall.push(`${k.kap}/plugg-till-prov/${pb.mapp}: Läsa ${pb.lasaFran.length} böcker (länkade), Uppgifter ${upp.avsnitt.length}`);
+}
+
 // ---------- Sidan Plugg till prov: en kapitelsida med pluggböckerna ----------
 function kapitelsida(k) {
   const kort = k.pluggbocker.map((pb, i) => {
     const inne = `
-          <span class="romersk">${ROMERSK[i + 1]}</span>
+          <span class="romersk">${pb.repetition ? '' : ROMERSK[i + 1]}</span>
           <span class="kap-text">
             <span class="kap-titel">${pb.titel}</span>
             <p class="kap-beskrivning">${pb.beskrivning}</p>
@@ -271,7 +361,7 @@ ${kort}
 
 for (const k of KAPITEL) {
   kapitelsida(k);
-  k.pluggbocker.forEach((pb, i) => { if (pb.mapp && !pb.kommer) pluggbok(k, pb, i + 1); else if (pb.lasa) lasbok(k, pb); });
+  k.pluggbocker.forEach((pb, i) => { if (pb.repetition) repetition(k, pb); else if (pb.mapp && !pb.kommer) pluggbok(k, pb, i + 1); else if (pb.lasa) lasbok(k, pb); });
 }
 fel.push(...lasFel.splice(0), ...pluggFel.splice(0));
 console.log(utfall.join('\n'));

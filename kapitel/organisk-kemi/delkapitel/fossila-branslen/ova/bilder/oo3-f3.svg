@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 252" width="440" height="252" role="img" aria-labelledby="t">
+  <title id="t">Ett fraktioneringstorn i genomskärning med fem nivåer, märkta 1 högst upp till 5 längst ner. Råolja leds in i en ugn under tornet och värms, och leds sedan in längst ner i tornet</title>
+  <rect x="160" y="8" width="110" height="184" rx="30" fill="#f5f0e4" stroke="#2d4a35" stroke-width="2" data-del="torn"/>
+  <rect x="174" y="206" width="82" height="34" fill="#e8c547" rx="6" stroke="#2d4a35" stroke-width="1.5" data-del="ugn"/>
+  <text x="215" y="228.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-etikett="ugn">ugn</text>
+  <line x1="215" y1="206" x2="215" y2="196" stroke="#C0392B" stroke-width="2.5" stroke-linecap="round" data-del="uppvarmd"/>
+  <polygon points="215,186 220,196 210,196" fill="#C0392B" data-del="uppvarmd"/>
+  <line x1="76" y1="223" x2="163.2" y2="223" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-del="in"/>
+  <polygon points="172,223 163.2,227.4 163.2,218.6" fill="#2d4a35" data-del="in"/>
+  <text x="70" y="228" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" text-anchor="end" data-etikett="raolja">råolja</text>
+  <line x1="170" y1="50.5" x2="260" y2="50.5" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="hylla"/>
+  <line x1="270" y1="34" x2="302" y2="34" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-uttag="1"/>
+  <polygon points="310,34 302,38 302,30" fill="#2d4a35" data-uttag="1"/>
+  <text x="326" y="40.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-niva="1">1</text>
+  <line x1="170" y1="83.5" x2="260" y2="83.5" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="hylla"/>
+  <line x1="270" y1="67" x2="302" y2="67" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-uttag="2"/>
+  <polygon points="310,67 302,71 302,63" fill="#2d4a35" data-uttag="2"/>
+  <text x="326" y="73.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-niva="2">2</text>
+  <line x1="170" y1="116.5" x2="260" y2="116.5" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="hylla"/>
+  <line x1="270" y1="100" x2="302" y2="100" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-uttag="3"/>
+  <polygon points="310,100 302,104 302,96" fill="#2d4a35" data-uttag="3"/>
+  <text x="326" y="106.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-niva="3">3</text>
+  <line x1="170" y1="149.5" x2="260" y2="149.5" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-del="hylla"/>
+  <line x1="270" y1="133" x2="302" y2="133" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-uttag="4"/>
+  <polygon points="310,133 302,137 302,129" fill="#2d4a35" data-uttag="4"/>
+  <text x="326" y="139.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-niva="4">4</text>
+  <line x1="270" y1="166" x2="302" y2="166" stroke="#2d4a35" stroke-width="2" stroke-linecap="round" data-uttag="5"/>
+  <polygon points="310,166 302,170 302,162" fill="#2d4a35" data-uttag="5"/>
+  <text x="326" y="172.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-niva="5">5</text>
+</svg>

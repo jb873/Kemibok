@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img" aria-labelledby="t">
+  <title id="t">Överst strukturformeln för glycin med pilarna 1–3: pil 1 mot kväveatomen med sina två väteatomer, pil 2 mot kolatomen med dubbelbindningen och OH-gruppen, pil 3 mot väteatomen på mittkolet. Under den två glycin som sitter ihop, och den gröna bindningen mellan dem märkt 4</title>
+  <g data-molekyl="glycin" data-enhet="glycin">
+  <line x1="142.41" y1="63.72" x2="132.51" y2="57.39" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
+  <line x1="142.41" y1="76.28" x2="132.51" y2="82.61" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
+  <line x1="161.04" y1="70" x2="181.46" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-C" data-n="1" />
+  <line x1="190.25" y1="62.08" x2="190.25" y2="50.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="190.25" y1="77.92" x2="190.25" y2="89.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="199.04" y1="70" x2="219.46" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="225.02" y1="62.08" x2="225.02" y2="51.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="231.48" y1="62.08" x2="231.48" y2="51.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="237.04" y1="70" x2="256.95" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="275.55" y1="70" x2="296.34" y2="70" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="152.25" y="75.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3D6BA8" font-weight="bold" data-atom="N" >N</text>
+  <text x="123.75" y="56.92"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="123.75" y="93.32"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="190.25" y="75.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="190.25" y="49.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="190.25" y="101.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="228.25" y="75.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="228.25" y="49.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="266.25" y="75.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="304.25" y="75.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <g data-molekyl="dipeptid" data-enhet="dipeptid">
+  <line x1="91.41" y1="189.72" x2="81.51" y2="183.39" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
+  <line x1="91.41" y1="202.28" x2="81.51" y2="208.61" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
+  <line x1="110.04" y1="196" x2="130.46" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-C" data-n="1" />
+  <line x1="139.25" y1="188.08" x2="139.25" y2="176.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="139.25" y1="203.92" x2="139.25" y2="215.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="148.04" y1="196" x2="168.46" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="174.02" y1="188.08" x2="174.02" y2="177.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="180.48" y1="188.08" x2="180.48" y2="177.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="186.04" y1="196" x2="206.46" y2="196" stroke="#5a9668" stroke-width="3.2" stroke-linecap="round" data-bind="C-N" data-n="1" data-mark="peptidbindning" />
+  <line x1="215.25" y1="203.92" x2="215.25" y2="215.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
+  <line x1="224.04" y1="196" x2="244.46" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-C" data-n="1" />
+  <line x1="253.25" y1="188.08" x2="253.25" y2="176.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="253.25" y1="203.92" x2="253.25" y2="215.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="262.04" y1="196" x2="282.46" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="288.02" y1="188.08" x2="288.02" y2="177.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="294.48" y1="188.08" x2="294.48" y2="177.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="300.04" y1="196" x2="319.95" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="338.55" y1="196" x2="359.34" y2="196" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="101.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3D6BA8" font-weight="bold" data-atom="N" >N</text>
+  <text x="72.75" y="182.92"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="72.75" y="219.32"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="139.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="139.25" y="175.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="139.25" y="227.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="177.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="177.25" y="175.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="215.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3D6BA8" font-weight="bold" data-atom="N" >N</text>
+  <text x="215.25" y="227.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="253.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="253.25" y="175.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="253.25" y="227.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="291.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="291.25" y="175.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="329.25" y="201.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="367.25" y="201.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <g data-pil="1" data-spets="139.25,70" data-svans="98.25,70">
+  <line x1="98.25" y1="70" x2="132.85" y2="70" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="139.25,70 132.85,73.2 132.85,66.8" fill="#2d4a35" />
+  <text x="86.25" y="76.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="1">1</text>
+  </g>
+  <g data-pil="3" data-spets="180.25,42" data-svans="150.25,32">
+  <line x1="150.25" y1="32" x2="174.18" y2="39.98" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="180.25,42 173.17,43.01 175.19,36.94" fill="#2d4a35" />
+  <text x="138.25" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="3">3</text>
+  </g>
+  <g data-pil="2" data-spets="249.25,76" data-svans="288.25,108">
+  <line x1="288.25" y1="108" x2="254.2" y2="80.06" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="249.25,76 256.23,77.59 252.17,82.53" fill="#2d4a35" />
+  <text x="296.25" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="2">2</text>
+  </g>
+  <g data-pil="4" data-spets="194.25,204" data-svans="174.25,238">
+  <line x1="174.25" y1="238" x2="191.01" y2="209.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="194.25,204 193.76,211.14 188.25,207.89" fill="#2d4a35" />
+  <text x="166.25" y="252" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="4">4</text>
+  </g>
+</svg>

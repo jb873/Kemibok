@@ -39,7 +39,7 @@ Bok.delkapitel({
   // Elevboken (arbetsordern Kap2-D6-A-F): plattformens elevbok med kemins frågor, som i de tidigare delkapitlen
   // (elevbok.html och data/fragor.json i mappen, skrivna av verktyg/bygg-elevbok.js).
   hjalpmedel: {
-    forelasning: { href: null }, ova: { href: null }, sjalvskattning: { href: null }, begreppslista: { href: null },
+    forelasning: { href: null }, ova: { href: 'ova/index.html' }, sjalvskattning: { href: null }, begreppslista: { href: null },
     elevbok: { href: 'elevbok.html' }, musikvideo: { href: null }, podd: { href: null }
   }
 });

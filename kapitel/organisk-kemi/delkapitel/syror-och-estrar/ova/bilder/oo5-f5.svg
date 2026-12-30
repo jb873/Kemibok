@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" width="440" height="120" role="img" aria-labelledby="t">
+  <title id="t">En tensidjon: ett runt, negativt laddat huvud märkt A, och en lång sicksackad svans av kol och väte märkt B</title>
+  <g data-tensid="1">
+  <path d="M328 78L312 69L296 87L280 69L264 87L248 69L232 87L216 69L200 87L184 69L168 87L152 69L136 87L120 69L104 87L88 69L72 87L56 69L40 78" fill="none" stroke="#2d4a35" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" data-svans="18"/>
+  <circle cx="352" cy="78" r="24" fill="#5a9668" stroke="#2d4a35" stroke-width="1.6" data-huvudet="1"/>
+  <text x="352" y="87"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f5f0e4" data-laddning="-">−</text>
+  </g>
+  <path d="M40 61V55H322V61" fill="none" stroke="#2d4a35" stroke-width="1.4" stroke-linejoin="round" data-del="klammer"/>
+  <text x="184" y="47" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <text x="352" y="42" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+</svg>

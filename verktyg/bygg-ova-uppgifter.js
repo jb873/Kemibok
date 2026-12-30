@@ -66,7 +66,27 @@ const OVA = [
     begreppskort: 'flipcards-grundamnen-molekyler-v1.md',
     formelIRubrik: [11],
     lankkort: [{ titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
-    dela: {} }
+    dela: {} },
+  // Organisk kemi O1–O6 (arbetsordern Öva och Plugg till prov Organisk, 2026-12-30): källorna är skrivna i M1:s form ur
+  // de godkända filerna, med Öva som 1–5 och pluggbokens färdigheter efter (verktyg/bygg-pluggbok.js)
+  { kap: 'organisk-kemi', dk: 'kolatomen', kod: 'o1', lev: 'kolatomen',
+    fardigheter: 'Ova-Organisk-O1-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-kolatomen-v2.md', dela: {} },
+  { kap: 'organisk-kemi', dk: 'kolvaten', kod: 'o2', lev: 'kolvaten',
+    fardigheter: 'Ova-Organisk-O2-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-kolvaten-v2.md', dela: {} },
+  { kap: 'organisk-kemi', dk: 'fossila-branslen', kod: 'o3', lev: 'fossila-branslen',
+    fardigheter: 'Ova-Organisk-O3-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-fossila-branslen-v2.md', dela: {} },
+  { kap: 'organisk-kemi', dk: 'alkoholer', kod: 'o4', lev: 'alkoholer',
+    fardigheter: 'Ova-Organisk-O4-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-alkoholer-v2.md', dela: {} },
+  { kap: 'organisk-kemi', dk: 'syror-och-estrar', kod: 'o5', lev: 'syror-och-estrar',
+    fardigheter: 'Ova-Organisk-O5-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-syror-och-estrar-v2.md', dela: {} },
+  { kap: 'organisk-kemi', dk: 'livets-molekyler', kod: 'o6', lev: 'livets-molekyler',
+    fardigheter: 'Ova-Organisk-O6-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-livets-molekyler-v2.md', dela: {} }
 ];
 // Böckerna efter Begreppskort: bara Färdighetsträning (regeln 2026-12-30)
 const DELAR = [
@@ -207,7 +227,7 @@ function blanda(lista, fro) {
 }
 function bild(o, kod, beskrivning) {
   const fil = `bilder/${kod.toLowerCase().replace('ö', 'o')}.svg`, abs = path.join(o.mapp, fil);
-  kolla(fs.existsSync(abs), `${o.dk}: bilden ${kod} saknas (${path.relative(ROT, abs)}; verktyg/bilder-svg-ova.js ritar den)`);
+  kolla(fs.existsSync(abs), `${o.dk}: bilden ${kod} saknas (${path.relative(ROT, abs)}; verktyg/bilder-svg-ova.js eller bilder-svg-ova-organisk.js ritar den)`);
   const vb = fs.existsSync(abs) && fs.readFileSync(abs, 'utf8').match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
   return { typ: 'uppgift', id: `${o.prefix}-${kod.toLowerCase().replace('ö', 'o')}-bild`, slag: 'bild',
     bild: { fil, bredd: vb ? Math.round(+vb[1]) : 0, hojd: vb ? Math.round(+vb[2]) : 0, beskrivning, kalla: BILDKALLA } };
@@ -225,6 +245,10 @@ function bild(o, kod, beskrivning) {
  *   | Rad | Alternativ … |               (samma, M2)
  *   Alternativ: a (rätt) · b · c         flerval med en rad: frågan är det sista stycket före (M2 17); blandas här
  *   Ord: a · b / Rätt: före pilen …      formelfacket (”Rätt: före pilen a, b. Efter pilen c, d.”)
+ *   [lucka] + [lucka] → … / Rätt: … → …  lucktext, en rad per lucka (M3 10); ”(valfri ordning)” efter facit: luckorna
+ *                                        godkänner svaren i valfri ordning (Organisk O5 11a, produkterna)
+ *   rader med en [lucka] var / Rätt: a · b   lucktext med en rad per rad i källan, facit i radernas ordning (Organisk O2 6, O5 5)
+ *   > | a | b | / > | 1 | 2 |             uppgiftens tabell (motorns slag tabell), före övningen (Organisk O6 15)
  *   | <rad> | Rätt |                     raderna och det rätta svaret (kolumnens, valets eller begreppets namn)
  *   [BILD ÖM1-x: beskrivning]            uppgiftens bild, där den står
  *   Återkoppling efter svar: … / Rättas …   anteckningar, visas inte
@@ -272,9 +296,11 @@ function lasFardigheter(o, md, urval, start = 1) {
       // står i bilden, inte i boken
       if ((m = r.match(/^(.*?)\s*Bildmarkör: (Ö[\w-]+)\.?$/))) { bildmarkor = m[2]; bildtext = m[1].replace(/^Under bilderna: /, '').trim(); continue; }
       if ((m = r.match(/^Ordbank: (.+)$/))) { gemensam.ordbank = delar(m[1]); continue; }
-      if (/\[lucka\]/.test(r)) { d.luckrad = r; continue; }
+      if (/\[lucka\]/.test(r)) { d.luckrad = r; (d.luckrader = d.luckrader || []).push(r); continue; }
+      if (d.luckrader && d.luckrader.length > 1 && (m = r.match(/^Rätt: (.+ · .+)$/))) { d.luckSvar = delar(m[1]); continue; }
       if ((m = r.match(/^Rätt: ([A-E])\.$/))) { d.rattBokstav = m[1]; continue; }
-      if ((m = r.match(/^Rätt: (.+→.+?)(?: \([^)]*\))?$/))) { d.luckRatt = m[1].trim(); continue; }
+      if ((m = r.match(/^Rätt: (.+→.+?)(?: \(([^)]*)\))?$/))) { d.luckRatt = m[1].trim(); d.valfri = m[2] === 'valfri ordning'; continue; }
+      if (/^>\s*\|/.test(r)) { (d.datatabell = d.datatabell || []).push(r.replace(/^>\s*/, '')); continue; }
       if ((m = r.match(/^- (.+)$/))) { (d.alternativ = d.alternativ || []).push(m[1].trim()); continue; }
       if (/^Facit kontrollerat:/.test(r)) continue;
       if ((m = r.match(/^Kolumner: (.+)$/))) { d.kolumner = delar(m[1]); continue; }
@@ -325,6 +351,15 @@ function lasFardigheter(o, md, urval, start = 1) {
           { text: stil(c[0]), alternativ: del.rad1, svar: del.rad1.findIndex(x => lika(x, c[1])) },
           { text: stil(del.rad2.text), alternativ: del.rad2.alt, svar: del.rad2.alt.findIndex(x => lika(x, c[2])) }]);
         uppg.push({ typ: 'uppgift', id, slag: 'flerval', rader });
+      } else if (del.luckrader && del.luckrader.length > 1) {
+        // en rad per rad i källan, med en lucka var och facit ”Rätt: a · b · …” i radernas ordning (Organisk O2 6, O5 5)
+        const svar = del.luckSvar || [];
+        kolla(svar.length === del.luckrader.length && del.luckrader.every(x => x.split('[lucka]').length === 2),
+          `färdighet ${nr}: ${del.luckrader.length} rader med en lucka var men ${svar.length} svar`);
+        kolla(svar.every(x => (del.ordbank || []).includes(x)), `färdighet ${nr}: ett svar står inte i ordbanken`);
+        uppg.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: del.ordbank || [], rader: del.luckrader.map((x, k) => {
+          const [fore, efter] = x.split('[lucka]');
+          return { fore: stil(fore.trim()), efter: stil(efter.trim()), svar: [svar[k]] }; }) });
       } else if (del.luckrad) {
         // lucktext (M3 10): ”[lucka] + [lucka] → [lucka]” med facit ”Rätt: C + O₂ → CO₂”, en rad per lucka (motorn har ett
         // fält per rad) med texten mellan luckorna efter fältet. Svaren godkänns också med vanliga siffror (O2), som eleven
@@ -334,8 +369,10 @@ function lasFardigheter(o, md, urval, start = 1) {
         kolla(mm, `färdighet ${nr}: facit ”${del.luckRatt}” passar inte luckorna ”${del.luckrad}”`);
         const svar = mm ? mm.slice(1) : [], siffror = x => x.replace(/[₀-₉]/g, c => String(c.charCodeAt(0) - 0x2080));
         kolla(svar.every(x => (del.ordbank || []).includes(x)), `färdighet ${nr}: ett svar står inte i ordbanken`);
-        uppg.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: del.ordbank || [], rader: svar.map((x, k) => ({
-          fore: k ? '' : bit[0].trim(), efter: bit[k + 1].trim(), svar: [...new Set([x, siffror(x)])] })) });
+        // (valfri ordning: varje lucka godkänner alla svaren, och samma svar två gånger räknas bara en gång, README Lucktexten)
+        const alla = [...new Set(svar.flatMap(x => [x, siffror(x)]))];
+        uppg.push({ typ: 'uppgift', id, slag: 'lucktext', ordbank: del.ordbank || [], rader: svar.map((x, k) => Object.assign({
+          fore: k ? '' : bit[0].trim(), efter: bit[k + 1].trim(), svar: del.valfri ? alla : [...new Set([x, siffror(x)])] }, del.valfri ? { olika: 'a' } : {})) });
       } else if (del.rattBokstav) {
         // flerval där bilden har alternativen A–D (M3 8b): frågan är delens sista stycke
         const bokst = del.bild ? [...del.bild.beskrivning.matchAll(/(?:^|\. )([A-E]): /g)].map(x => x[1]) : [];
@@ -370,7 +407,13 @@ function lasFardigheter(o, md, urval, start = 1) {
         uppg.push(Object.assign({ typ: 'uppgift', id, slag: 'kryss', kolumner: del.kolumner },
           { rader: kropp.map(c => ({ text: stil(c[0]), svar: del.kolumner.findIndex(x => lika(x, c[1])) })) }));
       } else kolla(false, `färdighet ${del.namn || nr}: okänd form (inga kolumner, inget begrepp, inga ord)`);
-      uppg.filter(u => u.slag !== 'lucktext').forEach(u => (u.rader || []).forEach((r, k) => kolla(r.svar >= 0, `färdighet ${del.namn || nr}: rad ${k + 1} saknar ett rätt svar som står bland alternativen`)));
+      // uppgiftens tabell (> | … |): motorns slag tabell, före övningen; den första raden är kolumnernas namn
+      if (del.datatabell) {
+        const r = del.datatabell.filter(x => !/^\|[\s|:-]+\|$/.test(x)).map(x => x.replace(/^\||\|$/g, '').split('|').map(c => stil(c.trim())));
+        kolla(r.length > 1 && r.every(x => x.length === r[0].length), `färdighet ${nr}: tabellens rader har olika många celler`);
+        uppg.unshift({ typ: 'uppgift', id: `${id}-tabell`, slag: 'tabell', rubriker: r[0], rader: r.slice(1) });
+      }
+      uppg.filter(u => u.slag !== 'lucktext' && u.slag !== 'tabell').forEach(u => (u.rader || []).forEach((r, k) => kolla(r.svar >= 0, `färdighet ${del.namn || nr}: rad ${k + 1} saknar ett rätt svar som står bland alternativen`)));
       // dela (o.dela): en del per bit, med samma instruktion
       const n = (o.dela[nr] || []).slice().sort((a, b) => a - b);
       let bitar = [{ namn: bokNamn(del.namn), uppg }];
@@ -385,7 +428,7 @@ function lasFardigheter(o, md, urval, start = 1) {
       const iRubrik = (o.formelIRubrik || []).includes(nr) && del.namn && !del.titel && del.text.length === 1 && /^[A-Za-z₀-₉0-9 +]+→[A-Za-z₀-₉0-9 +]+$/.test(del.text[0]);
       bitar.forEach(b => ut.push({ namn: b.namn, titel: iRubrik ? del.text[0] : del.titel, text: [...gem, ...(iRubrik ? [] : del.text)], gemensam: gem.length, bild: del.bild, uppg: b.uppg }));
     });
-    const block = [];
+    const block = [], bildId = new Set();
     ut.forEach((b, i) => {
       // varje del börjar på en vänstersida, så att den står på ett uppslag (som Plugg-böckernas kryss och flerval).
       // Formelfacket delas aldrig och ryms på en sida: där räcker ny sida, så att 6b står bredvid 6a utan tom sida.
@@ -395,7 +438,7 @@ function lasFardigheter(o, md, urval, start = 1) {
       if (i) block.push(ff ? { typ: 'sidbrytning' } : { typ: 'sidbrytning', till: 'vanster' });
       if (b.namn) block.push({ typ: 'underrubrik', text: b.namn + (b.titel ? ' ' + b.titel : '') });
       (ff && i ? b.text.slice(b.gemensam) : b.text).forEach(t => block.push({ typ: 'text', text: stil(t) }));
-      if (b.bild) block.push(bild(o, b.bild.kod, b.bild.beskrivning));
+      if (b.bild) { const bb = bild(o, b.bild.kod, b.bild.beskrivning); if (bildId.has(bb.id)) bb.id += '-' + (b.namn || i); bildId.add(bb.id); block.push(bb); }
       block.push(...b.uppg);
     });
     // (den första på högersidan bredvid innehållsförteckningen, arbetsordern 2026-12-30; de andra på en vänstersida)

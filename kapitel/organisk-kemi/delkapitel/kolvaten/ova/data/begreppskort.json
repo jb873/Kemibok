@@ -1,0 +1,198 @@
+{
+ "titel": "Kolväten",
+ "delkapitel": "kolvaten",
+ "kort_totalt": 27,
+ "_kommentar": "Begreppskorten på Öva-sidan för Kolväten. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/kolvaten/flipcards-kolvaten-v2.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kolväte",
+   "svar": "En kolförening som bara innehåller kolatomer och väteatomer."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Alkan",
+   "svar": "Ett kolväte där alla bindningar mellan kolatomerna är enkelbindningar. Namnen slutar på -an: metan, etan, propan, butan."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Enkelbindning",
+   "svar": "En bindning där två atomer delar på ett elektronpar. Den ritas med ett streck."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Alkanserien",
+   "svar": "Alkanerna ordnade efter antalet kolatomer. För varje steg tillkommer en kolatom och två väteatomer."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Metan",
+   "svar": "Den enklaste alkanen, med en kolatom och fyra väteatomer. En gas som bildas när organiskt material bryts ner utan syre. Den kallas också sumpgas, och i gruvor gruvgas."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Naturgas",
+   "svar": "En gas som kommer ur berggrunden och mest består av metan. Den har bildats under mycket lång tid av organiskt material djupt nere i marken."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Biogas",
+   "svar": "En gas som mest består av metan och som bildas när matavfall, gödsel eller avloppsslam bryts ner utan syre i en rötkammare."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Växthusgas",
+   "svar": "En gas i atmosfären som håller kvar värme som jorden strålar ut. Metan är en kraftig växthusgas."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Gasol",
+   "svar": "Ett bränsle som består av propan, butan eller en blandning av dem. Det blir vätska under måttligt tryck och säljs i flaskor."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Kritisk temperatur",
+   "svar": "Den temperatur över vilken ett ämne inte kan bli vätska, hur högt trycket än är. Molekylerna rör sig då för snabbt för att hållas samlade."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Van der Waals-krafter",
+   "svar": "Svaga krafter mellan molekyler utan laddade sidor. De uppstår när elektronerna för ett ögonblick ligger tätare i ena änden av molekylen."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Isomerer",
+   "svar": "Ämnen som har samma summaformel men olika strukturformel. De är olika ämnen med olika egenskaper."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Alken",
+   "svar": "Ett kolväte med en dubbelbindning mellan två kolatomer. Namnen slutar på -en: eten, propen, buten."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Alkyn",
+   "svar": "Ett kolväte med en trippelbindning mellan två kolatomer. Namnen slutar på -yn: etyn, propyn, butyn."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mättat kolväte",
+   "svar": "Ett kolväte där kolatomerna bara har enkelbindningar och binder så många väteatomer som möjligt. Alkanerna är mättade."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Omättat kolväte",
+   "svar": "Ett kolväte med en dubbel- eller trippelbindning, där fler väteatomer skulle kunna bindas. Alkener och alkyner är omättade."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Reaktiv",
+   "svar": "Ett ämne som lätt reagerar med andra ämnen. Omättade kolväten är mer reaktiva än mättade."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Additionsreaktion",
+   "svar": "En reaktion där två molekyler blir en, genom att en dubbel- eller trippelbindning öppnas."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Cis och trans",
+   "svar": "Två former av samma molekyl med en dubbelbindning. Atomgrupperna sitter på samma sida om dubbelbindningen (cis) eller på var sin sida (trans). Det är två olika ämnen."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Monomer",
+   "svar": "En liten molekyl som kan byggas ihop med många andra till en stor molekyl."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Polymer",
+   "svar": "En stor molekyl som bildas när många monomerer kopplas samman. Poly betyder många."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Polymerisation",
+   "svar": "Processen där monomerer kopplas samman till en polymer."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Polyeten",
+   "svar": "En plast som bildas när många etenmolekyler kopplas samman. Dubbelbindningarna öppnas, och kolatomerna binder till varandra i en lång kedja."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Initiator",
+   "svar": "Ett ämne som startar polymerisationen. Molekylen går lätt sönder och lämnar efter sig en fri radikal."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Fri radikal",
+   "svar": "En partikel med en oparad elektron. Den reagerar mycket lätt och kan starta en kedjereaktion."
+  },
+  {
+   "id": "k4-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Termoplast",
+   "svar": "En plast där kedjorna ligger bredvid varandra utan att vara fast bundna vid varandra. Den mjuknar vid uppvärmning och kan formas om."
+  },
+  {
+   "id": "k4-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Härdplast",
+   "svar": "En plast där kedjorna är sammanbundna till ett nätverk i alla riktningar. Den smälter inte, utan bryts ner vid kraftig uppvärmning."
+  }
+ ],
+ "modellkort": []
+}

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 258.5" width="440" height="258.5" role="img" aria-labelledby="t">
+  <title id="t">Fyra rutor A–D med en organisk syra i varje: myrsyra, ättiksyra, ättiksyra och smörsyra, ritade med bokstäverna C, H och O och streck för bindningarna</title>
+  <rect x="40" y="1.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="A"/>
+  <text x="20" y="39" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
+  <text x="52" y="38" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="myrsyra" text-anchor="start">myrsyra</text>
+  <g data-ruta="A" data-enhet="A-1">
+  <line x1="246.21" y1="43" x2="230.91" y2="43" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="251.77" y1="35.08" x2="251.77" y2="29.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="258.23" y1="35.08" x2="258.23" y2="29.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="263.79" y1="43" x2="277.7" y2="43" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="296.3" y1="43" x2="311.09" y2="43" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="255" y="48.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="223" y="48.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="255" y="27.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="287" y="48.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="319" y="48.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <rect x="40" y="66" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="B"/>
+  <text x="20" y="103.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B">B</text>
+  <text x="52" y="102.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="ättiksyra" text-anchor="start">ättiksyra</text>
+  <g data-ruta="B" data-enhet="B-1">
+  <line x1="247.79" y1="97" x2="262.21" y2="97" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="230.21" y1="97" x2="214.91" y2="97" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="239" y1="89.08" x2="239" y2="82.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="239" y1="104.92" x2="239" y2="111.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="271" y1="89.08" x2="271" y2="83.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="279.79" y1="97" x2="293.7" y2="97" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="312.3" y1="97" x2="327.09" y2="97" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="239" y="102.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="271" y="102.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="207" y="102.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="239" y="81.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="239" y="123.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="271" y="81.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="303" y="102.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="335" y="102.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <rect x="40" y="130.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="C"/>
+  <text x="20" y="168" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C">C</text>
+  <text x="52" y="167" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="ättiksyra" text-anchor="start">ättiksyra</text>
+  <g data-ruta="C" data-enhet="C-1">
+  <line x1="247.79" y1="161.5" x2="262.21" y2="161.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="230.21" y1="161.5" x2="214.91" y2="161.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="239" y1="153.58" x2="239" y2="147.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="239" y1="169.42" x2="239" y2="175.58" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="267.77" y1="153.58" x2="267.77" y2="148.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="274.23" y1="153.58" x2="274.23" y2="148.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="279.79" y1="161.5" x2="293.7" y2="161.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="312.3" y1="161.5" x2="327.09" y2="161.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="239" y="167.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="271" y="167.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="207" y="166.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="239" y="145.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="239" y="187.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="271" y="146.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="303" y="167.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="335" y="166.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <rect x="40" y="195" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="D"/>
+  <text x="20" y="232.5" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D">D</text>
+  <text x="52" y="231.5" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="smörsyra" text-anchor="start">smörsyra</text>
+  <g data-ruta="D" data-enhet="D-1">
+  <line x1="199.79" y1="226" x2="214.21" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="231.79" y1="226" x2="246.21" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="263.79" y1="226" x2="278.21" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="295.79" y1="226" x2="310.21" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="182.21" y1="226" x2="166.91" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="191" y1="218.08" x2="191" y2="211.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="191" y1="233.92" x2="191" y2="240.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="223" y1="218.08" x2="223" y2="211.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="223" y1="233.92" x2="223" y2="240.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="255" y1="218.08" x2="255" y2="211.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="255" y1="233.92" x2="255" y2="240.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="287" y1="218.08" x2="287" y2="211.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="287" y1="233.92" x2="287" y2="240.08" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="315.77" y1="218.08" x2="315.77" y2="212.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="322.23" y1="218.08" x2="322.23" y2="212.92" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="327.79" y1="226" x2="341.7" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="360.3" y1="226" x2="375.09" y2="226" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="191" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="223" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="255" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="287" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="319" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="159" y="231.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="191" y="210.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="191" y="252.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="223" y="210.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="223" y="252.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="255" y="210.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="255" y="252.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="287" y="210.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="287" y="252.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="319" y="210.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="351" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="383" y="231.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+</svg>

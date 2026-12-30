@@ -1,0 +1,513 @@
+{
+ "titel": "Livets molekyler",
+ "delkapitel": "livets-molekyler",
+ "kort_totalt": 72,
+ "_kommentar": "Begreppskorten på Öva-sidan för Livets molekyler. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/livets-molekyler/flipcards-livets-molekyler-v2.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kolhydrat",
+   "svar": "Ett organiskt ämne av kol, väte och syre, byggt av sockermolekyler. Kolhydrater delas in i monosackarider, disackarider och polysackarider."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Monosackarid",
+   "svar": "En enda sockermolekyl, till exempel glukos, fruktos och galaktos. Monosackarider smakar sött och löser sig i vatten."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Disackarid",
+   "svar": "Två monosackarider som sitter ihop, till exempel sackaros, laktos och maltos."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Polysackarid",
+   "svar": "Hundratals eller tusentals sockermolekyler i långa kedjor, till exempel stärkelse, cellulosa och glykogen. Polysackarider smakar inte sött."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fruktos",
+   "svar": "Fruktsocker. En monosackarid med samma summaformel som glukos, C₆H₁₂O₆, men som bildar en femring. Den sötaste sockerarten."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Galaktos",
+   "svar": "En monosackarid med samma summaformel som glukos. Den finns nästan bara som en del av mjölksockret."
+  },
+  {
+   "id": "k1-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Glykosidbindning",
+   "svar": "Bindningen mellan två sockerringar. Den bildas när en OH-grupp och en väteatom lämnar som en vattenmolekyl."
+  },
+  {
+   "id": "k1-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kondensationsreaktion",
+   "svar": "En reaktion där två molekyler kopplas ihop medan en vattenmolekyl lämnar. Esterbindningen, glykosidbindningen och peptidbindningen bildas så."
+  },
+  {
+   "id": "k1-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Hydrolys",
+   "svar": "En reaktion där en vattenmolekyl används för att bryta en bindning. Hydrolysen är kondensationens motsats."
+  },
+  {
+   "id": "k1-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Sackaros",
+   "svar": "Vanligt strösocker. En disackarid av glukos och fruktos, från sockerbetor och sockerrör."
+  },
+  {
+   "id": "k1-b11",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Laktos",
+   "svar": "Mjölksocker. En disackarid av glukos och galaktos. Mjölk innehåller omkring fem procent laktos."
+  },
+  {
+   "id": "k1-b12",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Maltos",
+   "svar": "Maltsocker. En disackarid av två glukosmolekyler. Den bildas när stärkelse bryts ner."
+  },
+  {
+   "id": "k1-b13",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Glykogen",
+   "svar": "Djurens lager av glukos, en polysackarid med många förgreningar. Hos människan finns den i levern och musklerna."
+  },
+  {
+   "id": "k1-b14",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kostfiber",
+   "svar": "Cellulosa och andra ämnen i maten som människan inte kan bryta ner. Fibrerna passerar tarmen, gör att maten mättar längre och hjälper tarmen att arbeta."
+  },
+  {
+   "id": "k1-b15",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Alfa-glukos och beta-glukos",
+   "svar": "De två ringformerna av glukos. De skiljer sig i hur en OH-grupp är vänd. Stärkelse och glykogen byggs av alfa-glukos, cellulosa av beta-glukos."
+  },
+  {
+   "id": "k1-b16",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Stolformen",
+   "svar": "Sockerringens verkliga form. Ringen är inte platt utan veckad, som en fåtölj sedd från sidan."
+  },
+  {
+   "id": "k1-b17",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Amylos",
+   "svar": "Den del av stärkelsen som består av raka kedjor av glukos. Kedjan vrider sig till en spiral, och jod som lägger sig i spiralen blir blåsvart."
+  },
+  {
+   "id": "k1-b18",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Amylopektin",
+   "svar": "Den del av stärkelsen som har förgreningar, så att molekylen liknar en buske."
+  },
+  {
+   "id": "k1-b19",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Cellulas",
+   "svar": "Enzymet som bryter ner cellulosa. Människan har det inte, men bakterierna i kons våmm har det."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Triglycerid",
+   "svar": "En fettmolekyl: glycerol med tre fettsyror, sammankopplade med tre esterbindningar."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mättad fettsyra",
+   "svar": "En fettsyra med bara enkelbindningar. Kedjan är rak och kan packas tätt, och fettet blir fast."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Omättad fettsyra",
+   "svar": "En fettsyra med minst en dubbelbindning. Kedjan får en knyck och kan inte packas tätt, och fettet blir flytande."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Enkelomättad fettsyra",
+   "svar": "En fettsyra med en dubbelbindning. Olivolja innehåller mest enkelomättade fettsyror."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fleromättad fettsyra",
+   "svar": "En fettsyra med två eller fler dubbelbindningar. Fiskolja innehåller mycket fleromättade fettsyror."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Vegetabiliskt fett",
+   "svar": "Fett från växter. Ofta omättat och flytande, men kokosfett är ett undantag."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Animaliskt fett",
+   "svar": "Fett från djur. Ofta mer mättat och fast, men fiskolja är ett undantag."
+  },
+  {
+   "id": "k2-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Härdning",
+   "svar": "En additionsreaktion där väte binds till fettsyrornas dubbelbindningar. Flytande olja blir då fast fett."
+  },
+  {
+   "id": "k2-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Transfett",
+   "svar": "Fett med omättade fettsyror som är raka trots dubbelbindningen. Det kan bildas vid ofullständig härdning och ökar risken för hjärt- och kärlsjukdom."
+  },
+  {
+   "id": "k2-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Omega-3",
+   "svar": "Fleromättade fettsyror där den första dubbelbindningen sitter vid den tredje kolatomen från kedjans ände. Kroppen kan inte tillverka dem själv."
+  },
+  {
+   "id": "k2-b11",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Härskning",
+   "svar": "När fett blir illaluktande. Vatten frigör korta fettsyror, eller syre reagerar med dubbelbindningarna."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Protein",
+   "svar": "Ett organiskt ämne som innehåller kväve och är byggt av aminosyror i långa kedjor. Proteiner är byggnadsmaterial, enzymer, transportmolekyler, antikroppar och hormoner."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Aminosyra",
+   "svar": "Proteinernas byggsten. En molekyl med en karboxylgrupp, en aminogrupp och en sidokedja på samma kolatom. Det finns tjugo i människans proteiner."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Aminogrupp",
+   "svar": "Gruppen NH₂, med en kväveatom och två väteatomer. Den sitter i varje aminosyra."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Sidokedja",
+   "svar": "Den del av en aminosyra som skiljer den från de andra. Den skrivs ofta med bokstaven R."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Essentiell aminosyra",
+   "svar": "En aminosyra som kroppen inte kan tillverka själv. Nio av de tjugo aminosyrorna är essentiella och måste finnas i maten."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Peptidbindning",
+   "svar": "Bindningen mellan två aminosyror. Den bildas när karboxylgruppen och aminogruppen kopplas ihop och en vattenmolekyl lämnar."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Gluten",
+   "svar": "Proteiner i vete, råg och korn. De bildar ett segt nätverk som gör att degen kan jäsa. Vissa människor tål inte gluten."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Denaturering",
+   "svar": "När ett protein förlorar sin veckade form. Kedjan finns kvar, men proteinet fungerar inte längre."
+  },
+  {
+   "id": "k3-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Koagulera",
+   "svar": "När proteinkedjor vecklas ut och klumpar ihop sig, till exempel när äggvita steks. Det går oftast inte att ångra."
+  },
+  {
+   "id": "k3-b10",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Svavelbrygga",
+   "svar": "En kovalent bindning mellan svavelatomerna i två sidokedjor. Den låser proteinets form, till exempel i hår."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Enzym",
+   "svar": "En katalysator i levande organismer. Nästan alla enzymer är proteiner. Ett enzym gör en bestämd reaktion snabbare utan att förbrukas."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Aktivt centrum",
+   "svar": "Den del av enzymet där substratet fäster. Formen passar substratet, som en nyckel i ett lås."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Substrat",
+   "svar": "Den molekyl som ett enzym reagerar med."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Matspjälkning",
+   "svar": "Nedbrytningen av maten till små molekyler, genom hydrolys med hjälp av enzymer."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Amylas",
+   "svar": "Enzymet som bryter ner stärkelse. Det finns i saliven."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Laktas",
+   "svar": "Enzymet som bryter ner laktos till glukos och galaktos."
+  },
+  {
+   "id": "k4-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Pepsin",
+   "svar": "Ett enzym i magsäcken som bryter ner proteiner."
+  },
+  {
+   "id": "k4-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Lipas",
+   "svar": "Ett enzym som bryter ner fett till fettsyror och glycerol."
+  },
+  {
+   "id": "k4-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Proteas",
+   "svar": "Ett enzym som bryter ner proteiner. Proteaser används i tvättmedel."
+  },
+  {
+   "id": "k4-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Löpe",
+   "svar": "Ett ämne med ett enzym som får mjölkens proteiner att koagulera. Det används när man gör ost."
+  },
+  {
+   "id": "k5-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Cell",
+   "svar": "Den minsta levande enheten i en organism. Människokroppen består av ett mycket stort antal celler."
+  },
+  {
+   "id": "k5-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Cellkärna",
+   "svar": "En avgränsad del av cellen som innehåller nästan allt cellens DNA."
+  },
+  {
+   "id": "k5-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "DNA",
+   "svar": "Deoxiribonukleinsyra. En mycket lång molekyl som innehåller instruktionerna för hur cellerna tillverkar proteiner."
+  },
+  {
+   "id": "k5-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Arvsmassa",
+   "svar": "Ett annat ord för DNA. Ett barn får ungefär hälften av sin arvsmassa från var och en av föräldrarna."
+  },
+  {
+   "id": "k5-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kromosom",
+   "svar": "En lång DNA-molekyl, tätt packad tillsammans med proteiner. Människan har 46 kromosomer i varje vanlig kroppscell."
+  },
+  {
+   "id": "k5-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Nukleotid",
+   "svar": "Byggstenen i DNA. Den består av sockret deoxiribos, en fosfatgrupp och en kvävebas."
+  },
+  {
+   "id": "k5-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Deoxiribos",
+   "svar": "Sockret i DNA. Tillsammans med fosfatgrupperna bildar det DNA-kedjans ryggrad."
+  },
+  {
+   "id": "k5-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fosfatgrupp",
+   "svar": "Den del av en nukleotid som innehåller fosfor och syre. Den binder ihop sockermolekylerna i kedjan."
+  },
+  {
+   "id": "k5-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kvävebas",
+   "svar": "Den del av en nukleotid som skiljer nukleotiderna åt: adenin (A), tymin (T), cytosin (C) eller guanin (G)."
+  },
+  {
+   "id": "k5-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Dubbelspiral",
+   "svar": "DNA:s form: två kedjor som är vridna runt varandra, som en vriden stege."
+  },
+  {
+   "id": "k5-b11",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Basparning",
+   "svar": "Att kvävebaserna i de två kedjorna passar ihop på ett bestämt sätt: A mot T och C mot G."
+  },
+  {
+   "id": "k5-b12",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Gen",
+   "svar": "En bit av DNA. Många gener är en ritning till ett protein."
+  },
+  {
+   "id": "k5-b13",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Genetiska koden",
+   "svar": "Sambandet mellan kvävebaserna och aminosyrorna. Tre kvävebaser i rad motsvarar en aminosyra."
+  },
+  {
+   "id": "k5-b14",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Celldelning",
+   "svar": "När en cell delar sig och blir två. DNA kopieras först, så att båda cellerna får samma DNA."
+  },
+  {
+   "id": "k5-b15",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Mutation",
+   "svar": "En förändring i ordningen på kvävebaserna i DNA. Den kan uppstå när kopieringen blir fel eller av UV-ljus och vissa ämnen."
+  },
+  {
+   "id": "k6-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Vitamin",
+   "svar": "Ett organiskt ämne som kroppen behöver i små mängder och inte kan tillverka tillräckligt av själv. Det finns 13 vitaminer."
+  },
+  {
+   "id": "k6-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fettlösligt vitamin",
+   "svar": "Ett vitamin som löser sig i fett: A, D, E och K. Kroppen kan lagra dem."
+  },
+  {
+   "id": "k6-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Vattenlösligt vitamin",
+   "svar": "Ett vitamin som löser sig i vatten: C-vitamin och de åtta B-vitaminerna. Överskottet lämnar kroppen med urinen."
+  },
+  {
+   "id": "k6-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Antioxidant",
+   "svar": "Ett ämne som reagerar med fria radikaler innan de hinner skada andra molekyler, till exempel C- och E-vitamin."
+  },
+  {
+   "id": "k6-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mineralämne",
+   "svar": "Ett grundämne som kroppen behöver, ofta som joner, till exempel kalcium, järn, natrium och kalium."
+  },
+  {
+   "id": "k6-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Oparad elektron",
+   "svar": "En ensam elektron som inte sitter i ett par. Den gör en fri radikal mycket reaktiv."
+  },
+  {
+   "id": "k6-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Hem",
+   "svar": "En platt ringstruktur med fyra kväveatomer som håller fast järnjonen i hemoglobinet."
+  }
+ ],
+ "modellkort": []
+}
