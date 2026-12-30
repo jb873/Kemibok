@@ -1,13 +1,12 @@
 /* GENERERAD av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/grundamnen-molekyler/Ova-Materia-M3-fardighetstraning-v1.md – skriv inte i den här filen för hand.
- * Färdighetsträning på Öva-sidan: övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar), formelfacket i
- * doc/KOMPONENTER-INNEHALL.md (DEL 4.7). Facit står här (rättningen sker i webbläsaren) men ritas aldrig. Bedömningen står
- * bara i prompterna. */
+ * Färdighetsträning på Öva-sidan: färdigheterna 1, 4, 5, 9, 11 i källan, numrerade 1–5 (regeln Öva och Plugg till prov,
+ * 2026-12-30). Övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar), formelfacket i
+ * doc/KOMPONENTER-INNEHALL.md (DEL 4.7). Facit står här (rättningen sker i webbläsaren) men ritas aldrig. */
 Bok.niva('repetitionsbok', {
  "avsnitt": [
   {
    "id": "fardighet-1",
    "titel": "Grundämne eller kemisk förening",
-   "till": "vanster",
    "block": [
     {
      "typ": "underrubrik",
@@ -122,189 +121,6 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "fardighet-2",
-   "titel": "Atom, molekyl, grundämne eller förening i bild",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "2a"
-    },
-    {
-     "typ": "text",
-     "text": "Vad visar bilden? Kryssa för varje bild."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-om3-f2a-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/om3-f2a.svg",
-      "bredd": 440,
-      "hojd": 124,
-      "beskrivning": "Bild 1: en ensam röd kula. Bild 2: två röda kulor som sitter ihop. Bild 3: en röd kula med två vita kulor. röd = syreatom, vit = väteatom, grå = järnatom.",
-      "kalla": "Bild: Kemiboken"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f2a",
-     "slag": "kryss",
-     "kolumner": [
-      "En atom",
-      "En molekyl av ett grundämne",
-      "En molekyl av en kemisk förening"
-     ],
-     "rader": [
-      {
-       "text": "Bild 1",
-       "svar": 0
-      },
-      {
-       "text": "Bild 2",
-       "svar": 1
-      },
-      {
-       "text": "Bild 3",
-       "svar": 2
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "2b"
-    },
-    {
-     "typ": "text",
-     "text": "Innehåller lådan ett grundämne eller en kemisk förening?"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-om3-f2b-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/om3-f2b.svg",
-      "bredd": 440,
-      "hojd": 172,
-      "beskrivning": "Låda 1: låda med många molekyler av två röda kulor. Låda 2: låda med många molekyler av en röd och två vita kulor. Låda 3: låda med många ensamma grå kulor tätt packade. röd = syreatom, vit = väteatom, grå = järnatom.",
-      "kalla": "Bild: Kemiboken"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f2b",
-     "slag": "kryss",
-     "kolumner": [
-      "Grundämne",
-      "Kemisk förening"
-     ],
-     "rader": [
-      {
-       "text": "Låda 1",
-       "svar": 0
-      },
-      {
-       "text": "Låda 2",
-       "svar": 1
-      },
-      {
-       "text": "Låda 3",
-       "svar": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-3",
-   "titel": "Räkna atomerna i en formel",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "3a"
-    },
-    {
-     "typ": "text",
-     "text": "Hur många atomer av atomslaget finns i en molekyl? Kryssa för varje rad."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f3a",
-     "slag": "kryss",
-     "kolumner": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "rader": [
-      {
-       "text": "Väteatomer i H₂O",
-       "svar": 1
-      },
-      {
-       "text": "Syreatomer i H₂O",
-       "svar": 0
-      },
-      {
-       "text": "Syreatomer i CO₂",
-       "svar": 1
-      },
-      {
-       "text": "Väteatomer i CH₄",
-       "svar": 3
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "3b"
-    },
-    {
-     "typ": "text",
-     "text": "Hur många atomer av atomslaget finns i en molekyl? Kryssa för varje rad."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f3b",
-     "slag": "kryss",
-     "kolumner": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "rader": [
-      {
-       "text": "Väteatomer i NH₃",
-       "svar": 2
-      },
-      {
-       "text": "Kväveatomer i N₂",
-       "svar": 1
-      },
-      {
-       "text": "Syreatomer i CO",
-       "svar": 0
-      },
-      {
-       "text": "Syreatomer i SO₃",
-       "svar": 2
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-4",
    "titel": "Koefficient och index",
    "till": "vanster",
    "block": [
@@ -349,13 +165,13 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-5",
+   "id": "fardighet-3",
    "titel": "Metall, icke-metall eller halvmetall",
    "till": "vanster",
    "block": [
     {
      "typ": "underrubrik",
-     "text": "5a"
+     "text": "3a"
     },
     {
      "typ": "text",
@@ -399,7 +215,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "5b"
+     "text": "3b"
     },
     {
      "typ": "text",
@@ -443,7 +259,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "5c"
+     "text": "3c"
     },
     {
      "typ": "text",
@@ -483,378 +299,13 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-6",
-   "titel": "Namn och kemisk beteckning",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "6a"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop grundämnet med dess kemiska beteckning."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f6a",
-     "slag": "matchning",
-     "alternativ": [
-      "H",
-      "C",
-      "N",
-      "O",
-      "S"
-     ],
-     "rader": [
-      {
-       "text": "Väte",
-       "svar": 0
-      },
-      {
-       "text": "Kol",
-       "svar": 1
-      },
-      {
-       "text": "Kväve",
-       "svar": 2
-      },
-      {
-       "text": "Syre",
-       "svar": 3
-      },
-      {
-       "text": "Svavel",
-       "svar": 4
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "6b"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop grundämnet med dess kemiska beteckning."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f6b",
-     "slag": "matchning",
-     "alternativ": [
-      "Cl",
-      "Na",
-      "Mg",
-      "Al",
-      "Fe"
-     ],
-     "rader": [
-      {
-       "text": "Klor",
-       "svar": 0
-      },
-      {
-       "text": "Natrium",
-       "svar": 1
-      },
-      {
-       "text": "Magnesium",
-       "svar": 2
-      },
-      {
-       "text": "Aluminium",
-       "svar": 3
-      },
-      {
-       "text": "Järn",
-       "svar": 4
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "6c"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop grundämnet med dess kemiska beteckning."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f6c",
-     "slag": "matchning",
-     "alternativ": [
-      "Cu",
-      "Ag",
-      "Au",
-      "Pb",
-      "Hg"
-     ],
-     "rader": [
-      {
-       "text": "Koppar",
-       "svar": 0
-      },
-      {
-       "text": "Silver",
-       "svar": 1
-      },
-      {
-       "text": "Guld",
-       "svar": 2
-      },
-      {
-       "text": "Bly",
-       "svar": 3
-      },
-      {
-       "text": "Kvicksilver",
-       "svar": 4
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "6d"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop det latinska namnet med grundämnet."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f6d",
-     "slag": "matchning",
-     "alternativ": [
-      "järn",
-      "koppar",
-      "silver",
-      "guld",
-      "bly"
-     ],
-     "rader": [
-      {
-       "text": "ferrum",
-       "svar": 0
-      },
-      {
-       "text": "cuprum",
-       "svar": 1
-      },
-      {
-       "text": "argentum",
-       "svar": 2
-      },
-      {
-       "text": "aurum",
-       "svar": 3
-      },
-      {
-       "text": "plumbum",
-       "svar": 4
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-7",
-   "titel": "Modell och formel",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "7a"
-    },
-    {
-     "typ": "text",
-     "text": "Bilderna visar ammoniak på fyra sätt. Para ihop varje bild med vad den kallas."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-om3-f7-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/om3-f7.svg",
-      "bredd": 440,
-      "hojd": 132,
-      "beskrivning": "Bild 1: en blå kula med tre vita, pinnar emellan. Bild 2: en blå kula med tre vita som går in i varandra. Bild 3: NH₃. Bild 4: N i mitten med streck till tre H.",
-      "kalla": "Bild: Kemiboken"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f7a",
-     "slag": "matchning",
-     "alternativ": [
-      "pinn-kul-modell",
-      "kalottmodell",
-      "summaformel",
-      "strukturformel"
-     ],
-     "rader": [
-      {
-       "text": "Bild 1",
-       "svar": 0
-      },
-      {
-       "text": "Bild 2",
-       "svar": 1
-      },
-      {
-       "text": "Bild 3",
-       "svar": 2
-      },
-      {
-       "text": "Bild 4",
-       "svar": 3
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "7b"
-    },
-    {
-     "typ": "text",
-     "text": "Vilken färg har atomslaget i modellerna?"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f7b",
-     "slag": "matchning",
-     "alternativ": [
-      "svart",
-      "vit",
-      "röd",
-      "blå"
-     ],
-     "rader": [
-      {
-       "text": "Kol",
-       "svar": 0
-      },
-      {
-       "text": "Väte",
-       "svar": 1
-      },
-      {
-       "text": "Syre",
-       "svar": 2
-      },
-      {
-       "text": "Kväve",
-       "svar": 3
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-8",
-   "titel": "Bindningar i strukturformeln",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "8a"
-    },
-    {
-     "typ": "text",
-     "text": "Hur många bindningar (streck) har atomen i strukturformlerna för de vanliga molekylerna?"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f8a",
-     "slag": "kryss",
-     "kolumner": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "rader": [
-      {
-       "text": "Väte",
-       "svar": 0
-      },
-      {
-       "text": "Syre",
-       "svar": 1
-      },
-      {
-       "text": "Kväve",
-       "svar": 2
-      },
-      {
-       "text": "Kol",
-       "svar": 3
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "8b"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-om3-f8-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/om3-f8.svg",
-      "bredd": 440,
-      "hojd": 132,
-      "beskrivning": "A: C i mitten med streck till fyra H, uppe, nere, höger och vänster. B: C i mitten med streck till tre H. C: H–H–C–H–H på en rad. D: C i mitten med två streck till ett H och streck till två H.",
-      "kalla": "Bild: Kemiboken"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f8b",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "Vilken strukturformel A–D är rätt för metan, CH₄?",
-       "alternativ": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "svar": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-9",
+   "id": "fardighet-4",
    "titel": "Namn med räkneord och formel",
    "till": "vanster",
    "block": [
     {
      "typ": "underrubrik",
-     "text": "9a"
+     "text": "4a"
     },
     {
      "typ": "text",
@@ -895,7 +346,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "9b"
+     "text": "4b"
     },
     {
      "typ": "text",
@@ -933,129 +384,13 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-10",
-   "titel": "Från ordformel till formel",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "10a"
-    },
-    {
-     "typ": "text",
-     "text": "Skriv reaktionsformeln med kemiska formler. Välj ur ordbanken."
-    },
-    {
-     "typ": "text",
-     "text": "kol + syrgas → koldioxid"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f10a",
-     "slag": "lucktext",
-     "ordbank": [
-      "C",
-      "O",
-      "O₂",
-      "CO",
-      "CO₂",
-      "H",
-      "H₂",
-      "H₂O"
-     ],
-     "rader": [
-      {
-       "fore": "",
-       "efter": "+",
-       "svar": [
-        "C"
-       ]
-      },
-      {
-       "fore": "",
-       "efter": "→",
-       "svar": [
-        "O₂",
-        "O2"
-       ]
-      },
-      {
-       "fore": "",
-       "efter": "",
-       "svar": [
-        "CO₂",
-        "CO2"
-       ]
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "10b"
-    },
-    {
-     "typ": "text",
-     "text": "Skriv reaktionsformeln med kemiska formler. Välj ur ordbanken."
-    },
-    {
-     "typ": "text",
-     "text": "vätgas + syrgas → vatten"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f10b",
-     "slag": "lucktext",
-     "ordbank": [
-      "C",
-      "O",
-      "O₂",
-      "CO",
-      "CO₂",
-      "H",
-      "H₂",
-      "H₂O"
-     ],
-     "rader": [
-      {
-       "fore": "",
-       "efter": "+",
-       "svar": [
-        "H₂",
-        "H2"
-       ]
-      },
-      {
-       "fore": "",
-       "efter": "→",
-       "svar": [
-        "O₂",
-        "O2"
-       ]
-      },
-      {
-       "fore": "",
-       "efter": "",
-       "svar": [
-        "H₂O",
-        "H2O"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-11",
+   "id": "fardighet-5",
    "titel": "Balansera",
    "till": "vanster",
    "block": [
     {
      "typ": "underrubrik",
-     "text": "11a H₂ + O₂ → H₂O"
+     "text": "5a H₂ + O₂ → H₂O"
     },
     {
      "typ": "text",
@@ -1092,7 +427,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "11b Mg + O₂ → MgO"
+     "text": "5b Mg + O₂ → MgO"
     },
     {
      "typ": "text",
@@ -1129,7 +464,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "11c CH₄ + O₂ → CO₂ + H₂O"
+     "text": "5c CH₄ + O₂ → CO₂ + H₂O"
     },
     {
      "typ": "text",
@@ -1170,7 +505,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "11d"
+     "text": "5d"
     },
     {
      "typ": "text",
@@ -1211,7 +546,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "11e"
+     "text": "5e"
     },
     {
      "typ": "text",
@@ -1252,7 +587,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "underrubrik",
-     "text": "11f"
+     "text": "5f"
     },
     {
      "typ": "text",
@@ -1284,341 +619,6 @@ Bok.niva('repetitionsbok', {
       {
        "text": "framför Al₂O₃",
        "svar": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-12",
-   "titel": "Hitta felet",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "12a"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f12a",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "En elev ska balansera H₂ + O₂ → H₂O och skriver H₂ + O₂ → H₂O₂. Vad är fel?",
-       "alternativ": [
-        "Det finns för många väteatomer efter pilen.",
-        "Inget, formeln stämmer.",
-        "Eleven har ändrat den lilla siffran, och då blir det ett annat ämne.",
-        "Eleven har glömt att skriva en koefficient framför H₂."
-       ],
-       "svar": 2
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "12b"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f12b",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "En elev skriver C + O₂ → H₂O. Vad är fel?",
-       "alternativ": [
-        "Inget, formeln stämmer.",
-        "Syrgas ska skrivas O och inte O₂.",
-        "Ett atomslag efter pilen finns inte före pilen.",
-        "Formeln behöver bara en koefficient framför H₂O."
-       ],
-       "svar": 2
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-13",
-   "titel": "Formelmassa",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Atommassor: väte 1 u, kol 12 u, syre 16 u. Välj formelmassan för varje formel."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f13",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "H₂O",
-       "alternativ": [
-        "18 u",
-        "17 u",
-        "33 u",
-        "3 u"
-       ],
-       "svar": 0
-      },
-      {
-       "text": "CO₂",
-       "alternativ": [
-        "3 u",
-        "40 u",
-        "44 u",
-        "28 u"
-       ],
-       "svar": 2
-      },
-      {
-       "text": "O₂",
-       "alternativ": [
-        "2 u",
-        "64 u",
-        "32 u",
-        "16 u"
-       ],
-       "svar": 2
-      },
-      {
-       "text": "CH₄",
-       "alternativ": [
-        "13 u",
-        "5 u",
-        "16 u",
-        "52 u"
-       ],
-       "svar": 2
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-14",
-   "titel": "Massan före och efter",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "14a"
-    },
-    {
-     "typ": "text",
-     "text": "Atommassor: väte 1 u, kol 12 u, syre 16 u."
-    },
-    {
-     "typ": "text",
-     "text": "2 H₂ + O₂ → 2 H₂O"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f14a",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "Sammanlagd massa före pilen",
-       "alternativ": [
-        "20 u",
-        "34 u",
-        "18 u",
-        "36 u"
-       ],
-       "svar": 3
-      },
-      {
-       "text": "Sammanlagd massa efter pilen",
-       "alternativ": [
-        "36 u",
-        "18 u",
-        "38 u",
-        "34 u"
-       ],
-       "svar": 0
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "14b"
-    },
-    {
-     "typ": "text",
-     "text": "Atommassor: väte 1 u, kol 12 u, syre 16 u."
-    },
-    {
-     "typ": "text",
-     "text": "CH₄ + 2 O₂ → CO₂ + 2 H₂O"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f14b",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "Sammanlagd massa före pilen",
-       "alternativ": [
-        "96 u",
-        "48 u",
-        "64 u",
-        "80 u"
-       ],
-       "svar": 3
-      },
-      {
-       "text": "Sammanlagd massa efter pilen",
-       "alternativ": [
-        "80 u",
-        "62 u",
-        "98 u",
-        "44 u"
-       ],
-       "svar": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-15",
-   "titel": "Ett grundämne i flera former",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "text",
-     "text": "Är ämnet ett grundämne eller en kemisk förening?"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f15",
-     "slag": "kryss",
-     "kolumner": [
-      "Grundämne",
-      "Kemisk förening"
-     ],
-     "rader": [
-      {
-       "text": "Syrgas, O₂",
-       "svar": 0
-      },
-      {
-       "text": "Ozon, O₃",
-       "svar": 0
-      },
-      {
-       "text": "Grafit",
-       "svar": 0
-      },
-      {
-       "text": "Diamant",
-       "svar": 0
-      },
-      {
-       "text": "Koldioxid, CO₂",
-       "svar": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-16",
-   "titel": "Samma summaformel, olika ämnen",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-om3-f16-bild",
-     "slag": "bild",
-     "bild": {
-      "fil": "bilder/om3-f16.svg",
-      "bredd": 440,
-      "hojd": 160,
-      "beskrivning": "två strukturformler. Vänster etanol: C–C–O–H med väteatomer på kolatomerna. Höger dimetyleter: C–O–C med väteatomer på kolatomerna.",
-      "kalla": "Bild: Kemiboken"
-     }
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f16",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "Vilken summaformel har de båda molekylerna?",
-       "alternativ": [
-        "C₂H₆O₂",
-        "C₂H₆O",
-        "CH₃O",
-        "C₂H₅O"
-       ],
-       "svar": 1
-      },
-      {
-       "text": "Är det samma ämne?",
-       "alternativ": [
-        "Ja, de har samma atomslag",
-        "Ja, samma summaformel betyder samma ämne",
-        "Nej, atomerna sitter ihop på olika sätt",
-        "Nej, de har olika många atomer"
-       ],
-       "svar": 2
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-17",
-   "titel": "Vad släckmetoden tar bort",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop släckmetoden med det hörn i brandtriangeln som den tar bort."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m3-f17",
-     "slag": "matchning",
-     "alternativ": [
-      "syrgasen",
-      "värmen",
-      "bränslet"
-     ],
-     "rader": [
-      {
-       "text": "Lägga ett lock på kastrullen med brinnande fett",
-       "svar": 0
-      },
-      {
-       "text": "Hälla vatten på en lägereld",
-       "svar": 1
-      },
-      {
-       "text": "Stänga av gasen till spisen",
-       "svar": 2
       }
      ]
     }

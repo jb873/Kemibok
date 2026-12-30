@@ -16,12 +16,10 @@ Bok.delkapitel({
   overrad: 'Kemi · Materia · Öva',
   nivaer: [],
   flikar: false,
-  // Korten efter Begreppskort (Joachim 2026-12-29). id:n är nycklarna för det eleven sparat – byt dem aldrig.
-  // Adresserna: index.html#repetition-<id>
+  // Korten efter Begreppskort: Färdighetsträning och verktyget (regeln Öva och Plugg till prov, 2026-12-30).
+  // id:n är nycklarna för det eleven sparat – byt dem aldrig. Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
-    { id: 'ova-m2-fardighetstraning', titel: 'Färdighetsträning', fil: 'innehall/fardighetstraning.js' },
-    { id: 'ova-m2-bokfragor', titel: 'Bokfrågor', fil: 'innehall/bokfragor.js' },
-    { id: 'ova-m2-np-liknande', titel: 'NP-liknande frågor', fil: 'innehall/np-liknande.js' }
+    { id: 'ova-m2-fardighetstraning', titel: 'Färdighetsträning', fil: 'innehall/fardighetstraning.js' }
   ],
   hjalpmedel: {}
 });

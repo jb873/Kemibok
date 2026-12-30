@@ -1,13 +1,12 @@
 /* GENERERAD av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/atomen/Ova-Materia-M2-fardighetstraning-v1.md – skriv inte i den här filen för hand.
- * Färdighetsträning på Öva-sidan: övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar), formelfacket i
- * doc/KOMPONENTER-INNEHALL.md (DEL 4.7). Facit står här (rättningen sker i webbläsaren) men ritas aldrig. Bedömningen står
- * bara i prompterna. */
+ * Färdighetsträning på Öva-sidan: färdigheterna 1, 9, 10, 12, 13 i källan, numrerade 1–5 (regeln Öva och Plugg till prov,
+ * 2026-12-30). Övningarna ({typ: 'uppgift'}) beskrivs i js/bok-plugg/README.md (Övningar), formelfacket i
+ * doc/KOMPONENTER-INNEHALL.md (DEL 4.7). Facit står här (rättningen sker i webbläsaren) men ritas aldrig. */
 Bok.niva('repetitionsbok', {
  "avsnitt": [
   {
    "id": "fardighet-1",
    "titel": "Partiklarnas laddning, plats och massa",
-   "till": "vanster",
    "block": [
     {
      "typ": "underrubrik",
@@ -115,83 +114,6 @@ Bok.niva('repetitionsbok', {
   },
   {
    "id": "fardighet-2",
-   "titel": "Repellerar eller attraherar",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Repellerar eller attraherar partiklarna varandra? Kryssa för varje rad."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f2",
-     "slag": "kryss",
-     "kolumner": [
-      "Repellerar",
-      "Attraherar"
-     ],
-     "rader": [
-      {
-       "text": "Två positiva laddningar",
-       "svar": 0
-      },
-      {
-       "text": "Två negativa laddningar",
-       "svar": 0
-      },
-      {
-       "text": "En positiv och en negativ laddning",
-       "svar": 1
-      },
-      {
-       "text": "En proton och en elektron",
-       "svar": 1
-      },
-      {
-       "text": "Två elektroner",
-       "svar": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-3",
-   "titel": "Ordna väteisotoperna efter massa",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Ordna väteisotoperna efter massa. 1 är minst massa."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f3",
-     "slag": "kryss",
-     "kolumner": [
-      "1",
-      "2",
-      "3"
-     ],
-     "rader": [
-      {
-       "text": "Tritium, väte-3 (1 proton, 2 neutroner)",
-       "svar": 2
-      },
-      {
-       "text": "Vanligt väte, väte-1 (1 proton, 0 neutroner)",
-       "svar": 0
-      },
-      {
-       "text": "Deuterium, väte-2 (1 proton, 1 neutron)",
-       "svar": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-4",
    "titel": "Lämnar, tar upp eller reagerar nästan inte",
    "till": "vanster",
    "block": [
@@ -201,7 +123,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
-     "id": "kemi-ova-m2-f4",
+     "id": "kemi-ova-m2-f9",
      "slag": "kryss",
      "kolumner": [
       "Lämnar elektroner",
@@ -238,7 +160,7 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-5",
+   "id": "fardighet-3",
    "titel": "Rätt eller fel om atomen",
    "till": "vanster",
    "block": [
@@ -248,7 +170,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
-     "id": "kemi-ova-m2-f5",
+     "id": "kemi-ova-m2-f10",
      "slag": "kryss",
      "kolumner": [
       "Rätt",
@@ -284,7 +206,7 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-6",
+   "id": "fardighet-4",
    "titel": "Halveringstid",
    "till": "vanster",
    "block": [
@@ -294,7 +216,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
-     "id": "kemi-ova-m2-f6",
+     "id": "kemi-ova-m2-f12",
      "slag": "flerval",
      "rader": [
       {
@@ -342,7 +264,7 @@ Bok.niva('repetitionsbok', {
    ]
   },
   {
-   "id": "fardighet-7",
+   "id": "fardighet-5",
    "titel": "Vad går att datera med kol-14?",
    "till": "vanster",
    "block": [
@@ -352,7 +274,7 @@ Bok.niva('repetitionsbok', {
     },
     {
      "typ": "uppgift",
-     "id": "kemi-ova-m2-f7",
+     "id": "kemi-ova-m2-f13",
      "slag": "kryss",
      "kolumner": [
       "Går",
@@ -382,218 +304,6 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Ett ben som är omkring 100 000 år gammalt",
        "svar": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-8",
-   "titel": "Minska stråldosen",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Minskar åtgärden den stråldos man får från en strålkälla? Kryssa för varje rad."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f8",
-     "slag": "kryss",
-     "kolumner": [
-      "Minskar dosen",
-      "Minskar inte dosen"
-     ],
-     "rader": [
-      {
-       "text": "Hålla avstånd till källan",
-       "svar": 0
-      },
-      {
-       "text": "Ha skyddande material mellan sig och källan",
-       "svar": 0
-      },
-      {
-       "text": "Vara kort tid nära källan",
-       "svar": 0
-      },
-      {
-       "text": "Stå nära källan för att se den bättre",
-       "svar": 1
-      },
-      {
-       "text": "Ha solglasögon på sig",
-       "svar": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-9",
-   "titel": "Forskarna och atommodellen",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "underrubrik",
-     "text": "9a"
-    },
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop forskaren med upptäckten eller förslaget."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f9a",
-     "slag": "matchning",
-     "alternativ": [
-      "odelbara atomer",
-      "elektronen",
-      "en liten kärna",
-      "elektroner i skal",
-      "neutronen"
-     ],
-     "rader": [
-      {
-       "text": "Dalton",
-       "svar": 0
-      },
-      {
-       "text": "Thomson",
-       "svar": 1
-      },
-      {
-       "text": "Rutherford",
-       "svar": 2
-      },
-      {
-       "text": "Bohr",
-       "svar": 3
-      },
-      {
-       "text": "Chadwick",
-       "svar": 4
-      }
-     ]
-    },
-    {
-     "typ": "sidbrytning",
-     "till": "vanster"
-    },
-    {
-     "typ": "underrubrik",
-     "text": "9b"
-    },
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "text",
-     "text": "Sätt upptäckterna i tidsordning. 1 är först."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f9b",
-     "slag": "kryss",
-     "kolumner": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-     ],
-     "rader": [
-      {
-       "text": "Rutherford visar att atomen har en liten kärna",
-       "svar": 2
-      },
-      {
-       "text": "Dalton föreslår odelbara atomer",
-       "svar": 0
-      },
-      {
-       "text": "Chadwick upptäcker neutronen",
-       "svar": 4
-      },
-      {
-       "text": "Thomson upptäcker elektronen",
-       "svar": 1
-      },
-      {
-       "text": "Bohr föreslår elektronskal",
-       "svar": 3
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-10",
-   "titel": "Vad stoppar strålningen",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "text",
-     "text": "Para ihop strålningen med det som stoppar den."
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f10",
-     "slag": "matchning",
-     "alternativ": [
-      "ett papper",
-      "några millimeter aluminium",
-      "tjockt bly eller betong"
-     ],
-     "rader": [
-      {
-       "text": "Alfastrålning",
-       "svar": 0
-      },
-      {
-       "text": "Betastrålning",
-       "svar": 1
-      },
-      {
-       "text": "Gammastrålning",
-       "svar": 2
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fardighet-11",
-   "titel": "Atommassan som medelvärde",
-   "till": "vanster",
-   "block": [
-    {
-     "typ": "text",
-     "text": "Fördjupning"
-    },
-    {
-     "typ": "uppgift",
-     "id": "kemi-ova-m2-f11",
-     "slag": "flerval",
-     "rader": [
-      {
-       "text": "Tänk dig fyra kloratomer. Tre är klor-35 och har massan ungefär 35 u. En är klor-37 och har massan ungefär 37 u. Vilket är medelvärdet av deras massa?",
-       "alternativ": [
-        "35 u",
-        "37 u",
-        "36 u",
-        "35,5 u"
-       ],
-       "svar": 3
       }
      ]
     }

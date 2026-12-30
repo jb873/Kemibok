@@ -22,7 +22,9 @@
 //   1. roten är Kemiboken
 //   2. mallen är temasidornas index.html (skriven av verktyg/plugg-temasidor.js, lika på alla temasidor)
 //   3. delkapitlen: kapitel/plugg/<kapitel>/<tema>/ med delkapitel.js; inga provböcker. Också Öva-sidorna (2026-12-29,
-//      verktyg/bygg-ova-uppgifter.js): kapitel/<kapitel>/delkapitel/<delkapitel>/ova/, med samma motor; namnet ova/<kapitel>/<dk>
+//      verktyg/bygg-ova-uppgifter.js): kapitel/<kapitel>/delkapitel/<delkapitel>/ova/, med samma motor; namnet ova/<kapitel>/<dk>.
+//      Och pluggböckerna i Plugg till prov (2026-12-30, verktyg/bygg-pluggbok.js): kapitel/<kapitel>/plugg-till-prov/<pluggbok>/,
+//      med temasidornas mall; namnet ptp/<kapitel>/<pluggbok>
 //   4. strömformatet och texterna ordagrant: Samhällsbokens texter – hoppas över
 //   5. startsidan och kapitelindexet: Samhällsbokens startsida – hoppas över
 //   6. Chrome startas och stängs med Samhällsbokens chrome-stad.js (från dess mapp)
@@ -105,6 +107,9 @@ byt("function delkapitel() {\n  const ut = [];",
   "  // PLUGG 3: Öva-sidorna, kapitel/<kapitel>/delkapitel/<dk>/ova/ (verktyg/bygg-ova-uppgifter.js), med sin egen mall (PLUGG 10)\n" +
   "  for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) { const dm = path.join(ROT, 'kapitel', kap, 'delkapitel'); if (!fs.existsSync(dm)) continue;\n" +
   "    for (const d of fs.readdirSync(dm)) { const mapp = path.join(dm, d, 'ova'); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `ova/${kap}/${d}`, mapp, prov: false, mall: OVA_MALL }); } }\n" +
+  "  // PLUGG 3: pluggböckerna i Plugg till prov, kapitel/<kapitel>/plugg-till-prov/<pluggbok>/ (verktyg/bygg-pluggbok.js), med temasidornas mall\n" +
+  "  for (const kap of fs.readdirSync(path.join(ROT, 'kapitel'))) { const pm = path.join(ROT, 'kapitel', kap, 'plugg-till-prov'); if (!fs.existsSync(pm)) continue;\n" +
+  "    for (const d of fs.readdirSync(pm)) { const mapp = path.join(pm, d); if (fs.existsSync(path.join(mapp, 'delkapitel.js'))) ut.push({ namn: `ptp/${kap}/${d}`, mapp, prov: false }); } }\n" +
   "  return BARA ? ut.filter(d => d.namn.includes(BARA)) : ut;");
 // 10. Öva-sidornas mall (bygg-ova-uppgifter.js skriver den, lika på alla Öva-sidor): den första Öva-sidans index.html
 byt("const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia', 'materia-1', 'index.html'); // PLUGG 2: plugg-temasidor.js skriver mallen",

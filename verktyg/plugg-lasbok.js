@@ -91,22 +91,27 @@ ${a.block.map(b => '        ' + blockText(b)).join(',\n')}
 `;
 }
 
-const arg = process.argv.slice(2), koll = arg.includes('--koll'), bara = arg.find(a => !a.startsWith('--'));
-const utfall = [];
-for (const t of TEMAN) {
-  if (bara && t.mapp !== bara) continue;
-  const kalla = path.join(LEV, t.lasa), avsnitt = omvandla(fs.readFileSync(kalla, 'utf8'), t.lasa);
-  const ut = path.join(mappAv(t), 'innehall', 'repetition.js');
-  const text = skriv(avsnitt, 'doc/leveranser/plugg/' + t.lasa);
-  const ord = avsnitt.flatMap(a => a.block.filter(b => b.typ !== 'rubrik').flatMap(b => b.punkter || [b.text]))
-    .join(' ').split(/\s+/).filter(Boolean).length;
-  const rel = path.relative(ROT, ut).replace(/\\/g, '/');
-  if (koll) {
-    const nu = fs.existsSync(ut) ? fs.readFileSync(ut, 'utf8').replace(/\r\n/g, '\n') : null;
-    if (nu !== text) fel.push(`${rel} stämmer inte med källan (kör node verktyg/plugg-lasbok.js)`);
-  } else { fs.mkdirSync(path.dirname(ut), { recursive: true }); fs.writeFileSync(ut, text); }
-  utfall.push(`${t.mapp}: ${avsnitt.length} avsnitt (${avsnitt.filter(a => a.numrerad).length} numrerade), ${ord} ord → ${rel}`);
+// (omvandla och skriv används också av verktyg/bygg-pluggbok.js: pluggböckernas Läsa i Plugg till prov)
+module.exports = { omvandla, skriv, fel };
+
+if (require.main === module) {
+  const arg = process.argv.slice(2), koll = arg.includes('--koll'), bara = arg.find(a => !a.startsWith('--'));
+  const utfall = [];
+  for (const t of TEMAN) {
+    if (bara && t.mapp !== bara) continue;
+    const kalla = path.join(LEV, t.lasa), avsnitt = omvandla(fs.readFileSync(kalla, 'utf8'), t.lasa);
+    const ut = path.join(mappAv(t), 'innehall', 'repetition.js');
+    const text = skriv(avsnitt, 'doc/leveranser/plugg/' + t.lasa);
+    const ord = avsnitt.flatMap(a => a.block.filter(b => b.typ !== 'rubrik').flatMap(b => b.punkter || [b.text]))
+      .join(' ').split(/\s+/).filter(Boolean).length;
+    const rel = path.relative(ROT, ut).replace(/\\/g, '/');
+    if (koll) {
+      const nu = fs.existsSync(ut) ? fs.readFileSync(ut, 'utf8').replace(/\r\n/g, '\n') : null;
+      if (nu !== text) fel.push(`${rel} stämmer inte med källan (kör node verktyg/plugg-lasbok.js)`);
+    } else { fs.mkdirSync(path.dirname(ut), { recursive: true }); fs.writeFileSync(ut, text); }
+    utfall.push(`${t.mapp}: ${avsnitt.length} avsnitt (${avsnitt.filter(a => a.numrerad).length} numrerade), ${ord} ord → ${rel}`);
+  }
+  console.log(utfall.join('\n'));
+  if (fel.length) { console.error('RÖTT\n  ' + fel.join('\n  ')); process.exitCode = 1; }
+  else console.log(koll ? 'GRÖNT läsböckerna stämmer med källorna' : 'Skrivet.');
 }
-console.log(utfall.join('\n'));
-if (fel.length) { console.error('RÖTT\n  ' + fel.join('\n  ')); process.exitCode = 1; }
-else console.log(koll ? 'GRÖNT läsböckerna stämmer med källorna' : 'Skrivet.');

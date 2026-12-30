@@ -7,12 +7,12 @@
 //   om1-b10  Fyra reaktionsformler A–D med partiklar och ämnesnamn          Bokfråga 10
 //   om1-1    Tändstickorna i en öppen skål och i en sluten kolv, på vågar    NP-liknande 5
 //   om1-2    Vätgas brinner: före reaktionen och alternativen A–D           NP-liknande 6
-// Alla i kapitel/materia/delkapitel/materia-energi-forandring/ova/bilder/.
+// Alla i kapitel/materia/plugg-till-prov/materia-atomen-och-grundamnen/bilder/ (som M2:s och M3:s).
 //
 //   om2-1    Fyra skalmodeller A–D av en kärna med 8 protoner                NP-liknande 2   (Öva M2, 2026-12-29)
 //   om2-2    Thomsons och Rutherfords atommodell bredvid varandra            NP-liknande 9
 //   om2-b4   Rutan för kol ur periodiska systemet                            Bokfråga 4
-// I kapitel/materia/delkapitel/atomen/ova/bilder/. Skalmodellen som i text B (m2-b3 i bilder-svg-materia.js): kärnan en
+// Skalmodellen som i text B (m2-b3 i bilder-svg-materia.js): kärnan en
 // grå skiva (bilden handlar om elektronerna), skalen tunna ringar i textfärgen, elektronerna blå med vitt minus
 // (atommodeller.js), åtta i ett skal från −67,5°, annars jämnt från −90°. Kärnan har texten 8 p (källans beskrivning).
 // Rutan som syrets ruta m4-a1 (Periodiska systemet), utan etiketterna: de är svaret på frågan. Tecknet C står i rutan,
@@ -26,7 +26,7 @@
 //   om3-b5   Choklad, kopparplåt, kolbit och syrgastub                       Bokfråga 5
 //   om3-1    Vatten på fyra sätt A–D                                         NP-liknande 5
 //   om3-2    Kolmonoxid brinner: före och efter pilen                        NP-liknande 6
-// I kapitel/materia/delkapitel/grundamnen-molekyler/ova/bilder/. Källans marker ÖM3-F2 gäller två delar med bildrader
+// Källans marker ÖM3-F2 gäller två delar med bildrader
 // (2a och 2b): två bilder, en per del, så att bilden står på samma uppslag som sin uppgift. Bildernas Bild 1, Låda 1 …
 // är radernas namn i uppgiften. Modellerna som text C (bilder-svg-materia.js m3-c1, atommodeller.js): pinn-kul med grå
 // pinnar, kalott med kulorna in i varandra; kol svart, väte vitt, syre rött, kväve blått (atommodeller.js ATOMFARG).
@@ -53,7 +53,10 @@ const { INK, SIGN, KOL, SYRE, VATE, VATSKA, GRA, r2, txt, linje, cirkel, rekt, p
 const AM = require('./atommodeller.js');
 const SVAVEL = AM.ATOMFARG.S, SILVER = '#a2a7ad', KOPPAR = '#C88033', GULD = '#94700f', VED = '#b08a5c';
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
-const S = skrivare(path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'materia-energi-forandring', 'ova', 'bilder'));
+// Alla bilder i pluggboken Materia, atomen och grundämnen (Plugg till prov, verktyg/bygg-pluggbok.js, 2026-12-30): Öva-sidorna
+// har inga bilder längre (de fem färdigheterna i Öva har inga), och bokfrågorna byggs inte.
+const PLUGGBILDER = path.join(__dirname, '..', 'kapitel', 'materia', 'plugg-till-prov', 'materia-atomen-och-grundamnen', 'bilder');
+const S = skrivare(PLUGGBILDER);
 const rad = g => g * Math.PI / 180;
 const R = { C: 9, O: 8.5, H: 5.5, S: 10.4, Ag: 8, Cu: 8, Au: 8 };
 const FARG = { C: KOL, O: SYRE, H: VATE, S: SVAVEL, Ag: SILVER, Cu: KOPPAR, Au: GULD };
@@ -231,7 +234,7 @@ const B10 = [
 
 // =====================================================================================================================
 // Öva M2 Atomen
-const S2 = skrivare(path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'atomen', 'ova', 'bilder'));
+const S2 = skrivare(PLUGGBILDER);
 const ELEKTRON = AM.F.elektron, PROTON = AM.F.proton;
 
 // ---------- 1. Syreatomens skal (flerval med bild) ----------
@@ -287,7 +290,7 @@ const OM2_1 = [['A', [2, 6]], ['B', [8]], ['C', [4, 4]], ['D', [2, 8]]];
 
 // =====================================================================================================================
 // Öva M3 Grundämnen, molekyler och kemiska föreningar
-const S3 = skrivare(path.join(__dirname, '..', 'kapitel', 'materia', 'delkapitel', 'grundamnen-molekyler', 'ova', 'bilder'));
+const S3 = skrivare(PLUGGBILDER);
 const JARN = GRA, PINNF = '#8A8A8A';
 // formel med nedsänkta siffror (som fsvg i bilder-svg-materia.js)
 const SUB = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9' };
