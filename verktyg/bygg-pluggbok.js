@@ -44,7 +44,9 @@ const KAPITEL = [
       urval: 'Pluggbok-Materia-1-urval-NP-liknande-v1.md',
       np: { m1: 'Ova-Materia-M1-NP-liknande-v1.md', m2: 'Ova-Materia-M2-NP-liknande-v2.md', m3: 'Ova-Materia-M3-NP-liknande-v1.md' },
       fardigheter: { m1: [3, 4, 5, 8, 10], m2: [2, 6, 14, 15, 16, 17], m3: [2, 3, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17] } },
-    { titel: 'Periodiska systemet, joner och bindningar', beskrivning: 'Delkapitel 4–5. Kommer senare.' },
+    // II: bara Läsa än (1B), som tema I i Plugg inför slutprov läser härifrån; kortet är dimmat tills pluggboken är klar
+    { mapp: 'periodiska-systemet-joner-och-bindningar', kommer: true, titel: 'Periodiska systemet, joner och bindningar',
+      beskrivning: 'Delkapitel 4–5. Kommer senare.', lasa: 'Plugg-Materia-1B-Periodiska-systemet-joner-och-bindningar-v1.md' },
     { titel: 'Ämnens egenskaper, blandningar och separation', beskrivning: 'Delkapitel 6–8. Kommer senare.' }
   ] }
 ];
@@ -139,11 +141,18 @@ Bok.niva('repetitionsbok', ${JSON.stringify(data, null, 1)});
 // prövar pluggböckerna mot samma mall som temasidorna. (Ingen uppgift i pluggböckerna är ett formelfack.)
 const MALL = path.join(ROT, 'kapitel', 'plugg', 'materia', 'materia-1', 'index.html');   // (byte för byte, som grinden jämför)
 
-function pluggbok(k, pb, nr) {
+// Läsa (också för en pluggbok som inte är klar: tema I i Plugg inför slutprov läser 1B ur pluggbok II)
+function lasbok(k, pb) {
   const dir = path.join(ROT, 'kapitel', k.kap, 'plugg-till-prov', pb.mapp);
-  // Läsa
   const lasa = omvandla(fs.readFileSync(path.join(LEV, pb.lasa), 'utf8'), pb.lasa);
   skriv(path.join(dir, 'innehall', 'lasa.js'), lasbokText(lasa, 'doc/leveranser/plugg/' + pb.lasa));
+  if (pb.kommer) utfall.push(`${k.kap}/plugg-till-prov/${pb.mapp}: bara Läsa ${lasa.length} avsnitt (pluggboken kommer senare)`);
+  return lasa;
+}
+
+function pluggbok(k, pb, nr) {
+  const dir = path.join(ROT, 'kapitel', k.kap, 'plugg-till-prov', pb.mapp);
+  const lasa = lasbok(k, pb);
   // Podd: en tom bok (kortet dimmat)
   skriv(path.join(dir, 'innehall', 'podd.js'), `/* Podd – kommer senare (regeln Öva och Plugg till prov, 2026-12-30). En tom bok: motorn visar kortet dimmat
  * ("kommer"), som Poddar i Samhällsbokens Inför slutprovet. Skriven av verktyg/bygg-pluggbok.js. */
@@ -211,9 +220,9 @@ function kapitelsida(k) {
             <p class="kap-beskrivning">${pb.beskrivning}</p>
           </span>
           <span class="pil" aria-hidden="true">→</span>`;
-    return pb.mapp
+    return pb.mapp && !pb.kommer
       ? `      <li>\n        <a class="kapitel-kort kap-${i + 1}" href="${pb.mapp}/index.html">${inne}\n        </a>\n      </li>`
-      : `      <li>\n        <span class="kapitel-kort kap-${i + 1} dimmad">${inne}\n        </span>\n      </li>`;
+      : `      <li>\n        <span class="kapitel-kort kap-${i + 1} dimmad">${inne.replace(/\n *<span class="pil"[^\n]*/, '')}\n        </span>\n      </li>`;   // (utan pil: Joachim 2026-12-30)
   }).join('\n\n');
   skriv(path.join(ROT, 'kapitel', k.kap, 'plugg-till-prov', 'index.html'), `<!DOCTYPE html>
 <html lang="sv">
@@ -262,7 +271,7 @@ ${kort}
 
 for (const k of KAPITEL) {
   kapitelsida(k);
-  k.pluggbocker.forEach((pb, i) => { if (pb.mapp) pluggbok(k, pb, i + 1); });
+  k.pluggbocker.forEach((pb, i) => { if (pb.mapp && !pb.kommer) pluggbok(k, pb, i + 1); else if (pb.lasa) lasbok(k, pb); });
 }
 fel.push(...lasFel.splice(0), ...pluggFel.splice(0));
 console.log(utfall.join('\n'));

@@ -99,6 +99,7 @@ if (require.main === module) {
   const utfall = [];
   for (const t of TEMAN) {
     if (bara && t.mapp !== bara) continue;
+    if (!t.lasa) continue;   // (Läsa ur Plugg till prov, lasaFran: verktyg/bygg-pluggbok.js skriver böckerna)
     const kalla = path.join(LEV, t.lasa), avsnitt = omvandla(fs.readFileSync(kalla, 'utf8'), t.lasa);
     const ut = path.join(mappAv(t), 'innehall', 'repetition.js');
     const text = skriv(avsnitt, 'doc/leveranser/plugg/' + t.lasa);

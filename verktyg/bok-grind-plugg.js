@@ -33,6 +33,8 @@
 //      "godtagen (undantagslistan)" med datum och beslut; de känns igen på innehållet, inte på sidnumret
 //   9. tidsmätningen (brytningen och bladvändningen) bara i hela grinden (--hel) och i --negativ
 //  10. mallen för en Öva-sida är Öva-sidornas index.html (en mapp djupare än temasidornas, lika på alla Öva-sidor)
+//  11. godtagna innehållssidor som rullar (GODTAGNA_INNEHALL nedan, 2026-12-30): sida 1 i en bok vars innehåll stämmer
+//      med posten räknas inte som för hög, och skrivs ut som "godtagen (undantagslistan)"
 // Allt som prövar sidorna är oförändrat: scenariot för en sida med bara fristående böcker (hubben, korten, öppna,
 // bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), övningarna, tomma sidor, bladvändningen och kontrolläget.
 'use strict';
@@ -73,6 +75,17 @@ const GODTAGNA = [
     beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre)' },
   { dk: 'plugg/hallbar-utveckling/hu-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-hu-1-u7', datum: '2026-12-28',
     beslut: 'Plugg-HU fråga 5 (a): motorn flyttar ett helt flerval (vt19:6) till nästa sida, som Organisk fråga 7 (a)' }
+];
+// 11. Godtagna innehållssidor som rullar (Joachim och huvudchatten 2026-12-30): en bok vars innehållsförteckning inte
+// ryms på sida 1 ens med motorns minsta text (70 %) och får rulla ("▾ mer längre ner på sidan"); motorn ändras inte.
+// Posten känns igen på innehållet: bokens fil (fil, från delkapitlets mapp) ska ha just så många avsnitt (rader), med
+// samma första och sista titel. Då räknas sida 1 i den boken (nyckel: motorns boknyckel, repetition-<kortets id>) inte som för hög, varken i
+// kontrolläget ("får inte plats") eller i visningen ("FÖR HÖGA"), och raden skrivs ut som godtagen.
+const GODTAGNA_INNEHALL = [
+  { dk: 'ptp/materia/materia-atomen-och-grundamnen', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-materia-1',
+    fil: 'innehall/fardighetstraning.js', rader: 23, forsta: 'Räkna atomer före och efter pilen',
+    sista: 'Vad släckmetoden tar bort (Fördjupning)', datum: '2026-12-30',
+    beslut: 'pluggbok I:s färdighetsbok (23 färdigheter): innehållsförteckningen får rulla, motorn ändras inte' }
 ];
 // (i sidan, kontrolläget) för varje rad om en tunn sida: blocken på sidan och på sidan efter
 const TUNNA_SIDOR = String.raw`(rader) => {
@@ -156,6 +169,51 @@ byt("      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       p
   "      if (r.kontroll) r.kontroll.problem.forEach(p => console.log(`       problem: ${p}`));\n" +
   "      (r.godtagnaPlugg || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 8\n" +
   "      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8");
+// 11. godtagna innehållssidor som rullar (GODTAGNA_INNEHALL ovan). Funktionerna nedan körs i den genererade grinden
+// (källtexten läggs in där): innehallGodtagen ger posterna för ett delkapitel vars bokfil stämmer med posten, och
+// godtaKontroll / godtaVisning tar bort sida 1 i den boken ur kontrollägets "får inte plats" och visningens "FÖR HÖGA".
+function innehallGodtagen(dk) {
+  return GODTAGNA_INNEHALL_PLUGG.filter(g => {
+    if (g.dk !== dk.namn) return false;
+    let d = null;
+    try { new Function('Bok', fs.readFileSync(path.join(dk.mapp, g.fil), 'utf8'))({ niva: (n, x) => { d = x; } }); } catch (e) { return false; }
+    const t = d && d.avsnitt ? d.avsnitt.map(a => a.titel) : [];
+    return t.length === g.rader && t[0] === g.forsta && t[t.length - 1] === g.sista;
+  });
+}
+function godtaKontroll(res, dk) {
+  if (!res.kontroll) return;
+  for (const g of innehallGodtagen(dk)) for (const [nyck, x] of Object.entries(res.kontroll.nivaer))
+    if (typeof x === 'object' && (nyck === g.nyckel || nyck.startsWith(g.nyckel + '/'))) for (const [mnamn, m] of Object.entries(x.matt)) {
+      const ett = m.for_stora.filter(s => s.sida === 1);
+      if (!ett.length) continue;
+      m.for_stora = m.for_stora.filter(s => s.sida !== 1);
+      (res.godtagnaInnehall = res.godtagnaInnehall || []).push(`${g.bok}, ${mnamn}: innehållssidan (sida 1) rullar, +${ett[0].px} px – ${g.datum}: ${g.beslut} (${g.rader} avsnitt, ”${g.forsta}” … ”${g.sista}”)`);
+    }
+  const forStora = Object.values(res.kontroll.nivaer).some(x => typeof x === 'object' && Object.values(x.matt).some(m => m.for_stora.length));
+  res.kontroll.gron = !res.kontroll.problem.length && !forStora;
+}
+function godtaVisning(res, dk, tom) {
+  const gi = innehallGodtagen(dk);
+  for (const x of tom) {
+    if (!/^visningen:/.test(x.namn) || x.ok || !/^FÖR HÖGA: /.test(x.detalj)) continue;
+    const hoga = x.detalj.slice('FÖR HÖGA: '.length).split('; '), godt = s => gi.find(g => s.startsWith(g.bok + ' s.1 ('));
+    hoga.filter(godt).forEach(s => (res.godtagnaInnehall = res.godtagnaInnehall || []).push(`visningen: ${s} – ${godt(s).datum}: ${godt(s).beslut}`));
+    const kvar = hoga.filter(s => !godt(s));
+    if (kvar.length) x.detalj = 'FÖR HÖGA: ' + kvar.join('; ');
+    else { x.ok = true; x.detalj = 'godtagen innehållssida (undantagslistan): ' + hoga.join('; '); }
+  }
+}
+byt("const TUNN_RAD =", `const GODTAGNA_INNEHALL_PLUGG = ${JSON.stringify(GODTAGNA_INNEHALL)}; // PLUGG 11\n` +
+  `${innehallGodtagen}\n${godtaKontroll}\n${godtaVisning}\nconst TUNN_RAD =`);
+byt("    // PLUGG 8: de tunna sidornas block (sidan och sidan efter) ur kontrollägets sidindelning\n",
+  "    godtaKontroll(res, dk); // PLUGG 11: en godtagen innehållssida som rullar\n" +
+  "    // PLUGG 8: de tunna sidornas block (sidan och sidan efter) ur kontrollägets sidindelning\n");
+byt("    const tom = await provaTommaSidor(c, lage);\n",
+  "    const tom = await provaTommaSidor(c, lage);\n    godtaVisning(res, dk, tom); // PLUGG 11\n");
+byt("      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8",
+  "      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8\n" +
+  "      (r.godtagnaInnehall || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 11");
 // 9. tidsmätningen bara i hela grinden: brytningens prov och bladvändningens tidtagning hoppas över (en rad säger det)
 byt("const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);",
   "const BARA = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7);\n" +

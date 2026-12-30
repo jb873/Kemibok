@@ -51,8 +51,11 @@ const blockJs = b => b.typ === 'lista'
   : `{ typ: 'text', text: ${q(b.text)} }`;
 
 // Korten i ordningen Läsa, Podd, Uppgifter, NP-uppgifter. id:n är nycklarna för det eleven sparat – byt dem aldrig.
+// Ett tema med lasaFran (plugg-teman.js) har ett Läsa-kort per bok, med bokens namn som ingress, och böckerna läses ur
+// pluggböckerna i Plugg till prov (Joachim 2026-12-30: varje text finns bara i en fil).
 const KORT = t => [
-  { fil: 'repetition', post: `{ id: 'plugg-${t.mapp}', titel: 'Läsa', boktitel: ${q(t.titel)}, fil: 'innehall/repetition.js' }` },
+  ...(t.lasaFran || []).map(l => ({ fil: 'repetition', finns: path.join(mappAv(t), l.fil), post: `{ id: '${l.id}', titel: 'Läsa', boktitel: ${q(l.boktitel)}, ingress: ${q(l.boktitel)}, fil: '${l.fil}' }` })),
+  ...(t.lasaFran ? [] : [{ fil: 'repetition', post: `{ id: 'plugg-${t.mapp}', titel: 'Läsa', boktitel: ${q(t.titel)}, fil: 'innehall/repetition.js' }` }]),
   { fil: 'podd', post: `{ id: 'podd-${t.mapp}', titel: 'Podd', fil: 'innehall/podd.js' }` },
   { fil: 'ovningar', post: `{ id: 'ova-${t.mapp}', titel: 'Uppgifter', fil: 'innehall/ovningar.js' }` },
   { fil: 'nationella-prov', post: `{ id: 'np-${t.mapp}', titel: 'NP-uppgifter', fil: 'innehall/nationella-prov.js' }` },
@@ -68,7 +71,8 @@ function delkapitel(t) {
   if (inl.titel !== t.titel) stopp(`${t.mapp}: källans titel "${inl.titel}" är inte temats "${t.titel}"`);
   const rubriker = inl.delar.map(d => d.rubrik.split('.')[0]).join(',');
   if (rubriker !== '1,2,3') stopp(`${t.mapp}: delarna är ${rubriker}, väntade 1, 2 och 3`);
-  const kort = KORT(t).filter(k => fs.existsSync(path.join(mappAv(t), 'innehall', k.fil + '.js')));
+  const kort = KORT(t).filter(k => fs.existsSync(k.finns || path.join(mappAv(t), 'innehall', k.fil + '.js')));
+  (t.lasaFran || []).forEach(l => { if (!fs.existsSync(path.join(mappAv(t), l.fil))) stopp(`${t.mapp}: Läsa-boken ${l.fil} finns inte (kör verktyg/bygg-pluggbok.js först)`); });
   if (!kort.length || kort[0].fil !== 'repetition') stopp(`${t.mapp}: ingen Läsa-bok (kör verktyg/plugg-lasbok.js först)`);
   const delar = inl.delar.map(d => `      { rubrik: ${q(d.rubrik)}, block: [\n        ${d.block.map(blockJs).join(',\n        ')}\n      ] }`).join(',\n');
   return `/* Plugg inför slutprov, ${t.kapitel}, ${t.nummer ? t.temasida.replace("Tema", "tema") : "temat"}: ${t.titel}. Skriven av verktyg/plugg-temasidor.js – ändra inte

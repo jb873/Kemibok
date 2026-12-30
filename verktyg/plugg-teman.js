@@ -15,7 +15,12 @@ const TEMAN = [
     temasida: 'Tema', lasa: 'Plugg-VA-Undersoka-granska-och-argumentera-v1.md',
     ova: 'Ovningsbok-VA-Undersoka-granska-och-argumentera-v1.md', temasidor: 'Plugg-VA-temasida-v1.md', np: 'NP-VA.md' },
   { mapp: 'materia-1', kmapp: 'materia', kapitel: 'Materia', nummer: 1, titel: 'Materia och dess byggstenar', temasida: 'Tema 1',
-    lasa: 'Plugg-Materia-1-Materia-och-dess-byggstenar-v3.md',
+    // Läsa: två böcker, sammanfattningarna 1A och 1B ur pluggböckerna i Plugg till prov (verktyg/bygg-pluggbok.js), så att
+    // varje text bara finns i en fil (Joachim 2026-12-30). Ersätter sammanfattning v3. Kortets ingress är bokens namn.
+    lasaFran: [
+      { id: 'plugg-materia-1a', boktitel: 'Materia, atomen och grundämnen', fil: '../../../materia/plugg-till-prov/materia-atomen-och-grundamnen/innehall/lasa.js' },
+      { id: 'plugg-materia-1b', boktitel: 'Periodiska systemet, joner och bindningar', fil: '../../../materia/plugg-till-prov/periodiska-systemet-joner-och-bindningar/innehall/lasa.js' }
+    ],
     ova: 'Ovningsbok-Materia-1-Materia-och-dess-byggstenar-v3.md' },
   { mapp: 'materia-2', kmapp: 'materia', kapitel: 'Materia', nummer: 2, titel: 'Ämnens egenskaper, blandningar och separation', temasida: 'Tema 2',
     lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md',

@@ -55,7 +55,8 @@ Bok.delkapitel({
   // Korten: Läsa (titeln i boken är temats namn, boktitel), Podd när den finns, Uppgifter och NP-uppgifter.
   // id:n är nycklarna för det eleven sparat – byt dem aldrig. Adresserna: index.html#repetition-<id>
   repetitionsbocker: [
-    { id: 'plugg-materia-1', titel: 'Läsa', boktitel: 'Materia och dess byggstenar', fil: 'innehall/repetition.js' },
+    { id: 'plugg-materia-1a', titel: 'Läsa', boktitel: 'Materia, atomen och grundämnen', ingress: 'Materia, atomen och grundämnen', fil: '../../../materia/plugg-till-prov/materia-atomen-och-grundamnen/innehall/lasa.js' },
+    { id: 'plugg-materia-1b', titel: 'Läsa', boktitel: 'Periodiska systemet, joner och bindningar', ingress: 'Periodiska systemet, joner och bindningar', fil: '../../../materia/plugg-till-prov/periodiska-systemet-joner-och-bindningar/innehall/lasa.js' },
     { id: 'ova-materia-1', titel: 'Uppgifter', fil: 'innehall/ovningar.js' },
     { id: 'np-materia-1', titel: 'NP-uppgifter', fil: 'innehall/nationella-prov.js' }
   ],
