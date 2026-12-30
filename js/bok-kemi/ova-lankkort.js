@@ -7,7 +7,7 @@
  *   window.OVA_LANKKORT = [{ titel, href, efter }]   i ova/delkapitel.js, före Bok.delkapitel
  *
  * Utan efter står kortet först. Med efter (en repetitionsboks id i delkapitel.js) står det direkt efter bokens kort:
- * Atombyggaren efter Färdighetsträning i M2 (förslag 2026-12-29, ova.html med byggverktyget).
+ * Atombyggaren efter Färdighetsträning i M2 och Bindningsbyggaren i M3 (ova.html med byggverktyget; regeln 2026-12-30).
  * Inbäddad (?embed=1, fliken Öva) får länken samma läge, så att sidan stannar i fliken. */
 (function () {
   'use strict';

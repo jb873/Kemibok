@@ -17,6 +17,10 @@
 // Villkoren (alla valfria): molekyler (formlerna som ska finnas, t.ex. ["NH3", "CH4"]; inga andra), formelmassa (en
 //   molekyl med den massan i u), bara (atomslagen som får finnas), olika (molekylerna med samma formel ska vara olika
 //   ämnen: atomerna sitter ihop på olika sätt).
+// En molekyl i taget på ytan (Joachim 2026-12-30). Ett steg med två formler (uppdrag som jämför två molekyler) byggs i
+//   två delar: den första molekylen kontrolleras ensam (den ska ha en av formlerna) och sparas som "Din första molekyl",
+//   och den andra kontrolleras tillsammans med den mot hela villkoret. kontrollera(…, forsta) får den sparade molekylen.
+//   facitLage har båda molekylerna i ett läge (testskriptet delar det); ett vanligt fel kan ha forsta.
 // Kontrollen, i ordningen: en atom med för många bindningar (fullt, H-for-manga), en atom utan fullt yttersta skal
 //   (inte-fullt), atomslagen (bara), formlerna (formel), formelmassan (formelmassa), olika ämnen (olika). Vid
 //   jonbindning: ett överfullt skal (jon-overfullt), en partikel utan fullt yttersta skal (jon-inte-fullt), laddningen
@@ -210,13 +214,40 @@
     return { ratt: true, text: `Rätt! ${l.atomer.length === 2 ? 'Båda atomerna har' : 'Varje atom har'} fullt yttersta skal.` };
   }
 
-  // Uppdrag: kontrollen av steg i
-  function kontrollera(data, u, i, l0) {
-    const l = lage(l0), st = u.steg[i], v = st.villkor || {};
+  // Ett läge med bara atomerna idx (deras bindningar följer med)
+  function utdrag(l0, idx) {
+    const l = lage(l0), ny = {}; idx.forEach((i, k) => { ny[i] = k; });
+    return { atomer: idx.map(i => Object.assign({}, l.atomer[i])), overforingar: [],
+      bindningar: l.bindningar.filter(b => ny[b.a] !== undefined && ny[b.b] !== undefined).map(b => ({ a: ny[b.a], b: ny[b.b], n: b.n })) };
+  }
+  // Två lägen i ett (den första molekylen och den som byggs)
+  function sammanfoga(l1, l2) {
+    const a = lage(l1), b = lage(l2), n = a.atomer.length;
+    return { atomer: a.atomer.concat(b.atomer), overforingar: [],
+      bindningar: a.bindningar.concat(b.bindningar.map(x => ({ a: x.a + n, b: x.b + n, n: x.n }))) };
+  }
+  // Steget jämför två molekyler: de byggs en i taget
+  const tvaMolekyler = st => !!(st && st.villkor && st.villkor.molekyler && st.villkor.molekyler.length === 2);
+
+  // Uppdrag: kontrollen av steg i. forsta: den första molekylen, när steget jämför två molekyler och den är klar.
+  function kontrollera(data, u, i, l0, forsta) {
+    let l = lage(l0);
+    const st = u.steg[i], v = st.villkor || {};
     const kallor = [st.besked, u.besked, data && data.besked, TEXTER];
     const fel = (kod, t, extra) => Object.assign({ ratt: false, kod, text: fyllI(hittaText(kallor, kod, t), (extra && extra.varden) || {}) }, extra || {});
     const f = byggfel(l);
     if (f) return fel(f.kod, f.t, f);
+    if (tvaMolekyler(st) && !forsta) {
+      // den första av två: en molekyl med en av formlerna
+      const mol = molekyler(l), formel = formelAv(rakna(l, mol[0]));
+      if (v.bara) { const j = l.atomer.findIndex(a => v.bara.indexOf(a.t) < 0); if (j >= 0) return fel('bara', l.atomer[j].t, { atom: j }); }
+      if (mol.length !== 1 || v.molekyler.indexOf(formel) < 0) return fel('formel');
+      const kvar = v.molekyler.slice(); kvar.splice(kvar.indexOf(formel), 1);
+      return { ratt: true, forsta: true, klar: false, text: 'Rätt! ' + (st.forstaRatt ||
+        (kvar[0] === formel ? `Bygg nu en annan molekyl med formeln ${snygg(kvar[0])}.` : `Bygg nu ${snygg(kvar[0])}.`)) };
+    }
+    // den andra: den byggda och den första tillsammans mot hela villkoret
+    if (tvaMolekyler(st)) l = lage(sammanfoga(forsta, l));
     const mol = molekyler(l), formler = mol.map(m => formelAv(rakna(l, m)));
     if (v.bara) { const j = l.atomer.findIndex(a => v.bara.indexOf(a.t) < 0); if (j >= 0) return fel('bara', l.atomer[j].t, { atom: j }); }
     if (v.molekyler) {
@@ -283,5 +314,5 @@
 
   return { ATOMSLAG, LADAN, ORDNING, RYMMER, TEXTER, lage, arJon, bindningarTill, parTill, granne, skalInfo, egnaGrupper,
     molekyler, rakna, formelAv, snygg, laddningTecken, formelmassa, struktur, grundSkal, jonSkal, partikelNamn,
-    hittaText, fyllI, byggfel, friBesked, kontrollera, avlasning, parBeskrivning };
+    hittaText, fyllI, byggfel, friBesked, kontrollera, avlasning, parBeskrivning, utdrag, sammanfoga, tvaMolekyler };
 });

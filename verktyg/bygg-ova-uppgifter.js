@@ -49,8 +49,8 @@ const { bygg: byggPlugg, fel: pluggFel } = require('./plugg-uppgifter.js');
  * formelIRubrik: [n, …] färdigheter där en del som bara har en reaktionsformel som egen text får formeln i underrubriken
  * (”11a H₂ + O₂ → H₂O”): M3 11a rymdes annars inte på sidan med färdighetens rubrik i Chromebookens fönster (1366×633).
  * lankkort: fler länkkort än Begreppskort (js/bok-kemi/ova-lankkort.js), med efter = bokens id i DELAR: kortet står
- * direkt efter den bokens kort. M2: Atombyggaren (delkapitlets ova.html, verktyg/bygg-ova.js) efter Färdighetsträning
- * (regeln 2026-12-30: ett verktyg får ett eget kort efter Färdighetsträning). */
+ * direkt efter den bokens kort. M2: Atombyggaren och M3: Bindningsbyggaren (delkapitlets ova.html, verktyg/bygg-ova.js)
+ * efter Färdighetsträning (regeln 2026-12-30: ett verktyg får ett eget kort efter Färdighetsträning). */
 const OVA = [
   { kap: 'materia', dk: 'materia-energi-forandring', kod: 'm1', lev: 'materia-energi',
     fardigheter: 'Ova-Materia-M1-fardighetstraning-v1.md', ova: [1, 2, 6, 7, 9],
@@ -65,6 +65,7 @@ const OVA = [
     fardigheter: 'Ova-Materia-M3-fardighetstraning-v1.md', ova: [1, 4, 5, 9, 11],
     begreppskort: 'flipcards-grundamnen-molekyler-v1.md',
     formelIRubrik: [11],
+    lankkort: [{ titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
     dela: {} }
 ];
 // Böckerna efter Begreppskort: bara Färdighetsträning (regeln 2026-12-30)

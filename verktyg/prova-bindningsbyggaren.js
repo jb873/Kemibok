@@ -5,7 +5,9 @@
 //
 // För varje uppdrag i kapitel/*/delkapitel/*/data/bindningsbyggaren.json:
 //   1. Fälten finns: id, delkapitel, färdighet, uppdragstext, startläge, villkor i varje steg, facit och facitläge.
-//   2. Facit: varje steg med sitt facitläge ger "Rätt!", och det sista steget ger "Rätt! " följt av facittexten.
+//   2. Facit: varje steg med sitt facitläge ger "Rätt!", och det sista steget ger "Rätt! " följt av facittexten. Ett
+//      steg med två molekyler byggs en i taget (Joachim 2026-12-30): facitläget delas, den första ger "Rätt! Bygg nu …"
+//      och den andra, kontrollerad med den första, ger stegets besked. Båda ordningarna prövas.
 //   3. Vanliga fel (minst ett per uppdrag): kontrollen säger fel, med rätt kod och med den text som steget, uppdraget,
 //      filen eller standardtexterna anger (i den ordningen, först med atomslaget i koden).
 //   4. Startläget är inte redan rätt.
@@ -91,13 +93,24 @@ for (const f of filer) {
       if (i < u.steg.length - 1) kolla(s.ratt && s.text, `${v}: steg ${i + 1} saknar text eller besked vid rätt`); });
     kolla(u.vanligaFel.length >= 1, `${v}: inget vanligt fel att pröva`);
     u.steg.forEach((s, i) => {
-      const r = L.kontrollera(data, u, i, u.facitLage[i]);
+      let r;
+      if (L.tvaMolekyler(s)) {
+        const mol = L.molekyler(L.lage(u.facitLage[i])), del = mol.map(m => L.utdrag(u.facitLage[i], m));
+        kolla(mol.length === 2, `${v}: facitläget i steg ${i + 1} ska ha två molekyler`);
+        for (const [a, b] of [[1, 0], [0, 1]]) {
+          const r1 = L.kontrollera(data, u, i, del[a]);
+          kolla(r1.ratt === true && r1.forsta && !r1.klar && /^Rätt! Bygg nu /.test(r1.text), `${v}: första molekylen (${a + 1}) ger ${r1.text}`);
+          r = L.kontrollera(data, u, i, del[b], del[a]);
+        }
+        kolla(L.kontrollera(data, u, i, u.facitLage[i]).ratt === false, `${v}: båda molekylerna på en gång godtas inte som den första`);
+      } else r = L.kontrollera(data, u, i, u.facitLage[i]);
       kolla(r.ratt === true, `${v}: facit i steg ${i + 1} ger fel (${r.kod}: ${r.text})`);
       if (i === u.steg.length - 1) kolla(r.klar && r.text === 'Rätt! ' + u.facit, `${v}: sista steget ger inte facittexten`);
       else kolla(!r.klar && r.text === 'Rätt! ' + s.ratt, `${v}: steg ${i + 1} ger inte sitt besked vid rätt`);
     });
     u.vanligaFel.forEach((vf, j) => {
-      const r = L.kontrollera(data, u, vf.steg, vf.lage);
+      const r = L.kontrollera(data, u, vf.steg, vf.lage, vf.forsta);
+      if (vf.forsta) kolla(L.kontrollera(data, u, vf.steg, vf.forsta).forsta === true, `${v}: vanligt fel ${j + 1}: den första molekylen ska vara rätt`);
       const b = L.byggfel(L.lage(vf.lage));
       const vantat = L.fyllI(L.hittaText([u.steg[vf.steg].besked, u.besked, data.besked, L.TEXTER], vf.kod, b && b.kod === vf.kod ? b.t : undefined), (b && b.varden) || {});
       kolla(r.ratt === false && r.kod === vf.kod, `${v}: vanligt fel ${j + 1} ger ${r.ratt ? 'rätt' : r.kod}, väntat ${vf.kod}`);

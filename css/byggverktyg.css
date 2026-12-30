@@ -99,6 +99,9 @@
 .bb-avlasning .bv-avl-rad dt { font-size: .95rem; }
 .bb-avlasning .bv-avl-rad dd { text-align: left; font-size: 1.12rem; line-height: 1.35; }
 .bb-avlasning .bb-strukturer { justify-content: flex-start; }
+/* den första av två molekyler i ett uppdrag, i vänster panel (Joachim 2026-12-30) */
+.bb-forsta[hidden] { display: none; }
+.bb-forsta .bb-strukturer { justify-content: flex-start; color: var(--black); }
 
 /* Övningssidan (ova.html): som elevbokens sida, och inbäddad i fliken Öva bara verktygen */
 main.sida.ova-sida { max-width: 1180px; }

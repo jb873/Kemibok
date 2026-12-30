@@ -2,7 +2,9 @@
  * Byggd som Plugg-temasidorna: Plugg-motorn (js/bok-plugg/), bara fristående böcker (nivaer: [], flikar: false), korten
  * överst. Fliken Öva på delkapitlets sida visar sidan inbäddad (?embed=1, js/bok-kemi/ova.css). */
 // Begreppskorten: en egen sida med flipcard-motorn, först bland korten (js/bok-kemi/ova-lankkort.js)
-window.OVA_LANKKORT = [{ titel: 'Begreppskort', href: 'begreppskort.html' }];
+// Bindningsbyggaren: ../ova.html, efter kortet Färdighetsträning
+window.OVA_LANKKORT = [{ titel: 'Begreppskort', href: 'begreppskort.html' },
+  { titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'ova-m3-fardighetstraning' }];
 Bok.delkapitel({
   id: 'kemi-ova-grundamnen-molekyler',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
