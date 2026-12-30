@@ -77,3 +77,7 @@ body.bok-oppen .feedback-knapp { display: none; }
 
 /* Formel + skiljetecken på samma rad (bok-kemi.js, hallIhop; Joachim 2026-12-20) */
 .formel-ihop { white-space: nowrap; }
+
+/* Numret först i en underrubrik i uppgiftsböckerna (js/bok-kemi/rubriknummer.js; Joachim 2026-12-30): i brödtextens
+ * typsnitt (motorns .nr) och i guld, som numret i avsnittsrubriken (.avsnittsnr). */
+.b-rubrik .rubrik-nr { color: var(--accent-2-mork); }

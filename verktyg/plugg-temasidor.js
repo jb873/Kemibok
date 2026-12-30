@@ -117,7 +117,8 @@ const INDEX = `<!DOCTYPE html>
 <html lang="sv">
 <!-- Temasidan i Plugg inför slutprov. Skriven av verktyg/plugg-temasidor.js – ändra ingenting här. Som Samhällsbokens
      mall för delkapitlets sida, med motorn i js/bok-plugg/ (Samhällsbokens bokskal, js/bok-plugg/KALLA.md) och
-     kemins färger (js/bok-kemi/bok-kemi.css). Allt som skiljer temana åt är data: delkapitel.js och innehall/. -->
+     kemins färger (js/bok-kemi/bok-kemi.css) och rubriknumren (js/bok-kemi/rubriknummer.js). Allt som skiljer temana åt är
+     data: delkapitel.js och innehall/. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -125,6 +126,7 @@ const INDEX = `<!DOCTYPE html>
 <link rel="stylesheet" href="../../../../js/bok-plugg/bok.css">
 <link rel="stylesheet" href="../../../../js/bok-kemi/bok-kemi.css">
 <script src="../../../../js/bok-plugg/bok.js"></script>
+<script src="../../../../js/bok-kemi/rubriknummer.js"></script>
 </head>
 <body>
 <script src="delkapitel.js"></script>

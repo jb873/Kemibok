@@ -79,8 +79,9 @@ const BILDKALLA = 'Bild: Kemiboken';
 const MALL = `<!DOCTYPE html>
 <html lang="sv">
 <!-- Öva-sidan för ett delkapitel. Skriven av verktyg/bygg-ova-uppgifter.js – ändra ingenting här. Som Plugg-temasidorna,
-     med motorn i js/bok-plugg/ (Samhällsbokens bokskal, js/bok-plugg/KALLA.md), kemins färger (js/bok-kemi/bok-kemi.css)
-     och formelfacket (js/bok-kemi/formelfack.js). Allt som skiljer delkapitlen åt är data: delkapitel.js och innehall/. -->
+     med motorn i js/bok-plugg/ (Samhällsbokens bokskal, js/bok-plugg/KALLA.md), kemins färger (js/bok-kemi/bok-kemi.css),
+     formelfacket (js/bok-kemi/formelfack.js) och rubriknumren (js/bok-kemi/rubriknummer.js). Allt som skiljer delkapitlen åt
+     är data: delkapitel.js och innehall/. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -94,6 +95,7 @@ const MALL = `<!DOCTYPE html>
 <link rel="stylesheet" href="../../../../../js/bok-kemi/ova.css">
 <script src="../../../../../js/bok-plugg/bok.js"></script>
 <script src="../../../../../js/bok-kemi/formelfack.js"></script>
+<script src="../../../../../js/bok-kemi/rubriknummer.js"></script>
 <script src="../../../../../js/bok-kemi/ova-lankkort.js"></script>
 </head>
 <body>
