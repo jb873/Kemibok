@@ -37,9 +37,9 @@ Kolumner: Monosackarid · Disackarid · Polysackarid
 | Rad | Rätt |
 |---|---|
 | Glukos | Monosackarid |
-| Sackaros | Disackarid |
-| Stärkelse | Polysackarid |
 | Fruktos | Monosackarid |
+| Stärkelse | Polysackarid |
+| Sackaros | Disackarid |
 | Laktos | Disackarid |
 | Cellulosa | Polysackarid |
 
@@ -146,8 +146,8 @@ Kolumner: Blåsvart · Ingen färgändring
 | Rad | Rätt |
 |---|---|
 | Potatis | Blåsvart |
-| Socker | Ingen färgändring |
 | Bröd | Blåsvart |
+| Socker | Ingen färgändring |
 | Matolja | Ingen färgändring |
 | Pasta | Blåsvart |
 | Äggvita | Ingen färgändring |
@@ -161,8 +161,8 @@ Kolumner: Snabba · Långsamma
 | Rad | Rätt |
 |---|---|
 | Saft | Snabba |
-| Fullkornsbröd | Långsamma |
 | Godis | Snabba |
+| Fullkornsbröd | Långsamma |
 | Bönor | Långsamma |
 | Vitt bröd | Snabba |
 
@@ -187,8 +187,8 @@ Kolumner: Mättad · Enkelomättad · Fleromättad
 | Rad | Rätt |
 |---|---|
 | Den översta fettsyran | Mättad |
-| Den mittersta fettsyran | Enkelomättad |
 | Den nedersta fettsyran | Fleromättad |
+| Den mittersta fettsyran | Enkelomättad |
 
 ---
 

@@ -54,11 +54,11 @@ Val (staplade under kortet): Ett nytt ämne har bildats · Inget nytt ämne har 
 
 | Kort | Rätt |
 |---|---|
+| Järn och svavel värms och det bildas ett grått ämne. Järnet drogs till magneten, men det grå ämnet gör det inte. | Ett nytt ämne har bildats |
 | Det bubblar i en kastrull med vatten. | Tecknet räcker inte för att avgöra |
 | Vattnet blir rött när saft hälls i. | Tecknet räcker inte för att avgöra |
-| En spisplatta lyser rött. | Tecknet räcker inte för att avgöra |
-| Järn och svavel värms och det bildas ett grått ämne. Järnet drogs till magneten, men det grå ämnet gör det inte. | Ett nytt ämne har bildats |
 | Ved brinner och det blir aska kvar. Askan har andra egenskaper än veden. | Ett nytt ämne har bildats |
+| En spisplatta lyser rött. | Tecknet räcker inte för att avgöra |
 | En isbit smälter. När vattnet fryses blir det is igen. | Inget nytt ämne har bildats |
 | Sockret syns inte längre i teet, men teet smakar sött. | Inget nytt ämne har bildats |
 
@@ -76,26 +76,26 @@ Kolumner: 0 · 1 · 2 · 3 · 4
 | Rad | Rätt |
 |---|---|
 | Kolatomer före pilen | 1 |
-| Kolatomer efter pilen | 1 |
 | Syreatomer före pilen | 2 |
 | Syreatomer efter pilen | 2 |
+| Kolatomer efter pilen | 1 |
 
 **3b** svavel + syrgas → svaveldioxid
 [BILD ÖM1-F3b: en svavelatom och en syremolekyl före pilen, en svaveldioxidmolekyl efter. Gul = svavelatom, röd = syreatom.]
 | Rad | Rätt |
 |---|---|
+| Syreatomer före pilen | 2 |
 | Svavelatomer före pilen | 1 |
 | Svavelatomer efter pilen | 1 |
-| Syreatomer före pilen | 2 |
 | Syreatomer efter pilen | 2 |
 
 **3c** vätgas + syrgas → vatten
 [BILD ÖM1-F3c: två vätemolekyler och en syremolekyl före pilen, två vattenmolekyler efter. Vit = väteatom, röd = syreatom.]
 | Rad | Rätt |
 |---|---|
+| Syreatomer före pilen | 2 |
 | Väteatomer före pilen | 4 |
 | Väteatomer efter pilen | 4 |
-| Syreatomer före pilen | 2 |
 | Syreatomer efter pilen | 2 |
 
 Återkoppling efter svar: Samma atomslag och lika många atomer finns före och efter pilen. Inga atomer försvinner och inga nya bildas.

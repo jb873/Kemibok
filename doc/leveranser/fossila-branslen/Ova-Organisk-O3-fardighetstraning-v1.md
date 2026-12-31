@@ -48,12 +48,12 @@ Kolumner: Fossilt bränsle · Biobränsle
 | Rad | Rätt |
 |---|---|
 | Stenkol | Fossilt bränsle |
-| Etanol | Biobränsle |
 | Naturgas | Fossilt bränsle |
-| Biogas | Biobränsle |
 | Bensin | Fossilt bränsle |
-| Pellets | Biobränsle |
+| Etanol | Biobränsle |
 | Diesel | Fossilt bränsle |
+| Biogas | Biobränsle |
+| Pellets | Biobränsle |
 
 Not till Code: Torv tas inte med, eftersom den är första steget i kolserien och inte självklart hör till någon grupp.
 
@@ -86,8 +86,8 @@ Kolumner: God tillgång på syre · Dålig tillgång på syre · Båda
 | Rad | Rätt |
 |---|---|
 | Koldioxid | God tillgång på syre |
-| Vatten | Båda |
 | Kolmonoxid | Dålig tillgång på syre |
+| Vatten | Båda |
 | Sot | Dålig tillgång på syre |
 
 ---

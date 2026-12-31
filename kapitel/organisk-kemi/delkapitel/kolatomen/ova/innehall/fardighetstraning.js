@@ -26,11 +26,19 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
+       "text": "Etanol",
+       "svar": 0
+      },
+      {
+       "text": "Socker",
+       "svar": 0
+      },
+      {
        "text": "Koldioxid",
        "svar": 1
       },
       {
-       "text": "Etanol",
+       "text": "Matolja",
        "svar": 0
       },
       {
@@ -38,16 +46,8 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Socker",
-       "svar": 0
-      },
-      {
        "text": "Kolmonoxid",
        "svar": 1
-      },
-      {
-       "text": "Matolja",
-       "svar": 0
       }
      ]
     }
@@ -88,16 +88,16 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "B",
-       "svar": 0
-      },
-      {
        "text": "C",
        "svar": 1
       },
       {
        "text": "D",
        "svar": 1
+      },
+      {
+       "text": "B",
+       "svar": 0
       }
      ]
     }

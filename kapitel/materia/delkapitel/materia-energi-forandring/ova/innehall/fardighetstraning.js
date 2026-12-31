@@ -111,6 +111,15 @@ Bok.niva('repetitionsbok', {
      "slag": "flerval",
      "rader": [
       {
+       "text": "Järn och svavel värms och det bildas ett grått ämne. Järnet drogs till magneten, men det grå ämnet gör det inte.",
+       "alternativ": [
+        "Ett nytt ämne har bildats",
+        "Inget nytt ämne har bildats",
+        "Tecknet räcker inte för att avgöra"
+       ],
+       "svar": 0
+      },
+      {
        "text": "Det bubblar i en kastrull med vatten.",
        "alternativ": [
         "Ett nytt ämne har bildats",
@@ -129,16 +138,7 @@ Bok.niva('repetitionsbok', {
        "svar": 2
       },
       {
-       "text": "En spisplatta lyser rött.",
-       "alternativ": [
-        "Ett nytt ämne har bildats",
-        "Inget nytt ämne har bildats",
-        "Tecknet räcker inte för att avgöra"
-       ],
-       "svar": 2
-      },
-      {
-       "text": "Järn och svavel värms och det bildas ett grått ämne. Järnet drogs till magneten, men det grå ämnet gör det inte.",
+       "text": "Ved brinner och det blir aska kvar. Askan har andra egenskaper än veden.",
        "alternativ": [
         "Ett nytt ämne har bildats",
         "Inget nytt ämne har bildats",
@@ -166,13 +166,13 @@ Bok.niva('repetitionsbok', {
      "slag": "flerval",
      "rader": [
       {
-       "text": "Ved brinner och det blir aska kvar. Askan har andra egenskaper än veden.",
+       "text": "En spisplatta lyser rött.",
        "alternativ": [
         "Ett nytt ämne har bildats",
         "Inget nytt ämne har bildats",
         "Tecknet räcker inte för att avgöra"
        ],
-       "svar": 0
+       "svar": 2
       },
       {
        "text": "En isbit smälter. När vattnet fryses blir det is igen.",

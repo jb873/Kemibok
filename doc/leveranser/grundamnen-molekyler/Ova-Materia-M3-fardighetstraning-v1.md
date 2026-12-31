@@ -37,24 +37,26 @@ Kolumner: Grundämne · Kemisk förening
 **1a**
 | Rad | Rätt |
 |---|---|
-| O₂ | Grundämne |
 | H₂O | Kemisk förening |
-| Fe | Grundämne |
 | CO₂ | Kemisk förening |
+| O₂ | Grundämne |
+| CH₄ | Kemisk förening |
+| Fe | Grundämne |
 
 **1b**
 | Rad | Rätt |
 |---|---|
 | N₂ | Grundämne |
-| CO | Kemisk förening |
 | C | Grundämne |
 | NH₃ | Kemisk förening |
+| S | Grundämne |
+| CO | Kemisk förening |
 
 **1c** Rätt eller fel? Kolumner: Rätt · Fel
 | Rad | Rätt |
 |---|---|
-| Kväve förekommer som molekyler med två atomer. | Rätt |
 | En kemisk förening har samma egenskaper som grundämnena den är uppbyggd av. | Fel |
+| Kväve förekommer som molekyler med två atomer. | Rätt |
 | Ett ämne med många atomer i varje molekyl är alltid en kemisk förening. | Fel |
 
 Återkoppling efter svar: Det är antalet olika atomslag som avgör, inte antalet atomer. Ett atomslag är ett grundämne, minst två är en kemisk förening.
@@ -68,8 +70,8 @@ Kolumner: En atom · En molekyl av ett grundämne · En molekyl av en kemisk fö
 | Rad | Rätt |
 |---|---|
 | [bild: en ensam röd kula] | En atom |
-| [bild: två röda kulor som sitter ihop] | En molekyl av ett grundämne |
 | [bild: en röd kula med två vita kulor] | En molekyl av en kemisk förening |
+| [bild: två röda kulor som sitter ihop] | En molekyl av ett grundämne |
 
 **2b** Innehåller lådan ett grundämne eller en kemisk förening?
 Kolumner: Grundämne · Kemisk förening
@@ -132,8 +134,8 @@ Begreppsruta: två syreatomer som inte sitter ihop · en syremolekyl med två at
 |---|---|
 | Koppar | Metall |
 | Svavel | Icke-metall |
-| Kisel | Halvmetall |
 | Kvicksilver | Metall |
+| Kisel | Halvmetall |
 | Klor | Icke-metall |
 
 **5b** Kolumner: Metall · Icke-metall · Halvmetall
@@ -149,8 +151,8 @@ Begreppsruta: två syreatomer som inte sitter ihop · en syremolekyl med två at
 | Rad | Rätt |
 |---|---|
 | Leder ström och värme bra | Metaller |
-| Är ofta spröda när de är fasta | Icke-metaller |
 | Kan dras ut till tunna trådar | Metaller |
+| Är ofta spröda när de är fasta | Icke-metaller |
 | Många är gaser vid rumstemperatur | Icke-metaller |
 | Har metallglans | Metaller |
 
@@ -229,8 +231,8 @@ Bildmarkör: ÖM3-F7.
 |---|---|
 | Väte | 1 |
 | Syre | 2 |
-| Kväve | 3 |
 | Kol | 4 |
+| Kväve | 3 |
 
 **8b** Vilken strukturformel A–D är rätt för metan, CH₄?
 [BILD ÖM3-F8: A: C i mitten med streck till fyra H, uppe, nere, höger och vänster. B: C i mitten med streck till tre H. C: H–H–C–H–H på en rad. D: C i mitten med två streck till ett H och streck till två H.]
@@ -398,8 +400,8 @@ Atommassor: väte 1 u, kol 12 u, syre 16 u.
 | Syrgas, O₂ | Grundämne |
 | Ozon, O₃ | Grundämne |
 | Grafit | Grundämne |
-| Diamant | Grundämne |
 | Koldioxid, CO₂ | Kemisk förening |
+| Diamant | Grundämne |
 
 Återkoppling efter svar: Syrgas och ozon är båda grundämnet syre, grafit och diamant båda grundämnet kol. Atomerna sitter ihop på olika sätt, och därför är det olika ämnen.
 

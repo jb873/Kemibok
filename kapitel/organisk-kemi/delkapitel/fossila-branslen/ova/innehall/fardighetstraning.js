@@ -67,11 +67,19 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
+       "text": "Naturgas",
+       "svar": 0
+      },
+      {
+       "text": "Bensin",
+       "svar": 0
+      },
+      {
        "text": "Etanol",
        "svar": 1
       },
       {
-       "text": "Naturgas",
+       "text": "Diesel",
        "svar": 0
       },
       {
@@ -79,16 +87,8 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Bensin",
-       "svar": 0
-      },
-      {
        "text": "Pellets",
        "svar": 1
-      },
-      {
-       "text": "Diesel",
-       "svar": 0
       }
      ]
     }
@@ -175,12 +175,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Vatten",
-       "svar": 2
-      },
-      {
        "text": "Kolmonoxid",
        "svar": 1
+      },
+      {
+       "text": "Vatten",
+       "svar": 2
       },
       {
        "text": "Sot",

@@ -48,16 +48,16 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Kolatomer efter pilen",
-       "svar": 1
-      },
-      {
        "text": "Syreatomer före pilen",
        "svar": 2
       },
       {
        "text": "Syreatomer efter pilen",
        "svar": 2
+      },
+      {
+       "text": "Kolatomer efter pilen",
+       "svar": 1
       }
      ]
     },
@@ -102,16 +102,16 @@ Bok.niva('repetitionsbok', {
      ],
      "rader": [
       {
+       "text": "Syreatomer före pilen",
+       "svar": 2
+      },
+      {
        "text": "Svavelatomer före pilen",
        "svar": 1
       },
       {
        "text": "Svavelatomer efter pilen",
        "svar": 1
-      },
-      {
-       "text": "Syreatomer före pilen",
-       "svar": 2
       },
       {
        "text": "Syreatomer efter pilen",
@@ -160,16 +160,16 @@ Bok.niva('repetitionsbok', {
      ],
      "rader": [
       {
+       "text": "Syreatomer före pilen",
+       "svar": 2
+      },
+      {
        "text": "Väteatomer före pilen",
        "svar": 4
       },
       {
        "text": "Väteatomer efter pilen",
        "svar": 4
-      },
-      {
-       "text": "Syreatomer före pilen",
-       "svar": 2
       },
       {
        "text": "Syreatomer efter pilen",
@@ -578,12 +578,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Vara kort tid nära källan",
-       "svar": 0
-      },
-      {
        "text": "Stå nära källan för att se den bättre",
        "svar": 1
+      },
+      {
+       "text": "Vara kort tid nära källan",
+       "svar": 0
       },
       {
        "text": "Ha solglasögon på sig",
@@ -784,7 +784,7 @@ Bok.niva('repetitionsbok', {
       "fil": "bilder/om3-f2a.svg",
       "bredd": 440,
       "hojd": 124,
-      "beskrivning": "Bild 1: en ensam röd kula. Bild 2: två röda kulor som sitter ihop. Bild 3: en röd kula med två vita kulor. röd = syreatom, vit = väteatom, grå = järnatom.",
+      "beskrivning": "Bild 1: en ensam röd kula. Bild 2: en röd kula med två vita kulor. Bild 3: två röda kulor som sitter ihop. röd = syreatom, vit = väteatom, grå = järnatom.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -804,11 +804,11 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "Bild 2",
-       "svar": 1
+       "svar": 2
       },
       {
        "text": "Bild 3",
-       "svar": 2
+       "svar": 1
       }
      ]
     },
@@ -1263,12 +1263,12 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Kväve",
-       "svar": 2
-      },
-      {
        "text": "Kol",
        "svar": 3
+      },
+      {
+       "text": "Kväve",
+       "svar": 2
       }
      ]
     },
@@ -1662,12 +1662,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Diamant",
-       "svar": 0
-      },
-      {
        "text": "Koldioxid, CO₂",
        "svar": 1
+      },
+      {
+       "text": "Diamant",
+       "svar": 0
       }
      ]
     }

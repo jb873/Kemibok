@@ -23,16 +23,16 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Sackaros",
-       "svar": 1
+       "text": "Fruktos",
+       "svar": 0
       },
       {
        "text": "Stärkelse",
        "svar": 2
       },
       {
-       "text": "Fruktos",
-       "svar": 0
+       "text": "Sackaros",
+       "svar": 1
       },
       {
        "text": "Laktos",

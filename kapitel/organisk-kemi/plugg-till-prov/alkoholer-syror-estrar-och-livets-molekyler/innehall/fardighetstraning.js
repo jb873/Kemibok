@@ -37,12 +37,12 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "C",
-       "svar": 0
-      },
-      {
        "text": "D",
        "svar": 1
+      },
+      {
+       "text": "C",
+       "svar": 0
       }
      ]
     }
@@ -187,12 +187,12 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "C",
-       "svar": 0
-      },
-      {
        "text": "D",
        "svar": 1
+      },
+      {
+       "text": "C",
+       "svar": 0
       }
      ]
     }
@@ -546,12 +546,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Socker",
-       "svar": 1
-      },
-      {
        "text": "Bröd",
        "svar": 0
+      },
+      {
+       "text": "Socker",
+       "svar": 1
       },
       {
        "text": "Matolja",
@@ -588,12 +588,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Fullkornsbröd",
-       "svar": 1
-      },
-      {
        "text": "Godis",
        "svar": 0
+      },
+      {
+       "text": "Fullkornsbröd",
+       "svar": 1
       },
       {
        "text": "Bönor",
@@ -695,12 +695,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Den mittersta fettsyran",
-       "svar": 1
-      },
-      {
        "text": "Den nedersta fettsyran",
        "svar": 2
+      },
+      {
+       "text": "Den mittersta fettsyran",
+       "svar": 1
       }
      ]
     }

@@ -66,12 +66,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Neutron",
-       "svar": 0
-      },
-      {
        "text": "Elektron",
        "svar": 1
+      },
+      {
+       "text": "Neutron",
+       "svar": 0
       }
      ]
     },
@@ -136,16 +136,16 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Syre (2, 6)",
-       "svar": 1
+       "text": "Litium (2, 1)",
+       "svar": 0
       },
       {
        "text": "Neon (2, 8)",
        "svar": 2
       },
       {
-       "text": "Litium (2, 1)",
-       "svar": 0
+       "text": "Syre (2, 6)",
+       "svar": 1
       },
       {
        "text": "Fluor (2, 7)",
@@ -290,12 +290,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Ett tyg av lin",
-       "svar": 0
-      },
-      {
        "text": "En sten med runor",
        "svar": 1
+      },
+      {
+       "text": "Ett tyg av lin",
+       "svar": 0
       },
       {
        "text": "Ett spänne av brons",

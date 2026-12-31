@@ -121,12 +121,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "B",
-       "svar": 1
-      },
-      {
        "text": "C",
        "svar": 2
+      },
+      {
+       "text": "B",
+       "svar": 1
       }
      ]
     }
@@ -190,16 +190,16 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Vatten",
-       "svar": 0
-      },
-      {
        "text": "Glukos",
        "svar": 1
       },
       {
        "text": "Syrgas",
        "svar": 1
+      },
+      {
+       "text": "Vatten",
+       "svar": 0
       }
      ]
     },
@@ -225,16 +225,16 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Vatten",
-       "svar": 1
-      },
-      {
        "text": "Glukos",
        "svar": 0
       },
       {
        "text": "Syrgas",
        "svar": 0
+      },
+      {
+       "text": "Vatten",
+       "svar": 1
       }
      ]
     }

@@ -7,8 +7,8 @@
 > Innehållssessioner ser inte CSS — bara HTML. För att producera
 > fungerande markup måste de exakta klassnamnen vara dokumenterade.
 
-**Senast uppdaterad:** 2026-12-29 (v1.16)
-**Version:** 1.16 (Kemi)
+**Senast uppdaterad:** 2026-12-31 (v1.17)
+**Version:** 1.17 (Kemi)
 **DELAD-BAS:** v1.4 — måste matcha över alla ämnen
 **Ärvd från:** KOMPONENTER-INNEHALL-GEOGRAFI v1.6
 **Källa för alla mallar:** Geografis v1.6 (DOM-verifierad hero-banner) + Historias mappstruktur
@@ -63,6 +63,11 @@ Gäller alla verktyg som håller datorn vaken eller startar en webbläsare (grin
 - Färdighetsträning: högst fem uppgifter, en grunduppgift per viktig färdighet. Alla delkapitel har färdighetsträning, också de som har ett verktyg.
 - Interaktiva verktyg och modeller där de finns, till exempel Atombyggaren i kemi och namngeografin i geografi. Ett verktyg får ett eget kort efter Färdighetsträning.
 Öva har inga bokfrågor och inga NP-liknande frågor. De ligger i Plugg till prov eller i frågebanken.
+
+**Kolumn-kryss** i Öva och färdighetsböckerna (Joachim 2026-12-31):
+- Varje block har fem rader.
+- Rätt svar står i blandad ordning: inte regelbundet växlande, inte grupperade efter svar och inte samma mönster som i systerblocket (a, b).
+- Regeln gäller inte uppgifter där ordningen är själva uppgiften (ordna, sätt i ordning).
 
 **Plugg till prov** står sist på kapitelsidan, med en stjärna i stället för nummer och en rad som beskriver innehållet. Sidan har pluggböcker där några delkapitel slås ihop, i ordning I, II, III. En pluggbok heter det den handlar om, utan nummer i namnet.
 
@@ -1619,6 +1624,9 @@ När osäker — kolla referensimplementationen **plus** CSS:n **plus** JS:n. **
 - **DELAD-BAS v1.4 (2026-10-01):** Verifieringsreglerna utökade med V14 i DEL 6 — en sida i grindens lista måste ge minst en mätpunkt, och ett undantag gäller bara som rad med ett skäl grinden kan verifiera. Komplementet till V9: medlemskap garanterar inte mätning. Belagt i matematikbygget (en sida i listan gav noll blad och grinden blev grön). Byggd i matte, byggs i övriga ämnen. Inget befintligt ersatt. **DELAD-BAS höjd till v1.4** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.3 (2026-10-01):** Verifieringsreglerna utökade med V11–V13 i DEL 6 — en grind får inte ha en väg ut som hoppar mätningen; den negativa verifieringen körs i samma läge som grinden; mät aldrig något som beror på vem eller var provet körs. Alla tre belagda i matematikbygget. Regel före vakt: vakterna byggs senare, V12 kan inte vaktas mekaniskt. Inget befintligt ersatt. **DELAD-BAS höjd till v1.3** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
 - **DELAD-BAS v1.2 (2026-10-01):** Verifieringsreglerna kanoniserade i DEL 6 — tio verifieringsregler (V1–V10) och en arkitekturregel (A1), bevisade i matematikbygget, med kolumnen *vad vaktar den* per ämne. Inget befintligt ersatt: headless-posten i DEL 6 står kvar ordagrant och utökas. **DELAD-BAS höjd till v1.2** (höjs i alla ämnen samtidigt). Bokversionen i filnamnet oförändrad.
+- **v1.17 (2026-12-31):** Regel: Öva och Plugg till prov – kolumn-kryss i Öva och färdighetsböckerna: fem rader i varje block,
+  rätt svar i blandad ordning (inte regelbundet växlande, inte grupperade efter svar, inte samma mönster som systerblocket),
+  inte i ordna-uppgifter (Joachim 2026-12-31).
 - **v1.16 (2026-12-29):** DEL 4.7 – formelfacket, kemins egen uppgiftstyp i Öva (Joachim 2026-12-29, arbetsordern
   Öva Materia M1): tryck på ett ord och sedan på ett fack före eller efter pilen, plustecknen av sig själva, rättning
   per ord utan hänsyn till ordningen inom ett fack.

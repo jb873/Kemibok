@@ -26,20 +26,24 @@ Bok.niva('repetitionsbok', {
      ],
      "rader": [
       {
+       "text": "H₂O",
+       "svar": 1
+      },
+      {
+       "text": "CO₂",
+       "svar": 1
+      },
+      {
        "text": "O₂",
        "svar": 0
       },
       {
-       "text": "H₂O",
+       "text": "CH₄",
        "svar": 1
       },
       {
        "text": "Fe",
        "svar": 0
-      },
-      {
-       "text": "CO₂",
-       "svar": 1
       }
      ]
     },
@@ -69,15 +73,19 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "CO",
-       "svar": 1
-      },
-      {
        "text": "C",
        "svar": 0
       },
       {
        "text": "NH₃",
+       "svar": 1
+      },
+      {
+       "text": "S",
+       "svar": 0
+      },
+      {
+       "text": "CO",
        "svar": 1
       }
      ]
@@ -104,12 +112,12 @@ Bok.niva('repetitionsbok', {
      ],
      "rader": [
       {
-       "text": "Kväve förekommer som molekyler med två atomer.",
-       "svar": 0
-      },
-      {
        "text": "En kemisk förening har samma egenskaper som grundämnena den är uppbyggd av.",
        "svar": 1
+      },
+      {
+       "text": "Kväve förekommer som molekyler med två atomer.",
+       "svar": 0
       },
       {
        "text": "Ett ämne med många atomer i varje molekyl är alltid en kemisk förening.",
@@ -196,12 +204,12 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Kisel",
-       "svar": 2
-      },
-      {
        "text": "Kvicksilver",
        "svar": 0
+      },
+      {
+       "text": "Kisel",
+       "svar": 2
       },
       {
        "text": "Klor",
@@ -279,12 +287,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Är ofta spröda när de är fasta",
-       "svar": 1
-      },
-      {
        "text": "Kan dras ut till tunna trådar",
        "svar": 0
+      },
+      {
+       "text": "Är ofta spröda när de är fasta",
+       "svar": 1
       },
       {
        "text": "Många är gaser vid rumstemperatur",

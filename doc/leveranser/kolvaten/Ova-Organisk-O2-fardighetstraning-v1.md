@@ -35,12 +35,12 @@ Kolumner: Kolväte · Inte kolväte
 | Rad | Rätt |
 |---|---|
 | Metan | Kolväte |
-| Etanol | Inte kolväte |
 | Propan | Kolväte |
-| Koldioxid | Inte kolväte |
 | Eten | Kolväte |
-| Glukos | Inte kolväte |
+| Etanol | Inte kolväte |
 | Oktan | Kolväte |
+| Koldioxid | Inte kolväte |
+| Glukos | Inte kolväte |
 
 Återkoppling efter svar: Ett kolväte innehåller bara kol och väte. Etanol och glukos innehåller också syre.
 

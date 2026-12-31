@@ -41,8 +41,8 @@ Kolumner: I kärnan · Runt kärnan
 | Rad | Rätt |
 |---|---|
 | Proton | I kärnan |
-| Neutron | I kärnan |
 | Elektron | Runt kärnan |
+| Neutron | I kärnan |
 
 **1c** Hur stor massa har partikeln? Kryssa för varje rad.
 Kolumner: Ungefär 1 u · Ungefär en tvåtusendel av en protons massa
@@ -92,9 +92,9 @@ Kolumner: Lämnar elektroner · Tar upp elektroner · Reagerar nästan inte
 | Rad | Rätt |
 |---|---|
 | Natrium (2, 8, 1) | Lämnar elektroner |
-| Syre (2, 6) | Tar upp elektroner |
-| Neon (2, 8) | Reagerar nästan inte |
 | Litium (2, 1) | Lämnar elektroner |
+| Neon (2, 8) | Reagerar nästan inte |
+| Syre (2, 6) | Tar upp elektroner |
 | Fluor (2, 7) | Tar upp elektroner |
 | Helium (2) | Reagerar nästan inte |
 
@@ -145,8 +145,8 @@ Kolumner: Går · Går inte
 |---|---|
 | Trä från en vikingabåt | Går |
 | Ett ben från en grav från medeltiden | Går |
-| Ett tyg av lin | Går |
 | En sten med runor | Går inte |
+| Ett tyg av lin | Går |
 | Ett spänne av brons | Går inte |
 | Ett ben som är omkring 100 000 år gammalt | Går inte |
 
@@ -163,8 +163,8 @@ Kolumner: Minskar dosen · Minskar inte dosen
 |---|---|
 | Hålla avstånd till källan | Minskar dosen |
 | Ha skyddande material mellan sig och källan | Minskar dosen |
-| Vara kort tid nära källan | Minskar dosen |
 | Stå nära källan för att se den bättre | Minskar inte dosen |
+| Vara kort tid nära källan | Minskar dosen |
 | Ha solglasögon på sig | Minskar inte dosen |
 
 ---

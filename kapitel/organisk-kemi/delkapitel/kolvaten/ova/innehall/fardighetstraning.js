@@ -26,11 +26,19 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
+       "text": "Propan",
+       "svar": 0
+      },
+      {
+       "text": "Eten",
+       "svar": 0
+      },
+      {
        "text": "Etanol",
        "svar": 1
       },
       {
-       "text": "Propan",
+       "text": "Oktan",
        "svar": 0
       },
       {
@@ -38,16 +46,8 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
-       "text": "Eten",
-       "svar": 0
-      },
-      {
        "text": "Glukos",
        "svar": 1
-      },
-      {
-       "text": "Oktan",
-       "svar": 0
       }
      ]
     }

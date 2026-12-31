@@ -35,12 +35,12 @@ Kolumner: Organiskt · Räknas som oorganiskt
 | Rad | Rätt |
 |---|---|
 | Metan | Organiskt |
-| Koldioxid | Räknas som oorganiskt |
 | Etanol | Organiskt |
-| Kalksten | Räknas som oorganiskt |
 | Socker | Organiskt |
-| Kolmonoxid | Räknas som oorganiskt |
+| Koldioxid | Räknas som oorganiskt |
 | Matolja | Organiskt |
+| Kalksten | Räknas som oorganiskt |
+| Kolmonoxid | Räknas som oorganiskt |
 
 Återkoppling efter svar: Organisk kemi är kolföreningarnas kemi. Några enkla kolföreningar, som koldioxid, kolmonoxid och karbonater som kalksten, räknas av tradition till den oorganiska kemin.
 
@@ -56,9 +56,9 @@ Kolumner: Möjlig · Inte möjlig
 | Rad | Rätt |
 |---|---|
 | A | Möjlig |
-| B | Möjlig |
 | C | Inte möjlig |
 | D | Inte möjlig |
+| B | Möjlig |
 
 Återkoppling efter svar: Kol har alltid fyra bindningar och väte en. En dubbelbindning räknas som två.
 
@@ -140,8 +140,8 @@ Kolumner: Kedja · Gren · Ring
 | Rad | Rätt |
 |---|---|
 | A | Kedja |
-| B | Gren |
 | C | Ring |
+| B | Gren |
 
 ---
 
@@ -168,9 +168,9 @@ Kolumner: Reagerar i fotosyntesen · Bildas i fotosyntesen
 | Rad | Rätt |
 |---|---|
 | Koldioxid | Reagerar i fotosyntesen |
-| Vatten | Reagerar i fotosyntesen |
 | Glukos | Bildas i fotosyntesen |
 | Syrgas | Bildas i fotosyntesen |
+| Vatten | Reagerar i fotosyntesen |
 
 **9b Cellandningen**
 Kolumner: Reagerar i cellandningen · Bildas i cellandningen
@@ -178,9 +178,9 @@ Kolumner: Reagerar i cellandningen · Bildas i cellandningen
 | Rad | Rätt |
 |---|---|
 | Koldioxid | Bildas i cellandningen |
-| Vatten | Bildas i cellandningen |
 | Glukos | Reagerar i cellandningen |
 | Syrgas | Reagerar i cellandningen |
+| Vatten | Bildas i cellandningen |
 
 ---
 

@@ -113,8 +113,8 @@ Kolumner: Rätt ritad · Fel ritad
 |---|---|
 | A | Rätt ritad |
 | B | Fel ritad |
-| C | Rätt ritad |
 | D | Fel ritad |
+| C | Rätt ritad |
 
 ---
 
