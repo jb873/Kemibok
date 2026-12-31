@@ -114,3 +114,10 @@ main.sida.ova-sida { max-width: 1180px; }
 html.inbaddad .hero-banner, html.inbaddad .footnote { display: none; }
 html.inbaddad main.sida.ova-sida { padding: .6rem .6rem 1rem; }
 html.inbaddad body { background-image: none; min-height: 0; }
+
+/* Bindningsbyggaren, fritt bygge: ett bygge som bryter mot en regel (Joachim 2026-12-31, variant B). Beskedet står i
+   raden under bilden, och raderna i avläsningen som visar felet är röda. */
+.bb-felbesked { color: var(--black); background: #fbf0f3; border-width: 2px; }
+.bb-felbesked strong { color: #a8325e; }
+.bb-avlasning .bb-avl-fel dt { color: #a8325e; }
+.bb-avlasning .bb-avl-fel dd { color: #a8325e; font-weight: 600; }

@@ -7,6 +7,11 @@
 // och atomerna, mitten med bygget och en rad för besked, höger panel med avläsningen och Kontrollera.
 //   Fritt bygge: avläsningen visas direkt.  Uppdrag: avläsningen är dold (frågetecken) tills uppdraget är klart.
 // Fel spärras inte: beskedet står i raden under bygget och felet markeras i rött (#a8325e).
+// Regelbrott i fritt bygge (en atom med fler bindningar än den kan ha, Joachim 2026-12-31, variant B): atomen som bryter
+// mot regeln får en ljusröd yta, beskedet (vad som är fel och hur det rättas) står direkt i raden, en streckad pil går
+// från atomen som ska flyttas till den ensamma elektron som den ska bindas med (till atomen om den inte har någon), och
+// avläsningen har ingen formel, strukturformel eller formelmassa. Raden Yttersta skalet gäller atomen som bryter mot
+// regeln och är röd, med regeln ("väte rymmer bara 2", "kol har bara fyra bindningar").
 //
 // En molekyl i taget på ytan (Joachim 2026-12-30): molekyler som inte är bundna står aldrig på samma yta. Jonbindningen
 // (en metall finns med) räknas som ett bygge. I uppdrag som jämför två molekyler flyttar den första, när den är
@@ -351,22 +356,26 @@
       if (!fritt) { knappForra.disabled = st.i === 0; knappNasta.disabled = st.i === st.data.uppdrag.length - 1; }
 
       const b = st.besked, visas = fritt || st.klar;
-      ritaBygge(b, visas);
+      const avl = L.avlasning(st.lage, { valdAtom: st.vald }), rb = fritt && !jon() ? avl.regelbrott : null;
+      ritaBygge(rb ? { ratt: false, atom: rb.atom, bindning: rb.bindning, regelbrott: rb } : b, visas);
 
       besked.className = 'bv-besked' + (b ? (b.ratt === true ? ' ratt' : b.ratt === false ? ' fel' : '') : '');
       besked.textContent = b ? b.text : fritt ? 'Tryck på Kontrollera när du vill veta om bygget stämmer.' : 'Tryck på Kontrollera när du är klar.';
+      // ett regelbrott: vad som är fel och hur det rättas står direkt i raden, utan Kontrollera
+      if (rb) { besked.className = 'bv-besked fel bb-felbesked'; besked.replaceChildren(h('strong', null, rb.vad), ' ', rb.hur); }
 
-      // avläsningen och texten under bygget
-      const avl = L.avlasning(st.lage, { valdAtom: st.vald });
+      // avläsningen och texten under bygget (rader med ett tredje fält true visas röda)
       if (visas) {
-        lista.replaceChildren(...avl.rader.map(([k, v]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') }, h('dt', null, k),
-          h('dd', null, k === 'Strukturformel' ? strukturer(st.lage, avl.molekyler, 0.5, 15) : String(v).replace(/ u$/gm, '\u00a0u').split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
+        lista.replaceChildren(...avl.rader.map(([k, v, rod]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') + (rod ? ' bb-avl-fel' : '') }, h('dt', null, k),
+          h('dd', null, k === 'Strukturformel' && v !== '–' ? strukturer(st.lage, avl.molekyler, 0.5, 15) : String(v).replace(/ u$/gm, '\u00a0u').split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
       } else {
         lista.replaceChildren(...['Bindning', 'Formel', 'Elektronpar', 'Formelmassa'].map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
       }
       not.hidden = visas;
       const delar = [];
-      if (avl.typ === 'kovalent' && visas && st.lage.bindningar.length) {
+      if (rb) {
+        // ett regelbrott: ingen strukturformel och ingen rad under bilden (beskedet står i raden)
+      } else if (avl.typ === 'kovalent' && visas && st.lage.bindningar.length) {
         delar.push(h('div', { class: 'bb-struktur-stor' }, strukturer(st.lage, avl.molekyler, 0.8, 22)));
         if (avl.beskrivning) delar.push(h('p', { class: 'bb-undertext' }, avl.beskrivning));
       } else if (avl.typ === 'jon' && visas && avl.klart) {
@@ -420,6 +429,10 @@
       const rodAtom = b && b.ratt === false && b.atom !== undefined ? b.atom : -1, rodBindning = b && b.ratt === false && b.bindning !== undefined ? b.bindning : -1;
       if (j) return ritaJoner(rodAtom, visas);
       // skalen först (de går in i varandra), sedan elektronerna och kärnorna
+      // ett regelbrott (Joachim 2026-12-31, variant B): en ljusröd yta bakom atomen som bryter mot regeln
+      const rb = b && b.regelbrott;
+      if (rb) { const a = l.atomer[rb.atom];
+        svg.append(s('circle', { class: 'bb-felyta', cx: a.x, cy: a.y, r: RK[a.t] + 8, fill: F.fel, 'fill-opacity': 0.16, stroke: 'none' })); }
       l.atomer.forEach((a, i) => {
         const fel = i === rodAtom, R = RK[a.t];
         svg.append(s('circle', { class: 'bb-skal' + (fel ? ' fel' : ''), cx: a.x, cy: a.y, r: R, fill: 'none', stroke: fel ? F.fel : F.skal, 'stroke-width': fel ? 2.5 : 1.4, 'stroke-opacity': fel ? 1 : 0.55 }));
@@ -429,7 +442,7 @@
       l.bindningar.forEach((bd, bi) => {
         const a = l.atomer[bd.a], c = l.atomer[bd.b], d = avst(a, c) || 1, ux = (c.x - a.x) / d, uy = (c.y - a.y) / d;
         const m = (d - RK[c.t] + RK[a.t]) / 2, mx = a.x + ux * m, my = a.y + uy * m;
-        const fel = bi === rodBindning || (rodAtom >= 0 && (bd.a === rodAtom || bd.b === rodAtom) && b && b.kod !== 'inte-fullt');
+        const fel = bi === rodBindning || (rodAtom >= 0 && (bd.a === rodAtom || bd.b === rodAtom) && b && b.kod !== 'inte-fullt' && !b.regelbrott);
         const g = s('g', { class: 'bb-par', 'data-bindning': bi, tabindex: 0, role: 'button', 'aria-label': `${['', 'Enkelbindning', 'Dubbelbindning', 'Trippelbindning'][bd.n]} mellan ${L.ATOMSLAG[a.t].namn} och ${L.ATOMSLAG[c.t].namn}. Tryck för att byta.` });
         g.append(s('circle', { cx: r2(mx), cy: r2(my), r: 16, fill: 'transparent' }));
         const antal = 2 * bd.n;
@@ -437,17 +450,40 @@
           g.append(elektron(mx - uy * o, my + ux * o, fel ? F.fel : F.guld)); }
         svg.append(g);
       });
-      // egna elektroner (par och ensamma) där det inte finns bindningar, och kärnan
+      // egna elektroner (par och ensamma) där det inte finns bindningar, och kärnan. De ensamma elektronernas platser
+      // sparas för pilen vid ett regelbrott.
+      const ensamma = l.atomer.map(() => []);
       l.atomer.forEach((a, i) => {
         const R = RK[a.t], gr = L.egnaGrupper(l, i), upptagna = L.bindningarTill(l, i).map(bd => vinkel(a, l.atomer[L.granne(bd, i)]));
         const grupper = []; for (let k = 0; k < gr.par; k++) grupper.push(2); for (let k = 0; k < gr.ensamma; k++) grupper.push(1);
         const vinklar = friaVinklar(upptagna, grupper.length);
         grupper.forEach((n, q) => {
           const bast = vinklar[q], fel = i === rodAtom;
+          if (n === 1) ensamma[i].push({ x: a.x + R * Math.cos(rad(bast)), y: a.y + R * Math.sin(rad(bast)) });
           (n === 2 ? [-9, 9] : [0]).forEach(dg => svg.append(elektron(a.x + R * Math.cos(rad(bast + dg)), a.y + R * Math.sin(rad(bast + dg)), fel && b.kod === 'inte-fullt' ? F.fel : F.elektron)));
         });
         svg.append(karna(a, i));
       });
+      // en streckad pil från atomen som ska flyttas till den ensamma elektron hos atomen den ska bindas till, som det nya
+      // elektronparet bildas med (Joachim 2026-12-31); den närmaste om de är flera, atomen om den inte har någon
+      if (rb && rb.flytta !== null && rb.till !== null) {
+        const p = l.atomer[rb.flytta], q = l.atomer[rb.till];
+        const mal = ensamma[rb.till].slice().sort((e1, e2) => avst(p, e1) - avst(p, e2))[0] || null;
+        const T = mal || q, d = avst(p, T) || 1, ux = (T.x - p.x) / d, uy = (T.y - p.y) / d;
+        // bågen går åt den sida där elektronen sitter (sett från linjen mellan atomerna), uppåt när den pekar på atomen,
+        // högt nog att gå över atomerna emellan
+        const kryss = (vx, vy) => (q.x - p.x) * vy - (q.y - p.y) * vx;   // vilken sida om linjen p → q
+        let nx = uy, ny = -ux;
+        const sida = mal ? kryss(mal.x - p.x, mal.y - p.y) : 0;
+        if (Math.abs(sida) > 0.5 ? kryss(nx, ny) * sida < 0 : ny > 0) { nx = -nx; ny = -ny; }
+        const mx = (p.x + T.x) / 2 + nx * d * 0.6, my = (p.y + T.y) / 2 + ny * d * 0.6;
+        const enh = (x, y, fx, fy) => { const L0 = Math.hypot(fx - x, fy - y) || 1; return [(fx - x) / L0, (fy - y) / L0]; };
+        const [ax, ay] = enh(p.x, p.y, mx, my), [bx, by] = enh(T.x, T.y, mx, my), slut = mal ? ER + 3 : KARNA + 7;
+        const x1 = p.x + ax * (KARNA + 6), y1 = p.y + ay * (KARNA + 6), x2 = T.x + bx * slut, y2 = T.y + by * slut;
+        const g = vinkel({ x: mx, y: my }, { x: x2, y: y2 }), sp = 9;
+        svg.append(s('path', { class: 'bb-felpil', d: `M${r2(x1)} ${r2(y1)}Q${r2(mx)} ${r2(my)} ${r2(x2)} ${r2(y2)}`, fill: 'none', stroke: F.fel, 'stroke-width': 2.2, 'stroke-dasharray': '6 4' }),
+          s('path', { class: 'bb-felpilspets', d: `M${r2(x2 - sp * Math.cos(rad(g - 28)))} ${r2(y2 - sp * Math.sin(rad(g - 28)))}L${r2(x2)} ${r2(y2)}L${r2(x2 - sp * Math.cos(rad(g + 28)))} ${r2(y2 - sp * Math.sin(rad(g + 28)))}`, fill: 'none', stroke: F.fel, 'stroke-width': 2.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      }
     }
     // Platserna för k grupper av egna elektroner (par och ensamma) kring en atom med bindningar åt hållen upptagna:
     // jämnt på den fria sidan (Joachim 2026-12-30). Luckorna mellan bindningarna får grupperna en i taget, var och en

@@ -12,7 +12,8 @@
 //      filen eller standardtexterna anger (i den ordningen, först med atomslaget i koden).
 //   4. Startläget är inte redan rätt.
 // Och reglerna utan uppdrag: formlerna, formelmassorna och avläsningen i skisserna a–c, skalen i jonbindning, att
-// samma molekyl ritad på olika sätt är samma ämne och att isomerer är olika, och beskedet i skiss b.
+// samma molekyl ritad på olika sätt är samma ämne och att isomerer är olika, och regelbrotten i fritt bygge (skiss b,
+// O–H–H, CH₅): beskedet, atomen som bryter mot regeln och avläsningen.
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROT = path.resolve(__dirname, '..');
@@ -42,11 +43,28 @@ lika(L.formelmassa({ H: 4, C: 1 }).text, '12 + 4 · 1 = 16 u', 'formelmassa CH�
 lika(Object.fromEntries(L.avlasning({ atomer: ['N', 'N'], bindningar: [[0, 1, 3]] }).rader).Elektronpar, '3 (trippelbindning)', 'kvävgas');
 lika(Object.fromEntries(L.avlasning(vatten).rader)['Yttersta skalet (syre)'], '4 egna + 4 delade = 8', 'vatten, syrets skal');
 lika(L.friBesked(syrgas).ratt, true, 'syrgas är rätt');
-// skiss b: en tredje väteatom på syret
-{ const b = L.friBesked({ atomer: ['O', 'H', 'H', 'H'], bindningar: [[0, 1], [0, 2], [0, 3]] });
-  lika(b.text, 'Syret är redan fullt. Ta bort den tredje väteatomen.', 'skiss b beskedet'); lika(b.atom, 3, 'skiss b den röda atomen'); }
-lika(L.friBesked({ atomer: ['H', 'H', 'H'], bindningar: [[0, 1], [1, 2]] }).text, 'Väte har alltid en bindning.', 'för många bindningar till väte');
-lika(L.friBesked({ atomer: ['O', 'O'], bindningar: [[0, 1, 3]] }).text, 'Syret är redan fullt. Ta bort ett elektronpar.', 'syre med trippelbindning');
+// Regelbrott i fritt bygge (Joachim 2026-12-31, variant B, gäller alla regelbrott i fritt bygge): beskedet säger vad
+// som är fel och hur det rättas, atomen som bryter mot regeln är röd, avläsningen har ingen formel, strukturformel eller
+// formelmassa, och raden Yttersta skalet gäller atomen som bryter mot regeln, röd och med regeln.
+const avlRad = (l, k) => (L.avlasning(l).rader.find(r => r[0] === k) || [, ]).slice(1);
+// skiss b: en tredje väteatom på syret (som CH₅)
+{ const l = { atomer: ['O', 'H', 'H', 'H'], bindningar: [[0, 1], [0, 2], [0, 3]] }, b = L.friBesked(l);
+  lika(b.text, 'Syre kan bara ha två bindningar. Ta bort den tredje väteatomen.', 'skiss b beskedet'); lika(b.atom, 0, 'skiss b den röda atomen');
+  lika(b.bindning, 2, 'skiss b den röda bindningen'); lika(avlRad(l, 'Yttersta skalet (syre)').join(' | '), '3 egna + 6 delade = 9\nsyre har bara två bindningar | true', 'skiss b yttersta skalet'); }
+{ const l = { atomer: ['O', 'H', 'H'], bindningar: [[0, 1], [1, 2]] }, b = L.friBesked(l), rb = L.regelbrott(l);
+  lika(b.text, 'Väte kan bara ha en bindning. Flytta den andra väteatomen så att den binds till syret.', 'O–H–H beskedet');
+  lika(`${rb.atom} ${rb.flytta} ${rb.till}`, '1 2 0', 'O–H–H: mittersta vätet bryter mot regeln, det yttre flyttas till syret');
+  lika(avlRad(l, 'Yttersta skalet (väte)').join(' | '), '0 egna + 4 delade = 4\nväte rymmer bara 2 | true', 'O–H–H yttersta skalet');
+  lika(avlRad(l, 'Formel, strukturformel och formelmassa').join(' | '), 'Molekylen går inte att bygga så | true', 'O–H–H formeln');
+  lika(avlRad(l, 'Formel').length + avlRad(l, 'Formelmassa').length, 0, 'O–H–H ingen formel eller formelmassa'); }
+{ const l = { atomer: ['C', 'H', 'H', 'H', 'H', 'H'], bindningar: [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5]] }, rb = L.regelbrott(l);
+  lika(L.friBesked(l).text, 'Kol kan bara ha fyra bindningar. Ta bort den femte väteatomen.', 'CH₅ beskedet');
+  lika(`${rb.atom} ${rb.flytta} ${rb.till}`, '0 5 null', 'CH₅: kolet bryter mot regeln, ingen plats att flytta till');
+  lika(avlRad(l, 'Yttersta skalet (kol)').join(' | '), '0 egna + 10 delade = 10\nkol har bara fyra bindningar | true', 'CH₅ yttersta skalet'); }
+lika(L.friBesked({ atomer: ['H', 'H', 'H'], bindningar: [[0, 1], [1, 2]] }).text, 'Väte kan bara ha en bindning. Ta bort den andra väteatomen.', 'för många bindningar till väte');
+lika(L.friBesked({ atomer: ['O', 'O'], bindningar: [[0, 1, 3]] }).text, 'Syre kan bara ha två bindningar. Tryck på elektronparen mellan de två syreatomerna tills det är en dubbelbindning.', 'syre med trippelbindning');
+lika(avlRad({ atomer: ['O', 'Cl', 'Cl'], bindningar: [[0, 1], [1, 2]] }, 'Yttersta skalet (klor)')[0], '5 egna + 4 delade = 9\nklor har bara en bindning', 'O–Cl–Cl yttersta skalet');
+lika(L.regelbrott(vatten), null, 'vatten bryter inte mot någon regel');
 // skiss a: natrium ger klor en elektron
 { const l = { atomer: ['Na', 'Cl'], overforingar: [[0, 1]] }, a = L.avlasning(l), r = Object.fromEntries(a.rader);
   lika(r.Bindning, 'jonbindning', 'skiss a bindning'); lika(r.Joner, 'Na⁺ och Cl⁻', 'skiss a joner'); lika(r['Laddning totalt'], '0', 'skiss a laddning');

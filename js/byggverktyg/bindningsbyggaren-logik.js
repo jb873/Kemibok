@@ -204,9 +204,54 @@
     return null;
   }
 
+  // Fritt bygge: ett bygge som bryter mot en regel (en atom med fler bindningar än den kan ha), Joachim 2026-12-31,
+  // variant B. Ger atomen som bryter mot regeln (atom), bindningen som går över gränsen (bindning), atomen som ska
+  // flyttas (flytta) och dit (till), och beskedet i två meningar: vad som är fel (vad) och hur det rättas (hur).
+  const BIND = ['', 'en', 'två', 'tre', 'fyra'];
+  const liten = s => s.charAt(0).toLowerCase() + s.slice(1);
+  // regeln i avläsningens rad för yttersta skalet: "väte rymmer bara 2", "kol har bara fyra bindningar"
+  const regelText = A => A === ATOMSLAG.H ? `väte rymmer bara ${RYMMER[0]}`
+    : `${A.namn} har bara ${BIND[A.bindningar]} bindning${A.bindningar > 1 ? 'ar' : ''}`;
+  function regelbrott(l0) {
+    const l = lage(l0);
+    if (!l.atomer.length || arJon(l)) return null;
+    for (let i = 0; i < l.atomer.length; i++) {
+      const A = ATOMSLAG[l.atomer[i].t], max = A.bindningar;
+      if (parTill(l, i) <= max) continue;
+      const vad = `${stor(A.namn)} kan bara ha ${BIND[max]} bindning${max > 1 ? 'ar' : ''}.`;
+      let summa = 0, b = null;
+      for (const x of bindningarTill(l, i)) { summa += x.n; if (summa > max) { b = x; break; } }
+      const j = granne(b, i), J = ATOMSLAG[l.atomer[j].t], bi = l.bindningar.indexOf(b);
+      // för många elektronpar i en bindning: gör den enklare
+      if (summa - b.n < max) {
+        const n = max - (summa - b.n);
+        return { atom: i, bindning: bi, flytta: null, till: null, vad,
+          hur: `Tryck på elektronparen mellan ${A === J ? `de två ${A.namn}atomerna` : `${liten(A.bestamd)} och ${liten(J.bestamd)}`} tills det är en ${['', 'enkelbindning', 'dubbelbindning'][n]}.` };
+      }
+      // atomen som ska flyttas: den på bindningen som går över gränsen ("den andra väteatomen" när den är av samma slag)
+      const lika = bindningarTill(l, i).map(x => granne(x, i)).filter(k => l.atomer[k].t === l.atomer[j].t);
+      const jNamn = l.atomer[j].t === l.atomer[i].t ? `den andra ${J.namn}atomen`
+        : lika.length > 1 ? `den ${ORDINAL[lika.indexOf(j) + 1]} ${J.namn}atomen` : `${J.namn}atomen`;
+      const ande = bindningarTill(l, j).length === 1;   // atomen sitter bara här: den kan flyttas
+      // dit: en annan atom i molekylen med en ledig bindning (flest lediga, den först byggda vid lika)
+      let till = -1, fri = 0;
+      l.atomer.forEach((a, k) => { if (k === i || k === j || ATOMSLAG[a.t].metall) return; const f = ATOMSLAG[a.t].bindningar - parTill(l, k); if (f > fri) { fri = f; till = k; } });
+      if (ande && till >= 0) {
+        const T = ATOMSLAG[l.atomer[till].t], flera = l.atomer.filter(a => a.t === l.atomer[till].t).length > 1;
+        return { atom: i, bindning: bi, flytta: j, till, vad,
+          hur: `Flytta ${jNamn} så att den binds till ${flera ? `en ${T.namn}atom som har en ledig bindning` : liten(T.bestamd)}.` };
+      }
+      return { atom: i, bindning: bi, flytta: ande ? j : null, till: null, vad,
+        hur: ande ? `Ta bort ${jNamn}.` : `Bygg om så att ${liten(A.bestamd)} har ${BIND[max]} bindning${max > 1 ? 'ar' : ''}.` };
+    }
+    return null;
+  }
+
   // Fritt bygge: beskedet när eleven trycker på Kontrollera
   function friBesked(l0) {
-    const l = lage(l0), f = byggfel(l);
+    const l = lage(l0), rb = regelbrott(l);
+    if (rb) return { ratt: false, kod: 'regelbrott', atom: rb.atom, bindning: rb.bindning, text: `${rb.vad} ${rb.hur}`, regelbrott: rb };
+    const f = byggfel(l);
     if (f && f.kod === 'tomt') return { ratt: null, text: TEXTER.tomt };
     if (f) return Object.assign({ ratt: false, text: fyllI(hittaText([TEXTER], f.kod, f.t), f.varden || {}) }, f);
     if (arJon(l)) { const n = l.atomer.length;
@@ -294,6 +339,16 @@
       : mol[0].slice().sort((a, b) => bindningarTill(l, b).length - bindningarTill(l, a).length || a - b)[0];
     const sk = skalInfo(l, i0);
     const harBindning = l.bindningar.length > 0;
+    // Ett bygge som bryter mot en regel får ingen formel, strukturformel eller formelmassa, utan en röd rad om att
+    // molekylen inte går att bygga så. Yttersta skalet visas för atomen som bryter mot regeln, rött och med regeln
+    // (Joachim 2026-12-31, variant B). Ett tredje fält true i en rad betyder att raden visas röd.
+    const rb = regelbrott(l);
+    if (rb) { const A = ATOMSLAG[l.atomer[rb.atom].t], skb = skalInfo(l, rb.atom);
+      return { typ: 'kovalent', klart: false, regelbrott: rb, molekyler: mol, formel: '–', rader: [
+        ['Bindning', 'kovalent'],
+        ['Elektronpar', mol.map((m, k) => parText(parPerMol[k], m)).join(' och ')],
+        [`Yttersta skalet (${A.namn})`, `${skb.egna} egna + ${skb.delade} delade = ${skb.summa}\n${regelText(A)}`, true],
+        ['Formel, strukturformel och formelmassa', 'Molekylen går inte att bygga så', true]], beskrivning: '' }; }
     return { typ: 'kovalent', klart, molekyler: mol, formel: formler.join(' och '), rader: [
       ['Bindning', harBindning ? 'kovalent' : '–'],
       ['Elektronpar', harBindning ? mol.map((m, k) => parText(parPerMol[k], m)).join(' och ') : '–'],
@@ -314,5 +369,5 @@
 
   return { ATOMSLAG, LADAN, ORDNING, RYMMER, TEXTER, lage, arJon, bindningarTill, parTill, granne, skalInfo, egnaGrupper,
     molekyler, rakna, formelAv, snygg, laddningTecken, formelmassa, struktur, grundSkal, jonSkal, partikelNamn,
-    hittaText, fyllI, byggfel, friBesked, kontrollera, avlasning, parBeskrivning, utdrag, sammanfoga, tvaMolekyler };
+    hittaText, fyllI, byggfel, regelbrott, friBesked, kontrollera, avlasning, parBeskrivning, utdrag, sammanfoga, tvaMolekyler };
 });
