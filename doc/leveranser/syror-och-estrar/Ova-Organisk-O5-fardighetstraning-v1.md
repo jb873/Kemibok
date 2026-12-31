@@ -36,7 +36,6 @@ Kolumner: Kolväte · Alkohol · Organisk syra · Ester
 | Etanol | Alkohol |
 | Ättiksyra | Organisk syra |
 | Etylacetat | Ester |
-| Metanol | Alkohol |
 | Myrsyra | Organisk syra |
 
 Återkoppling efter svar: Alkoholer har en OH-grupp, organiska syror en karboxylgrupp (–COOH). En ester bildas av en alkohol och en organisk syra.
@@ -105,7 +104,7 @@ Rätt: vattenvänlig · hydrofil · fettvänlig · hydrofob
 
 ## 6 Hitta felet i syrorna (färdighet 3)
 
-[BILD ÖO5-P5: Fyra strukturformler A–D med namn. A myrsyra: H–C, där C har ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. B ättiksyra: två C i rad, det första med tre H, det andra med enkelstreck till två O, där det ena O har streck till ett H. C ättiksyra: två C i rad, det första med tre H, det andra med ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. D smörsyra: fem C i rad med H på de fyra första och en karboxylgrupp sist.]
+[BILD ÖO5-P5: Fem strukturformler A–E med namn. A myrsyra: H–C, där C har ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. B ättiksyra: två C i rad, det första med tre H, det andra med enkelstreck till två O, där det ena O har streck till ett H. C ättiksyra: två C i rad, det första med tre H, det andra med ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. D smörsyra: fem C i rad med H på de fyra första och en karboxylgrupp sist. E propionsyra: tre C i rad med H på de två första och en karboxylgrupp sist.]
 
 Kolumner: Rätt ritad · Fel ritad
 
@@ -115,6 +114,7 @@ Kolumner: Rätt ritad · Fel ritad
 | B | Fel ritad |
 | D | Fel ritad |
 | C | Rätt ritad |
+| E | Rätt ritad |
 
 ---
 

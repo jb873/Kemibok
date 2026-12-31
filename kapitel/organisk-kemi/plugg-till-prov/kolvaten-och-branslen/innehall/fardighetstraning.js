@@ -101,8 +101,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo1-p2.svg",
       "bredd": 440,
-      "hojd": 251,
-      "beskrivning": "Tre kolskelett A–C. A: fyra kolatomer i en rak rad. B: tre kolatomer i rad och en fjärde kolatom bunden till den mittersta. C: en ring av fem kolatomer och en syreatom, med en kolatom utanför ringen.",
+      "hojd": 323,
+      "beskrivning": "Fem kolskelett A–E. A: fyra kolatomer i en rak rad. B: tre kolatomer i rad och en fjärde kolatom bunden till den mittersta. C: en ring av fem kolatomer och en syreatom, med en kolatom utanför ringen. D: fem kolatomer i en rak rad. E: fyra kolatomer i rad och en femte kolatom bunden till den andra.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -126,6 +126,14 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "B",
+       "svar": 1
+      },
+      {
+       "text": "D",
+       "svar": 0
+      },
+      {
+       "text": "E",
        "svar": 1
       }
      ]
@@ -181,8 +189,8 @@ Bok.niva('repetitionsbok', {
      "id": "kemi-ptp-organisk-1-o1-f9a",
      "slag": "kryss",
      "kolumner": [
-      "Reagerar i fotosyntesen",
-      "Bildas i fotosyntesen"
+      "Före pilen",
+      "Efter pilen"
      ],
      "rader": [
       {
@@ -199,6 +207,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "Vatten",
+       "svar": 0
+      },
+      {
+       "text": "Ljusenergi",
        "svar": 0
       }
      ]
@@ -216,8 +228,8 @@ Bok.niva('repetitionsbok', {
      "id": "kemi-ptp-organisk-1-o1-f9b",
      "slag": "kryss",
      "kolumner": [
-      "Reagerar i cellandningen",
-      "Bildas i cellandningen"
+      "Före pilen",
+      "Efter pilen"
      ],
      "rader": [
       {
@@ -234,6 +246,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "Vatten",
+       "svar": 1
+      },
+      {
+       "text": "Energi",
        "svar": 1
       }
      ]
@@ -351,6 +367,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Kolet i en växt kommer från jorden.",
        "svar": 1
+      },
+      {
+       "text": "Fotosyntesen sker bara när det är ljust.",
+       "svar": 0
       }
      ]
     }
@@ -424,8 +444,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo2-p9.svg",
       "bredd": 440,
-      "hojd": 259,
-      "beskrivning": "Fyra strukturformler A–D. A: tre C i rad, med tre H på kolen i ändarna och två H på kolet i mitten. B: fyra C i rad, där det andra kolet har streck till tre H. C: tre C i rad med ett dubbelstreck mellan det första och det andra, där det första kolet har streck till tre H. D: två C i rad med streck till tre H var.",
+      "hojd": 323,
+      "beskrivning": "Fem strukturformler A–E. A: tre C i rad, med tre H på kolen i ändarna och två H på kolet i mitten. B: fyra C i rad, där det andra kolet har streck till tre H. C: tre C i rad med ett dubbelstreck mellan det första och det andra, där det första kolet har streck till tre H. D: två C i rad med streck till tre H var. E: två C med ett trippelstreck emellan och streck till ett H var.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -452,6 +472,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "D",
+       "svar": 0
+      },
+      {
+       "text": "E",
        "svar": 0
       }
      ]
@@ -482,12 +506,16 @@ Bok.niva('repetitionsbok', {
        "svar": 1
       },
       {
+       "text": "n-pentan och isopentan",
+       "svar": 0
+      },
+      {
        "text": "Rak kedja av pentan och samma kedja ritad böjd",
        "svar": 2
       },
       {
-       "text": "n-pentan och isopentan",
-       "svar": 0
+       "text": "Propan och propen",
+       "svar": 1
       }
      ]
     }
@@ -941,6 +969,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Biobränslen är förnybara om nya växter får växa upp.",
        "svar": 0
+      },
+      {
+       "text": "Att elda ved är ett sätt att använda biobränsle.",
+       "svar": 0
+      },
+      {
+       "text": "Biogas har bildats av växter under miljontals år.",
+       "svar": 1
       }
      ]
     }

@@ -31,12 +31,20 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
+       "text": "Elektron",
+       "svar": 1
+      },
+      {
        "text": "Neutron",
        "svar": 2
       },
       {
-       "text": "Elektron",
-       "svar": 1
+       "text": "Atomkärnan",
+       "svar": 0
+      },
+      {
+       "text": "En hel atom",
+       "svar": 2
       }
      ]
     },
@@ -72,6 +80,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Neutron",
        "svar": 0
+      },
+      {
+       "text": "Valenselektronerna",
+       "svar": 1
+      },
+      {
+       "text": "Elektronerna i K-skalet",
+       "svar": 1
       }
      ]
     },
@@ -107,6 +123,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Elektron",
        "svar": 1
+      },
+      {
+       "text": "Väteatomens kärna, en proton",
+       "svar": 0
+      },
+      {
+       "text": "En valenselektron",
+       "svar": 1
       }
      ]
     }
@@ -133,10 +157,6 @@ Bok.niva('repetitionsbok', {
      "rader": [
       {
        "text": "Natrium (2, 8, 1)",
-       "svar": 0
-      },
-      {
-       "text": "Litium (2, 1)",
        "svar": 0
       },
       {
@@ -196,10 +216,6 @@ Bok.niva('repetitionsbok', {
       {
        "text": "En hel atom har lika många elektroner som protoner.",
        "svar": 0
-      },
-      {
-       "text": "M-skalet rymmer högst 8 elektroner.",
-       "svar": 1
       }
      ]
     }
@@ -286,15 +302,11 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Ett ben från en grav från medeltiden",
-       "svar": 0
-      },
-      {
        "text": "En sten med runor",
        "svar": 1
       },
       {
-       "text": "Ett tyg av lin",
+       "text": "Ett ben från en grav från medeltiden",
        "svar": 0
       },
       {

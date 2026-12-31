@@ -122,6 +122,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Ett ämne med många atomer i varje molekyl är alltid en kemisk förening.",
        "svar": 1
+      },
+      {
+       "text": "Syrgas, O₂, är ett grundämne.",
+       "svar": 0
+      },
+      {
+       "text": "Vatten innehåller två atomslag och är därför en kemisk förening.",
+       "svar": 0
       }
      ]
     }

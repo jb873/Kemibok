@@ -71,23 +71,15 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Bensin",
-       "svar": 0
-      },
-      {
        "text": "Etanol",
        "svar": 1
       },
       {
-       "text": "Diesel",
+       "text": "Bensin",
        "svar": 0
       },
       {
        "text": "Biogas",
-       "svar": 1
-      },
-      {
-       "text": "Pellets",
        "svar": 1
       }
      ]
@@ -158,7 +150,7 @@ Bok.niva('repetitionsbok', {
    "block": [
     {
      "typ": "text",
-     "text": "Vad bildas när ett kolväte brinner?"
+     "text": "Vad bildas eller frigörs när ett kolväte brinner?"
     },
     {
      "typ": "uppgift",
@@ -185,6 +177,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Sot",
        "svar": 1
+      },
+      {
+       "text": "Värme",
+       "svar": 2
       }
      ]
     }

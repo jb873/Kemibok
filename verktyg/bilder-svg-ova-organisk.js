@@ -37,6 +37,8 @@
 const path = require('path');
 const { INK, SIGN, KOL, SYRE, KVAVE, VATE, VATSKA, GRA, GUL, r2, txt, linje, cirkel, rekt, pil, skrivare, molekyl, H, atomFarg, rita, bindTal, DX, DY } = require('./lib-svg-bokstav.js');
 const W = 440, MINTEXT = 14, MAXHOJD = 260;
+// Figurerna till kolumn-kryss med fem rader (Joachim 2026-12-31) har fem rutor i samma storlek som förut och blir högre
+const HOJD_FEM = { 'oo1-f2': 330, 'oo1-p2': 330, 'oo2-p9': 330, 'oo5-p5': 330, 'oo4-p1': 390 };
 const ROT = path.join(__dirname, '..', 'kapitel', 'organisk-kemi');
 const OVA = dk => skrivare(path.join(ROT, 'delkapitel', dk, 'ova', 'bilder'));
 const S_O1 = OVA('kolatomen'), S_O3 = OVA('fossila-branslen'), S_O5 = OVA('syror-och-estrar');
@@ -79,6 +81,8 @@ const valensFel = m => m.atomer.map((a, i) => a && a.t in VALENS && bindTal(m, i
 const skelettFel = m => m.atomer.map((a, i) => !a ? null : (a.t === 'C' && bindTal(m, i) > 4) || (a.t === 'O' && bindTal(m, i) !== 2) ? `${a.t}${bindTal(m, i)}` : null).filter(Boolean);
 const summa = m => { const a = m.atomer.filter(Boolean).map(x => x.t); return ['C', 'H', 'O', 'N'].map(t => [t, a.filter(x => x === t).length]).filter(([, n]) => n).map(([t, n]) => t + n).join(''); };
 
+// en rak alkan med n kolatomer och väteatomerna runt om (ÖO1-F2 E, ÖO1-P1, ÖO2-P9)
+function alkan(n, T) { const m = molekyl(), c = kedja(m, n, T.dx); H(m, c[0], -T.dx, 0); c.forEach(x => { H(m, x, 0, -T.dy); H(m, x, 0, T.dy); }); H(m, c[n - 1], T.dx, 0); return m; }
 // ---------- radrutorna (som ÖO1-6 och ÖO2-4): fyra rutor under varandra, bokstaven till vänster ----------
 const RAD = { BX: 40, BW: 392, BH: 62, Y: i => 1.5 + i * 64.5 };
 const MOL = {};   // alla molekyler som data, för kontrollen: MOL[fil][ruta]
@@ -107,12 +111,12 @@ const T1 = { dx: 34, dy: 23, fs: 17 };
   for (let k = 0; k < 5; k++) { const v = (-90 + k * 72) * Math.PI / 180; H(C, c, r2(T.dx * 0.95 * Math.cos(v)), r2(T.dy * Math.sin(v))); }
   const D = molekyl(), h1 = D.atom('H', -2 * T.dx, 0), h2 = D.atom('H', -T.dx, 0), d = D.atom('C', 0, 0); D.bond(h1, h2); D.bond(h2, d);
   H(D, d, 0, -T.dy); H(D, d, 0, T.dy); H(D, d, T.dx, 0);
-  radbild(S_O1, 'oo1-f2.svg', [{ id: 'A', m: A }, { id: 'B', m: B }, { id: 'C', m: C }, { id: 'D', m: D }], T,
-    'Fyra rutor A–D med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna');
+  // E etan (Joachim 2026-12-31, NY FIGURDEL): två kolatomer med enkelbindning och tre väteatomer var
+  radbild(S_O1, 'oo1-f2.svg', [{ id: 'A', m: A }, { id: 'B', m: B }, { id: 'C', m: C }, { id: 'D', m: D }, { id: 'E', m: alkan(2, T) }], T,
+    'Fem rutor A–E med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna');
 }
 
 // ---------- ÖO1-P1. Metan, etan och propan (pluggbok I, 6b) ----------
-const alkan = (n, T) => { const m = molekyl(), c = kedja(m, n, T.dx); H(m, c[0], -T.dx, 0); c.forEach(x => { H(m, x, 0, -T.dy); H(m, x, 0, T.dy); }); H(m, c[n - 1], T.dx, 0); return m; };
 radbild(S_P1, 'oo1-p1.svg', [{ id: 'A', m: alkan(1, T1) }, { id: 'B', m: alkan(2, T1) }, { id: 'C', m: alkan(3, T1) }], T1,
   'Tre rutor A–C med en strukturformel i varje: en, två och tre kolatomer i rad med väteatomer runt om');
 
@@ -120,23 +124,27 @@ radbild(S_P1, 'oo1-p1.svg', [{ id: 'A', m: alkan(1, T1) }, { id: 'B', m: alkan(2
 // Kolskeletten utan väteatomer: A fyra kolatomer i rad; B tre i rad och den fjärde bunden till den mittersta (uppåt);
 // C glukosens ring: sex hörn, fem kolatomer och ringens syreatom (uppe till vänster), kolatom 6 utanför, bunden till
 // kolatom 5 (till vänster), som sockerRing() i k6-m2 men utan OH-grupperna. Rutorna högre än i radbilderna (80).
-const P2 = { BH: 80, Y: i => 1.5 + i * 84, R: 32 };
+// D pentan och E isopentan (Joachim 2026-12-31, NY FIGURDEL): rutorna med kedjor 56 höga, ringens 80.
+const P2 = { BH: [56, 56, 80, 56, 56], GAP: 4, R: 32 };
+P2.Y = i => 1.5 + P2.BH.slice(0, i).reduce((a, b) => a + b + P2.GAP, 0);
 {
-  const T = T1, HH = r2(P2.Y(2) + P2.BH + 1.5);
+  const T = T1, HH = r2(P2.Y(4) + P2.BH[4] + 1.5);
   const A = molekyl(); kedja(A, 4, T.dx);
   const B = molekyl(), b = kedja(B, 3, T.dx); { const g = B.atom('C', T.dx, -30); B.bond(b[1], g); }
+  const D = molekyl(); kedja(D, 5, T.dx);
+  const E = molekyl(), e = kedja(E, 4, T.dx); { const g = E.atom('C', T.dx, -30); E.bond(e[1], g); }
   // ringen: hörn k på vinkeln 60k (0 = höger, 60 = uppe till höger …, y uppåt negativt); O i hörn 2, C5 i hörn 3, C6 till vänster om C5
   const C = molekyl(), hp = k => [r2(P2.R * Math.cos(k * Math.PI / 3)), r2(-P2.R * Math.sin(k * Math.PI / 3))];
   const ring = [0, 1, 2, 3, 4, 5].map(k => C.atom(k === 2 ? 'O' : 'C', ...hp(k)));
   for (let k = 0; k < 6; k++) C.bond(ring[k], ring[(k + 1) % 6]);
   { const c5 = C.atomer[ring[3]], c6 = C.atom('C', c5.x - T.dx, c5.y); C.bond(ring[3], c6); }
   let ut = ''; MOL['oo1-p2.svg'] = {};
-  [['A', A], ['B', B], ['C', C]].forEach(([id, m], i) => {
-    const y0 = P2.Y(i); placera(m, RAD.BX + RAD.BW / 2, y0 + P2.BH / 2);
-    ut += ram(RAD.BX, y0, RAD.BW, P2.BH, id) + bokstav(20, y0 + P2.BH / 2 + 6.5, id) + `  <g data-ruta="${id}" data-enhet="${id}-1">\n` + ritaTat(m, T) + '  </g>\n';
+  [['A', A], ['B', B], ['C', C], ['D', D], ['E', E]].forEach(([id, m], i) => {
+    const y0 = P2.Y(i), bh = P2.BH[i]; placera(m, RAD.BX + RAD.BW / 2, y0 + bh / 2);
+    ut += ram(RAD.BX, y0, RAD.BW, bh, id) + bokstav(20, y0 + bh / 2 + 6.5, id) + `  <g data-ruta="${id}" data-enhet="${id}-1">\n` + ritaTat(m, T) + '  </g>\n';
     MOL['oo1-p2.svg'][id] = m;
   });
-  S_P1.skriv('oo1-p2.svg', W, HH, 'Tre rutor A–C med ett kolskelett i varje, utan väteatomer: kolatomer i rad, kolatomer i rad med en kolatom på sidan, och en ring med en syreatom och en kolatom utanför', ut);
+  S_P1.skriv('oo1-p2.svg', W, HH, 'Fem rutor A–E med ett kolskelett i varje, utan väteatomer: kolatomer i rad, kolatomer i rad med en kolatom på sidan, en ring med en syreatom och en kolatom utanför, fem kolatomer i rad, och fyra kolatomer i rad med en kolatom på sidan', ut);
 }
 
 // ---------- ÖO2-P9. Rätt eller fel ritad (pluggbok I, O2 7) ----------
@@ -150,8 +158,10 @@ const T9 = { dx: 40, dy: 23, fs: 17 };
   b.forEach((c, i) => { if (i === 1) { H(B, c, -11, -T.dy); H(B, c, 11, -T.dy); } else H(B, c, 0, -T.dy); H(B, c, 0, T.dy); });
   const C = molekyl(), c = kedja(C, 3, T.dx); C.bind[0].n = 2;
   H(C, c[0], -T.dx, 0); H(C, c[0], 0, -T.dy); H(C, c[0], 0, T.dy); H(C, c[1], 0, -T.dy); H(C, c[2], 0, -T.dy); H(C, c[2], 0, T.dy); H(C, c[2], T.dx, 0);
-  radbild(S_P1, 'oo2-p9.svg', [{ id: 'A', m: alkan(3, T) }, { id: 'B', m: B }, { id: 'C', m: C }, { id: 'D', m: alkan(2, T) }], T,
-    'Fyra rutor A–D med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna');
+  // E etyn H–C≡C–H (Joachim 2026-12-31, NY FIGURDEL)
+  const E = molekyl(), e = kedja(E, 2, T.dx); E.bind[0].n = 3; H(E, e[0], -T.dx, 0); H(E, e[1], T.dx, 0);
+  radbild(S_P1, 'oo2-p9.svg', [{ id: 'A', m: alkan(3, T) }, { id: 'B', m: B }, { id: 'C', m: C }, { id: 'D', m: alkan(2, T) }, { id: 'E', m: E }], T,
+    'Fem rutor A–E med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna');
 }
 
 // ---------- ÖO4-P1. Alkoholerna (pluggbok II, O4 6) ----------
@@ -159,7 +169,8 @@ const T9 = { dx: 40, dy: 23, fs: 17 };
 // A etanol. B ”glykol” med båda OH-grupperna och ett H på den första kolatomen, tre H på den andra (formeln är möjlig,
 // men OH-grupperna sitter fel: en på varje kolatom). C glycerol, en OH-grupp nedåt på varje kolatom. D ”metanol” med
 // OH-gruppen bunden via väteatomen: C–H–O–H (vätet har två bindningar).
-const T4 = { dx: 34, dy: 23, fs: 17 }, G4 = { X: [6, 224], Y: [2, 130], CW: 210, CH: 124 };
+// E propanol (Joachim 2026-12-31, NY FIGURDEL): OH-gruppen nedåt på den sista kolatomen, som i C; rutan i en tredje rad, i mitten.
+const T4 = { dx: 34, dy: 23, fs: 17 }, G4 = { X: [6, 224, 115], Y: [2, 130, 258], CW: 210, CH: 124 };
 {
   const T = T4, OHner = (m, c) => { const a = m.atomer[c], o = m.atom('O', a.x, a.y + T.dy); m.bond(c, o); H(m, o, 0, T.dy); };
   const OHhoger = (m, c) => { const a = m.atomer[c], o = m.atom('O', a.x + T.dx, a.y); m.bond(c, o); H(m, o, T.dx, 0); };
@@ -169,17 +180,18 @@ const T4 = { dx: 34, dy: 23, fs: 17 }, G4 = { X: [6, 224], Y: [2, 130], CW: 210,
   const C = molekyl(), c = kedja(C, 3, T.dx); H(C, c[0], -T.dx, 0); H(C, c[2], T.dx, 0); c.forEach(x => { H(C, x, 0, -T.dy); OHner(C, x); });
   const D = molekyl(), d = D.atom('C', 0, 0); H(D, d, -T.dx, 0); H(D, d, 0, -T.dy); H(D, d, 0, T.dy);
   { const hb = D.atom('H', T.dx, 0), o = D.atom('O', 2 * T.dx, 0); D.bond(d, hb); D.bond(hb, o); H(D, o, T.dx, 0); }
+  const E = molekyl(), e = kedja(E, 3, T.dx); H(E, e[0], -T.dx, 0); H(E, e[2], T.dx, 0); e.forEach((x, i) => { H(E, x, 0, -T.dy); if (i < 2) H(E, x, 0, T.dy); }); OHner(E, e[2]);
   // B ritas spegelvänd i x (C1 till vänster), så att den första kolatomen står först, som i beskrivningen
   B.atomer.forEach(x => { x.x = -x.x; });
   let ut = ''; MOL['oo4-p1.svg'] = {};
-  [['A', 'etanol', A], ['B', 'glykol', B], ['C', 'glycerol', C], ['D', 'metanol', D]].forEach(([id, nm, m], i) => {
-    const x0 = G4.X[i % 2], y0 = G4.Y[Math.floor(i / 2)];
+  [['A', 'etanol', A], ['B', 'glykol', B], ['C', 'glycerol', C], ['D', 'metanol', D], ['E', 'propanol', E]].forEach(([id, nm, m], i) => {
+    const x0 = i === 4 ? G4.X[2] : G4.X[i % 2], y0 = G4.Y[Math.floor(i / 2)];
     placera(m, x0 + G4.CW / 2, y0 + 36 + (G4.CH - 36) / 2);
     ut += ram(x0, y0, G4.CW, G4.CH, id) + bokstav(x0 + 16, y0 + 24, id) + namn(x0 + 32, y0 + 23.5, nm, 'text-anchor="start"');
     ut += `  <g data-ruta="${id}" data-enhet="${id}-1">\n` + ritaTat(m, T) + '  </g>\n';
     MOL['oo4-p1.svg'][id] = m;
   });
-  S_P2.skriv('oo4-p1.svg', W, r2(G4.Y[1] + G4.CH + 2), 'Fyra rutor A–D med en alkohol i varje: etanol, glykol, glycerol och metanol, ritade med bokstäverna C, H och O och streck för bindningarna', ut);
+  S_P2.skriv('oo4-p1.svg', W, r2(G4.Y[2] + G4.CH + 2), 'Fem rutor A–E med en alkohol i varje: etanol, glykol, glycerol, metanol och propanol, ritade med bokstäverna C, H och O och streck för bindningarna', ut);
 }
 
 // ---------- ÖO5-P5. Syrorna (pluggbok II, O5 6) ----------
@@ -190,8 +202,8 @@ const T5 = { dx: 32, dy: 21, fs: 17 };
 {
   const T = T5, karboxyl = (m, c, dubbel = true) => { const a = m.atomer[c], od = m.atom('O', a.x, a.y - T.dy), o = m.atom('O', a.x + T.dx, a.y); m.bond(c, od, dubbel ? 2 : 1); m.bond(c, o); H(m, o, T.dx, 0); };
   const syra = (n, dubbel = true) => { const m = molekyl(), c = kedja(m, n, T.dx); H(m, c[0], -T.dx, 0); for (let i = 0; i < n - 1; i++) { H(m, c[i], 0, -T.dy); H(m, c[i], 0, T.dy); } karboxyl(m, c[n - 1], dubbel); return m; };
-  radbild(S_P2, 'oo5-p5.svg', [{ id: 'A', namn: 'myrsyra', m: syra(1) }, { id: 'B', namn: 'ättiksyra', m: syra(2, false) }, { id: 'C', namn: 'ättiksyra', m: syra(2) }, { id: 'D', namn: 'smörsyra', m: syra(5) }], T,
-    'Fyra rutor A–D med en organisk syra i varje: myrsyra, ättiksyra, ättiksyra och smörsyra, ritade med bokstäverna C, H och O och streck för bindningarna', { namnX: 52 });
+  radbild(S_P2, 'oo5-p5.svg', [{ id: 'A', namn: 'myrsyra', m: syra(1) }, { id: 'B', namn: 'ättiksyra', m: syra(2, false) }, { id: 'C', namn: 'ättiksyra', m: syra(2) }, { id: 'D', namn: 'smörsyra', m: syra(5) }, { id: 'E', namn: 'propionsyra', m: syra(3) }], T,
+    'Fem rutor A–E med en organisk syra i varje: myrsyra, ättiksyra, ättiksyra, smörsyra och propionsyra, ritade med bokstäverna C, H och O och streck för bindningarna', { namnX: 52 });
 }
 
 // =====================================================================================================================
@@ -340,18 +352,18 @@ const kontroll = [];
 const kolla = (namn_, ok, info) => kontroll.push({ namn: namn_, ok: !!ok, info });
 // de avsedda felen: { fil: { ruta: [atomer med fel bindningstal] } } – allt annat ska vara korrekt
 const FEL = {
-  'oo1-f2.svg': { A: [], B: [], C: ['C5'], D: ['H2'] },
+  'oo1-f2.svg': { A: [], B: [], C: ['C5'], D: ['H2'], E: [] },
   'oo1-p1.svg': { A: [], B: [], C: [] },
-  'oo2-p9.svg': { A: [], B: ['C5'], C: ['C5'], D: [] },
-  'oo4-p1.svg': { A: [], B: [], C: [], D: ['H2'] },
-  'oo5-p5.svg': { A: [], B: ['C3', 'O1'], C: [], D: [] },
+  'oo2-p9.svg': { A: [], B: ['C5'], C: ['C5'], D: [], E: [] },
+  'oo4-p1.svg': { A: [], B: [], C: [], D: ['H2'], E: [] },
+  'oo5-p5.svg': { A: [], B: ['C3', 'O1'], C: [], D: [], E: [] },
 };
 const SUMMA = {
-  'oo1-f2.svg': { A: 'C1H4', B: 'C2H4', C: 'C1H5', D: 'C1H5' },
+  'oo1-f2.svg': { A: 'C1H4', B: 'C2H4', C: 'C1H5', D: 'C1H5', E: 'C2H6' },
   'oo1-p1.svg': { A: 'C1H4', B: 'C2H6', C: 'C3H8' },
-  'oo2-p9.svg': { A: 'C3H8', B: 'C4H11', C: 'C3H7', D: 'C2H6' },
-  'oo4-p1.svg': { A: 'C2H6O1', B: 'C2H6O2', C: 'C3H8O3', D: 'C1H5O1' },
-  'oo5-p5.svg': { A: 'C1H2O2', B: 'C2H4O2', C: 'C2H4O2', D: 'C5H10O2' },
+  'oo2-p9.svg': { A: 'C3H8', B: 'C4H11', C: 'C3H7', D: 'C2H6', E: 'C2H2' },
+  'oo4-p1.svg': { A: 'C2H6O1', B: 'C2H6O2', C: 'C3H8O3', D: 'C1H5O1', E: 'C3H8O1' },
+  'oo5-p5.svg': { A: 'C1H2O2', B: 'C2H4O2', C: 'C2H4O2', D: 'C5H10O2', E: 'C3H6O2' },
 };
 for (const [fil, rutor] of Object.entries(FEL)) for (const [id, fel] of Object.entries(rutor)) {
   const m = MOL[fil][id], v = valensFel(m), s = summa(m);
@@ -364,6 +376,9 @@ for (const [fil, rutor] of Object.entries(FEL)) for (const [id, fel] of Object.e
   kolla('oo4-p1 C en OH-grupp per kolatom', ok, 'glycerol: tre kolatomer med en OH-grupp var'); }
 { const m = MOL['oo4-p1.svg'].D, h = m.atomer.findIndex((a, i) => a.t === 'H' && bindTal(m, i) === 2), gr = m.bind.filter(b => b.a === h || b.b === h).map(b => m.atomer[b.a === h ? b.b : b.a].t).sort().join('');
   kolla('oo4-p1 D OH via väteatomen', gr === 'CO', `vätet med två bindningar binder ${gr}`); }
+{ const m = MOL['oo2-p9.svg'].E, t = m.bind.filter(b => b.n === 3).length; kolla('oo2-p9 E etyn', t === 1 && m.bind.length === 3, 'en trippelbindning mellan kolatomerna, ett väte på var'); }
+{ const m = MOL['oo4-p1.svg'].E, c = m.atomer.map((a, i) => a.t === 'C' ? i : -1).filter(i => i >= 0), o = c.map(i => m.bind.filter(b => (b.a === i || b.b === i) && m.atomer[b.a === i ? b.b : b.a].t === 'O').length);
+  kolla('oo4-p1 E propanol, OH på den sista', c.length === 3 && o.join(',') === '0,0,1', `OH-grupper per kolatom: ${o.join(', ')}`); }
 { const m = MOL['oo5-p5.svg'].B, dbl = m.bind.filter(b => b.n === 2).length; kolla('oo5-p5 B utan dubbelbindning', dbl === 0, 'inga dubbelbindningar i B'); }
 { const m = MOL['oo5-p5.svg'].D, c = m.atomer.filter(a => a.t === 'C').length; kolla('oo5-p5 D fem kolatomer', c === 5 && m.bind.filter(b => b.n === 2).length === 1, `${c} kolatomer, en C=O`); }
 { const m = MOL['oo2-p9.svg'].C, i = m.bind.find(b => b.n === 2), c0 = [i.a, i.b].find(k => m.bind.filter(b => (b.a === k || b.b === k) && m.atomer[b.a === k ? b.b : b.a].t === 'H').length === 3);
@@ -371,6 +386,9 @@ for (const [fil, rutor] of Object.entries(FEL)) for (const [id, fel] of Object.e
 // kolskeletten
 { const M = MOL['oo1-p2.svg'], fel = Object.values(M).flatMap(skelettFel), gren = M.B.atomer.findIndex((a, i) => bindTal(M.B, i) === 3);
   const ring = M.C.bind.length - (M.C.atomer.length - 1) === 1, o = M.C.atomer.filter(a => a.t === 'O').length, c = M.C.atomer.filter(a => a.t === 'C').length;
+  const gE = M.E.atomer.findIndex((a, i) => bindTal(M.E, i) === 3);
+  kolla('oo1-p2 D pentan och E isopentan', summa(M.D) === 'C5' && M.D.atomer.every((_, i) => bindTal(M.D, i) <= 2) && summa(M.E) === 'C5' && gE >= 0 && M.E.bind.length === 4,
+    'D fem kolatomer i rad, E fyra i rad och en på sidan (en kolatom med tre grannar)');
   kolla('oo1-p2 kolskeletten', !fel.length && summa(M.A) === 'C4' && M.A.atomer.every((_, i) => bindTal(M.A, i) <= 2) && summa(M.B) === 'C4' && gren >= 0 && ring && c === 6 && o === 1,
     'A fyra kolatomer i rad, B en kolatom med tre grannar, C en ring (sex hörn, en av dem syre) och en kolatom utanför; ingen kolatom över fyra bindningar'); }
 // fettmolekylen: valens med kedjorna räknade (första ledet en bindning till karboxylkolet), kedjornas dubbelbindningar
@@ -422,7 +440,7 @@ const ALLA = {};
 for (const [S, f] of FILER) {
   const s = S.las(f), nm = f.replace('.svg', ''), vb = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"/);
   const els = element(s); ALLA[nm] = { s, els };
-  kolla(`${nm} mått`, vb && +vb[1] === W && +vb[2] <= MAXHOJD, vb ? `${vb[1]} × ${vb[2]}` : 'viewBox saknas');
+  kolla(`${nm} mått`, vb && +vb[1] === W && +vb[2] <= (HOJD_FEM[nm] || MAXHOJD), vb ? `${vb[1]} × ${vb[2]}` : 'viewBox saknas');
   kolla(`${nm} titel`, /<title id="t">[^<]{10,}<\/title>/.test(s), (s.match(/<title id="t">([^<]*)</) || [])[1]);
   const tal = [...s.matchAll(/font-size="([^"]+)"/g)].map(m => +m[1]);
   kolla(`${nm} minsta text`, tal.every(v => !isNaN(v)) && Math.min(...tal) >= MINTEXT, `${Math.min(...tal)} enheter`);
@@ -444,7 +462,7 @@ for (const [S, f] of FILER) {
 }
 // texterna utom atombokstäverna: bara det beskrivningen nämner
 const texter = s => [...s.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/g)].filter(m => !/data-atom=/.test(m[0])).map(m => m[1].replace(/<[^>]+>/g, ''));
-const VANTADE = { 'oo1-f2': 'A|B|C|D', 'oo1-p1': 'A|B|C', 'oo1-p2': 'A|B|C', 'oo2-p9': 'A|B|C|D', 'oo4-p1': 'A|etanol|B|glykol|C|glycerol|D|metanol', 'oo5-p5': 'A|myrsyra|B|ättiksyra|C|ättiksyra|D|smörsyra',
+const VANTADE = { 'oo1-f2': 'A|B|C|D|E', 'oo1-p1': 'A|B|C', 'oo1-p2': 'A|B|C|D|E', 'oo2-p9': 'A|B|C|D|E', 'oo4-p1': 'A|etanol|B|glykol|C|glycerol|D|metanol|E|propanol', 'oo5-p5': 'A|myrsyra|B|ättiksyra|C|ättiksyra|D|smörsyra|E|propionsyra',
   'oo3-f3': 'ugn|råolja|1|2|3|4|5', 'oo5-f5': '−|B|A', 'oo6-p12': 'A|B|C|D|E|…|…|…|…', 'oo6-p15': '1|2|3', 'oo6-p17': '1|3|2|4' };
 for (const [nm, v] of Object.entries(VANTADE)) { const t = texter(ALLA[nm].s); kolla(`${nm} bara beskrivningens texter`, t.join('|') === v, t.join(', ')); }
 // ringarna i ÖO6-P12

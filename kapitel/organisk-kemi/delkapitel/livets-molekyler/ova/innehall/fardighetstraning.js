@@ -23,10 +23,6 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Fruktos",
-       "svar": 0
-      },
-      {
        "text": "Stärkelse",
        "svar": 2
       },
@@ -206,12 +202,12 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "C-vitamin",
-       "svar": 1
-      },
-      {
        "text": "D-vitamin",
        "svar": 0
+      },
+      {
+       "text": "C-vitamin",
+       "svar": 1
       },
       {
        "text": "B-vitamin",
@@ -219,10 +215,6 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "K-vitamin",
-       "svar": 0
-      },
-      {
-       "text": "E-vitamin",
        "svar": 0
       }
      ]

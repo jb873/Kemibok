@@ -58,6 +58,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Kolatomer efter pilen",
        "svar": 1
+      },
+      {
+       "text": "Molekyler efter pilen",
+       "svar": 1
       }
      ]
     },
@@ -116,6 +120,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Syreatomer efter pilen",
        "svar": 2
+      },
+      {
+       "text": "Molekyler efter pilen",
+       "svar": 1
       }
      ]
     },
@@ -173,6 +181,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "Syreatomer efter pilen",
+       "svar": 2
+      },
+      {
+       "text": "Molekyler efter pilen",
        "svar": 2
       }
      ]
@@ -784,7 +796,7 @@ Bok.niva('repetitionsbok', {
       "fil": "bilder/om3-f2a.svg",
       "bredd": 440,
       "hojd": 124,
-      "beskrivning": "Bild 1: en ensam röd kula. Bild 2: en röd kula med två vita kulor. Bild 3: två röda kulor som sitter ihop. röd = syreatom, vit = väteatom, grå = järnatom.",
+      "beskrivning": "Bild 1: en ensam röd kula. Bild 2: en röd kula med två vita kulor. Bild 3: två röda kulor som sitter ihop. Bild 4: två vita kulor som sitter ihop. Bild 5: en svart kula med en röd kula på var sida. röd = syreatom, vit = väteatom, grå = järnatom, svart = kolatom.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -809,6 +821,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Bild 3",
        "svar": 1
+      },
+      {
+       "text": "Bild 4",
+       "svar": 1
+      },
+      {
+       "text": "Bild 5",
+       "svar": 2
       }
      ]
     },
@@ -832,7 +852,7 @@ Bok.niva('repetitionsbok', {
       "fil": "bilder/om3-f2b.svg",
       "bredd": 440,
       "hojd": 172,
-      "beskrivning": "Låda 1: låda med många molekyler av två röda kulor. Låda 2: låda med många molekyler av en röd och två vita kulor. Låda 3: låda med många ensamma grå kulor tätt packade. röd = syreatom, vit = väteatom, grå = järnatom.",
+      "beskrivning": "Låda 1: låda med många molekyler av två röda kulor. Låda 2: låda med många molekyler av en röd och två vita kulor. Låda 3: låda med många ensamma grå kulor tätt packade. Låda 4: låda med många molekyler av två vita kulor. Låda 5: låda med många molekyler av en svart och två röda kulor. röd = syreatom, vit = väteatom, grå = järnatom, svart = kolatom.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -856,6 +876,14 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Låda 3",
        "svar": 0
+      },
+      {
+       "text": "Låda 4",
+       "svar": 0
+      },
+      {
+       "text": "Låda 5",
+       "svar": 1
       }
      ]
     }
@@ -900,6 +928,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Väteatomer i CH₄",
        "svar": 3
+      },
+      {
+       "text": "Kolatomer i CO₂",
+       "svar": 0
       }
      ]
     },
@@ -941,6 +973,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Syreatomer i SO₃",
        "svar": 2
+      },
+      {
+       "text": "Kväveatomer i NH₃",
+       "svar": 0
       }
      ]
     }
@@ -1269,6 +1305,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Kväve",
        "svar": 2
+      },
+      {
+       "text": "Syre i koldioxid, O=C=O",
+       "svar": 1
       }
      ]
     },

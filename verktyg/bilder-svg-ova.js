@@ -332,34 +332,56 @@ function strukturformel(atomer, bindningar, F = 18, extra = '') {
   return ut + '  </g>\n';
 }
 
-// ---------- F2a. En atom, en syremolekyl och en vattenmolekyl ----------
-{
-  const HH = 124, X = [70, 220, 370], Y = 46, SK = 15;
-  let ut = kula(X[0], Y, 'O', AM.ATOMRADIE.O * SK).replace('<circle', '<circle data-bild="1"');
-  ut += mol(X[1], Y, 'O', [['O', 0]], SK, { namn: 'O2', extra: 'data-bild="2"' }).replace(/cx="([\d.]+)"/g, (x, v) => `cx="${r2(+v - 22)}"`).replace(/x1="([\d.]+)"/g, (x, v) => `x1="${r2(+v - 22)}"`).replace(/x2="([\d.]+)"/g, (x, v) => `x2="${r2(+v - 22)}"`);
-  ut += mol(X[2], Y - 6, 'O', [['H', 90 + 52.25], ['H', 90 - 52.25]], SK, { namn: 'H2O', extra: 'data-bild="3"' });
-  X.forEach((x, i) => { ut += txt(x, 92, `Bild ${i + 1}`, `font-size="16" font-weight="bold" data-etikett="${i + 1}"`); });
-  ut += forkl3(HH - 8, [['O', 'syreatom'], ['H', 'väteatom']]);
-  S3.skriv('om3-f2a.svg', W, HH, 'Bild 1: en ensam röd kula. Bild 2: två röda kulor som sitter ihop. Bild 3: en röd kula med två vita kulor. Röd kula är en syreatom, vit kula en väteatom.', ut);
+// ---------- F2a och F2b. Bilderna och lådorna i radernas ordning (ÖM3-F2) ----------
+// Raderna i 2a och 2b heter Bild 1–5 och Låda 1–5 i den ordning de står i källan (bygg-ova-uppgifter.js), och raderna
+// blandas efter regeln för kolumn-kryss (Joachim 2026-12-31). Därför läses ordningen ur källan, och bilden ritas i den.
+// Fem slag: en ensam syreatom (lådan: tätt packade järnatomer), syremolekyl, vattenmolekyl, vätemolekyl och
+// koldioxidmolekyl (svart = kolatom, NY FIGURDEL 2026-12-31).
+const M3KALLA = path.join(__dirname, '..', 'doc', 'leveranser', 'grundamnen-molekyler', 'Ova-Materia-M3-fardighetstraning-v1.md');
+const F2SLAG = [[/en svart (?:kula med en röd kula på var sida|och två röda)/, 'CO2'], [/ensam röd kula/, 'O'], [/ensamma grå kulor/, 'Fe'], [/två röda kulor/, 'O2'], [/en röd (?:kula med|och) två vita/, 'H2O'],
+  [/två vita kulor/, 'H2']];   // (koldioxiden först: dess beskrivning har också ”två röda kulor”)
+function f2Ordning(del) {
+  const t = require('fs').readFileSync(M3KALLA, 'utf8'), a = t.indexOf(`**${del}**`), b = t.indexOf('\n**', a + 4), bit = t.slice(a, b > 0 && b < t.indexOf('Bildmarkör', a) ? b : t.indexOf('Bildmarkör', a));
+  return [...bit.matchAll(/^\| \[bild: ([^\]]+)\] \|/gm)].map(m => { const f = F2SLAG.find(([re]) => re.test(m[1])); return f ? f[1] : '?' + m[1]; });
 }
-
-// ---------- F2b. Tre lådor ----------
-// Lådorna 128 × 104; i låda 1 syremolekyler, i låda 2 vattenmolekyler, i låda 3 järnatomer tätt packade.
+// en molekyl av ett slag, mitten på (cx, cy), vriden v grader
+function f2Mol(slag, cx, cy, sk, v = 0) {
+  const d = t => AM.ATOMRADIE[t === 'O2' ? 'O' : t] * sk;
+  if (slag === 'O2' || slag === 'H2') { const t = slag[0], dd = 2 * d(t) + 0.85 * sk, ux = Math.cos(rad(v)), uy = Math.sin(rad(v));
+    return mol(cx - ux * dd / 2, cy - uy * dd / 2, t, [[t, v]], sk, { namn: slag }); }
+  if (slag === 'H2O') return mol(cx, cy - 0.3 * sk, 'O', [['H', 90 + 52.25 + v], ['H', 90 - 52.25 + v]], sk, { namn: 'H2O' });
+  if (slag === 'CO2') return mol(cx, cy, 'C', [['O', v], ['O', v + 180]], sk, { namn: 'CO2' });
+  return kula(cx, cy, slag, AM.ATOMRADIE[slag] * sk);
+}
+const F2 = { a: f2Ordning('2a'), b: f2Ordning('2b') };
 {
-  const HH = 172, BX = [12, 156, 300], BW = 128, BY = 6, BH = 104, SK = 8.5;
+  const HH = 124, X = [44, 132, 220, 308, 396], Y = 46, SK = 11;
+  let ut = '';
+  F2.a.forEach((slag, i) => { ut += `  <g data-bild="${i + 1}" data-slag="${slag}">\n` + f2Mol(slag, X[i], Y, SK) + '  </g>\n'; });
+  X.forEach((x, i) => { ut += txt(x, 92, `Bild ${i + 1}`, `font-size="16" font-weight="bold" data-etikett="${i + 1}"`); });
+  ut += forkl3(HH - 8, [['O', 'syreatom'], ['H', 'väteatom'], ['C', 'kolatom']]);
+  const BESKR = { O: 'en ensam röd kula', O2: 'två röda kulor som sitter ihop', H2O: 'en röd kula med två vita kulor', H2: 'två vita kulor som sitter ihop', CO2: 'en svart kula med en röd kula på var sida' };
+  S3.skriv('om3-f2a.svg', W, HH, F2.a.map((x, i) => `Bild ${i + 1}: ${BESKR[x]}.`).join(' ') + ' Röd kula är en syreatom, vit kula en väteatom och svart kula en kolatom.', ut);
+}
+// Lådorna 80 × 104, fem molekyler i varje (järnatomerna tätt packade), på lägen som inte går in i varandra eller i kanten
+{
+  const HH = 172, BW = 80, BX = [4, 92, 180, 268, 356], BY = 6, BH = 104, SK = 5.3;
+  const LAGEN = { O2: [[20, 22, 0], [58, 20, 20], [40, 52, -15], [20, 82, 10], [60, 80, -25]], H2: [[20, 22, 0], [58, 20, 20], [40, 52, -15], [20, 82, 10], [60, 80, -25]],
+    H2O: [[20, 22, 0], [58, 20, 20], [40, 50, -15], [20, 78, 10], [60, 78, -25]], CO2: [[24, 24, -35], [56, 28, -35], [40, 56, 0], [24, 84, 30], [56, 82, 30]] };
   let ut = '';
   BX.forEach((x, i) => { ut += rekt(x, BY, BW, BH, 'none', `rx="4" stroke="${INK}" stroke-width="1.6" data-lada="${i + 1}"`); });
-  // fem molekyler per låda, på lägen som inte går in i varandra eller i lådans kant (molekylen är ca 40 lång, 16 hög)
-  const LAGEN = [[32, 24, 0], [94, 22, 20], [62, 52, -15], [30, 80, 10], [96, 80, -25]];
-  ut += `  <g data-lada-innehall="1">\n` + LAGEN.map(([x, y, v]) => mol(BX[0] + x, BY + y, 'O', [['O', v]], SK, { namn: 'O2' })).join('') + '  </g>\n';
-  ut += `  <g data-lada-innehall="2">\n` + LAGEN.map(([x, y, v]) => mol(BX[1] + x, BY + y - 4, 'O', [['H', 90 + 52.25 + v], ['H', 90 - 52.25 + v]], SK, { namn: 'H2O' })).join('') + '  </g>\n';
-  { const r = AM.ATOMRADIE.O * SK * 1.05; let g = '';
-    for (let rad3 = 0; rad3 < 5; rad3++) for (let k = 0; k < 7; k++) { const x = BX[2] + 13 + k * 2 * r + (rad3 % 2) * r, y = BY + 12 + rad3 * r * 1.75;
-      if (x + r < BX[2] + BW - 3 && y + r < BY + BH - 3) g += kula(x, y, 'Fe', r); }
-    ut += `  <g data-lada-innehall="3">\n${g}  </g>\n`; }
+  F2.b.forEach((slag, i) => {
+    let g = '';
+    if (slag === 'Fe') { const r = AM.ATOMRADIE.O * SK * 1.05;
+      for (let rad3 = 0; rad3 < 9; rad3++) for (let k = 0; k < 8; k++) { const x = BX[i] + 3 + r + k * 2 * r + (rad3 % 2) * r, y = BY + 3 + r + rad3 * r * 1.75;
+        if (x + r < BX[i] + BW - 3 && y + r < BY + BH - 3) g += kula(x, y, 'Fe', r); } }
+    else g = LAGEN[slag].map(([x, y, v]) => f2Mol(slag, BX[i] + x, BY + y, SK, v)).join('');
+    ut += `  <g data-lada-innehall="${i + 1}" data-slag="${slag}">\n${g}  </g>\n`;
+  });
   BX.forEach((x, i) => { ut += txt(x + BW / 2, BY + BH + 22, `Låda ${i + 1}`, `font-size="16" font-weight="bold" data-etikett="${i + 1}"`); });
-  ut += forkl3(HH - 10, [['O', 'syreatom'], ['H', 'väteatom'], ['Fe', 'järnatom']]);
-  S3.skriv('om3-f2b.svg', W, HH, 'Låda 1: många molekyler av två röda kulor. Låda 2: många molekyler av en röd och två vita kulor. Låda 3: många ensamma grå kulor tätt packade. Röd kula är en syreatom, vit kula en väteatom och grå kula en järnatom.', ut);
+  ut += forkl3(HH - 10, [['O', 'syreatom'], ['H', 'väteatom'], ['Fe', 'järnatom'], ['C', 'kolatom']]);
+  const BESKR = { O2: 'många molekyler av två röda kulor', H2O: 'många molekyler av en röd och två vita kulor', Fe: 'många ensamma grå kulor tätt packade', H2: 'många molekyler av två vita kulor', CO2: 'många molekyler av en svart och två röda kulor' };
+  S3.skriv('om3-f2b.svg', W, HH, F2.b.map((x, i) => `Låda ${i + 1}: ${BESKR[x]}.`).join(' ') + ' Röd kula är en syreatom, vit kula en väteatom, grå kula en järnatom och svart kula en kolatom.', ut);
 }
 
 // ---------- F7. Ammoniak på fyra sätt ----------
@@ -500,9 +522,19 @@ for (const [f, v] of Object.entries(F3_VANTAT)) {
   kolla('om2-2 modell 1 lika många plus som elektroner', (m1.match(/data-plus="1"/g) || []).length === (m1.match(/class="elektron"/g) || []).length, ''); }
 { const s = S2.las('om2-b4.svg'), t = [...s.matchAll(/data-del="(\w+)">([^<]+)</g)].map(m => m[1] + '=' + m[2]);
   kolla('om2-b4 rutans innehåll', t.join(' ') === 'atomnummer=6 tecken=C namn=kol atommassa=12', t.join(' ')); }
-{ const s = S3.las('om3-f2b.svg'), n = (i, re) => ((s.match(new RegExp(`data-lada-innehall="${i}">([\\s\\S]*?)</g>\\n  </g>|data-lada-innehall="${i}">[\\s\\S]*?(?=  <g data-lada-innehall|  <text)`)) || [''])[0].match(re) || []).length;
-  kolla('om3-f2b lådorna', n(1, /data-atom="O"/g) === 10 && n(1, /data-atom="H"/g) === 0 && n(2, /data-atom="H"/g) === 10 && n(2, /data-atom="O"/g) === 5 && n(3, /data-atom="Fe"/g) >= 15,
-    `1: O ${n(1, /data-atom="O"/g)}, 2: H ${n(2, /data-atom="H"/g)} O ${n(2, /data-atom="O"/g)}, 3: Fe ${n(3, /data-atom="Fe"/g)}`); }
+{ const s = S3.las('om3-f2b.svg'), lada = i => (s.match(new RegExp(`data-lada-innehall="${i}" data-slag="\\w+">([\\s\\S]*?)\\n  </g>\\n  (?:<g data-lada|<text)`)) || ['', ''])[1];
+  const n = (i, t) => (lada(i).match(new RegExp(`data-atom="${t}"`, 'g')) || []).length;
+  const VANT = { O2: { O: 10 }, H2O: { O: 5, H: 10 }, H2: { H: 10 }, CO2: { C: 5, O: 10 } };
+  const ok = F2.b.every((slag, k) => { const i = k + 1; if (slag === 'Fe') return n(i, 'Fe') >= 15 && ['O', 'H', 'C'].every(t => !n(i, t));
+    return ['O', 'H', 'C', 'Fe'].every(t => n(i, t) === (VANT[slag][t] || 0)); });
+  kolla('om3-f2b lådorna', ok && F2.b.length === 5, F2.b.map((slag, k) => `${k + 1} ${slag}: ` + ['O', 'H', 'C', 'Fe'].map(t => `${t}${n(k + 1, t)}`).join(' ')).join(', ')); }
+{ const a = S3.las('om3-f2a.svg'), ia = [...a.matchAll(/data-bild="(\d)" data-slag="(\w+)"/g)].map(m => m[2]), ib = [...S3.las('om3-f2b.svg').matchAll(/data-lada-innehall="(\d)" data-slag="(\w+)"/g)].map(m => m[2]);
+  kolla('om3-f2 fem olika slag', ia.slice().sort().join() === 'CO2,H2,H2O,O,O2' && ib.slice().sort().join() === 'CO2,Fe,H2,H2O,O2', `2a ${ia.slice().sort()}, 2b ${ib.slice().sort()}`);
+  kolla('om3-f2 i radernas ordning', ia.join() === f2Ordning('2a').join() && ib.join() === f2Ordning('2b').join() && !ia.concat(ib).some(x => x.startsWith('?')) && ia.length === 5 && ib.length === 5,
+    `2a ${ia.join(', ')}; 2b ${ib.join(', ')} (källans rader: ${f2Ordning('2a').join(', ')}; ${f2Ordning('2b').join(', ')})`);
+  const at = slag => (a.match(new RegExp(`data-slag="${slag}">([\\s\\S]*?)\\n  </g>`)) || ['', ''])[1], c = (slag, t) => (at(slag).match(new RegExp(`data-atom="${t}"`, 'g')) || []).length;
+  kolla('om3-f2a atomerna', c('O', 'O') === 1 && c('O2', 'O') === 2 && c('H2O', 'O') === 1 && c('H2O', 'H') === 2 && c('H2', 'H') === 2 && c('CO2', 'C') === 1 && c('CO2', 'O') === 2,
+    'en syreatom, O₂, H₂O, H₂ och CO₂ (kolatomen i mitten)'); }
 { const s = S3.las('om3-f8.svg'), alt = b => (s.match(new RegExp(`data-alternativ="${b}">([\\s\\S]*?)</g>`)) || ['', ''])[1];
   const h = b => (alt(b).match(/data-atomtecken="H"/g) || []).length, st = b => (alt(b).match(/data-bindning=/g) || []).length;
   kolla('om3-f8 vätena och strecken', [h('A'), h('B'), h('C'), h('D')].join() === '4,3,4,3' && [st('A'), st('B'), st('C'), st('D')].join() === '4,3,4,4', `H ${['A', 'B', 'C', 'D'].map(h)}, streck ${['A', 'B', 'C', 'D'].map(st)}`); }

@@ -36,11 +36,9 @@ Kolumner: Kolväte · Inte kolväte
 |---|---|
 | Metan | Kolväte |
 | Propan | Kolväte |
-| Eten | Kolväte |
 | Etanol | Inte kolväte |
-| Oktan | Kolväte |
+| Eten | Kolväte |
 | Koldioxid | Inte kolväte |
-| Glukos | Inte kolväte |
 
 Återkoppling efter svar: Ett kolväte innehåller bara kol och väte. Etanol och glukos innehåller också syre.
 
@@ -84,7 +82,6 @@ Kolumner: Gas · Vätska · Fast
 | Propan (3 kolatomer) | Gas |
 | En alkan med 20 kolatomer | Fast |
 | Oktan (8 kolatomer) | Vätska |
-| Butan (4 kolatomer) | Gas |
 
 Återkoppling efter svar: Kokpunkten stiger med kedjans längd. Upp till butan är alkanerna gaser, från pentan vätskor och från sjutton kolatomer fasta.
 
@@ -149,7 +146,7 @@ Rätt: 12 · 16 · 22 · 58
 
 ## 7 Hitta felet (färdighet 4)
 
-[BILD ÖO2-P9: Fyra strukturformler A–D. A: tre C i rad, med tre H på kolen i ändarna och två H på kolet i mitten. B: fyra C i rad, där det andra kolet har streck till tre H. C: tre C i rad med ett dubbelstreck mellan det första och det andra, där det första kolet har streck till tre H. D: två C i rad med streck till tre H var.]
+[BILD ÖO2-P9: Fem strukturformler A–E. A: tre C i rad, med tre H på kolen i ändarna och två H på kolet i mitten. B: fyra C i rad, där det andra kolet har streck till tre H. C: tre C i rad med ett dubbelstreck mellan det första och det andra, där det första kolet har streck till tre H. D: två C i rad med streck till tre H var. E: två C med ett trippelstreck emellan och streck till ett H var.]
 
 Kolumner: Rätt ritad · Fel ritad
 
@@ -159,6 +156,7 @@ Kolumner: Rätt ritad · Fel ritad
 | B | Fel ritad |
 | C | Fel ritad |
 | D | Rätt ritad |
+| E | Rätt ritad |
 
 Återkoppling efter svar: Kontrollräkna: fyra bindningar per kolatom, en per väteatom, och dubbelbindningen räknas som två.
 
@@ -172,8 +170,9 @@ Kolumner: Isomerer · Inte isomerer · Samma ämne
 |---|---|
 | n-butan och isobutan | Isomerer |
 | Butan och buten | Inte isomerer |
-| Rak kedja av pentan och samma kedja ritad böjd | Samma ämne |
 | n-pentan och isopentan | Isomerer |
+| Rak kedja av pentan och samma kedja ritad böjd | Samma ämne |
+| Propan och propen | Inte isomerer |
 
 Återkoppling efter svar: Isomerer har samma summaformel men olika form. Butan och buten har olika många väteatomer.
 

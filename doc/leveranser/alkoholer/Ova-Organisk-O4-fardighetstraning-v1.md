@@ -29,11 +29,10 @@ Kolumner: Alkohol · Inte alkohol
 | Rad | Rätt |
 |---|---|
 | Metanol | Alkohol |
-| Etan | Inte alkohol |
 | Glykol | Alkohol |
+| Etan | Inte alkohol |
 | Ättiksyra | Inte alkohol |
 | Etanol | Alkohol |
-| Glycerol | Alkohol |
 
 Återkoppling efter svar: En alkohol har en eller flera OH-grupper (hydroxylgrupper) bundna till kolatomer. Etan saknar OH-grupp, och ättiksyra har en karboxylgrupp och är en syra.
 
@@ -81,6 +80,7 @@ Kolumner: En · Två · Tre
 | Glykol | Två |
 | Glycerol | Tre |
 | Metanol | En |
+| Propanol | En |
 
 ---
 
@@ -100,7 +100,7 @@ Begreppsruta: metanol · etanol · glykol · glycerol
 
 ## 6 Rita alkoholer (färdighet 3)
 
-[BILD ÖO4-P1: Fyra strukturformler A–D med namn. A etanol: två C i rad och en OH-grupp på det andra kolet, med H på resten. B glykol: två C i rad där det första kolet har två OH-grupper och ett H, och det andra tre H. C glycerol: tre C i rad med en OH-grupp på varje kol och H på resten. D metanol: ett C med streck till tre H och till ett H, som har streck till ett O, som har streck till ett H.]
+[BILD ÖO4-P1: Fem strukturformler A–E med namn. A etanol: två C i rad och en OH-grupp på det andra kolet, med H på resten. B glykol: två C i rad där det första kolet har två OH-grupper och ett H, och det andra tre H. C glycerol: tre C i rad med en OH-grupp på varje kol och H på resten. D metanol: ett C med streck till tre H och till ett H, som har streck till ett O, som har streck till ett H. E propanol: tre C i rad med en OH-grupp på det sista kolet och H på resten.]
 
 Kolumner: Rätt ritad · Fel ritad
 
@@ -110,6 +110,7 @@ Kolumner: Rätt ritad · Fel ritad
 | B | Fel ritad |
 | D | Fel ritad |
 | C | Rätt ritad |
+| E | Rätt ritad |
 
 ---
 
@@ -123,6 +124,7 @@ Kolumner: Blandbar · Löser sig dåligt
 | Etanol | Blandbar |
 | Pentanol | Löser sig dåligt |
 | Glycerol | Blandbar |
+| Butanol | Löser sig dåligt |
 
 Återkoppling efter svar: OH-gruppen dras till vatten, men en lång kolvätedel gör att alkoholen löser sig dåligt.
 

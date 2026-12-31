@@ -30,23 +30,15 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Socker",
-       "svar": 0
-      },
-      {
        "text": "Koldioxid",
        "svar": 1
       },
       {
-       "text": "Matolja",
+       "text": "Socker",
        "svar": 0
       },
       {
        "text": "Kalksten",
-       "svar": 1
-      },
-      {
-       "text": "Kolmonoxid",
        "svar": 1
       }
      ]
@@ -69,8 +61,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo1-f2.svg",
       "bredd": 440,
-      "hojd": 259,
-      "beskrivning": "Fyra strukturformler A–D. A: C med streck till fyra H. B: två C med ett dubbelstreck emellan och streck till två H var. C: C med streck till fem H. D: H–H–C, där C har streck till tre H till.",
+      "hojd": 323,
+      "beskrivning": "Fem strukturformler A–E. A: C med streck till fyra H. B: två C med ett dubbelstreck emellan och streck till två H var. C: C med streck till fem H. D: H–H–C, där C har streck till tre H till. E: två C med ett streck emellan och streck till tre H var.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -97,6 +89,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "B",
+       "svar": 0
+      },
+      {
+       "text": "E",
        "svar": 0
       }
      ]

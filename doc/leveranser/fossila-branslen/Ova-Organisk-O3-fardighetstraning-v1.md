@@ -49,11 +49,9 @@ Kolumner: Fossilt bränsle · Biobränsle
 |---|---|
 | Stenkol | Fossilt bränsle |
 | Naturgas | Fossilt bränsle |
-| Bensin | Fossilt bränsle |
 | Etanol | Biobränsle |
-| Diesel | Fossilt bränsle |
+| Bensin | Fossilt bränsle |
 | Biogas | Biobränsle |
-| Pellets | Biobränsle |
 
 Not till Code: Torv tas inte med, eftersom den är första steget i kolserien och inte självklart hör till någon grupp.
 
@@ -80,7 +78,7 @@ Kolumner: 1 · 2 · 3 · 4 · 5
 
 ## 4 God eller dålig tillgång på syre (färdighet 9, text D)
 
-Vad bildas när ett kolväte brinner?
+Vad bildas eller frigörs när ett kolväte brinner?
 Kolumner: God tillgång på syre · Dålig tillgång på syre · Båda
 
 | Rad | Rätt |
@@ -89,6 +87,7 @@ Kolumner: God tillgång på syre · Dålig tillgång på syre · Båda
 | Kolmonoxid | Dålig tillgång på syre |
 | Vatten | Båda |
 | Sot | Dålig tillgång på syre |
+| Värme | Båda |
 
 ---
 
@@ -196,5 +195,7 @@ Kolumner: Rätt · Fel
 | Kolet i ett biobränsle har nyligen tagits upp från luften av växter. | Rätt |
 | Biobränslen påverkar aldrig växthuseffekten. | Fel |
 | Biobränslen är förnybara om nya växter får växa upp. | Rätt |
+| Att elda ved är ett sätt att använda biobränsle. | Rätt |
+| Biogas har bildats av växter under miljontals år. | Fel |
 
-Återkoppling efter svar: Biobränslen förstärker inte växthuseffekten bara om nya växter tar upp kolet och tillverkningen inte drivs med fossil energi.
+Återkoppling efter svar: Biobränslen förstärker inte växthuseffekten bara om nya växter tar upp kolet och tillverkningen inte drivs med fossil energi. Biogas bildas när avfall rötas. Det som bildats under miljontals år är fossila bränslen.

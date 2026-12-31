@@ -14,8 +14,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo4-p1.svg",
       "bredd": 440,
-      "hojd": 256,
-      "beskrivning": "Fyra strukturformler A–D med namn. A etanol: två C i rad och en OH-grupp på det andra kolet, med H på resten. B glykol: två C i rad där det första kolet har två OH-grupper och ett H, och det andra tre H. C glycerol: tre C i rad med en OH-grupp på varje kol och H på resten. D metanol: ett C med streck till tre H och till ett H, som har streck till ett O, som har streck till ett H.",
+      "hojd": 384,
+      "beskrivning": "Fem strukturformler A–E med namn. A etanol: två C i rad och en OH-grupp på det andra kolet, med H på resten. B glykol: två C i rad där det första kolet har två OH-grupper och ett H, och det andra tre H. C glycerol: tre C i rad med en OH-grupp på varje kol och H på resten. D metanol: ett C med streck till tre H och till ett H, som har streck till ett O, som har streck till ett H. E propanol: tre C i rad med en OH-grupp på det sista kolet och H på resten.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -42,6 +42,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "C",
+       "svar": 0
+      },
+      {
+       "text": "E",
        "svar": 0
       }
      ]
@@ -77,6 +81,10 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Glycerol",
        "svar": 0
+      },
+      {
+       "text": "Butanol",
+       "svar": 1
       }
      ]
     }
@@ -164,8 +172,8 @@ Bok.niva('repetitionsbok', {
      "bild": {
       "fil": "bilder/oo5-p5.svg",
       "bredd": 440,
-      "hojd": 259,
-      "beskrivning": "Fyra strukturformler A–D med namn. A myrsyra: H–C, där C har ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. B ättiksyra: två C i rad, det första med tre H, det andra med enkelstreck till två O, där det ena O har streck till ett H. C ättiksyra: två C i rad, det första med tre H, det andra med ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. D smörsyra: fem C i rad med H på de fyra första och en karboxylgrupp sist.",
+      "hojd": 323,
+      "beskrivning": "Fem strukturformler A–E med namn. A myrsyra: H–C, där C har ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. B ättiksyra: två C i rad, det första med tre H, det andra med enkelstreck till två O, där det ena O har streck till ett H. C ättiksyra: två C i rad, det första med tre H, det andra med ett dubbelstreck till ett O och ett streck till ett O som har streck till ett H. D smörsyra: fem C i rad med H på de fyra första och en karboxylgrupp sist. E propionsyra: tre C i rad med H på de två första och en karboxylgrupp sist.",
       "kalla": "Bild: Kemiboken"
      }
     },
@@ -192,6 +200,10 @@ Bok.niva('repetitionsbok', {
       },
       {
        "text": "C",
+       "svar": 0
+      },
+      {
+       "text": "E",
        "svar": 0
       }
      ]
@@ -560,10 +572,6 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Pasta",
        "svar": 0
-      },
-      {
-       "text": "Äggvita",
-       "svar": 1
       }
      ]
     }
@@ -695,12 +703,20 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
+       "text": "Den mittersta fettsyran",
+       "svar": 1
+      },
+      {
        "text": "Den nedersta fettsyran",
        "svar": 2
       },
       {
-       "text": "Den mittersta fettsyran",
-       "svar": 1
+       "text": "En fettsyra utan dubbelbindningar",
+       "svar": 0
+      },
+      {
+       "text": "En fettsyra med två dubbelbindningar",
+       "svar": 2
       }
      ]
     }

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 258.5" width="440" height="258.5" role="img" aria-labelledby="t">
-  <title id="t">Fyra rutor A–D med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 323" width="440" height="323" role="img" aria-labelledby="t">
+  <title id="t">Fem rutor A–E med en strukturformel i varje, ritad med bokstäverna C och H och streck för bindningarna</title>
   <rect x="40" y="1.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="A"/>
   <text x="20" y="39" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
   <g data-ruta="A" data-enhet="A-1">
@@ -100,5 +100,18 @@
   <text x="256" y="208.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
   <text x="256" y="254.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
   <text x="296" y="231.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <rect x="40" y="259.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="E"/>
+  <text x="20" y="297" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="E">E</text>
+  <g data-ruta="E" data-enhet="E-1">
+  <line x1="224.79" y1="284.04" x2="247.21" y2="284.04" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="3" />
+  <line x1="224.79" y1="290.5" x2="247.21" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="3" />
+  <line x1="224.79" y1="296.96" x2="247.21" y2="296.96" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="3" />
+  <line x1="207.21" y1="290.5" x2="183.91" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="264.79" y1="290.5" x2="288.09" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <text x="216" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="256" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="176" y="295.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="296" y="295.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
   </g>
 </svg>

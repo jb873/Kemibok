@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 258.5" width="440" height="258.5" role="img" aria-labelledby="t">
-  <title id="t">Fyra rutor A–D med en organisk syra i varje: myrsyra, ättiksyra, ättiksyra och smörsyra, ritade med bokstäverna C, H och O och streck för bindningarna</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 323" width="440" height="323" role="img" aria-labelledby="t">
+  <title id="t">Fem rutor A–E med en organisk syra i varje: myrsyra, ättiksyra, ättiksyra, smörsyra och propionsyra, ritade med bokstäverna C, H och O och streck för bindningarna</title>
   <rect x="40" y="1.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="A"/>
   <text x="20" y="39" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A">A</text>
   <text x="52" y="38" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="myrsyra" text-anchor="start">myrsyra</text>
@@ -94,5 +94,32 @@
   <text x="319" y="210.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
   <text x="351" y="231.95"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
   <text x="383" y="231.12"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  </g>
+  <rect x="40" y="259.5" width="392" height="62" fill="none" rx="6" stroke="#2d4a35" stroke-width="1.5" data-ram="E"/>
+  <text x="20" y="297" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="E">E</text>
+  <text x="52" y="296" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" data-namn="propionsyra" text-anchor="start">propionsyra</text>
+  <g data-ruta="E" data-enhet="E-1">
+  <line x1="231.79" y1="290.5" x2="246.21" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="263.79" y1="290.5" x2="278.21" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-C" data-n="1" />
+  <line x1="214.21" y1="290.5" x2="198.91" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="223" y1="282.58" x2="223" y2="276.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="223" y1="298.42" x2="223" y2="304.58" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="255" y1="282.58" x2="255" y2="276.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="255" y1="298.42" x2="255" y2="304.58" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-H" data-n="1" />
+  <line x1="283.77" y1="282.58" x2="283.77" y2="277.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="290.23" y1="282.58" x2="290.23" y2="277.42" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="2" />
+  <line x1="295.79" y1="290.5" x2="309.7" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="C-O" data-n="1" />
+  <line x1="328.3" y1="290.5" x2="343.09" y2="290.5" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="O-H" data-n="1" />
+  <text x="223" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="255" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="287" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2d4a35" font-weight="bold" data-atom="C" >C</text>
+  <text x="191" y="295.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="223" y="274.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="223" y="316.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="255" y="274.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="255" y="316.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
+  <text x="287" y="275.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="319" y="296.45"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#C0392B" font-weight="bold" data-atom="O" >O</text>
+  <text x="351" y="295.62"   text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.62" fill="#2d4a35"  data-atom="H" >H</text>
   </g>
 </svg>

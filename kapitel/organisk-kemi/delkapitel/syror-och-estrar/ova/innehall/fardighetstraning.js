@@ -36,10 +36,6 @@ Bok.niva('repetitionsbok', {
        "svar": 3
       },
       {
-       "text": "Metanol",
-       "svar": 1
-      },
-      {
        "text": "Myrsyra",
        "svar": 2
       }

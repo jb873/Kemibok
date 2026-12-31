@@ -58,6 +58,8 @@ Kolumner: Grundämne · Kemisk förening
 | En kemisk förening har samma egenskaper som grundämnena den är uppbyggd av. | Fel |
 | Kväve förekommer som molekyler med två atomer. | Rätt |
 | Ett ämne med många atomer i varje molekyl är alltid en kemisk förening. | Fel |
+| Syrgas, O₂, är ett grundämne. | Rätt |
+| Vatten innehåller två atomslag och är därför en kemisk förening. | Rätt |
 
 Återkoppling efter svar: Det är antalet olika atomslag som avgör, inte antalet atomer. Ett atomslag är ett grundämne, minst två är en kemisk förening.
 
@@ -72,6 +74,8 @@ Kolumner: En atom · En molekyl av ett grundämne · En molekyl av en kemisk fö
 | [bild: en ensam röd kula] | En atom |
 | [bild: en röd kula med två vita kulor] | En molekyl av en kemisk förening |
 | [bild: två röda kulor som sitter ihop] | En molekyl av ett grundämne |
+| [bild: två vita kulor som sitter ihop] | En molekyl av ett grundämne |
+| [bild: en svart kula med en röd kula på var sida] | En molekyl av en kemisk förening |
 
 **2b** Innehåller lådan ett grundämne eller en kemisk förening?
 Kolumner: Grundämne · Kemisk förening
@@ -80,8 +84,10 @@ Kolumner: Grundämne · Kemisk förening
 | [bild: låda med många molekyler av två röda kulor] | Grundämne |
 | [bild: låda med många molekyler av en röd och två vita kulor] | Kemisk förening |
 | [bild: låda med många ensamma grå kulor tätt packade] | Grundämne |
+| [bild: låda med många molekyler av två vita kulor] | Grundämne |
+| [bild: låda med många molekyler av en svart och två röda kulor] | Kemisk förening |
 
-Under bilderna: röd = syreatom, vit = väteatom, grå = järnatom. Bildmarkör: ÖM3-F2.
+Under bilderna: röd = syreatom, vit = väteatom, grå = järnatom, svart = kolatom. Bildmarkör: ÖM3-F2.
 
 ---
 
@@ -97,6 +103,7 @@ Kolumner: 1 · 2 · 3 · 4
 | Syreatomer i H₂O | 1 |
 | Syreatomer i CO₂ | 2 |
 | Väteatomer i CH₄ | 4 |
+| Kolatomer i CO₂ | 1 |
 
 **3b**
 | Rad | Rätt |
@@ -105,6 +112,7 @@ Kolumner: 1 · 2 · 3 · 4
 | Kväveatomer i N₂ | 2 |
 | Syreatomer i CO | 1 |
 | Syreatomer i SO₃ | 3 |
+| Kväveatomer i NH₃ | 1 |
 
 Återkoppling efter svar: Den lilla siffran gäller atomslaget före den. Står det ingen siffra är det en atom.
 
@@ -233,6 +241,7 @@ Bildmarkör: ÖM3-F7.
 | Syre | 2 |
 | Kol | 4 |
 | Kväve | 3 |
+| Syre i koldioxid, O=C=O | 2 |
 
 **8b** Vilken strukturformel A–D är rätt för metan, CH₄?
 [BILD ÖM3-F8: A: C i mitten med streck till fyra H, uppe, nere, höger och vänster. B: C i mitten med streck till tre H. C: H–H–C–H–H på en rad. D: C i mitten med två streck till ett H och streck till två H.]

@@ -37,7 +37,6 @@ Kolumner: Monosackarid · Disackarid · Polysackarid
 | Rad | Rätt |
 |---|---|
 | Glukos | Monosackarid |
-| Fruktos | Monosackarid |
 | Stärkelse | Polysackarid |
 | Sackaros | Disackarid |
 | Laktos | Disackarid |
@@ -98,11 +97,10 @@ Kolumner: Fettlösligt · Vattenlösligt
 | Rad | Rätt |
 |---|---|
 | A-vitamin | Fettlösligt |
-| C-vitamin | Vattenlösligt |
 | D-vitamin | Fettlösligt |
+| C-vitamin | Vattenlösligt |
 | B-vitamin | Vattenlösligt |
 | K-vitamin | Fettlösligt |
-| E-vitamin | Fettlösligt |
 
 Återkoppling efter svar: Fyra vitaminer är fettlösliga, A, D, E och K. Nio är vattenlösliga: C-vitamin och åtta B-vitaminer.
 
@@ -150,7 +148,6 @@ Kolumner: Blåsvart · Ingen färgändring
 | Socker | Ingen färgändring |
 | Matolja | Ingen färgändring |
 | Pasta | Blåsvart |
-| Äggvita | Ingen färgändring |
 
 ---
 
@@ -187,8 +184,10 @@ Kolumner: Mättad · Enkelomättad · Fleromättad
 | Rad | Rätt |
 |---|---|
 | Den översta fettsyran | Mättad |
-| Den nedersta fettsyran | Fleromättad |
 | Den mittersta fettsyran | Enkelomättad |
+| Den nedersta fettsyran | Fleromättad |
+| En fettsyra utan dubbelbindningar | Mättad |
+| En fettsyra med två dubbelbindningar | Fleromättad |
 
 ---
 

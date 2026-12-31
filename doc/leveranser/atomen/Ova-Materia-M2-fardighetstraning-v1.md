@@ -33,8 +33,10 @@ Kolumner: Positiv · Negativ · Ingen laddning
 | Rad | Rätt |
 |---|---|
 | Proton | Positiv |
-| Neutron | Ingen laddning |
 | Elektron | Negativ |
+| Neutron | Ingen laddning |
+| Atomkärnan | Positiv |
+| En hel atom | Ingen laddning |
 
 **1b** Var finns partikeln? Kryssa för varje rad.
 Kolumner: I kärnan · Runt kärnan
@@ -43,6 +45,8 @@ Kolumner: I kärnan · Runt kärnan
 | Proton | I kärnan |
 | Elektron | Runt kärnan |
 | Neutron | I kärnan |
+| Valenselektronerna | Runt kärnan |
+| Elektronerna i K-skalet | Runt kärnan |
 
 **1c** Hur stor massa har partikeln? Kryssa för varje rad.
 Kolumner: Ungefär 1 u · Ungefär en tvåtusendel av en protons massa
@@ -51,6 +55,8 @@ Kolumner: Ungefär 1 u · Ungefär en tvåtusendel av en protons massa
 | Proton | Ungefär 1 u |
 | Neutron | Ungefär 1 u |
 | Elektron | Ungefär en tvåtusendel av en protons massa |
+| Väteatomens kärna, en proton | Ungefär 1 u |
+| En valenselektron | Ungefär en tvåtusendel av en protons massa |
 
 ---
 
@@ -92,7 +98,6 @@ Kolumner: Lämnar elektroner · Tar upp elektroner · Reagerar nästan inte
 | Rad | Rätt |
 |---|---|
 | Natrium (2, 8, 1) | Lämnar elektroner |
-| Litium (2, 1) | Lämnar elektroner |
 | Neon (2, 8) | Reagerar nästan inte |
 | Syre (2, 6) | Tar upp elektroner |
 | Fluor (2, 7) | Tar upp elektroner |
@@ -115,9 +120,8 @@ Kolumner: Rätt · Fel
 | Atomnumret anger hur många protoner kärnan har. | Rätt |
 | Elektronen har ingen massa. | Fel |
 | En hel atom har lika många elektroner som protoner. | Rätt |
-| M-skalet rymmer högst 8 elektroner. | Fel |
 
-Återkoppling efter svar: Isotoper av samma atomslag har olika många neutroner och därför olika massa. Elektronen har massa, men mycket liten. M-skalet rymmer 18 elektroner, men hos de 20 första atomslagen får det 8 innan N-skalet börjar fyllas.
+Återkoppling efter svar: Isotoper av samma atomslag har olika många neutroner och därför olika massa. Elektronen har massa, men mycket liten.
 
 ---
 
@@ -144,9 +148,8 @@ Kolumner: Går · Går inte
 | Rad | Rätt |
 |---|---|
 | Trä från en vikingabåt | Går |
-| Ett ben från en grav från medeltiden | Går |
 | En sten med runor | Går inte |
-| Ett tyg av lin | Går |
+| Ett ben från en grav från medeltiden | Går |
 | Ett spänne av brons | Går inte |
 | Ett ben som är omkring 100 000 år gammalt | Går inte |
 

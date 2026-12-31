@@ -129,15 +129,6 @@ Bok.niva('repetitionsbok', {
        "svar": 2
       },
       {
-       "text": "Vattnet blir rött när saft hälls i.",
-       "alternativ": [
-        "Ett nytt ämne har bildats",
-        "Inget nytt ämne har bildats",
-        "Tecknet räcker inte för att avgöra"
-       ],
-       "svar": 2
-      },
-      {
        "text": "Ved brinner och det blir aska kvar. Askan har andra egenskaper än veden.",
        "alternativ": [
         "Ett nytt ämne har bildats",
@@ -145,6 +136,15 @@ Bok.niva('repetitionsbok', {
         "Tecknet räcker inte för att avgöra"
        ],
        "svar": 0
+      },
+      {
+       "text": "En spisplatta lyser rött.",
+       "alternativ": [
+        "Ett nytt ämne har bildats",
+        "Inget nytt ämne har bildats",
+        "Tecknet räcker inte för att avgöra"
+       ],
+       "svar": 2
       }
      ]
     },
@@ -166,25 +166,7 @@ Bok.niva('repetitionsbok', {
      "slag": "flerval",
      "rader": [
       {
-       "text": "En spisplatta lyser rött.",
-       "alternativ": [
-        "Ett nytt ämne har bildats",
-        "Inget nytt ämne har bildats",
-        "Tecknet räcker inte för att avgöra"
-       ],
-       "svar": 2
-      },
-      {
        "text": "En isbit smälter. När vattnet fryses blir det is igen.",
-       "alternativ": [
-        "Ett nytt ämne har bildats",
-        "Inget nytt ämne har bildats",
-        "Tecknet räcker inte för att avgöra"
-       ],
-       "svar": 1
-      },
-      {
-       "text": "Sockret syns inte längre i teet, men teet smakar sött.",
        "alternativ": [
         "Ett nytt ämne har bildats",
         "Inget nytt ämne har bildats",

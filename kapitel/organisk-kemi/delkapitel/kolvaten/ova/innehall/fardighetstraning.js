@@ -30,23 +30,15 @@ Bok.niva('repetitionsbok', {
        "svar": 0
       },
       {
-       "text": "Eten",
-       "svar": 0
-      },
-      {
        "text": "Etanol",
        "svar": 1
       },
       {
-       "text": "Oktan",
+       "text": "Eten",
        "svar": 0
       },
       {
        "text": "Koldioxid",
-       "svar": 1
-      },
-      {
-       "text": "Glukos",
        "svar": 1
       }
      ]
@@ -176,10 +168,6 @@ Bok.niva('repetitionsbok', {
       {
        "text": "Oktan (8 kolatomer)",
        "svar": 1
-      },
-      {
-       "text": "Butan (4 kolatomer)",
-       "svar": 0
       }
      ]
     }

@@ -36,11 +36,9 @@ Kolumner: Organiskt · Räknas som oorganiskt
 |---|---|
 | Metan | Organiskt |
 | Etanol | Organiskt |
-| Socker | Organiskt |
 | Koldioxid | Räknas som oorganiskt |
-| Matolja | Organiskt |
+| Socker | Organiskt |
 | Kalksten | Räknas som oorganiskt |
-| Kolmonoxid | Räknas som oorganiskt |
 
 Återkoppling efter svar: Organisk kemi är kolföreningarnas kemi. Några enkla kolföreningar, som koldioxid, kolmonoxid och karbonater som kalksten, räknas av tradition till den oorganiska kemin.
 
@@ -48,7 +46,7 @@ Kolumner: Organiskt · Räknas som oorganiskt
 
 ## 2 Hur många bindningar? (färdighet 2, text A)
 
-[BILD ÖO1-F2: Fyra strukturformler A–D. A: C med streck till fyra H. B: två C med ett dubbelstreck emellan och streck till två H var. C: C med streck till fem H. D: H–H–C, där C har streck till tre H till.]
+[BILD ÖO1-F2: Fem strukturformler A–E. A: C med streck till fyra H. B: två C med ett dubbelstreck emellan och streck till två H var. C: C med streck till fem H. D: H–H–C, där C har streck till tre H till. E: två C med ett streck emellan och streck till tre H var.]
 
 Vilka strukturformler är möjliga?
 Kolumner: Möjlig · Inte möjlig
@@ -59,6 +57,7 @@ Kolumner: Möjlig · Inte möjlig
 | C | Inte möjlig |
 | D | Inte möjlig |
 | B | Möjlig |
+| E | Möjlig |
 
 Återkoppling efter svar: Kol har alltid fyra bindningar och väte en. En dubbelbindning räknas som två.
 
@@ -133,7 +132,7 @@ Begreppsruta: metan · etan · propan
 
 ## 7 Kedja, gren eller ring (färdighet 4)
 
-[BILD ÖO1-P2: Tre kolskelett A–C. A: fyra kolatomer i en rak rad. B: tre kolatomer i rad och en fjärde kolatom bunden till den mittersta. C: en ring av fem kolatomer och en syreatom, med en kolatom utanför ringen.]
+[BILD ÖO1-P2: Fem kolskelett A–E. A: fyra kolatomer i en rak rad. B: tre kolatomer i rad och en fjärde kolatom bunden till den mittersta. C: en ring av fem kolatomer och en syreatom, med en kolatom utanför ringen. D: fem kolatomer i en rak rad. E: fyra kolatomer i rad och en femte kolatom bunden till den andra.]
 
 Kolumner: Kedja · Gren · Ring
 
@@ -142,6 +141,8 @@ Kolumner: Kedja · Gren · Ring
 | A | Kedja |
 | C | Ring |
 | B | Gren |
+| D | Kedja |
+| E | Gren |
 
 ---
 
@@ -163,24 +164,28 @@ Not till Code: Grafen är struken. Kemiboken nämner inte någon användning av 
 ## 9 Vad reagerar och vad bildas? (färdighet 8)
 
 **9a Fotosyntesen**
-Kolumner: Reagerar i fotosyntesen · Bildas i fotosyntesen
+Kolumner: Före pilen · Efter pilen
 
 | Rad | Rätt |
 |---|---|
-| Koldioxid | Reagerar i fotosyntesen |
-| Glukos | Bildas i fotosyntesen |
-| Syrgas | Bildas i fotosyntesen |
-| Vatten | Reagerar i fotosyntesen |
+| Koldioxid | Före pilen |
+| Glukos | Efter pilen |
+| Syrgas | Efter pilen |
+| Vatten | Före pilen |
+| Ljusenergi | Före pilen |
 
 **9b Cellandningen**
-Kolumner: Reagerar i cellandningen · Bildas i cellandningen
+Kolumner: Före pilen · Efter pilen
 
 | Rad | Rätt |
 |---|---|
-| Koldioxid | Bildas i cellandningen |
-| Glukos | Reagerar i cellandningen |
-| Syrgas | Reagerar i cellandningen |
-| Vatten | Bildas i cellandningen |
+| Koldioxid | Efter pilen |
+| Glukos | Före pilen |
+| Syrgas | Före pilen |
+| Vatten | Efter pilen |
+| Energi | Efter pilen |
+
+Återkoppling efter svar: I fotosyntesen tas ljusenergi upp. I cellandningen frigörs energi.
 
 ---
 
@@ -210,5 +215,6 @@ Kolumner: Rätt · Fel
 | Cellandningen sker bara på natten. | Fel |
 | Cellandningen pågår i alla levande celler dygnet runt. | Rätt |
 | Kolet i en växt kommer från jorden. | Fel |
+| Fotosyntesen sker bara när det är ljust. | Rätt |
 
 Återkoppling efter svar: Kolet kommer från koldioxiden i luften. Växten har cellandning hela tiden, och fotosyntes när det är ljust.
