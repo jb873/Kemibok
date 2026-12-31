@@ -52,7 +52,7 @@ const avlRad = (l, k) => (L.avlasning(l).rader.find(r => r[0] === k) || [, ]).sl
   lika(b.text, 'Syre kan bara ha två bindningar. Ta bort den tredje väteatomen.', 'skiss b beskedet'); lika(b.atom, 0, 'skiss b den röda atomen');
   lika(b.bindning, 2, 'skiss b den röda bindningen'); lika(avlRad(l, 'Yttersta skalet (syre)').join(' | '), '3 egna + 6 delade = 9\nsyre har bara två bindningar | true', 'skiss b yttersta skalet'); }
 { const l = { atomer: ['O', 'H', 'H'], bindningar: [[0, 1], [1, 2]] }, b = L.friBesked(l), rb = L.regelbrott(l);
-  lika(b.text, 'Väte kan bara ha en bindning. Flytta den andra väteatomen så att den binds till syret.', 'O–H–H beskedet');
+  lika(b.text, 'Väte kan bara ha en bindning. Flytta den yttre väteatomen så att den binds till syret.', 'O–H–H beskedet');
   lika(`${rb.atom} ${rb.flytta} ${rb.till}`, '1 2 0', 'O–H–H: mittersta vätet bryter mot regeln, det yttre flyttas till syret');
   lika(avlRad(l, 'Yttersta skalet (väte)').join(' | '), '0 egna + 4 delade = 4\nväte rymmer bara 2 | true', 'O–H–H yttersta skalet');
   lika(avlRad(l, 'Formel, strukturformel och formelmassa').join(' | '), 'Molekylen går inte att bygga så | true', 'O–H–H formeln');

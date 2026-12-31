@@ -236,10 +236,11 @@
       // dit: en annan atom i molekylen med en ledig bindning (flest lediga, den först byggda vid lika)
       let till = -1, fri = 0;
       l.atomer.forEach((a, k) => { if (k === i || k === j || ATOMSLAG[a.t].metall) return; const f = ATOMSLAG[a.t].bindningar - parTill(l, k); if (f > fri) { fri = f; till = k; } });
+      // atomen som flyttas sitter ytterst (en bindning): "den yttre väteatomen", så att texten följer pilen (Joachim 2026-12-31)
       if (ande && till >= 0) {
         const T = ATOMSLAG[l.atomer[till].t], flera = l.atomer.filter(a => a.t === l.atomer[till].t).length > 1;
         return { atom: i, bindning: bi, flytta: j, till, vad,
-          hur: `Flytta ${jNamn} så att den binds till ${flera ? `en ${T.namn}atom som har en ledig bindning` : liten(T.bestamd)}.` };
+          hur: `Flytta ${l.atomer[j].t === l.atomer[i].t ? `den yttre ${J.namn}atomen` : jNamn} så att den binds till ${flera ? `en ${T.namn}atom som har en ledig bindning` : liten(T.bestamd)}.` };
       }
       return { atom: i, bindning: bi, flytta: ande ? j : null, till: null, vad,
         hur: ande ? `Ta bort ${jNamn}.` : `Bygg om så att ${liten(A.bestamd)} har ${BIND[max]} bindning${max > 1 ? 'ar' : ''}.` };
