@@ -327,11 +327,11 @@ const T17 = { dx: 38, dy: 26, fs: 17 }, P17 = {};
   const A = i => G.atomer[i], N = A(g.n), HS = A(g.hs), C = A(g.c), O = A(g.o);
   ut += nrPil(1, N.x - 66, N.y + 6.5, N.x - 54, N.y, N.x - 13, N.y);
   ut += nrPil(3, HS.x - 52, HS.y - 14, HS.x - 40, HS.y - 12, HS.x - 10, HS.y - 2);
-  ut += nrPil(2, O.x + 30, O.y + 46, O.x + 22, O.y + 38, (C.x + O.x) / 2 + 2, O.y + 6);
+  ut += nrPil(2, C.x, C.y + 64, C.x, C.y + 46, C.x, C.y + 13); // rakt upp mot karboxylgruppens kolatom, inte mot OH (Joachim 2026-12-31)
   const pa = P.atomer[g1.c], pb = P.atomer[n2], mx = (pa.x + pb.x) / 2;
   ut += nrPil(4, mx - 30, 252, mx - 22, 238, mx - 2, pa.y + 8);
   P17.G = G; P17.P = P; P17.mal = { 1: [N.x, N.y], 2: [C.x, C.y], 3: [HS.x, HS.y], 4: [mx, pa.y] };
-  S_P2.skriv('oo6-p17.svg', W, HH, 'Överst strukturformeln för glycin med pilarna 1–3: pil 1 mot kväveatomen med sina två väteatomer, pil 2 mot kolatomen med dubbelbindningen och OH-gruppen, pil 3 mot väteatomen på mittkolet. Under den två glycin som sitter ihop, och den gröna bindningen mellan dem märkt 4', ut);
+  S_P2.skriv('oo6-p17.svg', W, HH, 'Överst strukturformeln för glycin med pilarna 1–3: pil 1 mot kväveatomen med sina två väteatomer, pil 2 underifrån mot kolatomen i karboxylgruppen (kolatomen med dubbelbindningen till syre och OH-gruppen), pil 3 mot väteatomen på mittkolet. Under den två glycin som sitter ihop, och den gröna bindningen mellan dem märkt 4', ut);
 }
 
 // =====================================================================================================================

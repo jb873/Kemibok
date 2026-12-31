@@ -35,6 +35,8 @@
 //  10. mallen för en Öva-sida är Öva-sidornas index.html (en mapp djupare än temasidornas, lika på alla Öva-sidor)
 //  11. godtagna innehållssidor som rullar (GODTAGNA_INNEHALL nedan, 2026-12-30): sida 1 i en bok vars innehåll stämmer
 //      med posten räknas inte som för hög, och skrivs ut som "godtagen (undantagslistan)"
+//  12. godtagna sidor som är några px för höga i visningen (GODTAGNA_HOGA nedan, 2026-12-31): känns igen på ett block
+//      på sidan och en övre gräns i px, skrivs ut som "godtagen (undantagslistan)"
 // Allt som prövar sidorna är oförändrat: scenariot för en sida med bara fristående böcker (hubben, korten, öppna,
 // bläddra, innehåll, Esc, ✕, bakåt, adresser, läsplatsen), övningarna, tomma sidor, bladvändningen och kontrolläget.
 'use strict';
@@ -74,7 +76,15 @@ const GODTAGNA = [
   { dk: 'plugg/vetenskapligt-arbete/va-1', bok: 'Uppgifter', forst: 'kemi-plugg-va-1-u15-tabell', datum: '2026-12-27',
     beslut: 'VA: sidan före faktabladet i uppgift 15 (faktabladet delat i tre)' },
   { dk: 'plugg/hallbar-utveckling/hu-1', bok: 'NP-uppgifter', forst: 'kemi-plugg-np-hu-1-u7', datum: '2026-12-28',
-    beslut: 'Plugg-HU fråga 5 (a): motorn flyttar ett helt flerval (vt19:6) till nästa sida, som Organisk fråga 7 (a)' }
+    beslut: 'Plugg-HU fråga 5 (a): motorn flyttar ett helt flerval (vt19:6) till nästa sida, som Organisk fråga 7 (a)' },
+  { dk: 'ova/organisk-kemi/kolvaten', bok: 'Färdighetsträning', forst: 'kemi-ova-o2-f4b', datum: '2026-12-31',
+    beslut: 'Öva O2 färdighet 4b: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel)' },
+  { dk: 'ptp/organisk-kemi/kolvaten-och-branslen', bok: 'Färdighetsträning', forst: ['kemi-ptp-organisk-1-o3-f8',  'kemi-ptp-organisk-1-o3-f9'], datum: '2026-12-31',
+    beslut: 'pluggbok I:s färdighetsbok, O3 färdighet 8 och 9: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel)' },
+  { dk: 'ptp/organisk-kemi/alkoholer-syror-estrar-och-livets-molekyler', bok: 'Färdighetsträning', forst: ['kemi-ptp-organisk-2-o5-f10',  'kemi-ptp-organisk-2-o6-f6'], datum: '2026-12-31',
+    beslut: 'pluggbok II:s färdighetsbok, O5 färdighet 10 och O6 färdighet 6: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel)' },
+  { dk: 'ptp/organisk-kemi/repetition-materia', bok: 'Läsa', forst: 'atomen-b7', datum: '2026-12-31',
+    beslut: 'Repetition: Materia, sammanfattningen Materia 1A: samma sida som i Materias egen pluggbok (godtagen där), här bara räknad i mobilens körning' }
 ];
 // 11. Godtagna innehållssidor som rullar (Joachim och huvudchatten 2026-12-30): en bok vars innehållsförteckning inte
 // ryms på sida 1 ens med motorns minsta text (70 %) och får rulla ("▾ mer längre ner på sidan"); motorn ändras inte.
@@ -85,7 +95,22 @@ const GODTAGNA_INNEHALL = [
   { dk: 'ptp/materia/materia-atomen-och-grundamnen', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-materia-1',
     fil: 'innehall/fardighetstraning.js', rader: 23, forsta: 'Räkna atomer före och efter pilen',
     sista: 'Vad släckmetoden tar bort (Fördjupning)', datum: '2026-12-30',
-    beslut: 'pluggbok I:s färdighetsbok (23 färdigheter): innehållsförteckningen får rulla, motorn ändras inte' }
+    beslut: 'pluggbok I:s färdighetsbok (23 färdigheter): innehållsförteckningen får rulla, motorn ändras inte' },
+  { dk: 'ptp/organisk-kemi/kolvaten-och-branslen', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-organisk-1',
+    fil: 'innehall/fardighetstraning.js', rader: 21, forsta: 'Tre sätt att skriva samma molekyl',
+    sista: 'Stämmer det om biobränslen?', datum: '2026-12-31',
+    beslut: 'Organisk pluggbok I:s färdighetsbok (21 färdigheter): innehållsförteckningen får rulla, som Materias' },
+  { dk: 'ptp/organisk-kemi/alkoholer-syror-estrar-och-livets-molekyler', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-organisk-2',
+    fil: 'innehall/fardighetstraning.js', rader: 20, forsta: 'Rita alkoholer',
+    sista: 'Tolka data', datum: '2026-12-31',
+    beslut: 'Organisk pluggbok II:s färdighetsbok (20 färdigheter): innehållsförteckningen får rulla, som Materias' }
+];
+// 12. Godtagna sidor som är några px för höga i visningen (Joachim 2026-12-31): en post gäller ett delkapitel och en bok och
+// känns igen på innehållet: sidan som visningen säger är för hög ska i det här fönstrets sidindelning (Bok.sidindelning(),
+// elevens sidor) innehålla blocket id, och vara högst maxPx för hög. Då räknas den inte som FÖR HÖG och skrivs ut som godtagen.
+const GODTAGNA_HOGA = [
+  { dk: 'ptp/organisk-kemi/kolvaten-och-branslen', bok: 'Uppgifter', id: 'kemi-ptp-organisk-1-u14-2-tabell', maxPx: 4, datum: '2026-12-31',
+    beslut: 'Organisk pluggbok I, uppgift 14 (två tabeller) på mobilen: 4 px för hög, godtagen' }
 ];
 // (i sidan, kontrolläget) för varje rad om en tunn sida: blocken på sidan och på sidan efter
 const TUNNA_SIDOR = String.raw`(rader) => {
@@ -204,13 +229,35 @@ function godtaVisning(res, dk, tom) {
     else { x.ok = true; x.detalj = 'godtagen innehållssida (undantagslistan): ' + hoga.join('; '); }
   }
 }
+// 12. godtagna för höga sidor (GODTAGNA_HOGA ovan): körs i den genererade grinden efter godtaVisning
+async function godtaHoga(c, res, dk, tom) {
+  const poster = GODTAGNA_HOGA_PLUGG.filter(g => g.dk === dk.namn);
+  if (!poster.length) return;
+  for (const x of tom) {
+    if (!/^visningen:/.test(x.namn) || x.ok || !/^FÖR HÖGA: /.test(x.detalj)) continue;
+    const hoga = x.detalj.slice('FÖR HÖGA: '.length).split('; '), godk = [];
+    for (const s of hoga) {
+      const m = /^(.*) s\.(\d+) \(\+(\d+) px\)$/.exec(s); if (!m) continue;
+      const ids = await c.ev(`(() => { const I = Bok.sidindelning(), k = [...document.querySelectorAll('.fordj-kort[data-text]')].find(k => k.textContent.includes(${JSON.stringify(m[1])}));
+        const n = k && Object.keys(I).find(x => x.startsWith(k.dataset.text + '/')), b = n && (I[n]['mobilen (det här fönstret)'] || I[n]['det här fönstret']);
+        const e = b && b.elev && b.elev[${+m[2] - 1}]; return e ? String(e).split(' ')[0].split(',') : []; })()`).catch(() => []);
+      const g = poster.find(g => g.bok === m[1] && +m[3] <= g.maxPx && ids.includes(g.id));
+      if (g) { godk.push(s); (res.godtagnaInnehall = res.godtagnaInnehall || []).push(`visningen: ${s} – ${g.datum}: ${g.beslut} (sidan har ${g.id})`); }
+    }
+    const kvar = hoga.filter(s => !godk.includes(s));
+    if (!godk.length) continue;
+    if (kvar.length) x.detalj = 'FÖR HÖGA: ' + kvar.join('; ');
+    else { x.ok = true; x.detalj = 'godtagen för hög sida (undantagslistan): ' + hoga.join('; '); }
+  }
+}
+byt("const TUNN_RAD =", `const GODTAGNA_HOGA_PLUGG = ${JSON.stringify(GODTAGNA_HOGA)}; // PLUGG 12\n${godtaHoga}\nconst TUNN_RAD =`);
 byt("const TUNN_RAD =", `const GODTAGNA_INNEHALL_PLUGG = ${JSON.stringify(GODTAGNA_INNEHALL)}; // PLUGG 11\n` +
   `${innehallGodtagen}\n${godtaKontroll}\n${godtaVisning}\nconst TUNN_RAD =`);
 byt("    // PLUGG 8: de tunna sidornas block (sidan och sidan efter) ur kontrollägets sidindelning\n",
   "    godtaKontroll(res, dk); // PLUGG 11: en godtagen innehållssida som rullar\n" +
   "    // PLUGG 8: de tunna sidornas block (sidan och sidan efter) ur kontrollägets sidindelning\n");
 byt("    const tom = await provaTommaSidor(c, lage);\n",
-  "    const tom = await provaTommaSidor(c, lage);\n    godtaVisning(res, dk, tom); // PLUGG 11\n");
+  "    const tom = await provaTommaSidor(c, lage);\n    godtaVisning(res, dk, tom); // PLUGG 11\n    await godtaHoga(c, res, dk, tom); // PLUGG 12\n");
 byt("      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8",
   "      (r.tunnaInnehall || []).forEach(p => console.log(`       innehåll: ${p}`)); // PLUGG 8\n" +
   "      (r.godtagnaInnehall || []).forEach(p => console.log(`       godtagen (undantagslistan): ${p}`)); // PLUGG 11");
@@ -233,7 +280,7 @@ const ut = path.join(mapp, 'bok-grind.js');
 fs.writeFileSync(ut, k);
 console.log(`Samhällsbokens grind: ${KALLA}`);
 console.log(`  ${git.stdout.trim() || '(git okänt)'}${andrad.stdout.trim() ? ' – MED ÄNDRINGAR SOM INTE ÄR COMMITTADE' : ''}, md5 ${md5}`);
-console.log(`  körs med 10 byten för Plugg (// PLUGG i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
+console.log(`  körs med 11 byten för Plugg (// PLUGG i ${ut}); tidsmätningen ${HEL ? 'på (hela grinden)' : 'av (ändringskörning; hela grinden med --hel)'}\n`);
 if (process.argv.includes('--torr')) { const c = spawnSync(process.execPath, ['--check', ut], { encoding: 'utf8' });
   console.log(c.status === 0 ? 'GRÖNT den genererade grinden går att läsa (--torr: inte körd)' : 'RÖTT  ' + c.stderr); process.exit(c.status); }
 const r = spawnSync(process.execPath, [ut, ...process.argv.slice(2)], { stdio: 'inherit' });

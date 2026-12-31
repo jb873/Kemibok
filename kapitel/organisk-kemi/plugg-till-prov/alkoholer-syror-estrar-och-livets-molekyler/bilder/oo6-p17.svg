@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img" aria-labelledby="t">
-  <title id="t">Överst strukturformeln för glycin med pilarna 1–3: pil 1 mot kväveatomen med sina två väteatomer, pil 2 mot kolatomen med dubbelbindningen och OH-gruppen, pil 3 mot väteatomen på mittkolet. Under den två glycin som sitter ihop, och den gröna bindningen mellan dem märkt 4</title>
+  <title id="t">Överst strukturformeln för glycin med pilarna 1–3: pil 1 mot kväveatomen med sina två väteatomer, pil 2 underifrån mot kolatomen i karboxylgruppen (kolatomen med dubbelbindningen till syre och OH-gruppen), pil 3 mot väteatomen på mittkolet. Under den två glycin som sitter ihop, och den gröna bindningen mellan dem märkt 4</title>
   <g data-molekyl="glycin" data-enhet="glycin">
   <line x1="142.41" y1="63.72" x2="132.51" y2="57.39" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
   <line x1="142.41" y1="76.28" x2="132.51" y2="82.61" stroke="#2d4a35" stroke-width="2.2" stroke-linecap="round" data-bind="N-H" data-n="1" />
@@ -69,10 +69,10 @@
   <polygon points="180.25,42 173.17,43.01 175.19,36.94" fill="#2d4a35" />
   <text x="138.25" y="30" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="3">3</text>
   </g>
-  <g data-pil="2" data-spets="249.25,76" data-svans="288.25,108">
-  <line x1="288.25" y1="108" x2="254.2" y2="80.06" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
-  <polygon points="249.25,76 256.23,77.59 252.17,82.53" fill="#2d4a35" />
-  <text x="296.25" y="116" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="2">2</text>
+  <g data-pil="2" data-spets="228.25,83" data-svans="228.25,116">
+  <line x1="228.25" y1="116" x2="228.25" y2="89.4" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
+  <polygon points="228.25,83 231.45,89.4 225.05,89.4" fill="#2d4a35" />
+  <text x="228.25" y="134" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-siffra="2">2</text>
   </g>
   <g data-pil="4" data-spets="194.25,204" data-svans="174.25,238">
   <line x1="174.25" y1="238" x2="191.01" y2="209.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" />
