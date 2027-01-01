@@ -333,6 +333,9 @@
     // ---------- ritningen ----------
     function rita() {
       const fritt = st.fritt, up = !fritt && u(), j = jon();
+      // ett uppdrag om jonbindning (jon: true i data): jonbindningens hjälptext och avläsning från början, också innan
+      // en metall står på ytan (Joachim 2027-01-01, M5 färdighet 8)
+      const jonUpp = !!(up && up.jon);
       knappFritt.classList.toggle('aktiv', fritt); knappFritt.setAttribute('aria-pressed', String(fritt));
       knappUppdrag.classList.toggle('aktiv', !fritt); knappUppdrag.setAttribute('aria-pressed', String(!fritt));
       rubrik.textContent = fritt ? 'Bindningsbyggaren · Fritt bygge' : `Bindningsbyggaren · Uppdrag ${st.i + 1} av ${st.data.uppdrag.length}`;
@@ -346,7 +349,7 @@
       forstaRuta.hidden = fritt || !st.forsta;
       forstaRuta.replaceChildren(...(!forstaRuta.hidden ? [h('span', { class: 'bv-etikett' }, 'Din första molekyl'),
         strukturer(st.forsta, L.molekyler(st.forsta), 0.5, 15)] : []));
-      hjalp.replaceChildren(...(j
+      hjalp.replaceChildren(...(j || jonUpp
         ? ['Dra en elektron från en atom till en annan för jonbindning. Du kan också trycka på elektronen och sedan på atomen.']
         : ['Lägg atomerna så att skalen går in i varandra för kovalent bindning.',
           'Tryck på en atom för att välja den: nästa atom binds till den. Tryck på ett elektronpar för dubbel- eller trippelbindning.'])
@@ -369,7 +372,8 @@
         lista.replaceChildren(...avl.rader.map(([k, v, rod]) => h('div', { class: 'bv-avl-rad' + (k === 'Strukturformel' ? ' bb-avl-struktur' : '') + (rod ? ' bb-avl-fel' : '') }, h('dt', null, k),
           h('dd', null, k === 'Strukturformel' && v !== '–' ? strukturer(st.lage, avl.molekyler, 0.5, 15) : String(v).replace(/ u$/gm, '\u00a0u').split('\n').flatMap((x, n) => n ? [h('br'), x] : [x])))));
       } else {
-        lista.replaceChildren(...['Bindning', 'Formel', 'Elektronpar', 'Formelmassa'].map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
+        lista.replaceChildren(...(j || jonUpp ? ['Bindning', 'Joner', 'Laddning totalt', 'Formel', 'Formelmassa']
+          : ['Bindning', 'Formel', 'Elektronpar', 'Formelmassa']).map(k => h('div', { class: 'bv-avl-rad' }, h('dt', null, k), h('dd', null, '?'))));
       }
       not.hidden = visas;
       const delar = [];
@@ -380,7 +384,7 @@
         if (avl.beskrivning) delar.push(h('p', { class: 'bb-undertext' }, avl.beskrivning));
       } else if (avl.typ === 'jon' && visas && avl.klart) {
         delar.push(h('p', { class: 'bb-undertext' }, '+ och − dras till varandra: jonbindning'), h('p', { class: 'bb-formel-stor' }, avl.formel));
-      } else if (avl.typ !== 'jon' && st.lage.atomer.length) delar.push(h('p', { class: 'bb-undertext' }, 'Delade elektronpar ritas där skalen går in i varandra.'));
+      } else if (avl.typ !== 'jon' && !jonUpp && st.lage.atomer.length) delar.push(h('p', { class: 'bb-undertext' }, 'Delade elektronpar ritas där skalen går in i varandra.'));
       under.replaceChildren(...delar);
       kontrollera.textContent = !fritt && st.klar ? (st.i < st.data.uppdrag.length - 1 ? 'Nästa uppdrag' : 'Alla uppdrag klara') : 'Kontrollera';
       kontrollera.disabled = !fritt && st.klar && st.i === st.data.uppdrag.length - 1;

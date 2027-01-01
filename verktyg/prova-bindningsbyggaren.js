@@ -134,6 +134,12 @@ for (const f of filer) {
       kolla(r.ratt === false && r.kod === vf.kod, `${v}: vanligt fel ${j + 1} ger ${r.ratt ? 'rätt' : r.kod}, väntat ${vf.kod}`);
       kolla(r.text === vantat && !!vantat, `${v}: vanligt fel ${j + 1} ger texten "${r.text}", väntat "${vantat}"`);
     });
+    // jon: true (jonbindning): facit är ett salt, och avläsningen visar joner och laddning, inga elektronpar
+    const sista = u.facitLage[u.facitLage.length - 1];
+    if (u.jon) { const k = L.avlasning(sista).rader.map(r => r[0]);
+      kolla(L.arJon(L.lage(sista)) && k.includes('Joner') && k.includes('Laddning totalt') && !k.includes('Elektronpar'),
+        `${v}: jon-uppdraget ska ha ett salt som facit, med joner och laddning i avläsningen (${k.join(', ')})`); }
+    else kolla(!L.arJon(L.lage(sista)), `${v}: facit är ett salt, men uppdraget saknar jon: true`);
     const r0 = L.kontrollera(data, u, 0, u.start);
     kolla(!r0.ratt, `${v}: startläget är redan rätt`);
     ok.push(u.id);

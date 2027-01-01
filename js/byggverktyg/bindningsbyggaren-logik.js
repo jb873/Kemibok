@@ -13,7 +13,8 @@
 // Uppdragen ligger i data, en fil per delkapitel (kapitel/<kapitel>/delkapitel/<dk>/data/bindningsbyggaren.json):
 //   { verktyg, delkapitel, besked: {kod: text}, uppdrag: [ … ] }
 // Ett uppdrag: { id, delkapitel, fardighet, text, start, steg: [{ text?, villkor, ratt?, besked? }], besked?, facit,
-//   facitLage: [läge per steg], vanligaFel: [{ steg, lage, kod }] }
+//   facitLage: [läge per steg], vanligaFel: [{ steg, lage, kod }], jon? }. jon: true i ett uppdrag om jonbindning: sidan
+//   visar jonbindningens hjälptext och avläsningens rader från början (Joachim 2027-01-01).
 // Villkoren (alla valfria): molekyler (formlerna som ska finnas, t.ex. ["NH3", "CH4"]; inga andra), formelmassa (en
 //   molekyl med den massan i u), bara (atomslagen som får finnas), olika (molekylerna med samma formel ska vara olika
 //   ämnen: atomerna sitter ihop på olika sätt).

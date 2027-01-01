@@ -4,7 +4,7 @@
   "besked": {},
   "uppdrag": [
     {
-      "id": "m5-8-1", "delkapitel": "M5", "fardighet": 8,
+      "id": "m5-8-1", "delkapitel": "M5", "fardighet": 8, "jon": true,
       "text": "Ställ en natriumatom och en kloratom bredvid varandra. Flytta elektronen så att båda får fullt yttersta skal. Vilka joner har bildats, och varför dras de till varandra?",
       "start": {},
       "steg": [{ "villkor": { "bara": ["Na", "Cl"] } }],
@@ -17,7 +17,7 @@
         { "steg": 0, "lage": { "atomer": ["Cl", "Na"] }, "kod": "jon-inte-fullt" }]
     },
     {
-      "id": "m5-8-2", "delkapitel": "M5", "fardighet": 8,
+      "id": "m5-8-2", "delkapitel": "M5", "fardighet": 8, "jon": true,
       "text": "Ställ en magnesiumatom och en syreatom bredvid varandra. Flytta elektronerna så att båda får fullt yttersta skal. Vilka joner har bildats, och varför dras de till varandra?",
       "start": {},
       "steg": [{ "villkor": { "bara": ["Mg", "O"] } }],
