@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 142" width="440" height="142" role="img" aria-labelledby="t">
+  <title id="t">Fem slutna kärl A–E med partiklar. A: tätt i ett mönster. B: tätt men oordnat. C: fem partiklar långt isär. D: tätt i ett mönster, andra sorts partiklar. E: tre partiklar långt isär.</title>
+  <text x="43" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" >A</text>
+  <g data-ruta="A" data-antal="15">
+  <rect x="4" y="32" width="78" height="104" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="A"/>
+  <circle cx="15.8" cy="126.5" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="29.4" cy="126.5" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="43" cy="126.5" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="56.6" cy="126.5" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="70.2" cy="126.5" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="15.8" cy="112.9" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="29.4" cy="112.9" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="43" cy="112.9" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="56.6" cy="112.9" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="70.2" cy="112.9" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="15.8" cy="99.3" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="29.4" cy="99.3" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="43" cy="99.3" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="56.6" cy="99.3" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  <circle cx="70.2" cy="99.3" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="A"/>
+  </g>
+  <text x="130.5" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" >B</text>
+  <g data-ruta="B" data-antal="13">
+  <rect x="91.5" y="32" width="78" height="104" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="B"/>
+  <circle cx="101.5" cy="125" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="115.5" cy="122" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="129.5" cy="126" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="143.5" cy="123" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="158.5" cy="126" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="106.5" cy="108" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="120.5" cy="108" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="135.5" cy="109" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="152.5" cy="110" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="100.5" cy="94" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="129.5" cy="95" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="146.5" cy="96" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  <circle cx="115.5" cy="84" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="B"/>
+  </g>
+  <text x="218" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C" >C</text>
+  <g data-ruta="C" data-antal="5">
+  <rect x="179" y="32" width="78" height="104" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="C"/>
+  <circle cx="195" cy="48" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="C"/>
+  <circle cx="239" cy="58" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="C"/>
+  <circle cx="213" cy="84" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="C"/>
+  <circle cx="193" cy="118" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="C"/>
+  <circle cx="241" cy="120" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="C"/>
+  </g>
+  <text x="305.5" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D" >D</text>
+  <g data-ruta="D" data-antal="20">
+  <rect x="266.5" y="32" width="78" height="104" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="D"/>
+  <circle cx="282.3" cy="127.5" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="293.9" cy="127.5" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="305.5" cy="127.5" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="317.1" cy="127.5" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="328.7" cy="127.5" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="282.3" cy="115.9" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="293.9" cy="115.9" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="305.5" cy="115.9" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="317.1" cy="115.9" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="328.7" cy="115.9" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="282.3" cy="104.3" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="293.9" cy="104.3" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="305.5" cy="104.3" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="317.1" cy="104.3" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="328.7" cy="104.3" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="282.3" cy="92.7" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="293.9" cy="92.7" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="305.5" cy="92.7" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="317.1" cy="92.7" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  <circle cx="328.7" cy="92.7" r="5.5" fill="#C88033" stroke="#2d4a35" stroke-width="1" data-partikel="D"/>
+  </g>
+  <text x="393" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="E" >E</text>
+  <g data-ruta="E" data-antal="3">
+  <rect x="354" y="32" width="78" height="104" fill="none" rx="8" stroke="#2d4a35" stroke-width="1.8" data-kar="E"/>
+  <circle cx="374" cy="56" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="E"/>
+  <circle cx="412" cy="90" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="E"/>
+  <circle cx="378" cy="120" r="6.5" fill="#d6d2c8" stroke="#2d4a35" stroke-width="1" data-partikel="E"/>
+  </g>
+</svg>

@@ -67,6 +67,28 @@ const OVA = [
     formelIRubrik: [11],
     lankkort: [{ titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
     dela: {} },
+  // M4–M8 (arbetsordern Öva och pluggbok II–III Materia, 2026-12-31): källorna är skrivna i M1:s form ur de godkända filerna,
+  // med Öva som 1–5 och pluggböckernas färdigheter efter (verktyg/bygg-pluggbok.js). M4 och M5: Atombyggaren (delkapitlets
+  // ova.html, uppdragen i data/atombyggaren.json) efter Färdighetsträning. M6–M8 har inget verktyg.
+  { kap: 'materia', dk: 'periodiska-systemet', kod: 'm4', lev: 'periodiska-systemet',
+    fardigheter: 'Ova-Materia-M4-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-periodiska-systemet-v1.md',
+    lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
+    dela: {} },
+  { kap: 'materia', dk: 'joner-och-bindningar', kod: 'm5', lev: 'joner-och-bindningar',
+    fardigheter: 'Ova-Materia-M5-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-joner-och-bindningar-v1.md',
+    lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
+    dela: {} },
+  { kap: 'materia', dk: 'amnens-egenskaper', kod: 'm6', lev: 'amnens-egenskaper',
+    fardigheter: 'Ova-Materia-M6-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-amnens-egenskaper-v1.md', dela: {} },
+  { kap: 'materia', dk: 'rena-amnen-och-blandningar', kod: 'm7', lev: 'rena-amnen-och-blandningar',
+    fardigheter: 'Ova-Materia-M7-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-rena-amnen-och-blandningar-v1.md', dela: {} },
+  { kap: 'materia', dk: 'separationsmetoder', kod: 'm8', lev: 'separationsmetoder',
+    fardigheter: 'Ova-Materia-M8-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
+    begreppskort: 'flipcards-separationsmetoder-v2.md', dela: {} },
   // Organisk kemi O1–O6 (arbetsordern Öva och Plugg till prov Organisk, 2026-12-30): källorna är skrivna i M1:s form ur
   // de godkända filerna, med Öva som 1–5 och pluggbokens färdigheter efter (verktyg/bygg-pluggbok.js)
   { kap: 'organisk-kemi', dk: 'kolatomen', kod: 'o1', lev: 'kolatomen',
@@ -227,7 +249,7 @@ function blanda(lista, fro) {
 }
 function bild(o, kod, beskrivning) {
   const fil = `bilder/${kod.toLowerCase().replace('ö', 'o')}.svg`, abs = path.join(o.mapp, fil);
-  kolla(fs.existsSync(abs), `${o.dk}: bilden ${kod} saknas (${path.relative(ROT, abs)}; verktyg/bilder-svg-ova.js eller bilder-svg-ova-organisk.js ritar den)`);
+  kolla(fs.existsSync(abs), `${o.dk}: bilden ${kod} saknas (${path.relative(ROT, abs)}; verktyg/bilder-svg-ova.js, bilder-svg-ova-materia-ii-iii.js eller bilder-svg-ova-organisk.js ritar den)`);
   const vb = fs.existsSync(abs) && fs.readFileSync(abs, 'utf8').match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
   return { typ: 'uppgift', id: `${o.prefix}-${kod.toLowerCase().replace('ö', 'o')}-bild`, slag: 'bild',
     bild: { fil, bredd: vb ? Math.round(+vb[1]) : 0, hojd: vb ? Math.round(+vb[2]) : 0, beskrivning, kalla: BILDKALLA } };
@@ -244,6 +266,8 @@ function bild(o, kod, beskrivning) {
  *   | Formel | Alternativ … |            flerval, en rad per formel; det rätta står först i källan och blandas här
  *   | Rad | Alternativ … |               (samma, M2)
  *   Alternativ: a (rätt) · b · c         flerval med en rad: frågan är det sista stycket före (M2 17); blandas här
+ *   Alternativ (flera rätt): a (rätt) · b   flerval med flera rätt, motorns urval (Materia M4 15 och M6 8, 2026-12-31):
+ *                                        frågan står kvar som text före, alternativen blandas här
  *   Ord: a · b / Rätt: före pilen …      formelfacket (”Rätt: före pilen a, b. Efter pilen c, d.”)
  *   [lucka] + [lucka] → … / Rätt: … → …  lucktext, en rad per lucka (M3 10); ”(valfri ordning)” efter facit: luckorna
  *                                        godkänner svaren i valfri ordning (Organisk O5 11a, produkterna)
@@ -312,6 +336,7 @@ function lasFardigheter(o, md, urval, start = 1) {
       if ((m = r.match(/^Rätt: före pilen (.+?)\. Efter pilen (.+?)\.$/))) { d.fore = m[1].split(', ').map(x => x.trim()); d.efter = m[2].split(', ').map(x => x.trim()); continue; }
       if ((m = r.match(/^\[BILD (Ö[\w-]+): (.+)\]$/))) { d.bild = { kod: m[1], beskrivning: m[2].trim() }; continue; }
       if ((m = r.match(/^Alternativ: (.+)$/))) { d.alternativ = delar(m[1]); continue; }
+      if ((m = r.match(/^Alternativ \(flera rätt\): (.+)$/))) { d.urval = delar(m[1]); continue; }
       if (/^Not till Code:/.test(r)) { if (/utan årtal/.test(r)) utanArtal = true; continue; }
       if (/^Återkoppling efter /.test(r) || /^Rättas /.test(r) || /^Atombyggaren: /.test(r)) continue;
       if (/^\|/.test(r)) { (d.tabell = d.tabell || []).push(r.replace(/^\||\|$/g, '').split('|').map(c => c.trim())); continue; }
@@ -379,6 +404,12 @@ function lasFardigheter(o, md, urval, start = 1) {
         kolla(bokst.length >= 2 && bokst.includes(del.rattBokstav), `färdighet ${nr}: bilden saknar alternativen eller det rätta ${del.rattBokstav}`);
         const fraga = (del.text.length ? del.text : gemensam.text).pop() || '';
         uppg.push({ typ: 'uppgift', id, slag: 'flerval', rader: [{ text: stil(fraga), alternativ: bokst, svar: bokst.indexOf(del.rattBokstav) }] });
+      } else if (del.urval) {
+        // flerval med flera rätt (motorns urval): frågan står kvar som text före, de rätta är de med ”(rätt)”
+        const alt = del.urval.map(x => x.replace(/ \(rätt\)$/, '')), bl = blanda(alt, (del.text.length ? del.text : gemensam.text).join(' '));
+        const ratt = del.urval.filter(x => / \(rätt\)$/.test(x)).map(x => bl.indexOf(x.replace(/ \(rätt\)$/, '')));
+        kolla(ratt.length >= 2 && ratt.length < alt.length, `färdighet ${nr}: Alternativ (flera rätt) ska ha minst två ”(rätt)” och minst ett fel`);
+        uppg.push({ typ: 'uppgift', id, slag: 'urval', alternativ: bl, svar: ratt.sort((a, b) => a - b) });
       } else if (del.alternativ) {
         // ett flerval med en rad: frågan är det sista stycket, och det står bara i raden
         const ratt = del.alternativ.find(x => / \(rätt\)$/.test(x)), alt = del.alternativ.map(x => x.replace(/ \(rätt\)$/, ''));

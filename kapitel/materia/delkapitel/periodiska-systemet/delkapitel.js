@@ -39,7 +39,7 @@ Bok.delkapitel({
   // Öva (arbetsorder Byggverktyg 2026-12-23): ova.html med Atombyggaren och delkapitlets uppdrag i data/atombyggaren.json,
   // skriven av verktyg/bygg-ova.js och inbäddad i fliken som Elevboken.
   hjalpmedel: {
-    forelasning: { href: null }, ova: { href: 'ova.html' }, sjalvskattning: { href: null }, begreppslista: { href: null },
+    forelasning: { href: null }, ova: { href: 'ova/index.html' }, sjalvskattning: { href: null }, begreppslista: { href: null },
     elevbok: { href: 'elevbok.html' }, musikvideo: { href: null }, podd: { href: null }
   }
 });

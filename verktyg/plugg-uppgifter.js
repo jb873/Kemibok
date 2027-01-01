@@ -96,6 +96,11 @@ const MODELL = {
   // Räkna har ett eget avsnitt i skrivmodellen v2; tolka resultat är en slutsats med förklaring (Förklara)
   'vem har rätt': ['Förklara'], 'förklara med begrepp': ['Förklara'], 'räkna': ['Räkna'], 'välja + motivera': ['Förklara'],
   'tolka resultat': ['Förklara'], 'beskriva': ['Förklara'], 'beskriva med begrepp': ['Förklara'], 'sant/falskt + motivera': ['Förklara'],
+  // Plugg till prov Materia II och III (arbetsordern 2026-12-31): ta ställning och argumentera som argumentera, kort text
+  // (Resonera); rita och rita + förklara har förklaringen i rutan (ritningen bedöms inte där); värdera påståenden som
+  // sant/falskt + motivera (Förklara)
+  'ta ställning': ['Resonera'], 'argumentera': ['Resonera'], 'rita': ['Förklara'], 'rita + förklara': ['Förklara'],
+  'värdera påståenden': ['Förklara'],
 };
 // Typ som inte är översiktens (temats mapp → uppgiftens nummer → typ): VA 8 står som "flerval + förklara" i översikten men
 // 8a har inga alternativ (ordern: 8a kort svar, 8b Förklara)
@@ -119,6 +124,10 @@ const ORDNA = { 'hu-2': { 9: { ordning: [2, 4, 5, 1, 6, 3] } } };
 // "- Facit: A rätt, B fel, …". Med oppen står skrivrutan efter (uppgift 11: kolumn-kryss och skrivruta ger tillsammans en
 // uppgift), med ribban ur bedömningen. Temats mapp är pluggbokens (ptp-<kort>, verktyg/bygg-pluggbok.js).
 const KRYSS = { 'ptp-organisk-2': { 1: { kolumner: ['Rätt', 'Fel'] }, 11: { kolumner: ['Sant', 'Falskt'], oppen: true } } };
+// Flerval med flera rätt (Plugg till prov Materia II, uppgift 1, arbetsordern 2026-12-31: ”flerval med flera rätt plus
+// skrivruta”): listan - A. … blir motorns urval (ett kryss per rätt alternativ, valfritt många) där den stod, med facit ur
+// bedömningens rad ”- Facit: C, F, H.”. Med oppen står skrivrutan efter, med ribban ur bedömningen, som KRYSS.
+const URVAL = { 'ptp-materia-2': { 1: { oppen: true } } };
 // Para ihop som öppen uppgift (temats mapp → NP-uppgiftens nummer): NP vt18:1 godtar två kombinationer, som bokskalets
 // matchning inte kan rätta (Joachim 2026-12-25, fråga 5 (b)). Listan A–C står som text, båda kombinationerna i prompten.
 const OPPEN = { 'organisk-1': [14] };
@@ -348,6 +357,7 @@ function bygg(t, bok) {
     const fullPrompt = () => [...prompt, ...(listPrompt.length ? [listPrompt.join('\n')] : [])].join('\n\n');
     const sarskilt = (SARSKILT[t.mapp] || {})[u.nr], oppenPar = !!bok.np && (OPPEN[t.mapp] || []).includes(u.nr);
     const sortera = !bok.np && (SORTERA[t.mapp] || {})[u.nr], ordna = !bok.np && (ORDNA[t.mapp] || {})[u.nr], kryss = !bok.np && (KRYSS[t.mapp] || {})[u.nr];
+    const urval = !bok.np && (URVAL[t.mapp] || {})[u.nr];
     let slag;
 
     if (/^lucktext/.test(typ)) {
@@ -475,6 +485,15 @@ function bygg(t, bok) {
       block.splice(listPlats.length ? listPlats[0].vid : block.length, 0, kb);
       if (kryss.oppen) block.push(...oppen(id, u.nr, fullPrompt(), ribba(bed['']), typ));
       slag = kryss.oppen ? 'kryss+oppen' : 'kryss';
+    } else if (urval) {
+      const l = listor[0] || { bokstaver: [], texter: [] }, fm = ((bed[''] || {}).facit || '').match(/^([A-Z](?:, [A-Z])*)\.?$/);
+      const svar = fm ? fm[1].split(', ').map(b => l.bokstaver.indexOf(b)) : [];
+      kolla(l.texter.length && svar.length >= 2 && svar.every(x => x >= 0), `uppgift ${u.nr}: facit ”${(bed[''] || {}).facit}” passar inte listan`);
+      const ub = { typ: 'uppgift', id: urval.oppen ? `${id}-a` : id, slag: 'urval',
+        alternativ: l.texter.map((x, k) => stil(`${l.bokstaver[k]}. ${x}`)), svar: svar.sort((a, b) => a - b) };
+      block.splice(listPlats.length ? listPlats[0].vid : block.length, 0, ub);
+      if (urval.oppen) block.push(...oppen(id, u.nr, fullPrompt(), ribba(bed['']), typ));
+      slag = urval.oppen ? 'urval+oppen' : 'urval';
     } else {
       // öppen: hela uppgiften, med ribban ur bedömningen (delad bedömning: a) och b) var för sig)
       const delarna = Object.keys(bed);

@@ -21,7 +21,7 @@
  *                      verktyg/plugg-uppgifter.js, formade som i Öva (treLed, tvaFlerval i verktyg/bygg-ova-uppgifter.js)
  *   Färdighetsträning  resten av delkapitlens färdigheter (de som inte står i Öva), numrerade om i följd, med
  *                      lasFardigheter i verktyg/bygg-ova-uppgifter.js
- * index.html är temasidornas (samma mall). Bilderna (färdigheterna och de NP-liknande) ligger i pluggbokens bilder/ och ritas av verktyg/bilder-svg-ova.js.
+ * index.html är temasidornas (samma mall). Bilderna (färdigheterna och de NP-liknande) ligger i pluggbokens bilder/ och ritas av verktyg/bilder-svg-ova.js (Materia I), bilder-svg-ova-materia-ii-iii.js (Materia II och III) och bilder-svg-ova-organisk.js.
  * Uppgifternas id: kemi-ptp-<kort>-u<n> och kemi-ptp-<kort>-<delkapitel>-f<källans nummer>. */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -44,10 +44,20 @@ const KAPITEL = [
       urval: 'Pluggbok-Materia-1-urval-NP-liknande-v1.md',
       np: { m1: 'Ova-Materia-M1-NP-liknande-v1.md', m2: 'Ova-Materia-M2-NP-liknande-v2.md', m3: 'Ova-Materia-M3-NP-liknande-v1.md' },
       fardigheter: { m1: [3, 4, 5, 8, 10], m2: [2, 6, 14, 15, 16, 17], m3: [2, 3, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17] } },
-    // II: bara Läsa än (1B), som tema I i Plugg inför slutprov läser härifrån; kortet är dimmat tills pluggboken är klar
-    { mapp: 'periodiska-systemet-joner-och-bindningar', kommer: true, titel: 'Periodiska systemet, joner och bindningar',
-      beskrivning: 'Delkapitel 4–5. Kommer senare.', lasa: 'Plugg-Materia-1B-Periodiska-systemet-joner-och-bindningar-v1.md' },
-    { titel: 'Ämnens egenskaper, blandningar och separation', beskrivning: 'Delkapitel 6–8. Kommer senare.' }
+    // II och III (arbetsordern Öva och pluggbok II–III Materia, 2026-12-31): som Organisk, med Uppgifterna i urvalsfilen
+    // själv (bokurvalen i underlagen) och inledningen ur pluggböckernas temasidor. III tar M4 färdighet 16 (Flamfärger) som
+    // sin femtonde (källan: ”Återanvänd M4 färdighet 16”), som Organisk I tar M1:s 10. Läsa för II (1B) läses också av tema I
+    // i Plugg inför slutprov och av Repetition: Materia.
+    { mapp: 'periodiska-systemet-joner-och-bindningar', kort: 'materia-2', titel: 'Periodiska systemet, joner och bindningar',
+      beskrivning: 'Delkapitel 4–5: Periodiska systemet, Joner och kemiska bindningar',
+      lasa: 'Plugg-Materia-1B-Periodiska-systemet-joner-och-bindningar-v1.md', temasidor: 'Pluggbok-Materia-temasidor-v1.md',
+      urval: 'Pluggbok-Materia-2-uppgifter-v1.md', np: {},
+      fardigheter: [['m4', [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]], ['m5', [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]]] },
+    { mapp: 'amnens-egenskaper-blandningar-och-separation', kort: 'materia-3', titel: 'Ämnens egenskaper, blandningar och separation',
+      beskrivning: 'Delkapitel 6–8: Ämnens egenskaper, Rena ämnen och blandningar, Separationsmetoder',
+      lasa: 'Plugg-Materia-2-Amnens-egenskaper-blandningar-och-separation-v4.md', temasidor: 'Pluggbok-Materia-temasidor-v1.md',
+      urval: 'Pluggbok-Materia-3-uppgifter-v1.md', np: {},
+      fardigheter: [['m6', [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]], ['m4', [16]], ['m7', [6, 7, 8, 9, 10, 11, 12, 13, 14]], ['m8', [6, 7, 8, 9]]] }
   ] },
   // Organisk kemi (arbetsordern Öva och Plugg till prov Organisk, 2026-12-30): pluggböckerna I och II och Repetition: Materia.
   // Uppgifterna står i urvalsfilen själv (bokurvalen i underlagen, inga nyskrivna NP-liknande frågor). Inledningen ur
@@ -155,7 +165,7 @@ function byggUppgifter(pb, dir) {
   }
   const md = `## Översikt\n\n| Nr | Text | Innehåll | Typ |\n|---|---|---|---|\n${rader.join('\n')}\n\n---\n\n${delar.join('\n\n---\n\n')}\n`;
   const r = byggPlugg({ mapp: 'ptp-' + pb.kort, dir, bildmappar: (pb.bildmappar || []).map(m => path.join(ROT, m)) }, { md, kalla: path.join(LEV, pb.urval), prefix: `kemi-ptp-${pb.kort}` });
-  r.saknadeBilder.forEach(x => kolla(false, `${pb.urval}: bilden ${x} saknas i ${rel(dir)}/bilder/ (verktyg/bilder-svg-ova.js)`));
+  r.saknadeBilder.forEach(x => kolla(false, `${pb.urval}: bilden ${x} saknas i ${rel(dir)}/bilder/ (verktyg/bilder-svg-ova*.js)`));
   O.smaEtiketter(r.avsnitt, treLedNr);
   O.andraRaden(r.avsnitt, extra);
   // (AI-mallen säger högstadiet; en bok utan skrivruta har ingen mall att byta i)

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236" role="img" aria-labelledby="t">
+  <title id="t">Uppvärmningskurva för is: temperaturen stiger från −20 °C, står still vid 0 °C (plan del A), stiger till 100 °C, står still där (plan del B) och stiger sedan till 120 °C.</title>
+  <line x1="62" y1="216" x2="62" y2="20.4" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-axel="temperatur"/>
+  <polygon points="62,14 65.2,20.4 58.8,20.4" fill="#2d4a35" data-axel="temperatur"/>
+  <line x1="60" y1="214" x2="417.6" y2="214" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-axel="tid"/>
+  <polygon points="424,214 417.6,217.2 417.6,210.8" fill="#2d4a35" data-axel="tid"/>
+  <text x="70" y="20" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">temperatur (°C)</text>
+  <text x="424" y="234" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end">tid</text>
+  <line x1="56" y1="203" x2="62" y2="203" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="208" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="-20">−20</text>
+  <line x1="56" y1="178" x2="62" y2="178" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="183" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="0">0</text>
+  <line x1="56" y1="53" x2="62" y2="53" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="58" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="100">100</text>
+  <line x1="56" y1="28" x2="62" y2="28" stroke="#2d4a35" stroke-width="1.2" stroke-linecap="round" data-skalstreck="1" />
+  <text x="52" y="33" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="end" data-tick="120">120</text>
+  <line x1="62" y1="178" x2="112" y2="178" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" />
+  <line x1="62" y1="53" x2="290" y2="53" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" />
+  <line x1="62" y1="28" x2="412" y2="28" stroke="#2d4a35" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3" data-niva="1" />
+  <path d="M62 203L112 178L196 178L290 53L382 53L412 28" fill="none" stroke="#2d4a35" stroke-width="2.4" stroke-linejoin="round" data-kurva="1"/>
+  <line x1="112" y1="178" x2="196" y2="178" stroke="#5a9668" stroke-width="4" stroke-linecap="round" data-plata="0"/>
+  <line x1="290" y1="53" x2="382" y2="53" stroke="#5a9668" stroke-width="4" stroke-linecap="round" data-plata="100"/>
+  <text x="154" y="166" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" data-vid="0">A</text>
+  <text x="336" y="79" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" data-vid="100">B</text>
+</svg>

@@ -1,0 +1,191 @@
+{
+ "titel": "Rena ämnen och blandningar",
+ "delkapitel": "rena-amnen-och-blandningar",
+ "kort_totalt": 26,
+ "_kommentar": "Begreppskorten på Öva-sidan för Rena ämnen och blandningar. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/rena-amnen-och-blandningar/flipcards-rena-amnen-och-blandningar-v1.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Rent ämne",
+   "svar": "Ett ämne som består av ett enda ämne. Det kan vara ett grundämne, som guld, eller en kemisk förening, som vatten."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Blandning",
+   "svar": "Två eller flera ämnen som inte har reagerat med varandra och bildat ett nytt ämne."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Homogen blandning",
+   "svar": "En blandning där ämnena är jämnt fördelade, så att den ser likadan ut överallt."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Heterogen blandning",
+   "svar": "En blandning där ämnena är ojämnt fördelade, så att de olika delarna går att se."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Legering",
+   "svar": "En blandning av en metall och ett eller flera andra ämnen, oftast andra metaller, till exempel mässing och rostfritt stål."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Karat",
+   "svar": "Det mått som anger guldhalten. 24 karat är rent guld."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Lösning",
+   "svar": "En homogen blandning där ett ämne är löst i ett annat."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Lösningsmedel",
+   "svar": "Det ämne som löser upp ett annat. Det vanligaste lösningsmedlet är vatten."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Löst ämne",
+   "svar": "Det ämne som har lösts upp i lösningsmedlet."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Löslighet",
+   "svar": "Hur mycket av ett ämne som kan lösas i en viss mängd lösningsmedel."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mättad lösning",
+   "svar": "En lösning där inget mer av ämnet kan lösas. Det som tillsätts blir liggande på botten."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Omättad lösning",
+   "svar": "En lösning som kan lösa mer av ämnet."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Utspädd lösning",
+   "svar": "En lösning med låg halt av det lösta ämnet."
+  },
+  {
+   "id": "k2-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Koncentrerad lösning",
+   "svar": "En lösning med hög halt av det lösta ämnet."
+  },
+  {
+   "id": "k2-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Lika löser lika",
+   "svar": "Regeln att polära ämnen och många salter löser sig i polära lösningsmedel, och opolära ämnen i opolära."
+  },
+  {
+   "id": "k2-b10",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Löslighetskurva",
+   "svar": "Ett diagram som visar hur många gram av ett ämne som kan lösas i 100 g vatten vid olika temperaturer."
+  },
+  {
+   "id": "k2-b11",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Övermättad lösning",
+   "svar": "En ostadig lösning som innehåller mer löst ämne än den egentligen kan hålla."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Suspension",
+   "svar": "En heterogen blandning där små korn av ett fast ämne är fördelade i en vätska utan att vara lösta. Kallas också uppslamning."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Emulsion",
+   "svar": "En heterogen blandning av två vätskor som inte löser sig i varandra, till exempel olja och vatten."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Emulgeringsmedel",
+   "svar": "Ett ämne som hindrar en emulsion från att dela upp sig i lager."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Vattenvänlig",
+   "svar": "Den polära delen av ett emulgeringsmedel, som dras till vatten."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fettvänlig",
+   "svar": "Den opolära delen av ett emulgeringsmedel, som dras till fett."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Sedimentation",
+   "svar": "Att partiklar i en suspension sjunker till botten."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Kolloid",
+   "svar": "En blandning där partiklarna är så små att de inte sjunker eller flyter upp, men stora nog att sprida ljus."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Tyndalleffekten",
+   "svar": "Att en ljusstråle syns som en ljus stång när den går genom en kolloid, till exempel vatten med några droppar mjölk. Partiklarna sprider ljuset."
+  },
+  {
+   "id": "k3-b9",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Homogenisering",
+   "svar": "Att mjölk pressas genom mycket smala öppningar så att fettdropparna blir så små att de inte flyter upp."
+  }
+ ],
+ "modellkort": []
+}

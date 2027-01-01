@@ -1,0 +1,268 @@
+{
+ "titel": "Separationsmetoder",
+ "delkapitel": "separationsmetoder",
+ "kort_totalt": 37,
+ "_kommentar": "Begreppskorten på Öva-sidan för Separationsmetoder. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/separationsmetoder/flipcards-separationsmetoder-v2.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Separation",
+   "svar": "Att skilja ämnena i en blandning åt."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Separationsmetod",
+   "svar": "Det sätt som används för att skilja ämnena i en blandning åt."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mekanisk separationsmetod",
+   "svar": "En separationsmetod som bygger på skillnader i kornstorlek eller densitet."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Filtrering",
+   "svar": "En separationsmetod där en blandning hälls genom ett filter. Fasta korn som är större än porerna stannar kvar."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Por",
+   "svar": "Ett litet hål i ett filter. Vätskan och det som är löst i den passerar genom porerna."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Filtrat",
+   "svar": "Vätskan som har passerat genom filtret."
+  },
+  {
+   "id": "k1-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Sediment",
+   "svar": "Lagret av fasta korn som har sjunkit till botten."
+  },
+  {
+   "id": "k1-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Dekantering",
+   "svar": "Att försiktigt hälla av vätskan när sedimentet har lagt sig på botten."
+  },
+  {
+   "id": "k1-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Centrifugering",
+   "svar": "En separationsmetod där blandningen snurras mycket snabbt i en centrifug. Det som har högst densitet pressas utåt."
+  },
+  {
+   "id": "k1-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mjölkseparator",
+   "svar": "En centrifug på mejeriet som skiljer grädden från mjölken."
+  },
+  {
+   "id": "k1-b11",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Membranfilter",
+   "svar": "Ett filter med så små porer att det kan stoppa bakterier."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Indunstning",
+   "svar": "En separationsmetod där vätskan i en lösning får förångas så att det lösta ämnet blir kvar."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Destillation",
+   "svar": "En separationsmetod där en lösning värms tills vätskan kokar. Ångan kyls och blir vätska igen, som samlas upp."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kylare",
+   "svar": "Den del av destillationsapparaten där ångan kyls så att den kondenserar."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Destillat",
+   "svar": "Den vätska som samlas upp vid en destillation."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Destillerat vatten",
+   "svar": "Vatten som har renats genom destillation. Det är i det närmaste kemiskt rent."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Fraktionerad destillation",
+   "svar": "Destillation där en blandning av vätskor delas i flera delar, fraktioner, efter kokpunkt."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Kolonn",
+   "svar": "Ett högt rör där ångan kondenserar och förångas många gånger på vägen upp. Används vid fraktionerad destillation."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kromatografi",
+   "svar": "En separationsmetod där ämnen i en blandning vandrar olika långt med en vätska, till exempel för att undersöka färgämnen i tusch."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kromatogram",
+   "svar": "Det färdiga papperet med de åtskilda fläckarna efter en kromatografi."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Extraktion",
+   "svar": "En separationsmetod där man använder ett lösningsmedel för att dra ut ett eller flera ämnen ur en blandning."
+  },
+  {
+   "id": "k3-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Separertratt",
+   "svar": "En tratt med kran som används för att skilja två vätskor som inte blandas."
+  },
+  {
+   "id": "k3-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Gaskromatografi",
+   "svar": "Kromatografi där provet förångas och förs genom ett långt, tunt rör. Ämnena kommer ut vid olika tider och skiljs på så sätt åt."
+  },
+  {
+   "id": "k3-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Masspektrometri",
+   "svar": "En metod som känner igen ett ämne. Molekylerna slås sönder, bitarnas massa mäts, och mönstret fungerar som ämnets fingeravtryck."
+  },
+  {
+   "id": "k3-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "GC-MS",
+   "svar": "Gaskromatografi och masspektrometri kopplade ihop. Först skiljs ämnena åt, sedan känns de igen. Används vid dopingkontroller, miljöanalyser och kriminalteknik."
+  },
+  {
+   "id": "k3-b8",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Rf-värde",
+   "svar": "Ämnets sträcka delat med vätskans sträcka i ett kromatogram. Samma ämne har samma Rf-värde med samma papper och lösningsmedel."
+  },
+  {
+   "id": "k3-b9",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Kolonnkromatografi",
+   "svar": "Kromatografi där blandningen följer med en vätska ner genom ett rör fyllt med pulver."
+  },
+  {
+   "id": "k3-b10",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Masspektrum",
+   "svar": "Ett stapeldiagram från en masspektrometer. Staplarna visar hur många joner av varje massa som kom fram. Samma ämne ger alltid samma masspektrum."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Vattenverk",
+   "svar": "En anläggning som renar vatten så att det kan användas som dricksvatten."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Reningsverk",
+   "svar": "En anläggning som renar avloppsvatten innan det släpps ut i en sjö eller i havet."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Flockning",
+   "svar": "Ett reningssteg där man tillsätter ett flockningsmedel som får små partiklar att klumpa ihop sig till större flockar."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fällning",
+   "svar": "En metod där man tillsätter ett ämne som reagerar med något som är löst i vattnet, så att ett svårlösligt ämne bildas. Den enda separationsmetoden som bygger på en kemisk reaktion."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Desinfektion",
+   "svar": "Ett reningssteg som oskadliggör bakterier och andra mikroorganismer, med klor eller UV-ljus."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Mekanisk rening",
+   "svar": "Det steg i reningsverket där galler fångar upp skräp."
+  },
+  {
+   "id": "k4-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Biologisk rening",
+   "svar": "Det steg i reningsverket där bakterier bryter ner lösta organiska ämnen."
+  },
+  {
+   "id": "k4-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kemisk rening",
+   "svar": "Det steg i reningsverket där man tillsätter ämnen som gör att fosfat fälls ut."
+  },
+  {
+   "id": "k4-b9",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Konstgjord infiltration",
+   "svar": "Att vatten från en sjö eller å sprids över en grusås och får sjunka ner genom marken. Efter några veckor pumpas det upp som grundvatten."
+  }
+ ],
+ "modellkort": []
+}

@@ -83,6 +83,10 @@ const GODTAGNA = [
     beslut: 'pluggbok I:s färdighetsbok, O3 färdighet 8 och 9: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel)' },
   { dk: 'ptp/organisk-kemi/alkoholer-syror-estrar-och-livets-molekyler', bok: 'Färdighetsträning', forst: ['kemi-ptp-organisk-2-o5-f10',  'kemi-ptp-organisk-2-o6-f6'], datum: '2026-12-31',
     beslut: 'pluggbok II:s färdighetsbok, O5 färdighet 10 och O6 färdighet 6: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel)' },
+  { dk: 'ptp/materia/periodiska-systemet-joner-och-bindningar', bok: 'Färdighetsträning', forst: 'kemi-ptp-materia-2-m4-f16', datum: '2027-01-01',
+    beslut: 'Materia pluggbok II:s färdighetsbok, M4 färdighet 16: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel, som Organisk)' },
+  { dk: 'ptp/materia/amnens-egenskaper-blandningar-och-separation', bok: 'Färdighetsträning', forst: ['kemi-ptp-materia-3-m6-f17', 'kemi-ptp-materia-3-m4-f16', 'kemi-ptp-materia-3-m7-f7'], datum: '2027-01-01',
+    beslut: 'Materia pluggbok III:s färdighetsbok, M6 färdighet 17, M4 färdighet 16 och M7 färdighet 7: ordbanken i matchningen står ensam på sidan, raderna på nästa sida i samma uppslag (motorns regel, som Organisk)' },
   { dk: 'ptp/organisk-kemi/repetition-materia', bok: 'Läsa', forst: 'atomen-b7', datum: '2026-12-31',
     beslut: 'Repetition: Materia, sammanfattningen Materia 1A: samma sida som i Materias egen pluggbok (godtagen där), här bara räknad i mobilens körning' }
 ];
@@ -103,7 +107,15 @@ const GODTAGNA_INNEHALL = [
   { dk: 'ptp/organisk-kemi/alkoholer-syror-estrar-och-livets-molekyler', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-organisk-2',
     fil: 'innehall/fardighetstraning.js', rader: 20, forsta: 'Rita alkoholer',
     sista: 'Tolka data', datum: '2026-12-31',
-    beslut: 'Organisk pluggbok II:s färdighetsbok (20 färdigheter): innehållsförteckningen får rulla, som Materias' }
+    beslut: 'Organisk pluggbok II:s färdighetsbok (20 färdigheter): innehållsförteckningen får rulla, som Materias' },
+  { dk: 'ptp/materia/periodiska-systemet-joner-och-bindningar', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-materia-2',
+    fil: 'innehall/fardighetstraning.js', rader: 25, forsta: 'Läs rutan',
+    sista: 'Trippelbindning (Fördjupning)', datum: '2027-01-01',
+    beslut: 'Materia pluggbok II:s färdighetsbok (25 färdigheter): innehållsförteckningen får rulla, som pluggbok I:s' },
+  { dk: 'ptp/materia/amnens-egenskaper-blandningar-och-separation', bok: 'Färdighetsträning', nyckel: 'repetition-fardighetstraning-materia-3',
+    fil: 'innehall/fardighetstraning.js', rader: 28, forsta: 'Labbrapportens delar',
+    sista: 'Vattenverket och reningsverket', datum: '2027-01-01',
+    beslut: 'Materia pluggbok III:s färdighetsbok (28 färdigheter): innehållsförteckningen får rulla, som pluggbok I:s' }
 ];
 // 12. Godtagna sidor som är några px för höga i visningen (Joachim 2026-12-31): en post gäller ett delkapitel och en bok och
 // känns igen på innehållet: sidan som visningen säger är för hög ska i det här fönstrets sidindelning (Bok.sidindelning(),

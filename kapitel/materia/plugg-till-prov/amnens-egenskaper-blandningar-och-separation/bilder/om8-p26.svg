@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">En destillationsapparat: en kolv med saltvatten över en brännare (A), ett rör till en kylare med kallt vatten in och ut (B), och en bägare under kylarens ände där destillatet droppar ner (C).</title>
+  <g data-del-namn="kokkarl">
+  <polygon points="144.54,152 144.03,154.87 143.14,158.22 141.97,161.48 140.52,164.63 138.82,167.65 136.87,170.51 134.68,173.2 132.27,175.69 129.67,177.97 126.87,180.03 123.92,181.84 120.82,183.39 117.6,184.68 114.29,185.69 110.9,186.42 107.46,186.85 104,187 100.54,186.85 97.1,186.42 93.71,185.69 90.4,184.68 87.18,183.39 84.08,181.84 81.13,180.03 78.33,177.97 75.73,175.69 73.32,173.2 71.13,170.51 69.18,167.65 67.48,164.63 66.03,161.48 64.86,158.22 63.97,154.87 63.46,152" fill="#a8c4d8"  data-saltvatten="1"/>
+  <path d="M97 54V104.59A42 42 0 1 0 111 104.59V54" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-utrustning="kolv" />
+  <rect x="94" y="46" width="20" height="10" fill="#8A8A8A" rx="2" stroke="#2d4a35" stroke-width="1.2" data-del="propp"/>
+  </g>
+  <g data-utrustning="trefot">
+  <line x1="56" y1="190" x2="152" y2="190" stroke="#2d4a35" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="62" y1="190" x2="52" y2="244" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="146" y1="190" x2="156" y2="244" stroke="#2d4a35" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <g data-utrustning="brannare">
+  <path d="M104 238C91.4 238 92 221.5 104 208C116 221.5 116.6 238 104 238Z" fill="#e8c547" stroke="#2d4a35" stroke-width="1.1" data-flamma="1" />
+  <rect x="95" y="238" width="18" height="6" fill="#8A8A8A" stroke="#2d4a35" stroke-width="1.1"/>
+  </g>
+  <rect x="101" y="32" width="6" height="44" fill="#f5f0e4" rx="3" stroke="#2d4a35" stroke-width="1.2" data-del="termometer"/>
+  <circle cx="104" cy="79" r="5" fill="#C0392B" stroke="#2d4a35" stroke-width="1.2" data-del="termometerkula"/>
+  <path d="M111 74L162 92" fill="none" stroke="#2d4a35" stroke-width="6" stroke-linejoin="round" data-del="sidoror"/>
+  <path d="M111 74L162 92" fill="none" stroke="#f5f0e4" stroke-width="3" stroke-linejoin="round" data-del="glasror"/>
+  <g data-utrustning="kylare" data-del-namn="kylare">
+  <path d="M307.38 174.3L301.45 186.98M200.62 95.7L206.55 83.02" fill="none" stroke="#2d4a35" stroke-width="6" stroke-linejoin="round" />
+  <path d="M307.38 174.3L301.45 186.98M200.62 95.7L206.55 83.02" fill="none" stroke="#f5f0e4" stroke-width="3" stroke-linejoin="round" data-del="glasror"/>
+  <polygon points="185.9,88.82 333.1,157.62 322.1,181.18 174.9,112.38" fill="#a8c4d8" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="kylvatten"/>
+  <path d="M162 92L346 178" fill="none" stroke="#2d4a35" stroke-width="6" stroke-linejoin="round" data-del="innerror"/>
+  <path d="M162 92L346 178" fill="none" stroke="#f5f0e4" stroke-width="3" stroke-linejoin="round" data-del="glasror"/>
+  <line x1="292.13" y1="206.91" x2="297.21" y2="196.04" stroke="#3D6BA8" stroke-width="2" stroke-linecap="round" data-kylvatten="in"/>
+  <polygon points="300.6,188.79 300.84,197.73 293.59,194.35" fill="#3D6BA8" data-kylvatten="in"/>
+  <line x1="207.4" y1="81.21" x2="212.48" y2="70.34" stroke="#3D6BA8" stroke-width="2" stroke-linecap="round" data-kylvatten="ut"/>
+  <polygon points="215.87,63.09 216.1,72.03 208.86,68.64" fill="#3D6BA8" data-kylvatten="ut"/>
+  </g>
+  <g data-del-namn="uppsamlingskarl">
+  <path d="M338 226V236Q338 241 343 241H381Q386 241 386 236V226Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M337 196V236Q337 242 343 242H381Q387 242 387 236V196" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" data-destillat="1"/>
+  </g>
+  <path d="M352 185Q356 191 352 193Q348 191 352 185Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-droppe="1" />
+  <path d="M352 203Q356 209 352 211Q348 209 352 203Z" fill="#a8c4d8" stroke="#2d4a35" stroke-width="0.9" data-droppe="1" />
+  <text x="300.13" y="212.91" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">in</text>
+  <text x="223.87" y="65.09" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="14" text-anchor="start">ut</text>
+  <text x="24" y="152" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" data-vid="kokkarl">A</text>
+  <line x1="34" y1="146" x2="60" y2="146" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1" data-till="kokkarl"/>
+  <text x="308.22" y="96.1" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" data-vid="kylare">B</text>
+  <line x1="302.22" y1="100.1" x2="276.22" y2="128.1" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1" data-till="kylare"/>
+  <text x="298" y="238" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C" data-vid="uppsamlingskarl">C</text>
+  <line x1="308" y1="232" x2="335" y2="232" stroke="#2d4a35" stroke-width="0.9" stroke-linecap="round" data-ledare="1" data-till="uppsamlingskarl"/>
+</svg>

@@ -32,7 +32,7 @@ Bok.delkapitel({
   // Elevboken (Joachim 2026-12-17): plattformens elevbok med kemins frågor, som i Fysikboken (elevbok.html och
   // data/fragor.json i mappen, skrivna av verktyg/bygg-elevbok.js).
   hjalpmedel: {
-    forelasning: { href: null }, ova: { href: null }, sjalvskattning: { href: null }, begreppslista: { href: null },
+    forelasning: { href: null }, ova: { href: 'ova/index.html' }, sjalvskattning: { href: null }, begreppslista: { href: null },
     elevbok: { href: 'elevbok.html' }, musikvideo: { href: null }, podd: { href: null }
   }
 });

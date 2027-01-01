@@ -1,0 +1,275 @@
+{
+ "titel": "Ämnens egenskaper",
+ "delkapitel": "amnens-egenskaper",
+ "kort_totalt": 38,
+ "_kommentar": "Begreppskorten på Öva-sidan för Ämnens egenskaper. Skriven av verktyg/bygg-ova-uppgifter.js ur doc/leveranser/amnens-egenskaper/flipcards-amnens-egenskaper-v1.md – ändra inte här.",
+ "begreppskort": [
+  {
+   "id": "k1-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Naturvetenskapligt arbetssätt",
+   "svar": "Att ta reda på något genom att göra en undersökning: ställa en fråga, göra en hypotes, undersöka och dra slutsatser."
+  },
+  {
+   "id": "k1-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Frågeställning",
+   "svar": "Den fråga en undersökning börjar med. Den ska gå att besvara genom en undersökning."
+  },
+  {
+   "id": "k1-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Hypotes",
+   "svar": "Ett tänkbart svar på frågeställningen innan undersökningen genomförs."
+  },
+  {
+   "id": "k1-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Analysera",
+   "svar": "Att undersöka ett ämne för att ta reda på vad det består av eller vilket ämne det är."
+  },
+  {
+   "id": "k1-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Labbrapport",
+   "svar": "En redovisning av en undersökning: frågeställning, hypotes, material, genomförande, resultat, tolkning och diskussion."
+  },
+  {
+   "id": "k1-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Resultat",
+   "svar": "Den del av labbrapporten där man redovisar bara det man såg och mätte."
+  },
+  {
+   "id": "k1-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Tolkning",
+   "svar": "Den del av labbrapporten där man förklarar vad resultatet betyder."
+  },
+  {
+   "id": "k1-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Diskussion",
+   "svar": "Den del av labbrapporten där man jämför resultatet med hypotesen och tar upp felkällor."
+  },
+  {
+   "id": "k1-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Felkälla",
+   "svar": "Något som kan ha gjort resultatet osäkert, till exempel en smutsig bägare."
+  },
+  {
+   "id": "k1-b10",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Oberoende variabel",
+   "svar": "Det man själv ändrar i en undersökning."
+  },
+  {
+   "id": "k1-b11",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Beroende variabel",
+   "svar": "Det man mäter för att se vad som händer när man ändrar den oberoende variabeln."
+  },
+  {
+   "id": "k2-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Partikel",
+   "svar": "Gemensamt namn på atomer, molekyler och joner."
+  },
+  {
+   "id": "k2-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Aggregationsform",
+   "svar": "Fast form, flytande form eller gasform. Den kallas också aggregationstillstånd eller fas."
+  },
+  {
+   "id": "k2-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Temperatur",
+   "svar": "Ett mått på partiklarnas genomsnittliga rörelseenergi."
+  },
+  {
+   "id": "k2-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Smälta",
+   "svar": "Att övergå från fast till flytande form."
+  },
+  {
+   "id": "k2-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Smältpunkt",
+   "svar": "Den temperatur där ett ämne smälter."
+  },
+  {
+   "id": "k2-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Stelna",
+   "svar": "Att övergå från flytande till fast form."
+  },
+  {
+   "id": "k2-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Förångas",
+   "svar": "Att övergå från flytande form till gasform."
+  },
+  {
+   "id": "k2-b8",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kondensera",
+   "svar": "Att övergå från gasform till flytande form."
+  },
+  {
+   "id": "k2-b9",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Sublimera",
+   "svar": "Att övergå direkt från fast form till gasform, som torris."
+  },
+  {
+   "id": "k2-b10",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Avdunstning",
+   "svar": "När en del av molekylerna lämnar vätskans yta och blir gas. Det sker vid alla temperaturer där ämnet är flytande."
+  },
+  {
+   "id": "k2-b11",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kokning",
+   "svar": "När det bildas bubblor av gas i hela vätskan. Det sker vid kokpunkten."
+  },
+  {
+   "id": "k2-b12",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kokpunkt",
+   "svar": "Den temperatur där en vätska kokar."
+  },
+  {
+   "id": "k2-b13",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Celsius",
+   "svar": "Den temperaturskala som används i Sverige. Vatten fryser vid 0 °C och kokar vid 100 °C."
+  },
+  {
+   "id": "k2-b14",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fahrenheit",
+   "svar": "Den temperaturskala som används i USA."
+  },
+  {
+   "id": "k2-b15",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kelvin",
+   "svar": "Den temperaturskala som används inom naturvetenskapen. Den börjar vid absoluta nollpunkten."
+  },
+  {
+   "id": "k2-b16",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Absoluta nollpunkten",
+   "svar": "Den lägsta möjliga temperaturen, −273,15 °C eller 0 K. Där är partiklarnas rörelse så liten som den kan bli."
+  },
+  {
+   "id": "k2-b17",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Lufttryck",
+   "svar": "Det tryck som luften utövar på till exempel en vattenyta. Ju lägre lufttryck, desto lägre kokpunkt."
+  },
+  {
+   "id": "k3-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Densitet",
+   "svar": "Hur stor massa en viss volym av ett ämne har. I kemin anges den ofta i gram per kubikcentimeter."
+  },
+  {
+   "id": "k3-b2",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Van der Waals-krafter",
+   "svar": "Svaga krafter som finns mellan alla molekyler. De är starkare ju större molekylerna är."
+  },
+  {
+   "id": "k3-b3",
+   "type": "begrepp",
+   "niva": "fordjupning",
+   "fraga": "Vätebindning",
+   "svar": "Dragningen mellan en svagt positiv väteatom i en molekyl och en svagt negativ syreatom i en annan. Den är starkare än van der Waals-krafterna."
+  },
+  {
+   "id": "k4-b1",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Fysikalisk egenskap",
+   "svar": "En egenskap som kan undersökas utan att ämnet omvandlas till ett nytt ämne, till exempel färg, hårdhet eller densitet."
+  },
+  {
+   "id": "k4-b2",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kemisk egenskap",
+   "svar": "En egenskap som beskriver hur ett ämne reagerar med andra ämnen."
+  },
+  {
+   "id": "k4-b3",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Magnetisk",
+   "svar": "Ett ämne som tydligt dras till en magnet. De tre vanliga magnetiska metallerna är järn, kobolt och nickel."
+  },
+  {
+   "id": "k4-b4",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Reagens",
+   "svar": "Ett ämne som ger en tydlig reaktion med ett visst ämne som man söker efter."
+  },
+  {
+   "id": "k4-b5",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Kalkvatten",
+   "svar": "En klar lösning som blir grumlig när koldioxid leds ner i den. Används för att påvisa koldioxid."
+  },
+  {
+   "id": "k4-b6",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Glödande trästicka",
+   "svar": "Används för att påvisa syrgas. I syrgas flammar stickan upp och börjar brinna igen."
+  },
+  {
+   "id": "k4-b7",
+   "type": "begrepp",
+   "niva": "grundlaggande",
+   "fraga": "Knallgasprovet",
+   "svar": "Används för att påvisa vätgas. En brinnande tändsticka vid provröret ger en liten smäll."
+  }
+ ],
+ "modellkort": []
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 168" width="440" height="168" role="img" aria-labelledby="t">
+  <title id="t">Syrets ruta i periodiska systemet: överst talet 8, i mitten tecknet O, under det namnet syre och nederst 16,00 u. Pilar från bokstäverna till delarna: C till talet 8, A till tecknet O, B till namnet syre och D till 16,00 u.</title>
+  <rect x="110" y="8" width="140" height="152" fill="#f5f0e4" rx="4" stroke="#2d4a35" stroke-width="2" data-del="ruta"/>
+  <text x="180" y="40" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" data-del="atomnummer">8</text>
+  <line x1="326" y1="32.52" x2="199.4" y2="32.52" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-pil="C" data-till="atomnummer"/>
+  <polygon points="193,32.52 199.4,29.32 199.4,35.72" fill="#2d4a35" data-pil="C" data-till="atomnummer"/>
+  <text x="340" y="38.52" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C" text-anchor="start" data-vid="atomnummer">C</text>
+  <text x="180" y="100" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" data-del="tecken">O</text>
+  <line x1="326" y1="80.28" x2="213.4" y2="80.28" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-pil="A" data-till="tecken"/>
+  <polygon points="207,80.28 213.4,77.08 213.4,83.48" fill="#2d4a35" data-pil="A" data-till="tecken"/>
+  <text x="340" y="86.28" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" text-anchor="start" data-vid="tecken">A</text>
+  <text x="180" y="128" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" data-del="namn">syre</text>
+  <line x1="326" y1="121.54" x2="210.4" y2="121.54" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-pil="B" data-till="namn"/>
+  <polygon points="204,121.54 210.4,118.34 210.4,124.74" fill="#2d4a35" data-pil="B" data-till="namn"/>
+  <text x="340" y="127.54" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" text-anchor="start" data-vid="namn">B</text>
+  <text x="180" y="151" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" data-del="atommassa">16,00 u</text>
+  <line x1="326" y1="145.56" x2="222.4" y2="145.56" stroke="#2d4a35" stroke-width="1.6" stroke-linecap="round" data-pil="D" data-till="atommassa"/>
+  <polygon points="216,145.56 222.4,142.36 222.4,148.76" fill="#2d4a35" data-pil="D" data-till="atommassa"/>
+  <text x="340" y="151.56" fill="#2d4a35"   font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D" text-anchor="start" data-vid="atommassa">D</text>
+</svg>

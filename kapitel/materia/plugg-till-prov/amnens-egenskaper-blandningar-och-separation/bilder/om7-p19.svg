@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img" aria-labelledby="t">
+  <title id="t">Fyra bägare med lösning. A: färglös med olösta korn på botten. B: ljust violett, inget på botten. C: mörkt violett med olösta kristaller på botten. D: mörkt violett, inget på botten.</title>
+  <text x="62" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" >A</text>
+  <g data-bagare="A" data-farg="fargLos" data-bottensats="ja">
+  <path d="M25 58V134Q25 139 30 139H94Q99 139 99 134V58Z" fill="#a8c4d8" data-del="vatska"/>
+  <path d="M24 36V134Q24 140 30 140H94Q100 140 100 134V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="32.6" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="39.2" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="45.8" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="52.4" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="59" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="65.6" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="72.2" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="78.8" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="85.4" y="132" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="39.2" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="45.8" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="52.4" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="59" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="65.6" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="72.2" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="78.8" y="126" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="45.8" y="120" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="52.4" y="120" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="59" y="120" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="65.6" y="120" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="72.2" y="120" width="6" height="6" fill="#f5f0e4" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  </g>
+  <text x="167" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" >B</text>
+  <g data-bagare="B" data-farg="ljus" data-bottensats="nej">
+  <path d="M130 58V134Q130 139 135 139H199Q204 139 204 134V58Z" fill="#dcc6e4" data-del="vatska"/>
+  <path d="M129 36V134Q129 140 135 140H199Q205 140 205 134V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  </g>
+  <text x="272" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C" >C</text>
+  <g data-bagare="C" data-farg="mork" data-bottensats="ja">
+  <path d="M235 58V134Q235 139 240 139H304Q309 139 309 134V58Z" fill="#6e3d80" data-del="vatska"/>
+  <path d="M234 36V134Q234 140 240 140H304Q310 140 310 134V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  <rect x="242.6" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="249.2" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="255.8" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="262.4" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="269" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="275.6" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="282.2" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="288.8" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="295.4" y="132" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="249.2" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="255.8" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="262.4" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="269" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="275.6" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="282.2" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="288.8" y="126" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="255.8" y="120" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="262.4" y="120" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="269" y="120" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="275.6" y="120" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  <rect x="282.2" y="120" width="6" height="6" fill="#3f1f4c" stroke="#2d4a35" stroke-width="0.8" data-olost="1"/>
+  </g>
+  <text x="377" y="22" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="D" >D</text>
+  <g data-bagare="D" data-farg="mork" data-bottensats="nej">
+  <path d="M340 58V134Q340 139 345 139H409Q414 139 414 134V58Z" fill="#6e3d80" data-del="vatska"/>
+  <path d="M339 36V134Q339 140 345 140H409Q415 140 415 134V36" fill="none" stroke="#2d4a35" stroke-width="1.8" stroke-linejoin="round" data-del="bagare" />
+  </g>
+</svg>

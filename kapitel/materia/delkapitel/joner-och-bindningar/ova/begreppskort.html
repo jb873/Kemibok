@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!-- Begreppskorten för Joner och kemiska bindningar på Öva-sidan. Skriven av verktyg/bygg-ova-uppgifter.js – ändra ingenting här.
+     Korten: data/begreppskort.json, ur delkapitlets flipcards-källa i doc/leveranser/. Motorn: js/flipcards.js (orörd). -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Begreppskort – Joner och kemiska bindningar</title>
+<script>
+  // Inbäddad (fliken Öva): ingen banner – klassen sätts innan sidan ritas
+  if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.classList.add('inbaddad');
+</script>
+<link rel="stylesheet" href="../../../../../css/geografi.css">
+<link rel="stylesheet" href="../../../../../css/kemi.css">
+<link rel="stylesheet" href="../../../../../css/flipcards.css">
+<link rel="stylesheet" href="../../../../../css/fonts.css">
+<link rel="stylesheet" href="../../../../../js/bok-kemi/ova.css">
+</head>
+<body class="ova-begreppskort">
+<header class="hero-banner">
+  <div class="hero-inner">
+    <nav class="brodsmulor" aria-label="Brödsmulor">
+      <a href="../../../../../index.html">Kemi</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../../../index.html">Materia</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="../index.html"><span class="nr">5</span>. Joner och kemiska bindningar</a><span class="skiljare" aria-hidden="true">›</span>
+      <a href="index.html">Öva</a><span class="skiljare" aria-hidden="true">›</span>
+      <span class="aktuell" aria-current="page">Begreppskort</span>
+    </nav>
+    <h1>Begreppskort</h1>
+    <p class="subtitel">— Joner och kemiska bindningar —</p>
+  </div>
+</header>
+<main class="sida ova-sida">
+  <p class="ova-tillbaka"><a href="index.html" data-inbaddad>Tillbaka till Öva</a></p>
+  <section class="flik-innehall" data-flik="ova" aria-label="Begreppskort">
+    <div class="ova-valjare" role="group" aria-label="Arbetssätt">
+      <button type="button" class="ova-kort" data-arbetssatt="begrepp">
+        <span class="ova-kort-titel">Plugga begrepp</span>
+        <span class="ova-kort-beskr">Vänd kort. Ett begrepp i taget, snabb repetition.</span>
+      </button>
+    </div>
+    <div class="flipcards-mount" data-fil="data/begreppskort.json" data-avsnitt="kemi-ova-m5-begreppskort">
+      <p class="flipcards-laddar">Laddar begreppskorten…</p>
+    </div>
+  </section>
+</main>
+<script>
+  // Inbäddad: länken tillbaka stannar i fliken
+  if (document.documentElement.classList.contains('inbaddad'))
+    document.querySelectorAll('a[data-inbaddad]').forEach(a => { a.href += '?embed=1'; });
+</script>
+<script src="../../../../../js/textbyggar-stodlarare.js" defer></script>
+<script src="../../../../../js/flipcards.js" defer></script>
+<script src="../../../../../js/ova-arbetssatt.js" defer></script>
+</body>
+</html>

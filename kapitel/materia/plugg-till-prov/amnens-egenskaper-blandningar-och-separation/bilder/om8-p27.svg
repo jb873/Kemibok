@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-labelledby="t">
+  <title id="t">Ett kromatogram med tre banor. A, grön tusch: en gul och en blå fläck. B, grön tusch: samma gula och blå fläck på samma höjd som A. C, svart tusch: en gul, en röd och en blå fläck.</title>
+  <rect x="96" y="8" width="248" height="188" fill="#f5f0e4" stroke="#2d4a35" stroke-width="1.4" data-del="papper"/>
+  <line x1="102" y1="176" x2="338" y2="176" stroke="#8A8A8A" stroke-width="1.2" stroke-linecap="round" data-startlinje="1"/>
+  <line x1="102" y1="30" x2="338" y2="30" stroke="#2d4a35" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3" data-front="1"/>
+  <g data-bana="A" data-tusch="grön">
+  <ellipse cx="150" cy="62" rx="9" ry="6" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="gul" data-hojd="62"/>
+  <ellipse cx="150" cy="138" rx="9" ry="6" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="138"/>
+  </g>
+  <text x="150" y="220" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="A" >A</text>
+  <text x="150" y="240" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-farg="grön">grön</text>
+  <g data-bana="B" data-tusch="grön">
+  <ellipse cx="220" cy="62" rx="9" ry="6" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="gul" data-hojd="62"/>
+  <ellipse cx="220" cy="138" rx="9" ry="6" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="138"/>
+  </g>
+  <text x="220" y="220" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="B" >B</text>
+  <text x="220" y="240" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-farg="grön">grön</text>
+  <g data-bana="C" data-tusch="svart">
+  <ellipse cx="290" cy="62" rx="9" ry="6" fill="#e8c547" stroke="#2d4a35" stroke-width="0.6" data-flack="gul" data-hojd="62"/>
+  <ellipse cx="290" cy="100" rx="9" ry="6" fill="#C0392B" stroke="#2d4a35" stroke-width="0.6" data-flack="rod" data-hojd="100"/>
+  <ellipse cx="290" cy="138" rx="9" ry="6" fill="#3D6BA8" stroke="#2d4a35" stroke-width="0.6" data-flack="bla" data-hojd="138"/>
+  </g>
+  <text x="290" y="220" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" data-bokstav="C" >C</text>
+  <text x="290" y="240" fill="#2d4a35"  text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" data-farg="svart">svart</text>
+</svg>
