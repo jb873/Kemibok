@@ -69,7 +69,8 @@ const OVA = [
     dela: {} },
   // M4–M8 (arbetsordern Öva och pluggbok II–III Materia, 2026-12-31): källorna är skrivna i M1:s form ur de godkända filerna,
   // med Öva som 1–5 och pluggböckernas färdigheter efter (verktyg/bygg-pluggbok.js). M4 och M5: Atombyggaren (delkapitlets
-  // ova.html, uppdragen i data/atombyggaren.json) efter Färdighetsträning. M6–M8 har inget verktyg.
+  // ova.html, uppdragen i data/atombyggaren.json) efter Färdighetsträning, och i M5 även Bindningsbyggaren
+  // (data/bindningsbyggaren.json, samma ova.html, under Atombyggaren; Joachim 2027-01-01). M6–M8 har inget verktyg.
   { kap: 'materia', dk: 'periodiska-systemet', kod: 'm4', lev: 'periodiska-systemet',
     fardigheter: 'Ova-Materia-M4-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
     begreppskort: 'flipcards-periodiska-systemet-v1.md',
@@ -78,7 +79,8 @@ const OVA = [
   { kap: 'materia', dk: 'joner-och-bindningar', kod: 'm5', lev: 'joner-och-bindningar',
     fardigheter: 'Ova-Materia-M5-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],
     begreppskort: 'flipcards-joner-och-bindningar-v1.md',
-    lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
+    lankkort: [{ titel: 'Atombyggaren', href: '../ova.html', efter: 'fardighetstraning' },
+      { titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'fardighetstraning' }],
     dela: {} },
   { kap: 'materia', dk: 'amnens-egenskaper', kod: 'm6', lev: 'amnens-egenskaper',
     fardigheter: 'Ova-Materia-M6-fardighetstraning-v1.md', ova: [1, 2, 3, 4, 5],

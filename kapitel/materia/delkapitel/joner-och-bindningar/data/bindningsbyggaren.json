@@ -1,0 +1,98 @@
+{
+  "verktyg": "bindningsbyggaren",
+  "delkapitel": "M5",
+  "besked": {},
+  "uppdrag": [
+    {
+      "id": "m5-8-1", "delkapitel": "M5", "fardighet": 8,
+      "text": "Ställ en natriumatom och en kloratom bredvid varandra. Flytta elektronen så att båda får fullt yttersta skal. Vilka joner har bildats, och varför dras de till varandra?",
+      "start": {},
+      "steg": [{ "villkor": { "bara": ["Na", "Cl"] } }],
+      "besked": { "jon-inte-fullt-Na": "Natrium har bara en valenselektron att lämna.",
+        "jon-inte-fullt-Cl": "Klor behöver en elektron till för att få fullt skal.",
+        "bara": "Bygget innehåller ett atomslag som inte ska vara med." },
+      "facit": "Natriumatomen lämnar sin valenselektron till kloratomen. Då bildas en natriumjon, Na⁺, och en kloridjon, Cl⁻. Jonerna har olika laddning, och plus och minus dras till varandra: jonbindning.",
+      "facitLage": [{ "atomer": ["Na", "Cl"], "overforingar": [[0, 1]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["Na", "Cl"] }, "kod": "jon-inte-fullt" },
+        { "steg": 0, "lage": { "atomer": ["Cl", "Na"] }, "kod": "jon-inte-fullt" }]
+    },
+    {
+      "id": "m5-8-2", "delkapitel": "M5", "fardighet": 8,
+      "text": "Ställ en magnesiumatom och en syreatom bredvid varandra. Flytta elektronerna så att båda får fullt yttersta skal. Vilka joner har bildats, och varför dras de till varandra?",
+      "start": {},
+      "steg": [{ "villkor": { "bara": ["Mg", "O"] } }],
+      "besked": { "jon-inte-fullt-Mg": "Magnesium har två valenselektroner att lämna.",
+        "jon-inte-fullt-O": "Syre behöver två elektroner till för att få fullt skal.",
+        "bara": "Bygget innehåller ett atomslag som inte ska vara med." },
+      "facit": "Magnesiumatomen lämnar sina två valenselektroner till syreatomen. Då bildas en magnesiumjon, Mg²⁺, och en oxidjon, O²⁻. Jonerna har olika laddning, och plus och minus dras till varandra: jonbindning.",
+      "facitLage": [{ "atomer": ["Mg", "O"], "overforingar": [[0, 1], [0, 1]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["Mg", "O"], "overforingar": [[0, 1]] }, "kod": "jon-inte-fullt" },
+        { "steg": 0, "lage": { "atomer": ["O", "Mg"], "overforingar": [[1, 0]] }, "kod": "jon-inte-fullt" }]
+    },
+    {
+      "id": "m5-12-1", "delkapitel": "M5", "fardighet": 12,
+      "text": "Bygg vätgas, H₂.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2"] } }],
+      "besked": { "inte-fullt": "Varje atom ska ha fullt yttersta skal. Räkna egna och gemensamma elektroner.",
+        "H-for-manga": "Väte kan bara ha ett elektronpar." },
+      "facit": "Vätgas, H₂: de två väteatomerna delar ett elektronpar, en enkelbindning. Då har båda två elektroner, fullt yttersta skal.",
+      "facitLage": [{ "atomer": ["H", "H"], "bindningar": [[0, 1]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["H"] }, "kod": "inte-fullt" }]
+    },
+    {
+      "id": "m5-12-2", "delkapitel": "M5", "fardighet": 12,
+      "text": "Bygg klorgas, Cl₂.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["Cl2"] } }],
+      "besked": { "inte-fullt": "Varje atom ska ha fullt yttersta skal. Räkna egna och gemensamma elektroner.",
+        "H-for-manga": "Väte kan bara ha ett elektronpar." },
+      "facit": "Klorgas, Cl₂: de två kloratomerna delar ett elektronpar, en enkelbindning. Då har båda åtta elektroner i yttersta skalet.",
+      "facitLage": [{ "atomer": ["Cl", "Cl"], "bindningar": [[0, 1]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["Cl", "Cl"], "bindningar": [[0, 1, 2]] }, "kod": "fullt" }]
+    },
+    {
+      "id": "m5-12-3", "delkapitel": "M5", "fardighet": 12,
+      "text": "Bygg vatten, H₂O.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O"] } }],
+      "besked": { "inte-fullt": "Varje atom ska ha fullt yttersta skal. Räkna egna och gemensamma elektroner.",
+        "H-for-manga": "Väte kan bara ha ett elektronpar." },
+      "facit": "Vatten, H₂O: syreatomen delar ett elektronpar med varje väteatom, H–O–H. Då har syret åtta elektroner i yttersta skalet och varje väteatom två.",
+      "facitLage": [{ "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H"], "bindningar": [[0, 1]] }, "kod": "inte-fullt" },
+        { "steg": 0, "lage": { "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [1, 2]] }, "kod": "H-for-manga" }]
+    },
+    {
+      "id": "m5-12-4", "delkapitel": "M5", "fardighet": 12,
+      "text": "Bygg syrgas, O₂. Hur många elektronpar behövs för att båda atomerna ska få fullt skal?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["O2"] } }],
+      "besked": { "inte-fullt": "Varje atom ska ha fullt yttersta skal. Räkna egna och gemensamma elektroner.",
+        "H-for-manga": "Väte kan bara ha ett elektronpar." },
+      "facit": "Två elektronpar, en dubbelbindning. Varje syreatom har då fyra egna och fyra gemensamma elektroner, åtta i yttersta skalet.",
+      "facitLage": [{ "atomer": ["O", "O"], "bindningar": [[0, 1, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "O"], "bindningar": [[0, 1]] }, "kod": "inte-fullt" }]
+    },
+    {
+      "id": "m5-12-5", "delkapitel": "M5", "fardighet": 12,
+      "text": "Utmaning: bygg koldioxid, CO₂.",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["CO2"] } }],
+      "besked": { "inte-fullt": "Varje atom ska ha fullt yttersta skal. Räkna egna och gemensamma elektroner.",
+        "H-for-manga": "Väte kan bara ha ett elektronpar." },
+      "facit": "Koldioxid, CO₂: kolatomen har en dubbelbindning till varje syreatom, O=C=O. Då har alla tre atomerna åtta elektroner i yttersta skalet.",
+      "facitLage": [{ "atomer": ["C", "O", "O"], "bindningar": [[0, 1, 2], [0, 2, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["C", "O", "O"], "bindningar": [[0, 1], [0, 2]] }, "kod": "inte-fullt" }]
+    },
+    {
+      "id": "m5-13-1", "delkapitel": "M5", "fardighet": 13,
+      "text": "Bygg vatten. Räkna syreatomens elektroner i det yttersta skalet: hur många är egna och hur många gemensamma?",
+      "start": {},
+      "steg": [{ "villkor": { "molekyler": ["H2O"] } }],
+      "facit": "Syreatomen har fyra egna elektroner och fyra gemensamma, i de två elektronparen med väteatomerna. Sammanlagt åtta: fullt yttersta skal.",
+      "facitLage": [{ "atomer": ["O", "H", "H"], "bindningar": [[0, 1], [0, 2]] }],
+      "vanligaFel": [{ "steg": 0, "lage": { "atomer": ["O", "H"], "bindningar": [[0, 1]] }, "kod": "inte-fullt" }]
+    }
+  ]
+}

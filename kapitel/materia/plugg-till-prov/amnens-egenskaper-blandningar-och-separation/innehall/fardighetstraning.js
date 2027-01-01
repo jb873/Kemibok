@@ -578,7 +578,7 @@ Bok.niva('repetitionsbok', {
        "text": "Varför står temperaturen still där?",
        "alternativ": [
         "isen tar inte upp någon värme",
-        "värmen går åt till att bryta bindningarna mellan molekylerna",
+        "värmen går åt till att övervinna krafterna mellan molekylerna",
         "termometern är trasig"
        ],
        "svar": 1

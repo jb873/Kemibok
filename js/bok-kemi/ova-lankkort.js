@@ -25,10 +25,12 @@
     const grid = document.querySelector(GRID);
     if (!grid || !kort().length || grid.querySelector(':scope > .ova-lankkort')) return;
     const inbaddad = document.documentElement.classList.contains('inbaddad');
-    const forst = [];
+    // flera kort efter samma bok står i listans ordning (M5: Atombyggaren, Bindningsbyggaren)
+    const forst = [], sist = {};
     kort().forEach(k => {
-      const fore = k.efter && grid.querySelector(`:scope > [data-text="repetition-${k.efter}"]`);
-      if (fore) fore.after(lank(k, inbaddad)); else forst.push(lank(k, inbaddad));
+      const fore = k.efter && (sist[k.efter] || grid.querySelector(`:scope > [data-text="repetition-${k.efter}"]`));
+      const a = lank(k, inbaddad);
+      if (fore) { fore.after(a); sist[k.efter] = a; } else forst.push(a);
     });
     grid.prepend(...forst);
   }

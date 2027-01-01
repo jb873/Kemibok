@@ -290,7 +290,7 @@ Begreppsruta: socker i urinen · ett hormon · förbjudna ämnen
 | Fråga | Alternativ (rätt först) |
 |---|---|
 | Var smälter isen? | A · B |
-| Varför står temperaturen still där? | värmen går åt till att bryta bindningarna mellan molekylerna · termometern är trasig · isen tar inte upp någon värme |
+| Varför står temperaturen still där? | värmen går åt till att övervinna krafterna mellan molekylerna · termometern är trasig · isen tar inte upp någon värme |
 
 ---
 

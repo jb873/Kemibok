@@ -3,8 +3,10 @@
  * överst. Fliken Öva på delkapitlets sida visar sidan inbäddad (?embed=1, js/bok-kemi/ova.css). */
 // Begreppskorten: en egen sida med flipcard-motorn, först bland korten (js/bok-kemi/ova-lankkort.js)
 // Atombyggaren: ../ova.html, efter kortet Färdighetsträning
+// Bindningsbyggaren: ../ova.html, efter kortet Färdighetsträning
 window.OVA_LANKKORT = [{ titel: 'Begreppskort', href: 'begreppskort.html' },
-  { titel: 'Atombyggaren', href: '../ova.html', efter: 'ova-m5-fardighetstraning' }];
+  { titel: 'Atombyggaren', href: '../ova.html', efter: 'ova-m5-fardighetstraning' },
+  { titel: 'Bindningsbyggaren', href: '../ova.html', efter: 'ova-m5-fardighetstraning' }];
 Bok.delkapitel({
   id: 'kemi-ova-joner-och-bindningar',   // nyckeln för det eleven sparat – byt det aldrig
   amne: 'Kemi',
